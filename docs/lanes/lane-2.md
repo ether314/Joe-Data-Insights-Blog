@@ -83,4 +83,5 @@ NODE_OPTIONS="--import $PWD/scripts/lane2/use-system-chromium.mjs" node scripts/
   counts are in the SAVINGS field). MERGERS on commercial rows includes failed
   thrifts (tofail): subtract them.
 - 2026-12-23: batch 7, one post (Nobel laureates' age at award, Nobel Prize API).
+- 2026-12-23: batch 8, one post (Great Lakes water levels, NOAA GLERL).
 - Before each batch: merge `master` and read `docs/fact-check-log.md` (lane 3).

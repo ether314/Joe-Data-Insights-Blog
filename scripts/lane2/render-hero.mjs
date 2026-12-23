@@ -24,6 +24,7 @@ const parks = await load("park-visits");
 const flights = await load("flight-delays");
 const banks = await load("bank-counts");
 const nobel = await load("nobel-ages");
+const lakes = await load("lake-levels");
 
 const BLUE = "#4f9be8";
 const ORANGE = "#f47230";
@@ -245,7 +246,16 @@ function nobelHero() {
   return frame("Older at the Podium", "Median age of Nobel science laureates, by decade", [], columns(rows, [["age", ORANGE]], ["1900s", "2020s"]));
 }
 
+function lakeHero() {
+  const full = lakes.LAKES.find((l) => l.id === "miHuron").years.filter((y) => y.months.every((v) => v !== null));
+  // Heights above the lowest annual mean, so the swings are visible.
+  const means = full.map((y) => y.months.reduce((a, b) => a + b, 0) / 12);
+  const base = Math.min(...means) - 0.3;
+  return frame("The Lake That Came Back", "Lake Michigan-Huron, annual level above a baseline near its lowest, 1918 to 2025", [], columns(means.map((v) => ({ level: v - base })), [["level", BLUE]], ["1918", "2025"]));
+}
+
 const HEROES = {
+  "global-systems-lake-michigan-huron-record-low-to-near-record-high": lakeHero,
   "global-systems-nobel-science-laureates-are-older": nobelHero,
   "economics-us-commercial-banks-fell-mostly-through-mergers": bankHero,
   "transport-logistics-us-flight-delays-by-departure-hour-2025": flightHero,

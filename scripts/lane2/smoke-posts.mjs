@@ -14,4 +14,5 @@ export const LANE2_SMOKE_POSTS = [
   { slug: "us-flight-delays-by-departure-hour-2025", marker: "Later in the day, later to arrive" },
   { slug: "us-commercial-banks-fell-mostly-through-mergers", marker: "Where the banks went" },
   { slug: "nobel-science-laureates-are-older", marker: "Science laureates are getting older" },
+  { slug: "lake-michigan-huron-record-low-to-near-record-high", marker: "A century of Great Lakes water levels" },
 ].map((post) => ({ ...post, forbidden: "Loading interactive charts" }));
