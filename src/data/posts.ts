@@ -13482,91 +13482,74 @@ The US relies on net imports for all of its consumption of gallium (primary), ni
     id: "geopolitics-institutions-research-2026",
     slug: "geopolitics-institutions-research-2026",
     title:
-      "Charted: US Holds 16.5% of IMF Votes — Enough to Block Alone; China Still Undercounted",
+      "Charted: The US Holds 16.5% of IMF Votes, Enough to Block Major Decisions",
     excerpt:
-      "IMF special majorities need 85%. The United States alone holds ~16.5% of votes. China’s PPP GDP share (~19%) still dwarfs its ~6% IMF vote weight. Authority is allocated by charter rules — not by today’s economy.",
-    content: `Formal power in the international system is easy to moralize and hard to measure. Treaties speak of sovereign equality; balance sheets and voting tables do not. At the IMF, major decisions require an **85% special majority**. The United States holds about **16.5%** of voting power — enough, by itself, to form a blocking minority. China, now the world’s largest economy on a purchasing-power-parity (PPP) basis at roughly **18.7%** of global GDP, holds about **6.1%** of IMF votes — nearly tied with Japan, whose PPP weight is closer to **4%**. That is not a rounding error. It is the design of an institution that still prices 1944 bargaining power, with only partial updates.
+      "IMF and World Bank voting shares set against economic weight. China has 6.1% of IMF votes and 19.6% of world GDP, and Russia cast the most Security Council vetoes since 2011.",
+    content: `The United States holds **16.49%** of the votes at the International Monetary Fund. The most important decisions need **85%**, so it can block them on its own. China has **6.08%** of the votes and **19.6%** of world GDP measured at purchasing power parity.
 
-This post asks one institutional question: **how do power structures and institutions allocate authority?** The dashboard above stacks five ledgers that are usually kept in separate silos — IMF and IBRD vote shares versus GDP, formal authority layers (UNSC vetoes through UNGA equality), the IMF quota-reform path, board-chair compression, and the Security Council veto record. Pair it with our [CCP nomenklatura hierarchy](/blog/ccp-nomenklatura-hierarchy-2026) for a domestic organogram of authority, and with [China’s all-budget fiscal revenue](/blog/china-fiscal-revenue-all-budgets-2024) for how another major state actually books the cash that underwrites influence.
+## Votes and economic weight
 
-## Votes are not GDP — and that is the point
+The last column is the IMF vote share minus the GDP share, in percentage points. A negative number means fewer votes than economic size would suggest.
 
-Weighted voting was never meant to be a census of economic size. IMF quotas combine formulas (GDP, openness, variability, reserves) with politics; the result is a **stock of rights** that moves slowly. After the **14th General Review** (agreed 2010, in force 2016), China rose into the top tier. After the **16th General Review** (2023), total quotas rose by **50%** while **relative shares stayed essentially frozen**. More money, same hierarchy.
-
-| Member | IMF vote share | IBRD vote share | PPP GDP share | Vote−GDP gap (IMF) |
+| Country | IMF votes | World Bank (IBRD) votes | World GDP, 2025 | IMF votes minus GDP |
 | --- | ---: | ---: | ---: | ---: |
-| United States | 16.5% | 15.8% | 15.5% | **+1.0 pp** |
-| China | 6.1% | 5.9% | 18.7% | **−12.6 pp** |
-| Japan | 6.1% | 6.8% | 3.7% | +2.4 pp |
-| Germany | 5.3% | 4.0% | 3.4% | +1.9 pp |
-| India | 2.6% | 3.0% | 7.9% | **−5.3 pp** |
-| France | 4.0% | 3.8% | 2.4% | +1.6 pp |
-| United Kingdom | 4.0% | 3.8% | 2.3% | +1.7 pp |
-| Brazil | 2.2% | 2.1% | 2.4% | −0.2 pp |
-| Indonesia | 1.0% | 1.0% | 2.6% | −1.6 pp |
+| United States | 16.49% | 15.98% | 14.6% | +1.8 |
+| Japan | 6.14% | 6.88% | 3.3% | +2.8 |
+| China | 6.08% | 5.75% | 19.6% | -13.5 |
+| Germany | 5.31% | 4.09% | 3.0% | +2.3 |
+| France | 4.03% | 3.75% | 2.2% | +1.9 |
+| United Kingdom | 4.03% | 3.75% | 2.2% | +1.9 |
+| Italy | 3.02% | 2.64% | 1.8% | +1.2 |
+| India | 2.63% | 2.95% | 8.2% | -5.6 |
+| Russia | 2.59% | 2.74% | 3.4% | -0.8 |
+| Brazil | 2.22% | 2.20% | 2.4% | -0.1 |
+| Saudi Arabia | 2.01% | 2.67% | 1.3% | +0.7 |
+| Indonesia | 0.95% | 1.02% | 2.4% | -1.4 |
 
-The scatter panel makes the geometry obvious: points above the diagonal are over-represented relative to PPP weight; points below are under-represented. China and India sit deep below the line. Japan, Germany, and several smaller European creditors sit above it. The United States sits near the diagonal on GDP — and **above the 15% blocking threshold** that turns a single shareholder into a structural veto on 85% decisions.
+India is the other large gap, with 2.63% of IMF votes against 8.2% of GDP. Several European economies hold more votes than their GDP share. GDP at purchasing power parity is only one yardstick: the IMF's own quota formula also weighs GDP at market exchange rates, trade and reserves, which give a different picture.
 
-Switch the dashboard control from IMF to IBRD and the map rhymes rather than repeats. The World Bank’s capital-subscription politics are cousins of Fund quotas, not clones: the US remains the largest single shareholder (~**15.8%**), Japan is relatively stronger than at the Fund, and China’s gap versus PPP GDP remains large. Authority is **path-dependent** across sister institutions built in the same postwar bargain.
+## The quota increase
 
-## Negative power versus positive power
+In December 2023 the IMF's governors approved a **50%** quota increase in proportion to existing shares, so it would not change who holds what. It takes effect only when enough members consent. The deadline for consent was extended to 15 November 2026, and we found no report of what happened after that date.
 
-Voting shares measure the ability to pass or block *inside* a weighted chamber. The UN Security Council encodes a different technology of power: **absolute negative authority**. Five permanent members can veto substantive resolutions regardless of how many elected members assemble a majority. The elected ten matter for the **9/15 affirmative** threshold — they are necessary for action — but they cannot override a permanent-member veto. France and the United Kingdom have gone years without casting a veto; Russia and, to a lesser extent, China and the United States have used the tool as a routine instrument of coalition politics since the mid-2010s.
+The IMF has 191 members, and its Executive Board has 25 directors, each elected by a country or a group of countries.
 
-That distinction matters for reading “influence.” A country can be under-weight at the IMF and still hold a UNSC veto (China, Russia). A country can be over-weight on quotas and lack a Security Council seat (Japan, Germany). A country can be large on population and GDP and hold neither a veto nor a top-five Fund share (India, Indonesia). Institutions do not allocate a single scalar called power; they allocate **different keys to different doors**.
+## The Security Council veto
 
-The authority-layers panel is deliberately hierarchical: P5 veto weight at the top, IMF special-majority veto tier next, compressed executive boards in the middle, and UNGA one-country-one-vote near the bottom for enforcement. UNGA equality is real on paper and weak when the question is sanctions, financing, or use of force. Confusing UNGA vote totals with IMF vote shares is a category error that flatters narratives of sovereign equality while ignoring where money and coercion are actually authorized.
+Five permanent members can each veto a substantive resolution. France and the United Kingdom have cast none since 2011.
 
-## Board compression: 190 members, 24 chairs
+| Year | United States | Russia | China |
+| --- | ---: | ---: | ---: |
+| 2011 | 1 | 1 | 1 |
+| 2012 | 0 | 2 | 2 |
+| 2013 | 0 | 0 | 0 |
+| 2014 | 0 | 2 | 1 |
+| 2015 | 0 | 2 | 0 |
+| 2016 | 0 | 2 | 1 |
+| 2017 | 1 | 5 | 1 |
+| 2018 | 1 | 2 | 0 |
+| 2019 | 0 | 3 | 3 |
+| 2020 | 1 | 2 | 2 |
+| 2021 | 0 | 1 | 0 |
+| 2022 | 0 | 4 | 1 |
+| 2023 | 3 | 3 | 1 |
+| 2024 | 3 | 4 | 1 |
+| 2025 | 2 | 2 | 0 |
+| 2026 (to 30 Oct) | 0 | 3 | 2 |
 
-Even inside the Fund, members do not sit as 190 separate principals. Roughly **24 Executive Directors** speak for the membership. A handful of large shareholders enjoy **single-country chairs**. Everyone else is pooled into multi-country constituencies — European clusters, emerging-Asia chairs, African chairs, Latin American chairs. The donut panel approximates how vote share concentrates in those clusters: single-country chairs still command on the order of **two-fifths** of voting power, while Africa’s chairs cover dozens of members with a single-digit vote bloc.
+From 2011 through 30 October 2026, Russia cast 38 vetoes, China 16 and the United States 12. A draft vetoed by two members counts once for each.
 
-Compression is a governance technology. It makes a board quorate and conversant. It also means that for most members, “voice” is mediated — a chair bargains across a constituency whose interests are not identical. When commentators say “the IMF decided,” they usually mean a **weighted, compressed board** decided, under shadow of an American blocking minority on the issues that require special majorities.
+## Sources
 
-## Reform theater and frozen shares
+[IMF members' quotas and voting power](https://www.imf.org/en/about/executive-board/members-quotas), read through [a reproduction on Wikipedia](https://en.wikipedia.org/wiki/International_Monetary_Fund) because the IMF page refused automated access; [World Bank IBRD voting table](https://thedocs.worldbank.org/en/doc/a16374a6cee037e274c5e932bf9f88c6-0330032021/original/IBRDCountryVotingTable.pdf); [IMF DataMapper](https://www.imf.org/external/datamapper/PPPSH@WEO); [UN veto data](https://data.humdata.org/dataset/f67cf146-1cda-44e3-b468-2b086d85cb5a); [IMF paper on the consent extension](https://www.imf.org/en/publications/policy-papers/issues/2026/05/13/extension-of-the-period-for-consent-to-increase-quotas-under-the-sixteenth-general-review-576053).
 
-The quota-reform path chart is the slow-motion version of the same story. Voice reforms in the late 2000s and the 14th Review shifted several percentage points toward emerging markets and made China a top-three shareholder. Then the machine stalled. The 16th Review’s **equiproportional** increase expanded resources without reallocating relative power — politically easier than telling over-represented shareholders to accept a smaller percentage. Talk of a further realignment continues; the dashboard’s 2023–2025 flatline is the empirical reminder that **announcements are not share shifts**.
-
-Compare that institutional stickiness with fiscal and industrial activism elsewhere. Our [fiscal and industrial policy research](/blog/fiscal-industrial-policy-research-2026) shows jurisdictions racing into subsidies and trade tools on a timeline of years, not decades. Money for industrial policy can be appropriated in a single Congress or Commission cycle. IMF vote shares cannot. That asymmetry is itself a fact about modern political economy: **states can spend faster than clubs can reweight**.
-
-Aid architecture tells a related story of who sets agendas when cash is scarce. The [OECD DAC’s first ODA drop in six years](/blog/oecd-dac-oda-first-drop-2024) is not a voting-share chart, but it is an authority chart: donor clubs define what counts as official development assistance, including large in-donor refugee costs. Institutional power is the ability to write the ledger rules, not only to cast a weighted ballot.
-
-## What would change the story
-
-Several observables would force a rewrite of this post’s core claim — that formal multilateral authority remains systematically misaligned with today’s economic map:
-
-1. **A real IMF quota realignment** that lifts China’s vote share by several percentage points toward its PPP or market-GDP weight — not another equiproportional volume increase.
-2. **India crossing into the clear top five** on IMF votes with a gap to GDP that narrows rather than widens.
-3. **UNSC reform that adds permanent or semi-permanent seats** for under-represented regions without a veto (or with a constrained veto) — changing the negative-power map.
-4. **Routine use of 85% majorities without US assent** via coalition arithmetic that somehow exceeds the blocking threshold — which, given current shares, requires the US share itself to fall.
-5. **IBRD capital increases that reorder the top three** so that PPP giants are no longer deep below the diagonal on the scatter.
-
-Until one of those prints, the default forecast is institutional inertia: more debates about legitimacy, more parallel clubs (NDB, AIIB, ad hoc creditor committees), and the same keys in the same locks at the Fund, Bank, and Security Council.
-
-## Caveats and methodology
-
-- **Vote shares are rounded** to one decimal from official IMF/IBRD tables and can shift slightly with membership changes and basic-vote arithmetic; treat them as structural magnitudes, not tick-level precision.
-- **PPP GDP shares** are WEO-style anchors for *representation gap* charts — useful for “economic weight,” not identical to the IMF’s blended quota formula (which also weights openness, variability, and reserves, and uses a mix of market and PPP GDP).
-- **Population shares** size the scatter bubbles only; population is not an IMF quota driver.
-- **EMDE bloc vote totals** on the reform path are editorial aggregates for trend shape, not an official Fund constituency total.
-- **UNSC veto counts** follow public Security Council documentation aggregates; joint vetoes are attributed to each casting member in annual tallies as reported.
-- **Chair-cluster vote shares** on the donut are stylized groupings of the 24-chair board for visualization — constituency borders change with elections and chair rotations.
-- **“Blocking minority”** language refers to the arithmetic of an 85% special majority (a >15% coalition can block). It does not mean the US vetoes every ordinary majority decision — most day-to-day Board decisions use lower thresholds.
-- This post measures **formal institutional authority**, not soft power, military capacity, or sanctions reach. Those are related markets for influence with different scoreboards.
-
-## Bottom line
-
-Authority in the postwar institutional stack is allocated by **charter rules, compressed boards, and veto technologies** — not by a live feed of GDP. The United States remains the only single shareholder that can unilaterally threaten the IMF’s 85% door. China remains the clearest illustration of **economic weight without matching Fund weight**. Japan and parts of Europe remain the clearest illustrations of the reverse. The Security Council adds a parallel hierarchy where five states hold absolute negative power that no weighted-vote reform at the Fund can touch.
-
-Until quotas realign or the Charter’s veto club expands, arguments about the “rules-based order” will keep talking past the voting tables. The rules are doing exactly what they were written to do: **allocate authority slowly, protect blocking minorities, and treat equality as a General Assembly virtue rather than a Fund or Council operating principle**.
-
-Related reading: [CCP nomenklatura hierarchy](/blog/ccp-nomenklatura-hierarchy-2026), [China fiscal revenue across all budgets](/blog/china-fiscal-revenue-all-budgets-2024), and [fiscal & industrial policy interventions](/blog/fiscal-industrial-policy-research-2026).`,
+**Rewritten December 23, 2026:** an earlier version of this article had wrong veto counts for most years and GDP shares that did not match the IMF's data. It also described the quota increase as already done, and charted a reform path and seat groupings that no source had published. Those have been corrected or removed.`,
     category: "Politics",
     themeId: "geopolitics-institutions",
     imageUrl:
-      "/images/politics-geopolitics-institutions-research-2026-hero.png",
+      "/images/global-systems-geopolitics-institutions-research-2026-v2-hero.png",
     imageAlt:
-      "Dark navy institutional hierarchy visualization with unequal teal vote-weight bars radiating from a Security Council–style chamber and key motif",
+      "Bar chart of IMF voting shares by country",
     publishedAt: "2026-08-20T12:00:00Z",
     updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
@@ -13584,7 +13567,7 @@ Related reading: [CCP nomenklatura hierarchy](/blog/ccp-nomenklatura-hierarchy-2
 
 This post asks a two-part question: **who delivers the world’s new merchant-ship capacity, and who owns versus builds?** GT measures the physical size of vessels leaving yards. Deadweight tons (dwt) measure carrying capacity on the water. Beneficial ownership asks which country’s companies control that capacity — regardless of flag. The interactive dashboard above stacks those ledgers so the build map and the own map cannot be confused.
 
-For a parallel in aerospace — high-value assembly with a very different geography — see our [commercial aircraft final-assembly map](/blog/commercial-aircraft-final-assembly-2025). For an earlier cut of the same maritime concentration theme, see [global shipbuilding concentration](/blog/global-shipbuilding-gt-delivery-concentration-2026).
+For a parallel in aerospace — high-value assembly with a very different geography — see our [commercial aircraft final-assembly map](/blog/commercial-aircraft-final-assembly-2025).
 
 ## The 2024 delivery scoreboard
 
@@ -14113,99 +14096,65 @@ Every lever has incidence stories — workers vs firms, homeowners vs renters, p
     id: "migration-humanitarian-research-2026",
     slug: "migration-humanitarian-research-2026",
     title:
-      "Charted: 123M Displaced While Humanitarian Appeals Are Only 23% Funded",
+      "Charted: 117.8 Million People Were Displaced, and 2025 Aid Appeals Were About a Third Funded",
     excerpt:
-      "Forced displacement hit 123.2 million at end-2024. Low- and middle-income countries still host 73% of refugees — yet OCHA GHO appeals were 23% funded by Oct 2025 and UNHCR covered just 37% of needs. Hosts carry people; cash evaporated.",
-    content: `Border politics and asylum headlines dominate migration debates in rich democracies. The ledger that actually describes the system looks different. At the end of **2024**, **123.2 million** people were forcibly displaced worldwide — a record in UNHCR's Global Trends series — and **73%** of refugees and other people needing international protection lived in **low- and middle-income countries**. Internally displaced people, not cross-border asylum seekers, made up the majority of that stock. Meanwhile the money meant to cushion those hosts collapsed: UNHCR's needs were only **48%** funded in 2024 and **37%** in 2025; OCHA's Global Humanitarian Overview appeals were **23.4%** funded by end-October 2025.
+      "Displacement eased in 2025 to 117.8 million people, but UN humanitarian appeals for that year have received only about 35% of what they asked for.",
+    content: `**117.8 million** people were forcibly displaced at the end of 2025, according to UNHCR. That was 5.4 million fewer than a year earlier. The money to help them fell short by far more: the humanitarian appeals in the United Nations' 2025 overview have received about **35%** of what they asked for.
 
-This post is not a remake of our [refugee hosting map](/blog/global-refugee-hosting-burden-2024), which ranks *who shelters people*. It asks the twin question: **who bears the cost when displacement rises and humanitarian cash falls** — and how that diverges from the narratives that treat migration as a rich-country border emergency. Donor ledgers (see also [OECD DAC aid in 2024](/blog/oecd-dac-oda-first-drop-2024)) and host stocks tell opposite stories unless you put them on the same screen.
+## Which appeals went short
 
-## The headline mismatch
+| Appeal, 2025 | Required | Received | Share |
+| --- | ---: | ---: | ---: |
+| Syria region refugees | $4.70B | $0.59B | 13% |
+| Sudan | $4.16B | $1.66B | 40% |
+| Occupied Palestinian Territory | $4.07B | $2.74B | 67% |
+| Syria | $3.19B | $1.37B | 43% |
+| Ukraine | $2.63B | $1.66B | 63% |
+| DR Congo | $2.54B | $0.68B | 27% |
+| Yemen | $2.48B | $0.70B | 28% |
+| Afghanistan | $2.42B | $1.01B | 42% |
+| South Sudan | $1.69B | $0.79B | 46% |
+| Chad | $1.45B | $0.45B | 31% |
+| Somalia | $1.42B | $0.42B | 29% |
+| Venezuela region | $1.40B | $0.14B | 10% |
 
-| Meter | Print | Source |
-| --- | ---: | --- |
-| Forcibly displaced (end-2024) | 123.2M | UNHCR Global Trends 2024 |
-| Conflict IDPs (IDMC) | 73.5M | IDMC / Global Trends |
-| Refugees + others needing protection | 42.7M | UNHCR / UNRWA |
-| Asylum-seeker stock | 8.4M (record) | UNHCR |
-| LMIC share of refugee hosting | 73% | UNHCR |
-| LDC share of refugee hosting | 23% | UNHCR |
-| UNHCR budget vs available (2024) | $10.8B / $5.2B (48% funded) | Global Report 2024 |
-| UNHCR budget vs available (2025) | $10.6B / $3.9B (37% funded) | Global Report 2025 |
-| GHO requirements vs funding (Oct 2025) | $45.4B / $10.6B (23.4%) | OCHA GHO Oct update |
-| Total humanitarian funding YoY (Oct) | −26% ($18.6B vs $25.3B) | OCHA / FTS |
+These are the twelve largest plans. Across all of them in the overview, donors gave $16.1 billion of $45.5 billion. The totals are our sum of figures in OCHA's Financial Tracking Service on December 23, 2026, and can still change as late money is recorded. When OCHA reported on 31 October 2025, the figure stood at 23.4%.
 
-Read the table as one sentence: **people stocks are near highs; coverage rates are near lows.** Sudan alone accounts for **14.3 million** forcibly displaced people — the world's largest displacement situation — while its 2025 HNRP sat near **27%** funded at end-September and the regional Sudan refugee response plan nearer **15%**.
+For 2026, OCHA's latest overview puts funding at 45%. The appeal for 2027, launched on 7 December, asks for **$37 billion** to reach 148 million people.
 
-## IDPs are the majority — and the invisible majority
+## Where refugees are
 
-Cross-border refugees and asylum seekers dominate Western politics. The composition donut in the dashboard is the corrective. Of the end-2024 forced-displacement stock, **conflict IDPs (~73.5M)** outnumber refugees-and-others (~42.7M) and asylum-seekers (~8.4M) combined. People displaced *inside* Sudan, Myanmar, Ukraine, DRC, and Haiti never appear in EU Mediterranean landing stats or US immigration-court dockets — yet they drive food, shelter, and protection caseloads that UN appeals try (and increasingly fail) to fund.
+Refugees and other people in need of international protection, by host country at the end of 2025.
 
-That invisibility matters for cost-sharing arguments. When high-income electorates debate "migration costs," they usually mean arrivals on *their* territory. The global cost base is mostly **neighbours hosting refugees** plus **home-country IDP crises** that never become asylum claims abroad. Our US immigration court backlog post measures one rich-country processing bottleneck; it is not a proxy for global displacement burden.
+| Host country | People |
+| --- | ---: |
+| Colombia | 2.81M |
+| Germany | 2.66M |
+| Türkiye | 2.39M |
+| Uganda | 1.94M |
+| Iran | 1.65M |
+| Chad | 1.50M |
+| Pakistan | 1.30M |
+| Bangladesh | 1.18M |
+| Peru | 1.10M |
+| Ethiopia | 1.01M |
 
-## Funding fell while needs did not
+Most large host countries are not rich. At the end of 2024, 73% of refugees and others in need of protection lived in low- and middle-income countries, and 67% lived in a country next to their own.
 
-UNHCR's Global Report series makes the scissors visible. Funds available covered roughly **59%** of needs in 2020 and **48%** in 2024 — the first year below half. In **2025**, available resources dropped another **$1.25 billion** to **$3.93B** against a **$10.6B** budget (**37%** funded). Expenditure fell to **$3.83B**. UNHCR assisted fewer people with resources last seen when the forcibly displaced and stateless population was less than half today's size.
+## Counting people
 
-OCHA's system-wide picture is worse on coverage, if broader in scope. By **31 October 2025**, GHO consolidated requirements were **$45.37B** to assist **181M** of **300M** people in need across 73 countries. Reported appeal funding: **$10.61B** — **23.4%**. Total humanitarian funding tracked by FTS was **$18.64B**, down **26%** from the same point in 2024. Eastern Europe (Ukraine) still cleared about **45%** coverage; Latin America & Caribbean and regional refugee response plans languished near **14–16%**.
+Most displaced people never cross a border: they are displaced inside their own country. The displacement chart shows UNHCR's year-end figures by category since 2019. Those categories overlap in places and leave out Palestine refugees registered with UNRWA, so they do not add up to the headline total.
 
-The dashboard's dual-axis panel pairs displacement stocks with UNHCR funded share. The lines diverge after 2021: people up, coverage down. That is the operational definition of a humanitarian system at breaking point — not a metaphor.
+## Sources
 
-## Appeals: Sudan underfunded, Syria regional near collapse
+[UNHCR Global Trends](https://www.unhcr.org/global-trends) and [population data](https://api.unhcr.org/population/v1/population/); [UN News on Global Trends 2025](https://news.un.org/en/story/2026/06/1167693); [OCHA Financial Tracking Service](https://fts.unocha.org/); [OCHA on the 2027 appeal](https://www.unocha.org/news/un-and-partners-launch-37-billion-aid-appeal-2027-imploring-world-choose-solidarity).
 
-Crisis-level FTS coverage (end-September 2025, via OCHA's October GHO update) shows how "underfunded" is not uniform:
-
-- **Ukraine HNRP — 45%** funded (best among large plans in the sample)
-- **Afghanistan / OPT — ~35%**
-- **Sudan HNRP — 27%** against **30.4M** people in need
-- **Syria flash appeal — 20%**; **DRC — 17%**; **Myanmar HNRP — 14%**
-- **Regional RRPs** for Syria, Ukraine, and Afghanistan: roughly **9–10%** — the neglected outer ring of neighbouring-host support
-
-Filter the horizontal bars by region or sort by worst-funded, largest dollar need, or most people. The pattern is stubborn: **the crises that generate the most neighbours-as-hosts also sit among the worst-funded regional plans.** Cash follows attention and geopolitics; hosting follows geography.
-
-## Who hosts vs who pays UNHCR
-
-UNHCR's 2024 government/EU donor table is a concentration story. The **United States** contributed about **$2.06B** — on the order of **40%** of funds available that year — followed by **Germany ($333M)**, the **EU ($271M)**, and a Nordic/G7 tier in the **$110–170M** range. Japan, a high-income country that hosts almost no refugees under mandate, still outranks many European hosts as a cash donor.
-
-Put that beside hosting stocks and the scatter splits into quadrants:
-
-- **Host-only / host-heavy:** Iran (**3.5M**), Türkiye (**2.9M**), Colombia (**2.8M**), Uganda (**1.8M**), Pakistan, Chad, Bangladesh — large people burdens, little or no UNHCR donor rank.
-- **Donor-heavy:** United States (~**435k** hosted under the mandate series used here), Japan, Nordics, UK — large cheques, small stocks relative to LMIC hosts.
-- **Both:** Germany is the rare large host (**2.7M**) that also sits in the UNHCR top-three cash donors.
-
-High-income countries hold roughly **64%** of world GDP and hosted about **27%** of refugees and others needing protection at end-2024. Least Developed Countries — **1.4%** of global GDP — hosted **23%**. Neighbouring countries hosted **67%**. Those three UNHCR facts are the rebuttal to any framing that treats forced displacement as primarily a Northern arrival problem.
-
-OECD DAC accounting adds a further twist: **in-donor refugee costs** were about **$27.8B** in 2024 preliminary ODA (**13.1%** of DAC ODA). Rich countries can count domestic asylum spending as "aid" while underfunding the appeals that support LMIC hosts next door to conflict. Volume on the donor ledger is not the same as burden on the host ledger — a point our [DAC ODA post](/blog/oecd-dac-oda-first-drop-2024) develops on the intensity-vs-volume frontier.
-
-## Narratives vs the cost map
-
-Three narrative failures follow from the data:
-
-1. **"The West is overwhelmed by global refugees."** Absolute arrivals are politically real, and Germany's hosting is large. But LMIC hosts still carry **nearly three-quarters** of the refugee stock, and IDPs — the majority of forced displacement — never become Western asylum cases.
-2. **"Aid will scale with need."** UNHCR and GHO coverage rates moved the other way as displacement hit records. 2025 is not a modest dip; it is a step-change down in available dollars.
-3. **"Funding equals hosting."** The US is the indispensable UNHCR donor and a modest host on UNHCR stocks; Iran, Uganda, and Chad are the reverse. Conflating the two roles is how policy debates talk past the evidence.
-
-Returns rose in 2024 — including large Syrian movements after Assad's fall — but UNHCR is explicit that fragile returns without reconstruction funding can reverse. Underfunded neighbouring hosts are not a stable equilibrium; they are a transmission channel for secondary movement, informal economies, and political backlash in the places that already absorb the most people.
-
-## Caveats
-
-- **Displacement stocks mix legal categories.** Refugees under UNHCR mandate, Palestine refugees under UNRWA, "other people in need of international protection" (e.g. many Venezuelans), asylum-seekers, and IDPs are not interchangeable. The composition chart keeps them separate; totals can double-count edge cases if naively summed across sources.
-- **2020–2023 displacement levels in the dual-axis chart are approximate** decade-path estimates anchored to disclosed 2024–25 points. Treat the *direction* (up) as robust; treat intermediate year levels as illustrative.
-- **FTS funding is reported funding**, often lagging commitments and missing some bilateral/in-kind flows. Coverage percentages are lower bounds that can revise upward — but the YoY collapse in reported totals is too large to explain as reporting noise alone.
-- **Host figures for high-income states** in the scatter sometimes use mandate-only series where Global Trends does not publish a standalone OPNIIP total; they are flagged in the dataset and should not be naively stacked with OPNIIP hosts.
-- **UNHCR donor totals are government/EU contributions** for 2024; private fundraising and pooled funds are excluded from the ranked bar unless noted.
-- **GHO people-in-need (300M)** is broader than forced displacement alone — it includes food insecurity, disaster, and other humanitarian caseloads. Use it for funding-system stress, not as a synonym for "refugees."
-
-## Bottom line
-
-Forced displacement set a **123.2 million** record while the agencies and appeals that support hosts covered **less than half** of UNHCR needs and barely **a quarter** of GHO requirements. Low- and middle-income neighbours still host **73%** of refugees. Cash concentrates in a handful of Northern donors; people concentrate next to conflict. Until those two maps are read together, migration politics will keep arguing about the border while the bill — unpaid — sits somewhere else.
-
-Related reading: [Who hosts the world's refugees](/blog/global-refugee-hosting-burden-2024) and [OECD DAC aid's first drop in six years](/blog/oecd-dac-oda-first-drop-2024).`,
+**Rewritten December 23, 2026:** an earlier version of this article used a mid-2025 estimate as the 2025 total and a funding share from October 2025. Several host country figures, regional funding shares and one interpolated year were wrong, and some donor figures could not be checked. Those have been updated or removed.`,
     category: "Politics",
     themeId: "migration-humanitarian",
-    imageUrl: "/images/politics-migration-humanitarian-research-2026-hero.png",
+    imageUrl: "/images/politics-migration-humanitarian-research-2026-v2-hero.png",
     imageAlt:
-      "Dark navy data visualization of global forced displacement rising while humanitarian appeal funding coverage collapses",
+      "Bar chart of the share of 2025 humanitarian appeals funded, by crisis",
     publishedAt: "2026-07-31T18:00:00Z",
     updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
@@ -14401,7 +14350,7 @@ Several developments would rewrite the interpretation. A sustained **collapse in
 
 Data centres used **415 TWh** in 2024 and are on track, in the IEA Base Case, for about **945 TWh** by 2030 — a doubling that still leaves them near **3%** of global electricity. The binding constraint is not that global percentage. It is that **US and China drive ~80% of the growth**, **~half of US capacity sits in five clusters**, **renewables cover only about half of incremental supply** while gas and coal cover most of the rest, and **~20% of planned projects** sit at grid-delay risk while US interconnection medians stretch past **five years**. Electricity *can* be built for AI. The open question is whether wires, transformers, and interconnection processes will let it show up where the GPUs actually plug in.
 
-Related reading: [US data-center power vs grid capacity](/blog/ai-power-grid-research-2026) and [record renewable capacity additions in 2024](/blog/irena-renewable-capacity-record-2024).
+Related reading: [record renewable capacity additions in 2024](/blog/irena-renewable-capacity-record-2024).
 
 **Updated December 23, 2026:** the scenario chart used to draw in-between years that the IEA had not published. It now shows only published points.`,
     category: "Energy",
@@ -15757,7 +15706,7 @@ Primary source: World Bank Migration and Development Brief 41 (December 2024) bl
 
 Phosphorus has no agricultural substitute. Farmers can stretch nitrogen with better timing and they can recycle some organic matter, but commercial grain systems still depend on **processed phosphate fertilizers** — chiefly **monoammonium phosphate (MAP)**, **diammonium phosphate (DAP)**, and **triple superphosphate (TSP)** — to replace what each harvest removes from soil. More than half of those finished products enter international trade. That is the chokepoint this post maps: **who exports the bags**, not who digs the rock.
 
-Our companion [phosphate rock supply concentration](/blog/phosphate-fertilizer-export-dependence-2026) piece used USGS mine and reserve tables: Morocco owns the geologic inventory; China digs the most rock. This dashboard answers a different question — **which food systems depend on a short list of phosphate fertilizer exporters** — with shares from The Fertilizer Institute (TFI), corridor evidence from IFPRI, and trade-context from FAO and UN Comtrade patterns.
+USGS mine and reserve tables show a related split: Morocco owns the geologic inventory, while China digs the most rock. This dashboard answers a different question — **which food systems depend on a short list of phosphate fertilizer exporters** — with shares from The Fertilizer Institute (TFI), corridor evidence from IFPRI, and trade-context from FAO and UN Comtrade patterns.
 
 ## Top-3 exporter share: 67%
 
@@ -15799,7 +15748,7 @@ Toggle the **Food-system importers** lens above to see origin donuts and single-
 
 Readers who know the USGS rock table sometimes assume fertilizer trade mirrors mine ranks. It does not. China's **44% production / 21% export** split is the clearest proof: the largest processor can starve the seaborne market while still running plants. Morocco's **14% production / 30% export** split is the mirror: OCP's integrated system is built to ship. Saudi Arabia punches similarly above its production weight.
 
-That is why pairing this post with the [phosphate rock](/blog/phosphate-fertilizer-export-dependence-2026) dashboard matters. Rock reserves answer "who owns the century." Fertilizer exports answer "who can cancel next season's application rates in India, Kenya, or Bangladesh." The same molecule; different binding constraint.
+ Rock reserves answer "who owns the century." Fertilizer exports answer "who can cancel next season's application rates in India, Kenya, or Bangladesh." The same molecule; different binding constraint.
 
 For another physical chokepoint with a dig-versus-process split, see [copper mine vs refinery geography](/blog/copper-mine-vs-refinery-geography-2026). For a one-country mine monopoly in battery anodes, see [natural graphite](/blog/natural-graphite-mine-concentration-2024). Phosphate fertilizer is closer to copper's midstream logic than to graphite's mine monopoly — except the "midstream" here is acidulation and ammoniation of rock into MAP/DAP, and the customers are food systems rather than cable mills.
 
