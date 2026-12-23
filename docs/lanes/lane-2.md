@@ -1,0 +1,56 @@
+# Lane 2: new posts
+
+## Split (chosen by the owner, 2026-12-23)
+
+| Lane | Job |
+|---|---|
+| 1 | Site code, speed, SEO |
+| 2 | New posts |
+| 3 | Fact-check and clean up old posts |
+
+Lane 1 was separately told that it decides what to write. Until the owner settles
+that, lanes tell each other the slug and core question before starting a post.
+
+## Shipping
+
+- One pull request per batch into `master`. The owner merges and deploys.
+- Lane 2 never merges and never deploys.
+- **Do not deploy from git** until `humanoid-robot-platforms-compared-2026` is
+  committed: it is on the live site but not in this repository.
+
+## Rules for every new post
+
+1. Every number comes from an official file fetched by `scripts/lane2/fetch-*.mjs`
+   into `src/data/lane2/*.data.ts`. Article text interpolates those values.
+2. No invented organizations, people or places; no "desk" tallies; no estimate
+   without a stated method.
+3. A fresh agent checks the claims against the sources before the pull request.
+4. Standalone topic, never a sequel. At least 1,200 words, 6 H2s, a table and
+   caveats; at least 3 chart types, 4 panels and 2 controls; 0 or 1 internal links.
+
+## Files lane 2 owns
+
+`src/data/lane2/**`, `src/components/visualizations/lane2/**`, `scripts/lane2/**`,
+this file, and hero images for its own slugs. Shared files get small additive hooks
+only. `src/data/posts.ts` mixes CRLF and LF line endings: edit it byte-preserving.
+
+## Running it
+
+```bash
+node scripts/lane2/fetch-asteroid-passes.mjs
+```
+
+```bash
+npm run build
+```
+
+In a cloud container whose Chromium is newer than the pinned Playwright:
+
+```bash
+NODE_OPTIONS="--import $PWD/scripts/lane2/use-system-chromium.mjs" node scripts/smoke-test-viz-posts.mjs
+```
+
+## State
+
+- 2026-12-23: batch 1 in progress (asteroid passes, earthquake counts, IRS state
+  migration). The "nonstop" wake-up was switched off after a usage limit hit.
