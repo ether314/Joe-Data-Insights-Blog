@@ -19,11 +19,10 @@ let baseUrl = live
   ? process.env.SMOKE_BASE_URL || "https://ether-data-insights-blog.web.app"
   : `http://127.0.0.1:${process.env.SMOKE_QA_PORT || process.env.SMOKE_PORT || 4174}`;
 
-const EXPECTED_HOMEPAGE = [
-  "migration-humanitarian-research-2026",
-  "fiscal-industrial-policy-research-2026",
-  "ai-power-grid-research-2026",
-];
+/** Cards the homepage shows before anyone clicks "Load more". */
+const NEWEST_ON_HOMEPAGE = 6;
+/** Listing pages only carry card fields; article bodies once made these 4 MB. */
+const MAX_LISTING_BYTES = 1_000_000;
 
 const SCROLL_POSTS = [
   {
@@ -86,14 +85,42 @@ async function main() {
 
   try {
     // --- Homepage: newest posts ---
-    await page.goto(`${baseUrl}/`, { waitUntil: "domcontentloaded", timeout: 60_000 });
-    const homeHtml = await page.content();
-    for (const slug of EXPECTED_HOMEPAGE) {
-      if (!homeHtml.includes(slug)) {
-        fail(`homepage missing ${slug}`);
+    // search-index.json is written newest first, so it names what the front must link.
+    const indexResponse = await page.request.get(`${baseUrl}/search-index.json`);
+    if (!indexResponse.ok()) fail(`search-index.json returned ${indexResponse.status()}`);
+    const searchIndex = await indexResponse.json();
+
+    let indexRequested = false;
+    page.on("request", (request) => {
+      if (request.url().endsWith("/search-index.json")) indexRequested = true;
+    });
+    await page.goto(`${baseUrl}/`, { waitUntil: "networkidle", timeout: 60_000 });
+    const newest = searchIndex.slice(0, NEWEST_ON_HOMEPAGE).map((post) => post.slug);
+    for (const slug of newest) {
+      if ((await page.locator(`a[href="/blog/${slug}"]`).count()) === 0) {
+        fail(`homepage does not link newest post ${slug}`);
       }
     }
-    ok(`homepage lists newest posts (${EXPECTED_HOMEPAGE.join(", ")})`);
+    ok(`homepage links the ${newest.length} newest posts`);
+
+    // --- Page weight ---
+    for (const route of ["/", "/blog"]) {
+      const bytes = (await (await page.request.get(`${baseUrl}${route}`)).body()).length;
+      if (bytes > MAX_LISTING_BYTES) fail(`${route} is ${bytes} bytes of HTML`);
+      ok(`${route} HTML is ${Math.round(bytes / 1000)} KB`);
+    }
+
+    // --- Search: the index is fetched on first use, then finds any post ---
+    if (indexRequested) fail("search index was downloaded before anyone searched");
+    const oldest = searchIndex[searchIndex.length - 1];
+    const searchBox = page.getByRole("combobox", { name: "Search articles" });
+    await searchBox.click();
+    await searchBox.fill(oldest.title);
+    await page
+      .locator(`[role="option"][href="/blog/${oldest.slug}"]`)
+      .waitFor({ timeout: 15_000 })
+      .catch(() => fail(`search did not find ${oldest.slug}`));
+    ok("search loads on focus and finds the oldest post");
 
     // --- Fullscreen/canvas post: viz present; prose when layout allows ---
     const fullscreenSlug = "commercial-aircraft-final-assembly-2025";
