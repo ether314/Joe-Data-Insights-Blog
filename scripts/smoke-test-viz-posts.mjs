@@ -225,7 +225,7 @@ const POSTS = [
   },
   {
     slug: "vehicle-revenue-hours-versus-passenger-trips-2026",
-    marker: "VRH vs UPT dual recovery",
+    marker: "Transit service and ridership since 2019",
     forbidden: "Loading interactive charts",
   },
   {
@@ -371,7 +371,7 @@ const POSTS = [
   },
   {
     slug: "cropland-values-versus-farm-incomes-2026",
-    marker: "Headline — $/acre vs income index",
+    marker: "Farmland prices and farm earnings",
     forbidden: "Loading interactive charts",
   },
   {
@@ -391,7 +391,7 @@ const POSTS = [
   },
   {
     slug: "rent-burden-share-of-renter-income-2026",
-    marker: "Renters above 30% of income",
+    marker: "Renters and the cost of housing",
     forbidden: "Loading interactive charts",
   },
   {
@@ -476,7 +476,7 @@ const POSTS = [
   },
   {
     slug: "us-crushed-stone-vs-construction-put-in-place-2026",
-    marker: "Headline — tonnage vs real CIP",
+    marker: "Stone, sand and construction spending",
     forbidden: "Loading interactive charts",
   },
   {
@@ -516,7 +516,7 @@ const POSTS = [
   },
   {
     slug: "office-vacancy-versus-conversion-pipelines-2026",
-    marker: "Converted units per vacant sq ft",
+    marker: "Offices becoming apartments",
     forbidden: "Loading interactive charts",
   },
   {
@@ -621,7 +621,7 @@ const POSTS = [
   },
   {
     slug: "construction-sand-extraction-and-trade-2026",
-    marker: "Construction aggregates · sand extraction & trade",
+    marker: "Who buys sand",
     forbidden: "Loading interactive charts",
   },
   {

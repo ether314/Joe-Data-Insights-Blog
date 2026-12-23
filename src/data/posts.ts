@@ -3469,83 +3469,75 @@ School Transportation News annual manufacturer surveys: [2022 to 2023](https://s
     id: "vehicle-revenue-hours-versus-passenger-trips-2026",
     slug: "vehicle-revenue-hours-versus-passenger-trips-2026",
     title:
-      "Trips per Vehicle Revenue Hour Sit at 82% of 2019 — Service Hours Recovered Faster Than Riders",
+      "Charted: Transit Service Is Nearly Back to 2019, but Riders per Hour Are at 83%",
     excerpt:
-      "FTA NTD and APTA prints put calendar-year 2024 vehicle revenue hours near 95% of 2019 while unlinked passenger trips reached only about 78%. That 17-point service lead leaves trips per VRH near 82% of the pre-pandemic load — restored schedules with thinner loads, especially on heavy and commuter rail.",
+      "In 2025 U.S. agencies ran 97.6% of their 2019 service hours and carried 81.3% as many trips.",
     category: "Transport & Logistics",
     themeId: "transit-ridership-ntd",
     imageUrl:
-      "/images/transport-logistics-vehicle-revenue-hours-versus-passenger-trips-2026-hero.png",
+      "/images/transport-logistics-vehicle-revenue-hours-versus-passenger-trips-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic transit depot with teal service-hours curve above a dashed amber ridership curve, gap illustrating lower trips per revenue hour",
+      "Bar chart comparing transit service hours and trips in 2025 with 2019",
     publishedAt: "2026-08-26T14:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "vehicle-revenue-hours-versus-passenger-trips-2026",
     layout: "default",
-    content: `Transit agencies do not sell seats; they sell scheduled vehicle time. The National Transit Database records that time as **vehicle revenue hours (VRH)** — hours when buses, trains, and vans are in service collecting fares or available to passengers. Boardings are recorded separately as **unlinked passenger trips (UPT)**. Divide one by the other and you get a load metric: trips per VRH. When service hours recover faster than boardings, that ratio falls even if the schedule looks almost “back.”
+    content: `U.S. transit agencies ran **97.6%** as many hours of service in 2025 as in 2019, but carried **81.3%** as many trips. Each hour of service carried **83.3%** as many riders as before the pandemic.
 
-Public prints for calendar year **2024** put national VRH near **95%** of 2019 and national UPT near **78%**. The desk ratio is about **82** trips per VRH for every 100 in 2019. Early-2025 APTA same-period ridership readings near **85%** of 2019 narrow the boarding gap, but they do not erase a multi-year pattern: agencies restored hours ahead of riders. The interactive dashboard above tracks that wedge — dual VRH versus UPT indices, the trips-per-VRH path, mode scatter below the equal-recovery diagonal, and agency slopes where teal service hours sit above amber boardings.
+## Year by year, 2019 = 100
 
-## Why hours and trips diverge
+| Year | Service hours | Trips | Trips per hour |
+| --- | ---: | ---: | ---: |
+| 2019 | 100.0 | 100.0 | 100.0 |
+| 2020 | 81.5 | 46.5 | 57.1 |
+| 2021 | 84.1 | 48.3 | 57.4 |
+| 2022 | 86.9 | 62.5 | 71.9 |
+| 2023 | 91.3 | 72.0 | 78.8 |
+| 2024 | 95.0 | 78.6 | 82.8 |
+| 2025 | 97.6 | 81.3 | 83.3 |
 
-Pandemic lockdowns cut both sides of the ledger, but not symmetrically. Ridership collapsed faster than schedules in spring 2020; many systems kept skeleton service for essential workers while UPT plunged toward **20%** of pre-pandemic weekly levels in the worst weeks. As cities reopened, operators faced a different problem: labor shortages, operator attrition, and maintenance backlogs that limited how fast VRH could rebound. By **2022–2023**, federal relief and hiring drives pulled hours back toward the mid-80s and low-90s of 2019 while UPT still lagged in the 60s and 70s.
+## By type of service, 2025
 
-That sequence matters for interpretation. A low trips-per-VRH index is not automatically “waste.” Frequency is a product attribute. Running a bus every twelve minutes instead of every twenty can raise ridership with a lag, protect transfers, and serve off-peak workers who never show up in 2019-style peak-hour counts. The same arithmetic also means that when peak office demand permanently shrinks, restored peak rail hours carry fewer boardings per train. The dashboard’s national dual series shows the **service lead** — VRH minus UPT in index points — widening after 2020 and still near **17 points** in the 2024 annual frame.
+| Type | Service hours | Trips |
+| --- | ---: | ---: |
+| Bus | 95.6 | 83.5 |
+| Heavy rail | 112.2 | 79.5 |
+| Light rail and streetcar | 100.3 | 78.4 |
+| Commuter rail | 104.1 | 78.0 |
+| Demand response | 97.0 | 98.4 |
+| Ferry | 108.1 | 85.2 |
 
-## National recovery: 95% hours, 78% trips
+Heavy rail ran **more** service than in 2019, at 112.2, while its trips were at 79.5.
 
-FTA’s monthly module publishes UPT, VRH, and vehicle revenue miles (VRM) for urban full reporters. Annual National Transit Summaries and secondary compilations of the **2024** release converge on a simple story: service supply is nearly restored; passenger demand is not. VRM near **93%** of 2019 sits beside VRH near **95%**, so the average revenue vehicle is not dramatically slower or faster in aggregate — the main story is hours versus boardings, not speed.
+## Twelve large agencies, 2025
 
-APTA’s May 2025 ridership brief places December 2024 national ridership near **79%** of the same month in 2019 and early-2025 same-period readings around **85%**. Those weekly and monthly boarding indices sit above the **78%** annual UPT frame because recovery accelerated late in 2024 and into 2025. Even at 85% boardings against ~95% hours, trips per VRH would still sit below the 2019 load. The productivity panel’s quarterly path bottoms near the **mid-30s** index in the depth of 2020 and climbs toward the low-**80s** by late 2024, with a further bump when early-2025 ridership prints firm up.
+| Agency | Service hours | Trips |
+| --- | ---: | ---: |
+| San Francisco (BART) | 98.8 | 48.5 |
+| Atlanta (MARTA) | 91.1 | 57.8 |
+| Chicago (Metra) | 99.6 | 61.9 |
+| Portland (TriMet) | 94.0 | 68.1 |
+| Philadelphia (SEPTA) | 85.8 | 70.5 |
+| Seattle (King County) | 91.6 | 73.4 |
+| Chicago (CTA) | 109.4 | 74.2 |
+| Boston (MBTA) | 91.1 | 76.5 |
+| Los Angeles Metro | 101.4 | 82.6 |
+| New Jersey Transit | 101.9 | 83.8 |
+| Washington Metro | 97.1 | 84.6 |
+| New York City Transit | 102.8 | 87.1 |
 
-## Mode gaps: bus loads recover; rail hours outrun riders
+BART, the San Francisco Bay Area's rapid transit system, ran 98.8% of its 2019 hours and carried 48.5% of its 2019 trips.
 
-Mode mixes explain most of the national wedge. APTA’s December 2024 mode recovery prints put **demand response** near **93%** of 2019 ridership, **bus** near **86%**, **light rail** near **76%**, **heavy rail** near **71%**, and **commuter rail** near **70%**. Desk VRH indices for those modes sit higher — typically mid-90s for bus and demand response, low-to-mid-90s for rail — so trips-per-VRH indices cluster near **90** for bus and the mid-**70s** for heavy and commuter rail.
+## What the measures mean
 
-The mode scatter panel places each mode by VRH index (x) and UPT index (y). Points below the 45-degree line restored hours faster than trips. Heavy rail and commuter rail sit farthest below that diagonal: CBD-oriented peak service returned as office occupancy stuck near the low **50s** percent of pre-pandemic norms in many downtowns. Bus networks, which carry more non-commute and service-sector trips, sit closer to the line. Demand response — often ADA paratransit with eligibility-driven demand — shows the smallest service lead.
+**Vehicle revenue hours** count the time vehicles are in service and able to carry passengers. **Unlinked passenger trips** count each boarding, so a ride with one transfer counts twice. The data cover agencies that report monthly to the National Transit Database and include the database's own adjustments and estimates.
 
-That pattern is not a moral ranking of modes. Rail agencies that cut hours aggressively in 2020–2021 sometimes preserved trips-per-VRH at the cost of network usefulness. Agencies that restored frequency to win riders back accept thinner loads as a transitional cost. The metric simply makes the trade-off visible.
+## Sources
 
-## Where the agency panel shows the widest service lead
+Federal Transit Administration, [National Transit Database monthly ridership data](https://data.transportation.gov/resource/8bui-9xvu.json). Totals by year, type and agency are our sums.
 
-A curated panel of **20** large full reporters illustrates geography without pretending to be an FTA league table. Office-heavy rail agencies — BART, WMATA, Metra, NJ Transit, CTA — show service leads of roughly **24–30** index points: VRH in the high 80s to low 90s against UPT in the high 50s to high 60s. Trips-per-VRH indices in that cluster land in the mid-**60s** to mid-**70s**.
-
-Sun Belt and bus-forward systems compress the gap. Houston METRO, Miami-Dade, CapMetro, and VIA show service leads under **10** points and trips-per-VRH indices in the low-to-mid **90s**. LA Metro and King County Metro sit in between: strong bus recovery with VRH near or above **97%** of 2019 and UPT in the low-to-mid **80s**. The slope chart sorts agencies by service lead so the eye reads teal (hours) above amber (trips) as unused schedule relative to 2019 loads — not as empty vehicles in an absolute sense, but as a shortfall versus the baseline ratio.
-
-| Agency (short) | VRH index | UPT index | Trips/VRH index | Service lead (pts) |
-| --- | ---: | ---: | ---: | ---: |
-| BART | 88 | 58 | 66 | 30 |
-| Metra | 87 | 58 | 67 | 29 |
-| WMATA | 90 | 62 | 69 | 28 |
-| CTA | 93 | 68 | 73 | 25 |
-| NJ Transit | 89 | 65 | 73 | 24 |
-| NYCT | 94 | 72 | 77 | 22 |
-| MBTA | 92 | 70 | 76 | 22 |
-| SEPTA | 94 | 74 | 79 | 20 |
-| LA Metro | 97 | 84 | 87 | 13 |
-| Houston METRO | 97 | 90 | 93 | 7 |
-| CapMetro | 99 | 92 | 93 | 7 |
-| VIA | 98 | 94 | 96 | 4 |
-
-Roughly **88%** of the panel sits below a trips-per-VRH index of 100. Only the strongest Sun Belt bus recoveries approach parity. Filters for region and size band in the dashboard show the Northeast and Midwest mega agencies dominating the upper tail of the service-lead distribution; mid-size Southern bus operators dominate the lower tail.
-
-## What trips per VRH does — and does not — measure
-
-Trips per VRH is a productivity ratio, not a welfare score. It ignores passenger-miles, fare structure, transfer policy, and crowding. A six-car train with sparse mid-day loads can still be the right product if peak crush loads require that consist. Conversely, a high trips-per-VRH bus route can still fail riders if headways are unreliable. NTD’s unlinked trips also double-count journeys that require transfers, so multimodal networks look “busier” per linked trip than single-seat systems.
-
-Caveats compound at the agency row. The panel mixes modes inside single agencies (NYCT bus and subway, LA Metro rail and bus). Primary-mode labels are desk shorthand. Some 2024 agency indices remain **derived** from public totals and secondary compilations rather than a single FTA-published recovery table. Early-2025 boarding strength is an APTA same-period print, not yet a locked annual NTD year. Treat the geometry as a map of the service–demand wedge, not as a precise cost-efficiency audit.
-
-## Policy stakes: frequency, peaks, and budgets
-
-Operating budgets feel the wedge immediately. Labor and vehicle costs track hours more closely than boardings. When VRH returns to 95% of 2019 while fare-paying trips sit near 78–85%, farebox recovery ratios fall unless subsidies or other revenues fill the gap. That is the fiscal shadow of “service restored first.” Agencies choosing to hold frequency for ridership growth are making an explicit bet that boardings will continue climbing into the late 2020s. Agencies trimming peak rail hours are betting that hybrid office demand is structural.
-
-Federal formula funds and discretionary grants still reward service provision and capital state-of-good-repair. They do not automatically penalize low trips-per-VRH. Local debates — downtown business groups asking for peak capacity, riders asking for night and weekend frequency, boards staring at deficit projections — are where the ratio becomes political. The national 82% trips-per-VRH index is the average of those local fights.
-
-## Reading the dashboard
-
-Start with **VRH vs UPT dual recovery** to see the national wedge open after 2019 and remain open through 2024. Switch to **Trips-per-VRH index path** for the quarterly productivity climb from the 2020 trough. Use **Mode productivity scatter** to separate bus-like recoveries from rail-like service leads. Finish on **Agency service-load slope** with region and size filters to see which full reporters restored hours farthest ahead of boardings.
-
-The punchline is stable across those views. U.S. urban transit restored vehicle revenue hours faster than passenger trips. Trips per VRH remain below 2019 — about **82%** in the 2024 annual desk frame — with the deepest shortfalls on heavy and commuter rail and the narrowest gaps on bus and Sun Belt networks. Schedules came back. Loads have not fully followed.`,
+**Corrected December 23, 2026:** an earlier version had wrong figures for several types of service and agencies, including heavy and commuter rail, and stopped at 2024.`,
   },
   {
     id: "jail-adp-versus-property-crime-after-2019-2026",
@@ -6227,96 +6219,59 @@ For one-line briefings: **4.4 high-propensity applications per eight-quarter emp
     id: "cropland-values-versus-farm-incomes-2026",
     slug: "cropland-values-versus-farm-incomes-2026",
     title:
-      "Charted: Cropland Hit $5,830/Acre While Net Farm Income Stays ~19% Below Its 2022 Peak",
+      "Charted: Cropland Hit $6,020 an Acre While Farm Income Is Forecast 21% Below Its 2022 Peak",
     excerpt:
-      "USDA NASS put 2025 U.S. cropland at $5,830 per acre (+4.7%). Lake States led regional gains; Northern Plains and the Corn Belt show the widest estimated gaps between land appreciation and farm-income pressure — and a +100 bp yield shift implies roughly a 26% haircut to the national average.",
+      "U.S. cropland values rose again in 2026. Net farm income is forecast at $143.6 billion, against $182.0 billion in 2022.",
     category: "Food & Agriculture",
     themeId: "farmland-values-usda",
     imageUrl:
-      "/images/food-agriculture-cropland-values-versus-farm-incomes-2026-hero.png",
+      "/images/food-agriculture-cropland-values-versus-farm-incomes-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic aerial cropland geometry with $5,830 per acre callout and diverging teal land-value versus amber income index lines",
+      "Bar chart of U.S. cropland value per acre by year",
     publishedAt: "2026-08-25T18:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "cropland-values-versus-farm-incomes-2026",
     layout: "default",
-    content: `Farmland appraisals do not wait for the income statement to finish. USDA’s National Agricultural Statistics Service (NASS) priced **U.S. cropland at $5,830 per acre in 2025** — up **$260**, or **4.7%**, from 2024, and **34%** above the 2021 average of **$4,350**. Over the same stretch, USDA Economic Research Service (ERS) net farm income (NFI) spiked to a **$188.8 billion** peak in 2022, then retrenched. The February 5, 2026 ERS forecast puts **2025 NFI at $154.6 billion** and **2026 at $153.4 billion** — still roughly **19%** below that 2022 crest even after the 2025 rebound.
+    content: `U.S. cropland averaged **$6,020 an acre** in 2026, up 3.3% from 2025 and 21.9% from 2022. **Net farm income**, what farming earns after expenses, is forecast at **$143.6 billion** for 2026, **21% below** its 2022 peak of $182.0 billion.
 
-That is the national decoupling in one sentence: **land kept compounding while profits mean-reverted**. The desk question underneath is regional. Which NASS farm-production regions saw cropland appreciation outrun income pressure the hardest — and how much of the next reappraisal is a rates story rather than a receipts story?
+## Land and income, nationally
 
-The dashboard above is built for that split. Toggle **National path**, **Regional cropland**, **Decoupling scatter**, **Rent-yield stress**, and **Rate bands**. Filter specialization on the scatter; switch YoY vs since-2021 on the bars; pick a focus region to overlay against the U.S. average. What follows is the narrative behind those panels.
+| Year | Cropland, $ per acre | Net farm income, $ billion |
+| --- | ---: | ---: |
+| 2021 | $4,350 | 146.4 |
+| 2022 | $4,940 | 182.0 |
+| 2023 | $5,320 | 146.7 |
+| 2024 | $5,570 | 128.1 |
+| 2025 | $5,830 | 162.8 |
+| 2026 | $6,020 | 143.6 (forecast) |
 
-## The national tape: two indexes, one divergence
+Income in 2025 was $162.8 billion, 11% below 2022. Figures are in current dollars.
 
-Index both series to 2021 = 100 and the split is visual. Cropland’s path climbs almost every year: **100 → 114 → 122 → 128 → 134** by 2025. NFI’s path spikes to **~140** in 2022, then falls back through **115** (2023) and **104** (2024) before a partial recovery to **~115** in 2025 — with 2026 forecast near **114**. Cropland never took the 2023–24 income haircut. Buyers, lenders, and competing land uses kept bidding the asset even as grain-heavy operating statements softened.
+## By region, 2021 to 2025
 
-Cash rents tell a quieter story. NASS put average U.S. cropland rent at **$161 per acre** in 2025, only **$1** above 2024. The implied current yield — rent divided by cropland value — sits near **2.76%**. That is thin by historical farmland-income standards and thin versus many competing fixed-income alternatives after the post-2022 rate reset. Thin yields are how you know appreciation, non-farm demand, and balance-sheet inertia are doing more work than operating returns alone.
+| Region | Change in cropland value | Change in net farm income |
+| --- | ---: | ---: |
+| Corn Belt | +32.8% | -17.4% |
+| Lake States | +39.6% | -6.7% |
+| Appalachian | +35.8% | -8.6% |
+| Northern Plains | +46.0% | +4.8% |
+| Northeast | +20.9% | -8.3% |
+| Delta States | +19.4% | -0.0% |
+| Southeast | +33.5% | +42.7% |
+| Pacific | +21.5% | +34.6% |
+| Southern Plains | +34.7% | +67.4% |
+| Mountain | +27.1% | +71.5% |
 
-ERS’s February 2026 note also reminds readers that **net cash farm income** can move differently from NFI: NCFI is forecast at **$158.5 billion** in 2026 (**+3%**), while NFI edges down **0.7%**. Inventory and noncash adjustments matter. For land pricing, the relevant signal is still that **market-driven receipts remain under pressure** while **government payments** are forecast to rise sharply in 2026 (**$44.3 billion**, **+45%**). Transfers can stabilize cash flow without restoring the 2022 commodity boom that first juiced land bids.
+The gap was widest where the list starts. In the Corn Belt, cropland rose 32.8% while net farm income fell 17.4%. Regional income is our sum of state figures, and one year of weather or prices can swing it sharply.
 
-## Regional cropland: who re-priced fastest
+Land prices reflect more than one year's farm income, including expected future returns and demand from buyers with other uses in mind. A gap between the two does not by itself show that land is overpriced.
 
-NASS’s regional table is the clean disclosed layer. From 2021 to 2025, **Northern Plains** cropland rose **46.0%** (to **$4,220**), **Lake States** **39.6%** (to **$6,940**), **Appalachian** **35.8%**, **Southern Plains** **34.7%**, **Southeast** **33.5%**, and **Corn Belt** **32.8%** (to **$8,940**). The slower end of the tape — still positive everywhere — includes **Mountain** (**+26.7%**), **Pacific** (**+21.5%** to **$9,830**), **Northeast** (**+20.8%**), and **Delta States** (**+19.4%** to **$3,750**).
+## Sources
 
-Year-over-year into 2025, leadership flips: **Lake States** led at **+7.3%**, then **Southern Plains** (**+5.6%**), **Appalachian** (**+5.1%**), and **Northern Plains** (**+4.5%**). The Corn Belt printed a still-solid **+4.4%**. No contiguous-state region recorded a cropland decline in the 2025 summary. That uniformity is itself a caution: surveys can lag local transaction thinness, and “no down prints” is not the same as “every county cleared at the average.”
+USDA National Agricultural Statistics Service, [Land Values 2026 summary](https://release.nass.usda.gov/reports/land0826.pdf) and [2025 summary](https://release.nass.usda.gov/reports/land0825.pdf). USDA Economic Research Service, [farm income and wealth statistics](https://www.ers.usda.gov/data-products/farm-income-and-wealth-statistics), December 2, 2026 release.
 
-| NASS region | Cropland 2025 ($/acre) | Since 2021 | 2024→25 | 2025 cash rent | Implied yield |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| Pacific | 9,830 | +21.5% | +3.3% | $281 | 2.86% |
-| Corn Belt | 8,940 | +32.8% | +4.4% | $240 | 2.68% |
-| Northeast | 7,900 | +20.8% | +2.7% | $102 | 1.29% |
-| Lake States | 6,940 | +39.6% | +7.3% | $183 | 2.64% |
-| Appalachian | 5,950 | +35.8% | +5.1% | $117 | 1.97% |
-| Southeast | 5,860 | +33.5% | +3.9% | $109 | 1.86% |
-| Northern Plains | 4,220 | +46.0% | +4.5% | $123 | 2.91% |
-| Delta States | 3,750 | +19.4% | +2.7% | $134 | 3.57% |
-| Mountain | 2,800 | +26.7% | +3.7% | $106 | 3.79% |
-| Southern Plains | 2,640 | +34.7% | +5.6% | $46 | 1.74% |
-| United States | 5,830 | +34.0% | +4.7% | $161 | 2.76% |
-
-Levels still matter. Pacific and Corn Belt acres clear near five-figure territory; Southern Plains and Mountain acres remain low-absolute, high-percentage stories. Northeast yields look especially compressed (**~1.3%**) because urban-adjacent option value dominates the rent numerator.
-
-## Where value growth decoupled from income pressure
-
-ERS does not publish net farm income on the exact NASS farm-production-region geography used in the Land Values Summary. The dashboard’s **decoupling scatter** therefore pairs **disclosed cropland appreciation** with an **estimated regional income-pressure index** for 2021→2024 — crop-receipt–weighted for Corn Belt, Northern Plains, Lake States, and Delta; cattle-weighted for Southern Plains and Mountain; specialty/urban-adjacent for Pacific and Northeast. Treat the income axis as directional, not audit-grade.
-
-On that framing, the widest gaps sit in **row-crop** districts: **Northern Plains** (~**+74** percentage points of value growth over income pressure), **Corn Belt** (~**+65** pp), and **Lake States** (~**+62** pp). That matches the operating narrative after 2022: corn and soybean receipt collapses hit the Midwest hardest while land bids still cleared higher — helped by thin listings, strong balance sheets from the boom years, and outside capital that prices multi-year optionality.
-
-**Southern Plains** and **Mountain** look different. Cattle strength and pasture economics supported income proxies even as cropland values rose mid-30s / mid-20s percent. Their gaps are smaller (~**25–27** pp) not because land was soft, but because the income side did not crater the same way. **Pacific** and **Northeast** show moderate cropland gains with specialty crops and development pressure — appreciation that is only partly a farm-income story.
-
-The practical read: **decoupling is not uniform**. It concentrates where grain operating returns fell farthest while NASS still printed higher cropland averages. That is the Corn Belt–Northern Plains–Lake States triangle, with Lake States also leading the latest YoY print.
-
-## Rent yields and how rate-sensitive the next print looks
-
-If the next reappraisal is rate-sensitive, the channel is the **capitalization rate** buyers apply to expected returns — proxied here by cash rent over survey value. Mountain and Delta print the widest yields (**~3.8%** and **~3.6%**). Northeast, Southern Plains, and Southeast sit at the tight end (**~1.3–1.9%**). Corn Belt and Lake States cluster near **2.6–2.7%**, close to the U.S. **2.76%** average.
-
-Stress the national tape with a simple scenario: hold 2025 rent at **$161** and shift the implied yield. At the survey base (**2.76%**), value is **$5,830**. At **+100 bp** (**3.76%**), the implied value falls to about **$4,280** — roughly a **26%** haircut versus the 2025 average. At **+150 bp**, the index sits near **65** (base = 100). These are **scenarios**, not NASS forecasts. Rents can adjust, expected growth can absorb rate moves, and non-farm bids ignore farm yields entirely. Still, the sensitivity math shows why ag lenders and farm managers watch the Treasury and ag-mortgage complex as closely as the WASDE.
-
-Regionally, forcing every rent/price ratio toward a **3.5%** stress yield compresses the tightest markets most. Northeast and Southern Plains show the largest modeled value declines; Mountain and Delta — already nearer 3.5% — show far less mechanical compression. That map is a useful stress test for **where a rate-driven reappraisal would bite first**, even if the eventual survey print is smoother.
-
-## What the 2026 income forecast does — and does not — fix
-
-ERS’s 2026 outlook is not a grain renaissance. Crop cash receipts are forecast only **+1.2%** in nominal terms (and down in real terms). Animal receipts fall **5.8%** as egg and milk prices reset, even with cattle receipts still climbing. Production expenses stay historically elevated near **$478 billion**. The stabilizer is **direct government payments**, forecast up more than **$13 billion**.
-
-For cropland pricing, that mix is ambiguous. Higher transfers can support cash rents and debt service without restoring the speculative heat of 2021–22. Soft crop receipts argue for **slower** appreciation in row-crop districts — yet Lake States just posted the fastest YoY cropland gain in the 2025 survey. Momentum, inventory of listings, and competing uses (solar leases, residential fringe, conservation easements) can keep the survey sticky even when the income statement softens.
-
-The rate channel cuts both ways. If policy rates ease and ag mortgage spreads compress, thin yields can be “explained” again and the **−50 / −100 bp** bands in the dashboard become the relevant stress. If term yields stay high or credit standards tighten, the **+50 / +100 bp** bands matter more — especially in regions where income pressure already failed to validate the 2021–25 land bid.
-
-## Caveats, definitions, and what this post is not
-
-**Cropland** averages mix irrigated and non-irrigated acres; state irrigated premiums (especially West) can dominate regional means. NASS **withholds** some state cells; regional aggregates remain the reliable public layer. **Farm real estate** (all land and buildings) is a different series — U.S. farm real estate averaged **$4,350** per acre in 2025 — and should not be confused with the cropland-only tape used here.
-
-**Net farm income** is a sector profits measure, not a per-acre return and not a farm household income measure. Regional income-pressure scores in the scatter are **estimated** composites, not official ERS NASS-region NFI. State-level NFI arrives with a lag; the next full state vintage will refine — not necessarily reverse — the crop-district gap story.
-
-Rate-band math assumes rents fixed and growth premia zero. Real markets adjust both. Cash rent itself was nearly flat nationally in 2025; a yield-driven reappraisal could show up first as **slower value growth** rather than outright survey declines.
-
-This post is **not** a cattle-herd piece, **not** a food-dollar marketing-bill piece, and **not** a cash-rent monograph. It is the land-price vs operating-income wedge on USDA’s own regional cropland geography — and a rate-sensitivity sketch for the next appraisal cycle.
-
-## What to watch before the next Land Values release
-
-Three markers will tell you whether decoupling is healing or hardening. First, **Lake States and Northern Plains YoY cropland prints** — another year of outperformance without an income rebound would widen the gap. Second, **Corn Belt cash rents vs values** — if rents stall while values rise, yields compress further and rate sensitivity rises. Third, the **ERS payment vs receipt mix** for 2026 — if transfers carry the income line while crop receipts stagnate, land can stay bid on balance-sheet and policy support rather than on market returns.
-
-Until those prints arrive, the working conclusion is straightforward. **U.S. cropland at $5,830 per acre is a disclosed fact. NFI still well below its 2022 peak is a disclosed fact. The regions where those facts pull hardest apart are the row-crop Upper Midwest and Plains — and the next reappraisal is at least as rate-sensitive as it is receipt-sensitive.**`,
+**Corrected December 23, 2026:** an earlier version showed wrong net farm income figures for every year and a regional comparison that had no source.`,
   },
   {
     id: "investor-home-purchases-vs-first-time-buyers-2026",
@@ -6578,85 +6533,67 @@ The dashboard is the stress test. Change the snapshot quarter to 2023Q2 to see Q
     id: "rent-burden-share-of-renter-income-2026",
     slug: "rent-burden-share-of-renter-income-2026",
     title:
-      "Charted: Half of U.S. Renters Spend Over 30% of Income on Rent — Which Metros Are Worst?",
+      "Charted: Half of U.S. Renters Spend Over 30% of Income on Housing. Which Metros Are Worst?",
     excerpt:
-      "ACS and Harvard JCHS put cost burdens at a record 50% of renter households in 2023 — 22.6 million. Cape Coral (65%) and Miami (63%) lead large metros; Florida’s five hottest markets all clear 58%.",
+      "49.4% of renter households were cost-burdened in 2024. Among large metros, Miami was highest at 63.3%.",
     category: "Real Estate",
     themeId: "rent-burden-acs",
     imageUrl:
-      "/images/real-estate-rent-burden-share-of-renter-income-2026-hero.png",
+      "/images/real-estate-rent-burden-share-of-renter-income-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic illustration of an apartment skyline with a bold rent-vs-income bar motif highlighting cost-burdened renters",
+      "Bar chart of the share of cost-burdened renters by metro area in 2024",
     publishedAt: "2026-08-29T12:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "rent-burden-share-of-renter-income-2026",
     layout: "default",
-    content: `The standard affordability rule of thumb — keep housing under **30%** of household income — stopped describing the typical U.S. renter years ago. By the 2023 American Community Survey vintage that Harvard’s Joint Center for Housing Studies (JCHS) tabulates in *America’s Rental Housing*, **half of all renter households** spent more than that share on rent and utilities. That is **22.6 million** households, including **12.1 million** that crossed the **severe** line of **50%** of income. The national rate sat near **47%** as recently as **2019**; the pandemic rent spike erased the modest mid-2010s improvement and left the burdened share **3.2 percentage points** higher than the pre-pandemic floor.
+    content: `In 2024, **49.4%** of U.S. renter households, or **22.7 million**, spent more than 30% of their income on rent and utilities, according to the Harvard Joint Center for Housing Studies. About **12.1 million** (26.2% of renters) spent more than half.
 
-The interactive dashboard above is built for the metro question desks actually ask: **which markets push the largest share of renters past 30% and 50% of income, and how did those shares move since 2015?** Toggle **Metro ladder**, **2015 → 2023**, **National path**, **By income**, and **Regions & tiers**. Filter by Census region and re-rank metros by burden, severe burden, or vintage delta. The rest of this post walks the same perimeter in narrative form — with caveats, a metro table, and the income-band story that national averages hide.
+## The metros where the share is highest
 
-## What “cost burden” means in ACS and JCHS
+Among the 100 metros with the most renter households, these ten had the highest share of cost-burdened renters.
 
-**Gross rent** in ACS Table B25070 is contract rent plus estimated utilities. JCHS follows the conventional split: **moderate** burden is **30–50%** of household income; **severe** burden is **more than 50%**. Households reporting zero or negative income are treated as severely burdened; households that do not pay rent are treated as unburdened. Those conventions matter at the tails — they inflate severe counts in thin-income cells and mute burden rates in employer-provided or zero-rent stock — but they are the published series every housing desk cites.
+| Metro area | 2019 | 2024 |
+| --- | ---: | ---: |
+| Miami, FL | 60.2% | 63.3% |
+| Orlando, FL | 53.9% | 60.2% |
+| Las Vegas, NV | 52.6% | 59.6% |
+| Tampa, FL | 50.7% | 59.0% |
+| North Port, FL | 52.0% | 58.8% |
+| Deltona, FL | 54.7% | 58.7% |
+| Riverside, CA | 53.8% | 58.0% |
+| New Orleans, LA | 49.3% | 56.7% |
+| San Diego, CA | 54.6% | 56.7% |
+| Fresno, CA | 53.3% | 56.5% |
 
-The national path in the dashboard skips **2020**, when ACS collection broke down during the pandemic. From **2015 through 2019**, the burdened share eased from roughly **48%** toward **47%**. Then **2021–2022** snapped the series back to a **50%** plateau that held in **2023** even as asking-rent growth cooled. Cooling asking rents did not unwind leases already signed, nor restore the low-rent stock lost to inflation and filtering. JCHS counts **22.4 million** burdened households in **2022** and **22.6 million** in **2023** — a new household record even while the *rate* stayed flat at half.
+48 of the 100 were above 50%, and 88 of the 100 had a higher share in 2024 than in 2019. The lowest was Des Moines, IA, at 39.2%.
 
-## Florida metros sit at the top of the ladder
+## The squeeze has moved up the income scale
 
-Among large metros, the 2023 cost-burden ranking is not a coastal California monopoly. JCHS’s affordability update places **five Florida markets** at the top of the large-metro list: **Cape Coral at 65%**, **Miami at 63%**, **Orlando and North Port at 59%**, and **Tampa at 58%**. Rapid in-migration, insurance and tax pass-through into rents, and competition from higher-income remote and retiree households all show up as higher shares of local renters past the 30% line. **New Orleans (58%)** joins them on low incomes rather than peak rents; **Riverside (58%)**, **San Diego (57%)**, and **Las Vegas (57%)** keep the West near the same ceiling.
+| Household income | 2001 | 2019 | 2024 |
+| --- | ---: | ---: | ---: |
+| Under $15,000 | 82.4% | 83.6% | 85.4% |
+| $15,000–29,999 | 75.2% | 80.5% | 80.7% |
+| $30,000–44,999 | 57.3% | 68.5% | 72.2% |
+| $45,000–74,999 | 24.4% | 39.2% | 48.7% |
+| $75,000 and Over | 5.2% | 9.8% | 13.9% |
 
-Even the “affordable” end of the top-100 list is not comfortable. JCHS notes that the lowest large-metro burden rates still leave about **42%** of renters cost-burdened in places like **Des Moines**, **Pittsburgh**, and **Wichita**. Exactly **half** of the 100 largest metros cleared a **50%+** burden rate in 2023, and **89 of 100** saw burdens rise between **2019 and 2023**. The dashboard’s metro panel compresses that landscape into a sortable ladder and a vintage scatter: points above the 2015=2023 diagonal worsened; bubble size tracks renter-household scale so a Miami move outweighs a Cape Coral print in absolute exposure.
+Among renters earning $45,000 to $74,999, the burdened share went from 24.4% in 2001 to 48.7% in 2024.
 
-| Metro | Burden 2023 | Burden 2015 | Δ pp | Severe 2023 |
-| --- | ---: | ---: | ---: | ---: |
-| Cape Coral, FL | **65%** | 52% | **+13** | 36% |
-| Miami, FL | **63%** | 58% | **+5** | 35% |
-| Orlando, FL | **59%** | 50% | **+9** | 31% |
-| Tampa, FL | **58%** | 49% | **+9** | 30% |
-| New Orleans, LA | **58%** | 54% | **+4** | 33% |
-| Riverside, CA | **58%** | 55% | **+3** | 32% |
-| Las Vegas, NV | **57%** | 48% | **+9** | 30% |
-| Los Angeles, CA | **56%** | 55% | **+1** | 31% |
-| Phoenix, AZ | **52%** | 45% | **+7** | 26% |
-| Pittsburgh, PA | **42%** | 43% | **−1** | 21% |
+## How to read the numbers
 
-Cape Coral’s **+13 pp** move since 2015 is the panel’s steepest climb; Las Vegas and the Florida I-4 corridor print mid-to-high single-digit gains. Los Angeles and New York look “stable” only because they were already expensive — their 2015 baselines sat near **50–55%**, so small deltas still leave more than half of renters burdened. Chicago is one of the few large markets in the panel with a slight **improvement** versus 2015, and even there nearly half of renters remain above the 30% line.
+A household is **cost-burdened** when housing takes more than 30% of its income, and **severely** burdened above 50%. Households with no income or negative income count as severely burdened. Those paying no cash rent count as not burdened. The figures come from the Census Bureau's American Community Survey.
 
-## Severe burdens are the half-of-income cliff
+## Sources
 
-The 30% threshold is the headline. The **50%** threshold is the eviction-risk and residual-income cliff. Nationally, **27%** of renter households — **12.1 million** — were severely cost-burdened in 2023. That is not a small left-tail curiosity; it is more than one in four renter households. In the Florida leaders, severe shares climb into the **low-to-mid 30s**. Low-income bands dominate the severe count: **67%** of renters earning under **$30,000** spent more than half their income on housing, and those households still account for roughly **three-quarters** of all severe cases.
+Harvard Joint Center for Housing Studies, [America's Rental Housing 2026, appendix tables](https://www.jchs.harvard.edu/sites/default/files/interactive-item/files/Harvard_JCHS_Americas_Rental_Housing_2026_Appendix_Tables.xlsx).
 
-Severe burden is also where race and household structure show up most clearly in JCHS’s national cuts. Black (**57%**) and Hispanic (**53%**) renter households have higher overall burden rates than white or Asian renters (**45–46%**). Single-parent (**62%**) and single-person (**59%**) households sit well above married couples without children (**33%**). Those composition effects do not “explain away” metro rankings — Miami’s renter mix and Cape Coral’s insurance-driven rent spike are different mechanisms — but they do mean a metro with the same median rent can print very different severe shares if its renter income distribution is thinner.
-
-## Middle incomes absorbed the sharpest rise
-
-The most under-appreciated shift in the JCHS update is not that poor renters are burdened — they always were — but that **middle-income** bands moved fastest. Renters earning **$45,000–$74,999** saw burden rates nearly double since **2001**, reaching just over **45%** in 2023 (**+22.7 pp** over two decades, **+7.7 pp** since 2019). The **$30,000–$44,999** band sits at **70%** burdened. Higher-income renters (**$75,000+**) are still mostly unburdened at **13%**, but that rate is up **3.3 pp** since 2019 — evidence that even the high end of new Class A supply did not fully shield upper-middle renters in hot markets.
-
-Composition followed the rates. Lower-income households fell from about **61%** of all cost-burdened renters in 2001 to roughly **half** in 2023, while middle-income households rose to about **41%** of the burdened population. Absolute counts still show **11.3 million** burdened households under **$30,000** — the largest block — but the political economy of “who is rent-burdened” now includes a much thicker middle.
-
-Full-time work is no longer a reliable escape hatch. The share of fully employed renter householders with cost burdens climbed from under **25%** in 2001 to **36%** in 2023. Occupation cuts in the JCHS tables put personal/care services and food preparation above **50%** burdened even among full-time workers — a reminder that wage floors in local service sectors did not keep pace with rent distributions after 2019.
-
-## Regions, states, and the rural floor
-
-Census-region averages compress metro drama but clarify direction. In 2023, the **West (52%)** and **South (50%)** led; the **Northeast (49%)** sat close behind; the **Midwest (45%)** remained lowest. The South’s **+4.2 pp** rise since 2019 outpaced every other region. State ranks rhyme with the metro ladder: **Florida at 59%** leads the country, followed by **California, Hawaii, and Nevada** in the mid-50s. **Arizona’s +8.0 pp** jump since 2019 is the largest state delta JCHS highlights; Oregon and Georgia also cleared **+5 pp**. A handful of Plains states (**North Dakota, South Dakota, Wyoming**) improved by more than **2 pp** and still print burden rates in the mid-30s — the national floor, not an affordable paradise.
-
-Geography tiers make the same point without MSA labels. **Largest metros** average **51%** burdened (**+3.5 pp** since 2019); other metros **48%**; micropolitan areas **42%**; rural areas **39%**. Rural America’s lower rate still means nearly **two in five** rural renters are cost-burdened. Desks that treat rent burden as a coastal-only story are reading the wrong map.
-
-## Caveats and how to read the dashboard
-
-1. **ACS is a survey.** Metro shares carry sampling error; year-to-year moves under ~1 pp can be noise, especially outside the largest MSAs.
-2. **Income is household income, not wages.** Multi-earner households and roommate groups lower measured burdens relative to individual renters’ lived experience.
-3. **Gross rent includes utilities.** Markets with high electric or heating costs can print higher burdens at the same contract rent.
-4. **2015 metro comparables are desk joins.** MSA boundary changes and ACS vintage quirks mean some 2015→2023 deltas are carried estimates, not official JCHS appendix reprints.
-5. **Asking-rent indexes are not ACS.** Zillow/Apartment List cooling in 2024–25 can coexist with sticky ACS burdens until turnover resets the occupied stock.
-6. **Assistance is out of frame.** HUD voucher and public-housing tenants appear in ACS, but unmet worst-case needs (JCHS cites millions of unassisted very-low-income renters) are a parallel ledger.
-
-Use the dashboard’s region filter when you want to know whether a Florida-shaped ladder survives outside the South, and flip the sort lens to severe when residual income — not the 30% rule — is the decision variable. For one-line briefings: **half of U.S. renters remain above 30% of income on rent and utilities, 27% are above 50%, and the hottest large-metro prints are Florida’s — Cape Coral at 65% and Miami at 63% — with most large markets still worse than in 2015.**`,
+**Corrected December 23, 2026:** an earlier version used 2023 data where 2024 was available, and showed 2015 metro figures, renter counts and severe-burden shares for many metros that had no source.`,
     keyPoints: [
-      "50% of U.S. renter households (22.6M) spent >30% of income on rent+utilities in 2023; 27% (12.1M) were severely burdened (>50%).",
-      "Cape Coral (65%) and Miami (63%) lead large metros; five Florida markets clear 58%+.",
-      "89 of the 100 largest metros saw burden rates rise from 2019 to 2023; half of those metros exceed a 50% burden share.",
-      "Middle-income renters ($45–75k) saw the steepest long-run rise — burden rates nearly doubled since 2001.",
+      "49.4% of U.S. renter households, or 22.7 million, spent more than 30% of income on rent and utilities in 2024",
+      "Miami (63.3%), Orlando (60.2%) and Las Vegas (59.6%) led the 100 largest metros",
+      "88 of the 100 largest metros had a higher burdened share in 2024 than in 2019",
+      "Among renters earning $45,000 to $74,999, the share rose from 24.4% in 2001 to 48.7% in 2024",
     ],
     tags: [
       "rent burden",
@@ -8012,92 +7949,57 @@ Sources:
     id: "us-crushed-stone-vs-construction-put-in-place-2026",
     slug: "us-crushed-stone-vs-construction-put-in-place-2026",
     title:
-      "Charted: US Aggregate Tonnage Fell While Real Construction Put-in-Place Kept Rising",
+      "Charted: U.S. Aggregate Tonnage Fell While Construction Spending Kept Rising",
     excerpt:
-      "USGS crushed stone and construction sand & gravel fell about 6% in 2024 to 2.38 Gt. Census CIP dollars look booming, but constructed real CIP only rose ~15% since 2019 — and Mt per real CIP dollar dropped from 1.76 to 1.49. The gap is tonnage vs real put-in-place, not a quarry shortage headline.",
+      "Stone, sand and gravel output was 3.2% lower in 2025 than in 2021, while price-adjusted construction spending was 9.3% higher.",
     category: "Industry",
     themeId: "construction-aggregates",
     imageUrl:
-      "/images/industry-us-crushed-stone-vs-construction-put-in-place-2026-hero.png",
+      "/images/industry-us-crushed-stone-vs-construction-put-in-place-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic data-viz of amber crushed-stone tonnage lagging a cyan real construction put-in-place index with a red intensity wedge",
+      "Bar chart of U.S. crushed stone and sand and gravel tonnage by year",
     publishedAt: "2026-08-23T22:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "us-crushed-stone-vs-construction-put-in-place-2026",
     layout: "default",
-    content: `Census construction put-in-place (CIP) prints look like a mid-decade boom. USGS quarry ledgers do not. In 2024, US construction aggregates produced for consumption fell about **6%** to **2.38 billion metric tons** — crushed stone to **1.48 Gt** (−5%) and construction sand and gravel to **900 Mt** (−7%), per USGS Mineral Industry Surveys [USGS MIS Q4 2024]. Over the same 2019–2024 window, the calendar average of Census C30 total construction spending (FRED TTLCONS) rose roughly **61%** in nominal dollars [Census C30]. Strip out construction-cost inflation with a 2019=100 deflator path and real CIP still rises about **15%**. Tonnage ends **below** 2019. That is the story: **tonnage vs real CIP**, not “America stopped building.”
+    content: `U.S. producers supplied **2,370 million tonnes** of crushed stone and construction sand and gravel in 2025, **3.2% less** than in 2021. Over the same years, construction spending adjusted for prices **rose 9.3%**.
 
-The interactive dashboard above indexes USGS tonnage against nominal and constructed real CIP, tracks **Mt per $1B of real CIP**, maps 2024 crushed-stone output by Census division, shows the MCS end-use mix, and scatters unit value against intensity. Toggle **Tonnage vs CIP index**, **Intensity + gap**, **Division map**, **Crushed-stone uses**, and **Price vs intensity**; switch the commodity among total aggregates, crushed stone, and sand & gravel; flip real vs nominal CIP on the dual-index panel.
+## Tonnage
 
-## Scoreboard: dollars, tons, and intensity
+| Year | Crushed stone, Mt | Sand and gravel, Mt |
+| --- | ---: | ---: |
+| 2021 | 1,510 | 939 |
+| 2022 | 1,540 | 959 |
+| 2023 | 1,550 | 967 |
+| 2024 | 1,500 | 880 |
+| 2025 | 1,500 | 870 |
 
-| Cut | 2019 | 2023 | 2024 | Reading |
-| --- | ---: | ---: | ---: | --- |
-| Crushed stone (Mt) | 1,470 | 1,550 | **1,480** | −5% YoY (MIS) |
-| Sand & gravel (Mt) | 970 | 967 | **900** | −7% YoY (MIS) |
-| Total aggregates (Gt) | 2.44 | 2.52 | **2.38** | −6% YoY |
-| Nominal CIP ($B, SAAR avg) | 1,390 | 2,073 | **2,238** | +61% vs 2019 |
-| Real CIP ($B, 2019$) | 1,390 | 1,530 | **1,596** | +15% vs 2019 |
-| Intensity (Mt / $B real CIP) | **1.76** | 1.65 | **1.49** | −15% vs 2019 |
-| Crushed unit value ($/t, MCS) | — | 15.86 | **17.50** | Prices up as tons soft |
+The 2025 figures are estimates from the U.S. Geological Survey (USGS).
 
-The intensity ratio is the cleanest single sentence. In 2019 the US moved about **1.76 Mt** of aggregates for every billion dollars of real put-in-place. By 2024 that figure is **1.49**. Real CIP did not collapse; tons failed to keep the same pace.
+## Spending
 
-## Nominal CIP invents a boom tonnage never delivered
+| Year | Current dollars, $B | 2019 dollars, $B | Million tonnes per $1B (2019 dollars) |
+| --- | ---: | ---: | ---: |
+| 2021 | 1,653.4 | 1,493.5 | 1.64 |
+| 2022 | 1,902.7 | 1,502.9 | 1.663 |
+| 2023 | 2,076.2 | 1,573.7 | 1.599 |
+| 2024 | 2,240.4 | 1,666.4 | 1.428 |
+| 2025 | 2,244.0 | 1,632.3 | 1.452 |
 
-If you only watch the C30 dollar print, 2021–2024 look like a construction super-cycle. Nominal CIP’s 2019=100 index climbs into the **low 160s** by 2024. Aggregate tonnage’s index sits near **97–103** for most of the window and finishes 2024 around **97.5**. That wedge is mostly **price**: materials, labor, and contractor margins inflated the dollar series far faster than physical volume.
+In current dollars, spending rose 35.7% from 2021 to 2025. Much of that was higher prices.
 
-Constructed real CIP — nominal CIP divided by a Turner/ENR-style cost deflator anchored at 2019=100 — tells a quieter story. Real put-in-place drifts from **100** in 2019 to about **115** in 2024. That is still growth. It is not a 60% volume boom. Desks that treat nominal CIP as a tonnage proxy will keep over-ordering the recovery.
+## About the price adjustment
 
-## The 2024 cut was real on the quarry side
+The 2019-dollar figures are **our own calculation**: Census Bureau construction spending divided by the Bureau of Economic Analysis price index for structures. It is not an official real-spending series, and the two measures do not cover exactly the same things. A different price index would give a somewhat different result.
 
-USGS MIS annual estimates put crushed stone at **1.48 Gt** in 2024 after **1.55 Gt** in 2023, and sand & gravel at **900 Mt** after **967 Mt**. Total construction aggregates: **2.38 Gt** after **2.52 Gt** [USGS MIS Q4 2024]. MCS salient statistics for crushed stone show a parallel path — sold-or-used near **1.46–1.55 Gt** across 2020–2023, with a 2024 estimate around **1.50 Gt** — and note weather, high mortgage rates, and softer residential demand as the demand brakes [MCS 2025]. The MIS sample survey is the sharper annual production-for-consumption print used here for 2024; Minerals Yearbook finals can still revise.
+Spending and tonnage also need not move together. A dollar of chip plant equipment uses much less stone than a dollar of road building.
 
-Sand & gravel fell harder than crushed stone in percentage terms. That matters because the two products are imperfect substitutes: crushed limestone and granite dominate many eastern and southern pavement markets, while sand & gravel still carry large western and alluvial corridors. A national aggregates total hides that mix shift.
+## Sources
 
-## Intensity is the gap that keeps widening
+USGS, [Mineral Commodity Summaries 2026](https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf). U.S. Census Bureau, [Value of Construction Put in Place](https://www.census.gov/construction/c30/xlsx/total.xlsx). Bureau of Economic Analysis, [national accounts data](https://apps.bea.gov/national/Release/TXT/NipaDataA.txt).
 
-Index the two physical clocks the same way. Aggregates (2019=100) finish 2024 near **97.5**. Real CIP finishes near **114.8**. The **index gap** — real CIP minus aggregates — opens from roughly flat in the mid-2010s to about **17 points** by 2024. Intensity (Mt per real CIP billion) falls from **1.76 → 1.65 → 1.49** across 2019, 2023, and 2024.
-
-Why would real dollars rise while tons soften? Several honest mechanisms can coexist:
-
-1. **Mix shift inside CIP.** Manufacturing plants, data-center shells, and high-finish nonresidential work can carry more dollar volume per ton of aggregate than lane-miles of asphalt.
-2. **Price without volume.** Even after a cost deflator, residual price and scope inflation can leave “real” dollars ahead of quarry shipments.
-3. **Stock and recycle.** Stockpiles, recycled asphalt/concrete (still a small national share in MCS notes), and import wedges can buffer local shortages without lifting domestic mine output.
-4. **Use composition.** Only about **72%** of crushed stone is construction aggregate in the MCS 2024e use mix; cement and lime claim **17%** and **6%** [MCS 2025]. Treating every crushed-stone ton as pavement feedstock overstates the road ledger.
-
-None of those excuses a desk that quotes nominal CIP growth as proof that aggregates “kept up.” They did not, on either the MIS tonnage print or the intensity ratio.
-
-## Geography: the South still ships; the Midwest cut harder
-
-MIS 2024 crushed-stone production for consumption remains a southern story. **South Atlantic** alone is about **341 Mt** (~23% of the US total). **West South Central** adds about **268 Mt**. Together with East South Central, the South is roughly half of national crushed-stone tonnage. **East North Central** is still large (~**231 Mt**) but posted a mid-single-digit percentage drop; **West North Central** fell harder (~**−13%** YoY on the division estimate) [USGS MIS Q4 2024]. Mountain divisions also printed double-digit percentage declines from a smaller base.
-
-That geography matters for freight and ready-mix desks. A national −5% crushed-stone print can feel like a deep cut in the Plains and only a soft patch in Florida–Georgia–Carolinas pavement corridors. The dashboard’s division panel and region filter exist so those two experiences are not averaged into one false calm.
-
-## Prices rose while the intensity ratio fell
-
-MCS average unit values for crushed stone climbed from about **$12.69/t** in 2020 to an estimated **$17.50/t** in 2024; construction sand & gravel moved from about **$9.95** to **$13.90**. The price path and the intensity path move in opposite directions on the scatter panel: higher quarry dollars, fewer tons per real CIP dollar. That is consistent with a market where local zoning, haul distances, and fuel costs push prices even as residential pavement demand softens.
-
-It is not evidence that the US is “out of stone.” USGS repeatedly notes that stone resources are ample nationally while **local** shortages near metro edges are structural — permitting and land-use conflict, not geology. Price is the local scarcity signal; national tonnage is the volume signal. Conflating them produces bad forecasts.
-
-## Caveats (read before you trade the gap)
-
-- **Real CIP is constructed.** This post deflates FRED TTLCONS annual averages with a 2019=100 construction-cost path. It is **not** Census’s published constant-dollar VIP table. Treat the level as a companion index for intensity math, not an official BEA or Census real-volume release.
-- **MIS vs MCS.** 2024 annual aggregates here use MIS production-for-consumption estimates (1.48 / 0.90 / 2.38 Gt). MCS sold-or-used estimates can differ slightly; both revise.
-- **CIP is not aggregate demand.** Residential, highway, manufacturing, and power work have different tons-per-dollar. A CIP mix shift can move intensity without any quarry “failure.”
-- **Not all crushed stone is roads.** Cement and lime feedstock sit inside the same MCS ledger.
-- **Unit values are averages.** Urban fringe markets can clear far above the national MCS mean.
-
-## What the dual clocks say for 2025 desks
-
-If highway and IIJA-era public work continue to spend while single-family starts stay rate-sensitive, expect **dollars and tons to keep disagreeing**. Watch three prints together: (1) USGS quarterly MIS aggregates, (2) Census C30 nominal CIP, and (3) an explicit real or volume companion — never nominal alone. The 2019–2024 intensity drop from **1.76 to 1.49 Mt per real CIP billion** is the quantitative form of that disagreement. Closing the gap would require either softer real put-in-place or a clear rebound in quarry shipments. 2024 delivered neither on the aggregates side.
-
-For desks that still need one line: **US aggregate tonnage did not keep up with real construction put-in-place — and the Mt-per-real-dollar gap is wider than it was before the pandemic.**
-
-Sources:
-[USGS MIS Q4 2024]: USGS — Mineral Industry Surveys, Crushed Stone and Sand and Gravel, Fourth Quarter 2024 (crushed stone 1.48 Gt, −5%; sand & gravel 900 Mt, −7%; total aggregates 2.38 Gt, −6%; division table: South Atlantic 341 Mt, West South Central 268 Mt, East North Central 231 Mt). https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/files/mis-2024q4-conag.pdf
-[MCS 2025]: USGS — Mineral Commodity Summaries 2025, Stone (Crushed) (72% construction aggregate, 17% cement manufacturing, 6% lime; 2024 mine production ~1.5 Gt). https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-stone-crushed.pdf
-[Census C30]: US Census Bureau / FRED — Value of Construction Put in Place, Total Construction (TTLCONS), SAAR monthly (2019 annual average ≈ $1.390T; 2024 ≈ $2.238T). https://fred.stlouisfed.org/data/TTLCONS`,
+**Corrected December 23, 2026:** an earlier version adjusted spending for prices with figures that had no source.`,
   },
   {
     id: "orbital-launch-cadence-by-operator-2026",
@@ -8538,89 +8440,79 @@ Across all occupations, the median woman completing an apprenticeship reported a
     id: "office-vacancy-versus-conversion-pipelines-2026",
     slug: "office-vacancy-versus-conversion-pipelines-2026",
     title:
-      "Charted: New York Clears 212 Converted Units per Million Vacant Office SF — Houston Only 9",
+      "Charted: 90,300 Apartments Are in the Pipeline From Former Offices, and New York Leads",
     excerpt:
-      "Take the walking tour: national office-to-apartment pipelines hit 90,300 units at the start of 2026 (+28% YoY), but intensity — units per million vacant square feet — splits metros into converters and vacancy-stranded markets. New York clears 212; Houston manages 9.",
+      "RentCafe counted 28% more units in the conversion pipeline at the start of 2026 than a year earlier. The markets with the most empty office space are not the same ones.",
     category: "Real Estate",
     themeId: "office-conversions",
     imageUrl:
-      "/images/real-estate-office-vacancy-versus-conversion-pipelines-2026-hero.png",
+      "/images/real-estate-office-vacancy-versus-conversion-pipelines-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic split of an empty glass office tower versus the same tower converting to warm-lit apartments, with bold NYC 212 vs Houston 9 intensity labels",
+      "Bar chart of office-to-apartment conversion units by metro area in 2026",
     publishedAt: "2026-08-23T18:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "office-vacancy-versus-conversion-pipelines-2026",
     layout: "default",
-    content: `You have walked past them a hundred times: dark floors above a quiet lobby, badge readers blinking to nobody, while across town the apartment waitlist runs three deep. At the start of 2026, RentCafe / Yardi counted **90,300** U.S. apartments in an office-to-residential conversion pipeline, up **28%** from a year earlier and nearly four times the ~23,000-unit count in 2022 [RentCafe Mar 2026]. Broker composites put national office vacancy near **19%** at the end of 2025 (CBRE), easing toward **17.6%** by May 2026 as removals and leasing bit [CBRE Vacancy 2026]. Those two facts travel together in headlines. They do not travel together on a metro map.
+    content: `At the start of 2026, **90,300 apartments** were in the pipeline to be created from office buildings in the United States, up **28%** from a year earlier, according to RentCafe.
 
-The useful ratio is not “how vacant is downtown?” It is **converted units per million vacant square feet** — how much residential pipeline attaches to each chunk of empty office stock. On that intensity lens, **New York** clears about **212** units per million vacant SF. **Houston**, with overall vacancy near **25.8%**, clears about **9**. That is a **24×** gap between two large inventories of unused desks. Vacancy is a necessary condition for conversion stories. It is not a sufficient one.
+## The pipeline has grown every year
 
-Our tour route today is built for that split. Toggle **Intensity ladder**, **Vacancy × intensity**, **Pipeline path**, **Cost stacks**, and **Reuse + region mix**. Filter by Census region or by whether the city runs a named conversion incentive. The point is not that every vacant tower should become housing — it is that brokers, lenders, and city desks keep pairing the wrong numerator with the wrong denominator.
+| Start of year | Units in the pipeline |
+| --- | ---: |
+| 2022 | 23,100 |
+| 2023 | 45,200 |
+| 2024 | 55,300 |
+| 2025 | 70,700 |
+| 2026 | 90,300 |
 
-## Vacancy is inventory; pipelines are politics and floor plates
+A pipeline is not finished housing. It counts projects at various stages, and some will be delayed or dropped.
 
-First stop, the difference between what brokers measure and what builders count. Broker vacancy measures leased versus available office space. Conversion pipelines measure projects that cleared enough zoning, financing, and design feasibility to enter a tracker. Those are different machines. A Class B tower with deep floor plates, limited light wells, and a CMBS structure that still prices as “office” can sit vacant for years without generating a single residential unit count. A narrower pre-war building with city tax abatements and a cooperative lender can move into a conversion tracker while the metro’s overall vacancy rate is only middling.
+## Where the projects are
 
-That is why national coincidence is misleading. Office vacancy peaked near the high teens / low twenties (depending on the broker’s universe) while conversion pipelines climbed. Removals and demolitions are finally nibbling inventory — CoStar’s August 2026 note flagged net inventory declines and a historically thin construction pipeline. Removals help vacancy math. They do not automatically equal apartments delivered. Demolition is not adaptive reuse; a parking lot is not a unit.
+| Metro area | Units in the pipeline, start of 2026 |
+| --- | ---: |
+| New York | 16,358 |
+| Washington, D.C. | 8,479 |
+| Chicago | 4,360 |
+| Los Angeles | 4,340 |
+| Dallas | 3,966 |
+| Denver | 2,991 |
+| Philadelphia | 2,697 |
+| Atlanta | 2,642 |
+| Cleveland | 1,771 |
+| Cincinnati | 1,770 |
 
-## The intensity ladder: who pairs vacancy with units
+New York's 16,358 units are nearly twice Washington's 8,479.
 
-Next stop on the tour: the leaderboard. Across a fifteen-metro panel that blends CBRE / Colliers / CoStar vacancy composites with RentCafe start-of-2026 pipeline tops, intensity sorts metros into four working buckets:
+## Empty offices are not the same list
 
-| Metro | Vacancy % | Pipeline units | Units / M vacant SF | Bucket |
-| --- | ---: | ---: | ---: | --- |
-| New York | 14.8 | 16,358 | 212 | Active conversion |
-| Washington, D.C. | 19.6 | 8,479 | 140 | Active conversion |
-| Cleveland | 20.8 | 1,980 | 140 | Active conversion |
-| Chicago | 22.4 | 4,360 | 78 | Active conversion |
-| Los Angeles | 21.1 | 4,340 | 73 | Active conversion |
-| Houston | 25.8 | 560 | 9 | Vacancy-stranded |
-| Austin | 21.9 | 210 | 11 | Vacancy-stranded |
-| Seattle | 23.1 | 380 | 14 | Vacancy-stranded |
+Cushman & Wakefield measures how much office space in each market is vacant.
 
-**Active conversion** metros combine meaningful pipelines with intensity well above the panel median (~68 units per M vacant SF). **Vacancy-stranded** metros show elevated vacancy without a proportional residential response. **Balanced** markets (Dallas–Fort Worth, Atlanta, San Francisco in this cut) sit in between — real pipelines, but intensity closer to the middle of the pack. **Tight-market** Boston shows lower vacancy and only modest intensity; it is not “failing” conversion so much as having less distressed inventory to feed the machine.
+| Office market | Vacancy, end of 2025 |
+| --- | ---: |
+| San Francisco | 33.1% |
+| Seattle | 32.3% |
+| Austin | 29.0% |
+| Denver | 26.3% |
+| Dallas | 25.9% |
+| Chicago | 25.6% |
+| Atlanta | 25.0% |
+| Houston | 24.8% |
+| Washington, D.C. | 22.8% |
+| Philadelphia | 19.7% |
+| Boston | 18.2% |
+| Cleveland | 10.9% |
 
-New York’s leadership is not a vacancy story. Manhattan and metro vacancy have healed faster than many Sun Belt CBDs, and Midtown prime vacancy has printed in the low single digits on some CBRE cuts. The pipeline nonetheless nearly doubled year over year to **16,358** units. Older floor plates, city zoning reforms, and tax tools that reward affordable set-asides turn *some* obsolete offices into countable apartments even as the best towers re-lease. Intensity, not vacancy, is the signal.
+The U.S. average was 20.5%. San Francisco and Seattle had the most space empty by this measure, but neither is among RentCafe's 20 leading metros for conversions, the smallest of which had 1,109 units.
 
-## Vacancy-stranded Sun Belt towers
+We do not divide one list by the other. The two firms draw their market boundaries differently, so a ratio would look more precise than it is.
 
-Now the stop where the tour bus does not even slow down. Houston is the cleanest stranded case in the panel. Newmark’s Q2 2026 metro print put overall vacancy at **25.8%** on roughly **241 million** SF of inventory — on the order of **62 million** vacant SF. A carried conversion pipeline near **560** units implies roughly **nine** apartments per million vacant SF. That is not a moral judgment about Houston’s housing politics; it is an arithmetic statement about what currently clears trackers. Suburban campus product, energy-tenant footprints, and a thinner stack of downtown pre-war towers change the feasible set. Ground-up multifamily also remains comparatively cheap in many Houston submarkets, so the conversion discount versus new construction is smaller than in coastal cities where ground-up mid-rises can clear **$500k–$700k** per unit.
+## Sources
 
-Austin and Seattle rhyme with Houston on intensity even if their vacancy stories differ. Both carry vacancy well above the national average with pipelines measured in the low hundreds of units. Seattle’s tech-lease hangover and Austin’s post-boom delivery overhang leave a lot of space that is empty *as office* without being *residentializable* on today’s capital stack. If your thesis is “high vacancy → conversions,” these metros falsify it.
+RentCafe, [office-to-apartment conversions, 2026](https://www.rentcafe.com/blog/rental-market/market-snapshots/adaptive-reuse-office-to-apartments-2026/). Cushman & Wakefield, [U.S. office MarketBeat, fourth quarter 2025](https://assets.cushmanwakefield.com/-/media/cw/marketbeat-pdfs/2025/q4/us-reports/national/q4-2025-office-marketbeat.pdf).
 
-## Incentives move intensity more than vacancy does
-
-Cities that published conversion programs — New York’s tax exemptions for projects with affordable components, D.C.’s Housing in Downtown abatements, Chicago TIF tools, Los Angeles adaptive-reuse ordinances, San Francisco’s financing-district experiments, Minneapolis process streamlining — show a higher average intensity in this panel (**~115** units per M vacant SF) than metros without a named program (**~39**). Correlation is not causation: cities with hard downtown housing shortages are also the ones that write abatements. Still, the gap is large enough that treating vacancy as the sole predictor is analytically lazy.
-
-Cost stacks reinforce the incentive story. Estimated conversion soft-and-hard midpoints still sit below ground-up mid-rise costs in New York, D.C., Chicago, and coastal California — sometimes by **$150k–$230k** per unit before counting tax benefits. In Houston and Dallas, the conversion-versus-ground-up gap shrinks toward **$40k–$70k** per unit. When greenfield multifamily is already cheap and entitled, capital does not need empty offices as a housing workaround.
-
-## National path: pipelines rose while vacancy only lately eased
-
-From 2022 to 2026, national office-to-apartment pipelines climbed from **~23k** to **~90k** units. National vacancy rose through the mid-decade peak and only began a clearer retreat in late 2025 / 2026 as removals and thin construction helped. Office now accounts for about **47%** of future adaptive-reuse projects, ahead of hotels (**18%**), industrial (**16%**), and a grab-bag of schools, health-care, and government buildings (**~19%**). Regionally, the Northeast still holds the largest pipeline share (**~32%**), with the South close behind (**~29%**), then the Midwest (**~22%**) and West (**~17%**). The West’s share looks light relative to California’s housing shortage — a reminder that zoning and construction costs can keep intensity muted even where politics want housing.
-
-## What the scatter plot is for
-
-Plot vacancy on the x-axis and intensity on the y-axis and the panel stops looking like a single “office crisis.” Upper-left metros convert without needing record vacancy. Lower-right metros warehouse empty space. The weak correlation (roughly **−0.12** in this cut) is the finding: **vacancy rate alone does not rank conversion activity**. Pipeline absolute counts still matter for housing supply narratives — New York’s **16k** units dwarf Cleveland’s **2k** — but intensity tells you whether vacant stock is being recycled or merely marked-to-market.
-
-Bubble size (pipeline units) keeps absolute scale honest. A small Midwest city can look “intense” because its vacant denominator is small; that does not make it the national housing fix. Conversely, Dallas can land in the top five for absolute units while intensity stays mid-pack because the vacant office stock is huge.
-
-## Caveats and methodology
-
-Vacancy rates are **broker composites** (CBRE, Colliers, CoStar, local Newmark prints) for mid-2026 where available; they are not a single audited national feed. Inventory and vacant SF for several metros are **estimated** as inventory × vacancy when vacant SF is not published separately. Pipeline units for New York, Washington, Chicago, Los Angeles, and Dallas match disclosed RentCafe / Yardi start-of-2026 tops; other metros are **carried / estimated** from ranking notes and YoY commentary. Intensity inherits those uncertainties — treat stranded-versus-active labels as analytical buckets, not underwriting grades.
-
-Conversion “units” are **pipeline** counts, not certificates of occupancy. Many projects stall, re-trade, or deliver years late. Incentive flags are binary presence of a named city program, not a scored NPV of abatements. Cost-per-unit figures are **estimated midpoints** for soft-and-hard costs; they exclude land basis fights, remediation, and lender reserve haircuts that decide live deals. CoStar’s Conversion Feasibility Index claim that roughly a quarter of office inventory is *suitable* for conversion is a screening concept — suitability is not a project.
-
-Do not read this panel as a prediction that Houston “should” match New York’s intensity. Floor-plate geometry, residential rent levels, construction labor, insurance, and capital-markets structures differ. The claim is narrower: **if the question is which metros pair high vacancy with real conversion pipelines, the answer is not the vacancy ranking.**
-
-## What to watch next
-
-Three prints will move the intensity map faster than another round of “office is dead” essays. First, **deliveries versus starts** inside conversion trackers — whether the 90k-unit pipeline is turning into keys or into stalled renderings. Second, **inventory removals** in CoStar / CBRE supply tables — conversions and demolitions that actually shrink the office denominator. Third, **city program revisions** in New York, D.C., Chicago, and California: abatement cliffs and zoning tweaks change intensity without waiting for vacancy to peak again.
-
-For desks that need a single headline: **New York converts on the order of 212 apartments per million vacant office square feet; Houston converts on the order of 9.** National vacancy near **18%** and a **90,300**-unit pipeline can both be true while half the high-vacancy map remains stranded. Pair the vacancy print with the pipeline — or you are measuring the wrong empty building. That concludes the tour; the dashboard keeps the lights on in every stop we skipped.
-
-Sources:
-[RentCafe Mar 2026]: RentCafe/Yardi (via Bisnow) — Office-to-resi conversions up 28% from last year’s record levels, March 2026 pipeline census. https://www.bisnow.com/news/national/adaptive-reuse/office-resi-conversions-up-28-percent-from-last-year-record-levels-133841
-[CBRE Vacancy 2026]: CBRE — U.S. Real Estate Market Outlook 2026 / national office vacancy tracker. https://www.cbre.com/insights/reports/us-real-estate-market-outlook-2026`,
+**Rewritten December 23, 2026:** an earlier version ranked markets by converted units per vacant square foot, using vacant space that had been estimated and unit counts we could not find for several cities. Its cost and incentive scores had no source.`,
   },
   {
     id: "hospital-system-clout-vs-commercial-prices-2026",
@@ -10197,78 +10089,60 @@ FAA, [OPSNET delay reports](https://www.aspm.faa.gov/opsnet/sys/Delays.asp), Del
   id: "construction-sand-extraction-and-trade-2026",
   slug: "construction-sand-extraction-and-trade-2026",
   title:
-    "Charted: Singapore Takes ~54% of Top-10 Disclosed Sand Imports — China MFA ~18 Gt vs US MCS 0.87 Gt",
+    "Charted: Singapore Imported 39 Million Tonnes of Sand in 2024, Far More Than Anyone Else",
   excerpt:
-    "UNEP puts global sand resources near 40–50 Gt/yr. USGS discloses US construction sand & gravel at 870 Mt (2025e) but no world total. On COMTRADE, Singapore’s 27.4 Mt of HS 2505.90 imports in 2023 dominate the top-10 quantity reporters — the clearest city-state fill dependence on the map.",
+    "Customs data put Singapore's natural sand imports at more than 3 times those of the next largest buyer, Belgium.",
   category: "Industry",
   themeId: "construction-aggregates",
   imageUrl:
-    "/images/industry-construction-sand-extraction-and-trade-2026-hero.png",
+    "/images/industry-construction-sand-extraction-and-trade-2026-v2-hero.png",
   imageAlt:
-    "Dark navy cinematic data-viz of amber sand volumes and teal shipping corridors flowing toward a glowing city-state island with reclaimed land rings",
+    "Bar chart of the largest importers of natural sand in 2024",
   publishedAt: "2026-08-23T07:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
   featured: true,
   visualization: "construction-sand-extraction-and-trade-2026",
   layout: "default",
-  content: `The most expensive cell in America's sand statistics is the one that reads **NA**. In its 2026 mineral summaries, the U.S. Geological Survey publishes a meticulous table for construction sand and gravel, then leaves the world-total cell blank — not a placeholder awaiting better data, but an honest admission that nobody reliably counts global sand. That is remarkable for a material this large: concrete, asphalt, glass, and land reclamation all run on grains most statistical systems barely bother to tally. UNEP still frames global **sand resources** — sand, gravel, and related aggregates — near **40–50 billion tonnes per year**, second only to water among extracted materials [UNEP Sand]. The gap between that physical scale and the statistical void is the story. This dashboard treats extraction and trade as two different ledgers: what countries *report* digging, and what city-states *must import* for fill.
+  content: `Singapore imported **38.9 million tonnes** of natural sand in 2024, more than 3 times as much as the next buyer, Belgium. It accounted for **62%** of the total among the ten largest importers.
 
-Four views carry it — **Extractors**, **Importers**, **City-states**, and the **US MCS path** — and the picture is deliberately two-sided. On the *extraction* side, material-flow analyses put **China's sand use near 17.7 Gt**, while the largest fully disclosed MCS reporter — the United States — sits at **870 Mt** in 2025e. On the *trade* side, Singapore's **27.4 Mt** of HS 2505.90 natural-sand imports in 2023 account for about **54% of the top-10 disclosed COMTRADE tonnage set**, more than Belgium, the Netherlands, and the United States combined.
+## The largest importers
 
-## Scoreboard: extraction vs disclosed trade
+| Importer | 2023, million tonnes | 2024, million tonnes |
+| --- | ---: | ---: |
+| Singapore | 27.4 | 38.9 |
+| Belgium | 11.7 | 11.3 |
+| Netherlands | 3.0 | 4.8 |
+| United States | 2.0 | 1.6 |
+| Thailand | 1.6 | 1.5 |
+| Switzerland | 1.1 | 1.2 |
+| France | 1.2 | 1.1 |
+| Germany | 0.9 | 0.9 |
+| Hong Kong | 0.3 | 0.6 |
+| Luxembourg | 0.9 | 0.6 |
 
-| Metric | Value | Why it matters |
-| --- | ---: | --- |
-| UNEP sand-resources envelope | **40–50 Gt/yr** | Global physical scale |
-| China MFA sand use (desk) | **~17.7 Gt** | Dominant extraction/use estimate |
-| China share of UNEP mid (45 Gt) | **~39%** | Concentration on the demand map |
-| US construction sand & gravel (MCS 2025e) | **870 Mt** | Largest fully disclosed USGS series |
-| Germany sand & gravel (UEPG) | **211 Mt** | Best European disclosed pit total |
-| Singapore HS 2505.90 imports (2023) | **27.4 Mt** | Largest disclosed importer |
-| Singapore share of top-10 import Mt | **~54%** | City-state fill dependence |
-| Singapore cumulative sand imports (20y UNEP-era) | **~517 Mt** | Reclamation stock, not one-year flow |
+Singapore's imports rose 42% from 2023. The city has long used imported sand to build new land.
 
-Read the table as a **mismatch between physical reality and statistical coverage**. The top rows are planetary. The middle rows are the few agencies and associations that publish comparable pit tonnages. The bottom rows are trade — the only place where tiny, pit-poor jurisdictions light up brighter than continental producers.
+## What this trade code covers
 
-## Why “world production” is missing from USGS
+These are imports under customs code 250590, natural sands other than silica and quartz sands. Some countries report the value of their imports but not the weight, so they are missing from a ranking by weight. Vietnam is one.
 
-USGS MCS is unusually honest about sand and gravel. For 2025 it estimates **870 million tonnes** of U.S. construction sand and gravel sold or used, down from **880 Mt** in 2024 and well below the **967 Mt** peak year of 2023. Average unit value climbs to about **$14.50 per tonne**. Leading states (Texas, California, Arizona, and others) still concentrate roughly half of national output. End-use shares remain concrete-heavy: about **42%** portland cement concrete aggregate, **20%** road base, **12%** construction fill, **9%** asphaltic mixtures, and the rest a long tail of drainage, filtration, and specialty uses.
+## The United States digs most of its own
 
-What MCS refuses to invent is a global total. Footnotes explain that countries report sand and gravel inconsistently — or not at all — and that some of the most important commercial deposits are glacial, riverine, or offshore. That is not a minor data footnote. It means any chart that pretends to show "top sand producers" without labeling **disclosed vs estimated** is marketing, not measurement. The dashboard's **Disclosed only** lens therefore drops MFA giants and keeps USGS/UEPG-style reporters; the **MFA giants** lens restores China and India as the physical heavyweights UNEP's envelope implies.
+| Year | U.S. construction sand and gravel, million tonnes |
+| --- | ---: |
+| 2021 | 939 |
+| 2022 | 959 |
+| 2023 | 967 |
+| 2024 | 880 |
+| 2025 | 870 |
 
-## The extraction map that statistics can actually defend
+U.S. production in 2025 was about 22 times Singapore's 2024 imports. Sand is heavy and cheap, so most of it is used close to where it is dug, and trade figures show only a small part of what the world uses.
 
-Once you accept mixed metrics, the ranking becomes readable rather than false-precise. **China** dominates sand *use* in material-flow studies at roughly **17.7 Gt** — nearly two-fifths of a 45 Gt UNEP midpoint. **India** is the next large carried estimate in Asia’s construction boom, with a wide uncertainty band. Among series that look like traditional mineral statistics, the **United States** leads disclosed construction sand and gravel at **870 Mt**. **Germany** follows in the European association tables at about **211 Mt** of sand and gravel, with **France (~97 Mt)** and **Italy (~64 Mt)** further down. Those European figures sit inside a broader UEPG-sphere aggregates industry near **3 Gt/yr** when crushed rock, marine, manufactured, and recycled streams are included — a reminder that “sand” and “aggregates” are related but not identical columns.
+## Sources
 
-Regional demand buckets in the dashboard assign China ~39%, India ~10%, rest of Asia-Pacific ~18%, Europe ~7%, North America ~6%, and the rest of the world the remainder. The analytical Herfindahl on those shares lands in the high-teens hundreds — concentrated by commodity standards, even before you remember that China’s MFA figure alone can exceed the entire disclosed U.S. series by an order of magnitude.
+World Bank WITS, from UN Comtrade: imports of code 250590 in [2024](https://wits.worldbank.org/trade/comtrade/en/country/All/year/2024/tradeflow/Imports/partner/WLD/product/250590) and [2023](https://wits.worldbank.org/trade/comtrade/en/country/All/year/2023/tradeflow/Imports/partner/WLD/product/250590). U.S. Geological Survey, [Mineral Commodity Summaries 2026](https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf).
 
-## Trade: where city-states become visible
-
-Physical sand barely travels far when pits are nearby; bulk density and low unit value punish distance. Trade therefore lights up where geography fails: dense city-states, landlocked micro-markets, and reclamation programs. UN Comtrade / WITS **HS 2505.90** (natural sands excluding metal-bearing sands) is an imperfect but usable window. In **2023**, quantity reporters put **Singapore at 27.4 Mt**, **Belgium at 11.6 Mt**, the **Netherlands at 3.0 Mt**, the **United States at 2.0 Mt**, and a long tail of Switzerland, France, China, Luxembourg, Germany, Thailand, Hong Kong, Macao, and the Maldives [UN Comtrade].
-
-Singapore’s share of that top-ten disclosed tonnage set is about **54%**. Amber bars in the importers view mark city-states; teal marks larger territorial markets. Belgium’s large import total is mostly **cross-border European logistics** (historically dominated by Netherlands partners), not a Singapore-style reclamation story. That distinction matters: high import tonnage is not automatically high *fill dependence*. Dependence is about whether domestic pits can substitute if a neighbor closes the gate.
-
-## City-states and the fill problem
-
-Singapore is the archetype. UNEP-era tallies put cumulative sand imports near **517 Mt over two decades**, and land area has grown roughly **28%** since independence — from 581.5 km² in 1965 to about 744 km² by end-2025 — almost all of it through reclamation. In 2023 COMTRADE, nearly **all** of Singapore's disclosed HS 2505.90 tonnage is attributed to **Malaysia**. Neighbor export bans and diplomatic friction in earlier decades are the political shadow of that dependence: when a city-state has no glacial outwash plain of its own, fill becomes foreign policy.
-
-Hong Kong and Macao show smaller absolute tonnages (~0.3 Mt each in 2023 quantity fields) but sit high on the dashboard’s **dependence score** because domestic pit access is scarce and reclamation history is long. The Maldives imports for atoll construction and coastal protection. Bahrain appears in value fields even when quantity cells are incomplete — a reminder that Gulf reclamation markets are structurally import-leaning. Luxembourg is the landlocked European cousin: not a reclamation island, but a high per-area import intensity relative to neighbors. Malta’s absolute tonnage is tiny, yet limestone geology and island constraints keep virgin natural sand scarce.
-
-The **City-states** scatter plots disclosed import tonnage on a log axis against a desk dependence score. Singapore sits alone in the upper-right: large absolute imports *and* extreme structural dependence. Corridor bars then score Malaysia→Singapore fill intensity near the top of the analytical set, with Netherlands→Belgium cross-border flows and Canada→U.S. construction logistics as secondary patterns.
-
-## US MCS path: volume down, unit value up
-
-The U.S. series is the cleanest time path in the file. Sold-or-used tonnage rose through **2023 (967 Mt)**, then stepped down to **880 Mt (2024e)** and **870 Mt (2025e)** as housing, highway, and weather cycles bit [USGS MCS]. Average unit value still climbed — from about **$10.52/t in 2021** to **$14.50/t in 2025e** — consistent with MCS commentary on urban permitting friction, longer haul distances from new pits, and fuel costs. Net import reliance stays near zero as a share of apparent consumption; imports run only a few million tonnes, roughly **90% from Canada**. That is the opposite of Singapore's balance sheet: continental producers can be price-stressed without being fill-dependent.
-
-## Caveats the dashboard will not hide
-
-Several hard limits apply. First, **UNEP’s 40–50 Gt** envelope mixes sand, gravel, and crushed aggregates; it is a physical-order estimate, not a customs code. Second, **China’s 17.7 Gt MFA sand-use figure** is not interchangeable with USGS “construction sand and gravel sold or used.” Third, **COMTRADE HS 2505.90** undercounts illicit and unreported flows and often disagrees with mirror export statistics — Singapore’s historical import/export mismatches are a famous example. Fourth, Belgium-style European imports can reflect **internal market logistics**, not strategic scarcity. Fifth, recycled asphalt and concrete are rising substitutes in MCS commentary but remain a small share of total aggregate supply in the United States. Sixth, industrial silica sand (glass, foundry, proppants) is a different MCS chapter with a published world table; this post stays on **construction** sand, gravel, and fill.
-
-None of those caveats erase the headline geometry. The countries that dominate *physical* extraction are the ones pouring concrete and reclaiming coastlines at continental scale — led, on available MFA evidence, by China. The jurisdictions that dominate *reported* import dependence for fill are the pit-poor city-states, with Singapore’s disclosed 2023 tonnage still the clearest spike on the COMTRADE map. Between those two facts sits the statistical void USGS refuses to paper over: a world that digs tens of billions of tonnes of sand each year, and a global production table that still reads **NA**.
-
-Sources:
-[USGS MCS]: USGS — Mineral Commodity Summaries 2025 & 2026, construction sand and gravel. https://www.usgs.gov/centers/national-minerals-information-center/sand-and-gravel-construction-statistics-and
-[UNEP Sand]: UNEP — Sand and Sustainability reports (global sand-gravel resource envelope). https://www.unep.org/resources/report/sand-and-sustainability
-[UN Comtrade]: UN Comtrade / World Bank WITS — HS 2505.90 natural-sand imports by reporter, 2023. https://comtradeplus.un.org`,
+**Rewritten December 23, 2026:** an earlier version showed wrong European production figures, and an India figure, regional shares and dependence scores that had no source.`,
   },
   {
     id: "who-glass-bloodstream-resistance-2026",
