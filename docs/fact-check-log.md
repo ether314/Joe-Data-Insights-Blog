@@ -820,6 +820,17 @@ Twenty-third round (older posts):
 | forest-service-suppression-spend-versus-fuels-acres-treated-2026 | sound, two era averages wrong in text | fixed |
 | hud-point-in-time-sheltered-versus-unsheltered-counts-2026 | sound, Hawaii split and small values wrong | fixed |
 
+Twenty-fourth round (older posts):
+
+| Post | Verdict | Action |
+| --- | --- | --- |
+| coverage-gaps-in-gig-and-small-firm-work-2026 | sound, a few secondary values unchecked | left as is |
+| fema-major-disaster-declarations-versus-public-assistance-dollars-2026 | sound against a mirror of OpenFEMA, later dollars drift slightly | left as is |
+| social-housing-stock-share-in-oecd-2026 | partly checked, country count wrong | count fixed to 18 of 23 |
+| us-state-pension-funded-ratios-2026 | not checked, main source refused the request | left as is |
+| us-work-stoppage-idleness-versus-union-density-2026 | national series checked, industry chart not checkable | left as is; port strike row worth checking |
+| airline-fares-cpi-versus-jet-fuel-prices-2026 | sound, latest fare months unchecked | left as is |
+
 Also rewrote the key takeaways on seven earlier corrected posts, which still showed the old figures.
 
 132 near-duplicate sequel posts were redirected (301, firebase.json) into the 20 main articles, with the owner's approval.
