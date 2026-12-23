@@ -9,7 +9,7 @@ export const samplePosts: Post[] = [
     title:
       "Charted: AI Models Tied for First in Voice and Video Cost 7× to 12× Apart",
     excerpt:
-      "On blind-vote leaderboards, 7 video models and 7 voice models are statistically tied with the leader, at tracked prices 7× and 12× apart. Across 75 voice models, price barely predicts quality (rank correlation 0.12).",
+      "On blind-vote leaderboards, seven video models and seven voice models, leaders included, are statistically tied for first, at tracked prices 7× and 12× apart. Across 75 voice models, price barely predicts quality (rank correlation 0.12).",
     category: "Technology",
     themeId: "ai-media-price-vs-quality",
     imageUrl:
@@ -118,27 +118,80 @@ ForeignAssistance.gov, [country-level data download](https://s3.amazonaws.com/fi
     id: "world-currency-pegs",
     slug: "world-currency-pegs",
     title:
-      "155 Countries Still Lock Their Exchange Rate to Someone Else's Currency",
+      "Mapped: How 155 Economies Manage Their Exchange Rates",
     excerpt:
-      "IMF AREAER 2023 de facto classes, updated through September 2026 — two world maps and a country table covering hard pegs, soft parities, dirty floats, crawl-likes, and the dual-rate regimes where the official price is not the price you get.",
+      "88 rows in our table have a hard or soft peg, and 88 use the U.S. dollar as their reference.",
     category: "Global Systems",
     themeId: "world-currency-pegs-areaer",
     imageUrl: "/images/global-systems-world-currency-pegs-hero.png",
     imageAlt:
       "Dark navy cinematic world map with countries colored by anchor currency — blue USD pegs across the Gulf and Caribbean, cyan EUR pegs in the CFA franc zone",
     publishedAt: "2026-09-02T20:00:00Z",
+    updatedAt: "2026-12-23",
     featured: true,
     visualization: "world-currency-pegs",
     layout: "canvas",
     format: "data-story",
     tags: ["currency", "IMF AREAER", "exchange rate", "anchor currency", "peg"],
     keyPoints: [
-      "USD remains the dominant anchor — GCC dollar pegs, dollarization in Latin America, Hong Kong's currency board, and the East Caribbean quasi-board all import Fed policy.",
-      "The CFA franc zone (655.957 XOF/XAF per euro) and Denmark's ERM II peg (7.46038 DKK per euro) are the largest euro-linked blocs still intact in 2026.",
-      "Dual-rate systems in Iraq, Lebanon, Iran, Cuba, and Myanmar mean the published peg is not the rate most people actually pay — yellow outlines flag those rows on the map.",
-      "Bulgaria joined the euro area on 1 January 2026; Bolivia abandoned its 6.96 peg in June 2026 — the table marks both as recent exits.",
+      "35 rows are hard pegs and 53 are soft pegs.",
+      "The U.S. dollar is the reference currency for 88 rows and the euro for 34.",
+      "Twelve dollar parities matched the World Bank's 2025 average official rate within 0.5%.",
+      "Bulgaria joined the euro area on 1 January 2026.",
     ],
-    content: "Most major currencies float. A smaller but economically weighty set does not. The IMF's **Annual Report on Exchange Arrangements and Exchange Rate Restrictions (AREAER) 2023**, updated through **September 2026**, classifies every jurisdiction's *de facto* exchange-rate regime — not what the central bank says on its website, but what the spot rate actually did over the past six months.\n\nThis dashboard maps that universe in two views and one table: **Map 1** colors each country by **anchor currency** (USD, EUR, GBP, basket, or other); **Map 2** colors by **IMF de facto class** (no separate legal tender, currency board, conventional peg, crawl-like, stabilized arrangement, other managed). The table below lists all **155** rows with parity, flexibility rule, years on the peg, five-year realized volatility versus the anchor, and current status.\n\n## Why pegs still matter in 2026\n\nExchange-rate pegs are not museum pieces. They determine whether a Gulf petrostate imports the Fed's rate path, whether a Caribbean island can defend 2.70 East Caribbean dollars per U.S. dollar through a debt restructuring, and whether a Hong Kong dollar convertibility undertaking triggers when capital flows reverse.\n\nThe **impossible trinity** still binds: a country cannot simultaneously maintain (1) a fixed exchange rate, (2) an independent monetary policy, and (3) open capital markets. Hard and conventional pegs with open or partially open capital accounts therefore **import** the anchor's interest-rate path. That is why GCC policy rates track the Fed and why Danmarks Nationalbank sets rates versus the ECB — Denmark has not used FX intervention since **December 2022**, holding the krone with rates alone.\n\n## Map 1: USD still dominates the anchor ledger\n\nColor the world by what each jurisdiction locks to, and **blue (USD)** covers the largest land and population mass among pegged economies:\n\n- **Gulf Cooperation Council** — Saudi Arabia (3.75 SAR/USD since 1986), UAE (3.6725), Bahrain, Qatar, Oman, Jordan; Kuwait uses an undisclosed dollar-heavy basket with a daily fix.\n- **Dollarization and currency boards** — Ecuador, El Salvador, Panama (since 1904), Timor-Leste, Kosovo, Montenegro (euroized without ECB membership), Marshall Islands / Micronesia / Palau under the Compact of Free Association.\n- **Currency boards with legal convertibility** — Hong Kong (7.75–7.85 band; convertibility undertakings triggered May–August 2025), Djibouti (177.721 DJF/USD), Bosnia (1.95583 BAM/EUR board), Brunei–Singapore interchangeability at par.\n- **East Caribbean quasi-board** — eight ECCU members at **2.70 XCD/USD**; statutory FX cover ≥60%, actual backing ~99% in 2026.\n\n**Cyan (EUR/DKK)** covers the CFA franc zones (**655.957** XOF/XAF per euro — 81 years in the franc zone), CFP franc territories (119.3317 XPF/EUR), Denmark's ERM II (7.46038 DKK/EUR, the only remaining ERM II member), Cabo Verde, Comoros, and Bosnia's euro board.\n\n## Map 2: IMF classes are finer-grained than \"peg\"\n\nThe IMF's de facto taxonomy distinguishes arrangements that look similar in headlines:\n\n| IMF class | What it means | Examples in this dataset |\n| --- | --- | --- |\n| No separate legal tender | No national FX rate | Ecuador, Panama, Kosovo, Liechtenstein (CHF) |\n| Currency board | Convertibility rule + passive central bank | Hong Kong, Djibouti, ECCU, Bosnia |\n| Conventional peg | Published parity or narrow band | GCC, CFA, Denmark ERM II, Bahamas 2.00 |\n| Stabilized arrangement | Rate inside 2% band for six months, no published peg | Guyana, Honduras, Lebanon (post-crash), Ukraine (wartime) |\n| Crawl-like | Pre-announced or de facto sloping path | China (CFETS basket + 2% USD band), India (since Nov 2024 Article IV), Algeria, Vietnam |\n| Other managed | Residual; often dual-rate | Iran, Cuba, Haiti, South Sudan |\n\n**Stressed** pegs (red ring on Map 2) include Lebanon (official **89,500** LBP/USD after the 1,507 peg collapsed), Iraq (~**18%** Baghdad cash premium over the 1,310 bank sell rate), Libya (SDR peg with a large parallel premium), and Maldives (rufiyaa at the weak edge of its ±20% band).\n\n**Dual / parallel rates** (yellow country outline) mark jurisdictions where the official window is not where most transactions clear — Iraq, Iran, Cuba, Turkmenistan, Eritrea, and others.\n\n## Five-year realized volatility: tight vs fiction\n\nFor hard and conventional single-currency pegs with clean data, five-year annualized volatility versus the listed anchor (Yahoo daily, Sep 2021–Sep 2026) clusters near zero:\n\n- **Bermuda, Brunei, CMA members (Namibia, Lesotho, Eswatini), Bhutan** — **0%** (legal 1:1 or dollarization; `vq: z`).\n- **UAE** — **0.17%**; **Hong Kong** — **0.73%** inside a 1.3% convertibility band (the noisy board on purpose).\n- **Denmark** — **0.36%** versus EUR despite a ±2.25% official ERM II band.\n\nAt the other extreme, **Lebanon** prints **210%** realized vol, **Bolivia** **17.2%** as it exited the 6.96 peg in June 2026, and **Ukraine** **11.3%** under wartime management. A published peg with double-digit vol is usually a label, not a market.\n\n## Recent exits and entries (2024–2026)\n\nThe table flags regime changes that AREAER labels alone miss:\n\n- **Bulgaria** — lev board at 1.95583 ended **1 January 2026** when Bulgaria joined the euro area (status: Exited → euro-area float).\n- **Curaçao / Sint Maarten** — Netherlands Antillean guilder replaced by Caribbean guilder (**XCG**) on **31 March 2025** at the same **1.79** USD peg.\n- **Bolivia** — official **6.96** BOB/USD abandoned **26–29 June 2026**; daily TCO from weighted bank trades (~12.1–12.3 by August 2026).\n- **Nigeria, Egypt, Ethiopia** — spent 2023–24 closing parallel gaps by floating (not in the live peg count).\n- **Iraq** — correspondent-bank FX normalisation from **January 2025**; still dual-rate at end-Aug 2026.\n\n## How to read the table\n\nEach row is one jurisdiction (sovereign or territory). **\"How it's run\"** in the source canvas maps to the **Notes** column here — the dealing window, legal rule, or administrative allocation that actually implements the peg. **Status** = Intact, Stressed (parallel market or recent break), Exited (peg abandoned or euro joined), or Floating union (euro-area member with no national rate).\n\nFilter by anchor, peg kind, status, or region; sort any column. This is **not** a list of every managed float on earth — pure floaters (USD, JPY, GBP, AUD, BRL, MXN as independent policies) are gray on the map. Switzerland appears only as a **2015 exit** from the EUR floor, not a current peg.\n\n## Methodology\n\n**Classification:** IMF AREAER 2023 de facto exchange-rate arrangements, updated with IMF Article IV staff reports and central-bank primary sources through **2 September 2026** (HKMA, ECB/BNB, SNB, CBI, ECCB, CBCS, Banque de France).\n\n**Five-year volatility:** Annualized standard deviation of daily log returns versus the listed anchor currency, Yahoo Finance daily closes, **September 2021 – September 2026**, 252 trading days. `vq: c` = clean series; `n` = robust after dropping |daily move| > 0.5%; `z` = legal 1:1 / dollarization (reported 0%); `x` = missing or peg-broken.\n\n**Map geometry:** Equal Earth–style simplified country paths reused from the upstream research canvas; tiny island territories render as labeled dots.\n\n**What this is not:** A trading signal, a real-time FX feed, or a complete catalog of capital controls. WAEMU's planned **eco** successor to the CFA franc remains delayed; the **655.957** euro peg is what is live today.",
+    content: `Many currencies do not float freely. Our table covers **155** countries, territories and arrangements. In it, **88** have a hard or soft peg, and **88** use the U.S. dollar as their reference currency.
+
+## Five kinds of arrangement
+
+| Group | What it means | Rows |
+| --- | --- | --- |
+| Hard | No currency of its own, or a currency board | 35 |
+| Soft | A published or steady rate | 53 |
+| Crawl | A rate that moves along a path | 24 |
+| Dirty | A float that the authorities steer | 20 |
+| Other | Other managed arrangements | 23 |
+
+## What they are tied to
+
+| Reference currency | Rows |
+| --- | --- |
+| U.S. dollar | 88 |
+| Euro | 34 |
+| Basket of currencies | 16 |
+| All others or none | 17 |
+
+A reference currency is not the same as a fixed rate. Some rows in the dollar group are managed or crawling arrangements whose rate does change.
+
+## Twelve dollar pegs, checked
+
+We compared these parities with the World Bank's average official rate for 2025. All are within 0.5%.
+
+| Economy | Parity per U.S. dollar | 2025 average official rate |
+| --- | --- | --- |
+| Bahrain | 0.376 | 0.376 |
+| Saudi Arabia | 3.75 | 3.750 |
+| United Arab Emirates | 3.6725 | 3.672 |
+| Qatar | 3.64 | 3.640 |
+| Oman | 0.3845 | 0.385 |
+| Jordan | 0.709 | 0.710 |
+| Hong Kong | 7.80 | 7.797 |
+| Djibouti | 177.721 | 177.721 |
+| Barbados | 2 | 2.000 |
+| Belize | 2 | 2.000 |
+| Bahamas | 1 | 1.000 |
+| Panama | 1 | 1.000 |
+
+The East Caribbean dollar is also fixed, at 2.70 per U.S. dollar. Bulgaria left its own currency and joined the euro area on 1 January 2026, at 1.95583 lev per euro.
+
+## How far to trust the maps
+
+The groups follow the IMF's 2023 classification of exchange arrangements, with later changes added by hand. We have not been able to recheck the classification row by row. "Stressed" marks 32 rows where we judged that the rate is under strain, for example where a second market rate differs from the official one. It is our judgment, not an IMF label.
+
+## Sources
+
+World Bank, [official exchange rates, 2025](https://api.worldbank.org/v2/country/all/indicator/PA.NUS.FCRF?date=2025&format=json&per_page=400), and European Central Bank, [Bulgaria's changeover to the euro](https://www.ecb.europa.eu/euro/changeover/bulgaria/html/index.en.html).
+
+**Corrected December 23, 2026:** an earlier headline said all 155 rows locked their rate to another currency, which is not true. We also removed a five-year volatility measure that we could not check.`,
   },
   {
     id: "summer-heat-deaths-in-sun-belt-metros-versus-national-trend-2026",
@@ -9297,106 +9350,37 @@ From 2011 through 30 October 2026, Russia cast 38 vetoes, China 16 and the Unite
     id: "global-shipbuilding-gt-delivery",
     slug: "global-shipbuilding-gt-delivery-concentration-2026",
     title:
-      "Charted: China Delivers 54.6% of World Ship GT — Greece Still Owns More Fleet",
+      "Charted: China Built 53% of the World's Merchant Tonnage in 2025",
     excerpt:
-      "UNCTAD’s 2024 delivery ledger puts China at 54.6% of merchant-ship gross tonnage, with Korea and Japan bringing East Asia to 95%. Greece still tops beneficial ownership at 16.4% of dwt — proof that building steel and owning capacity are different maps.",
-    content: `The world’s merchant fleet is financed in Athens, Geneva, and Singapore — and welded in Shanghai, Busan, and Imabari. That split is the industrial story UNCTAD’s *Review of Maritime Transport* keeps reprinting, and 2024 made it sharper: **Chinese yards delivered 54.6% of global gross tonnage (GT)**, the Republic of Korea **28%**, and Japan **12.6%**. Together the East Asian trio shipped **95.2%** of new merchant-ship capacity. Everyone else — Europe’s cruise specialists, Viet Nam, the Philippines, India, the United States — shared the remaining rounding error.
+      "Chinese yards completed 52.6% of gross tonnage and took 66.0% of new orders in 2025.",
+    content: `Chinese yards completed **52.6%** of the world's merchant shipbuilding in 2025, measured by gross tonnage, a measure of a ship's internal volume. South Korea completed 27.6% and Japan 14.0%.
 
-This post asks a two-part question: **who delivers the world’s new merchant-ship capacity, and who owns versus builds?** GT measures the physical size of vessels leaving yards. Deadweight tons (dwt) measure carrying capacity on the water. Beneficial ownership asks which country’s companies control that capacity — regardless of flag. The interactive dashboard above stacks those ledgers so the build map and the own map cannot be confused.
+China's share of new orders was higher still, at **66.0%**.
 
-For a parallel in aerospace — high-value assembly with a very different geography — see our [commercial aircraft final-assembly map](/blog/commercial-aircraft-final-assembly-2025).
+## Shares in 2025
 
-## The 2024 delivery scoreboard
+| Share of world gross tonnage, % | Completed in 2025 | Ordered in 2025 | On order at year end |
+| --- | ---: | ---: | ---: |
+| China | 52.6 | 66.0 | 65.1 |
+| South Korea | 27.6 | 19.6 | 20.3 |
+| Japan | 14.0 | 9.0 | 7.7 |
+| Europe | 2.8 | 3.2 | 3.1 |
 
-UNCTAD’s Table II.6 (Clarksons Research underlying) records **71.7 million GT** of propelled seagoing merchant vessels (≥100 GT) delivered in 2024 — roughly **10%** more tonnage than 2023 and **8.8%** more vessels. Country shares:
+World completions were 72.3 million gross tonnes, new orders 121.7 million and the order book 313.4 million. Ships ordered today are mostly delivered years later, so the order book shows where building is likely to happen next.
 
-| Builder | 2024 GT delivered | Share of world |
-| --- | ---: | ---: |
-| China | 39.1M GT | **54.6%** |
-| Republic of Korea | 20.1M GT | **28.0%** |
-| Japan | 9.0M GT | **12.6%** |
-| Viet Nam | 0.72M GT | 1.0% |
-| Philippines | 0.67M GT | 0.9% |
-| Europe (aggregate) | 0.62M GT | 0.9% |
-| Rest of world | 1.5M GT | 2.0% |
-| **World** | **71.7M GT** | **100%** |
+## Source
 
-China alone out-delivered Korea and Japan *combined*. That is not a soft majority: it is a structural lead. In 2023 China crossed **50%** of world GT for the first time on UNCTAD’s series; 2024 pushed the print to the mid-fifties. Korea held roughly steady near **28%**. Japan slipped from **14.9%** to **12.6%**. The long arc — Japan’s ~50% era in the 1970s–80s, Korea’s mid-2010s peak near **35%**, China’s post-2010 surge — is the industrial succession story of heavy manufacturing.
+Japan Ship Exporters' Association, [current status of the shipbuilding industry, 2026](https://www.jsea.or.jp/wp_2022/wp-content/themes/nihon_senpaku/img/publications/sameij_2026/other-information/2026%20current%20status.pdf), which draws on S&P Global Market Intelligence data.
 
-Minor builders matter as footnotes and as policy aspirations. UNCTAD’s overview table puts the **United States at 0.04%** of 2024 commercial GT output, India at **0.06%**, Italy at **0.64%** (cruise and passenger niches), and Germany at **0.26%**. Naval shipbuilding is a different industry; commercial GT is the ledger that renews the global trading fleet.
-
-## Segment leadership: China everywhere except gas
-
-Gross tonnage is not one market. Containers and bulk carriers dominated 2024 deliveries — **41.3%** and **26.6%** of world GT respectively — with gas carriers at **12.2%** and oil tankers a thin **5.1%**. Inside that mix, leadership flips by segment:
-
-- **Containers:** China led with ~16.6M GT versus Korea’s ~11.3M and Japan’s ~1.7M. China’s container surge also showed up in 2023, when UNCTAD noted China overtaking Korea in the container segment.
-- **Bulk carriers:** China ~12.5M GT; Japan a strong second at ~5.7M; Korea’s print is negligible in the published table. Japan’s remaining franchise is still heavily bulker-tilted.
-- **Gas carriers:** Korea remains the specialist — ~6.8M GT against China’s ~1.7M and Japan’s ~0.2M. UNCTAD’s contracting narrative for 2024 still flags gas as the segment where China does *not* hold first place.
-- **Oil tankers:** A closer China–Korea race (~1.5M vs ~1.3M GT), with Japan a distant third.
-
-The strategic read is simple. China’s lead is broadest in the volume segments that move dry cargo and boxes. Korea’s remaining moat is high-value gas and a deep book in complex hulls. Japan is defending a bulker franchise while losing share overall. Europe’s yards still matter for cruise ships and niche passenger tonnage — visible in vessel counts and value, not in GT share.
-
-## Build versus own: Greece’s ledger is not China’s yard
-
-If you stop at deliveries, you miss the ownership map. As of **1 January 2025**, UNCTAD’s beneficial-ownership ranking (vessels ≥1,000 GT) still puts **Greece first at 16.4% of world dwt** (~398 million dwt), ahead of **China at 14.4%** (~347 million dwt) and **Japan at 9.9%** (~241 million dwt). Singapore, Hong Kong (China), and Korea follow. European owners as a group still control about a third of carrying capacity; Asian owners about half.
-
-That is the core paradox of maritime industrial power:
-
-- **China builds ~55% of new GT and owns ~14% of the fleet.**
-- **Korea builds ~28% and owns ~4%.**
-- **Japan builds ~13% and owns ~10%** — the closest build/own alignment among the big three.
-- **Greece builds essentially nothing commercial at world scale and owns ~16%.**
-
-Ownership is a capital-markets and chartering story. Building is a steel-throughput, labor, and industrial-policy story. Greek owners order in Asia; Chinese state and private owners order preferentially at home; Korean yards sell complex tonnage to global buyers. Flags complicate the picture further: Liberia, Panama, and the Marshall Islands still hold the top three *registers*, with open registries accounting for the majority of world capacity — so “where the ship is flagged” is rarely “where the owner sits” or “where the hull was welded.”
-
-## Orderbook lock-in: deliveries understate the pipeline
-
-Deliveries lag contracts by years. UNCTAD, citing Clarksons, reports that China took **74.4% of contracted GT in 2024** and held **63.7% of the global orderbook by GT at the start of 2025**. Active Chinese yards (~120) hold roughly **45% of global yard capacity** but about **60% of the orderbook** — a mismatch that means Chinese slots are fuller relative to physical capacity than competitors’. The global orderbook stood near **15%** of the active fleet early in 2025 — moderate versus the 2009 bubble (~52%), but concentrated.
-
-Yard consolidation is the other half of concentration. About **348** yards secured contracts or completed deliveries in 2024 — roughly half the **2007** peak near **739**. Fewer yards, more GT in China, and elevated newbuilding prices together raise switching costs for owners who might wish to diversify builders for geopolitical reasons. UNCTAD’s 2025 chapter is explicit: a rapid short-term switch away from Chinese capacity is difficult.
-
-Policy is noticing. The United States has floated port fees aimed at Chinese-linked operators and Chinese-built vessels; India announced a multi-billion-dollar maritime development fund; Korea is relaxing immigration rules and outsourcing some production; Russia is planning a large domestic newbuild program. None of those moves rewrite 2024’s GT shares overnight. They do change the *risk premium* attached to Chinese-built tonnage calling at certain ports — a financial and routing variable, not an instant relocation of dry docks.
-
-## Who wins, who is exposed
-
-**Winners of the current map:** Chinese yards and their domestic supply chains; Korean yards in gas and complex tonnage; Greek and other European owners who can still shop Asia for cheap, fast slots; charterers who benefit from abundant new container and bulker supply.
-
-**Exposed:** owners concentrated in Chinese-built fleets if destination-port fees or insurance differentials widen; Korean and Japanese yards fighting labor and cost inflation while China expands capacity toward ~1,700 ships/year of global nameplate (BRS via UNCTAD); US and Indian commercial ambitions starting from sub-0.1% GT shares; any analyst who treats “China owns shipping” as synonymous with “China builds ships.”
-
-The contrast with [industrial robot installation geography](/blog/industrial-robotics-research-2026) is useful: robots concentrate where factories automate; ships concentrate where steel and wet docks scale. Both are heavy-industrial capacity stories. Only one still has Greece at the top of the ownership table.
-
-## What would change the story
-
-Several observables would force a rewrite:
-
-1. **China’s delivery share falling back below 45%** for two consecutive years — evidence that Korea/Japan (or newcomers) are reclaiming volume, not just niches.
-2. **Korea losing gas-carrier leadership in contracting** — the last major segment China does not already lead.
-3. **US or Indian commercial GT share rising above 1%** — a real industrial foothold, not a press release.
-4. **Greece’s ownership share falling below China’s** while Chinese build share stays above 50% — ownership catching up to yards.
-5. **Sustained orderbook diversification** — China’s orderbook share dropping toward its yard-capacity share (~45%) rather than sitting near two-thirds.
-
-Until one of those prints, the default forecast is more of the same: East Asia welds almost everything; Greece and a handful of Asian owners finance and control a surprising share of what floats; open registries fly the flags.
-
-## Caveats and methodology
-
-- **GT ≠ dwt ≠ value.** Gross tonnage measures enclosed volume (useful for shipbuilding output). Deadweight measures cargo capacity (useful for ownership and trade). Fleet *value* rankings can reorder countries — China leads ownership by value in some UNCTAD tables even when Greece leads by dwt.
-- **Coverage thresholds differ.** Delivery tables cover merchant vessels ≥100 GT; beneficial-ownership tables typically start at ≥1,000 GT.
-- **2023 China “>50%”** is UNCTAD’s milestone language; we chart it as 50.0% for the 2023 milestone point. The precise 2023 decimal is less important than the crossing.
-- **Share milestones** (1980 Japan era, 2016 Korea peak) are narrative benchmarks from UNCTAD/BRS citations, not a reconstructed annual series — the dashboard labels them as such.
-- **Europe** in the 2024 delivery strip is UNCTAD’s aggregate column, not a single national yard system; Italy and Germany appear separately in the minor-builder overview.
-- **Korea bulk-carrier “NA”** in Table II.6 is treated as zero in segment stacks; do not over-read a blank cell as a disclosure of zero capability in other years.
-- Clarksons Research underlies UNCTAD’s calculations; revisions in later Clarksons pulls can shift decimals without changing the concentration story.
-
-## The shareable takeaway
-
-In 2024 China delivered **54.6%** of the world’s new merchant-ship GT — more than Korea and Japan combined — while the East Asian trio shipped **95%**. Greece still owns more fleet carrying capacity than China. Building steel and owning ships remain different maps, and the orderbook says China’s build lead is still widening.`,
+**Updated and corrected December 23, 2026:** we moved to 2025 figures and removed historical shares and ownership figures we could not check.`,
     category: "Industry",
     themeId: "heavy-industrial-capacity",
     imageUrl:
-      "/images/industry-global-shipbuilding-gt-delivery-concentration-2026-hero.png",
+      "/images/industry-global-shipbuilding-gt-delivery-concentration-2026-v2-hero.png",
     imageAlt:
-      "Dark navy shipyard scene with a cargo hull under construction and a dominant red concentration bar exceeding half of global GT deliveries",
+      "Bar chart of shipbuilding completions by country",
     publishedAt: "2026-08-01T06:30:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "global-shipbuilding-gt-delivery-concentration-2026",
     layout: "default",
@@ -10499,91 +10483,39 @@ Related reading: [China–US–India GDP over 30 years](/blog/china-us-india-gdp
   {
     id: "natural-graphite-mine-concentration",
     slug: "natural-graphite-mine-concentration-2024",
-    title: "Charted: China Mined 79% of the World’s Natural Graphite in 2024",
-    excerpt: "USGS MCS 2025: China alone produced 1.27 of 1.60 Mt of natural graphite. Top-3 countries hit ~90%. The US mined zero tons — and ran 100% net import reliance — while Brazil’s reserves rival China’s but its mine share does not.",
-    content: `Battery narratives talk endlessly about lithium, nickel, and cobalt. The anode feedstock that actually coats most lithium-ion cells gets quieter press: **natural graphite**. The U.S. Geological Survey’s Mineral Commodity Summaries 2025 puts a hard number on the geography. In **2024**, world mine production of natural graphite was an estimated **1.60 million metric tons**. **China** accounted for **1.27 Mt** — about **79%** of the global total. Madagascar and Mozambique filled most of what remained. The **top three** producers together supplied roughly **90%**.
+    title: "Charted: China Mined About 78% of the World's Natural Graphite in 2025",
+    excerpt: "China produced an estimated 1.4 million of 1.8 million metric tons. The United States mined none.",
+    content: `China mined an estimated **78%** of the world's natural graphite in 2025, or 1.4 million of 1.8 million metric tons. In 2024 its share was 82%. Graphite is the main material in the negative electrode of most lithium-ion batteries.
 
-Unlike our [copper mine vs refinery](/blog/copper-mine-vs-refinery-geography-2026) piece — which splits *who digs* from *who refines* the red metal — this post focuses on **natural graphite mine output**, where a single country already owns nearly four-fifths of the dug tons. Unlike our helium supply concentration map — a two-country US–Qatar story — graphite’s chokepoint is a **one-country mine dominance** paired with a United States that mined **zero** tons and posted **100%** net import reliance.
+## Mine production and reserves
 
-## The 79% number, not the “critical mineral” slogan
+| Country | Mined 2024, thousand t | Mined 2025 estimate, thousand t | Reserves, million t |
+| --- | ---: | ---: | ---: |
+| China | 1,270 | 1,400 | 100 |
+| Madagascar | 85 | 80 | 27 |
+| Tanzania | 27 | 75 | 18 |
+| Brazil | 58 | 65 | 74 |
+| Mozambique | 39 | 60 | 25 |
+| Russia | 20 | 25 | 14 |
+| India | 17.6 | 17 | 8.6 |
 
-| Producer (2024e, USGS) | Mine output | Share of world |
-| --- | --- | --- |
-| China | 1,270,000 t | ~79% |
-| Madagascar | 89,000 t | ~5.6% |
-| Mozambique | 75,000 t | ~4.7% |
-| Brazil | 68,000 t | ~4.3% |
-| India | 27,800 t | ~1.7% |
-| Tanzania | 25,000 t | ~1.6% |
-| Canada | 20,000 t | ~1.3% |
-| Russia | 20,000 t | ~1.3% |
-| World total (rounded) | 1,600,000 t | 100% |
+World reserves were 310 million metric tons. Reserves are the part that can be mined economically today.
 
-Shares use the USGS rounded world total. The headline is not that graphite is “strategic.” It is that **mine geography is already more concentrated than most readers’ mental model of battery metals**. Copper mining, for comparison, has Chile as a leader but nowhere near a four-fifths share. Cobalt mining is also extreme — Congo (Kinshasa) near three-quarters — but cobalt’s public narrative *already* centers on a single African producer. Natural graphite’s equivalent concentration sits mostly in China and still travels under the radar of social feeds that prefer lithium price charts.
+## The United States
 
-USGS notes that Chinese output is roughly **85% flake** and **15% amorphous**. Flake and high-purity grades are the grades that matter for spherical graphite going into battery anodes. Amorphous grades feed refractories and other industrial uses. The 79% figure is for **all natural graphite** mined; the battery-relevant flake subset is not less concentrated — if anything, downstream spherical and synthetic battery graphite, per the IEA’s Global Critical Minerals Outlook 2025, is even more geographically tight at the processing stage. We treat that IEA processing claim as **secondary context**, not as a substitute for the USGS mine table.
+The United States had no mine production and relied on imports for all of its supply. From 2021 to 2024, 46% of imports came from China.
 
-## What changed from 2023 to 2024
+## Source
 
-World mine output rose from about **1.53 Mt** in 2023 to **1.60 Mt** in 2024. China’s own estimate moved from **1.21 Mt** to **1.27 Mt** — still the overwhelming block. The interesting motion is in the second tier:
+U.S. Geological Survey, [Mineral Commodity Summaries 2026, graphite](https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-graphite.pdf).
 
-- **Madagascar** jumped from **63 kt** to **89 kt** (+26 kt), the largest absolute gain outside China.
-- **Tanzania** nearly doubled from **13.2 kt** to **25 kt**, consistent with USGS notes on the Lindi Jumbo ramp (nameplate capacity cited around 40 kt/yr).
-- **Canada** more than tripled from **5.5 kt** to **20 kt**small in global share, large in percentage terms, and politically salient for North American supply-chain rhetoric.
-- **Mozambique** slipped from **98 kt** to **75 kt**, losing the #2 slot to Madagascar.
-- **Brazil** was roughly flat (~66–68 kt) despite holding one of the world’s largest disclosed reserve stocks.
-
-The dashboard’s slope view sorts countries by absolute change. The story it tells is not “diversification solved concentration.” It is that **Africa’s flake producers are reshuffling rank under a Chinese ceiling that barely moved as a share of world output**. Even after Madagascar’s jump, China’s share remains near four-fifths.
-
-## The reserves gap: Brazil’s quiet mismatch
-
-USGS world reserves of natural graphite total about **290 Mt**. **China** holds roughly **81 Mt** (~28%). **Brazil** holds about **74 Mt** (~26%) — nearly China’s reserve stock — yet Brazil mined only **~4%** of 2024 world output. Madagascar (~27 Mt) and Mozambique (~25 Mt) also hold large reserve bases relative to their current tons.
-
-That mismatch is the non-obvious chart. If your threat model is “graphite is scarce,” the reserve table disagrees. If your threat model is “graphite mine *capacity in production today* is concentrated,” the mine table agrees violently. Reserves are not tonnes on a ship. They are geological and economic claims that require capital, permitting, power, offtake contracts, and processing routes into spherical grades. Brazil’s reserve parity with China is a **future option**, not a present substitute for Chinese flake.
-
-Vietnam, Turkey, and Mexico show milder versions of the same pattern: non-trivial reserves, tiny 2024 mine shares. The scatter in the dashboard — reserves share on one axis, mine share on the other — puts China in the upper-right and Brazil far to the right but low on the mine axis. That geometry is the diversification problem in one glance.
-
-## Who is exposed: the United States mined nothing
-
-The United States produced **no** natural graphite from mines in 2024. USGS estimates **apparent consumption** at **52,000 t**, down from **65,700 t** in 2023 (−21%), with imports around **60,000 t**. Net import reliance is **100%** of apparent consumption. Import sources (2020–23 average) were **China 43%**, then **Canada, Mexico, and Mozambique at 13% each**, with **18%** other.
-
-Two implications follow. First, even a US consumer that “diversifies away from China” on paper still faces a market where **China sets the marginal mine supply**. Second, 2024’s drop in US apparent consumption tracks USGS commentary on softer battery demand and more available **synthetic** graphite battery material from China — meaning the US dependence story is not only about natural flake mines, but about a broader anode complex still dominated by Chinese processing. Policy has noticed: USGS cites temporary US EV tax-credit rule extensions on graphite, a scheduled tariff path on Chinese natural graphite, Defense Production Act and Bipartisan Infrastructure Law awards for Canadian mining and US spherical/recycling capacity, and multiple US exploration projects (Alabama, Alaska, Montana, New York). Those are **real industrial-policy bets**. They are not yet visible as mine tons in the 2024 USGS table — the US row is still zero.
-
-Pair this with our [phosphate rock supply concentration](/blog/phosphate-fertilizer-export-dependence-2026) post: fertilizer phosphate and battery graphite are different molecules, but they share the chokepoint logic — **a handful of jurisdictions control the dug feedstock** that every downstream narrative assumes will keep arriving.
-
-## Who wins, who loses, and what “diversification” would require
-
-**Exposed:** anode and cell makers outside China that price as if flake is a globally contestable commodity; OEMs whose IRA / local-content clocks assume North American graphite will appear on schedule; any security analysis that treats “critical mineral list membership” as equivalent to “supply is diversified.” **Relative winners under current geography:** Chinese flake miners and processors; African projects that can sell into non-China offtake at competitive cash costs; synthetic-graphite producers who steal share when natural flake prices or export licenses wobble.
-
-**What would change the story:** a sustained multi-hundred-kiloton ramp in Brazil, Tanzania, Mozambique, Canada, and the US that actually shows up in USGS mine tables; successful spherical capacity outside China at cost parity; or a demand shock (LFP mix, silicon-dominant anodes, slower EV sales) that shrinks natural-flake call on the market. The IEA’s 2025 outlook argues that refining/processing concentration for battery-grade graphite remains extreme and that diversification through 2035 is slow under announced projects — secondary to our USGS mine focus, but directionally consistent with the idea that **digging more outside China is necessary but not sufficient**.
-
-China’s own export licensing for flake and spherical grades, noted by USGS for 2024, already showed how quickly shipped volumes can dip when permits lag. That is a processing/trade valve on top of the mine concentration — another reason the 79% mine share understates full supply-chain fragility for importers.
-
-## Historical context and the battery-metal peer set
-
-Natural graphite is an old industrial mineral (refractories, brake linings, steelmaking) that acquired a new identity as EV anode feedstock. The USGS end-use note for the US still lists batteries among major uses alongside traditional categories. That dual identity matters: steel and refractory demand will not disappear if EV growth slows, so mine investment cases are not pure battery call options. It also means price signals mix industrial and energy-tech cycles.
-
-Among USGS battery-adjacent minerals, graphite’s mine concentration sits in the same “extreme” bucket as Congo-dominated cobalt, not in the more plural lithium club (Australia, Chile, China, Argentina, Zimbabwe). Nickel’s 2024 story is Indonesia-dominated at the mine and increasingly at the refined stage — different geography, similar chokepoint math. Copper, as our earlier post showed, splits mine leadership (Chile, DRC, Peru) from refine leadership (China). Graphite’s 2024 mine table does not need that split to look alarming: **the dug tons are already one-country heavy**.
-
-## Caveats and methodology
-
-- **2024 figures are USGS estimates (e).** Final Minerals Yearbook revisions can move country tons and the world total; shares will shift slightly.
-- **Natural ≠ battery-ready.** Mine tons include amorphous and flake grades; spherical purification and coating are additional steps. IEA processing shares are cited as secondary context, not as USGS-disclosed mine statistics.
-- **Reserves ≠ production capacity.** Large Brazilian or Tanzanian reserves do not imply 2025–26 tonnes without capital and offtake.
-- **World totals are rounded.** Country shares are computed against USGS rounded world figures (1.53 Mt / 1.60 Mt) and may not sum to 100% if you re-add every row.
-- **US import-source shares are 2020–23 averages**, not a 2024 snapshotuseful for structural dependence, not for one-year trade spikes.
-- **Synthetic graphite** competes in batteries and is outside this natural-mine dashboard; USGS attributes part of the 2024 US consumption drop to synthetic availability.
-
-## The shareable takeaway
-
-In **2024**, China mined about **79%** of the world’s natural graphite, the top three producers cleared roughly **90%**, and the United States mined **zero** while running **100%** import reliance — even as Brazil sat on reserves nearly as large as China’s with only a mid-single-digit mine share. Battery security talk that skips anode feedstock is skipping the mineral whose mine map is already a near-monopoly.
-
-Related reading: [copper mine vs refinery geography](/blog/copper-mine-vs-refinery-geography-2026) and global helium supply concentration.`,
+**Updated and corrected December 23, 2026:** the Geological Survey revised 2024 output, and an earlier version reported a fall in U.S. consumption that its newer figures do not show.`,
     category: "Global Systems",
     themeId: "chokepoint-commodities",
-    imageUrl: "/images/global-systems-natural-graphite-mine-concentration-2024-hero.png",
-    imageAlt: "Dark navy data visualization of global natural graphite mine concentration",
+    imageUrl: "/images/global-systems-natural-graphite-mine-concentration-2024-v2-hero.png",
+    imageAlt: "Bar chart of natural graphite mine production by country",
     publishedAt: "2026-07-31T18:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "natural-graphite-mine-concentration",
     layout: "default",
@@ -10739,83 +10671,37 @@ International Renewable Energy Agency figures as published by Our World in Data:
   {
     id: "oecd-dac-oda",
     slug: "oecd-dac-oda-first-drop-2024",
-    title: "Charted: Rich-Country Aid Fell 7.1% in 2024 — Only 4 Donors Hit the 0.7% Target",
-    excerpt: "OECD DAC members provided $212.1B in official development assistance in 2024 — the first real drop in six years. The US still supplies 30% of the pile at 0.22% of GNI; Norway, Luxembourg, Sweden, and Denmark alone clear 0.7%.",
-    content: `Foreign-aid debates usually start with moral language or with a single country's budget cut. The OECD's preliminary 2024 numbers force a different framing: **rich-country official development assistance (ODA) fell 7.1% in real terms** to **$212.1 billion** — the first decline after five consecutive years of growth — and still only **four** Development Assistance Committee (DAC) members cleared the long-standing UN target of **0.7% of GNI**.
+    title: "Charted: Aid From Rich Countries Fell 23% in 2025, a Record Drop",
+    excerpt: "Aid from DAC donors fell to 0.26% of national income, and Germany edged past the United States as the largest donor.",
+    content: `Aid from the rich-country donors in the OECD's Development Assistance Committee (DAC) fell **23.1%** in real terms in 2025, on preliminary figures. UK government statisticians call it the largest annual fall on record.
 
-Unlike our [global refugee hosting burden](/blog/global-refugee-hosting-burden-2024) map — which asks who shelters displaced people — this post asks who *funds* development and humanitarian systems on the donor ledger, and how volume rankings diverge from effort-as-a-share-of-income. Unlike our SIPRI military expenditure chart, the unit here is grant-equivalent ODA, not defense outlays.
+Aid fell to **0.26%** of those countries' national income, from 0.34% in 2024.
 
-## The headline: $212B and the first drop in six years
+## Three large donors
 
-| Metric (2024, preliminary) | Value |
-| --- | --- |
-| DAC total ODA (grant-equivalent) | $212.1B |
-| DAC ODA / combined GNI | 0.33% |
-| Real change vs 2023 | −7.1% |
-| Still above 2019 | +23% |
-| Countries hitting 0.7% of GNI | 4 |
-| US share of DAC ODA | 30% |
-| Top-5 donor share | 69% |
-| G7 share | 75% |
+| Donor | 2024, £ billion | 2025 preliminary, £ billion |
+| --- | ---: | ---: |
+| United States | 49.5 | 22.0 |
+| Germany | 25.4 | 22.1 |
+| United Kingdom | 14.1 | 13.1 |
 
-The drop is not a return to pre-pandemic scarcity. OECD notes that even after the decline, 2024 ODA remained **23% above 2019**. The 2019–23 expansion (+33% in real terms) was crisis mathematics: COVID response, then Ukraine. 2024 is the first year the crisis premium partially unwound — multilateral contributions fell **10.9%**, bilateral ODA fell **5.8%**, and several of the valves that inflated totals (in-donor refugee costs, Ukraine bilateral, humanitarian) moved lower together.
+Germany gave slightly more than the United States in 2025. The amounts are in pounds of each year and are not adjusted for inflation or exchange rates, so do not read the changes as real percentage falls.
 
-## Volume kings vs intensity kings
+## The 0.7% target
 
-The United States remains the largest DAC donor by dollars at **$63.3 billion** — **30%** of the total — yet posts just **0.22% of GNI**. Germany is second at **$32.4B** and **0.67% of GNI**, a hair under the UN line after a **−17.2%** real drop. The United Kingdom (**$18.0B**, **0.50%**), Japan (**$16.8B**, **0.39%**), and France (**$15.4B**, **0.48%**) complete a top five that supplies **69%** of DAC ODA.
+The United Nations target is 0.7% of national income. In 2025 only Norway (1.03%), Luxembourg (0.99%), Sweden and Denmark met it. Spending on refugees inside donor countries was 13.2% of aid, against 13.0% in 2024.
 
-Flip the axis to ODA/GNI and the leaderboard rearranges. **Norway (1.02%)**, **Luxembourg (1.00%)**, **Sweden (0.79%)**, and **Denmark (0.71%)** are the only countries above **0.7%**. None of them cracks the top five by volume. Norway's **$5.2B** is less than one-twelfth of US ODA; Luxembourg's **$0.6B** is a rounding error on the US ledger and still a full percentage point of Luxembourgish GNI.
+## Sources
 
-That dual ranking is the shareable insight. Volume concentration is a G7 story (**75%** of DAC ODA). Intensity compliance is a Nordic-plus-Luxembourg story (**four countries**). Debates that treat "largest donor" as synonymous with "most generous" are mixing two different units.
+UK government, Statistics on International Development, final UK aid spend [2025](https://assets.publishing.service.gov.uk/media/6aaabf8b0420ac660805f92a/Statistics_on_International_Development_Final_UK_ODA_Spend_2025.pdf) and [2024](https://assets.publishing.service.gov.uk/media/68cae5911eabc899da7084f2/Statistics_on_International_Development_final_UK_ODA_spend_2024.pdf), which compare donors using OECD data.
 
-## What fell inside the total
-
-Three pressure lines explain much of the 2024 air coming out of the balloon:
-
-- **In-donor refugee costs** fell **17.3%** to **$27.8B**still **13.1%** of DAC ODA, down from **14.6%** in 2023. For five countries, those costs still exceeded a quarter of their ODA.
-- **Humanitarian aid** fell **9.6%** to **$24.2B**.
-- **Net bilateral ODA to Ukraine** fell **16.7%** to **$15.5B** (**7.4%** of total net ODA).
-
-Program-and-project bilateral ODA excluding refugees and humanitarian aid also edged down (**−1.2%**). Contributions to international organisations' core budgets fell sharply on a net-flow basis (**−19.1%**), after a 2023 bulge tied partly to IDA and IMF trust funding. The composition of the remaining pile is still grant-heavy: bilateral grants about **$144B**, multilateral channels about **$51B**, loan grant-equivalents about **$13B**, and private-sector instruments about **$4B**.
-
-Japan's profile remains distinctive inside that mix: more than half of its bilateral ODA is still loan grant-equivalents in the OECD note's country detail — a reminder that the headline "ODA dollar" is not always a pure grant. France and Canada also lean more on loan grant-equivalents than the Nordic peers, which tilts their grant-equivalent totals relative to a pure cash-flow reading.
-
-## Who wins, who is exposed
-
-**Relative winners of the dual ledger:** Nordic donors and Luxembourg, whose intensity still clears the UN line even as some volumes dipped; Korea (**+24.8%** real), one of the few large risers; Italy and Spain among G7/EU peers that grew. **Exposed:** any narrative that treats 2022–23 ODA peaks as a permanent floor; least-developed-country programs if bilateral LDC flows keep softening (**−3%** real to **$35B** net bilateral to LDCs); humanitarian agencies staring at a smaller envelope into 2025; and middle-power donors whose totals were inflated by in-donor refugee accounting that is now normalizing downward (Poland **−26.8%**, Czechia **−29.1%**).
-
-G7 countries still dominate dollars at **$160B** (**0.32%** of their combined GNI). DAC-EU countries supply **$88.7B** at a higher **0.47%** of GNI — more intense as a bloc than the G7 average, still below 0.7%. EU Institutions add another **$27.7B** on the memo line (not double-counted into the DAC country total).
-
-## Historical context: crisis ODA, then the unwind
-
-From 2019 to 2023, DAC ODA rose every year in real terms (**+4.0%, +8.3%, +16.8%, +1.2%**). That path was not a sudden conversion to the 0.7% norm — it was stacked crisis response. The 2024 **−7.1%** is the first break in that streak, and OECD survey-based simulations already point to a further **9–17%** drop from 2024 to 2025 depending on announced budget cuts. If those scenarios land near the high end, the post-2019 gain could compress quickly.
-
-Average country effort across DAC members (the unweighted mean of national ODA/GNI ratios) was **0.40%** in 2024 — higher than the GNI-weighted DAC total of **0.33%**, because smaller high-intensity donors pull the average up while the US volume weight pulls the combined ratio down. That gap between average effort and aggregate effort is another way of saying concentration: a few large, low-ratio donors dominate the dollars.
-
-Read this next to NATO's 2% of GDP defense guideline: alliance military targets have been *gaining* compliance, while the ODA 0.7% target still has almost no volume-weighted compliance. The same capitals can clear a defense-share line and miss a development-share line in the same fiscal year.
-
-## What would change the story
-
-A **US ODA collapse** beyond the preliminary **−4.4%** would move the global total mechanically — 30% concentration cuts both ways. A **German return above 0.7%** would add a volume-scale country to the intensity club. A **renewed Ukraine or climate-finance surge** booked as ODA could reverse the 2024 dip without raising the number of 0.7% hitters. A **redefinition fight** over in-donor refugee costs could shrink reported ODA without changing transfers to developing countries. Final December 2025 OECD detail could revise preliminary country rows — treat April 2025 figures as the best current public ledger, not scripture.
-
-## Caveats and methodology
-
-- **Preliminary data (April 2025).** Final activity-level ODA for 2024 was scheduled for December 2025; country totals can revise.
-- **Grant-equivalent headline.** Since 2018, ODA performance is measured on grant-equivalents of loans, not cash-basis net flows. Cash-basis DAC ODA was **$209.8B** (**−9.3%** real)a parallel series, not the headline.
-- **In-donor refugee costs** are ODA-eligible under DAC rules but are spent inside donor countries; stripping them changes both levels and rankings.
-- **DAC path years 2019–23** in the dashboard are estimated from OECD-published real growth rates anchored on the disclosed 2024 total; they are not a substitute for each year's published grant-equivalent table.
-- **EU Institutions** appear as a memo item and are not added on top of DAC country totals when citing the **$212.1B** headline.
-
-## The shareable takeaway
-
-Rich-country aid fell **7.1%** in 2024 to **$212.1B** — still above 2019, but no longer on an unbroken up-ramp. The United States still supplies **30%** of DAC ODA at **0.22% of GNI**. Only **Norway, Luxembourg, Sweden, and Denmark** clear **0.7%**. Volume is a G7 story. Intensity is a four-country story. Conflating the two is how aid debates talk past the data.
-
-Related reading: [Who hosts the world's refugees](/blog/global-refugee-hosting-burden-2024) and SIPRI world military expenditure.`,
+**Updated December 23, 2026:** an earlier version stopped at 2024 and included a back-calculated series and country figures we could not check.`,
     category: "Politics",
     themeId: "geopolitics-institutions",
-    imageUrl: "/images/politics-oecd-dac-oda-2024-hero.png",
-    imageAlt: "Dark navy chart of OECD DAC aid volumes and ODA/GNI intensity",
+    imageUrl: "/images/politics-oecd-dac-oda-first-drop-2024-v2-hero.png",
+    imageAlt: "Bar chart of development aid from large donors in 2024 and 2025",
     publishedAt: "2026-07-31T16:30:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "oecd-dac-oda",
     layout: "default",
@@ -10861,80 +10747,49 @@ Fund totals are month-end figures and deposits are monthly averages, so the two 
   {
     id: "commercial-aircraft-assembly",
     slug: "commercial-aircraft-final-assembly-2025",
-    title: "Charted: Airbus Runs 12 Final-Assembly Lines Across Continents — Boeing’s Stay in the US",
-    excerpt: "In 2025 Airbus delivered 793 jets to Boeing’s 600. The industrial map underneath is starker: Airbus spreads 12 FALs across Europe, China, and Alabama — Boeing still finishes commercial jets only in America.",
-    content: `Airline headlines obsess over orders, MAX grounding lore, and whether COMAC will “break the duopoly.” The quieter industrial fact is *where the last bolt turns*. Airbus discloses **12 final assembly lines (FALs) at five locations** spanning France, Germany, China, and the United States. Boeing’s commercial FALs — Renton, Everett, Charleston — remain **entirely inside the United States**. In calendar **2025**, that geographic split sat under a delivery scoreboard of **793 Airbus jets versus 600 Boeing**, with COMAC’s C919 still a rounding error at **15** handovers.
+    title: "Charted: Airbus Delivered 793 Aircraft in 2025, Boeing 600",
+    excerpt: "The A320neo family and the 737 led 2025 deliveries. Four of Airbus's 10 A320-family assembly lines are outside Europe.",
+    content: `Airbus delivered **793** commercial aircraft in 2025 and Boeing **600**. China's COMAC delivered 15 of its C919.
 
-Unlike our [global shipbuilding concentration](/blog/global-shipbuilding-gt-delivery-concentration-2026) chart — which maps *gross tonnage* delivered by East Asian yards — this post maps *large commercial jet* final assembly: fewer sites, higher value per unit, and a duopoly that still finishes most of the world’s airliners even as Airbus deliberately diversifies the map.
+## Deliveries by family
 
-## Deliveries first: the 2025 scoreboard
+| Aircraft family | Delivered in 2025 |
+| --- | ---: |
+| A320neo | 607 |
+| 737 | 447 |
+| A220 | 93 |
+| 787 | 88 |
+| A350 | 57 |
+| A330 | 36 |
+| 777 | 35 |
+| 767 | 30 |
+| C919 | 15 |
 
-| Manufacturer | 2025 deliveries | Share of trio |
-| --- | --- | --- |
-| Airbus | 793 | 56.4% |
-| Boeing | 600 | 42.6% |
-| COMAC (C919) | 15 | 1.1% |
+## Where the A320 family is put together
 
-FlightGlobal’s year wrap puts Airbus’s book at **1,000 gross orders** and Boeing’s at **1,175** — so Boeing won the *order* year while Airbus won the *delivery* year. That split matters for backlog math and cash conversion; it does not erase the industrial geography beneath both ledgers. Airbus’s mix was dominated by the **A320neo family (607)** — **64% of those were A321neos** — plus **93 A220s**, **57 A350s**, and **36 A330neos**. Boeing’s handovers were **447 737 MAX**, **88 787s**, **35 777Fs**, and **30 767s**, with **777X still at zero** deliveries.
+Final assembly is the stage where wings, fuselage and tail are joined. In October 2025 Airbus had 10 final assembly lines for the A320 family, its best seller.
 
-COMAC’s **15** C919s are strategically loud and numerically quiet. They prove a Chinese single-aisle can leave a Shanghai hangar; they do not yet rewrite who finishes the world’s jets.
+| Site | A320-family lines |
+| --- | ---: |
+| Hamburg | 4 |
+| Toulouse | 2 |
+| Mobile | 2 |
+| Tianjin | 2 |
 
-## The Airbus map: the sun never sets on FALs
+Four of the 10 are outside Europe: two in Mobile, Alabama, and two in Tianjin, China. A line is not a fixed amount of output, so these counts do not show how many aircraft each site built.
 
-Airbus’s own production narrative is blunt: **“the sun never sets on Airbus’ aircraft assembly sites.”** The disclosed footprint is **12 FALs** across:
+## Sources
 
-- **Toulouse, France**A320 family (including the Lagardère hall converted from the A380 line), plus A330 and A350 widebody lines
-- **Hamburg, Germany****four** A320 Family FALs, the densest single-aisle campus on Earth
-- **Tianjin, China**A320 Family, with a **second FAL inaugurated October 2025**
-- **Mobile, Alabama, USA**A320 Family and A220, with a **second A320 FAL also inaugurated October 2025**
+[Forecast International on 2025 deliveries](https://flightplan.forecastinternational.com/2026/01/15/airbus-and-boeing-report-december-2025-commercial-aircraft-orders-and-deliveries/), [FlightGlobal on the assembly lines](https://www.flightglobal.com/aerospace/airbus-opens-second-a320-family-assembly-line-in-tianjin/165052.article) and [Aviation Week on the C919](https://aviationweek.com/aerospace/manufacturing-supply-chain/c919-deliveries-fall-short-despite-reported-cuts-production).
 
-That is not tourism. It is industrial statecraft. European political economy still hosts the majority of Airbus FAL *lines* (Toulouse + Hamburg = **8 of 12**). But **one-third of Airbus FAL lines** now sit outside Europe — **two in Tianjin, two in Mobile** — aimed at the two largest airline markets of the 2030s. Airbus says more than **20 manufacturing sites** feed those FALs, and suppliers build roughly **80%** of the aircraft before final assembly. Final assembly is the *visible* chokepoint; the supplier web is the *invisible* one.
-
-The rate target makes the geography urgent: Airbus is driving toward **75 A320 Family jets per month in 2027**. Second lines in Mobile and Tianjin are not branding exercises — they are capacity math for a single-aisle program that already accounts for most of Airbus’s deliveries.
-
-## The Boeing map: three US campuses, zero overseas FALs
-
-Boeing’s commercial geography is the mirror image. **Renton** finishes the 737 MAX. **Everett** remains the widebody / 777 campus and is adding 737 capacity as production recovers. **Charleston** consolidated **787** final assembly after Everett’s Dreamliner line closed. Industry tallies put Boeing near **six FALs** soon expanding further — still **all inside the United States**.
-
-That concentration is a feature and a risk. Feature: one regulatory jurisdiction, one labor-relations theater, shorter political exposure to foreign industrial policy. Risk: every quality escape, strike, or supplier meltdown hits the *only* geography that can finish the jet. When Airbus opens a second line in Tianjin, it is buying political access *and* operational redundancy. When Boeing adds a line in Everett, it is buying rate — still on American soil.
-
-The contrast with [shipbuilding](/blog/global-shipbuilding-gt-delivery-concentration-2026) is instructive. Ships concentrated in China/Korea/Japan because labor cost and steel throughput dominated. Jets concentrate where certification regimes, skilled assembly labor, and political trust in airworthiness authorities dominate. Boeing’s US-only FAL map is a bet that those advantages still outweigh geographic diversification. Airbus’s multi-continent map is a bet that market access and rate require planting hangars where the airlines are.
-
-## Family mix: single-aisle is the industrial center of gravity
-
-Widebody stories sell magazines. Single-aisle lines pay the bills. In 2025, **607 of Airbus’s 793 deliveries** were A320neo-family jets; **447 of Boeing’s 600** were 737 MAX. That is **~76%** and **~75%** single-aisle, respectively. The A321neo’s share inside Airbus’s narrowbody mix (**64%**) is itself a geographic story: longer-range single-aisles cannibalize some thin widebody routes and force every FAL to handle a physically longer aircraft — which is why Airbus adapted **all** its A320 FALs for A321neo production.
-
-Boeing’s **787** deliveries (**88**) and freighter-heavy **777F/767** mix show a different recovery shape: widebody and freighter cash while the MAX rate climbs from the post-grounding valley. **777X at zero** deliveries in 2025 is the hole in that story — a certified-but-not-yet-flowing flagship that keeps Everett’s narrative unfinished.
-
-## Who wins, who is exposed
-
-**Winners of multi-continent FALs:** Airbus’s market access in China and North America; local supplier ecosystems in Alabama and Tianjin; airlines that can take delivery closer to home bases. **Winners of US concentration:** Boeing’s simpler political map; US labor and aerospace-industrial constituencies that keep final assembly domestic. **Exposed:** any OEM whose *rate* aspirations outrun *supplier* readiness — both duopolists still fight engines, interiors, and fuselage quality; COMAC, whose delivery count is still a rounding error against a **1,393-jet** Airbus–Boeing year; and analysts who treat “China builds jets” as equivalent to “China finishes the world’s jets.”
-
-Embraer’s São José dos Campos E-Jet campus reminds us the regional-jet tier has its own geography — important for route structure, not yet a threat to A320/737 FAL economics.
-
-## What would change the story
-
-A **Boeing FAL outside the United States** would be a regime change in industrial strategy, not a footnote. An **Airbus miss on rate-75** would turn the new Mobile and Tianjin halls into underutilized political assets. A **COMAC jump from 15 toward 100+ annual C919s** would still be small versus the duopoly but would start to matter for Chinese domestic replacement of A320/737 slots. A **sustained Boeing delivery lead** without geographic diversification would validate the US-only bet. A **European political shock** that constrained Toulouse/Hamburg output would suddenly make Airbus’s non-European third look like insurance rather than expansion.
-
-## Caveats and methodology
-
-- **FAL counts ≠ deliveries.** A campus can host multiple lines; annual output depends on rate, not just line count.
-- **Manufacturer disclosures differ in granularity.** Airbus publishes a clean “12 FALs / five locations” framing; Boeing site descriptions are program-centricour Boeing line tallies are campus-level approximations consistent with public reporting of ~six commercial FALs.
-- **2025 delivery figures** follow FlightGlobal’s commercial wrap and may include military/VIP conversion footnotes in source tableswe use the published program totals as stated.
-- **A320 monthly rate path** before the **2027 target of 75** uses approximate ramp waypoints; only the target is a hard Airbus disclosure in this module.
-- **Embraer** appears on the site map for geographic completeness; we do not rank an Embraer delivery total in the OEM bars without a matching FlightGlobal wrap line.
-
-## The shareable takeaway
-
-Airbus finishes jets on a **four-country, 12-line** map that now puts **one-third of its FAL lines** in China and the US. Boeing still finishes commercial jets **only in America** — and in 2025 still delivered **600** of them against Airbus’s **793**. The duopoly remains intact on volumes. On *industrial geography*, it has already split in two.
-
-Related reading: [Global shipbuilding concentration](/blog/global-shipbuilding-gt-delivery-concentration-2026) and [China’s industrial robot installations](/blog/industrial-robotics-research-2026).`,
+**Corrected December 23, 2026:** an earlier version counted 12 lines across sites in a way we could not check and left out Canada. We now show only the A320-family lines.`,
     category: "Industry",
     themeId: "heavy-industrial-capacity",
-    imageUrl: "/images/industry-commercial-aircraft-final-assembly-2025-hero.png",
+    imageUrl: "/images/industry-commercial-aircraft-final-assembly-2025-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic map of Airbus and Boeing commercial aircraft final-assembly sites worldwide",
+      "Bar chart of aircraft deliveries by family in 2025",
     publishedAt: "2026-07-31T15:30:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "commercial-aircraft-assembly",
     layout: "default",
@@ -11045,98 +10900,59 @@ SEC EDGAR XBRL data for Amazon (PaymentsToAcquireProductiveAssets) and for Micro
     id: "global-remittance-corridors",
     slug: "global-remittance-corridors-2026",
     title:
-      "Charted: US→Mexico Moves $52B — the World's Largest Remittance Corridor",
+      "Charted: Remittances to Poorer Countries Reached an Estimated $685 Billion in 2024",
     excerpt:
-      "KNOMAD's bilateral matrix puts US→Mexico at ~$52B, ahead of UAE→India ($20B). Country totals tell another story: India takes $129B of $685B LMIC remittances in 2024.",
-    content: `## The corridor answer first
+      "India received an estimated $129 billion, followed by Mexico at $68 billion and China at $48 billion.",
+    content: `Migrants' money sent home to low- and middle-income countries was expected to reach **US$685 billion** in 2024, according to a World Bank estimate published in December 2024. India was the largest recipient, at **US$129 billion**.
 
-Ask which **country pair** moves the most remittance dollars and the World Bank / KNOMAD bilateral remittance matrix gives a clear answer: **United States → Mexico at about $52 billion** (2021 model estimate). That single pipe is larger than the next Gulf corridor into India (**UAE → India ~$20 billion**) and larger than **Saudi Arabia → India (~$13 billion)** or **US → Philippines (~$15 billion)**.
+## Total by year
 
-Those corridor estimates allocate each recipient's recorded inflows across source countries using migrant stocks and PPP-adjusted incomes — the Ratha–Shaw methodology — not SWIFT wire counts. Treat them as **disclosed model estimates**, not transaction ledgers. Still, the ranking is stable enough to answer the core question: the densest dollar corridor on the planet runs from the US labor market into Mexico.
+| Year | Remittances, US$ billion |
+| --- | ---: |
+| 2019 | 536 |
+| 2020 | 530 |
+| 2021 | 587 |
+| 2022 | 640 |
+| 2023 | 647 |
+| 2024 (estimate) | 685 |
 
-Country **totals** tell a different story. Officially recorded remittances to low- and middle-income countries (LMICs) are expected to reach **$685 billion** in **2024**, per the World Bank's Migration and Development Brief 41. India has been the **largest recipient since 2008** and is projected at **$129 billion** — roughly **19%** of all LMIC inflows — more than Mexico (**$68 billion**) and the Philippines (**$40 billion**) combined.
+## By region
 
-## India's $129 billion country anchor
+| Region | 2023, US$ billion | 2024 estimate, US$ billion |
+| --- | ---: | ---: |
+| South Asia | 185 | 207 |
+| Latin America and Caribbean | 155 | 163 |
+| East Asia and Pacific | 135 | 136 |
+| Europe and Central Asia | 62 | 64 |
+| Middle East and North Africa | 55 | 58 |
+| Sub-Saharan Africa | 55 | 56 |
 
-Growth reaccelerated to **5.8%** after a sluggish **1.2%** in 2023. That rebound matters because remittances to LMICs now exceed **FDI (~$470 billion)** and more than triple **ODA (~$210 billion)** in the same Brief 41 comparisons. Diaspora cash is not a side story in global macro; it is one of the largest cross-border capital flows on Earth.
+The regions cover low- and middle-income countries only, and may not add exactly to the total because of rounding.
 
-China (**$48 billion**) and Pakistan (**$33 billion**) round out the top five recipients. Dollar volume is Gulf-and-US-skewed: skilled and semi-skilled migration into OECD labor markets plus long-standing South Asian diasporas in the Middle East. For a parallel view of how India's scale shows up in aggregate growth — not just remittance receipts — see our [China–US–India GDP comparison](/blog/china-us-india-gdp-30-years).
+## Largest recipients, 2024 estimate
 
-## Two leaderboards: dollars vs dependence
+| Country | US$ billion |
+| --- | ---: |
+| India | 129 |
+| Mexico | 68 |
+| China | 48 |
+| Philippines | 40 |
+| Pakistan | 33 |
 
-The top-recipient chart is not the vulnerability chart. World Bank figure 2 in Brief 41 ranks countries where remittances dominate national output:
+These are estimates, not final counts, and we did not check for a newer World Bank release. They leave out money sent through informal channels.
 
-| Country | 2024 inflow (est.) | Share of LMIC total | Remittances / GDP |
-|---------|-------------------|---------------------|-------------------|
-| India | $129B | 18.8% | modest (large economy) |
-| Mexico | $68B | 9.9% | ~4% |
-| China | $48B | 7.0% | low |
-| Philippines | $40B | 5.8% | ~8% |
-| Pakistan | $33B | 4.8% | ~6% |
-| Tajikistan | small | — | **45%** |
-| Tonga | tiny | — | **38%** |
-| Nicaragua | small | — | **27%** |
+## Source
 
-**Tajikistan** tops the dependence list at **45% of GDP** — remittances effectively fund the current account and buffer fiscal gaps. **Tonga** (**38%**) and **Nicaragua** (**27%**) follow. Lebanon also hits **27%**, overlapping humanitarian stress with remittance reliance. A shock to Gulf payrolls or a US downturn hits Tajikistan and Tonga differently than it hits India: the dollar loss is smaller, but the macro share is existential.
+World Bank, [remittance flows in 2024](https://blogs.worldbank.org/en/peoplemove/in-2024--remittance-flows-to-low--and-middle-income-countries-ar), December 2024.
 
-The scatter panel in the dashboard makes the split visual: India and Mexico sit far right on dollar volume with modest GDP shares; Tajikistan and Tonga sit high on the dependence axis with tiny absolute inflows.
-
-## Bilateral corridors — where money actually moves
-
-Aggregate country totals hide the pipes. Filter the corridor chart by **US only** or **Gulf only** and the structure jumps out:
-
-- **US → Mexico ~$52B** — largest bilateral corridor globally in the 2021 KNOMAD matrix
-- **UAE → India ~$20B** — GCC corridor; dirham–rupee interlinks later boosted formalization
-- **US → Philippines ~$14.8B** — roughly 40% of Philippines receipts in earlier Brief commentary
-- **Saudi Arabia → India ~$13B** — second Gulf pipe into South Asia
-- **US → India ~$6B** (KNOMAD 2021) — **understates** recent RBI source-mix data where the US share of India's inflows rose sharply
-
-Corridor analysis matters for policy: payment-system interlinks, migration enforcement at the US southern border (which also affects transit-country flows through Mexico and Guatemala), and Gulf visa rules all move bilateral splits faster than headline recipient totals. Remittance Prices Worldwide still shows average sending costs above the SDG **3%** target — high bank fees push informal channels, which Brief 41 reminds us means **true flows exceed official $685 billion**.
-
-## Regional growth in 2024
-
-Brief 41 regional growth rates show **South Asia leading at 11.8%** — driven by India, Pakistan, and Bangladesh — after **5.2%** growth in 2023. **Middle East and Africa** combined rebounded an estimated **5.4%** after Egypt's 2023 slump. Latin America benefits from a strong US job market for migrant workers but slowed from **7.5%** to roughly **4.8%**. Europe and Central Asia post moderate gains as Ukrainian displacement and Russian corridor flows evolve.
-
-Stacked regional history clarifies the base: South Asia climbed from **$115 billion** in 2019 to an estimated **$199 billion** in 2024. Latin America and the Caribbean rose from **$96 billion** to **~$152 billion** — US labor demand shows up here. East Asia and Pacific totals look flatter in dollar terms because China's large inflow share has stagnated or fallen in some years while the Philippines grows steadily.
-
-That regional resilience sits beside a different macro story in our [deflationary-growth economies](/blog/deflationary-growth-economies-2025) piece: remittance-heavy LMICs can keep consuming even when local price signals and investment cycles weaken.
-
-## Remittances vs FDI and aid — the scale comparison
-
-LMIC remittances at **$685 billion** exceed **FDI (~$470 billion)** and **ODA (~$210 billion)** in 2024 World Bank comparisons. That ordering is not new, but the 2024 rebound underscores resilience: remittances are often counter-cyclical for families (workers send more when home-country conditions worsen) while FDI retreats when risk premia rise.
-
-For fiscal planners, the implication is blunt: diaspora transfers finance consumption, housing, and local investment in ways aid cannot match at scale — but they are **private, volatile, and poorly captured** in quarterly GDP nowcasts. They do not appear on a single government's balance sheet the way aid does.
-
-## Who wins, who is exposed, and what could change the story
-
-**Winners in 2024:** India's formal-channel share rises with payment digitization and Gulf interlinks; Mexico and Central America capture US labor-market strength; Philippines OFW remittances hold despite tourism recovery competing for foreign exchange.
-
-**Exposed:** High GDP-share economies (Tajikistan, Tonga, Nicaragua, Lebanon, Samoa) face asymmetric risk — a 10% drop in inflows can mean a 4–5 point GDP hit. Pakistan and Egypt sit between scale and stress: large recipient totals with recurring current-account pressure.
-
-**Migration politics:** US border policy affects not only US-bound flows but **transit remittances** through Mexico and Guatemala (Brief 41 notes migrant passage from Cuba, Haiti, Venezuela, and others). EU and UK corridors into India gained share in RBI data even as Gulf shares moderated — a diversification trend worth watching.
-
-Remittances sit beside our [refugee hosting burden](/blog/global-refugee-hosting-burden-2024) map — who physically hosts displaced populations. Refugees and labor migrants are different legal categories, but both reshape cross-border money flows. Hosting burden is a stock of people; remittance corridors are a flow of dollars that follow diaspora networks, sometimes years after the initial move.
-
-## Caveats
-
-- **Official vs true flows:** Brief 41 states informal channels mean actual remittances exceed recorded **$685 billion** — magnitude unknown
-- **Bilateral corridors are modeled:** KNOMAD 2021 splits use migrant-stock allocation; they are **not** SWIFT-level bilateral reporting and can understate fast-shifting US→India shares
-- **2024 figures are estimates (e):** December 2024 Brief projections may revise when balance-of-payments data settle
-- **Regional 2024 splits:** Sub-regional totals in our dashboard are scaled from 2023 disclosed bases using published growth rates — not separately disclosed line items
-- **GDP-share and inflow leaders use different country sets:** Tajikistan's 45% is not comparable to India's $129B without per-capita context
-- **China inclusion:** China is an upper-middle-income economy in World Bank groupings; LMIC totals exclude high-income recipients by definition
-
-## Methodology
-
-Primary source: World Bank Migration and Development Brief 41 (December 2024) blog and tables — LMIC total, top-five recipients, GDP-share leaders, regional growth rates. Historical regional totals through 2023 from Brief 40. Bilateral corridors from KNOMAD bilateral remittance matrix (2021), World Bank People Move blog (December 2022). FDI/ODA comparison figures from Brief 41 narrative.
-
-**Unlike our electricity generation mix map, this post tracks people-linked money flows — not physical power systems.**`,
+**Corrected December 23, 2026:** an earlier version had wrong regional figures for several years, wrong growth rates and a corridor figure that its cited source did not contain.`,
     category: "Global Systems",
     themeId: "demographic-cash-flows",
-    imageUrl: "/images/global-systems-global-remittance-corridors-2026-hero.png",
+    imageUrl: "/images/global-systems-global-remittance-corridors-2026-v2-hero.png",
     imageAlt:
-      "Dark navy visualization of global remittance corridors highlighting the US→Mexico $52B top corridor and India as the $129B largest recipient",
+      "Bar chart of remittances to low- and middle-income countries",
     publishedAt: "2026-07-31T10:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "global-remittance-corridors",
     layout: "default",
@@ -11272,129 +11088,39 @@ National Oceanic and Atmospheric Administration, National Centers for Environmen
   {
     id: "social-security-trust-fund",
     slug: "us-social-security-trust-fund-depletion-path-2026",
-    title: "Charted: Social Security Reserves Hit Zero in 2034 — One Year Sooner",
+    title: "Charted: Social Security's Retirement Fund Is Projected to Run Short in Late 2032",
     excerpt:
-      "SSA’s 2025 Trustees Report projects combined OASDI reserves deplete in 2034 with only 81% of scheduled benefits payable — OASI alone runs dry in 2033 at 77%.",
-    content: `## The clock moved up again
+      "The 2026 Trustees Reports project that revenue would then cover 78% of scheduled retirement and survivor benefits.",
+    content: `Social Security's retirement and survivors trust fund is projected to use up its reserves in the **fourth quarter of 2032**, according to the 2026 Trustees Reports. Incoming revenue would then cover **78%** of scheduled benefits.
 
-The Social Security Board of Trustees released its **2025 annual report** on June 18. The headline number for policymakers and retirees alike is unchanged in shape but worse in timing: the **combined Old-Age, Survivors, and Disability Insurance (OASDI) trust funds** are projected to become **depleted in 2034** — **one year earlier** than in the 2024 report.
+Running out of reserves does not mean payments stop. It means they could not be paid in full without a change in law.
 
-At depletion, continuing dedicated tax revenue would cover only **81%** of scheduled benefits. That is not a forecast of a total program shutdown. Payroll taxes, taxation of benefits, and other statutory income keep flowing. What stops is the ability to redeem the **$2.72 trillion** in accumulated reserves — special-issue Treasury securities built up over decades — to fill the gap between income and cost.
+## The projections
 
-## Two funds, one combined story
+| Trust fund | Reserves run out | Share of benefits payable then |
+| --- | ---: | ---: |
+| Old-Age and Survivors Insurance | Fourth quarter of 2032 | 78% |
+| Combined with Disability Insurance | Third quarter of 2034 | 83% |
+| Medicare Hospital Insurance | Second quarter of 2033 | 89% |
 
-Social Security is legally **two separate trust funds**:
+The disability fund alone can pay in full through at least 2100. Combining the two Social Security funds would need a change in law, so the combined date is a summary, not a plan.
 
-| Fund | Role | Reserves end-2024 | Depletion (intermediate) | Payable at depletion |
-|------|------|-------------------|--------------------------|----------------------|
-| **OASI** | Retirement & survivors | $2,538B | **2033** (Q1) | **77%** |
-| **DI** | Disability | $183B | Not in 75-year window | 100% |
-| **OASDI** (hypothetical combined) | Illustrative total | $2,722B | **2034** (Q3) | **81%** |
+## What changed this year
 
-The combined OASDI figures are **hypothetical** — Congress has never merged the funds — but they are the standard way to summarize program-wide solvency. The split matters politically: **retirement benefits face the earlier cliff**; **disability financing looks stable** under current law and disability-incidence trends.
+The retirement fund's date moved one quarter earlier, and the combined date did not change. The long-range outlook worsened for three reasons: a lower assumed fertility rate (1.75 children per woman, down from 1.90), lower immigration, and a 2025 law that reduces income tax collected on benefits.
 
-## From $2.72 trillion to $214 billion in nine years
+## Source
 
-Trustees publish reserves at the **beginning of each calendar year**. Under intermediate assumptions:
+[2026 message to the public on the Social Security and Medicare Trustees Reports](https://home.treasury.gov/system/files/136/2026-Message-to-the-Public.pdf), U.S. Treasury.
 
-- **Start of 2025:** **$2,721 billion** (169% of annual cost — the “trust fund ratio”)
-- **Start of 2034:** **$214 billion** (9% of annual cost)
-- **Third quarter 2034:** combined reserves reach **zero**
-
-The drawdown is not linear. Annual deficits widen as the baby-boom cohort ages and as the ratio of workers to beneficiaries falls. Net reserve reductions accelerate from **$181 billion** in 2025 to more than **$400 billion** by 2033.
-
-In 2024, combined reserves **fell $67 billion** — income including interest was **$1,418 billion** against cost of **$1,485 billion**. Cost has exceeded **non-interest income every year since 2010**; total income fell below cost starting in **2021** once interest could no longer fully bridge the gap.
-
-## Trust fund ratio: the “months of runway” metric
-
-Actuaries track the **trust fund ratio** — reserves at January 1 divided by that year’s projected cost. **100%** means one full year of benefits could be paid from the trust fund alone.
-
-The combined ratio slides from **169%** in 2025 to **95%** by 2029 (already below the short-range adequacy threshold), then **26%** at the start of 2033, and **9%** at the start of 2034. **OASI** hits **89%** in 2029 and **3%** at the start of 2033 — functionally empty a year before the combined funds.
-
-**DI** moves the opposite direction: from **106%** in 2025 to **116%** by 2034, with the ratio projected to reach **777%** by 2099 under intermediate assumptions — a post-reform recovery that contrasts sharply with the retirement fund’s path.
-
-## What “81% payable” actually means
-
-After depletion, Social Security does **not** stop mailing checks. Benefits are limited to **amounts that incoming revenue can support on a pay-as-you-go basis**. The Trustees estimate **81%** of scheduled benefits for the combined funds at the 2034 depletion point, drifting to **72%** by 2099 unless law changes.
-
-For **OASI** at its **2033** depletion, the figure is **77%**. The gap between 77% and 81% reflects DI’s continuing surplus temporarily subsidizing the combined picture — another reason separate-fund accounting matters.
-
-Scheduled benefits include **cost-of-living adjustments (COLAs)** and benefit formulas written into current law. Payable benefits would be whatever tax inflows allow under those formulas — a mechanical cut, not a negotiated political choice, unless Congress intervenes.
-
-## Why the date moved up one year
-
-The **2024 report** pointed to **2035** for combined depletion. The **2025 report** pulls that to **2034**. The **OASI** depletion year is **unchanged at 2033**.
-
-Drivers in the Trustees’ reconciliation include:
-
-- **Slightly weaker near-term economic assumptions** — including a lower assumed labor share of GDP (61.2% vs 62.8% in the prior report’s long-run path)
-- **Updated starting values** from 2024 operations
-- A **75-year valuation window** extended through **2099**, which mechanically worsens the long-range actuarial deficit to **3.82%** of taxable payroll (from 3.50%)
-
-The **open-group unfunded obligation** — the present value of scheduled costs minus income over 75 years — is **$25.1 trillion** as of January 1, 2025, or **3.64%** of taxable payroll over the period.
-
-## Scenario spread: 2032 to 2051
-
-Trustees publish **low-cost** and **high-cost** alternatives, not probabilities. For combined OASDI depletion:
-
-| Scenario | Combined OASDI | OASI | DI |
-|----------|----------------|------|-----|
-| High-cost | 2032 | 2031 | 2044 |
-| Intermediate | **2034** | **2033** | Not depleted |
-| Low-cost | 2051 | 2036 | Not depleted |
-
-Stochastic simulations in the report suggest a **95% confidence band** for combined depletion between **2032 and 2039** — tighter on the late side than last year’s band (2032–2043). The central message: depletion before mid-century is **very likely** without legislative changes to revenue or benefits.
-
-## Who is exposed — and what Congress could change
-
-Roughly **67.6 million** people received Social Security benefits at the end of 2024. **60.1 million** were OASI beneficiaries; **8.3 million** received DI. Benefits are **progressive** by design — lower earners receive higher replacement rates — so a uniform across-the-board reduction to 77–81% would hit **middle-income retirees** who depend on Social Security for most of their cash income.
-
-Policy levers are well mapped: raise the payroll tax rate (currently **12.4%** split between worker and employer), increase or eliminate the **taxable maximum** ($176,100 in 2025), raise the **full retirement age** further, change **COLA** indexing, or tax a larger share of benefits. Each option has distributional winners and losers — the Trustees do not recommend a package.
-
-Unlike discretionary federal spending, Social Security operates as **mandatory spending** financed by dedicated taxes. Depletion is a **cash-flow constraint inside a trust-fund accounting framework**, not a federal debt default. Treasury would still honor the special-issue securities until reserves are gone — then benefit payments shrink to incoming receipts.
-
-## Links to the wider fiscal picture
-
-This is domestic **fiscal plumbing** — how a dedicated revenue stream meets a mandated spending line. For a different lens on government cash flows, see our [China fiscal revenue breakdown](/blog/china-fiscal-revenue-all-budgets-2024), which maps how another major economy’s budget lines shifted in 2024.
-
-Industrial and trade policy also compete for the same federal balance sheet. Pair this trust-fund path with our long-run chart of [US industrial subsidies versus tariffs](/blog/us-industrial-subsidies-vs-tariffs-30-years) — on-budget market support and customs duties are the cousin of dedicated payroll taxes: different statutes, same question of whether current law matches current obligations.
-
-For another structural pressure on public finances, see [global electricity generation mix](/blog/global-electricity-generation-mix-2024) — energy transition capital needs sit outside Social Security’s trust funds but still shape the broader fiscal environment in which Congress will eventually rewrite payroll-tax and benefit formulas.
-
-## Historical context: from surplus to structural deficit
-
-The trust funds accumulated large surpluses from the **1983 reforms** through the mid-2010s as the baby-boom generation paid in more than the system paid out. Those surpluses were invested in Treasury securities — the “lockbox” debate of the 1990s and 2000s asked whether that accounting truly prefunded future benefits or simply reduced measured federal deficits.
-
-By **2010**, **non-interest income** no longer covered annual cost. By **2021**, even **total income including interest** fell short. The system is now in **drawdown mode** — selling securities back to Treasury to pay beneficiaries. That worked while reserves were large; it stops when reserves hit zero.
-
-The **1983 bipartisan fix** combined tax increases, benefit adjustments, and a gradual rise in the full retirement age. The magnitude of today’s **3.82% of payroll actuarial deficit** is in the same ballpark as the gap that reform closed — but the political coalition for a similar bargain is harder to assemble in a polarized Congress.
-
-## What would change the story
-
-Several developments could push the depletion date **later** without legislation: stronger-than-assumed **productivity and wage growth**, higher **fertility**, lower **disability incidence**, or more **immigration** of working-age contributors. Conversely, **recession**, **higher inflation** without matching wage growth, or **rising longevity** could pull depletion **earlier**.
-
-Legislative action remains the only lever that directly resets payable benefits. Past Congresses have acted **close to deadlines** — the 1983 reforms passed with the trust fund weeks from inability to pay full benefits. Whether that pattern repeats before **2033–2034** is a political forecast, not an actuarial one.
-
-## Caveats
-
-- **Intermediate assumptions are one scenario** — low-cost and high-cost bounds differ by nearly two decades on combined depletion
-- **OASDI combined figures are hypothetical** — OASI and DI are separate legal entities; only Congress can reallocate or merge them
-- **Payable-benefit percentages apply at depletion** — they drift lower over the 75-year window (81% → 72% for OASDI by 2099)
-- **Trust fund “reserves” are Treasury securities** — redemption affects federal unified budget accounting but is not the same as an external sovereign default
-- **Projections incorporate current law** — no assumed future reforms unless explicitly modeled in alternative scenarios
-- **Economic and demographic sensitivity is large** — the stochastic depletion band spans 2032–2039 for combined funds
-
-## Methodology
-
-All reserve levels, trust fund ratios, depletion years, and payable percentages are from the **Social Security Administration, 2025 Annual Trustees Report** (released June 18, 2025), intermediate assumptions. Annual reserve paths from Tables IV.A2 (OASI), IV.A4 (DI), and IV.A3 (combined OASDI). Prior-year comparison uses the 2024 Trustees Report combined depletion year of 2035.
-
-**Unlike our China fiscal revenue piece, this post tracks US Social Security trust-fund depletion timing and payable-benefit mechanics — not general-government revenue composition.**`,
+**Updated December 23, 2026:** an earlier version used the 2025 reports after the 2026 ones were out.`,
     category: "Global Systems",
     themeId: "fiscal-plumbing",
-    imageUrl: "/images/global-systems-us-social-security-trust-fund-depletion-path-2026-hero.png",
+    imageUrl: "/images/global-systems-us-social-security-trust-fund-depletion-path-2026-v2-hero.png",
     imageAlt:
-      "Dark navy visualization of declining Social Security trust fund reserves toward a 2034 depletion cliff with benefit percentage gauge",
+      "Bar chart of benefits payable after trust fund reserves run out",
     publishedAt: "2026-07-31T10:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "social-security-trust-fund",
     layout: "default",
@@ -11493,115 +11219,64 @@ China Daily, [report citing the China Communications and Transportation Associat
   {
     id: "china-fiscal-revenue",
     slug: "china-fiscal-revenue-all-budgets-2024",
-    title: "Breaking down China's state revenue",
+    title: "Charted: China's Four Government Budgets Took In 41 Trillion Yuan in 2024",
     excerpt:
-      "China raised $5.68T across four parallel budgets in 2024 — land sales, SOE profits, and social insurance sit beside taxes in ways the US system does not. High-level summary and line-by-line breakdown.",
-    content: `## The headline number
+      "The general public budget took in 21.97 trillion yuan and social insurance 11.89 trillion.",
+    content: `China's four government budgets took in **40.75 trillion yuan** in 2024, adding them together. The general public budget, which holds most taxes, was 21.97 trillion.
 
-In 2024, China's Ministry of Finance (MOF) collected **¥408,710 billion** in operating revenue across **four parallel budget systems** — equivalent to roughly **$5.68T in 2025 USD** at ¥7.2/$. That is not one tax code and one treasury. It is a stacked fiscal machine: core taxes, land-finance, state-owned enterprise dividends, and social insurance premiums each run on separate ledgers but all count toward what the Chinese state actually takes in.
+## Four budgets
 
-The interactive chart above maps all **55 named revenue lines**, normalized to MOF official totals. Hover any row for stream-by-stream commentary.
+| Budget | 2024 revenue, trillion yuan |
+| --- | ---: |
+| General public budget | 21.97 |
+| Social insurance funds | 11.89 |
+| Government funds | 6.21 |
+| State capital | 0.68 |
 
-## Four buckets, one country
+The total is a simple sum, not a consolidated one. Some money is counted twice: for example, government subsidies of 2.69 trillion yuan appear in social insurance revenue. Of the government funds, 4.87 trillion came from selling land-use rights, down 16%.
 
-- **General Public — $3.05T (54%)** — VAT, income tax, consumption tax, fines, fees
-- **Social Insurance — $1.67T (29%)** — Pensions, medical, unemployment, work injury
-- **Gov. Funds — $862B (15%)** — Land sales, highway tolls, lottery, earmarked levies
-- **State Capital — $94B (2%)** — Central and local SOE profit remittances
+## Taxes
 
-Within the general public budget alone, **net tax revenue** is **$2.43T** (after export VAT rebates) and **non-tax revenue** adds **$621B** — much of that from state asset fees and SOE remittances that would look alien on a US Treasury statement.
+| Tax revenue in the general budget, 2024 | Trillion yuan |
+| --- | ---: |
+| Value-added tax | 6.67 |
+| Corporate income tax | 4.09 |
+| Import VAT and consumption tax | 1.92 |
+| Consumption tax | 1.65 |
+| Individual income tax | 1.45 |
+| All other taxes | 3.65 |
+| Export tax rebates | -1.93 |
 
-## What actually drives the number
+Net tax revenue was 17.50 trillion yuan and non-tax revenue 4.47 trillion. Rebates to exporters are subtracted as their own line, so the other lines are shown before rebates. Domestic value-added tax alone equals 38% of net tax revenue.
 
-Three lines account for more than **40%** of all government revenue:
+## Sources
 
-1. **Domestic VAT** (~$833B, 14.7%) — China's single largest tax, shared 50/50 between Beijing and provinces under the 1994 tax-sharing reform. Down 3.8% in 2024 as consumption and industrial output softened.
-2. **Enterprise employee pension** (~$791B, 13.9%) — premiums from employers and workers plus **~$1.1T in central fiscal subsidies** embedded in the social insurance budget, not the general public ledger.
-3. **Land use rights transfer** (~$676B, 11.9%) — local governments selling 70-year land leases to developers. Down **16%** year over year as the property crisis cut developer demand. This one line is larger than most countries' entire defense budgets.
+[Finance Ministry's 2024 revenue release, as reprinted by Xinhua Finance](https://www.cnfin.com/hg-lb/detail/20250124/4179886_1.html), and [the budget report published by Xinhua](https://www.news.cn/politics/20250313/7878688a4d6c4be0b41f2e6980d9c061/c.html).
 
-After that tier: corporate income tax (~$568B), employee medical insurance (~$329B), state asset monetization fees (~$264B), and individual income tax (~$202B) round out the top eight.
-
-## Central vs local: a split the US does not mirror
-
-The 1994 **分税制** (tax-sharing) reform permanently divided China's revenue geography. VAT and income taxes are shared; import duties and most consumption taxes are **100% central**; land sales, deed taxes, and most property levies are **almost entirely local**.
-
-That is why land sales collapsed in 2024 but Beijing's core tax lines held up better — local governments bore the property downturn directly, while the center still collected import VAT, tariffs, and tobacco excise.
-
-Each row in the chart includes an estimated central vs local split based on MOF collection patterns.
-
-## How this differs from the United States
-
-Americans usually think of "government revenue" as **federal receipts** (~$4.9T in FY2024) plus separate state and local taxes (~$2.3T combined). China's **$5.68T figure already embeds all four national budget systems** — it is closer to a consolidated view of what the Chinese state collects than any single US line item.
-
-Several structural differences stand out:
-
-### 1. Land finance has no US equivalent at this scale
-
-**~$676B** from land lease sales sits in the government funds budget — roughly **78% of that entire budget**. US local governments rely on **property tax** (annual levy on assessed value), not the sale of 70-year land rights to developers. China's model tied local infrastructure spending to a property boom; when that boom ended, land revenue fell 16% while Washington's tax base looked different.
-
-### 2. Social insurance is a separate fiscal universe
-
-China's **$1.67T social insurance budget** is a standalone ledger — enterprise pensions, government employee pensions, urban and rural medical funds, unemployment, and work injury. Premiums and employer contributions flow in; Beijing also sends **direct fiscal subsidies** (e.g. ~$115B into the enterprise pension fund alone in 2024).
-
-In the US, **payroll taxes** (Social Security and Medicare) are collected by the federal government and credited to trust funds, but they appear in unified federal budget presentations. Medicare and Social Security are not separate "budget systems" with their own MOF-style execution reports. China's four-budget architecture makes the **scale of social contributions visible as its own fiscal pillar** — nearly 30% of all state revenue.
-
-### 3. The state owns the economy's commanding heights — and collects rent
-
-The **State Capital budget** ($94B) captures dividends and profit income from central SOEs — tobacco, oil, telecom, power, construction. Separately, the general public budget records **~$87B in SOE remittances** and **~$264B in state asset and resource use fees** as non-tax revenue.
-
-The US federal government collects corporate income tax (~$530B FY2024) from all corporations, public and private. It does **not** operate a parallel pipeline where the Treasury directly absorbs profits from hundreds of centrally controlled firms in tobacco, energy, and telecom — because those firms are private. China's fiscal architecture treats **state corporate ownership as a revenue line**, not just a regulatory relationship.
-
-### 4. VAT-first vs income-tax-first
-
-**Domestic VAT** alone is ~17% of China's general public tax haul. The US has **no federal VAT**; state sales taxes total roughly $500B across all states. China's consumption tax architecture front-loads revenue at production and import stages, producing a tax base that tracks industrial output as much as household spending.
-
-Corporate income tax (~$568B in China vs ~$530B federal in the US) looks comparable in dollars, but China's CIT is split 60/40 central/local and heavily influenced by SOE and property-sector cycles.
-
-### 5. One MOF, four books — vs federalism without a consolidated view
-
-The US fiscal picture requires adding **federal + 50 state + thousands of local** jurisdictions, each with different accounting standards, and even then land-lease finance and SOE dividends do not exist at China's scale.
-
-China's MOF publishes **four budget execution reports** that sum to a single national operating total. That transparency is unusual — and it reveals revenue streams (land, SOE, social premiums) that are **economically material but invisible** in a US Treasury-only framing.
-
-## What is missing from this total
-
-This dataset is **operating revenue only**. It excludes **¥49,000B (~$680B) in bond proceeds** from special treasury and ultra-long bonds issued in 2024 — financing inflows, not recurring receipts.
-
-It also excludes **off-balance local government financing vehicle (LGFV) activity**, hidden subsidies, and quasi-fiscal credit — the shadow balance sheet that makes China's true fiscal footprint larger than MOF tables alone.
-
-## How to use the chart
-
-- **Bar width** = each line's share of the full **$5.68T** total across all four budgets
-- **Bar color** = which budget system the revenue belongs to
-- **Hover** any row for analyst commentary, central/local split, and 2024 context
-
-## Methodology
-
-All figures from MOF **2024 budget execution reports** (published March 2025). Source amounts in **亿元** (CNY 100M). Converted to **2025 USD** at **¥7.2/$** (2024 annual average). Line items normalized to official MOF totals (¥219,702B general public · ¥62,090B gov. funds · ¥6,783B state capital · ¥120,135B social insurance). Export VAT rebates netted from gross positive tax lines. US comparison figures from CBO FY2024 actuals and Census state/local summary for orientation — not a strict apples-to-apples consolidation.`,
+**Corrected December 23, 2026:** an earlier version gave totals in the wrong unit, ten times too large, and understated several taxes by spreading the export rebate across them.`,
     category: "Politics",
-    imageUrl: "/images/finance-china-state-revenue-hero-v2.png",
-    imageAlt: "Breaking down China's state revenue — yuan, gold, and sovereign fiscal power",
+    imageUrl: "/images/politics-china-fiscal-revenue-all-budgets-2024-v2-hero.png",
+    imageAlt: "Bar chart of China's government revenue by budget",
     publishedAt: "2026-07-06T01:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
-    visualization: "china-fiscal-revenue",
-    layout: "canvas",
+    visualization: "china-fiscal-revenue",
   },
   {
     id: "ccp-nomenklatura",
     slug: "ccp-nomenklatura-hierarchy-2026",
-    title: "Inside the CCP's Nomenklatura — From 2,300 Delegates to 7 Power Brokers",
-    excerpt:
-      "From 2,300 National Congress delegates to the seven-member Politburo Standing Committee — an interactive map of who holds power, what they control, and how the Party staffs the Chinese state.",
-    content: `## Methodology
-
-Leadership roster compiled from CRS IF12505 (Apr 2026), 20th Central Committee plenum records, and official state media as of **April–July 2026**. Status flags reflect publicly reported investigations and expulsions. Employee headcount and budget estimates in the source research use MOHRSS civil-service statistics, IISS military data, and MOF central department reports where available.`,
+    title: "Withdrawn: China's party and government leadership chart",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Politics",
-    imageUrl: "/images/politics-ccp-nomenklatura-hero.png",
-    imageAlt: "CCP nomenklatura hierarchy — from National Congress delegates to the seven-member Politburo Standing Committee",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-07-06T00:00:00Z",
-    featured: true,
-    visualization: "ccp-nomenklatura",
-    layout: "canvas",
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "The chart showed officials who had been expelled or replaced as still in office, and we could not check all of the names and posts it listed.",
+    },
   },
   {
     id: "ai-data-centers",
@@ -11705,52 +11380,46 @@ Chief executive's remarks on Alphabet results: [Q3 2025](https://blog.google/com
   {
     id: "deflationary-growth-2025",
     slug: "deflationary-growth-economies-2025",
-    title: "Charted: 18 Economies That Grew in 2025 While Prices Fell",
+    title: "Charted: 11 Economies That Grew While Prices Fell in 2025",
     excerpt:
-      "Real GDP expanded and CPI YoY went negative — from China and Taiwan to Ireland and Hong Kong. 18 sourced economy records challenge the idea that growth requires inflation.",
-    content: `## Growth without inflation?
+      "Niger, Chad and Fiji saw the largest price falls among economies that also grew, in World Bank data.",
+    content: `In World Bank data, **11 economies** had both a growing economy and falling consumer prices on average in 2025. The falls were mostly small: in 8 of them prices fell by less than 1%.
 
-Textbook macroeconomics links **strong GDP growth** to **rising prices** — demand pulls output up, wages follow, and CPI climbs. 2025 broke that pattern in **18 major economies** where **real GDP grew** while **headline CPI YoY turned negative**.
+## The list
 
-The interactive chart above maps each economy on GDP growth vs CPI deflation, sized by export share of GDP. Hover any point for source attribution and strategy notes.
+| Economy | Consumer prices, % | Real GDP growth, % |
+| --- | ---: | ---: |
+| Niger | -4.45 | 6.89 |
+| Chad | -3.91 | 5.91 |
+| Fiji | -1.38 | 2.52 |
+| Burkina Faso | -0.59 | 5.29 |
+| Palau | -0.42 | 5.96 |
+| Djibouti | -0.31 | 4.85 |
+| Brunei Darussalam | -0.3 | 0.98 |
+| Panama | -0.19 | 4.37 |
+| Bahrain | -0.14 | 3.48 |
+| Thailand | -0.13 | 2.44 |
+| Costa Rica | -0.07 | 4.56 |
 
-## Who made the list?
+Falling prices here means the average price level for 2025 was below that of 2024. It does not mean prices fell every month.
 
-The pattern is not random. **14 of 18** economies in the dataset export more than **50% of GDP**. The fastest growers were not inflation hawks — they were **export-heavy economies cutting prices to grab market share**:
+## What is left out
 
-| Economy | GDP 2025 | CPI YoY | Export share |
-|---------|----------|---------|--------------|
-| Vietnam | +6.5% | −0.1% | 86% |
-| Macao SAR | +5.8% | −0.5% | 85% |
-| China | +5.0% | −0.2% | 19% |
-| Ireland | +4.8% | −0.4% | 125% |
-| Taiwan | +4.6% | −0.3% | 63% |
+The World Bank data does not cover every economy, and Taiwan is one that is missing. It also shows Sri Lanka with growth and a fall in prices of nearly 5%; we left it out because that figure looked unusual and we did not check it against the national index. China's prices were about flat over the year, not lower.
 
-Hong Kong posted the **deepest deflation** (−0.8% CPI) alongside **+2.5% GDP** — rent collapse met re-export trade recovery. Switzerland and Ireland show the European variant: strong franc/euro purchasing power imported disinflation while financial and pharma exports kept output growing.
+## Sources
 
-## Three mechanisms, one theme
+World Bank: [consumer price inflation](https://api.worldbank.org/v2/country/all/indicator/FP.CPI.TOTL.ZG?date=2025&format=json&per_page=400) and [real GDP growth](https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.KD.ZG?date=2025&format=json&per_page=400), as updated in December 2026.
 
-1. **Export pricing wars** — Taiwan semiconductors, Korean memory, Vietnamese assembly: volumes up, unit prices down
-2. **Imported disinflation** — Gulf states, Singapore, Luxembourg: pegged or open economies pass through global goods deflation
-3. **Base-effect normalization** — Thailand, Czech Republic, Poland: energy and food prices fell after 2022–23 spikes while real activity recovered
-
-None of these look like **demand-collapse deflation** (1930s or Japan 1990s). Output expanded. Employment held. Prices fell because producers **chose** to compete on cost.
-
-## Methodology
-
-Records compiled from **IMF WEO Oct 2025**, **World Bank Global Economic Prospects 2025**, **OECD Economic Outlook 2025**, and **national statistics offices**. Inclusion requires **gdpGrowthPct2025 > 0** and **cpiYoYPct2025 < 0** (Dec 2025 vs Dec 2024 unless noted). Rows flag **disclosed** (official final print) vs **estimated** (IMF/OECD projection where national CPI final pending).
-
-## The unintuitive takeaway
-
-Here is the punchline textbooks skip: in 2025, **deflation was not the villain — it was the weapon**. The economies that grew fastest did not inflate their way to prosperity; they ** grew by getting cheaper**. Export champions from Vietnam to Taiwan treated falling prices as a **competitive strategy**, not a symptom of collapse — undercutting rivals, filling shipping containers, and letting volume make up for margin. So the next time someone says you cannot have growth without inflation, ask which century's supply chain they are modeling — because 18 countries just did exactly that, and their factories were running overtime while CPI printed red.`,
+**Rewritten December 23, 2026:** most economies in an earlier version did not have falling prices in 2025.`,
     category: "Economics",
-    imageUrl: "/images/economics-deflationary-growth-economies-2025-hero.png",
+    imageUrl: "/images/economics-deflationary-growth-economies-2025-v2-hero.png",
     imageAlt:
-      "Deflationary growth economies 2025 — scatter chart of GDP growth versus falling CPI across 18 export-heavy countries",
+      "Bar chart of economies with falling prices and growing output",
     publishedAt: "2026-07-11T03:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
-    visualization: "deflationary-growth-2025",
-    layout: "canvas",
+    visualization: "deflationary-growth-2025",
   },
   {
     id: "brokerage-bonuses",
@@ -11771,70 +11440,62 @@ Here is the punchline textbooks skip: in 2025, **deflation was not the villain �
   {
     id: "subsidies-tariffs",
     slug: "us-industrial-subsidies-vs-tariffs-30-years",
-    title: "Charted: 30 Years of US Industrial Subsidies vs Tariff Revenue",
+    title: "Charted: U.S. Customs Duties Were More Than Twice Federal Subsidies in 2025",
     excerpt:
-      "From farm bills to CHIPS and IRA: how much Washington spends distorting markets through subsidies and tax breaks — and whether tariff collections are starting to catch up.",
-    content: `## Two sides of industrial policy
+      "Duties reached $268.7 billion in 2025. They had exceeded subsidies only once before since 1996, in 2019.",
+    content: `U.S. customs duties were **US$268.7 billion** in 2025, more than twice the **US$120.8 billion** of federal subsidies. It was the second year since 1996 in which duties were larger. The first was 2019.
 
-For three decades, the federal government has used two blunt instruments to reshape American industry: **direct subsidy outlays** (grants, loan programs, farm payments) and **industrial tax expenditures** (R&D credits, oil-and-gas preferences, clean-energy credits, manufacturing ITCs). On the other side of the ledger sits **customs-duty revenue** — what importers pay when goods cross the border.
+## Thirty years
 
-The interactive charts above compare both sides in real 2025 US dollars, year by year from 1996 through 2025. Toggle components to isolate BEA outlays, Treasury tax breaks, or housing subsidies.
+| Year | Federal subsidies, US$ billion | Customs duties, US$ billion |
+| --- | ---: | ---: |
+| 1996 | 34.9 | 19.2 |
+| 1997 | 33.4 | 19.6 |
+| 1998 | 35.9 | 19.6 |
+| 1999 | 44.8 | 19.2 |
+| 2000 | 45.3 | 21.1 |
+| 2001 | 51.1 | 20.6 |
+| 2002 | 40.5 | 19.9 |
+| 2003 | 49.0 | 21.5 |
+| 2004 | 46.0 | 23.3 |
+| 2005 | 60.5 | 25.3 |
+| 2006 | 51.1 | 26.7 |
+| 2007 | 47.5 | 28.8 |
+| 2008 | 49.6 | 29.2 |
+| 2009 | 56.9 | 23.1 |
+| 2010 | 54.2 | 28.6 |
+| 2011 | 59.5 | 31.9 |
+| 2012 | 57.6 | 33.5 |
+| 2013 | 59.2 | 35.5 |
+| 2014 | 57.6 | 37.4 |
+| 2015 | 56.7 | 38.1 |
+| 2016 | 61.2 | 37.5 |
+| 2017 | 59.3 | 38.5 |
+| 2018 | 62.7 | 53.3 |
+| 2019 | 72.4 | 77.8 |
+| 2020 | 697.9 | 68.6 |
+| 2021 | 622.9 | 89.1 |
+| 2022 | 127.4 | 102.3 |
+| 2023 | 101.4 | 81.6 |
+| 2024 | 94.9 | 83.6 |
+| 2025 | 120.8 | 268.7 |
 
-## The long subsidy lead
+The spike in 2020 and 2021 came with pandemic support for businesses.
 
-For most of this period, total market-distorting support **far exceeded** tariff collections. In the late 1990s, federal support ran roughly **3.6×** customs duties. Direct outlays and industrial tax breaks were each near **$35–40B** annually — tariffs hovered around **$20B**.
+## What is and is not counted
 
-Tax expenditures did much of the heavy lifting. Treasury estimates for R&D credits, energy preferences (fossil and clean), agriculture deductions, and manufacturing depreciation consistently outpaced visible grant programs. Housing and community-service subsidies also appear in the BEA outlay totals — use the **Industrial (excl. housing)** preset if you want a tighter industrial lens.
+"Federal subsidies" is the Bureau of Economic Analysis (BEA) measure in the national accounts. It does not include tax breaks, loans or every program that might be called industrial policy. Customs duties are all import duties collected, and they are not adjusted for who finally pays them. Neither series is adjusted for inflation.
 
-Over the full 1996–2025 window, total support averaged **3.5×** tariff revenue.
+## Source
 
-## Trade war tariffs
+Bureau of Economic Analysis, [annual national income and product accounts data](https://apps.bea.gov/national/Release/TXT/NipaDataA.txt), series B096RC (federal subsidies) and B235RC (customs duties).
 
-The first major break in the tariff series came in **2018**, when Section 301 duties on China pushed customs revenue up **38%** year over year. By **2019**, tariffs reached **$78B** — the highest level before 2025 — yet total support still exceeded collections by roughly **1.7×**.
-
-Tariffs are a tax on imports; they do not directly subsidize domestic production. But they raise revenue that can, in theory, offset the fiscal cost of industrial support. For most of the 2010s, that offset was modest.
-
-## CHIPS, IRA, and the new industrial stack
-
-**2022** marked a structural shift. The CHIPS and Science Act and Inflation Reduction Act did not create standalone Treasury line items — they flow into shared tax-expenditure buckets:
-
-- **§48D** semiconductor fab ITC → Treasury commerce/manufacturing tax expenditures
-- **IRA** clean-energy credits → Treasury energy tax expenditures
-- **IRA** manufacturing and domestic-content credits → Treasury commerce/manufacturing
-
-From 2022 onward, energy and commerce tax-expenditure toggles show visible ramps as credits take effect. Direct CHIPS manufacturing grants are not included in this dataset — only the tax-credit side is captured here.
-
-## 2025: tariffs overtaking support?
-
-BEA's latest estimate puts **2025** customs duties at **~$265B** under expanded tariff policies — **exceeding total support (~$187B) for the first time in this 30-year window**. That flips the net gap to roughly **−$78B**: tariffs collecting more than subsidies and tax breaks cost, before counting broader fiscal effects.
-
-This is preliminary. BEA tariff estimates move with trade volumes, duty rates, and legal challenges. Support totals also shift as IRA and CHIPS credits ramp and as Congress extends or lets expire existing preferences.
-
-### Pivotal years
-
-- **2005:** Energy Policy Act locks in future energy tax credits; farm outlays spike
-- **2009:** ARRA adds renewable-energy tax credits; tariffs fall with import collapse
-- **2017:** Tax Cuts and Jobs Act reshapes corporate depreciation and energy credits
-- **2018:** Section 301 tariffs on China — first major tariff surge
-- **2020:** COVID recession — tariff collections dip on lower import volumes
-- **2022:** CHIPS Act and IRA enacted — industrial support enters a new era
-- **2025 (est.):** Expanded tariffs exceed total support for the first time
-
-## What to watch next
-
-Three dynamics will define the next chapter:
-
-- **Tariff regime durability:** Court challenges, trade negotiations, and retaliatory duties will move the revenue line faster than subsidy outlays
-- **IRA/CHIPS credit uptake:** Treasury tax-expenditure estimates will rise as fabs come online and clean-energy projects reach COD
-- **Fiscal trade-offs:** If tariffs stay elevated, Congress faces less pressure to offset industrial support with new revenue — or more pressure to expand subsidies to protect domestic firms hit by retaliation
-
-## Methodology
-
-**Subsidy outlays** — BEA federal current expenditure subsidies by function (G17098 housing · G17093 agriculture · G17095 natural resources · G17096 transportation). **Industrial tax expenditures** — U.S. Treasury Tax Expenditure reports, Table 1 industrial categories (R&D, energy, natural resources, agriculture, commerce/manufacturing, transportation). **Tariff revenue** — BEA customs duties (B235RC1A027NBEA). All figures rebased to real 2025 US dollars using US CPI (World Bank FPCPITOTLZGUSA). Tax expenditure subcategories cannot be summed perfectly due to interaction effects (Treasury warning). This measures federal cash flows and revenue foregone, not full economic incidence on consumers or exporters.`,
+**Corrected December 23, 2026:** an earlier version said 2025 was the first year duties exceeded support, which was wrong, and charted tax break figures that did not match the Treasury's own table.`,
     category: "Politics",
-    imageUrl: "/images/politics-subsidies-tariffs-hero.png",
-    imageAlt: "30 years of US industrial subsidies versus tariff revenue — tariffs overtake in 2025",
+    imageUrl: "/images/politics-us-industrial-subsidies-vs-tariffs-30-years-v2-hero.png",
+    imageAlt: "Line chart of federal subsidies and customs duties since 1996",
     publishedAt: "2026-07-05T22:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "subsidies-tariffs",
   },
@@ -11952,7 +11613,9 @@ Of these, Norway had the highest low-carbon share and South Africa relied most o
     title: "Mapped: Who Actually Hosts the World's Refugees — Not Where Headlines Point",
     excerpt:
       "73% of refugees live in low- and middle-income countries — Iran, Türkiye, Colombia, and Uganda outrank the US. Lebanon hosts 1 in 8 residents; Germany is the only top host with no border crisis next door.",
-    content: `## The narrative gap
+    content: `*Note added December 23, 2026: we could not check these figures against the UN Refugee Agency's publication. We fixed three statements that contradicted the post's own numbers.*
+
+## The narrative gap
 
 Most Western audiences assume refugees cluster in wealthy destination countries — Germany, the United States, or EU border states. UNHCR's **Global Trends 2024** report tells a different story: at end-2024, **73%** of refugees and other people in need of international protection lived in **low- and middle-income countries**, and **67%** stayed in countries **neighbouring** their homeland.
 
@@ -11975,8 +11638,8 @@ The five largest hosts at end-2024 were not EU members or the United States:
 Absolute headcount understates strain. Relative to national population:
 
 - **Lebanon — 1 in 8** residents is a refugee or person in need of international protection (755,400 registered Syrians plus other nationalities; government estimates are higher)
-- **Chad — 1 in 16** — absorbing Sudan's war across a desert border
-- **Jordan — 1 in 18** — 611,500 Syrian refugees on top of 2.4 million Palestine refugees under UNRWA
+- **Chad — about 1 in 18** — absorbing Sudan's war across a desert border
+- **Jordan — about 1 in 19** — 611,500 Syrian refugees on top of 2.4 million Palestine refugees under UNRWA
 - **Uganda — 1 in 27** — one of the world's most generous refugee policies, on a low-income budget
 
 The **United States** hosted roughly **435,000** refugees under UNHCR mandate at end-2024 — about **1 in 790** residents. **Australia** hosted **29,500** — roughly **1 in 900**.
@@ -11996,7 +11659,7 @@ High-income countries account for roughly **64% of global GDP** but hosted only 
 
 - **Latin America** absorbed the Venezuelan exodus: Colombia, Peru, Brazil, Chile, and Ecuador together host millions under temporary-protection frameworks
 - **East Africa and the Sahel** carry South Sudanese, Sudanese, and Somali displacement — often in camps with minimal international funding
-- **Europe's role** is real but narrower than perceived: Germany and Poland host large Ukrainian populations, but EU-wide totals are still below Iran or Türkiye alone
+- **Europe's role** is real but narrower than perceived: Germany and Poland host large Ukrainian populations
 - **Neighbouring-country hosting** persists: 67% of refugees remain next to their country of origin, consistent with a decade of UNHCR reporting
 
 ## What changed in 2024

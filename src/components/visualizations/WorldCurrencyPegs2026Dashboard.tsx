@@ -18,7 +18,7 @@ import {
 // smoke-marker: World currency pegs — anchor view
 
 type MapMode = "anc" | "imf";
-type SortKey = "c" | "iso" | "anc" | "kind" | "since" | "vol" | "status";
+type SortKey = "c" | "iso" | "anc" | "kind" | "since" | "status";
 type RegionId = (typeof MAP_REGIONS)[number]["id"];
 
 const NAVY_BG = "#0f1629";
@@ -107,15 +107,6 @@ function paintFor(name: string, pegByName: Map<string, Peg>): { peg: Peg | null;
     return { peg: null, kind: "euro", anc: "EUR", status: "Floating union", rate: "Euro-area member — euro floats as a bloc", dual: false };
   }
   return null;
-}
-
-function volLabel(p: Peg): string {
-  if (p.vol == null) return "—";
-  if (p.vq === "z") return "0%";
-  const n = p.vol >= 10 ? p.vol.toFixed(1) : p.vol.toFixed(2);
-  if (p.vq === "n") return `~${n}%`;
-  if (p.vq === "x") return "—";
-  return `${n}%`;
 }
 
 function buildPegByName(rows: Peg[]): Map<string, Peg> {
@@ -472,7 +463,6 @@ function DetailTable({ rows }: { rows: Peg[] }) {
               {header("kind", "Peg kind")}
               <th className="sticky top-0 px-2 py-1.5 text-left text-[11px] font-semibold uppercase tracking-wider" style={{ color: INK_MUTED, background: NAVY_DEEP, borderBottom: `1px solid ${NAVY_BORDER}` }}>Rate</th>
               {header("since", "Since")}
-              {header("vol", "5y vol", "right")}
               {header("status", "Status")}
               <th className="sticky top-0 px-2 py-1.5 text-left text-[11px] font-semibold uppercase tracking-wider" style={{ color: INK_MUTED, background: NAVY_DEEP, borderBottom: `1px solid ${NAVY_BORDER}` }}>Notes</th>
             </tr>
@@ -501,7 +491,6 @@ function DetailTable({ rows }: { rows: Peg[] }) {
                 </td>
                 <td className="px-2 py-1.5 font-mono text-[11px]" style={{ color: INK, borderBottom: `1px solid ${NAVY_BORDER}` }}>{r.rate}</td>
                 <td className="px-2 py-1.5 font-mono text-[11px]" style={{ color: INK_MUTED, borderBottom: `1px solid ${NAVY_BORDER}` }}>{r.since}</td>
-                <td className="px-2 py-1.5 text-right font-mono text-[11px]" style={{ color: INK, borderBottom: `1px solid ${NAVY_BORDER}` }}>{volLabel(r)}</td>
                 <td className="px-2 py-1.5" style={{ borderBottom: `1px solid ${NAVY_BORDER}` }}>
                   <span
                     className="inline-flex items-center gap-1 rounded px-1.5 py-0.5 text-[10px] font-medium"
@@ -581,9 +570,9 @@ export function WorldCurrencyPegs2026Dashboard() {
         </div>
       </div>
       <div className="rounded-xl border p-4 shadow-sm" style={{ background: NAVY_BG, borderColor: NAVY_BORDER }}>
-        <h4 className="mb-1 text-base font-semibold" style={{ color: INK }}>Country table — full IMF AREAER 2023 universe</h4>
+        <h4 className="mb-1 text-base font-semibold" style={{ color: INK }}>Country table</h4>
         <p className="mb-3 text-xs" style={{ color: INK_MUTED }}>
-          {PEGS.length} rows. Sort by clicking any header; filter by anchor, kind, status, or region. 5y vol is annualized stdev of daily log returns vs the listed anchor, Sep 2021–Sep 2026.
+          {PEGS.length} rows. Sort by clicking any header; filter by anchor, kind, status, or region.
         </p>
         <DetailTable rows={PEGS} />
       </div>

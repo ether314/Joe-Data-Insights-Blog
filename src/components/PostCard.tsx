@@ -2,11 +2,7 @@ import Link from "next/link";
 import type { Post } from "@/types/post";
 import { formatPostDate } from "@/lib/utils";
 import { PostImage } from "./PostImage";
-import { CcpNomenklaturaThumbnail } from "./visualizations/CcpNomenklaturaThumbnail";
-import { ChinaFiscalRevenueThumbnail } from "./visualizations/ChinaFiscalRevenueThumbnail";
-import { SubsidiesTariffsThumbnail } from "./visualizations/SubsidiesTariffsThumbnail";
 import { RefugeeHostingBurdenThumbnail } from "./visualizations/RefugeeHostingBurdenThumbnail";
-import { DeflationaryGrowth2025Thumbnail } from "./visualizations/DeflationaryGrowth2025Thumbnail";
 
 interface PostCardProps {
   post: Post;
@@ -43,20 +39,8 @@ function PostThumbnail({
     );
   }
 
-  if (post.visualization === "subsidies-tariffs") {
-    return <SubsidiesTariffsThumbnail />;
-  }
-  if (post.visualization === "ccp-nomenklatura") {
-    return <CcpNomenklaturaThumbnail />;
-  }
-  if (post.visualization === "china-fiscal-revenue") {
-    return <ChinaFiscalRevenueThumbnail />;
-  }
   if (post.visualization === "refugee-hosting-burden") {
     return <RefugeeHostingBurdenThumbnail />;
-  }
-  if (post.visualization === "deflationary-growth-2025") {
-    return <DeflationaryGrowth2025Thumbnail />;
   }
   return (
     <PostImage
