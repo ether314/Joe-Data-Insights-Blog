@@ -27,6 +27,7 @@ const nobel = await load("nobel-ages");
 const lakes = await load("lake-levels");
 const hurricanes = await load("hurricane-season");
 const federal = await load("federal-rules");
+const mailData = await load("mail-volume");
 const contractData = await load("contract-months");
 const recallData = await load("product-recalls");
 
@@ -279,7 +280,12 @@ function contractsHero() {
   return frame("The September Rush", "Federal contract dollars by month, fiscal 2025 (October to September)", [], columns(contractData.ALL.at(-1).months.map((v) => ({ v })), [["v", BLUE]], ["Oct", "Sep"]));
 }
 
+function mailHero() {
+  return frame("The Letter Recedes", "U.S. first-class mail, 1926 to 2025", [], columns(mailData.FIRST_CLASS.map((v) => ({ v: v.millions ?? 0 })), [["v", BLUE]], ["1926", "2025"]));
+}
+
 const HEROES = {
+  "transport-logistics-first-class-mail-lowest-since-1960s": mailHero,
   "economics-federal-contract-spending-september-rush": contractsHero,
   "industry-consumer-product-recalls-most-since-2007": recallsHero,
   "politics-federal-final-rules-fewest-since-1995": rulesHero,
