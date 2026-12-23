@@ -60,7 +60,7 @@ const POSTS = [
   },
   {
     slug: "usda-honey-bee-colony-loss-versus-almond-pollination-acres-2026",
-    marker: "Winter loss vs almond acres",
+    marker: "Honey bee losses and almond acres",
     forbidden: "Loading interactive charts",
   },
   {
@@ -70,7 +70,7 @@ const POSTS = [
   },
   {
     slug: "uscis-n-400-pending-forms-versus-completions-2026",
-    marker: "Headline — pending 393,563 → 648,583",
+    marker: "Citizenship applications awaiting decision",
     forbidden: "Loading interactive charts",
   },
   {
@@ -80,7 +80,7 @@ const POSTS = [
   },
   {
     slug: "va-disability-claims-pending-versus-average-days-to-complete-2026",
-    marker: "Pending vs days-to-complete",
+    marker: "VA disability claims and backlog",
     forbidden: "Loading interactive charts",
   },
   {
@@ -160,7 +160,7 @@ const POSTS = [
   },
   {
     slug: "us-pet-owning-households-versus-veterinary-cpi-2026",
-    marker: "Pet households vs veterinary CPI",
+    marker: "Vet prices and pet ownership",
     forbidden: "Loading interactive charts",
   },
   {
@@ -256,7 +256,7 @@ const POSTS = [
   },
   {
     slug: "us-spent-fuel-in-wet-pools-versus-dry-cask-inventory-2026",
-    marker: "Pool 42,037 vs dry 48,926 MTiHM",
+    marker: "Spent fuel in pools and dry casks",
     forbidden: "Loading interactive charts",
   },
   {
@@ -271,7 +271,7 @@ const POSTS = [
   },
   {
     slug: "usps-cost-coverage-by-product-class-2026",
-    marker: "Cost coverage % by class",
+    marker: "Postal cost coverage by class",
     forbidden: "Loading interactive charts",
   },
   {
@@ -296,7 +296,7 @@ const POSTS = [
   },
   {
     slug: "usps-first-class-decline-versus-shipping-packages-2026",
-    marker: "Piece mix vs revenue mix",
+    marker: "First-Class Mail and packages",
     forbidden: "Loading interactive charts",
   },
   {

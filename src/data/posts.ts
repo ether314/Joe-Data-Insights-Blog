@@ -640,95 +640,58 @@ U.S. Bureau of Labor Statistics consumer price index, series for [insurance](htt
     id: "usda-honey-bee-colony-loss-versus-almond-pollination-acres-2026",
     slug: "usda-honey-bee-colony-loss-versus-almond-pollination-acres-2026",
     title:
-      "Winter Colony Loss Hit 40% as Almond Acres Still Need ~2.8M Rented Hives",
+      "Charted: Honey Bee Winter Losses Eased After a Record Year",
     excerpt:
-      "BIP/AIA winter loss reached 40.2% in 2024–25 while California almond bearing acres held near 1.39 million. At a conventional 2 colonies per acre, implied hive demand (~2.78M) now exceeds the USDA Jan-1 U.S. stock (~2.63M).",
+      "Beekeepers lost an estimated 30.3% of colonies over winter 2025–26, against 40.2% a year earlier.",
     category: "Food & Agriculture",
     themeId: "usda-honey-bee-colonies",
     imageUrl:
-      "/images/food-agriculture-usda-honey-bee-colony-loss-versus-almond-pollination-acres-2026-hero.png",
+      "/images/food-agriculture-usda-honey-bee-colony-loss-versus-almond-pollination-acres-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic almond orchard rows meeting migratory hive stacks, amber acreage area and rose winter-loss line overlay, Visual Capitalist-style editorial thumbnail",
+      "Bar chart of honey bee colony losses in two survey years",
     publishedAt: "2026-08-30T20:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization:
       "usda-honey-bee-colony-loss-versus-almond-pollination-acres-2026",
     layout: "default",
     format: "explainer",
-    content: `Every February, California's Central Valley becomes the largest temporary livestock market in American agriculture. Almond bloom still depends on rented honey bee colonies trucked in from across the country. The interactive dashboard above asks a narrow question with two public clocks: **how high are winter and annual colony loss rates**, and **how large is the almond acreage that still needs those rented hives**?
+    content: `U.S. beekeepers lost an estimated **30.3%** of their honey bee colonies over the winter of 2025–26, down from a record **40.2%** a year earlier.
 
-The latest prints do not line up comfortably. The 2024–25 national survey from Auburn University and the Apiary Inspectors of America (continuing the Bee Informed Partnership / AIA loss series) estimated **40.2%** winter loss and **55.6%** annual loss — record or near-record mortality rates. USDA NASS, meanwhile, put California **bearing almond acres at 1.39 million** for the 2025 crop. At the industry's conventional stocking rate of about **two colonies per acre**, that acreage implies roughly **2.78 million** hives for a single crop. USDA NASS counted only about **2.63 million** U.S. colonies on January 1, 2025 for operations with five or more colonies. Loss rates and pollination demand are not the same series — but they now collide in the same winter window.
+## Losses in the last two survey years
 
-## Two clocks that share one February
+| Share of colonies lost, % | 2024–25 | 2025–26 |
+| --- | ---: | ---: |
+| Summer | 28.3 | 23.3 |
+| Winter | 40.2 | 30.3 |
+| Full year | 55.6 | 39.9 |
 
-Colony **loss rates** from BIP / AIA are mortality rates, not population change. Beekeepers can lose a third of their stock over winter and still enter almond bloom with a rebuilt inventory if they split, buy packages, or import queens aggressively in the preceding months. High loss therefore does not automatically mean fewer colonies on January 1 — it means more replacement work, more cash burn, and more fragile logistics before the first Nonpareil flowers open.
+A survey year runs from April to April. The figures come from beekeepers who answer a voluntary survey, and have wide margins of error. A loss rate is a death rate, not the change in the number of colonies, because beekeepers replace lost colonies.
 
-Almond **bearing acres** are a slower clock. USDA NASS California almond tables show bearing acreage climbing from **950,000** in 2015 to **1.39 million** by 2025 — about a **46%** increase in a decade. Nonbearing plantings have slowed from the mid-2010s boom, but the bearing base that must be pollinated each February remains near its peak. Conventional mature orchards still budget roughly **two hives per acre**; heavier set targets and older varieties can push toward **2.5**. Newer self-fertile plantings can lean lower, which is why the dashboard's stocking ladder shows **1.5 / 2.0 / 2.5** scenarios rather than a single official "hive census."
+## The number of colonies
 
-The policy and market question is whether **rising acreage that still needs rented bees** is compatible with **winter loss rates that keep clearing the ~20–22% "acceptable" threshold** beekeepers themselves report in the same surveys.
+| First day of | Colonies, millions |
+| --- | ---: |
+| Jan 2025 | 2.64 |
+| Apr 2025 | 2.88 |
+| Jul 2025 | 3.12 |
+| Oct 2025 | 2.95 |
+| Jan 2026 | 2.81 |
+| Apr 2026 | 2.84 |
 
-## Winter loss versus the almond acreage ramp
+The U.S. Department of Agriculture counts operations with five or more colonies. The January 2026 count, 2.81 million, was 6% higher than a year before.
 
-Pair each winter season with the almond bloom that follows:
+## Almonds
 
-| Bloom year | Winter season | Winter loss | Annual loss | CA bearing acres (000s) | Implied demand @ 2/acre (M) | U.S. Jan-1 colonies (M) | Demand / stock |
-| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2016 | 2015-16 | 28.1% | 40.5% | 970 | 1.94 | 2.59 | 75% |
-| 2018 | 2017-18 | 30.7% | 40.1% | 1,090 | 2.18 | 2.64 | 83% |
-| 2019 | 2018-19 | 37.7% | 40.4% | 1,180 | 2.36 | 2.67 | 88% |
-| 2021 | 2020-21 | 33.5% | 50.8% | 1,310 | 2.62 | 2.92 | 90% |
-| 2023 | 2022-23 | 37.4% | 48.2% | 1,380 | 2.76 | 2.70 | 102% |
-| 2024 | 2023-24 | 37.3% | 55.1% | 1,380 | 2.76 | 2.67 | 103% |
-| 2025 | 2024-25 | 40.2% | 55.6% | 1,390 | 2.78 | 2.63 | 106% |
+California's bearing almond acreage was initially estimated at **1,385,870** acres for 2026, below 1,401,097 in 2025. The Almond Board called it the first fall in decades.
 
-Two patterns stand out. First, **winter loss is volatile** — 21–23% troughs in 2016–17 and 2019–20, then 37%+ peaks in 2018–19, 2022–23, 2023–24, and a new high at **40.2%** in 2024–25. Second, **almond acres are not volatile downward**. Even after soft almond prices in 2022–23 and grower removals of some young plantings, bearing acres stayed glued near **1.38–1.39 million**. The dual-axis panel in the dashboard makes the asymmetry visible: the rose loss line spikes and dips; the teal acreage area only ratchets up.
+If growers rent two colonies per acre, which is a common working assumption and not a measured figure, those acres would need about 2.77 million colonies. That is close to the whole January count.
 
-## When implied demand crossed the national stock
+## Sources
 
-Hive demand here is a **scenario**, not a USDA contract count. Multiply bearing acres by two colonies per acre and you get a February labor ask. Compare that ask with NASS January 1 colony inventories for operations with five or more colonies — the commercial and serious sideline universe that actually moves for almonds.
+Apiary Inspectors of America survey results for [2025–26](https://apiaryinspectors.org/US-beekeeping-survey-25-26) and [2024–25](https://apiaryinspectors.org/US-beekeeping-survey-24-25). USDA National Agricultural Statistics Service, [Honey Bee Colonies](https://esmis.nal.usda.gov/sites/default/release-files/796006/hcny0726.txt). Almond Board of California, [acreage release](https://www.almonds.org/about-us/press-room/bearing-almond-acreage-drops-first-time-decades), using Land IQ estimates.
 
-Through the late 2010s, implied demand usually sat **under** the national Jan-1 stock: about **75–90%** of inventory. From the **2022–23** season onward, the ratio flips above **100%**. That does not mean California literally needs every U.S. colony. It means the conventional stocking math for one crop now exceeds the published national commercial inventory on the date that matters for bloom logistics. Migratory colonies that NASS attributes to California in January are already mostly almond-bound; colonies still sitting in the Dakotas, Florida, or Texas have to move, and replacements after a 40% winter must be built before trucks roll.
-
-The demand-versus-stock panel plots both levels and the share line. The share crossing 100% is the visual headline: almond acres kept their claim on the national hive pool even as loss rates made that pool more expensive to maintain.
-
-## Annual loss is the quieter, harder number
-
-Winter gets the press. **Annual** loss — April to April — is often worse because summer mortality compounds with winter. AIA's 2023–24 survey put annual loss at **55.1%**, then called 2024–25 at **55.6%**. BIP's 2020–21 print was already **50.8%**. Those rates do not mean the national colony count halves each year; they mean commercial operators are continuously replacing stock through splits, packages, and nucs. Replacement capacity is finite, especially when queens, labor, and feed costs jump in the same seasons Varroa and viruses spike.
-
-For almond desks, annual loss matters because it shapes **how many colonies enter fall** — and therefore how brutal the winter rebuild must be before February contracts. A 55% annual mortality environment with 1.39 million bearing acres is a different risk regime from a 40% annual environment with 950,000 acres a decade earlier.
-
-## Stocking rates still decide the gap
-
-Not every acre needs two hives forever. Self-fertile varieties and thinner bloom sets can cut demand. The stocking ladder panel holds 2025 acres fixed and varies colonies per acre:
-
-- **1.5 / acre** → about **2.09M** colonies (~79% of Jan-1 stock)
-- **2.0 / acre** → about **2.78M** (~106%)
-- **2.5 / acre** → about **3.48M** (~132%)
-
-Self-fertile adoption is real but incomplete. As long as the bearing base is dominated by varieties that still rent bees at conventional rates, the **2.0** scenario remains the planning default growers and brokers use. The ladder is there to show how sensitive the "shortage" narrative is to agronomy, not to declare a hard physical shortfall.
-
-## What the scatter does not prove
-
-Plot winter (or annual) loss against almond acres and you will see later years clustering at high acres and high loss. That is **not** evidence that almond acres *cause* colony loss. Almond bloom is a concentrated pesticide, forage, and transport stress window, and researchers debate its contribution relative to Varroa, viruses, nutrition, and weather. This post does not estimate a causal elasticity. It documents **coincidence under constraint**: the crop that rents the largest share of U.S. commercial colonies is near peak acreage in the same winters when survey mortality is near peak.
-
-Treat the scatter as a risk map for logistics desks — high-acre, high-loss years are the ones where pollination pricing and trucking scramble hardest — not as a regression claim.
-
-## Caveats and source boundaries
-
-Several boundaries keep the story honest:
-
-1. **BIP / AIA loss rates are survey totals**, not a census. Coverage is a minority of colonies (often mid-teens percent of the honey-producing inventory). Bootstrapped confidence intervals are wide in recent years.
-2. **NASS Honey Bee Colonies** covers operations with **five or more** colonies and uses a different questionnaire than BIP. Jan-1 totals are the right stock anchor for commercial logistics, but they are not identical to BIP's "colonies at risk" denominators.
-3. **Implied hive demand** assumes a uniform 2 colonies per acre. Actual contracts vary by variety, bloom density, and grower preference. Self-fertile acres pull the true aggregate below the 2.0 line; heavy-set contracts push it above.
-4. **Loss ≠ inventory decline.** High mortality with aggressive replacement can leave Jan-1 counts roughly flat — which is exactly what the long NASS series shows around **2.6–2.9 million**. The stress shows up in costs and fragility, not always in the headline colony total.
-5. **California acres are not national pollination demand.** Almonds dominate the February peak, but other crops rent bees later. This piece isolates almonds because they set the winter bottleneck.
-
-Sources for the dashboard and table: USDA NASS California Almond Forecast (May 2025 acreage), USDA NASS Honey Bee Colonies reports (Jan-1 inventories), and BIP / AIA published national total loss rates through the 2024–25 survey.
-
-## Why the dual series still matters
-
-If winter loss had drifted back toward the long-run average near **29%** while acres held, the story would be "expensive but manageable replacement." If acres had rolled over while losses spiked, the story would be "beekeeping stress without a growing February ask." The uncomfortable case is the one in the data: **acres near peak, losses at records, and a 2-per-acre demand scenario that now exceeds the published Jan-1 national stock**. That is the chart pair the dashboard is built to keep in view — not as panic copy, but as a measurable tension between a perennial crop's pollination math and a livestock system that must remake itself every year before the first almond bloom.
-`,
+**Corrected December 23, 2026:** an earlier version stopped at 2024–25 and said almond acreage only rises.`,
   },
   {
     id: "domestic-passenger-yield-versus-load-factor-2026",
@@ -813,86 +776,58 @@ Bureau of Transportation Statistics, [domestic load factor, all U.S. and foreign
     id: "uscis-n-400-pending-forms-versus-completions-2026",
     slug: "uscis-n-400-pending-forms-versus-completions-2026",
     title:
-      "N-400 Backlog: Pending Naturalization Forms Hit 660k as Quarterly Completions Lag Receipts",
+      "Charted: 826,000 Citizenship Applications Were Awaiting a Decision",
     excerpt:
-      "USCIS civilian N-400 pending inventory climbed from 393,563 in FY2024 Q1 to 648,583 by FY2026 Q2 — a 65% rise — while quarterly completions in that window repeatedly fell short of receipts and median processing time stretched from 4.7 to 7.4 months.",
+      "Pending civilian applications rose from 524,972 in September 2025 to 826,104 in September 2026 as quarterly decisions fell.",
     category: "Politics",
     themeId: "uscis-naturalization-backlog",
     imageUrl:
-      "/images/politics-uscis-n-400-pending-forms-versus-completions-2026-hero.png",
+      "/images/politics-uscis-n-400-pending-forms-versus-completions-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic USCIS naturalization queue with rising amber pending bars and teal completion flow lines, Visual Capitalist-style editorial data visualization",
+      "Bar chart of citizenship applications awaiting a decision by quarter",
     publishedAt: "2026-08-31T06:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "uscis-n-400-pending-forms-versus-completions-2026",
     layout: "default",
-    content: `Every naturalization story eventually lands on Form N-400 — the Application for Naturalization. For applicants, the form is a threshold: English and civics tests, biometrics, interviews, and the oath ceremony. For agency desks, it is inventory math. **Receipts** add cases to the queue. **Completions** — USCIS counts approvals and denials together in its quarterly workload tables — remove them. **Pending** is the stock left at the end of each fiscal quarter.
+    content: `On September 30, 2026, **826,104** civilian applications for U.S. citizenship were awaiting a decision, up from **524,972** a year earlier. U.S. Citizenship and Immigration Services (USCIS) decided **58,453** in the latest quarter and received **155,074**.
 
-The question this cut asks is blunt: **did pending N-400 inventory fall as completions rose, or are receipts still filling the queue?** On the eight quarters USCIS published in its FY2026 Q2 workload file, the answer is the second story. Civilian pending climbed from **393,563** at FY2024 Q1 to **648,583** at FY2026 Q2 — a **65%** increase and the highest point in that published series. Total pending including military naturalization categories reached **660,692**. Quarterly completions in FY2026 Q2 (**95,990** civilian) trailed receipts (**135,586**). Median processing time stretched from **4.7** months at FY2024 Q4 to **7.4** months at FY2026 Q2. The interactive dashboard above maps the dual path of pending versus completions, receipts-versus-outflows flow, military stack, annual fiscal-year context, processing-month drift, a field-office scatter cloud, and denial-share composition so readers can see when the queue drained — and when it refilled anyway.
+## Five quarters
 
-## Two clocks that do not always agree
-
-Pending inventory and quarterly completions are related but not synchronized. A quarter with strong completions can still leave pending higher if receipts arrive faster. Conversely, completions can dip while pending inches up because cases age in place awaiting interview slots, security checks, or post-adjudicative updates.
-
-USCIS publishes N-400 workload in its **Immigration and Citizenship Data** quarterly extracts — the same files Congress mandated in the Consolidated Appropriations Act reporting line for form-level receipts, approvals, denials, pending counts, and processing times. The FY2026 Q2 file (quarterly_all_forms_fy2026_q2_v1.xlsx) carries eight fiscal quarters for civilian Application for Naturalization, from FY2024 Q1 through FY2026 Q2. (FY2024 Q2 is absent from that published slice — a gap readers should note when comparing year-over-year quarters.)
-
-| Fiscal quarter | Received | Completions | Pending | Median processing |
+| Quarter | Received | Decided | Pending at end | Median months to decide |
 | --- | ---: | ---: | ---: | ---: |
-| FY2024 Q1 | 191,731 | 196,401 | 393,563 | 5.2 mo |
-| FY2024 Q4 | 271,180 | 220,503 | 507,412 | 4.7 mo |
-| FY2025 Q3 | 245,879 | 260,025 | 519,918 | 5.5 mo |
-| FY2026 Q2 | 135,586 | 95,990 | 648,583 | 7.4 mo |
+| Jul–Sep 2025 | 236,898 | 233,528 | 524,972 | 5.7 |
+| Oct–Dec 2025 | 247,840 | 161,618 | not available | not available |
+| Jan–Mar 2026 | 135,586 | 95,984 | 648,583 | 7.4 |
+| Apr–Jun 2026 | 140,179 | 67,565 | 727,371 | 9.5 |
+| Jul–Sep 2026 | 155,074 | 58,453 | 826,104 | 12.1 |
 
-The table’s asymmetry is the headline. Only **FY2024 Q3** and **FY2025 Q3** show completions materially above receipts in the civilian series. **FY2024 Q4** is the inflection: receipts jumped to **271,180** while completions slid to **220,503**, draining net capacity and pushing pending above half a million. After that, pending never retreated below **519,918**, even when individual quarters cleared more cases than they received.
+"Decided" counts approvals and denials. We derived the October to December 2025 receipts and decisions from the year-to-date columns of the next report, and have no pending count for that quarter. Military applications are counted separately: 14,471 were pending on September 30, 2026.
 
-## Annual context: record receipts, softer completions
+## Field offices with the most pending
 
-Quarterly files tell the near-term plumbing. USCIS’s **FY2024 Annual Statistical Report** anchors the longer fiscal-year arc. Agency-wide, USCIS received about **994,100** N-400 filings in FY2024 — **166,500** more than FY2023 — while completing roughly **903,600**, down **74,500** from the prior year. Persons actually naturalized totaled **818,500** in FY2024 versus **878,500** in FY2023, with military naturalizations rising to about **16,300**.
+| Field office | Civilian applications pending, September 30, 2026 |
+| --- | ---: |
+| Dallas | 33,459 |
+| Houston | 32,766 |
+| Chicago | 26,763 |
+| San Jose | 25,878 |
+| San Francisco | 21,434 |
+| Philadelphia | 21,219 |
+| San Antonio | 20,397 |
+| Atlanta | 20,348 |
+| Newark | 20,319 |
+| Seattle | 20,204 |
+| New York | 19,997 |
+| Boston | 19,424 |
 
-That annual pattern mirrors the quarterly stock story: **FY2022** remains the recent peak for completions (**1,075,700**) against **781,200** receipts — a clearance rate above 130% that would shrink any queue if sustained. By FY2024, receipts outran completions again. The annual panel in the dashboard plots receipts, completions, and naturalized persons for FY2020–FY2024 so readers can see the post-pandemic surge and the more recent softening without mistaking one strong quarter for a structural fix.
+A large office handles more applications, so a high count does not by itself mean a longer wait. The file gives no processing time by office.
 
-Receipts respond to eligibility waves — permanent residents who waited the statutory period, mid-decade surges in green-card grants, election-cycle citizenship drives, and fee-policy changes. Completions respond to adjudicator headcount, interview capacity, field-office geography, and policy shifts on interview waivers and evidence requests. When those two response curves diverge, pending is where the tension shows up first.
+## Sources
 
-## Receipts still win most quarters
+USCIS quarterly reports: [all forms, July to September 2026](https://www.uscis.gov/sites/default/files/document/data/quarterly_all_forms_fy2026_q4_v1.xlsx), with earlier quarters in the matching files, and [naturalization applications by field office](https://www.uscis.gov/sites/default/files/document/data/n400_performance_data_fy2026_q4_v1.xlsx).
 
-The flow-balance view is the mechanical heart of the piece. For each quarter, net drain equals completions minus receipts. Positive net drain shrinks inventory; negative net drain adds to pending even if completions are numerically large.
-
-In the civilian series, **FY2024 Q4**, **FY2025 Q1**, **FY2025 Q2**, **FY2025 Q4**, and **FY2026 Q2** all show receipts exceeding completions. FY2026 Q2 is especially stark: completions collapsed to **95,990** — partly a function of quarter length and reporting cutoffs in USCIS’s published tables — while receipts, though lower than peak 2025 quarters, still outpaced outflows by nearly **40,000** cases. Pending jumped **123,591** from FY2025 Q4 to FY2026 Q2, the largest two-quarter rise in the published window.
-
-That is not the profile of a queue that is “healing because completions rose.” It is a queue that **mostly refilled** once receipts reasserted dominance. Completions did rise in several mid-2025 quarters — FY2025 Q2 completions hit **254,306** — but those bursts were not large enough, or not sustained enough, to reverse the half-million-case plateau established after FY2024 Q4.
-
-## Military naturalization: smaller stack, faster clock, same direction
-
-USCIS separates **Application for Naturalization (Military)** in the same quarterly files. Military pending is far smaller — **12,109** at FY2026 Q2 versus **648,583** civilian — but it follows a similar upward path, from **6,882** at FY2024 Q1. Processing times for military categories often read lower (**2.0** months at FY2025 Q1) because statutory expedite authorities and smaller caseloads can shorten the path for service members.
-
-The stacked-bar panel lets readers toggle civilian-only versus total pending. Including military adds roughly **12k** cases at the latest quarter — not the driver of the national story, but relevant for veterans’ advocates tracking whether expedited channels are themselves congested. FY2024 military naturalizations in the annual report rose **34%** year over year even as overall naturalizations fell, underscoring that growth in one channel does not automatically relieve civilian wait months.
-
-## Field offices: where the inventory sits
-
-National pending is an aggregation of field-office queues, and USCIS’s quarterly N-400 by field office files show uneven geography. The dashboard’s office cloud plots pending inventory against median processing months for a FY2025 Q4 snapshot of the largest stacks — **Miami**, **Los Angeles**, **Queens**, **Houston**, and **San Francisco** among the highest pending counts, with San Francisco carrying some of the longest median clocks (**7.8** months in that quarter).
-
-Regional filters in the chart isolate Northeast, Southeast, Midwest, Southwest, and West offices. The spread matters politically: naturalization backlogs are not only a “border state” phenomenon; high-pending offices sit in coastal metros with large immigrant populations and dense interview schedules. When national completions dip, these offices are where applicants feel the delay first — in biometrics reuse timelines, interview reschedules, and oath ceremony batching.
-
-USCIS’s public **processing-times** tool and office-level workload files are the operational companions to the national quarterly tables. This article does not reproduce every office row; it highlights that **pending concentration** and **processing-month dispersion** can widen even when national receipt counts moderate.
-
-## Denials, completions definition, and what “throughput” means
-
-USCIS quarterly **completions** sum approvals and denials — not approvals alone. Denial shares in the civilian series hover around **10–11%** of completions in most quarters, with slight variation. The denial-share panel stacks approved versus denied counts and plots the denial percentage line so readers do not confuse higher completions with higher naturalization rates.
-
-A quarter with more denials still counts as higher completions in USCIS workload accounting because the case left the pending stack. Policy analysts therefore separate **naturalization ceremonies** (persons sworn in) from **case completions** (administrative closure). The annual naturalized-persons line in the FY panel is the closer proxy for citizenship output; quarterly completions are the better proxy for queue drainage.
-
-## Caveats, gaps, and confidence
-
-Several limits bind this analysis. **First**, the published eight-quarter slice omits FY2024 Q2; year-over-year comparisons that skip from Q1 to Q3 understate or overstate seasonal receipt patterns. **Second**, USCIS revises quarterly files when systems reconcile post-adjudicative outcomes; figures here match the FY2026 Q2 v1 extract retrieved in August 2026. **Third**, pending is a stock at quarter-end, not a flow; big oath batches can temporarily lower pending even when underlying receipt pressure persists. **Fourth**, field-office panels sample top pending offices from one quarterly file — useful for geography, not a census of every USCIS site. **Fifth**, processing time is a published median for the form category; individual cases deviate sharply based on interview waivers, Requests for Evidence, and name-check delays. **Sixth**, this cut is Form N-400 only; it does not capture the I-485 adjustment path to citizenship or consular naturalization of children.
-
-DHS **Yearbook of Immigration Statistics** provides longer-run naturalization counts and demographic detail; USCIS annual and quarterly products remain the authoritative source for operational backlog math. Readers comparing this piece to oath-ceremony headlines should align definitions before inferring “backlog cleared.”
-
-## What to watch next
-
-Three levers will shape the next quarterly print. **Receipt seasonality** — FY2024 Q4’s receipt spike shows how election-adjacent filing waves can refill inventory even when adjudication capacity is flat. **Adjudicator and interview capacity** — without sustained completions above **260k** per quarter nationally, pending near **650k** will not unwind quickly. **Processing-time publication** — median months already rebounded from the FY2024 Q4 trough; further increases would signal that aging cases, not just new receipts, are inflating the stock.
-
-For applicants, the practical read is unchanged: eligibility does not guarantee timeliness. For desks tracking immigration operations, the analytic read is sharper: **pending N-400 inventory did not fall because completions rose** in the recent published window. Receipts and completion shortfalls rebuilt the queue to series highs, and the median clock lengthened again. Until completions consistently outpace receipts for several consecutive quarters — the profile seen briefly in FY2022 at the annual level — the naturalization backlog remains in refill mode, not drain mode.
-`,
+**Rewritten December 23, 2026:** an earlier version had field office figures and processing times that did not come from the file it named.`,
   },
   {
     id: "structurally-deficient-bridges-versus-daily-traffic-2026",
@@ -981,87 +916,78 @@ U.S. Department of Transportation, [National Transportation Atlas Database, Nati
     id: "va-disability-claims-pending-versus-average-days-to-complete-2026",
     slug: "va-disability-claims-pending-versus-average-days-to-complete-2026",
     title:
-      "VA Rating Claims: Pending Inventory Fell 42% From Peak as Average Days to Complete Dropped Below 80",
+      "Charted: The VA Disability Claims Backlog Fell Sharply From Its Early 2024 Level",
     excerpt:
-      "VBA Monday Morning Workload Reports show rating-bundle pending claims peaking near 1.10 million in October 2023, a backlog crest of about 418,000 in January 2024, and an August 2026 read of roughly 633,000 pending with average days to complete (FYTD) near 76 — well below the PACT Act surge.",
+      "Claims waiting more than 125 days went from 417,855 on Jan 6, 2024 to 74,448 on September 26, 2026.",
     category: "Politics",
     themeId: "va-disability-claims",
     imageUrl:
-      "/images/politics-va-disability-claims-pending-versus-average-days-to-complete-2026-hero.png",
+      "/images/politics-va-disability-claims-pending-versus-average-days-to-complete-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic editorial showing stacked claim folders fading into a descending timeline of average days, amber backlog bars shrinking beside cyan speed markers, Visual Capitalist-style data aesthetic",
+      "Bar chart of VA disability claims waiting more than 125 days",
     publishedAt: "2026-08-30T21:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization:
       "va-disability-claims-pending-versus-average-days-to-complete-2026",
     layout: "default",
     format: "explainer",
-    content: `The Department of Veterans Affairs rates disability compensation claims on a clock that veterans feel in weeks and Congress tracks in months. Two numbers dominate that clock: **how many rating claims are still pending**, and **how many days, on average, it takes VBA to finish the ones it completes**. After the Honoring our PACT Act of 2022 opened new presumptive toxic-exposure pathways, both series spiked. The question for 2026 is whether the surge left a permanent plateau — or whether inventory and speed have both come back down.
+    content: `On September 26, 2026, the Department of Veterans Affairs (VA) had **670,845** disability rating claims pending, of which **74,448** had waited more than 125 days. VA calls those the backlog.
 
-This cut uses the Veterans Benefits Administration **Monday Morning Workload Report (MMWR)** Rating Bundle for **USA – All Missions Total**, plus the Transformation national end-product view for claim mix. Average days pending (ADP) describes how old the open inventory is; average days to complete (ADC) — month-to-date and fiscal-year-to-date — describes how long finished claims took. A claim is **backlogged** once it has sat in inventory more than **125 days**. Those definitions matter because pending can fall while backlog share rises if the remaining stock is older, and early-month ADC MTD can look artificially fast when few claims have completed yet.
+The backlog was **82.2% smaller** than on Jan 6, 2024, when it stood at 417,855. Pending claims were 38.9% below their Oct 7, 2023 level of 1,098,487.
 
-The interactive dashboard above walks a dual-axis of pending inventory against ADC, the backlog share of pending, a scatter of pending versus ADC FYTD by phase, end-product ladders from peak to latest, original-versus-supplemental mix, and fiscal-year completion totals. The narrative below anchors the same workbook numbers.
+## Selected weeks
 
-## What the PACT Act surge did to the rating bundle
+| Week ending | Pending | Over 125 days | Average days pending | Average days to complete, fiscal year to date |
+| --- | ---: | ---: | ---: | ---: |
+| Sep 30, 2023 | 1,091,853 | 303,307 | 103.3 | 130.4 |
+| Oct 7, 2023 | 1,098,487 | 306,747 | 104.4 | 140.2 |
+| Oct 28, 2023 | 1,094,619 | 297,534 | 107.7 | 151.4 |
+| Nov 25, 2023 | 1,081,910 | 313,028 | 114.4 | 148.6 |
+| Dec 23, 2023 | 1,052,504 | 391,445 | 118.3 | 149.0 |
+| Jan 6, 2024 | 1,048,765 | 417,855 | 122.4 | 149.8 |
+| Jul 6, 2024 | 973,183 | 274,151 | 111.3 | 152.9 |
+| Sep 28, 2024 | 980,156 | 235,962 | 101.0 | 152.1 |
+| Dec 28, 2024 | 950,453 | 256,486 | 104.4 | 139.9 |
+| Jan 18, 2025 | 956,215 | 252,406 | 104.5 | 141.5 |
+| Jul 5, 2025 | 741,577 | 184,186 | 95.5 | 130.4 |
+| Sep 27, 2025 | 634,240 | 134,048 | 86.4 | 121.0 |
+| Jan 3, 2026 | 576,253 | 105,830 | 84.1 | 83.6 |
+| Aug 1, 2026 | 611,453 | 70,529 | 63.9 | 76.8 |
+| Aug 22, 2026 | 632,774 | 71,364 | 62.9 | 76.2 |
+| Sep 26, 2026 | 670,845 | 74,448 | 63.5 | 75.4 |
 
-PACT Act claims did not arrive as a gentle ramp. VBA’s published Rating Bundle inventory climbed from about **709,000** pending in early January 2023 to a series peak of **1,098,487** on **October 7, 2023** — a little more than **1.10 million** open rating-bundle claims. That peak sits roughly **55%** above the January 2023 level in this desk cut. The agency was simultaneously receiving new toxic-exposure filings, completing record volumes, and watching older claims age past the 125-day line.
+These are 16 chosen weeks, not every weekly report, so a higher or lower week may fall between them. Averages for days to complete early in a fiscal year rest on few claims.
 
-Inventory is not the same as backlog. Pending peaked in October 2023; the **backlog** crest arrived later, at **417,855** on **January 6, 2024**, when nearly **40%** of pending claims were older than 125 days. That lag is the aging math: even as total pending started to ease after October, a large cohort crossed the backlog threshold in late 2023 and early 2024. Average days to complete followed a similar delayed crest — ADC MTD printed **158.6 days** on that same early-January 2024 workbook, with ADC FYTD near **150 days**.
+## Claims completed
 
-VA leadership publicly framed the surge as a temporary overload rather than a permanent new normal, citing hiring, automation of rating-bundle steps, and a deliberate choice not to starve non-PACT work. The MMWR series is the ledger that tests that claim: if pending and ADC both compress after the crest, the surge looks like a wave; if either sticks, the wave left a higher waterline.
+| Fiscal year | Claims completed |
+| --- | ---: |
+| FY2023 | 1,981,854 |
+| FY2024 | 2,507,708 |
+| FY2025 | 2,974,067 |
+| FY2026 | 3,073,364 |
 
-## Pending inventory: from 1.10 million to about 633,000
+Each figure is the running total in the last September report we used for that year. VA's fiscal year ends September 30, so the final totals can differ slightly.
 
-By **August 22, 2026**, Rating Bundle pending stood at **632,774** — down **42.4%** from the October 2023 peak. The path was not a straight line. Mid-2024 still showed inventories near **970,000**; December 2024 remained above **950,000**. The steeper descent shows up in 2025: July 2025 pending near **742,000**, September 2025 near **634,000**, and a January 2026 trough around **576,000** before a modest rebound into the low-to-mid 600,000s by late August.
+## What was pending on September 26, 2026
 
-That rebound deserves a caveat. Pending rose from the January 2026 trough even while backlog stayed near decade-low shares. Receipts, seasonal filing patterns, and the mix of supplemental versus original claims can lift inventory without restoring the 2023–2024 backlog crisis. The cleaner story is the peak-to-latest drop: more than **465,000** fewer pending rating-bundle claims than at the October 2023 crest.
+| Type | Pending | Over 125 days |
+| --- | ---: | ---: |
+| Original claims | 164,025 | 32,937 |
+| Supplemental claims | 502,044 | 38,854 |
+| Other | 4,776 | 2,657 |
 
-| Workbook date | Pending | Backlog (>125d) | Backlog share | ADP (days) | ADC FYTD (days) |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| Jan 7, 2023 | 709,131 | 200,456 | 28.3% | 109.4 | 129.9 |
-| Oct 7, 2023 (peak pending) | 1,098,487 | 306,747 | 27.9% | 104.4 | 140.2 |
-| Jan 6, 2024 (peak backlog) | 1,048,765 | 417,855 | 39.8% | 122.4 | 149.9 |
-| Sep 27, 2025 | 634,240 | 134,048 | 21.1% | 86.4 | 121.0 |
-| Aug 22, 2026 (latest) | 632,774 | 71,364 | 11.3% | 62.9 | 76.2 |
+## Sources
 
-The table’s last row is the headline for backlog pressure: **71,364** claims older than 125 days, or about **11.3%** of pending — versus nearly **40%** at the January 2024 crest. Backlog is down **82.9%** from that peak in this series.
+Veterans Benefits Administration, [Monday Morning Workload Reports](https://www.benefits.va.gov/reports/detailed_claims_data.asp), Rating Bundle, national total. The latest used is the [report for September 26, 2026](https://www.benefits.va.gov/REPORTS/mmwr/2026/MMWR-09-26-2026.xlsx).
 
-## Average days to complete after the surge
-
-Did speed improve once the surge crest passed? The FYTD ADC series says yes. Pre-surge January 2023 ADC FYTD was already elevated at about **130 days**. During the crest window it ran near **150 days**. By late FY2025 (September 2025 workbook) ADC FYTD had compressed to about **121 days**, and by August 22, 2026 it printed **76.2 days** — roughly **half** the early-2024 FYTD pace and well below the January 2023 baseline in this cut.
-
-ADC MTD is noisier. Early-month prints can swing when the completion base is thin: the August 1, 2026 workbook showed ADC MTD near **48 days** on only a few hundred month-to-date completions, while August 22 MTD settled near **69 days** on a much larger base. Prefer **ADC FYTD** for fiscal-year speed and mid/late-month ADC MTD for point-in-time reads. Average days pending followed a cleaner descent — from **122 days** at the backlog peak to about **63 days** in late August 2026 — meaning the open inventory is not only smaller but younger.
-
-VA press releases in 2025–2026 have highlighted record-low average processing times and backlog milestones under 100,000 and then under 70,000. The MMWR Rating Bundle numbers in this desk cut are consistent with that direction even when the exact press-round figure and the Rating Bundle All Missions Total differ slightly by scope and as-of date. Treat press headlines as communication; treat the workbook as the reproducible series.
-
-## Completions: record throughput, not a quiet year
-
-Inventory falls for two reasons: fewer receipts, or more completions. The fiscal-year completion totals lean hard on the second. VA reported about **2.49 million** compensation and pension completions in FY2024 and a new record of **3,001,734** in FY2025 — more than **3.0 million** decisions in a single fiscal year. That is not a story of a quiet claims shop waiting out the surge; it is a story of output rising enough to chew through an elevated stock while new PACT-related and non-PACT claims continued to arrive.
-
-Throughput does not automatically mean every veteran’s wait fell evenly. Supplemental entitlement claims dominate the Transformation mix — roughly three-quarters of pending in both the October 2023 peak view and the August 2026 latest view. Original entitlement is a smaller slice of inventory but often a larger share of political attention because it is a veteran’s first rating decision. End-product detail shows EP 020 increase claims still the largest pending bucket, with EP 040 AMA supplemental and EP 110/010 originals carrying higher backlog shares than increase work even after the national backlog collapse.
-
-## End products and original-versus-supplemental mix
-
-At the October 28, 2023 Transformation peak view, EP 020 (increases) alone held about **527,000** pending claims. By August 22, 2026 that bucket was about **269,000**. EP 040 AMA supplemental fell from about **269,000** to about **197,000**; EP 110 originals with seven or fewer issues from about **152,000** to about **87,000**. Survivors (EP 140) and pension originals (EP 180) are smaller absolute stocks but still show backlog-share compression.
-
-The mix pie barely moved in percentage terms: original entitlement near **25%** of pending at peak and about **25%** again in August 2026; supplemental near **74–75%**. Absolute levels fell across the board. That stability is useful: the post-surge inventory is smaller, not a radically different species of claim. What changed more is age structure — backlog shares inside each major EP — more than the original/supplemental composition of the pile.
-
-## Caveats, definitions, and what this desk cut does not claim
-
-Several limits keep the story honest. First, **Rating Bundle USA – All Missions Total** is not identical to every public “claims backlog” press figure; press rooms sometimes cite compensation and pension backlog or other inventory frames. Second, **ADC MTD** early in a month is a thin sample — do not treat a single early-August print as the year’s speed. Third, **completed** counts in MMWR are workload metrics, not grant rates; faster average days do not by themselves say approval rates rose or fell. Fourth, PACT-related versus non-PACT splits appear in separate PACT Act dashboards and can show different average days than the all-missions Rating Bundle average. Fifth, fiscal-year completion totals reset each October 1, so mid-year FYTD completion levels are not comparable to full-year records without that calendar in mind.
-
-This post also does not forecast FY2027 receipts. A new legislative expansion, exam-capacity shock, or systems outage could rebuild inventory even with today’s faster ADC. The evidence in the August 2026 workbook is historical: pending well below the 2023 peak, backlog near an **11%** share of pending, and ADC FYTD near **76 days** after a crest near **150**.
-
-## Reading the dashboard and the bottom line
-
-Use the dual-axis panel for the core question — pending (or backlog) against ADC across the full window, the surge window, or since January 2025. Switch ADC FYTD versus ADC MTD to see how much early-month noise matters. The backlog-share area chart isolates aging pressure. The scatter colors phases from pre-surge through post-recovery. The EP ladder and mix panels show *which* claims remain; the FY completions bars show *how much* output cleared the pile.
-
-**Bottom line:** VBA’s Rating Bundle did absorb a PACT Act–era surge that pushed pending near **1.10 million** and backlog near **418,000**. By late August 2026, pending was about **633,000** (−42% from peak), backlog about **71,000** (−83% from peak), and ADC FYTD about **76 days** — substantially faster than the surge crest and faster than the early-2023 baseline in this series. Average days to complete did fall after the PACT Act surge. The remaining question for veterans is distributional — which end products and which stations still sit above the national average — not whether the national inventory is still stuck at the 2023 peak.`,
+**Corrected December 23, 2026:** an earlier version understated claims completed in fiscal 2023, stopped in August 2026 and included claims about highs and lows that the data used did not show.`,
     keyPoints: [
-      "Rating-bundle pending peaked at 1,098,487 on Oct 7, 2023; latest Aug 22, 2026 read is 632,774 (−42.4%).",
-      "Backlog (>125 days) peaked at 417,855 on Jan 6, 2024 and stood at 71,364 (11.3% of pending) by Aug 22, 2026 (−82.9%).",
-      "ADC FYTD fell from ~150 days near the crest to 76.2 days by Aug 22, 2026 — below the Jan 2023 baseline (~130 days).",
-      "FY2025 completions hit a record 3,001,734 compensation and pension claims, helping chew through elevated inventory.",
+      "670,845 rating claims pending on September 26, 2026",
+      "74,448 had waited more than 125 days",
+      "That backlog was 82.2% below Jan 6, 2024",
+      "3,073,364 claims completed in fiscal 2026 through September 26",
     ],
   },
   {
@@ -2236,83 +2162,60 @@ U.S. Energy Information Administration, [average price of electricity, table 5.3
     id: "us-pet-owning-households-versus-veterinary-cpi-2026",
     slug: "us-pet-owning-households-versus-veterinary-cpi-2026",
     title:
-      "Pet Households Hold Steady While Veterinary CPI Nearly Quadruples",
+      "Charted: Vet Prices Rose Far Faster Than Prices Overall Since 1998",
     excerpt:
-      "AVMA puts dogs in 42.6% of U.S. households and cats in 32.6%. BLS veterinarian-services CPI sits at 393 on a 1997=100 scale versus ~201 for all-items — a 193-point outrun.",
+      "Veterinary service prices rose 260% from 1998 to 2024, against 92% for all consumer prices.",
     category: "Economics",
     themeId: "companion-animal-economy",
     imageUrl:
-      "/images/economics-us-pet-owning-households-versus-veterinary-cpi-2026-hero.png",
+      "/images/economics-us-pet-owning-households-versus-veterinary-cpi-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic hero of dog and cat silhouettes beside a clinic window with amber rising price curves, visualizing pet ownership versus veterinary inflation",
+      "Line chart of veterinary service prices against all consumer prices since 1998",
     publishedAt: "2026-08-30T16:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "us-pet-owning-households-versus-veterinary-cpi-2026",
     layout: "default",
-    content: `The United States is a pet economy. According to the American Veterinary Medical Association’s 2025 Pet Ownership and Demographic Sourcebook, **58.6%** of households — about **77.5 million** homes — keep at least one companion animal. Dogs live in **42.6%** of households (**56.3 million** homes; **87.3 million** animals). Cats live in **32.6%** (**43.1 million** homes; **76.3 million** animals). Those shares answer the first half of the brief: pet ownership is not a niche lifestyle. It is a majority household fact, with dogs still the modal species and cats a large, overlapping second.
+    content: `Prices for veterinary services rose **260%** from 1998 to 2024. Consumer prices overall rose **92%**.
 
-The second half of the brief is a price question. The Bureau of Labor Statistics CPI-U item for **veterinarian services** (series **CUUR0000SS62054**, December 1997 = 100) averaged **393.2** in calendar **2025**. Rebased all-items CPI-U (**CUUR0000SA0**) sits near **200.6** on the same 1997 = 100 scale. That is a **193-point** gap: clinic prices have nearly **quadrupled** since the series began, while the broad urban basket has roughly **doubled**. On a shorter 2019 = 100 window the same story softens but does not reverse — veterinary CPI prints about **147** versus **126** for all-items, a **21-point** post-pandemic outrun.
+Pets are common: in 2025, **58.6%** of U.S. households had one, according to the American Veterinary Medical Association (AVMA).
 
-The dashboard above races those CPI series, fills the gap as an area, plots ownership waves, maps species shares on a radar, compares year-over-year inflation bars, and scatters dog-household shares against the veterinary index. Toggle the index base (1997 vs 2019), the ownership frame (AVMA vs APPA), and the species focus without leaving the chart.
+## Vet prices and all prices
 
-## How large is the companion-animal footprint?
+| Year, 1998 = 100 | Vet services | All consumer prices |
+| --- | ---: | ---: |
+| 1998 | 100.0 | 100.0 |
+| 2000 | 112.1 | 105.6 |
+| 2002 | 126.5 | 110.3 |
+| 2004 | 141.2 | 115.9 |
+| 2006 | 156.2 | 123.7 |
+| 2008 | 177.0 | 132.1 |
+| 2010 | 193.6 | 133.8 |
+| 2012 | 209.0 | 140.8 |
+| 2014 | 222.1 | 145.2 |
+| 2016 | 238.9 | 147.2 |
+| 2018 | 250.4 | 154.0 |
+| 2020 | 270.4 | 158.8 |
+| 2022 | 306.7 | 179.5 |
+| 2024 | 360.4 | 192.4 |
 
-AVMA’s 2025 public tables are the cleanest published household shares for dogs and cats. Dogs average **1.6** animals per owning household; cats average **1.8**. Mean veterinary spending reported in the same release is **$598** per dog-owning household per year and **$529** per cat-owning household — not the full cost of petkeeping, but a useful anchor for the services stratum that BLS prices.
+These are price indexes. They do not show what a household spends at the vet.
 
-Other species remain small in household share but real in absolute counts: fish (**2.6%** of households), reptiles (**1.8%**), birds (**1.6%**), small mammals (**0.8%**), poultry (**0.7%**), rabbits (**0.6%**), and horses (**0.4%**). The radar panel compresses that hierarchy: dogs and cats dominate the household-percent scale; everything else sits near the origin.
+## Who has pets
 
-APPA’s National Pet Owners Survey / State of the Industry frame runs **higher**. APPA reported **66%** any-pet ownership in the early-2020s wave (**86.9 million** households) and, for 2025, dog ownership at **53%** (**71 million** households) and cat ownership at **39%** (**53 million**). Industry expenditures reached **$158 billion** in 2025. Those numbers are not interchangeable with AVMA’s — different instruments, sampling frames, and species definitions — but they confirm direction: petkeeping is a mass market, and veterinary care is a large share of the wallet (APPA puts vet care near **29%** of dog-owner spend and **28%** of cat-owner spend in recent reports).
+| 2025 | Households, % |
+| --- | ---: |
+| Any pet | 58.6 |
+| Dogs | 42.6 |
+| Cats | 32.6 |
 
-## Ownership waves, not a single number
+We do not show a trend in ownership, because we could not check the earlier survey figures.
 
-Household ownership is a sparse survey history, not a monthly CPI. AVMA waves used here run **1996 → 2011 → 2016 → 2020 → 2022 → 2024 → 2025**. Dog household share rose from **31.6%** in 1996 to a **45.5%** print in 2024, then eased to **42.6%** in 2025. Cat share fell into the mid-2010s (about **25%** in 2016) before recovering to **32.1%** in 2024 and **32.6%** in 2025. The 2025 dog dip against a still-elevated level is a reminder that survey waves move; it is not proof of a sudden destocking of the national kennel.
+## Sources
 
-What matters for the economics story is the **level**, not the last one-year tick. Even at 42.6%, dog ownership remains more than ten percentage points above the mid-1990s baseline. Cat ownership has regained roughly seven points from its mid-2010s trough. Any-pet ownership at 58.6% (AVMA) or the higher APPA any-pet prints both say the same institutional thing: a large share of U.S. consumer units faces veterinary price growth as a recurring budget line.
+U.S. Bureau of Labor Statistics through [DBnomics](https://api.db.nomics.world/v22/series?series_ids=BLS/cu/CUUR0000SS62054,BLS/cu/CUUR0000SA0&observations=1), annual averages calculated by us. AVMA 2025 ownership figures as [reported by dvm360](https://www.dvm360.com/view/avma-marks-national-pet-week-as-us-pet-ownership-reaches-77-5-million-households).
 
-## Veterinary CPI versus all-items CPI
-
-BLS began publishing the veterinarian-services item in **1997**. The annual averages climb almost without pause: **100** in 1997, **198** by 2010, **267** in 2019, **314** in 2022, **344** in 2023, **369** in 2024, and **393** in 2025. A provisional 2026 composite near **411** continues the slope. All-items CPI, rebased to 1997 = 100, reaches only about **201** by 2025. Average annual inflation over that span is roughly **5.0%** for veterinary services versus **2.5%** for all-items — veterinary inflation running about **twice** the broad rate.
-
-The post-2019 window isolates the pandemic and reopening shock. Veterinary CPI rose **47%** from 2019 to 2025; all-items rose about **26%**. Year-over-year bars show the acute years: veterinary services jumped **8.8%** in 2022 and **9.4%** in 2023, while all-items peaked at **8.0%** in 2022 and cooled to **4.1%** in 2023. Clinic inflation stayed hot longer.
-
-| Year | Vet CPI (1997=100) | All-items (1997=100) | Gap (pp) | Vet YoY % | All YoY % |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| 1997 | 100.0 | 100.0 | 0.0 | — | — |
-| 2010 | 198.4 | 135.9 | 62.5 | 3.7 | 1.7 |
-| 2019 | 267.2 | 159.3 | 107.9 | 4.1 | 1.8 |
-| 2022 | 314.3 | 182.4 | 131.9 | 8.8 | 8.0 |
-| 2023 | 343.9 | 189.8 | 154.1 | 9.4 | 4.1 |
-| 2024 | 369.4 | 195.5 | 173.9 | 7.4 | 3.0 |
-| 2025 | 393.2 | 200.6 | 192.7 | 6.5 | 2.6 |
-
-The table is the brief in seven rows: ownership is widespread; veterinary prices have permanently diverged from the all-items path.
-
-## What the price index does — and does not — measure
-
-CPI for veterinarian services tracks the **price of a fixed basket of clinical services**, not the household’s total pet budget and not the quality-adjusted cost of a healthier animal. A higher index can reflect labor costs, pharmaceuticals, imaging, after-hours capacity, malpractice insurance, and the mix of procedures urban consumers buy. It does **not** say every household paid 3.9× more cash for the same visit; substitution, insurance, and deferred care all sit outside the strip.
-
-Nor does CPI measure access. Rural clinic closures, appointment wait times, and the shift toward specialty medicine can raise effective costs without appearing as a separate series. AVMA’s own spending averages ($598 / $529) are survey means, not CPI strata. Treat them as complementary: CPI shows **unit prices**; AVMA shows **reported annual outlays** among owners.
-
-## Why ownership and prices belong on one page
-
-Putting household shares beside veterinary CPI is not a claim that ownership *causes* inflation or that inflation *causes* ownership. It is a demand-context chart. When nearly three in five households keep a pet, veterinary services are a recurring consumer category with political and household salience — closer to dental or auto repair than to a luxury discretionary item. When that category’s CPI outruns all-items by nearly a factor of two in cumulative terms, the distributional question writes itself: who absorbs the gap, who postpones care, and which species and income bands show the sharpest cutbacks.
-
-APPA’s 2025 industry note already hints at behavioral adjustment — more value-seeking, some owners spending less overall even as ownership holds. That is consistent with a world where unit clinic prices rise faster than the broad CPI while households refuse to exit petkeeping entirely. The scatter panel (dog household share vs veterinary index by survey year) is deliberately sparse: it shows coexistence of high ownership with rising prices, not a fitted elasticity.
-
-## Caveats and confidence
-
-- **Survey frames differ.** AVMA and APPA should not be averaged. Use AVMA for the dog/cat household shares featured in the headline; use APPA as a higher parallel estimate and for industry spend.
-- **Ownership years are discrete.** Linear lines between waves are visual guides, not continuous official series.
-- **2026 CPI is provisional.** Treat the latest composite as directional until BLS publishes a full annual average.
-- **CPI ≠ expenditure.** Households can face higher prices and still report stable or falling total spend if they visit less often or shift to lower-intensity care.
-- **Species overlap.** Dog and cat household shares are not additive; many homes keep both.
-- **Opt-in weighting.** AVMA’s 2025 release notes an opt-in online survey weighted to Census household demographics — better than an unweighted convenience sample, still not a census.
-
-Confidence is **high** on BLS annual CPI levels, **medium-high** on AVMA point estimates, and **medium** on APPA levels used only for contrast.
-
-## Bottom line
-
-**58.6%** of U.S. households own a pet on the AVMA 2025 print; dogs sit in **42.6%** and cats in **32.6%**. Over the same long window in which those shares stayed elevated, BLS veterinarian-services CPI climbed to roughly **3.9×** its 1997 base while all-items CPI climbed to about **2.0×**. The outrun is the story: a mass pet-owning public facing clinic inflation that has systematically beaten the headline consumer price index for nearly three decades.`,
+**Corrected December 23, 2026:** an earlier version compared the two price series on different starting points, showed a 2026 figure for a year that was not over, and included ownership and spending figures we could not check.`,
   },
   {
     id: "airline-fares-cpi-versus-jet-fuel-prices-2026",
@@ -3638,78 +3541,60 @@ Punjala and colleagues, Transplantation Proceedings, 2024; Liyanage and colleagu
     id: "us-spent-fuel-in-wet-pools-versus-dry-cask-inventory-2026",
     slug: "us-spent-fuel-in-wet-pools-versus-dry-cask-inventory-2026",
     title:
-      "US Spent Fuel: Dry Casks Hold 48,926 MTiHM vs 42,037 Still in Wet Pools",
+      "Charted: 56% of U.S. Spent Nuclear Fuel Was in Dry Casks at the End of 2024",
     excerpt:
-      "As of 31 December 2022, commercial light-water spent fuel tipped further into dry ISFSI storage — 53.8% of mass in casks versus 46.2% still cooling in pools — after the first dry-over-pool crossover in 2021.",
+      "At the end of 2024, 53,332 metric tons were in casks and 41,785 in cooling pools.",
     category: "Energy",
     themeId: "spent-nuclear-fuel-storage",
     imageUrl:
-      "/images/energy-us-spent-fuel-in-wet-pools-versus-dry-cask-inventory-2026-hero.png",
+      "/images/energy-us-spent-fuel-in-wet-pools-versus-dry-cask-inventory-2026-v2-hero.png",
     imageAlt:
-      "Dark navy editorial split of cyan wet-pool fuel rods versus amber dry storage casks with pool 42,037 and dry 48,926 MTiHM labels",
+      "Bar chart of spent nuclear fuel in dry casks and pools",
     publishedAt: "2026-08-26T06:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "us-spent-fuel-in-wet-pools-versus-dry-cask-inventory-2026",
     layout: "default",
-    content: `Every commercial reactor in the United States discharges spent nuclear fuel into a water-filled pool. That is not a policy choice so much as physics: assemblies leave the core too hot and radioactive for immediate dry storage. After years of cooling, utilities can load assemblies into thick-walled dry casks and move them onto an Independent Spent Fuel Storage Installation (ISFSI) pad — usually still at the plant fence line. The national question is no longer whether dry storage works. It is **how much metric tonnage of initial heavy metal (MTiHM) still sits in pools versus how much has already crossed into casks** while a geologic repository remains deferred.
+    content: `At the end of 2024, **56.1%** of U.S. commercial spent nuclear fuel was in dry casks: **53,332 metric tons** of the 95,117 total, measured by the uranium it first contained. The other **41,785 tons** were in cooling pools.
 
-This desk anchors on the U.S. Department of Energy Nuclear Fuel Data Survey (EIA Form **GC-859**) through 31 December 2022 and the companion inventory print **PNNL-33938 Rev. 1.1**. Together they report **90,963 MTiHM** of commercial light-water spent fuel at nuclear power reactor sites and licensed ISFSIs, including the Morris, Illinois away-from-reactor pool. Of that mass, **42,037 MTiHM** remain in wet storage and **48,926 MTiHM** sit in dry cask systems — a dry lead of roughly **6,900 MTiHM**, or about **53.8%** of the commercial stock by mass. The interactive dashboard above walks the national crossover path, state-level pool–dry stacks, NRC regional shares, and site-group scatter without treating every reactor as identical.
+## Two years of change
 
-## Dry mass crossed the pool line in 2021
+|  | Dry casks, metric tons | Pools, metric tons |
+| --- | ---: | ---: |
+| End of 2022 | 48,926 | 42,037 |
+| End of 2024 | 53,332 | 41,785 |
 
-Pools were the entire story for the first decades of commercial nuclear power. Dry storage at U.S. plants began in earnest in the mid-1980s as pool racks filled and utilities sought licensed overflow capacity. Loading accelerated through the 2000s and 2010s as more sites ran out of practical wet space and as shutdown reactors emptied pools into pads as part of decommissioning.
+The amount in casks grew by 4,406 tons, while the amount in pools changed little.
 
-PNNL’s end-2021 inventory print was the first to show **more commercial spent-fuel mass in dry storage than in pools**: about **44,741 MTiHM dry** versus **44,139 MTiHM wet**, on a commercial total near **88,880 MTiHM**, with **3,563** loaded casks. One year later the gap had widened. End-2022 dry inventory reached **48,926 MTiHM** in **3,862** casks, while pool inventory fell to **42,037 MTiHM**. The dry share of mass moved from a knife-edge plurality to a clear majority. Assembly counts tell the same story in a different unit: **169,181** assemblies in dry storage versus **145,697** still in pools, of **314,878** assemblies reported on GC-859.
+## Where it is, end of 2024
 
-The crossover is structural, not a one-year blip. Operating plants continue to discharge roughly two thousand metric tons of heavy metal per year into pools, but annual dry loading has been large enough — especially at shutdown sites emptying pools — that the **stock** balance keeps tilting toward casks. DOE budget materials citing the same inventory family now speak of commercial used nuclear fuel on the order of **~97,000 MTHM** in later snapshots; this article stays with the audited end-2022 GC-859 / PNNL tables so pool-versus-dry shares remain internally consistent.
+| Nuclear Regulatory Commission region | Dry casks | Pools |
+| --- | ---: | ---: |
+| Region I (Northeast) | 14,887 | 9,769 |
+| Region II (Southeast) | 15,994 | 13,399 |
+| Region III (Midwest) | 10,995 | 10,663 |
+| Region IV (West) | 11,457 | 7,953 |
 
-## What the national split actually means
+| Largest states by total | Dry casks, metric tons | Pools, metric tons |
+| --- | ---: | ---: |
+| Illinois | 5,379 | 6,760 |
+| Pennsylvania | 4,830 | 3,947 |
+| South Carolina | 3,409 | 2,378 |
+| New York | 3,121 | 1,836 |
+| North Carolina | 1,697 | 3,185 |
+| Alabama | 2,705 | 1,914 |
+| Florida | 1,889 | 2,140 |
+| Georgia | 2,018 | 1,723 |
+| Michigan | 1,994 | 1,742 |
+| New Jersey | 2,012 | 1,613 |
 
-A 54/46 dry/pool split by mass does **not** mean half the country’s nuclear sites are “done” with wet storage. Operating reactors (PNNL **Group C**) still hold the largest pool stock: about **37,958 MTiHM** wet against **35,945 MTiHM** dry at those sites. In other words, the fleet that is still making electricity remains pool-heavy even while the national total flipped. Shutdown-only sites (**Group A**) look almost the opposite: roughly **11,306 MTiHM** dry and only **1,004 MTiHM** still in pools — the residue of sites that have not finished pool-to-pad campaigns. Mixed-status **Group B** sites sit in between. **Group F** is a special case: Morris holds **674 MTiHM** entirely in an away-from-reactor pool — the only non-DOE pool ISFSI of its kind — and contributes zero dry mass.
+There were **4,169** casks and canisters in dry storage. Casks are still an interim step: the fuel stays at or near reactor sites.
 
-Mass and assemblies also diverge because pressurized-water and boiling-water assemblies carry different initial uranium loadings. GC-859 Summary 1 attributes **58,953 MTiHM** to PWR fuel and **32,010 MTiHM** to BWR fuel across all storage modes. PWR assemblies are fewer but heavier on average; BWR counts are larger for a given tonnage. Dashboards that show only assembly percentages therefore understate the PWR share of the waste-management problem measured in heavy metal.
+## Sources
 
-| Storage mode (end-2022) | Assemblies | MTiHM | Share of mass | Loaded casks |
-| --- | ---: | ---: | ---: | ---: |
-| Wet pool (incl. Morris) | 145,697 | 42,037 | 46.2% | — |
-| Dry cask (ISFSI) | 169,181 | 48,926 | 53.8% | 3,862 |
-| **Commercial total** | **314,878** | **90,963** | **100%** | **3,862** |
+Idaho National Laboratory, [spent fuel and reprocessing waste inventory, as of December 31, 2024](https://curie.pnnl.gov/system/files/FY25%20Inventory%20Report_INL_RPT-25-88353%20Rev.%20002.pdf). The 2022 figures are from the [previous edition by Pacific Northwest National Laboratory](https://curie.pnnl.gov/system/files/SNF%20and%20Rep%20Waste%20Inventory%20PNNL%2033938%20Rev.%201.1_0.pdf).
 
-## States where pools still dominate
-
-State tables from PNNL Appendix D make the geography concrete. **Illinois** is the largest commercial host by mass — about **11,577 MTiHM** on site — and remains pool-leaning: **6,607 MTiHM** wet versus **4,971 MTiHM** dry, helped by dense BWR fleets and the Morris pool. **North Carolina** shows an even sharper pool tilt (**3,086** wet vs **1,585** dry). **Texas**, **Ohio**, **Connecticut**, and **Kansas** likewise keep more mass in pools than on pads. Filter the dashboard to “pool only” and those names rise quickly.
-
-Other states have already finished the wet chapter for shutdown units. **Iowa**, **Maine**, **Massachusetts**, **Oregon**, and **Vermont** report **zero pool MTiHM** in the end-2022 state table — their commercial inventories sit entirely in dry casks. **California** and **Virginia** still hold some pool mass but already store most of their commercial inventory dry. **Pennsylvania** is large on both sides (**4,490** dry / **3,882** pool), a reminder that size and storage mode are not the same axis.
-
-NRC regional aggregates reinforce the pattern. **Region I** (Northeast) and **Region II** (Southeast) already keep dry mass ahead of pool mass. **Region IV** (West / South-Central) also tips dry. **Region III** (Midwest) is the outlier that still shows slightly more pool than dry MTiHM — Illinois and neighboring fleets pull the regional average back toward wet storage even as national totals move the other way.
-
-## Why pools empty slowly even after the crossover
-
-Dry storage does not instantly clear pools. Assemblies typically need several years of wet cooling before they meet thermal and dose limits for cask loading. Utilities also pace campaigns around outage schedules, cask-system licensing, crane capacity, and capital budgets. At operating plants, every reload adds new hot assemblies to the pool while older, cooler assemblies leave — so pool inventory can fall even while annual discharges continue.
-
-Shutdown sites behave differently. Once a reactor permanently ceases operation, the economic and regulatory incentive is to empty the pool, demolish wet structures, and leave a dry ISFSI for long-term storage. That is why Group A is nearly dry-only and why the national crossover coincided with a wave of post-2010s retirements moving fuel onto pads. The remaining wet tons at shutdown sites are transitional: they are scheduled for loading, not intended as indefinite wet storage. Caveat: “scheduled” is not the same as “loaded this year.” Licensing amendments, canister fabrication queues, and site-specific hardware can stretch campaigns across multiple seasons.
-
-## Caveats, scope, and what this inventory excludes
-
-These figures are **commercial light-water reactor spent fuel** reported through GC-859 and reconciled in the PNNL inventory. They exclude early fuel reprocessed at West Valley, Three Mile Island Unit 2 debris transferred off-site, Fort St. Vrain high-temperature gas reactor fuel, and most DOE research or defense inventories. Naval fuel and university research reactors are outside the commercial NPR/ISFSI tables used here. Masses are **initial** heavy metal / initial uranium — the uranium (and some plutonium) loaded into the fresh assembly — not the slightly lower heavy-metal mass after burnup, and not a volume or canister count by itself.
-
-Morris is counted under wet storage even though it is an ISFSI, because it is a pool. That classification choice matters for anyone who wants a pure “at-reactor pool versus dry pad” cut; the national pool total would be a few hundred MTiHM lower if Morris were carved out. Cask counts come from StoreFuel-linked sources as cited by PNNL and can lag or lead assembly moves by reporting vintage. Pre-2020 points on the dashboard’s crossover path are desk reconstructions for trend context; the **reported** anchors are end-2021 and end-2022.
-
-Finally, dry storage is **interim** under U.S. statute and licensing practice. Casks are designed for decades of passive cooling, not as a substitute for a repository or consolidated interim storage decision. The inventory numbers answer how the country is managing the waiting room. They do not answer when the waiting room empties into a permanent disposition pathway.
-
-## What to watch next
-
-Three observables will decide whether the dry lead keeps widening. First, **annual dry loading** versus **annual discharges**: if loading stays near recent multi-thousand-MTiHM paces while discharges remain ~2,000 MTiHM per year, pool stocks keep bleeding down. Second, **operating-fleet pool capacity**: Group C still holds nearly **38,000 MTiHM** wet; any slowdown in pad campaigns at large multi-unit sites shows up there first. Third, **shutdown completions**: each Group A pool that goes to zero removes wet inventory permanently from the commercial ledger.
-
-For readers scanning one headline: as of the last full GC-859 / PNNL commercial cut, **dry casks already hold more spent-fuel mass than wet pools** — **48,926** versus **42,037 MTiHM** — and the operating fleet is the main reason pools have not emptied faster. The national majority is dry; the day-to-day nuclear plant still lives with a pool.
-
-### Sources
-
-- [DOE / EIA Form GC-859 Nuclear Fuel Data Survey summaries](https://gc859.pnnl.gov/summary) (assemblies and MTiHM through 31 Dec 2022)
-- [PNNL-33938 Rev. 1.1 Spent Nuclear Fuel and Reprocessing Waste Inventory](https://curie.pnnl.gov/system/files/SNF%20and%20Rep%20Waste%20Inventory%20PNNL%2033938%20Rev.%201.1_0.pdf) (pool/dry, state, region, and site-group tables)
-- [DOE FY 2027 Nuclear Waste Disposal budget narrative](https://www.energy.gov/documents/doe-fy-2027-volume-3-nwd) (later commercial UNF context)
-- [NRC spent fuel storage overview](https://www.nrc.gov/waste/spent-fuel-storage.html) (pool and ISFSI licensing frame)
-`,
+**Corrected December 23, 2026:** an earlier version stopped at 2022 and charted estimates for 2010 to 2020 that did not come from a source.`,
   },
   {
     id: "state-unclaimed-property-holdings-versus-dollars-returned-2026",
@@ -3889,106 +3774,52 @@ Administrative Office of the U.S. Courts, [Judicial Business, Table T-3](https:/
     id: "usps-cost-coverage-by-product-class-2026",
     slug: "usps-cost-coverage-by-product-class-2026",
     title:
-      "USPS Cost Coverage by Class: Periodicals at 74.8%, Flats Still Fail After DFA Reset",
+      "Charted: Periodicals Are the One Mail Class That Does Not Cover Its Costs",
     excerpt:
-      "PRC compliance data through FY2025 shows Periodicals remains the only non-compensatory Market Dominant class at 74.8% cost coverage. Marketing Mail flats fell to 73.7% while competitive product failures doubled to 18.",
+      "Periodicals covered 74.82% of attributable costs in fiscal 2025, up from 53.24% in fiscal 2021.",
     category: "Industry",
     themeId: "usps-parcel-mix",
     imageUrl:
-      "/images/industry-usps-cost-coverage-by-product-class-2026-hero.png",
+      "/images/industry-usps-cost-coverage-by-product-class-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic bar chart of USPS product class cost coverage with a red 100% break-even line, flats below threshold in crimson, Visual Capitalist-style data editorial",
+      "Bar chart of postal cost coverage by mail class",
     publishedAt: "2026-08-26T04:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "usps-cost-coverage-by-product-class-2026",
     layout: "default",
-    content: `Delivering for America promised a leaner postal network, sharper rate design, and products that cover their attributable costs. The Postal Regulatory Commission's Annual Compliance Determination is where that promise meets arithmetic. Each fiscal year the PRC tests whether Market Dominant and Competitive products generate enough revenue to cover the costs the Postal Service can trace to them — and flags the classes and products that do not.
+    content: `In fiscal 2025, revenue from U.S. Postal Service periodicals covered **74.82%** of the costs that class caused. It was the only market-dominant class that did not pay its way.
 
-Through FY2025, the headline is not uniform progress. Periodicals remains the only Market Dominant **class** that fails cost coverage, at **74.82%**. Flat-shaped products inside otherwise compensatory classes still leak money: USPS Marketing Mail Flats at **73.7%**, Alaska Bypass at **78.43%**. Aggregate losses from non-compensatory Market Dominant classes and products totaled **$711.6 million** in FY2025 — slightly worse than FY2024's **$705.8 million** despite years of rate authority and network consolidation. On the Competitive side, products failing the cost-coverage test under 39 U.S.C. § 3633(a)(2) jumped from **10** in FY2024 to **18** in FY2025, even though Competitive mail collectively still covers its appropriate share of institutional costs.
+Cost coverage is revenue divided by the costs a product causes. Below 100% means a loss on those costs. It leaves out the Postal Service's general overhead.
 
-The dashboard above maps class trajectories, product-level bars against the 100% break-even line, loss components, and the widening Competitive compliance gap. What follows is the compliance narrative: what cost coverage measures, which classes cleared the bar, where flats still fall short, and why the DFA reset has not yet closed the structural gap.
+## By class
 
-## What cost coverage measures — and what it does not
+| Coverage, % | FY2021 | FY2022 | FY2023 | FY2024 | FY2025 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| First-Class Mail | 193.7 | 210.7 | 211.2 | 241.6 | 246.8 |
+| Special Services | 141.0 | 155.5 | 163.0 | 230.7 | 244.3 |
+| Marketing Mail | 130.53 | 143.48 | 136.32 | 169.76 | 174.34 |
+| Package Services | 93.17 | 102.22 | 102.34 | 115.87 | 122.82 |
+| Periodicals | 53.24 | 61.06 | 60.05 | 72.97 | 74.82 |
 
-Cost coverage is attributable revenue divided by attributable cost, expressed as a percentage. At **100%**, a product or class exactly covers the costs the Postal Service assigns to it through the costing models the PRC reviews. Above 100%, revenue exceeds attributable cost and the product contributes margin toward institutional overhead. Below 100%, the product is **non-compensatory**: it loses money on a fully attributed basis.
+These are the market-dominant classes, where the Postal Service faces little competition and prices are regulated.
 
-That frame differs from the operating profit lines in the USPS Form 10-K. The 10-K reports category revenue and volume; the ACD applies product-level cost models, workshare discount rules, and statutory tests under the Postal Accountability and Enhancement Act. A class can show growing revenue in the 10-K while still failing ACD cost coverage if attributable costs rise faster than rates, if mix shifts toward lower-yield work, or if costing methodology changes reallocate costs across products.
+## Products that lost money in FY2025
 
-The PRC publishes results in its Annual Compliance Determination, drawing on the Postal Service's Annual Compliance Report and library references (PRC-LR-ACR2025-* for FY2025). Figure III-1 in each ACD is the product report card: green checkmarks for compensatory products, red flags for those below 100%. Class-level tables (III-1 through III-8) provide five-year trajectories. We anchor the analysis on FY2024 and FY2025 — the first full fiscal years after major DFA network and rate actions — with FY2021–FY2023 as context for whether gaps are closing or merely moving.
+| Product | Coverage, % |
+| --- | ---: |
+| Marketing Mail flats | 73.66 |
+| Periodicals, outside county | 74.53 |
+| Alaska Bypass Service | 78.43 |
+| Periodicals, in county | 79.34 |
 
-Caveat: cost coverage is model-dependent. Commenters routinely dispute whether attributable costs for flats reflect true operational efficiency or accounting reallocations after the Flats Study and supplemental plans. Nominal percentages are not inflation-adjusted. Competitive product failures often sit inside Non-Published Rate contracts where list-rate coverage can mask sub-component shortfalls. Treat the ACD as the regulatory scoreboard, not the only economic truth.
+The Postal Regulatory Commission put the losses from these market-dominant classes and products at **$711.6 million**. Separately, it found 18 competitive products whose revenue did not cover their costs.
 
-## Market Dominant classes: two fully clean, one chronic gap
+## Source
 
-USPS reports five Market Dominant classes: First-Class Mail, USPS Marketing Mail, Periodicals, Package Services, and Special Services. In FY2025, **two classes were fully compensatory at both the class and every product level**: First-Class Mail and Special Services.
+Postal Regulatory Commission, [Annual Compliance Determination for fiscal 2025](https://www.prc.gov/sites/default/files/reports/Annual%20Compliance%20determination.pdf).
 
-First-Class Mail posted class-level cost coverage of **246.8%** in FY2025, up from **241.6%** in FY2024. Every First-Class product in the FY2024 report card — single-piece letters, presorted letters, flats, international — cleared 100%. That aligns with the broader story of letter-mail yield: volume falls, but price and presort mix lift revenue per piece faster than attributable cost for most letter products. First-Class is not the compliance problem child; it subsidizes the portfolio through positive contribution.
-
-Special Services reached **244.3%** class coverage in FY2025 versus **230.7%** in FY2024. Post office box services, ancillary services, money orders, and address management all show coverage well above break-even. These are not high-volume products, but they are disproportionately profitable on an attributed basis.
-
-Package Services covered costs at the class level (**122.82%** in FY2025, **115.9%** in FY2024) because Bound Printed Matter and Media Mail/Library Mail products compensate. The exception is **Alaska Bypass Service**, which fell to **78.43%** in FY2025 from **99.3%** in FY2024 — narrowly non-compensatory one year, clearly so the next. Unit attributable costs rose **34.2%** in FY2025 while unit revenue grew only **6.0%**. Rural bypass mail is small in volume but symbolic: even within a compensatory class, geographic service obligations can produce persistent gaps.
-
-USPS Marketing Mail is compensatory at the class level (**174.3%** in FY2025) but only because letters, parcels, carrier route, and saturation products over-earn. **USPS Marketing Mail Flats** remain the largest single-product hole: **73.7%** coverage and a **$404 million** negative contribution in FY2025. The class looks healthy; the flat-shaped slice does not.
-
-Periodicals is the sole non-compensatory **class**, at **74.82%** in FY2025 (**73.0%** in FY2024). That is improvement — up from **60.1%** in FY2023 — but still **$297 million** of negative contribution. Both In-County and Outside County products fail individually. The class has failed cost coverage every year in the modern ACD record; DFA cost cuts and maximum rate authority have narrowed the gap without closing it.
-
-## The flats problem: same shape, same shortfall
-
-Flat-shaped mail is the through-line. Periodicals, Marketing Mail Flats, and some Package Services products share processing and delivery paths — bundle preparation, flat sorters, carrier route sequencing — that DFA was supposed to rationalize. The PRC's FY2025 Flats chapter notes improvement at the margin: five of eight flats products covered costs in FY2025 versus three in FY2024, and unit revenue rose across all eight categories. Yet unit costs for **non-compensatory** flats rose sharply, and service performance for most flat categories missed targets.
-
-Marketing Mail Flats illustrates the tension. Cost coverage **improved** from FY2023 to FY2024 (**76.3%**, up **11.8** points) as unit costs fell, then **declined** to **73.7%** in FY2025 when attributable cost per piece jumped from **80¢** to **92¢** — a **14.7%** increase driven by processing and delivery. Volume fell **13.9%**; total revenue fell despite **10.7%** higher unit revenue. The product has cumulatively lost **$10.3 billion** on an attributed basis since FY2008.
-
-Periodicals Outside County — **91.4%** of class volume — saw unit attributable cost hit a five-year high in FY2025. In-County Periodicals coverage slipped as costs rose **13.4%** per piece even while Outside County improved modestly. Weight and advertising content in Outside County mail continue to drift down, limiting yield on heavier-rate schedules.
-
-The regulatory response is repetitive: whenever Marketing Mail rates adjust, flats must increase **at least two percentage points above the class average** (39 C.F.R. § 3030.221). Periodicals can tap an extra **two points** of class rate authority as a non-compensatory class (§ 3030.222). Those tools lift unit revenue but have not yet pushed any chronic flat product above 100%. Commenters from mailer groups argue the Postal Service is pricing flats toward volume collapse; the Postal Service argues volume would be worse without rate authority. The ACD records both views; it does not resolve the elasticity debate.
-
-## Competitive products: collective pass, individual failures
-
-Market Dominant mail is only half the compliance story. Competitive products — Priority Mail, USPS Ground Advantage, international parcels, and contract NSAs — face a different statutory bundle under § 3633: no cross-subsidy from Market Dominant revenue, each product must cover attributable cost, and the Competitive portfolio collectively must cover an appropriate share of institutional costs.
-
-FY2025 passes the collective tests. The PRC found no Market Dominant subsidy of Competitive products (§ 3633(a)(1)) and confirmed Competitive mail met the appropriate share floor (§ 3633(a)(3)). But **18 Competitive products** failed individual cost coverage (§ 3633(a)(2)), up from **10** in FY2024. The failures cluster in Non-Published Rate domestic contracts and international sub-components: five domestic NPR contracts and six international sub-products did not cover costs even when parent products did.
-
-That pattern matters for oversight. A contract can look compensatory in aggregate while individual service tiers inside the contract bleed margin — exactly the kind of intra-product cross-subsidy the statute tries to prevent. Pitney Bowes and other commenters cite the FY2025 data as proof Competitive mail remains broadly compliant; the PRC still names eighteen specific products requiring remediation. Rate filings and NSA renegotiations are the correction channel, not network cuts.
-
-## Five-year trajectory: improvement without resolution
-
-Pulling back to the five-year class paths sharpens the picture. Periodicals climbed from roughly **55%** coverage in FY2021 to **74.8%** in FY2025 — a **20-point** gain — yet remains the only class below 100%. First-Class Mail and Special Services trend upward on coverage as rates outrun attributed cost growth. Package Services and Marketing Mail classes sit comfortably above break-even at the aggregate level even as internal products wobble.
-
-Aggregate non-compensatory losses fell from **$892 million** (FY2021) toward **$706–712 million** (FY2024–FY2025). That is real progress measured in dollars, but the plateau near **$700 million** suggests diminishing returns from price alone. FY2025 losses ticked up slightly despite Periodicals improvement because Marketing Mail Flats worsened and Alaska Bypass crossed below 100%.
-
-| FY2025 snapshot | Cost coverage | Compensatory? | Negative contribution |
-| --- | --- | --- | --- |
-| Periodicals (class) | 74.82% | No | $297M |
-| Marketing Mail flats | 73.7% | No | $404M |
-| Alaska Bypass | 78.43% | No | ~$11M |
-| Marketing Mail (class) | 174.3% | Yes | — |
-| First-Class Mail (class) | 246.8% | Yes | — |
-| Package Services (class) | 122.82% | Yes | — |
-| Special Services (class) | 244.3% | Yes | — |
-| Competitive products failing §3633(a)(2) | — | 18 products | — |
-
-The table is the compliance scoreboard in one view. Letters and ancillary services fund the system; flats and bypass products drain it; Competitive compliance frays at the contract tier even when totals look fine.
-
-## Delivering for America versus the compliance ledger
-
-DFA's operational pillars — consolidating processing facilities, tightening service standards, repositioning flats operations after the Flats Study — were supposed to lower attributable costs for hard-to-handle mail. The FY2025 ACD flats chapter confirms partial success: more flats products crossed above 100%, and compensatory flats saw **22%** higher unit contribution year over year. Non-compensatory flats, however, saw unit contribution fall **13.2%**. Bundle breakage, purchased transportation, and delivery cost inflation ate into savings.
-
-Network consolidation also interacts with cost coverage in ways the 10-K does not capture. Fewer facilities can raise attributed costs for products that still require flat sorting even as letter mail benefits from density. Rate incentives for First-Class and Marketing Mail letters (approved in Docket No. R2023-3) generated additional rate authority by FY2025, but those incentives target letter volume — not flats. Workshare passthrough debates (whether presort discounts sit below avoided cost) continue to draw commenter fire; the PRC notes most high-volume letter passthroughs remain above the **85%** regulatory floor between rate cases, but timing lags mean discounts approved under old avoided costs can slip out of compliance before the next filing.
-
-For congressional and investor readers, the question is not whether USPS revenue grew — it did — but whether each statutory product class covers its attributable cost after the reset. On that test, DFA has delivered letter-mail resilience and Special Services margin, stabilized Periodicals without fixing it, and left flats products in the same structural hole. Competitive mail passed the portfolio tests while failing more individual product lines than the year before.
-
-## What to watch in FY2026 rate proceedings
-
-Three markers will show whether compliance gaps narrow or harden.
-
-First, **Periodicals rate choices** in the next Market Dominant filing. The class can take an extra two points of authority; commenters from publishers argue against using it. Coverage improved to **74.8%** without reaching break-even — another large increase may lift unit revenue but risks accelerating Outside County volume decline.
-
-Second, **Marketing Mail Flats pricing and cost**. The PRC will expect at least class-plus-two-percent increases whenever Marketing Mail adjusts. Watch whether processing and delivery unit costs retreat after supplemental Flats Plan reporting — or whether FY2025's **14.7%** cost spike persists.
-
-Third, **Competitive NPR remediation**. Eighteen failing products require contract-level fixes. The count doubling year over year is a warning that package pricing under DFA is not automatically cost-covering at the finest granularity regulators enforce.
-
-Cost coverage is a dry statistic until you map it to product shape. After the Delivering for America reset, letters and ancillary services carry the portfolio; flats, periodicals, and selected bypass and contract products still do not pay for themselves on attributed costs. The PRC's FY2025 scorecard is improved in places — but not yet a clean sheet.
-`,
+**Corrected December 23, 2026:** an earlier version had wrong class figures for fiscal 2021 to 2023.`,
   },
   {
     id: "ncsc-civil-pending-caseload-per-judge-2026",
@@ -4365,88 +4196,57 @@ National Center for Education Statistics, [Digest of Education Statistics, table
     id: "usps-first-class-decline-versus-shipping-packages-2026",
     slug: "usps-first-class-decline-versus-shipping-packages-2026",
     title:
-      "USPS First-Class vs Shipping: Pieces at Index 76.5, Package Revenue at 143 — Mix Flip",
+      "Charted: The Postal Service Now Earns More From Shipping Than First-Class Mail",
     excerpt:
-      "Since FY2019, First-Class pieces fell 23.5% while revenue edged up 5.5%. Shipping pieces rose only 11%, but revenue jumped 43% — Shipping now takes 55.8% of the First-Class-plus-Shipping revenue pair.",
+      "Since fiscal 2019, First-Class pieces fell 27.5% and shipping and package revenue rose 49.7%.",
     category: "Industry",
     themeId: "usps-parcel-mix",
     imageUrl:
-      "/images/industry-usps-first-class-decline-versus-shipping-packages-2026-hero.png",
+      "/images/industry-usps-first-class-decline-versus-shipping-packages-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic split of fading blue letters versus growing amber packages with dual trend lines, Visual Capitalist-style data editorial",
+      "Line chart of First-Class Mail revenue against shipping and package revenue",
     publishedAt: "2026-08-26T03:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "usps-first-class-decline-versus-shipping-packages-2026",
     layout: "default",
-    content: `The United States Postal Service still moves more First-Class pieces than packages by a wide margin. That fact can hide the economic story that matters for rates, network design, and congressional oversight: since fiscal year 2019, First-Class volume has fallen sharply while Shipping and Packages revenue has pulled far ahead of letter mail. Piece mix and revenue mix no longer tell the same tale.
+    content: `The U.S. Postal Service handled **27.5% fewer** pieces of First-Class Mail in fiscal 2026 than in fiscal 2019, yet took in 7.1% more from it. Over the same years, shipping and package revenue rose **49.7%** on 4.7% more pieces.
 
-Using USPS service-category tables from Form 10-K and Form 8-K results releases for FY2019 through FY2025, we index First-Class Mail and Shipping and Packages to FY2019 equals 100, then compare whether revenue followed pieces. The short answer is no. First-Class pieces sit near index **76.5** in FY2025 — a **23.5%** decline from **54.9 billion** to **42.0 billion** pieces — while First-Class revenue is still slightly above the 2019 baseline at index **105.5**. Shipping pieces rose only about **11%**; Shipping revenue rose about **43%**, to index **143**. Shipping now claims **55.8%** of the combined First-Class-plus-Shipping revenue pair, up from **48.3%** in FY2019.
+## Revenue
 
-The interactive dashboard above walks the same series as dual indexes, stacked mix areas, diverging percent-change bars, revenue-per-piece yields, and year-by-year scatter plots. What follows is the narrative cut: what the category tables measure, where First-Class and Shipping diverged, and why dollars stopped tracking pieces.
+| Fiscal year | First-Class Mail, US$ billion | Shipping and packages, US$ billion |
+| --- | ---: | ---: |
+| 2019 | 24.4 | 22.8 |
+| 2020 | 23.8 | 28.5 |
+| 2021 | 23.3 | 32.0 |
+| 2022 | 24.0 | 31.3 |
+| 2023 | 24.5 | 31.6 |
+| 2024 | 25.4 | 32.3 |
+| 2025 | 25.9 | 32.4 |
+| 2026 | 26.2 | 34.1 |
 
-## The question the category tables can answer
+## Pieces
 
-USPS reports operating revenue and volume by service category: First-Class Mail, Marketing Mail, Shipping and Packages, International, Periodicals, and Other. Those rollups are not product-level RPW detail, but they are the cleanest public frame for asking how far letter mail has fallen relative to packages, and whether dollars moved with pieces.
+| Fiscal year | First-Class Mail, billion | Shipping and packages, billion |
+| --- | ---: | ---: |
+| 2019 | 54.9 | 6.2 |
+| 2020 | 52.6 | 7.3 |
+| 2021 | 50.7 | 7.6 |
+| 2022 | 49.0 | 7.2 |
+| 2023 | 46.0 | 7.1 |
+| 2024 | 44.3 | 7.3 |
+| 2025 | 42.0 | 6.8 |
+| 2026 | 39.9 | 6.5 |
 
-We treat FY2019 as the pre-pandemic anchor. The pandemic years matter — Shipping surged in FY2020–FY2021 as e-commerce volume jumped — but the endpoint comparison through FY2025 shows the surge did not fully reverse. Shipping revenue stayed elevated even as package pieces cooled from their peak. First-Class pieces kept grinding lower every year in the window.
+Of the revenue from these two categories together, shipping and packages made up **56.6%** in fiscal 2026, up from 48.3% in 2019. The other categories, such as marketing mail, are not in that share.
 
-Caveat: category definitions are not frozen. First-Class Package Service was folded into USPS Ground Advantage during FY2023–FY2024, which reshuffles Shipping sub-lines. Category totals remain the intended comparison frame in USPS releases; sub-product charts would tell a noisier story. RPW reports in thousands of pieces and dollars can also differ slightly from the rounded millions in news-release tables. We stick to the service-category millions for consistency across years. Nominal dollars are not inflation-adjusted; real First-Class revenue would look softer than the nominal index of 105.5.
+Revenue is not adjusted for inflation, and it rose partly because prices rose. The figures come from successive annual reports, which restate earlier years slightly.
 
-## First-Class pieces fell; First-Class revenue did not
+## Sources
 
-In FY2019, First-Class Mail brought in **$24.4 billion** on **54.9 billion** pieces. By FY2025, pieces were **42.0 billion** — about **12.9 billion** fewer — yet revenue was **$25.8 billion**. That is the classic postal pricing and mix pattern: fewer letters, higher average yield per piece, and price increases that more than offset volume loss for the category in nominal dollars.
+U.S. Postal Service annual reports on Form 10-K for [2020](https://about.usps.com/what/financials/10k-reports/fy2020.pdf), [2021](https://about.usps.com/what/financials/10k-reports/fy2021.pdf), [2023](https://about.usps.com/what/financials/10k-reports/fy2023.pdf), [2025](https://about.usps.com/what/financials/10k-reports/fy2025.pdf) and [2026](https://about.usps.com/what/financials/10k-reports/fy2026.pdf).
 
-Revenue per First-Class piece rose from about **$0.45** in FY2019 to about **$0.61** in FY2025. That is a yield story, not a volume recovery. Electronic diversion of correspondence, statements, and payments continues. Single-piece letters have fallen faster than some presort streams in recent RPW detail, but the category total is unambiguous: every fiscal year from 2019 through 2025 shows fewer First-Class pieces than the year before in the service-category series we use here.
-
-The dashboard dual-index panel makes the split visible: the piece area sinks below 100 while the revenue line holds or climbs. The FY2025 results release itself framed the same tension — First-Class revenue up about **1.5%** on a **5.0%** piece decline versus FY2024. One year of that pattern is noise; six years of pieces down and revenue flat-to-up is structure.
-
-The policy implication is asymmetric. Volume decline pressures the network on density and delivery-point cost. Revenue resilience from prices can fund operations in the short run while masking how much less letter work remains in the plant and on the street. Piece counts, not just category revenue, still matter for staffing models and facility footprints.
-
-## Shipping grew more in dollars than in pieces
-
-Shipping and Packages started FY2019 at **$22.8 billion** and **6.2 billion** pieces. FY2025 closed at **$32.6 billion** and **6.8 billion** pieces. Piece growth of roughly **11%** looks modest next to a **43%** revenue gain. Revenue per shipping piece rose from about **$3.70** to about **$4.77**.
-
-The path was not linear. FY2020–FY2021 marked the e-commerce spike: Shipping revenue jumped from **$22.8 billion** to **$32.0 billion** in two years, and pieces peaked near **7.6 billion** in FY2021. After that peak, pieces eased — **7.2 billion** in FY2022, **7.1 billion** in FY2023, **7.3 billion** in FY2024, then **6.8 billion** in FY2025 — while revenue stayed near the **$31–$33 billion** band. The FY2025 results release noted Shipping revenue up about **1%** on a **5.7%** piece decline versus FY2024. That is the opposite of First-Class: packages can lose pieces and still hold or grow dollars if mix and rates cooperate.
-
-Competitive intensity from national and regional parcel carriers keeps volume soft even when e-commerce demand is firm. USPS response has emphasized product simplification (Ground Advantage) and network redesign under Delivering for America. Those initiatives show up in the revenue-per-piece climb more clearly than in piece-count records.
-
-## Piece mix barely moved; revenue mix flipped
-
-Among First-Class and Shipping alone, First-Class still dominates pieces — about **90%** of the pair in FY2019 and **86%** in FY2025. Packages remain a thin slice of total piece count. On revenue, the pair flipped toward packages: Shipping rose from **48.3%** to **55.8%** of combined First-Class-plus-Shipping dollars.
-
-Widen the lens to all operating revenue. Shipping share of total operating revenue rose from about **32%** in FY2019 to about **40%** in FY2025, while First-Class slipped from about **34%** to about **32%**. Marketing Mail remains large on pieces and smaller on dollars — still tens of billions of pieces, but only about **$15.7 billion** of revenue in FY2025. The donut view in the dashboard — FY2019 versus FY2025 — shows Shipping as the category that gained weight in the revenue pie.
-
-That divergence is the headline for rate cases and product strategy. A network that is still mostly letter pieces by count is increasingly package dollars by finance. Unit cost allocation, contribution margins, and competitive pricing for Ground Advantage and Priority Mail sit on top of that mix shift. Boards and oversight hearings that quote only total operating revenue miss the internal reallocation: the Postal Service is financing more of itself with packages while still sorting a letter-heavy piece stream.
-
-## Did revenue follow pieces? A category scorecard
-
-| Category | Pieces FY19→FY25 | Revenue FY19→FY25 | Did revenue follow pieces? |
-| --- | ---: | ---: | --- |
-| First-Class Mail | −23.5% | +5.5% | No — revenue rose while pieces fell |
-| Shipping & Packages | +10.9% | +43.0% | No — revenue outran piece growth |
-| Marketing Mail | −25.0% | −3.8% | Partially — both down; revenue fell less |
-| Total operating | −23.8% | +13.1% | No — system pieces down, dollars up |
-
-The scorecard answers the brief directly. For First-Class, revenue did not follow pieces down. For Shipping, revenue did not merely follow pieces up — it amplified them. System-wide, total mail and package volume fell from **142.6 billion** pieces to **108.7 billion** while operating revenue rose from **$71.1 billion** to **$80.5 billion**. Prices, mix, and package contribution explain the wedge.
-
-Indexes make the same point without percentages. First-Class piece index **76.5** versus revenue index **105.5** leaves a **29-point** gap. Shipping piece index **110.9** versus revenue index **143.0** leaves a **32-point** gap — both categories show revenue outrunning pieces, but First-Class does it while shrinking and Shipping does it while expanding.
-
-## Why the wedge exists
-
-Three mechanisms sit behind the indexes. First, scheduled price authority and market-dominant rate changes lift First-Class yield even as electronic diversion removes pieces. Second, competitive Shipping products reprice more freely and shifted toward higher-yield offerings, including Ground Advantage after the FY2023 launch. Third, the pandemic permanently lifted the package baseline relative to 2019 even after the peak cooled — FY2025 Shipping revenue remains about **$10 billion** above FY2019 despite pieces only about **670 million** above that baseline.
-
-None of those mechanisms requires First-Class volume to stabilize. They require enough remaining volume and enough package demand for yield strategies to work. If First-Class pieces keep falling toward the mid-30 billions over the next decade while Shipping plateaus near seven billion, contribution from letters shrinks as a share of work even if letter revenue stays sticky in nominal terms. Delivery density then becomes the binding constraint: fewer letters per stop does not automatically cut the cost of visiting the stop when packages still require a truck.
-
-A fourth, quieter mechanism is Marketing Mail’s simultaneous piece collapse. Marketing pieces fell about **25%** from FY2019 to FY2025. That removes advertising flats and letters from the same network that still must deliver packages six or seven days a week. The First-Class-versus-Shipping comparison is the cleanest two-category cut; the broader piece drought is the operating backdrop.
-
-## Reading limits and what to watch next
-
-This cut uses category totals, not cost coverage by product. Contribution after attributable cost — the Postal Regulatory Commission and Cost and Revenue Analysis lens — can differ from raw revenue rankings. A high-revenue Shipping category can still show thin contribution on some products after delivery costs. Weight also differs: Shipping pounds dwarf First-Class pounds even when pieces are fewer. A weight-based mix chart would look even more package-heavy than the piece chart.
-
-Product reclassifications inside Shipping mean year-over-year sub-line comparisons around FY2023–FY2024 need care. International and Periodicals continue to shrink and are not the focus here. Marketing Mail’s piece collapse is its own story; we include it only as context for the wider piece drought. Inflation adjustments would compress the First-Class revenue “win” and shrink Shipping’s real gain, but they would not reverse the piece-path divergence.
-
-What to watch in the next RPW and 10-K cycle: whether Shipping pieces stabilize near **7 billion** or keep drifting down; whether First-Class revenue can keep rising with piece indexes still sliding; and whether Shipping’s share of the First-Class-plus-Shipping revenue pair holds above **55%**. Piece mix and revenue mix have already diverged. The open question is how far that wedge widens before network and rate design catch up.
-`,
+**Corrected December 23, 2026:** an earlier version stopped at fiscal 2025.`,
   },
   {
     id: "epa-lead-service-line-unknown-share-by-state-2026",

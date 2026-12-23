@@ -875,6 +875,18 @@ Twenty-eighth round (older posts):
 | us-billion-dollar-weather-disasters-ms94skof | duplicate with wrong yearly figures | merged into the other copy with a 301 |
 | us-billion-dollar-weather-disasters-2026 | duplicate target | rebuilt from the NOAA event file |
 
+Twenty-ninth round (last of the older posts):
+
+| Post | Verdict | Action |
+| --- | --- | --- |
+| us-pet-owning-households-versus-veterinary-cpi-2026 | fixable, mixed bases and unchecked history | rebuilt on 1998 to 2024 |
+| us-spent-fuel-in-wet-pools-versus-dry-cask-inventory-2026 | fixable, invented 2010 to 2020 points | rebuilt from the end-2024 inventory |
+| uscis-n-400-pending-forms-versus-completions-2026 | invented field office figures | rewritten from USCIS files |
+| usda-honey-bee-colony-loss-versus-almond-pollination-acres-2026 | stale, conclusion reversed | rebuilt through 2025-26 |
+| usps-cost-coverage-by-product-class-2026 | wrong values for FY2021 to FY2023 | rebuilt from the PRC report |
+| usps-first-class-decline-versus-shipping-packages-2026 | stale | rebuilt FY2019 to FY2026 |
+| va-disability-claims-pending-versus-average-days-to-complete-2026 | real data, small errors | rebuilt from 16 weekly reports |
+
 Also rewrote the key takeaways on seven earlier corrected posts, which still showed the old figures.
 
 132 near-duplicate sequel posts were redirected (301, firebase.json) into the 20 main articles, with the owner's approval.
