@@ -64,8 +64,17 @@ export default function RootLayout({
       <body className="flex min-h-full w-full flex-col bg-slate-50 font-sans text-slate-900 antialiased">
         <SiteJsonLd />
         <GoogleAnalytics />
+        {/* Hidden until a keyboard user tabs to it. */}
+        <a
+          href="#main"
+          className="sr-only focus:not-sr-only focus:absolute focus:left-3 focus:top-3 focus:z-50 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-slate-900 focus:shadow-lg"
+        >
+          Skip to content
+        </a>
         <Header />
-        <main className="w-full min-w-0 flex-1">{children}</main>
+        <main id="main" tabIndex={-1} className="w-full min-w-0 flex-1 focus:outline-none">
+          {children}
+        </main>
         <Footer />
       </body>
     </html>

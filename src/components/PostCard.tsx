@@ -53,9 +53,9 @@ export function PostCard({ post, variant = "default" }: PostCardProps) {
           <span className="text-xs font-medium uppercase tracking-wide text-cyan-600">
             {post.category}
           </span>
-          <h4 className="mt-0.5 line-clamp-2 text-sm font-semibold text-slate-900 group-hover:text-cyan-700">
+          <h3 className="mt-0.5 line-clamp-2 text-sm font-semibold text-slate-900 group-hover:text-cyan-700">
             {post.title}
-          </h4>
+          </h3>
           <p className="mt-1 text-xs text-slate-500">
             Theta Scribe · {formatPostDate(post.publishedAt)}
           </p>

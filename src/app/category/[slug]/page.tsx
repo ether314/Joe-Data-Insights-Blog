@@ -62,6 +62,7 @@ export default async function CategoryPage({ params }: PageProps) {
           </p>
         ) : (
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            <h2 className="sr-only">{category} articles</h2>
             {posts.map((post) => (
               <PostCard key={post.id} post={post} />
             ))}
