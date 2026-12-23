@@ -160,28 +160,71 @@ ForeignAssistance.gov, [country-level data download](https://s3.amazonaws.com/fi
     id: "pit-homelessness-versus-rental-vacancy-in-large-cocs-2026",
     slug: "pit-homelessness-versus-rental-vacancy-in-large-cocs-2026",
     title:
-      "Largest PIT CoCs Do Not Always Print the Tightest Rental Vacancy",
+      "Charted: Where the Most Homeless People Were Counted in 2025",
     excerpt:
-      "New York City's January 2025 PIT hit 125,683 while New York state's HVS rental vacancy sat at 5.3%. California CoCs stack high counts against a 4.8% state vacancy; Texas metros sit lower on the PIT ladder with ~11% vacancy.",
+      "New York City and the Los Angeles area held 26% of the national count on one night in January 2025.",
     category: "Politics",
     themeId: "hud-pit-homelessness",
     imageUrl:
-      "/images/politics-pit-homelessness-versus-rental-vacancy-in-large-cocs-2026-hero.png",
+      "/images/politics-pit-homelessness-versus-rental-vacancy-in-large-cocs-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic skyline with glowing scatter points mapping Point-in-Time homelessness counts against rental vacancy tightness",
+      "Bar chart of the largest local homelessness counts in 2025",
     publishedAt: "2026-09-02T16:30:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization:
       "pit-homelessness-versus-rental-vacancy-in-large-cocs-2026",
     layout: "default",
-    content: "Homelessness policy debates often collapse two different housing facts into one slogan: *the places with the most people counted outdoors must also have the tightest rental markets*. Continuum of Care (CoC) Point-in-Time (PIT) counts and Census Housing Vacancy Survey (HVS) rental vacancy rates are the two series that desks reach for when that claim shows up in hearings. They do not always move together.\r\n\r\nThis cut asks a narrower question. Among the Continuums with the largest January 2025 PIT totals, do the biggest counts sit in the jurisdictions that also print the lowest rental vacancy rates? The interactive dashboard pairs HUD CoC PIT totals with each Continuum's **primary-state** HVS rental vacancy rate — the disclosed annual series available for every state — and layers national vacancy trend and HUD Picture of Subsidized Households framing for the assisted stock that sits between empty units and the street count.\r\n\r\n## What the January 2025 PIT actually shows\r\n\r\nHUD's 2025 Annual Homelessness Assessment Report (AHAR) Part 1 places the national PIT near **745,652** people on a single January night. Roughly half of that population lives in Continuums that contain one of the fifty largest U.S. cities. Absolute scale is brutally uneven. **New York City** alone reports **125,683** people — about one in six of the national total. **Los Angeles City & County** reports **67,777**. After those two megacontinuums, the ladder drops into the mid-teens of thousands: Seattle/King County (**16,936**), Metropolitan Denver (**10,774**), San Jose/Santa Clara (**10,711**), and Portland/Multnomah (**10,526**).\r\n\r\nSeventeen urban or suburban Continuums still clear **5,000** people. That concentration matters politically because federal CoC grants, local shelter capacity, and mayoral accountability all track *counts*, not per-capita rates. A Continuum can look \"smaller\" on a rate basis and still dominate the national ledger in people.\r\n\r\n## How rental vacancy enters the frame\r\n\r\nCensus HVS rental vacancy is the share of rental units that are vacant and available. Nationally, the quarterly series (FRED RRVRUSQ156N) climbed from the mid-5% range in 2022 into the **mid-7%** range by early 2026 — a clear loosening of the national rental market after the pandemic squeeze. State annual rates for **2025** still span a wide band: **Massachusetts** prints **3.4%**, **California** **4.8%**, **New York** **5.3%**, **Washington** **6.6%**, **Arizona** **8.4%**, **Florida** **10.2%**, and **Texas** **11.0%**.\r\n\r\nThat dispersion is the analytical hinge. If the largest PIT Continuums simply lived inside the tightest vacancy states, the scatter would slope down and to the left: bigger counts, lower vacancy. The panel does not draw that neat line.\r\n\r\n## The discordant ranks: size is not tightness\r\n\r\nNew York City owns the PIT crown, yet New York state's HVS rental vacancy (**5.3%**) sits in the middle of the large-CoC pack — looser than Massachusetts or California, tighter than Florida or Texas. Boston's Continuum is an order of magnitude smaller than New York's (**5,540** versus **125,683**) while Massachusetts prints the **tightest** vacancy among states that host a top-panel Continuum (**3.4%**). California hosts a stack of high-PIT Continuums — Los Angeles, San Jose, San Diego, Oakland, San Francisco, Orange County, Sacramento, Fresno, Stockton — against a **4.8%** state vacancy that is tight by national standards but not uniquely paired with any single Continuum's size.\r\n\r\nAt the other end, Houston and Austin sit near **3,300** people in the PIT panel while Texas vacancy runs near **11%**. Phoenix clears almost **10,000** people with Arizona vacancy at **8.4%**. Honolulu prints a mid-panel PIT (**4,920**) against Hawaii's **8.7%** vacancy. Large absolute homelessness and loose statewide rental markets can coexist; so can modest Continuum counts and extremely tight statewide vacancy.\r\n\r\n| CoC (short) | PIT (Jan 2025) | Home-state vacancy % | PIT / vacancy point |\r\n| --- | ---: | ---: | ---: |\r\n| New York City | 125,683 | 5.3 | 23,714 |\r\n| Los Angeles | 67,777 | 4.8 | 14,120 |\r\n| Seattle | 16,936 | 6.6 | 2,566 |\r\n| Denver | 10,774 | 5.8 | 1,858 |\r\n| San Jose | 10,711 | 4.8 | 2,231 |\r\n| Boston | 5,540 | 3.4 | 1,629 |\r\n| Miami | 3,615 | 10.2 | 354 |\r\n| Houston | 3,325 | 11.0 | 302 |\r\n\r\nThe **PIT per vacancy point** ratio is a desk shorthand, not a causal model. It simply shows how many counted people sit behind each percentage point of home-state vacancy. New York and Los Angeles dominate that ratio because their numerators are enormous, not because their vacancy readings are the lowest on the table.\r\n\r\n## California's stack versus the Sun Belt's slack\r\n\r\nFilter the dashboard to the West and the pattern sharpens. California Continuums occupy much of the upper PIT ladder while sharing the same **4.8%** state vacancy proxy. That is a political geography story as much as a housing-market story: multiple large Continuums inherit the same statewide vacancy reading even though Bay Area, Southern California, and Central Valley rental markets differ on the ground. The HVS state series cannot resolve those intra-state gaps; it can only show that California's large Continuums operate inside a relatively tight statewide envelope compared with Texas or Florida.\r\n\r\nSun Belt Continuums in the panel — Miami, Houston, Austin, and to a lesser extent Phoenix and Las Vegas — combine lower absolute PIT totals with looser vacancy. That does not prove that empty apartments absorb street homelessness. It does undercut the slogan that *every* large PIT Continuum is simultaneously living through a historically tight rental market. Some of the largest counts sit in tight states; some of the loosest vacancy readings sit under mid-sized Continuums.\r\n\r\n## Shelter systems and the Picture of Subsidized Households\r\n\r\nPIT totals mix sheltered and unsheltered people. New York City shelters about **96%** of its counted population; Boston about **98%**. Los Angeles shelters about **35%**; several other California Continuums print unsheltered majorities above **55%**. Vacancy tightness and shelter policy are different dials. A Continuum can run a high sheltered share inside a middling vacancy state (New York) or a low sheltered share inside a tight vacancy state (Los Angeles). Treating vacancy alone as the homelessness explanation erases that institutional layer.\r\n\r\nHUD's **Picture of Subsidized Households** describes the assisted stock that sits between market vacancy and the PIT: Housing Choice Vouchers (roughly half of assisted households nationally), project-based multifamily contracts, and public housing. Vouchers only house people when private landlords accept them and when units clear inspection against payment standards — a friction that rises when vacancy is low and landlords can choose unassisted tenants. Project-based and public housing turn on unit availability and waitlists rather than market vacancy per se. The dashboard's assisted-mix panel is national framing, not invented CoC microdata: it reminds readers that federal assistance is a third market, not a residual of HVS vacancy.\r\n\r\n## National vacancy loosened while PIT stayed historically high\r\n\r\nFrom 2022 through early 2026, national rental vacancy drifted upward into the **7.0–7.3%** band. Over the same multi-year window, HUD PIT totals remained near record levels after the 2024 surge. The national cycle therefore weakens any claim that *contemporaneous* national vacancy alone explains Continuum-level PIT ranks. Local Continuum counts reflect migration into shelter systems, eviction timing, street outreach capacity, weather on count night, and one-night methodology limits — none of which appear in a quarterly vacancy percentage.\r\n\r\nThe politics still bind the two series together because both feed the same hearing rooms. Mayors cite vacancy when asking for production subsidies; Continuums cite PIT when asking for emergency shelter and CoC renewals. Putting them on one scatterplot is useful precisely because the ranks disagree.\r\n\r\n## Caveats and geography limits\r\n\r\nSeveral limits should stay on the page. First, **CoC ≠ state**. Pairing a Continuum with its primary-state HVS rate is a disclosed proxy, not a metro-matched ACS or HVS MSA table. Los Angeles and Fresno inherit the same California vacancy reading even though their rental markets differ. Second, **PIT is a one-night estimate** with known undercount risk for unsheltered people and sensitivity to weather and survey design. Third, **vacancy is not affordability**: a 7% vacancy rate can still leave extremely low-income renters with no units they can pay for. Fourth, **Picture of Subsidized Households** program shares here are national structure, not Continuum-level unit inventories. Fifth, correlation across twenty-four large Continuums is descriptive; it is not an identification strategy for \"vacancy causes homelessness\" or the reverse.\r\n\r\n## What the desk should take away\r\n\r\nThe largest Continuums do **not** automatically print the tightest vacancy. New York leads the count without leading tightness. California stacks multiple high-PIT Continuums inside a tight statewide vacancy envelope. Texas and Florida Continuums in the panel sit lower on absolute PIT while printing double-digit vacancy. National vacancy has loosened into the mid-7% range even as Continuum counts remain elevated. For legislative staff and city budget offices, the operational implication is blunt: production and vacancy policy, shelter capacity, and voucher utilization are related but not interchangeable levers — and Continuum size alone is a poor ranking of market tightness.",
+    content: `HUD's count for one night in January 2025 found **125,683** homeless people in New York City and **67,777** in the Los Angeles area. Together that was **26%** of the national total of 745,652.
+
+## The 24 largest local counts
+
+These areas are HUD's "Continuums of Care," local groups that run the count. Some cover all the parts of a state that have no group of their own.
+
+| Area | People | Unsheltered, % | State rental vacancy, % |
+| --- | ---: | ---: | ---: |
+| New York City | 125,683 | 3.7 | 5.4 |
+| Los Angeles area | 67,777 | 65.5 | 4.8 |
+| Seattle area | 16,936 | 57.9 | 6.6 |
+| Metro Denver | 10,774 | 19.9 | 5.8 |
+| San Jose area | 10,711 | 69.8 | 4.8 |
+| Rest of Massachusetts | 10,539 | 4.8 | 3.4 |
+| Portland area | 10,526 | 65.7 | 7.3 |
+| San Diego area | 9,905 | 57.7 | 4.8 |
+| Phoenix area | 9,734 | 53.5 | 8.4 |
+| Oakland area | 9,262 | 68.5 | 4.8 |
+| Rest of Texas | 9,234 | 57.9 | 11.1 |
+| San Francisco | 8,671 | 50.2 | 4.8 |
+| Las Vegas area | 7,741 | 54.3 | 6.4 |
+| Orange County, CA | 7,710 | 54.1 | 4.8 |
+| Chicago | 7,452 | 17.7 | 5.7 |
+| Rest of Washington | 7,353 | 53.0 | 6.6 |
+| Sacramento area | 6,995 | 56.4 | 4.8 |
+| Rest of North Carolina | 6,746 | 33.0 | 6.5 |
+| Rest of Georgia | 6,643 | 66.3 | 6.6 |
+| Rest of Oregon | 6,255 | 66.7 | 7.3 |
+| Boston | 5,540 | 2.4 | 3.4 |
+| Philadelphia | 5,516 | 21.4 | 6.5 |
+| District of Columbia | 5,138 | 15.5 | 8.1 |
+| Honolulu | 4,920 | 56.2 | 8.5 |
+
+## What the vacancy column can and can't show
+
+The states holding these areas had 2025 rental vacancy rates from 3.4% (Massachusetts) to 11.1% (Texas). Large counts appear at both low and high rates.
+
+This is a rough match, not a test. A state's rate is not the rate in one city, the survey has wide margins of error, and a large count partly reflects a large population.
+
+## Sources
+
+U.S. Department of Housing and Urban Development, [Point-in-Time counts by Continuum of Care, 2007 to 2025](https://www.huduser.gov/portal/sites/default/files/xls/2007-2025-PIT-Counts-by-CoC.xlsb). U.S. Census Bureau, [Housing Vacancy Survey, rental vacancy by state](https://www.census.gov/housing/hvs/data/rates/tab1_state05_2026_rvr.xlsx); the 2025 figure is our average of the four quarters.
+
+**Corrected December 23, 2026:** an earlier version left out several of the largest areas and had wrong vacancy rates for some states.`,
     format: "data-story",
     keyPoints: [
-      "NYC leads the January 2025 PIT at 125,683; LA is second at 67,777",
-      "Home-state HVS vacancy for large CoCs spans 3.4% (MA) to 11.0% (TX)",
-      "California CoCs combine high PIT totals with a 4.8% state vacancy",
-      "National rental vacancy eased into the mid-7% range by early 2026",
-      "PIT rank and vacancy rank are discordant — size is not tightness",
+      "New York City: 125,683 people",
+      "Los Angeles area: 67,777",
+      "Together, 26% of the national total of 745,652",
+      "State rental vacancy rates alone do not explain where counts are large",
     ],
   },
   {
@@ -1103,98 +1146,51 @@ This desk also does not equate slower openings with weaker household demand alon
     id: "pet-food-and-pet-care-inflation-versus-all-items-cpi-2026",
     slug: "pet-food-and-pet-care-inflation-versus-all-items-cpi-2026",
     title:
-      "Pet Food 141.2 and Pet Care 147.6 vs All-Items 132.7: CPI Since 2019",
+      "Charted: Pet Services Prices Rose Faster Than Pet Food and Inflation",
     excerpt:
-      "Rebased to January 2019 = 100, BLS pet-food CPI sits at 141.2 and other pet services (incl. veterinary) at 147.6 in July 2026 — both ahead of all-items CPI-U at 132.7. Pet care’s lead is 14.9 percentage points; pet food’s is 8.5.",
+      "From 2019 to 2024, pet services including vets rose 35.5%, pet food 23.1% and all consumer prices 22.7%.",
     category: "Economics",
     themeId: "companion-animal-economy",
     imageUrl:
-      "/images/economics-pet-food-and-pet-care-inflation-versus-all-items-cpi-2026-hero.png",
+      "/images/economics-pet-food-and-pet-care-inflation-versus-all-items-cpi-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic thumbnail with amber pet-food and teal pet-care index lines rising above a slate all-items CPI baseline on a January 2019 equals 100 scale, Visual Capitalist-style editorial art",
+      "Line chart of pet food, pet service and overall consumer prices since 2019",
     publishedAt: "2026-08-30T22:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "pet-food-and-pet-care-inflation-versus-all-items-cpi-2026",
     layout: "default",
-    content: `Pet ownership turns grocery and clinic receipts into a recurring household cost center. The Bureau of Labor Statistics (BLS) already prices those receipts inside the Consumer Price Index: **pet food** as its own item strip, and **other pet services including veterinary** as the care-side strip that covers clinic visits and related services. Put both beside **all-items CPI-U** on a shared **January 2019 = 100** scale and the core question is mechanical: **did pet-food and pet-care indexes rise faster than all-items CPI after 2019?**
+    content: `From 2019 to 2024, U.S. prices for pet services, including veterinary care, rose **35.5%**. Pet food rose **23.1%**, and consumer prices overall 22.7%.
 
-As of **July 2026**, the answer is yes on both counts. Pet food prints **141.2** (+**41.2%** from the January 2019 base). Other pet services including veterinary print **147.6** (+**47.6%**). All-items CPI-U prints **132.7** (+**32.7%**). That is an **8.5** percentage-point food lead and a **14.9** percentage-point care lead over the broad basket — not a rounding error, and not a one-month quirk. Pet food has sat above all-items in **83** of **90** sample months; pet care has led in **85**.
+## Price levels
 
-The dashboard above is built for that race: a triple-track index, dual gap ribbons, year-over-year pace, epoch bars, a scatter against the all-items diagonal, and a relative-burden ratio. The prose below walks the method, the food climb, the steeper care climb, the 2022 spike, the annual ledger, and the caveats that keep this from being a household budget calculator.
+| Year, 2019 = 100 | Pet food | Pet services, incl. vets | Vet services | All consumer prices |
+| --- | ---: | ---: | ---: | ---: |
+| 2019 | 100.0 | 100.0 | 100.0 | 100.0 |
+| 2020 | 100.1 | 103.4 | 103.7 | 101.2 |
+| 2021 | 100.8 | 108.1 | 108.1 | 106.0 |
+| 2022 | 111.1 | 117.5 | 117.6 | 114.5 |
+| 2023 | 122.9 | 127.9 | 128.7 | 119.2 |
+| 2024 | 123.1 | 135.5 | 138.2 | 122.7 |
 
-## How the 2019 = 100 scales are built
+## The latest 12-month changes
 
-Three not-seasonally-adjusted CPI-U series do almost all of the work.
+| 12 months to, % | July 2025 | July 2026 | November 2026 |
+| --- | ---: | ---: | ---: |
+| Pet food | 0.1 | 1.3 | 2.5 |
+| Pet services, incl. vets | 5.6 | 4.5 | 3.9 |
+| Vet services | 6.4 | 4.7 | 5.9 |
+| All consumer prices | 2.7 | 3.4 | 3.7 |
 
-**Pet food** is \`CUUR0000SEFV01\` — the published item index for pet food purchased for home use. **Other pet services including veterinary** is \`CUUR0000SEGD03\` — the care strip that includes veterinary and related pet services outside the food aisle. **All-items CPI-U** is \`CUUR0000SA0\` — the broad urban consumer basket. Each monthly level is divided by its **January 2019** level and multiplied by 100, so the series start together at 100 and later readings are cumulative percentage changes from that month.
+In all three of these months, pet food prices rose more slowly than prices overall, and vet services rose faster.
 
-Parent baskets appear in the data module for context: **pets and pet products** (\`CUUR0000SEFV\`) and the broader **pet services including veterinary** parent (\`CUUR0000SEGD\`). The headline comparison uses the more specific food and “other pet services” strips against all-items, because those are the series that map cleanly onto the grocery-bowl and clinic-bill story the brief asks about.
+These are price indexes. They do not show what a household spends on a pet.
 
-**Gap** = series index − all-items index, in percentage points on the rebased scale. **Burden** = series ÷ all-items × 100, so January 2019 equals 100 by construction and readings above 100 mean the pet series pulled ahead of the broad basket. Neither gap nor burden is a share of household spending; both are relative-pace meters.
+## Sources
 
-## The answer in one chart: both pet series outran all-items
+U.S. Bureau of Labor Statistics through [DBnomics](https://api.db.nomics.world/v22/series?series_ids=BLS/cu/CUUR0000SS61031,BLS/cu/CUUR0000SERB02,BLS/cu/CUUR0000SS62054,BLS/cu/CUUR0000SA0&observations=1). CPI releases for [July 2025](https://fedprimerate.com/docs/CPI/Fed-Prime-Rate--Inflation--Consumer-Price-Index-CPI--JULY--2025.pdf), [July 2026](https://fedprimerate.com/docs/CPI/Fed-Prime-Rate--Inflation--Consumer-Price-Index-CPI--JULY--2026.pdf) and [November 2026](https://fedprimerate.com/docs/CPI/Fed-Prime-Rate--Inflation--Consumer-Price-Index-CPI--NOVEMBER--2026.pdf), in copies hosted by fedprimerate.com. Index levels rebased to 2019 are our calculation.
 
-The triple-track panel is the simplest read. From the shared January 2019 origin, all three lines rise through the pandemic years, steepen in 2021–23, and then settle into a higher plateau. The ordering that matters for the brief is stable by mid-sample: **care above food above all-items**. By July 2026 the stack is **147.6 / 141.2 / 132.7**.
-
-That ordering is not an artifact of a single print. Across **90** months from January 2019 through July 2026 (one early observation dropped where a source cell was incomplete), pet food’s index exceeds all-items in **83** months and pet care’s in **85**. The maximum food lead in the sample is **+10.3** pp (**December 2025**). The maximum care lead is the latest reading itself — **+14.9** pp in **July 2026** — which means the care gap has not yet mean-reverted on this scale.
-
-Year-over-year, the latest month is less dramatic than the cumulative gap: pet food **+3.4%**, pet care **+5.4%**, all-items **+3.4%**. The stock of inflation since 2019 is the story; the latest flow still shows care running hotter than the broad basket.
-
-## Pet food's quieter climb
-
-Pet food did not need double-digit year-over-year prints every month to finish ahead of all-items. Its peak YoY in this sample is **+9.0%** in **August 2022** — almost matching all-items’ own sample peak of **+9.1%** in **June 2022** — but the food index kept a slightly higher path after the spike cooled. On the rebased scale that compounds into a mid–single-digit percentage-point lead that widened into late 2025 before settling near **+8.5** pp.
-
-Think of pet food as a grocery-adjacent item with its own supply chain: protein meals, specialty diets, wet and dry formats, and branded premiumization that CPI captures as quality-adjusted price change. When broad food-at-home inflation ran hot in 2022, pet food moved with it. When broad inflation cooled, pet food did not fully give back the relative gain versus all-items — which is why the July 2026 food index still sits near **141** while all-items sits near **133**.
-
-The gap ribbon for food is the cleanest way to see that stickiness: it lifts through 2022–23, holds a positive band through 2024–25, and remains clearly above zero in mid-2026. A household that buys the same bag every month felt the 2022 step-up as a higher baseline, not as a temporary surcharge.
-
-## Pet-care services pulled further ahead
-
-The care strip is steeper. Other pet services including veterinary reach **147.6** by July 2026 — a **47.6%** cumulative rise from January 2019 — against **32.7%** for all-items. The **14.9** pp lead is the widest care gap in the sample and arrives at the end of the window, not in the middle of the 2022 spike. Peak care YoY was **+10.3%** in **April 2022**, but the cumulative index kept grinding higher even after YoY rates normalized.
-
-That pattern fits a services story more than a commodity story. Clinic labor, pharmaceuticals, diagnostics, and visit complexity do not reverse as quickly as a bag of kibble on promotion. CPI’s veterinary-inclusive strip is not a vet-invoice database, and it is not a claim about utilization — more visits would raise household outlays even if prices were flat — but it is the official price path for the services category the brief names. On that path, care has outrun both pet food and the all-items basket for most of the post-2019 window.
-
-Epoch averages underline the handoff. Pre-pandemic months sit near parity. The pandemic block lifts all three series. The 2022–23 spike lifts care and food together above all-items. The 2024–July 2026 block leaves care with the largest average lead of any epoch in the dashboard.
-
-## What the 2022 inflation spike did to the gaps
-
-The spike years matter because they permanently reset the levels even after YoY rates came down. All-items YoY peaked near **9.1%** in mid-2022; pet food and pet care printed peaks in the same neighborhood. On a rebased cumulative chart, those months look like a steep shared ramp. The interesting part is what happened **after** the ramp: all-items decelerated, while the pet series retained more of the level gain relative to the 2019 origin.
-
-Gap ribbons make the asymmetry visible. Food’s lead over all-items expands through the spike and then plateaus in positive territory. Care’s lead expands and then keeps expanding into 2025–26. That is why a reader who only watches year-over-year headlines can miss the stock: a 3–5% YoY print on top of an already elevated index still leaves the series far above the 2019 base — and still above all-items on the shared scale.
-
-The scatter panel is a second view of the same fact. Points above the 45-degree diagonal are months when the pet index exceeded all-items from the same January 2019 origin. Both food and care clouds sit mostly above that diagonal after the early sample; care sits further above.
-
-## Annual ledger since 2019
-
-Calendar-year averages (partial years noted) put the cumulative race in a table:
-
-| Year | Pet food idx | Pet care idx | All-items idx | Food−all (pp) | Care−all (pp) | Months |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2019 | 101.6 | 102.1 | 101.6 | +0.0 | +0.5 | 12 |
-| 2020 | 104.5 | 104.6 | 102.8 | +1.7 | +1.8 | 12 |
-| 2021 | 109.3 | 109.3 | 107.7 | +1.6 | +1.7 | 12 |
-| 2022 | 118.6 | 119.0 | 116.3 | +2.3 | +2.7 | 12 |
-| 2023 | 125.8 | 126.3 | 121.1 | +4.7 | +5.3 | 12 |
-| 2024 | 130.4 | 133.0 | 124.6 | +5.8 | +8.4 | 12 |
-| 2025 | 135.8 | 138.8 | 127.9 | +7.9 | +11.0 | 11 |
-| 2026 YTD | 140.1 | 145.6 | 131.6 | +8.5 | +14.0 | 7 |
-
-The table’s message is monotonic on the care side after 2021: the care−all gap widens almost every year. Food’s gap also widens after 2021, with a smaller slope. Neither series falls back to the all-items path once the 2022–23 inflation wave passes. July 2026’s monthly print (**141.2 / 147.6 / 132.7**) sits in line with the 2026 year-to-date averages, so the latest month is not an outlier relative to the partial year.
-
-## Caveats and what these indexes do not measure
-
-These are **price indexes**, not household expenditure totals. A clinic that raises fees while a household skips wellness visits can print higher CPI and lower out-of-pocket spending at the same time. Conversely, more pets per household or more specialty diets raise spending even if prices are flat. The rebased chart only answers the relative-pace question in the brief.
-
-The series are **not seasonally adjusted**. Seasonal patterns in veterinary demand or promotional pet-food pricing can wobble month-to-month readings; that is why the dashboard also shows annual averages and epoch blocks. January 2019 is a convenient common origin for a post-2019 comparison; it is not a claim that 2019 was a “normal” equilibrium year for pet markets.
-
-Item definitions matter. **Other pet services including veterinary** is not identical to every dollar a household spends on boarding, grooming, insurance, or pet-sitting. **Pet food** is not a brand-level scanner dataset. Substitution inside the CPI basket can mute some of what a single-SKU shopper feels at checkout. Weighting inside all-items CPI-U means pet categories are a small slice of the broad index even when they outrun it — a large lead on a small weight still moves a household’s pet budget more than it moves headline inflation.
-
-Finally, this is a **United States CPI-U** story. Local clinic markets, rural versus urban feed prices, and currency effects for imported specialty foods are outside the national index. Treat the July 2026 stack — **141.2 / 147.6 / 132.7** — as a national relative-pace scoreboard, not a receipt for any one address.
-
-## Takeaway for the companion-animal bill
-
-Did BLS pet-food and pet-care indexes rise faster than all-items CPI after 2019? **Yes.** On a January 2019 = 100 scale, July 2026 leaves pet food about **eight and a half** points above all-items and pet care about **fifteen** points above — with care still widening. The 2022 inflation spike raised all three series; the years since then left the companion-animal strips on a higher plateau relative to the broad basket. For anyone tracking the cost of keeping animals fed and treated, the official price path has been running ahead of headline CPI for most of the post-2019 sample, and the care side remains the steeper of the two.
-`,
+**Rewritten December 23, 2026:** an earlier version used the price series for restaurant meals and laundry in place of pet food and pet care. Its pet figures were wrong.`,
   },
   {
     id: "streaming-video-cpi-versus-cable-and-satellite-tv-cpi-2026",
@@ -2451,88 +2447,46 @@ Has BLS airline fares CPI followed EIA Gulf Coast jet fuel closely since 2019? *
     id: "sports-admissions-cpi-versus-median-weekly-earnings-2026",
     slug: "sports-admissions-cpi-versus-median-weekly-earnings-2026",
     title:
-      "Sports Ticket Prices Trail Median Wages by 27 Index Points",
+      "Charted: Typical Pay Rose Faster Than Sports Ticket Prices From 2019 to 2024",
     excerpt:
-      "On a 2019=100 scale, BLS admissions to sporting events sit at 110 in 2026Q2 while median usual weekly earnings print 137. Gate CPI has not outrun the typical paycheck — it lags by 27 points.",
+      "Admission to sporting events rose 13.7% while median weekly pay rose 26.4%.",
     category: "Economics",
     themeId: "sports-admissions-cpi",
     imageUrl:
-      "/images/economics-sports-admissions-cpi-versus-median-weekly-earnings-2026-hero.png",
+      "/images/economics-sports-admissions-cpi-versus-median-weekly-earnings-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic hero with amber ticket stub and teal wage trail, sports index at 110 trailing wages at 137 on a 2019=100 scale",
+      "Line chart of sports admission prices against consumer prices and weekly pay",
     publishedAt: "2026-08-26T21:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "sports-admissions-cpi-versus-median-weekly-earnings-2026",
     layout: "default",
-    content: `The brief that opens this file asks whether sports-admissions CPI has run *ahead* of median usual weekly earnings since 2019. The Bureau of Labor Statistics answer, as of **2026Q2**, is the opposite: admissions to sporting events sit at **109.9** on a 2019 = 100 scale, while seasonally adjusted median usual weekly earnings of full-time wage and salary workers sit at **137.2**. That is a **−27.3** index-point gap. Broad all-items CPI-U lands at **130.7** on the same rebase — so gate prices have also trailed *average* inflation, not only paychecks.
+    content: `From 2019 to 2024, the price of admission to U.S. sporting events rose **13.7%**. Median weekly pay for full-time workers rose **26.4%**.
 
-The dashboard above races those three series, then opens a gap waterline, a ticket-burden path, a seasonal radar, a wage-versus-sports scatter, and a two-point slope from 2019 averages to the latest quarter. The story is not that tickets feel cheap in cash terms. It is that **paychecks and the overall price level have outrun this particular CPI stratum** for most of the post-2019 window.
+## Tickets, prices and pay
 
-## How the race is scored
+| Year, 2019 = 100 | Sports admissions | All consumer prices | Typical weekly pay |
+| --- | ---: | ---: | ---: |
+| 2019 | 100.0 | 100.0 | 100.0 |
+| 2020 | 104.3 | 101.2 | 107.3 |
+| 2021 | 98.1 | 106.0 | 108.8 |
+| 2022 | 95.8 | 114.5 | 115.4 |
+| 2023 | 103.7 | 119.2 | 121.7 |
+| 2024 | 113.7 | 122.7 | 126.4 |
 
-Every series is rebased to its **2019 calendar-year average = 100**. Sports admissions use CPI-U item **CUUR0000SS62032** (admission to sporting events, U.S. city average, not seasonally adjusted). All-items CPI-U uses **CUUR0000SA0**. Wages use CPS **LES1252881500** — median usual weekly earnings for full-time wage and salary workers, seasonally adjusted, published as quarterly dollars and then indexed. The 2019 wage base is **$917** per week; **2026Q2** prints **$1,258**.
+The 2020 ticket figure covers January to June only. Prices for the second half of that year were not published.
 
-A sports reading of 110 means the admissions item basket costs about **10%** more than in 2019 on average. A wage reading of 137 means the median full-time weekly check is about **37%** higher. The **gap** is sports index minus wage index in percentage points. The **ticket-burden** index is sports ÷ wages × 100, still anchored at 2019 = 100 — a compact way to ask whether a typical paycheck buys more or less gate access than it did at the starting line.
+## Since 2024
 
-Indexing is a storytelling choice, not a claim that households buy only tickets or that every metro prices baseball and hockey the same way. It does put a volatile entertainment stratum and a labor-market median on a common language.
+Admission prices fell 1.1% in the 12 months to July 2025 and rose 2.1% in the 12 months to July 2026. Applying both changes to July 2024 puts July 2026 about **11%** above the 2019 average. That is our estimate, and this price series swings widely from month to month. We had no official pay figure after 2024 to set beside it.
 
-## Venue shutdowns, then a soft reopen
+The index covers admission prices as the Bureau of Labor Statistics samples them. It is not the price of a seat at any particular team's games.
 
-Sports admissions are not a smooth series. **July–December 2020** months are unpublished for CUUR0000SS62032 as stadiums and arenas closed or operated without normal paid attendance — so 2020 annual averages here use **first-half months only**. Through those H1 prints the sports index was still near **104**, roughly in line with wages near **107**.
+## Sources
 
-**2021** and **2022** tell a quieter story than headline inflation. Annual sports admissions averaged **98.1** and **95.8** respectively — *below* the 2019 starting line — while wages climbed to **108.8** and **115.4** and all-items CPI pushed to **106** and **114.5**. Dynamic pricing, empty-seat promotions, and composition of which events BLS sampled can all pull an item index down even when a playoff ticket in a sold-out building feels dear. The measured national admissions stratum simply did not track the 2021–22 CPI spike the way food, energy, and shelter did.
+U.S. Bureau of Labor Statistics through [DBnomics](https://api.db.nomics.world/v22/series?series_ids=BLS/cu/CUUR0000SS62032,BLS/cu/CUUR0000SA0,BLS/le/LES1252881500&observations=1). CPI releases for [July 2025](https://fedprimerate.com/docs/CPI/Fed-Prime-Rate--Inflation--Consumer-Price-Index-CPI--JULY--2025.pdf) and [July 2026](https://fedprimerate.com/docs/CPI/Fed-Prime-Rate--Inflation--Consumer-Price-Index-CPI--JULY--2026.pdf), in copies hosted by fedprimerate.com.
 
-By **2023** sports recovered to **103.7** annual average — back above 100 — but wages were already at **121.7**. The quarterly gap trough sits near **−27.5** points in **2023Q2**. That is the deepest “tickets behind paychecks” reading in the sample before the 2026 soft patch.
-
-## The 2024–26 rebound that still lost the race
-
-**2024** is the best year for sports admissions on this rebase: annual average **113.7**, with autumn months pushing the raw index into the high 260s and low 270s (December 1997 = 100 on BLS’s native scale). Wages averaged **126.4**. The gap narrowed to about **−13** points on annual averages — still negative, but less lopsided than 2022.
-
-**2025** opened with a sharp seasonal spike. March 2025 sports YoY hit roughly **+26%**, and the monthly index briefly cleared **130** on the 2019 scale. That print is real in the CPI file; it is also the kind of within-year pulse a radar chart is built for. By mid-year the index cooled, and the October 2025 cell is missing because of the federal appropriations lapse. Using the published months, 2025 still averages only about **116** for sports against wages near **132**.
-
-**2026Q1** briefly lifted sports to **116.3** while wages sat at **134.5**. **2026Q2** then slipped to **109.9** against wages at **137.2** — reopening a **−27.3** point gap, essentially matching the 2023 trough. Year-to-date 2026 (sports through July, wages through Q2) averages near **113** for tickets and **136** for pay. The headline is stable across windows: **admissions have not led wages**.
-
-## What admissions to sporting events actually counts
-
-CPI item indexes are **price indexes**, not posted face values for a specific seat. BLS field staff sample admission prices across the sporting-events stratum in the CPI market basket — professional and amateur events as the survey design captures them — and construct an index with a December 1997 = 100 native base. Rebasing to 2019 does not change month-to-month percent changes; it only resets the storytelling zero.
-
-That means the series can move when the mix of sampled events changes, when fees are bundled differently, or when promotions dominate a collection period. It is **not** a futures curve for NFL secondary-market seats, not an arena-naming-rights index, and not a measure of concession or parking inflation (those live elsewhere in CPI). Treat CUUR0000SS62032 as the Bureau’s best national read on *getting through the gate*, not on the full night-out bill.
-
-Median usual weekly earnings are likewise a specific object. CPS asks full-time wage and salary workers for usual weekly pay before taxes; BLS publishes the median. Composition shifts — who holds full-time jobs — can move the median even when no individual’s pay changes. Self-employed workers and many part-timers are out of scope. For a typical-paycheck-versus-typical-gate story, it remains a cleaner anchor than average hourly earnings of production workers, but it is still not household income.
-
-## Ticket minutes — burden math
-
-Define **ticket burden** as sports index ÷ wage index × 100. At 2019 the ratio is 100 by construction. By **2026Q2** it prints **80.1**: covering the admissions stratum takes about **20% fewer** wage-index units than at the starting line. Annual burden bottoms near **83** in 2022 and again in the 2026 YTD window, with a partial recovery toward **90** in 2024 when gate prices firmed faster than pay for a stretch.
-
-One useful translation: if a median worker’s paycheck and the admissions basket both started at 100 tokens in 2019, the worker now has 137 tokens of pay and faces a 110-token gate. The *relative* price of admission fell even though the *absolute* index rose. Households that buy many tickets in expensive metros may still feel squeezed; the national relative-price race says wages won.
-
-## Annual path — indexes at a glance
-
-| Year | Sports | Wages | All-items | Sports−wages | Burden |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| 2019 | 100.0 | 100.0 | 100.0 | 0.0 | 100.0 |
-| 2020* | 104.3 | 107.3 | 101.2 | −3.0 | 97.2 |
-| 2021 | 98.1 | 108.8 | 106.0 | −10.6 | 90.2 |
-| 2022 | 95.8 | 115.4 | 114.5 | −19.6 | 83.0 |
-| 2023 | 103.7 | 121.7 | 119.2 | −18.0 | 85.2 |
-| 2024 | 113.7 | 126.4 | 122.7 | −12.7 | 89.9 |
-| 2025† | 116.2 | 131.9 | 125.9 | −15.7 | 88.1 |
-| 2026‡ | 112.8 | 135.8 | 129.5 | −23.0 | 83.1 |
-
-\*2020 sports average uses January–June only (later months unpublished). †2025 omits the missing October CPI cell. ‡2026 sports through July; wages through Q2. Gaps and burdens use annual averages of the underlying quarterly or monthly constructs described above.
-
-## Caveats — what this gap is not
-
-Several limits keep the print honest. **First**, CPI admissions are a national urban average; a single city’s playoff premium can diverge sharply from the U.S. city average. **Second**, mid-2020 holes and the October 2025 missing cell thin the sample — quarterly CPI averages use whatever months BLS published. **Third**, median weekly earnings embed labor-force composition; pandemic employment shifts inflated the median in 2020 even as many workers lost hours. **Fourth**, seasonal spikes (early 2025) can dominate a monthly YoY without rewriting the multi-year gap. **Fifth**, 2019 is a convenient base, not a structural equilibrium — choosing 2015 or 2021 would change levels but not the fact that wages and all-items have outpaced this stratum since the reopen. **Sixth**, this is not a welfare score for fans, teams, or cities; it is a relative-price race between one CPI item and one CPS earnings median.
-
-None of those caveats flip the sign. On the shared 2019 = 100 scale, **sports-admissions CPI has run behind median weekly earnings — by roughly twenty-seven points at the latest quarter**.
-
-## What to watch next
-
-Three checkpoints keep the dashboard current. Watch whether autumn 2026 admissions months revisit the 2024 high-260s on BLS’s native scale — that would lift the sports index without requiring wage growth to stall. Watch the next CPS usual-weekly-earnings release for whether the wage index keeps clearing 137. And watch whether all-items CPI continues to sit between the two: a world where tickets stay soft while broad inflation and pay climb is a different relative-price regime than 2022’s across-the-board spike.
-
-For a one-line desk note: **sports admissions at 110, wages at 137, all-items at 131 — same 2019 starting line, and the gate is the laggard.**
-`,
+**Corrected December 23, 2026:** an earlier version led with 2026 figures that we could not trace to a source.`,
   },
   {
     id: "us-caffeine-drink-disappearance-versus-beverage-cpi-2026",
@@ -3832,121 +3786,68 @@ For readers scanning one headline: as of the last full GC-859 / PNNL commercial 
     id: "ntd-unlinked-trips-versus-2019-by-agency-size-2026",
     slug: "ntd-unlinked-trips-versus-2019-by-agency-size-2026",
     title:
-      "Transit UPT Index vs 2019: Mid-Size Agencies Near 88, Mega Urban Stuck Near 74",
+      "Charted: U.S. Transit Ridership Was 81% of Its 2019 Level in 2025",
     excerpt:
-      "U.S. unlinked passenger trips closed 2024 at about 79% of 2019. Bus leads rail by roughly 14 index points (86 vs 72), mid-size reporters median near 88, and only about 7% of the largest 150 agencies have fully recovered.",
+      "Buses recovered more than rail, 83.5% against 79.2%. Only 19 of the 150 largest agencies passed their 2019 ridership.",
     category: "Transport & Logistics",
     themeId: "transit-ridership-ntd",
     imageUrl:
-      "/images/transport-logistics-ntd-unlinked-trips-versus-2019-by-agency-size-2026-hero.png",
+      "/images/transport-logistics-ntd-unlinked-trips-versus-2019-by-agency-size-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic city corridor with illuminated metro train and bus, teal ridership recovery curve accents, Visual Capitalist-style transit editorial thumbnail",
+      "Bar chart of U.S. transit ridership by year as a share of 2019",
     publishedAt: "2026-08-26T07:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "ntd-unlinked-trips-versus-2019-by-agency-size-2026",
     layout: "default",
-    content: `Unlinked passenger trips — every boarding counted once, transfers counted again — are the Federal Transit Administration's workhorse ridership unit. When boards ask "are we back?", they almost always mean: how does calendar-year UPT compare with **2019**, the last full pre-pandemic year in the National Transit Database (NTD).
+    content: `U.S. transit agencies reported **81.3%** as many rides in 2025 as in 2019. Buses were at 83.5% and rail at 79.2%.
 
-The answer at the industry level is now stable enough to parse by **agency size** and **mode**. Drawing on FTA NTD annual and monthly ridership through **CY2024**, APTA's December 2024 mode recovery snapshot, and Census ACS commute shares for context, this desk finds a national UPT index near **79** (2019 = 100), a **bus–rail gap of about 14 points** (86 vs 72 as of December), and a size gradient that puts **mid-size and small urban** reporters closer to the baseline than **mega and large** systems that still dominate national totals.
+A ride here is an unlinked trip: one boarding. A journey with a transfer counts twice.
 
-The interactive dashboard above traces the national index path, median recovery by size band, a mode radar, an agency scatter of 2019 UPT against 2024 index, and ACS commute-share deltas for selected metros.
+## By mode
 
-## National UPT is near four-fifths of 2019 — not full recovery
+| Year, 2019 = 100 | All modes | Bus | Rail |
+| --- | ---: | ---: | ---: |
+| 2019 | 100.0 | 100.0 | 100.0 |
+| 2020 | 46.5 | 54.4 | 39.0 |
+| 2021 | 48.3 | 53.7 | 42.9 |
+| 2022 | 62.5 | 64.9 | 60.0 |
+| 2023 | 72.0 | 75.4 | 68.5 |
+| 2024 | 78.6 | 82.7 | 74.8 |
+| 2025 | 81.3 | 83.5 | 79.2 |
 
-FTA's 2024 National Transit Summaries and Trends put public-transit UPT near **7.6–7.7 billion** trips for the year — roughly a **10%** gain over 2023, and still short of the ~**9.9 billion** trips that anchored 2019. APTA's Ridership Trends dashboard framed year-end 2024 ridership around **79%** of the comparable 2019 period. Those two readings — annual NTD totals and APTA's same-period index — are close enough to treat **~79** as the working national UPT index for this piece.
+## By agency size
 
-Service did not shrink as much as ridership. Agencies operated on the order of **93–95%** of 2019 vehicle revenue miles while carrying closer to four-fifths of the trips. That wedge is the empty-seat problem in one chart: operators restored schedules faster than passengers returned to seats, especially on peak-oriented rail.
+| Agency size by 2019 rides | Agencies | Median 2025 level, 2019 = 100 |
+| --- | ---: | ---: |
+| Under 10 million trips | 396 | 80.8 |
+| 10 to 50 million | 60 | 80.3 |
+| 50 to 500 million | 27 | 75.2 |
 
-| Year | All-modes index | Bus index | Rail index | Demand-response index | UPT (approx. billions) |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| 2019 | 100 | 100 | 100 | 100 | 9.9 |
-| 2020 | 47 | 52 | 38 | 55 | 4.6 |
-| 2022 | 65 | 69 | 62 | 74 | 6.4 |
-| 2023 | 72 | 81 | 70 | 86 | 7.1 |
-| 2024 | 79 | 86 | 72 | 93 | 7.7 |
+New York City Transit, the only agency above 500 million rides in 2019, was at 87.1. Of the 150 largest agencies in 2019, 19 had more rides in 2025 than in 2019.
 
-The path is a classic pandemic V with a long right shoulder. The trough in 2020 cut rail harder than bus. The 2022–2024 climb favored bus and demand response; rail closed the year still near **70–72** of its 2019 level.
+## The ten largest agencies
 
-## Size bands matter more than the national average
+| Agency | 2019 rides, millions | 2025 level, 2019 = 100 |
+| --- | ---: | ---: |
+| New York City Transit | 3463 | 87.1 |
+| Chicago Transit Authority | 456 | 74.2 |
+| Los Angeles County Metropolitan Transportation Authority  | 374 | 82.6 |
+| Massachusetts Bay Transportation Authority | 366 | 76.5 |
+| Washington Metropolitan Area Transit Authority | 365 | 84.6 |
+| Southeastern Pennsylvania Transportation Authority | 310 | 70.5 |
+| New Jersey Transit Corporation | 268 | 83.8 |
+| City and County of San Francisco | 219 | 78.1 |
+| MTA Bus Company | 135 | 99.4 |
+| King County | 129 | 73.4 |
 
-National averages are pulled by a handful of very large urban reporters. Group full reporters by **2019 total UPT** and the recovery story splits:
+Size groups cover agencies with rides reported in both 2019 and 2025. The data include the Federal Transit Administration's adjustments and estimates.
 
-- **Mega urban (≥500M trips in 2019):** desk median index near **74**. These systems — New York City Transit foremost — still carry a large share of national UPT, so their incomplete recovery anchors the industry total.
-- **Large urban (50–500M):** median near **78**, with a wide band from rail-heavy underperformers (BART-style indices in the mid-50s) to bus-leaning Sun Belt agencies in the mid-80s.
-- **Mid-size (10–50M):** median near **88** — closer to the baseline, and often bus-dominated.
-- **Small urban (<10M):** median near **92**, with a visible right tail of agencies that **exceeded** 2019 after fare-free experiments or route redesigns.
+## Source
 
-Put differently: the agencies closest to "back" are not the ones that move the national total. Mid-size and small systems can post 90–100+ indices while mega and large reporters still leave a **20–30 point** hole relative to 2019. That is why boardrooms in mid-size cities hear a different recovery story than congressional staffers reading the national NTD headline.
+Federal Transit Administration, [National Transit Database, monthly ridership](https://data.transportation.gov/resource/8bui-9xvu.json). Totals, groups and medians are our calculations.
 
-Among the largest ~150 agencies by 2019 UPT, only about **7%** have returned to or surpassed their pre-pandemic trip counts. The median change in that universe is on the order of **−22%**. Recovery is real; full restoration is rare.
-
-## Bus recovered faster than rail — not the other way around
-
-A common intuition after every downtown revival story is that "rail is coming back first." The NTD/APTA mode cut says the opposite for the national stack.
-
-As of **December 2024** versus December 2019 (APTA Policy Brief, May 2025):
-
-- **Demand response:** ~**93**
-- **Bus (all):** ~**86**
-- **Light rail / streetcar:** ~**76**
-- **Heavy rail:** ~**71**
-- **Commuter rail:** ~**70**
-- **All rail (aggregate):** ~**72**
-
-Bus leads the all-rail aggregate by roughly **14 index points**. Heavy and commuter rail — the modes most tied to central-business-district office peaks — remain the softest. Light rail sits in between. Demand response, which never depended on five-day office towers, is nearest to full recovery.
-
-Agency-level mode splits echo the national pattern. In the curated panel, **bus-heavy** systems (bus ≥70% of 2019 UPT) cluster higher on the scatter than **rail-heavy** peers at similar size. CTA, WMATA, MBTA, SEPTA, and BART all show rail indices below their bus indices where both are separable. LA Metro, Houston METRO, and Miami-Dade — more bus-weighted — sit closer to the mid-80s overall.
-
-Local exceptions exist. APTA notes that MBTA **commuter rail** has, at times, led heavy/light rail recovery in Boston. Those exceptions do not overturn the national ordering: for the United States as a whole, **bus recovered faster than rail**.
-
-## Hybrid work shows up in ACS commute shares
-
-UPT counts every trip — errands, school, weekends, tourists. ACS **means of transportation to work** isolates the commute. Comparing 2019 and 2023 ACS public-transportation commute shares for selected metros shows where the office-peak hole is largest:
-
-- **San Francisco–Oakland:** roughly **−5.8** percentage points
-- **New York–Newark:** about **−4.8** points (still the highest absolute transit-commute share)
-- **Washington and Chicago:** around **−3.3** points each
-- **Houston and Phoenix:** small absolute drops on already thin baselines
-- **Tucson:** a rare flat-to-up tick alongside fare-free bus ridership above 2019
-
-Commute-share declines do not map one-for-one onto UPT indices — non-work trips returned faster in many networks — but they help explain why rail-heavy mega systems lag. When Tuesday–Thursday office occupancy stays below 2019, peak rail loads stay soft even if weekend and midday bus ridership looks healthier.
-
-## What the curated agency panel shows
-
-The dashboard's 24-agency panel is a desk sample spanning size bands, not a census of every NTD reporter. Rounded UPT totals are aligned to published annual agency figures and urban-area summaries.
-
-Illustrative anchors:
-
-- **NYCT** near **79** — large enough to set the national tone, with bus ahead of subway.
-- **CTA** near **66**, with rail weaker than bus — a Midwest rail-commute story.
-- **LA Metro** near **83** on a bus-weighted network.
-- **BART** near **55** — almost pure heavy rail into soft office peaks.
-- **MARTA** near **57**; **Valley Metro** near **60** — large systems still far from baseline.
-- **Houston METRO** and **Miami-Dade** in the mid-**80s** — Sun Belt bus networks closer to 2019.
-- **GRTC (Richmond)**, **Sun Tran (Tucson)**, **DASH (Alexandria)**, and **CDTA (Albany)** at or above **100** — small and mid systems that crossed the line, often with fare policy or bus-only networks.
-
-Filter the scatter to **rail-heavy** and the cloud drops; filter to **bus-heavy** and it lifts. Filter to **small** and the recovered dots (green) appear. The national 79 is an average of very different recoveries.
-
-## Caveats and how to read the index
-
-Several measurement cautions apply:
-
-1. **Unlinked trips double-count transfers.** A bus-to-rail journey is two UPT. Networks that redesign for more transfers can raise UPT without raising linked journeys. Linked-trip series (where available) are a useful cross-check but are not the NTD headline.
-2. **Agency boundaries and purchased transportation** can shift year to year. Mergers, new modes, and reporting changes move UPT even when passenger behavior is flat.
-3. **Fare-free periods** (Richmond, Tucson, and others) boost measured trips; treat those indices as policy-affected, not pure demand recovery.
-4. **Size bands are desk constructs** based on 2019 UPT thresholds. FTA does not publish an official "mega / large / mid / small" recovery product; medians here are derived from public agency totals.
-5. **2024 annuals and APTA monthly indices** are close but not identical windows. This piece uses ~79 for the national story and APTA's December mode cut for bus-vs-rail.
-6. **ACS commute shares** lag (2023 vs 2019 here) and cover workers only — not students, tourists, or off-peak riders.
-
-None of those caveats erase the central pattern: **large urban reporters remain furthest from 2019**, **bus leads rail**, and **national recovery is still a fifth short of the pre-pandemic trip count**.
-
-## What boards and funders should take from the size split
-
-If capital and operating decisions are framed only against the national 79, mega and large systems look "almost there" when many are actually in the **mid-60s to mid-70s**, while mid-size systems near **88** can look average when they are already closer to replacement levels. Mode mix compounds the error: a rail-heavy large agency at 70 and a bus-heavy mid-size agency at 90 are not in the same recovery regime.
-
-For service planning, the empty-seat wedge (VRM restored faster than UPT) argues for **peak restructuring** on CBD rail before blanket headway restoration. For equity and essential-worker service, the bus lead is a reminder that midday and coverage routes carried more of the pandemic floor — and more of the rebound.
-
-The UPT index versus 2019 is not a verdict on transit's usefulness. It is a size-and-mode map of how far demand has come back. On that map, mid-size America is nearer home than the largest urban reporters — and the bus, not the train, has been the faster vehicle.`,
+**Rewritten December 23, 2026:** an earlier version gave wrong figures for the size groups and for many individual agencies.`,
     tags: [
       "NTD",
       "transit ridership",
@@ -3957,9 +3858,10 @@ The UPT index versus 2019 is not a verdict on transit's usefulness. It is a size
     ],
     format: "data-story",
     keyPoints: [
-      "National UPT ~79% of 2019 in 2024; ~7.7B trips vs ~9.9B baseline",
-      "Bus index ~86 vs rail ~72 (Dec 2024) — bus leads by ~14 points",
-      "Mid-size median ~88; mega urban median ~74; only ~7% of top 150 fully recovered",
+      "Transit rides in 2025 were 81.3% of the 2019 level",
+      "Bus: 83.5%. Rail: 79.2%",
+      "The median agency with 50 to 500 million rides was at 75.2",
+      "19 of the 150 largest agencies had more rides than in 2019",
     ],
   },
   {
@@ -4428,91 +4330,75 @@ Denver's remaining figure is the utility's own estimate. The last column assumes
     id: "nces-public-enrollment-change-by-state-2026",
     slug: "nces-public-enrollment-change-by-state-2026",
     title:
-      "Public K–12 Enrollment Fell 2.8% Since 2019 — West Virginia Lost 8.1%",
+      "Charted: Public School Enrollment Fell 2.8% From 2019 to 2024",
     excerpt:
-      "NCES CCD fall 2024 totals show U.S. public enrollment 2.8% below fall 2019. Twenty-one states fell more than 4%; West Virginia (−8.1%), Hawaii (−7.7%), and New Hampshire (−7.4%) lead the losses. The West region is down 4.8%.",
+      "Almost all of the net drop came in fall 2020. West Virginia had the steepest decline, 8.1%.",
     category: "Economics",
     themeId: "k12-enrollment-shift",
     imageUrl:
-      "/images/economics-nces-public-enrollment-change-by-state-2026-hero.png",
+      "/images/economics-nces-public-enrollment-change-by-state-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic U.S. map silhouette with descending amber and rose enrollment arrows and soft teal percent-change curves, Visual Capitalist-style education data editorial",
+      "Bar chart of the largest state declines in public school enrollment",
     publishedAt: "2026-08-26T04:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "nces-public-enrollment-change-by-state-2026",
     layout: "default",
-    content: `Fall 2019 was the last full pre-pandemic count of U.S. public elementary and secondary enrollment. Fall 2024 is the latest Common Core of Data (CCD) year published in the Digest of Education Statistics. Between those two Septembers, the national headcount moved from **50.80 million** to **49.39 million** — a **−2.8%** decline that looks modest until you open the state ladder.
+    content: `U.S. public schools had **49,387,403** students in fall 2024, **2.8% fewer** than in fall 2019. Almost all of that net drop happened in one year: enrollment fell 2.8% in fall 2020 and was about the same in fall 2024.
 
-The interactive dashboard above ranks states by percent change, traces the national path year by year, compares enrollment losses with Census school-age (5–17) population, and groups jurisdictions into loss bands. The core question is simple: **which states lost the largest share of public K–12 enrollment from 2019 to the latest NCES year?** The answer is not a single coastal story. It is a stack of Appalachian, Mountain West, Northeast, and Deep South declines that outran the national average by several percentage points.
+## The national count
 
-## What CCD enrollment actually counts
+| Fall | Students, millions |
+| --- | ---: |
+| 2019 | 50.8 |
+| 2020 | 49.37 |
+| 2021 | 49.43 |
+| 2022 | 49.62 |
+| 2023 | 49.52 |
+| 2024 | 49.39 |
 
-The NCES Common Core of Data State Nonfiscal Survey tallies students enrolled in public elementary and secondary schools — including public charter schools — in the 50 states and the District of Columbia. Digest Table 203.20 republishes those fall counts for selected years through fall 2024 (table prepared March 2026). Region rows follow Census 2020 region definitions.
+## Largest declines, 2019 to 2024
 
-Two measurement details matter for percent-change work. First, some years carry footnotes for **imputed prekindergarten** where states did not report PK; those imputations keep national and large-state totals comparable but can nudge small shares. Second, CCD is a **public-system census**, not a full accounting of where children learn. Private-school enrollment and homeschooling sit outside these totals. A state can lose public seats because families leave the jurisdiction, because birth cohorts shrink, or because children remain in-state but exit the public sector. Percent change in CCD counts alone cannot separate those channels.
+| State | Change, % |
+| --- | ---: |
+| West Virginia | -8.1 |
+| Hawaii | -7.7 |
+| New Hampshire | -7.4 |
+| Mississippi | -7.3 |
+| New Mexico | -7.3 |
+| Maine | -7.2 |
+| Oregon | -6.6 |
+| Vermont | -6.2 |
+| Louisiana | -6.1 |
+| New York | -6.1 |
+| Wisconsin | -5.8 |
+| California | -5.6 |
 
-Caveat: year-over-year noise is real in small states. A one-year swing of a few hundred students can move Vermont or Wyoming's percentage more than the same absolute change would move Texas. Multi-year spans (2019–24) dampen that noise; the 2023–24 column in the Digest is useful for spotting fresh acceleration, not for ranking long-run loss.
+## Largest gains
 
-## The national path: a cliff, a partial rebound, then drift
+| State | Change, % |
+| --- | ---: |
+| District of Columbia | 4.8 |
+| North Dakota | 3.1 |
+| Delaware | 1.6 |
+| Idaho | 1.5 |
+| South Carolina | 1.3 |
+| Texas | 0.9 |
+| Alabama | 0.9 |
+| South Dakota | 0.8 |
+| Nebraska | 0.2 |
 
-Index fall 2019 enrollment at 100. Fall 2020 lands near **97.2** — the sharp pandemic drop. Fall 2021 and 2022 claw back slightly (97.3, then 97.7). Fall 2023 and 2024 ease again to **97.5** and **97.2**. In headcount terms: **49.37M → 49.43M → 49.62M → 49.52M → 49.39M**. The country never recovered the 2019 level. The latest year is essentially back at the 2020 trough on an index basis, even though the intervening years looked like a rebound narrative.
+Of the 50 states and the District of Columbia, 40 had fewer students than in 2019 and 9 had more.
 
-That path is why a 2019 baseline still matters in 2026 reporting. Measuring only from the pandemic bottom flatters recovery. Measuring from the last full pre-COVID fall asks whether public systems have restored their prior footprint. They have not.
+## Is it just fewer children?
 
-## Which states lost the largest share?
+From 2020 to 2024, the Census Bureau's estimate of children aged 5 to 17 fell 0.8%, while public enrollment was flat. We can't make the same comparison from 2019, because the population estimates before and after 2020 are built on different bases.
 
-Sorted by fall 2019–24 percent change, the steepest losses among the 50 states and D.C. are:
+## Sources
 
-| Rank | State | Fall 2019 | Fall 2024 | % change |
-| --- | --- | ---: | ---: | ---: |
-| 1 | West Virginia | 263,486 | 242,155 | −8.1% |
-| 2 | Hawaii | 181,088 | 167,071 | −7.7% |
-| 3 | New Hampshire | 177,351 | 164,153 | −7.4% |
-| 4 | Mississippi | 466,002 | 431,864 | −7.3% |
-| 4 | New Mexico | 331,206 | 307,110 | −7.3% |
-| 6 | Maine | 180,291 | 167,309 | −7.2% |
-| 7 | Oregon | 610,648 | 570,233 | −6.6% |
-| 8 | Vermont | 86,759 | 81,398 | −6.2% |
-| 9 | Louisiana | 710,439 | 666,840 | −6.1% |
-| 9 | New York | 2,692,589 | 2,527,258 | −6.1% |
+National Center for Education Statistics, [Digest of Education Statistics, table 203.20](https://nces.ed.gov/programs/digest/d25/tables/dt25_203.20.asp). U.S. Census Bureau, [population by single year of age, vintage 2024](https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/state/asrh/sc-est2024-agesex-civ.csv), civilian population. Changes are our calculations.
 
-**Twenty-one** jurisdictions fell more than 4%. **Seventeen** sit in the deep-loss band (≤ −5%). California (−5.6%), Illinois (−5.2%), Colorado (−5.3%), Wisconsin (−5.8%), and Rhode Island (−5.3%) join the list with much larger absolute seats at risk. New York's −6.1% is roughly **165,000** fewer public students than in 2019 — a district-scale loss wrapped inside a single state percentage.
-
-Only **nine** jurisdictions posted positive percent change over the span. Just two cleared a clean +2% gain: the **District of Columbia (+4.8%)** and **North Dakota (+3.1%)**. Delaware, Idaho, South Carolina, Alabama, Texas, South Dakota, and Nebraska fill out the thin gain list at smaller margins. Florida and Utah round to **0.0%** in the Digest's published percent-change column — flat in percentage terms despite enormous absolute bases.
-
-## Regions tell different stories
-
-Digest region aggregates compress fifty-one local markets into four Census regions:
-
-- **West: −4.8%** (12.45M → 11.85M)
-- **Northeast: −4.1%** (7.91M → 7.59M)
-- **Midwest: −3.1%** (10.44M → 10.12M)
-- **South: −0.8%** (20.00M → 19.83M)
-
-The South still holds the largest public enrollment pile and the shallowest multi-year percent decline. That does not mean Southern states were immune — Mississippi, Louisiana, West Virginia (Census South), and Kentucky all post deep losses — but Texas (+0.9%), Florida (~0%), and several Sun Belt peers offset enough of the drag to keep the region near flat. The West's −4.8% combines California's large absolute drop with Oregon, Hawaii, New Mexico, Colorado, and Arizona (−4.2%).
-
-The latest year-over-year column (2023–24) is quieter nationally (−0.3%) but loud in a few places. Louisiana's **−5.8%** single-year move is an outlier that deserves local reading of reporting changes, disasters, and sector shifts rather than a smooth demographic story. Maine (−3.0%) and West Virginia (−1.9%) also show fresh erosion on top of already deep multi-year losses.
-
-## Enrollment versus school-age population
-
-Public enrollment can fall because there are fewer school-age children, or because a smaller share of those children enroll in public schools. Census Bureau estimates of the resident population ages 5–17, republished in Digest Table 101.40, give a blunt second series through 2022 (in thousands). Nationally, school-age population moved from about **53.5 million** in 2019 to **53.9 million** in 2022 — a slight **+0.7%** — while public enrollment over a longer 2019–24 window fell **2.8%**. The levels are not synchronized to the same end year, so the comparison is directional: demography alone does not explain the CCD decline.
-
-The dashboard's scatter plots each state's enrollment percent change (2019–24) against its school-age percent change (2019–22). Points below the horizontal axis lost public seats; points left of the vertical axis lost school-age population. The **gap** series subtracts school-age percent change from enrollment percent change. Large negative gaps — West Virginia, Hawaii, New Hampshire, Oregon, Mississippi, Maine — mark places where public headcount fell faster than the nearby school-age estimate. Positive or small gaps (Idaho, North Dakota, D.C., South Carolina) mark places where enrollment held up relative to the child population signal.
-
-Caveat: school-age population is not identical to the public-school catchment. Private schools, homeschooling, cross-border commuting, and grade-span differences all sit between Census ages 5–17 and CCD PK–12. Treat the gap as a screening tool for **enrollment intensity**, not as a causal decomposition.
-
-## Why the losses matter for budgets and capacity
-
-State aid formulas, local property-tax bases, and facility plans still assume enrollment is either growing or mean-reverting. A persistent −5% to −8% public footprint changes the arithmetic of per-pupil allocations, bond capacity, and teacher pipelines even when total state population is stable. Large absolute losers (California, New York, Illinois) reshape urban district finances; high-percentage losers in smaller states (West Virginia, Hawaii, New Hampshire, Vermont, Maine) reshape the viability of sparse rural networks.
-
-The band mix in the dashboard is the policy map in one chart: **17** deep-loss states, **12** moderate-loss, **20** near-flat, and only **2** clear gainers at the ≥ +2% threshold. Most of America is not "recovering to 2019." Most of America is either still down or barely even — with a thin set of gainers that cannot offset the national −1.4 million student gap.
-
-## Reading the latest year without rewriting the decade
-
-Fall 2023 to fall 2024 was nearly flat nationally (−0.3%). That fact is true and incomplete. Stabilization after a cliff is not restoration. States that continue to print −1% to −3% annual declines on top of deep multi-year losses are compounding. States that bounce year to year around zero may be finished adjusting — or may simply be between demographic waves.
-
-For analysts, the durable frame remains the **2019–24 percent change** ladder, checked against region aggregates and against school-age population where the Census series overlaps. For operators, the durable frame is headcount: how many seats, how many teachers, how many buildings relative to the last pre-pandemic fall. The CCD table answers both frames with the same numbers. The dashboard is how those numbers stop looking like a single national average.
-`,
+**Corrected December 23, 2026:** an earlier version compared enrollment with population estimates on two different bases and drew a conclusion the figures do not support.`,
   },
   {
     id: "usps-first-class-decline-versus-shipping-packages-2026",

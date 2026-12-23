@@ -35,7 +35,7 @@ const POSTS = [
   },
   {
     slug: "pit-homelessness-versus-rental-vacancy-in-large-cocs-2026",
-    marker: "PIT count vs home-state rental vacancy",
+    marker: "Homelessness counts and rental vacancy",
     forbidden: "Loading interactive charts",
   },
   {
@@ -90,7 +90,7 @@ const POSTS = [
   },
   {
     slug: "pet-food-and-pet-care-inflation-versus-all-items-cpi-2026",
-    marker: "Pet-food and pet-care indexes vs all-items",
+    marker: "Pet food and pet care prices",
     forbidden: "Loading interactive charts",
   },
   {
@@ -170,7 +170,7 @@ const POSTS = [
   },
   {
     slug: "sports-admissions-cpi-versus-median-weekly-earnings-2026",
-    marker: "Ticket index vs paycheck",
+    marker: "Sports tickets and typical pay",
     forbidden: "Loading interactive charts",
   },
   {
@@ -261,7 +261,7 @@ const POSTS = [
   },
   {
     slug: "ntd-unlinked-trips-versus-2019-by-agency-size-2026",
-    marker: "UPT index vs 2019 path",
+    marker: "Transit ridership against 2019",
     forbidden: "Loading interactive charts",
   },
   {
@@ -291,7 +291,7 @@ const POSTS = [
   },
   {
     slug: "nces-public-enrollment-change-by-state-2026",
-    marker: "Enrollment % change 2019–24",
+    marker: "Public school enrollment since 2019",
     forbidden: "Loading interactive charts",
   },
   {
