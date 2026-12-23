@@ -828,21 +828,6 @@ const CorrespondentBankingCorridorRetreat2026Dashboard = dynamic(
   },
 );
 
-const SpotContainerFreightVsBlankSailings2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/SpotContainerFreightVsBlankSailings2026Dashboard"
-    ).then((m) => m.SpotContainerFreightVsBlankSailings2026Dashboard),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
 const PublicDcFastChargersVsEvStock2026Dashboard = dynamic(
   () =>
     import(
@@ -1643,21 +1628,6 @@ const HealthInsuranceCoverageGapsCensus2026Dashboard = dynamic(
     import(
       "@/components/visualizations/HealthInsuranceCoverageGapsCensus2026Dashboard"
     ).then((m) => m.HealthInsuranceCoverageGapsCensus2026Dashboard),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
-const CreditOutcomesOfGigDependentHouseholds2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/CreditOutcomesOfGigDependentHouseholds2026Dashboard"
-    ).then((m) => m.CreditOutcomesOfGigDependentHouseholds2026Dashboard),
   {
     ssr: false,
     loading: () => (
@@ -3000,10 +2970,6 @@ export function PostVisualization({
     return <CorrespondentBankingCorridorRetreat2026Dashboard />;
   }
 
-  if (type === "spot-container-freight-vs-blank-sailings-2026") {
-    return <SpotContainerFreightVsBlankSailings2026Dashboard />;
-  }
-
   if (type === "public-dc-fast-chargers-vs-ev-stock-2026") {
     return <PublicDcFastChargersVsEvStock2026Dashboard />;
   }
@@ -3218,10 +3184,6 @@ export function PostVisualization({
 
   if (type === "health-insurance-coverage-gaps-census-2026") {
     return <HealthInsuranceCoverageGapsCensus2026Dashboard />;
-  }
-
-  if (type === "credit-outcomes-of-gig-dependent-households-2026") {
-    return <CreditOutcomesOfGigDependentHouseholds2026Dashboard />;
   }
 
   if (type === "survival-curves-of-pandemic-era-startups-2026") {
