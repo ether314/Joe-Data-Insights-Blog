@@ -28,6 +28,11 @@ export interface Post {
   publishedAt: string;
   /** ISO date of the last substantive refresh; shown in the post header and sitemap when set */
   updatedAt?: string;
+  /**
+   * Set when a post is pulled because its claims cannot be supported. The URL stays up
+   * with a notice; the post leaves listings, search, the sitemap and search engines.
+   */
+  withdrawn?: { date: string; reason: string };
   featured?: boolean;
   /** Renders an interactive visualization instead of static images */
   visualization?:
@@ -295,7 +300,6 @@ export interface Post {
     | "us-farmland-values-usda-nass-2026"
     | "medical-collections-on-consumer-credit-reports-2026"
     | "cheap-metro-rent-convergence-2026"
-    | "hospital-charity-care-versus-collection-suits-2026"
     | "imls-library-visits-versus-electronic-circulation-2026"
     | "epa-lead-service-line-unknown-share-by-state-2026"
     | "usps-first-class-decline-versus-shipping-packages-2026"

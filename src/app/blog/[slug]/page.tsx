@@ -12,9 +12,10 @@ import { PostImage } from "@/components/PostImage";
 import { PostVisualization } from "@/components/PostVisualization";
 import { RelatedPosts } from "@/components/RelatedPosts";
 import { countCitedSources, renderPostContent } from "@/lib/markdown";
-import { getAllPosts, getPostBySlug } from "@/lib/posts";
+import { getAllPosts, getAllPostSlugs, getPostBySlug } from "@/lib/posts";
 import { SITE_NAME } from "@/lib/site";
 import { categorySlug } from "@/types/post";
+import { WithdrawnNotice } from "@/components/WithdrawnNotice";
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -30,14 +31,17 @@ function hasStaticArticle(slug: string): boolean {
 }
 
 export async function generateStaticParams() {
-  const posts = await getAllPosts();
-  return posts.filter((post) => !hasStaticArticle(post.slug)).map((post) => ({ slug: post.slug }));
+  const slugs = await getAllPostSlugs();
+  return slugs.filter((slug) => !hasStaticArticle(slug)).map((slug) => ({ slug }));
 }
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { slug } = await params;
   const post = await getPostBySlug(slug);
   if (!post) return { title: "Post Not Found" };
+  if (post.withdrawn) {
+    return { title: post.title, description: post.excerpt, robots: { index: false, follow: true } };
+  }
 
   return {
     title: post.title,
@@ -75,6 +79,7 @@ export default async function BlogPostPage({ params }: PageProps) {
   const post = await getPostBySlug(slug);
 
   if (!post) notFound();
+  if (post.withdrawn) return <WithdrawnNotice post={post} withdrawn={post.withdrawn} />;
 
   const allPosts = await getAllPosts();
 
