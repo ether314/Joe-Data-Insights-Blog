@@ -776,6 +776,17 @@ Nineteenth round (older posts):
 | ogallala-aquifer-saturated-thickness-decline-2026 | fabricated county table | rewritten at state level from USGS SIR 2023-5143 |
 | school-age-smoke-days-in-western-metros-2026 | fabricated | rewritten from EPA AirData |
 
+Twentieth round (older posts):
+
+| Post | Verdict | Action |
+| --- | --- | --- |
+| state-sales-tax-bases-vs-the-service-economy-2026 | fabricated headline and shares | rewritten from FTA, Census and BEA |
+| structurally-deficient-bridges-versus-daily-traffic-2026 | fixable, mislabeled road types and wrong states | rebuilt from the June 2025 National Bridge Inventory |
+| us-childcare-price-vs-women-s-prime-age-lfp-2026 | fixable, wrong state prices and unsourced scatter | rebuilt from BLS series and Child Care Aware |
+| us-cyber-insurance-premiums-vs-incurred-losses-2026 | fixable, unpublished loss dollars | rebuilt from Aon and NAIC figures, through 2025 |
+| us-nevi-corridor-gaps-2026 | fabricated | withdrawn (files kept) |
+| usace-lock-unavailability-versus-barge-tonnage-2026 | fabricated lock hours | withdrawn (files kept); can be rebuilt from the Corps annual lock unavailability report |
+
 Also rewrote the key takeaways on seven earlier corrected posts, which still showed the old figures.
 
 132 near-duplicate sequel posts were redirected (301, firebase.json) into the 20 main articles, with the owner's approval.

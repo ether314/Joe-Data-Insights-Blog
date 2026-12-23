@@ -1278,21 +1278,6 @@ const UsChildcarePriceVsWomenSPrimeAgeLfp2026Dashboard = dynamic(
   },
 );
 
-const UsNeviCorridorGaps2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/UsNeviCorridorGaps2026Dashboard"
-    ).then((m) => m.UsNeviCorridorGaps2026Dashboard),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
 const GenericPriceDeclinesVersusManufacturerExits2026Dashboard = dynamic(
   () =>
     import(
@@ -1692,21 +1677,6 @@ const NcesPublicEnrollmentChangeByState2026Dashboard = dynamic(
     import(
       "@/components/visualizations/NcesPublicEnrollmentChangeByState2026Dashboard"
     ).then((m) => m.NcesPublicEnrollmentChangeByState2026Dashboard),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
-const UsaceLockUnavailabilityVersusBargeTonnage2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/UsaceLockUnavailabilityVersusBargeTonnage2026Dashboard"
-    ).then((m) => m.UsaceLockUnavailabilityVersusBargeTonnage2026Dashboard),
   {
     ssr: false,
     loading: () => (
@@ -2930,10 +2900,6 @@ export function PostVisualization({
     return <UsChildcarePriceVsWomenSPrimeAgeLfp2026Dashboard />;
   }
 
-  if (type === "us-nevi-corridor-gaps-2026") {
-    return <UsNeviCorridorGaps2026Dashboard />;
-  }
-
   if (type === "generic-price-declines-versus-manufacturer-exits-2026") {
     return <GenericPriceDeclinesVersusManufacturerExits2026Dashboard />;
   }
@@ -3040,10 +3006,6 @@ export function PostVisualization({
 
   if (type === "nces-public-enrollment-change-by-state-2026") {
     return <NcesPublicEnrollmentChangeByState2026Dashboard />;
-  }
-
-  if (type === "usace-lock-unavailability-versus-barge-tonnage-2026") {
-    return <UsaceLockUnavailabilityVersusBargeTonnage2026Dashboard />;
   }
 
   if (type === "lead-pipe-replacement-pace-versus-inventory-2026") {

@@ -80,7 +80,7 @@ const POSTS = [
   },
   {
     slug: "structurally-deficient-bridges-versus-daily-traffic-2026",
-    marker: "Structurally deficient bridges versus daily traffic",
+    marker: "Poor bridges and the traffic on them",
     forbidden: "Loading interactive charts",
   },
   {
@@ -305,11 +305,6 @@ const POSTS = [
     forbidden: "Loading interactive charts",
   },
   {
-    slug: "usace-lock-unavailability-versus-barge-tonnage-2026",
-    marker: "USACE LPMS · lock hours vs barge tons",
-    forbidden: "Loading interactive charts",
-  },
-  {
     slug: "nces-public-enrollment-change-by-state-2026",
     marker: "Enrollment % change 2019–24",
     forbidden: "Loading interactive charts",
@@ -371,7 +366,7 @@ const POSTS = [
   },
   {
     slug: "state-sales-tax-bases-vs-the-service-economy-2026",
-    marker: "Headline — Taxable share of consumption",
+    marker: "How many services states tax",
     forbidden: "Loading interactive charts",
   },
   {
@@ -445,13 +440,8 @@ const POSTS = [
     forbidden: "Loading interactive charts",
   },
   {
-    slug: "us-nevi-corridor-gaps-2026",
-    marker: "Unqualified AFC miles",
-    forbidden: "Loading interactive charts",
-  },
-  {
     slug: "us-childcare-price-vs-women-s-prime-age-lfp-2026",
-    marker: "CPI childcare vs LFP",
+    marker: "Child care prices and women at work",
     forbidden: "Loading interactive charts",
   },
   {
@@ -486,7 +476,7 @@ const POSTS = [
   },
   {
     slug: "us-cyber-insurance-premiums-vs-incurred-losses-2026",
-    marker: "Premium raced ahead of losses",
+    marker: "Cyber insurance premiums and loss ratio",
     forbidden: "Loading interactive charts",
   },
   {
