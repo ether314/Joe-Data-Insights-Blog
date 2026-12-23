@@ -135,7 +135,7 @@ const POSTS = [
   },
   {
     slug: "homeownership-rate-under-thirty-five-versus-older-cohorts-2026",
-    marker: "Age ladder snapshot",
+    marker: "Who owns a home, by age",
     forbidden: "Loading interactive charts",
   },
   {
@@ -220,7 +220,7 @@ const POSTS = [
   },
   {
     slug: "diesel-share-of-new-school-bus-deliveries-2026",
-    marker: "Diesel share of new deliveries",
+    marker: "What fuels new school buses",
     forbidden: "Loading interactive charts",
   },
   {
@@ -411,7 +411,7 @@ const POSTS = [
   },
   {
     slug: "trade-wages-versus-college-majors-2026",
-    marker: "Wage gap at 10 years",
+    marker: "Trade wages and college majors",
     forbidden: "Loading interactive charts",
   },
   {
@@ -546,7 +546,7 @@ const POSTS = [
   },
   {
     slug: "us-generic-sterile-injectable-shortages-2026",
-    marker: "Sterile injectables · shortage share",
+    marker: "What is in short supply",
     forbidden: "Loading interactive charts",
   },
   {
@@ -641,7 +641,7 @@ const POSTS = [
   },
   {
     slug: "us-share-of-global-source-plasma-2026",
-    marker: "Source plasma · fractionation feedstock",
+    marker: "Where the world's plasma comes from",
     forbidden: "Loading interactive charts",
   },
   {

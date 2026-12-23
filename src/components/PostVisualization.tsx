@@ -2614,16 +2614,6 @@ const WorldCurrencyPegs2026Dashboard = dynamic(
   },
 );
 
-const SummerHeatDeathsInSunBeltMetrosVersusNationalTrend2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/SummerHeatDeathsInSunBeltMetrosVersusNationalTrend2026Dashboard"
-    ).then((m) => m.SummerHeatDeathsInSunBeltMetrosVersusNationalTrend2026Dashboard),
-  {
-    ssr: false,
-  },
-);
-
 export function PostVisualization({
   type,
   embedded = false,
@@ -3300,10 +3290,6 @@ export function PostVisualization({
 
   if (type === "world-currency-pegs") {
     return <WorldCurrencyPegs2026Dashboard />;
-  }
-
-  if (type === "summer-heat-deaths-in-sun-belt-metros-versus-national-trend-2026") {
-    return <SummerHeatDeathsInSunBeltMetrosVersusNationalTrend2026Dashboard />;
   }
 
   return null;
