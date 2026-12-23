@@ -2458,118 +2458,70 @@ Until those prints move, the headline remains a dual meter: **card serious-delin
     id: "ev-electricity-cost-per-mile-versus-gasoline-cost-per-mile-2026",
     slug: "ev-electricity-cost-per-mile-versus-gasoline-cost-per-mile-2026",
     title:
-      "5.2¢ vs 11.1¢: EV Electricity Cost per Mile Versus Gasoline in 2025",
+      "5.2¢ vs. 11.3¢: What a Mile Cost in an Electric and a Gasoline Car in 2025",
     excerpt:
-      "At EIA's 2025 residential electricity average and regular gasoline price, a typical EV at 0.30 kWh/mi costs about 5.2¢ per mile to fuel at home — while a 28 mpg gasoline car costs about 11.1¢. The gap survives regional power and pump swings, but efficiency still decides the margin.",
+      "At 17.30 cents per kWh and $3.16 a gallon, home charging cost less than half as much per mile under typical efficiency assumptions.",
     category: "Energy",
     themeId: "ev-vs-gasoline-operating-cost",
     imageUrl:
-      "/images/energy-ev-electricity-cost-per-mile-versus-gasoline-cost-per-mile-2026-hero.png",
+      "/images/energy-ev-electricity-cost-per-mile-versus-gasoline-cost-per-mile-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic dual cost-per-mile graphic with teal EV charging motif at 5.2 cents per mile and amber gasoline pump motif at 11.1 cents per mile, Visual Capitalist-style editorial thumbnail",
+      "Bar chart of energy cost per mile for electric and gasoline cars",
     publishedAt: "2026-08-26T20:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "ev-electricity-cost-per-mile-versus-gasoline-cost-per-mile-2026",
     layout: "default",
-    content: `The operating-cost debate for electric vehicles often collapses into slogans: electricity is “cheap,” gasoline is “expensive,” or the reverse after a bad summer at the pump. Those slogans hide the only comparison that travels cleanly across vehicles and years — **cents per mile**. Take the Energy Information Administration’s calendar-year 2025 residential electricity average of **17.30 cents per kilowatt-hour**, pair it with a midsize battery-electric vehicle that uses about **0.30 kWh per mile** at the wall, and home charging costs roughly **5.2¢ per mile**. Take EIA’s 2025 regular gasoline average of **$3.097 per gallon**, pair it with a **28 mpg** gasoline car, and the same mile costs about **11.1¢**. Gasoline is still a little more than **twice** as expensive per mile at those national anchors — even after three consecutive years of falling nominal pump prices.
+    content: `At 2025 average prices, charging a typical electric car at home cost about **5.2 cents a mile**, and fueling a gasoline car about **11.3 cents a mile**.
 
-That arithmetic is deliberately narrow. It ignores purchase price, insurance, tires, maintenance, and the time cost of charging. It also treats residential average revenue per kWh as a stand-in for what a household actually pays on an EV tariff, and it assumes Level-2 home charging rather than public DC fast charging. Those caveats matter. They do not erase the headline: on a pure fuel-and-electrons basis, the typical EV still undercuts the typical ICE car by about **six cents a mile**, or roughly **$700 a year** at 12,000 miles.
+## The calculation
 
-The interactive dashboard above holds efficiency fixed where useful, then lets you move residential power, gasoline, kWh/mi, and mpg. The national dual-line panel tracks how the gap evolved from 2016 through 2025. The sensitivity heatmap shows how quickly a high power rate or a thirsty EV can erase the advantage. The PADD scatter puts regional gasoline prints next to electricity proxies. The break-even curve asks a sharper question: **how many miles per gallon would a gasoline car need to match the EV’s electricity cost per mile?**
+- **Electricity:** the U.S. residential average was **17.30 cents per kilowatt-hour** in 2025. We assume the car uses 0.30 kWh per mile, including charging losses.
+- **Gasoline:** the average of four quarterly price reports in 2025 was **$3.16 a gallon**. We assume 28 miles per gallon.
 
-## How cents per mile is built
+The prices are published figures. The two efficiency numbers are our assumptions, and they matter.
 
-Two formulas do almost all the work.
+## A more or less efficient car
 
-**EV electricity cost per mile** = residential cents per kWh × kilowatt-hours per mile.
+| Electric car's use | Cents per mile |
+| --- | ---: |
+| 0.25 kWh per mile | 4.3 |
+| 0.30 kWh per mile | 5.2 |
+| 0.35 kWh per mile | 6.1 |
+| 0.45 kWh per mile | 7.8 |
 
-**Gasoline cost per mile** = (dollars per gallon × 100) ÷ miles per gallon.
+| Gasoline car's economy | Cents per mile |
+| --- | ---: |
+| 20 mpg | 15.8 |
+| 28 mpg | 11.3 |
+| 40 mpg | 7.9 |
+| 55 mpg | 5.7 |
 
-EIA’s residential series is average revenue per kWh sold to residential customers, including taxes — a national (or state) **revenue/sales proxy**, not a quoted residential tariff schedule. That is the right public series for a desk comparison, and it is also why a household on a time-of-use or EV-specific rate can beat or miss the national print. Gasoline prices are annual averages of EIA’s weekly retail regular-grade survey, all formulations, including taxes.
+A gasoline car would need to reach about **61 mpg** to match the electric car at these prices. Electricity would need to cost about 38 cents per kWh for the electric car to lose its advantage over a 28 mpg car.
 
-Efficiency is the other half of the story. The Department of Energy’s Fact of the Week #1373 (December 2024) notes that model-year 2024 EVs span roughly **1.49 to 4.17 miles per kWh** on the EPA combined cycle — about **0.67 to 0.24 kWh per mile**. Gasoline vehicles, including traditional hybrids, span roughly **9 to 57 mpg**. A “typical” midsize BEV near **3.3 mi/kWh (0.30 kWh/mi)** and a “typical” midsize ICE near **28 mpg** are mid-pack anchors, not claims about every driveway.
+## Gasoline has moved since
 
-MPGe — miles per gallon equivalent — is useful for energy-content comparisons because EPA treats **33.7 kWh** as the energy in one gallon of gasoline. It is **not** a price comparison. A 100 MPGe sticker does not mean the EV costs one-hundredth of a gallon of gasoline to drive a mile; it means the vehicle travels 100 miles on 33.7 kWh of electricity. Cents per mile converts that energy use into what households actually pay.
+| Price report | Gasoline, US$ per gallon |
+| --- | ---: |
+| Jan 2025 | $3.06 |
+| Apr 2025 | $3.23 |
+| Jul 2025 | $3.19 |
+| Oct 2025 | $3.14 |
+| Jan 2026 | $2.89 |
+| Apr 2026 | $4.09 |
+| Jul 2026 | $3.84 |
 
-## The 2025 national snapshot
+Higher gasoline prices in 2026 widen the gap, all else equal.
 
-Calendar 2025 is a useful stress test because the two price series moved in opposite directions for the third straight year on gasoline. EIA reports that regular gasoline averaged about **$3.10 per gallon** in 2025, down roughly **21 cents** from 2024 and well below the 2022 spike near **$3.95**. Residential electricity, meanwhile, continued its climb: **12.55¢/kWh** in 2016, **15.04¢** in 2022, **16.48¢** in 2024, and **17.30¢** in 2025.
+## What is left out
 
-Hold efficiency fixed at 0.30 kWh/mi and 28 mpg and the history is blunt:
+These are energy costs only. They exclude purchase price, insurance, maintenance, home charger installation and resale value. Public fast charging usually costs more than charging at home. Prices also differ a great deal from state to state.
 
-| Year | Residential ¢/kWh | Regular gas $/gal | EV ¢/mi | Gas ¢/mi | Gas ÷ EV |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| 2016 | 12.55 | 2.14 | 3.77 | 7.64 | 2.03× |
-| 2020 | 13.15 | 2.17 | 3.95 | 7.74 | 1.96× |
-| 2022 | 15.04 | 3.95 | 4.51 | 14.11 | 3.13× |
-| 2024 | 16.48 | 3.30 | 4.94 | 11.80 | 2.39× |
-| 2025 | 17.30 | 3.10 | 5.19 | 11.06 | 2.13× |
+## Sources
 
-The EV line drifts upward with power prices. The gasoline line spikes in 2022, then retreats. The **ratio** compresses from more than 3× at the 2022 peak toward roughly **2.1×** in 2025 — still a clear electricity advantage at these efficiencies, but a narrower one than the post-invasion gasoline spike suggested.
+U.S. Energy Information Administration, [average price of electricity, table 5.3](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_3). U.S. Department of Energy, Alternative Fuels Data Center, [average retail fuel prices](https://afdc.energy.gov/data/10326). Lawrence Berkeley National Laboratory, [retail electricity price trends, 2026 edition](https://eta-publications.lbl.gov/sites/default/files/2026-07/retail_price_trends_2026_edition_julyupdate.pdf).
 
-At 12,000 annual miles, the 2025 national pair is about **$623** of residential electricity versus **$1,327** of gasoline, a gap near **$704**. Change annual miles and the dollar gap scales linearly; the cents-per-mile gap does not.
-
-## Efficiency decides the margin more than the slogan
-
-National averages hide the vehicle you actually own. An efficient EV near **4.2 mi/kWh (0.24 kWh/mi)** at 17.30¢/kWh costs about **4.2¢/mi**. A large or truck-like EV near **2.4 mi/kWh (0.42 kWh/mi)** costs about **7.3¢/mi**. On the gasoline side, a **22 mpg** crossover at $3.10/gal costs about **14.1¢/mi**; a strong hybrid at **45 mpg** costs about **6.9¢/mi**.
-
-That last pairing is the uncomfortable one for EV advocates who argue from national averages alone: a thrifty hybrid can approach, and in some power markets beat, a thirsty EV on fuel-and-electrons cost. It does not overturn the midsize-to-midsize comparison. It does mean the honest sentence is conditional: **at typical midsize efficiencies and national 2025 prices, electricity still wins; at the extremes of the DOE/EPA ranges, the winner is a local calculation.**
-
-The break-even mpg question makes the same point without picking a rival vehicle. At 17.30¢/kWh and 0.30 kWh/mi, EV cost is 5.19¢/mi. The gasoline mpg that matches that cost is:
-
-mpg* = ($/gal × 100) ÷ 5.19 ≈ **59.7 mpg** at $3.10/gal.
-
-Very few non-hybrid gasoline cars live there. Many hybrids do. Plug-in hybrids complicate the picture further because their gasoline and electricity shares depend on how often the battery is charged — a behavioral variable this piece does not pretend to settle.
-
-## Where you live still moves the decimal
-
-EIA’s PADD regular gasoline averages for 2025 stretch from about **$2.68 on the Gulf Coast** to about **$4.09 on the West Coast**. Residential electricity is even more geographically uneven: New England and parts of the Pacific sit far above the national 17.30¢ print, while parts of the interior South and Mountain West sit below it.
-
-Pairing PADD gasoline with census-division electricity proxies (derived, not a perfect geographic match) shows the operating-cost map is not a single national story:
-
-| Region proxy | Gas $/gal | Power ¢/kWh | EV ¢/mi | Gas ¢/mi | Ratio |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| Gulf Coast | 2.68 | 14.2 | 4.26 | 9.56 | 2.24× |
-| Midwest | 2.94 | 16.8 | 5.04 | 10.51 | 2.09× |
-| East Coast | 2.98 | 20.5 | 6.15 | 10.64 | 1.73× |
-| New England | 2.99 | 28.5 | 8.55 | 10.67 | 1.25× |
-| Rocky Mountain | 3.02 | 14.8 | 4.44 | 10.79 | 2.43× |
-| West Coast | 4.09 | 24.8 | 7.44 | 14.62 | 1.96× |
-
-Two lessons jump out. First, **cheap gasoline does not automatically erase the EV advantage** if electricity is also relatively cheap — the Gulf pairing still shows gasoline roughly **2.2×** electricity per mile at our fixed efficiencies. Second, **expensive electricity can shrink the advantage dramatically** even when gasoline is only average: the New England proxy compresses the ratio toward **1.25×**. West Coast drivers face high numbers on both sides; the EV still wins on this narrow metric, but absolute cents per mile are elevated for everyone.
-
-Public DC fast charging sits outside this map. Retail DCFC prices often run well above residential averages on a per-kWh basis, and session fees can dominate short charges. Households that rarely charge at home will not experience the 5.2¢ national headline.
-
-## What the dashboard is for
-
-The interactive panels are built to keep the comparison honest under user assumptions rather than to crown a permanent winner.
-
-- **National trend** holds 0.30 kWh/mi and 28 mpg fixed so price history is visible without confounding efficiency mix shifts.
-- **EV sensitivity** is a heatmap of residential ¢/kWh against kWh/mi — the two levers that set electricity cents per mile.
-- **PADD regions** scatter EV versus gasoline cents per mile under the same efficiency anchors.
-- **Break-even mpg** redraws the gasoline mpg required to match your live electricity cost as you move the power and efficiency sliders.
-
-Use the scenario presets for a quick jump to national 2025, an efficient EV, a large EV versus hybrid ICE, New England-high power, Gulf cheap gas, or West Coast prices. Then nudge the sliders. If your utility bill shows 14¢/kWh off-peak and your car’s trip computer says 0.28 kWh/mi, the live readout is closer to your driveway than any national slogan.
-
-## Caveats and what this piece is not
-
-**Tariffs vs averages.** EIA residential cents per kWh are average revenue per unit sold. Inclining-block rates, fixed customer charges, demand charges, and EV time-of-use discounts all change the marginal cost of the next charging kWh.
-
-**Charging path.** Home Level-2 is the default. Workplace charging, condo access limits, and public DCFC can raise or lower effective ¢/kWh.
-
-**Vehicle class.** Comparing a compact EV to a three-row gasoline SUV is not the same analysis as midsize-to-midsize. Weight, aerodynamics, and four-wheel-drive packages move both kWh/mi and mpg.
-
-**Total cost of ownership.** Fuel-and-electrons is not TCO. Depreciation, insurance, maintenance, tires, and incentives can dominate for some buyers and some model years.
-
-**Taxes and externalities.** Both series include retail taxes as EIA measures them. Neither embeds carbon prices, congestion, or local air-quality damages.
-
-**Geography mismatch.** PADD gasoline districts and electricity census divisions do not share identical borders. Regional rows are illustrative pairings, marked derived on the electricity side.
-
-**Vintage.** Figures track published annual EIA prints through 2025 and DOE/EPA MY2024 efficiency ranges. Weekly gasoline and monthly electricity will continue to move.
-
-## Bottom line
-
-At EIA’s 2025 national residential electricity and regular gasoline averages, a typical EV at **0.30 kWh/mi** costs about **5.2¢ per mile** to charge at home, while a typical gasoline car at **28 mpg** costs about **11.1¢ per mile** to fuel. That is still roughly a **2.1×** gasoline premium on a cents-per-mile basis — narrower than the 2022 spike, wider than a New England-high-power pairing, and contingent on efficiency. The right operating-cost question is not whether electricity is “cheap.” It is **which price print and which efficiency you bring to the mile.**`,
+**Corrected December 23, 2026:** an earlier version included a regional chart built on estimated electricity prices with no source, and a multi-year series we could not check. Both have been removed. The gasoline price now comes from the Department of Energy's quarterly reports.`,
     tags: [
       "electric vehicles",
       "gasoline",
@@ -2580,10 +2532,9 @@ At EIA’s 2025 national residential electricity and regular gasoline averages, 
     ],
     format: "deep-dive",
     keyPoints: [
-      "2025 national averages: ~5.2¢/mi for a typical EV on residential power vs ~11.1¢/mi for a 28 mpg gasoline car",
-      "Gasoline still costs roughly 2.1× electricity per mile at those anchors",
-      "New England-high power rates compress the EV advantage; Gulf cheap gas compresses it from the other side",
-      "A gasoline car needs roughly 60 mpg to match the typical EV's electricity cents-per-mile at national 2025 prices",
+      "At 2025 prices, home charging cost about 5.2 cents a mile and gasoline about 11.3 cents",
+      "The comparison assumes 0.30 kWh per mile for the electric car and 28 mpg for the gasoline car",
+      "A gasoline car would need about 61 mpg to match the electric car at these prices",
     ],
   },
   {
@@ -3543,79 +3494,61 @@ Federal Transit Administration, [National Transit Database monthly ridership dat
     id: "jail-adp-versus-property-crime-after-2019-2026",
     slug: "jail-adp-versus-property-crime-after-2019-2026",
     title:
-      "Jail ADP Still ~10% Below 2019 While Property Crime Recovers Closer to Baseline",
+      "Charted: Jail Populations Have Recovered More Than Property Crime, 90% vs. 85% of 2019",
     excerpt:
-      "BJS average daily jail population hit 664,800 in 2023—about 10.4% under the 2019 mark—after a 2021 trough. National property-crime rates (SRS then NIBRS Estimation) sit nearer their pre-pandemic level. The dual index shows jail stock did not refill in lockstep with property reports.",
+      "New figures for 2024 show the average jail population about 10% below its pre-pandemic level and the property crime rate about 15% below.",
     category: "Politics",
     themeId: "incarceration-crime-gap",
     imageUrl:
-      "/images/politics-jail-adp-versus-property-crime-after-2019-2026-hero.png",
+      "/images/politics-jail-adp-versus-property-crime-after-2019-2026-v2-hero.png",
     imageAlt:
-      "Dark navy editorial graphic with a teal jail ADP area falling after 2019 beside an amber property-crime index line closer to a dashed baseline",
+      "Bar chart of jail population and property crime relative to 2019",
     publishedAt: "2026-08-26T14:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "jail-adp-versus-property-crime-after-2019-2026",
     layout: "default",
-    content: `Local jails are the churn layer of American incarceration: short stays, high admissions, and a stock that moves when arrest practices, bail rules, and court calendars move. When COVID-19 hit in 2020, that stock collapsed. The open question for 2022–2023 was whether **average daily population (ADP)** would climb back with reported property crime—or whether jails would stay on a structurally lower path even as offense indexes stabilized.
+    content: `In 2024 the average number of people held in U.S. local jails was **90%** of its 2019 level. The rate of reported property crime was **85%** of its 2019 level. Compared with before the pandemic, jail populations had recovered **more** than property crime.
 
-The Bureau of Justice Statistics (BJS) Annual Survey of Jails and Census of Jails give a census-grade answer for the stock. The FBI’s Summary Reporting System (SRS) and, later, the BJS/FBI National Incident-Based Reporting System (NIBRS) Estimation Program give the national property-crime rate path. Put on the same 2019=100 index, the two series **diverge after the pandemic cliff**: property rates recover closer to baseline; jail ADP does not.
+## Both series, 2019 = 100
 
-## What ADP measures that a midyear snapshot does not
+| Year | Jail average daily population | Property crime rate |
+| --- | ---: | ---: |
+| 2015 | 97.0 | 118.6 |
+| 2016 | 98.6 | 117.4 |
+| 2017 | 100.5 | 112.4 |
+| 2018 | 99.5 | 105.0 |
+| 2019 | 100.0 | 100.0 |
+| 2020 | 88.7 | 92.7 |
+| 2022 | 87.9 | 94.7 |
+| 2023 | 89.6 | 93.2 |
+| 2024 | 90.0 | 84.6 |
 
-**ADP** is the sum of persons in jail each day over a twelve-month window, divided by the number of days. It is not the same as the midyear confined count—the one-day stock on the last weekday in June that headlines many press releases. In 2020 the distinction mattered: midyear confined fell **25.2%** (734,500 → 549,100) while ADP fell **11.3%** (741,900 → 658,200). The midyear print caught the acute release-and-intake freeze; ADP averaged across a year that still included pre-shutdown months and a late-year partial refill.
+A year earlier the order was the other way round: property crime was at 93.2 and jails at 89.6. We leave out 2021, when too few police agencies reported for a reliable national estimate.
 
-By 2023, the two measures had almost reconverged: ADP **664,800**, midyear confined **664,200**. Both sat roughly **10% under** their 2019 levels. The dashboard’s “Jail metric” toggle lets you watch either path; the politics story is the same either way after 2021—the stock recovered from the trough but stalled short of the pre-pandemic plateau.
+## People in jail
 
-## The dual index after 2019
+Local jails held an average of **667,700** people a day in the year to June 2024, against 741,900 in 2019. There were 7.9 million admissions in 2024.
 
-Index both series to 2019=100 and the gap is visible without arguing about absolute scale:
+## Property crime by type
 
-| Year | Jail ADP | ADP index | Property rate /100k | Property index | Property source |
-| --- | ---: | ---: | ---: | ---: | --- |
-| 2019 | 741,900 | 100 | 2,109.9 | 100 | FBI SRS |
-| 2020 | 658,200 | 88.7 | 1,958.2 | 92.8 | FBI SRS |
-| 2021 | 618,600 | 83.4 | — | — | NIBRS gap year |
-| 2022 | 652,500 | 88.0 | 2,085.6 | 98.8 | NIBRS Estimation |
-| 2023 | 664,800 | 89.6 | 2,015.2 | 95.5 | NIBRS Estimation |
+| Offense, per 100,000 residents | 2019 | 2024 | 2025 |
+| --- | ---: | ---: | ---: |
+| Burglary | 331.1 | 231.0 | 193.6 |
+| Larceny-theft | 1,535.0 | 1,274.1 | 1,144.1 |
+| Motor vehicle theft | 216.0 | 256.0 | 197.0 |
 
-In 2023, ADP sits at **89.6%** of 2019 while the NIBRS-estimated property rate sits at **95.5%** of the 2019 SRS rate—a **recovery gap of about 5.9 index points**. That is the headline: property crime, imperfectly measured across a methodology handoff, is nearer its prior mark than the jail stock is.
+The property crime rate fell further in 2025, to 1,534.8. Jail figures for 2025 are not yet published.
 
-## Admissions fell harder than the stock
+## What the comparison cannot show
 
-Jail population is a flow identity: stock ≈ admissions × average length of stay. BJS admissions plunged from **10.3 million** in 2019 to **6.9 million** in 2021, then climbed only to **7.6 million** in 2023—still just **74%** of the 2019 flow. Meanwhile the ADP proxy for average days in custody lengthened (from roughly the mid-20s toward the low-30s in BJS’s published duration tables). Fewer people entered; those who stayed stayed longer. That combination can leave ADP only modestly below 2019 even while the admissions machine is still running a quarter cooler.
+Jails hold people for many reasons, not only property offenses, and reported crime is not all crime. The two lines moving apart or together does not show that one causes the other.
 
-The “Admissions vs ADP” panel plots both series and the days proxy together. If policy desks assume “crime is back, so bookings must be back,” the admissions series is the hard counterexample.
+## Sources
 
-## Property crime is not one offense
+Bureau of Justice Statistics, [Jail Inmates in 2024, statistical tables](https://bjs.ojp.gov/document/ji24st.pdf). Federal Bureau of Investigation, [Summary of Reported Crimes in the Nation, 2025](https://cde.ucr.cjis.gov/LATEST/resources/reports/UCR_Summary_of_Reported_Crimes_in_the_Nation_2025.pdf).
 
-Aggregate property rates hide composition. Burglary and larceny-theft rates kept drifting down relative to 2019. **Motor vehicle theft** did the opposite: the SRS rate rose from **219.9** per 100,000 in 2019 to about **246** in 2020, and NIBRS-era estimates put 2022–2023 near **283–284**—roughly a **29%** lift off the 2019 SRS baseline even as the total property index stayed flat-to-down. Council on Criminal Justice city samples show an even sharper MVT surge through 2023; national estimates are milder but point the same direction.
-
-That mix matters for jails. Vehicle theft and retail theft generate different arrest probabilities, hold practices, and charge severity than residential burglary. A property index that looks “almost recovered” can still coexist with a booking mix that does not refill every jail the same way—especially where prosecutors divert low-level theft or where courts move slowly enough to turn short ADP stays into longer ones.
-
-## Urban and rural jails did not refill alike
-
-National ADP is an average that conceals geography. Vera Institute spot collections through 2022–2024 found **rural and small-metro jails** closer to—or above—their mid-2019 peaks, while **large urban** systems more often remained below. The dashboard’s urban–rural panel is directional, not a substitute for the BJS census: Vera samples counties and state systems for timely signals. The qualitative pattern still fits the national shortfall: big-city decarceration and bail reforms compounded the pandemic drop; rural refill pulled the average up without restoring the 2019 national total.
-
-If your mental model is “jails track crime one-for-one,” the geography panel is the second counterexample. Property reports and jail capacity politics are local. The national dual index is a boundary condition, not a county forecast.
-
-## Caveats and measurement breaks
-
-Three caveats should sit next to any chart that overlays these series.
-
-First, **SRS versus NIBRS Estimation**. The FBI stopped publishing a full national SRS property estimate for 2021 when agency coverage fell during the mandatory NIBRS transition. The 2022–2023 property rates cited here come from the BJS/FBI NIBRS Estimation Program (*Crime Known to Law Enforcement, 2023*): **2,085.6** and **2,015.2** per 100,000. Indexing those to the 2019 SRS level of **2,109.9** is useful for order-of-magnitude storytelling and wrong for claiming a precise tenth-of-a-point recovery. Treat 2020→2022 as a soft join.
-
-Second, **jails are not prisons**. State and federal prison stocks follow different intake valves (sentenced commitments, parole returns). A jail ADP shortfall does not imply an identical prison story, and property crime is only one slice of the booking docket—violence, warrants, and supervision violations also move the count.
-
-Third, **rates are not clearances**. A rising MVT rate with falling clearance rates can mean more reported theft and fewer arrests per theft. ADP responds to arrests and holds, not to victimization surveys or unfounded reports. The National Crime Victimization Survey is a separate thermometer; this post stays with offenses known to law enforcement and jail custody counts.
-
-## What “structurally lower” means for 2024 desks
-
-“Structurally lower” here is descriptive, not a causal claim that crime no longer drives jail use. It means that by the latest matched BJS year (2023), the national jail stock had recovered only about **37%** of the distance from the 2021 ADP trough back to 2019, while the best available national property-rate index sat within about **5%** of its 2019 SRS mark. Admissions remained far below 2019. Urban systems lagged rural ones. Motor vehicle theft rose while burglary fell.
-
-For budget officers, that combination looks like a smaller, slower-turning jail system—not a simple rebound to the late-2010s equilibrium. For crime analysts, it is a warning against reading the property headline alone. For anyone tempted to treat 2020 as a temporary blip, the dual index says the blip in jail stock left a plateau: **ADP still ~10% short of 2019**, even after two years of partial refill.
-
-The interactive dashboard lets you switch windows (2015–2023, from 2019, recovery-only), toggle ADP versus midyear stock, flip index versus levels, overlay admissions, and inspect offense mix, flow proxies, geography, and the year-by-year gap cloud. The sources are BJS Jail Inmates tables, FBI SRS releases, BJS/FBI NIBRS Estimation, and Vera’s People in Jail series—linked in the chart footnote.
-`,
+**Corrected December 23, 2026:** an earlier version used wrong property crime rates, stopped at 2023 and showed a geographic chart with no source. The 2024 figures reverse its headline.`,
   },
   {
     id: "issuer-count-in-municipal-distress-versus-go-ratings-2026",
@@ -5635,72 +5568,71 @@ The 20 metros were chosen for this comparison and are not a national sample. Cen
     id: "us-farmland-values-usda-nass-2026",
     slug: "us-farmland-values-usda-nass-2026",
     title:
-      "Charted: Northern Plains Pasture Rose 7.6% as Lake States Cropland Led at +7.3%",
+      "Charted: Southern Plains Pasture and Lake States Cropland Rose Fastest in 2026",
     excerpt:
-      "USDA NASS priced U.S. cropland at $5,830/acre (+4.7%) and pasture at $1,920 (+4.9%) in 2025. Northern Plains pasture and Lake States cropland led regional gains, while farm loan rates near 8% and a soft income trough tested how tightly values still track the farm economy.",
+      "U.S. cropland reached $6,020 an acre and pasture $2,000, according to the USDA's annual survey.",
     category: "Food & Agriculture",
     themeId: "farmland-values-usda",
     imageUrl:
-      "/images/food-agriculture-us-farmland-values-usda-nass-2026-hero.png",
+      "/images/food-agriculture-us-farmland-values-usda-nass-2026-v2-hero.png",
     imageAlt:
-      "Dark navy dusk over Midwestern cropland and pasture ridges with amber and teal value-contour glow beside grain silos, Visual Capitalist-style data editorial",
+      "Bar chart of the change in cropland values by region in 2026",
     publishedAt: "2026-08-25T18:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "us-farmland-values-usda-nass-2026",
     layout: "default",
-    content: `Farmland is two markets sharing a fence line. **Cropland** is the acre you plant. **Pasture** is the acre you graze. USDA’s National Agricultural Statistics Service (NASS) prices both every August for the 48 contiguous states, then rolls them into a farm-real-estate average. The 2025 summary put **U.S. cropland at $5,830 per acre** — up **4.7%** from 2024 — and **pasture at $1,920**, up **4.9%**. Farm real estate as a whole printed **$4,350** (+**4.3%**).
+    content: `U.S. cropland averaged **$6,020 an acre** in 2026, up 3.3% from 2025. Pasture averaged **$2,000**, up 4.2%, and all farm real estate **$4,500**, up 3.4%.
 
-Those national averages hide the desk question that actually moves lenders and landlords: **where did cropland and pasture rise fastest, and how closely do farm incomes and interest rates still track those moves?** The interactive dashboard above answers with a national path of values versus net farm income and farm-loan rates, regional year-over-year bars, a cropland–pasture growth scatter, a dollar-gap ladder, a who-leads share pie, and state spotlights.
+## Five years of national averages
 
-## The 2025 tape in one screen
-After the 2021–2022 spike — cropland jumped **13.6%** in 2022 alone — the national pace cooled into a mid-single-digit crawl. That is still appreciation. It is no longer a boom tape. Pasture’s 2025 gain (**+4.9%**) edged cropland’s (**+4.7%**), a modest flip from years when row-crop acres usually led the headline.
+| Year | Farm real estate | Cropland | Pasture |
+| --- | ---: | ---: | ---: |
+| 2022 | $3,720 | $4,940 | $1,630 |
+| 2023 | $3,970 | $5,320 | $1,740 |
+| 2024 | $4,170 | $5,570 | $1,830 |
+| 2025 | $4,350 | $5,830 | $1,920 |
+| 2026 | $4,500 | $6,020 | $2,000 |
 
-Regionally the leaders split by land type. **Lake States cropland** rose **7.3%** to **$6,940** — the fastest regional cropland print. **Northern Plains pasture** rose **7.6%** to **$1,560** — the fastest regional pasture print. Southern Plains farm real estate climbed **5.9%**, Appalachian cropland **5.1%**, Corn Belt cropland a steadier **4.4%** off an already high base of **$8,940**. Pacific cropland stayed expensive at **$9,830** but rose only **3.3%**. Absolute level and year-over-year speed are different stories; the dashboard’s sort controls let you flip between them.
+## Change from 2025 to 2026 by region
 
-## Where pasture outran cropland — and where it did not
-A useful regional diagnostic is the **pasture-minus-cropland YoY gap**. When pasture’s percentage gain exceeds cropland’s by more than about half a point, grazing acres are leading the local tape. Northern Plains clears that bar easily (**7.6%** pasture vs **4.5%** cropland). Delta States and Pacific sit closer to a near-tie. Lake States and the Northeast flip the other way: cropland led, and in the Lake States the lead is large (**7.3%** vs **3.7%**).
+| Region | Cropland | Pasture |
+| --- | ---: | ---: |
+| Lake States | 4.3% | 4.9% |
+| Appalachian | 4.0% | 4.3% |
+| Corn Belt | 3.8% | 3.5% |
+| Southeast | 3.8% | 3.5% |
+| Southern Plains | 3.4% | 5.3% |
+| Northern Plains | 3.1% | 5.1% |
+| Northeast | 2.9% | 2.9% |
+| Delta States | 2.9% | 3.3% |
+| Mountain | 2.5% | 3.1% |
+| Pacific | 2.5% | 4.1% |
 
-That split matters for portfolio language. A Northern Plains cow-calf landlord and a Wisconsin cash-grain landlord both saw “farmland up,” but they were not on the same bid curve. Pasture-led regions often reflect livestock margins, forage scarcity, or catch-up from thinner absolute bases. Cropland-led regions more often reflect row-crop balance sheets, local competition among expanding operators, and urban-fringe optionality at the Northeast and Pacific edges.
+Lake States had the fastest rise in cropland values, at 4.3%. Southern Plains led for pasture, at 5.3%.
 
-| Region | Cropland 2025 | Cropland YoY | Pasture 2025 | Pasture YoY | Leader |
-| --- | ---: | ---: | ---: | ---: | --- |
-| Lake States | $6,940 | +7.3% | $2,830 | +3.7% | Cropland |
-| Northern Plains | $4,220 | +4.5% | $1,560 | +7.6% | Pasture |
-| Southern Plains | $2,640 | +5.6% | $2,260 | +4.6% | Cropland |
-| Appalachian | $5,950 | +5.1% | $4,680 | +4.0% | Cropland |
-| Corn Belt | $8,940 | +4.4% | $3,120 | +4.0% | Near-tie |
-| Southeast | $5,860 | +3.9% | $5,720 | +3.8% | Near-tie |
-| Mountain | $2,800 | +3.7% | $946 | +3.7% | Tied |
-| Pacific | $9,830 | +3.3% | $2,450 | +3.4% | Near-tie |
-| Northeast | $7,900 | +2.7% | $4,750 | +1.7% | Cropland |
-| Delta States | $3,750 | +2.7% | $3,360 | +3.4% | Pasture |
+## What an acre costs
 
-## The cropland–pasture dollar gap is a second map
-Percentage gains can flatter cheap acres. Dollar gaps cannot. Subtract pasture from cropland in 2025 and the **Corn Belt** still shows a premium near **$5,820** per acre. **Pacific** sits near **$7,380**. **Mountain** cropland is only about **$1,850** above sparse western pasture, and Southern Plains cropland’s premium over pasture shrinks to a few hundred dollars. The premium ladder in the dashboard is not a yield series — it is a reminder that “farmland” is a category label covering wildly different productive assets.
+| Region, 2026 | Cropland | Pasture |
+| --- | ---: | ---: |
+| Pacific | $10,080 | $2,550 |
+| Corn Belt | $9,280 | $3,230 |
+| Northeast | $8,140 | $4,890 |
+| Lake States | $7,240 | $2,970 |
+| Appalachian | $6,190 | $4,880 |
+| Southeast | $6,080 | $5,920 |
+| Northern Plains | $4,350 | $1,640 |
+| Delta States | $3,860 | $3,470 |
+| Mountain | $2,880 | $973 |
+| Southern Plains | $2,730 | $2,380 |
 
-Five-year compound growth from 2021 to 2025 sharpens the same point. Northern Plains cropland climbed from **$2,890** to **$4,220**; pasture from **$1,060** to **$1,560**. Lake States cropland rose from **$4,970** to **$6,940**. Those multi-year paths are why a single August YoY print can look calm while balance sheets still carry a post-2021 step-up in collateral values.
+These are averages of landowners' and operators' estimates from the USDA's annual June survey, not sale prices. **Farm real estate** covers all farmland and buildings. All figures are in current dollars, not adjusted for inflation.
 
-## Do farm incomes still explain the path?
-Overlay USDA Economic Research Service **net farm income** on the national value path and the timing looks intuitive through 2022: income surged toward about **$186 billion**, cropland jumped **13.6%**, pasture **10.9%**. Then the relationship loosens. Income retreated toward the high-**$130 billions** in 2023–2024 while land values kept rising — slower, but still positive. ERS’s 2025 income forecast rebound (desk-tagged near **$180 billion**) arrives after values have already locked in two more mid-single-digit years.
+## Sources
 
-That is not proof that income “does not matter.” It is evidence that **land prices are sticky** relative to a one-year income print. Buyers capitalize multi-year expectations, scarcity, and balance-sheet capacity. Sellers rarely mark acres to a single soft crop year. The dashboard’s dual-axis national path is built for that visual: values on one scale, income and farm-loan rates on another, so the eye can see coincidence without pretending to estimate an elasticity NASS never published.
+USDA National Agricultural Statistics Service, [Land Values 2026 Summary](https://release.nass.usda.gov/reports/land0826.pdf).
 
-## Interest rates are the other side of the ledger
-Average interest rates on **non-real-estate farm loans** — tracked through Kansas City Fed agricultural credit surveys and related bank-rate paths — moved from the high-**3%** to mid-**5%** range in the late 2010s into roughly **8%** by 2023–2024, with a slight desk-average easing toward **7.8%** in 2025. Higher carrying costs should, in textbook fashion, pressure bids for leveraged purchases. The 2023–2025 tape shows cooling year-over-year gains, not a national decline: cropland YoY fell from **13.6%** (2022) to **7.7%** (2023) to **4.7%** (2024 and 2025).
-
-Rates help explain the **deceleration**. They do not, by themselves, explain why every region still printed positive cropland and pasture gains in 2025. Cash buyers, expanding neighbors, 1031 exchange capital, and multi-generation farms that treat land as a long-duration store of wealth all mute the interest-rate channel. Pasture’s Northern Plains surge under elevated rates is a useful warning against mono-causal briefing language.
-
-## State extremes inside the regional averages
-Regional averages smear state leaders. In the 2025 summary’s state highlights, **Utah** cropland rose about **9.7%** to **$5,790** — the fastest state cropland YoY in the desk panel. **Michigan** (**+8.2%** to **$6,350**) and **Tennessee** (**+7.8%** to **$6,050**) reinforce the Lake States and Appalachian regional story. On pasture, **North Dakota** (**+8.6%** to **$1,140**), **Kansas** (**+8.1%** to **$2,270**), and **Nebraska** (**+7.9%** to **$1,510**) power the Northern Plains pasture headline.
-
-Levels still dominate some conversations. **Iowa** cropland at **$10,300** and **Rhode Island** cropland near **$32,900** (urban-fringe scarcity; YoY often withheld) sit on opposite ends of the productive-versus-amenity spectrum. A state can lead YoY from a low base or print a quiet YoY on a sky-high base; both show up as “farmland news,” but they answer different questions.
-
-## Caveats the August release will not put in bold
-NASS land values are **survey-based averages**, not transaction comps. They cover the 48 contiguous states and weight by acreage concepts tied to the Census of Agriculture. Irrigated and non-irrigated ground are mixed in many regional prints. Northeast and Pacific levels embed nonfarm demand that is not a Corn Belt cash-grain story. Net farm income is a sector aggregate — it does not map one-for-one onto any region’s bid. Farm-loan rate series here are desk annual averages from credit-survey paths, not a mortgage-quote panel for every acre purchased. Year-over-year percentages, cropland–pasture premiums, and income/rate co-movement indexes in the dashboard are **desk calculations**, not NASS-published elasticities. ERS 2025 income figures carry a **forecast** flag until successive Farm Income forecasts revise them.
-
-None of those caveats erase the main 2025 pattern: **appreciation cooled nationally but remained positive everywhere on the regional table, with Northern Plains pasture and Lake States cropland setting the speed records while incomes and rates explained the slowing more cleanly than the continued rise.**
-
-For one-line briefings: **U.S. cropland hit $5,830/acre (+4.7%) and pasture $1,920 (+4.9%) in 2025, Northern Plains pasture led regions at +7.6%, Lake States cropland at +7.3%, and the post-2022 slowdown tracks higher farm-loan rates and a soft income trough more tightly than it tracks a national price retreat that never arrived.**`,
+**Updated and corrected December 23, 2026:** the post now uses the 2026 survey. An earlier version showed wrong national values for 2015 to 2020 and compared them with farm income and loan rate figures we could not check.`,
     tags: [
       "farmland values",
       "USDA NASS",
@@ -6640,96 +6572,56 @@ Harvard Joint Center for Housing Studies, [America's Rental Housing 2026, append
     id: "subsidy-cost-per-converted-apartment-2026",
     slug: "subsidy-cost-per-converted-apartment-2026",
     title:
-      "Charted: Public Cost per Converted Apartment — NYC ~$386k, Calgary ~$63k, DC’s $5k Framing",
+      "Charted: New York's Office Conversion Tax Break Is Worth About $386,000 per Apartment",
     excerpt:
-      "Cities buying office-to-residential conversions with tax abatements or cash grants face very different public price tags per delivered unit. Present-value abatements in New York dwarf Calgary’s square-footage grants — and both sit beside ground-up LIHTC and city-capital benchmarks.",
+      "The city's Comptroller values the exemptions at $5.6 billion over about 14,500 homes. Calgary and Washington support conversions in different ways.",
     category: "Real Estate",
     themeId: "office-conversions",
     imageUrl:
-      "/images/real-estate-subsidy-cost-per-converted-apartment-2026-hero.png",
+      "/images/real-estate-subsidy-cost-per-converted-apartment-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic hero of a converted office tower beside glowing public-cost ledger bars labeled $386k, $63k, and $5k in Visual Capitalist editorial style",
+      "Bar chart of New York's public cost per converted apartment",
     publishedAt: "2026-08-24T12:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "subsidy-cost-per-converted-apartment-2026",
     layout: "default",
-    content: `When a city pays to turn empty desks into apartments, the politically useful number is not the ribbon-cutting unit count. It is **public dollars per delivered home** — and, when the program buys affordability, **public dollars per income-restricted unit**. Those two denominators tell different stories, and cities that mix tax abatements with cash grants make the comparison even harder.
+    content: `New York City's tax break for turning offices into apartments is worth about **$386,000 per apartment** in today's money, by our division of figures from the City Comptroller. Calgary and Washington, D.C. support conversions in ways that cannot be reduced to a matching number.
 
-Three programs that publish enough detail to rough out a ladder are New York’s **467-m** Affordable Housing from Commercial Conversions exemption, Washington, D.C.’s **Housing in Downtown** competitive tax abatement, and Calgary’s **Downtown Office Conversion** cash grant. On a per-delivered-unit basis, the New York City Comptroller’s July 2025 fiscal note implies roughly **$386,000** of present-value tax expenditure for each apartment in a 14,500-unit Manhattan-south-of-59th sample. Calgary’s completed cohort pencils closer to **USD $63,000** per home once a CAD $75-per-square-foot grant is applied to the office floor area removed. D.C. frames a **$41 million** program against about **8,400** projected units — roughly **$4,900** apiece — which is a useful political metric and a poor present-value twin of New York’s 37-year score.
+## New York: a long tax exemption
 
-The dashboard above is built for that instrument problem. Switch among **Cost ladder**, **Cost × scale**, **Conversion vs ground-up**, **NYC geo split**, and **Instrument schedule**. Toggle the cost metric (delivered unit vs income-restricted unit), pathway (conversion vs ground-up benchmarks), and city focus. The point is not that every city should match New York’s price tag. It is that “we subsidized conversions” is not a single product.
+The Comptroller estimated that projects starting by June 2026 could create about **14,500 apartments**, about 3,600 of them income-restricted. The exemptions on them are worth **$5.6 billion** in present value. Compared with what would happen without the program, the city would collect **$5.1 billion** less in property tax.
 
-## What “public cost” means when the check never clears
+Dividing gives about $386,000 per apartment for the exemptions, and about **$1.4 million per income-restricted apartment** for the lost revenue. The second figure assigns the whole loss to those units. The Comptroller attributes more than 80% of it to their rent discounts.
 
-Cash grants are easy to count: Calgary pays against office gross floor area removed, with a published residential rate of **CAD $75 per square foot** and a typical per-property cap near **CAD $15 million**. Tax abatements are harder. The public cost is forgone property tax over decades, discounted to today. New York’s Comptroller reports both a **tax expenditure** (full residential tax minus tax paid under 467-m) and an **opportunity cost** (tax that would have been collected in a carefully chosen counterfactual). Those two present values are **$5.6 billion** and **$5.1 billion** on the same Manhattan sample — close in total, different in geography.
+| Period, for projects starting by June 2026 | Share of property tax exempted |
+| --- | ---: |
+| Construction, up to three years | 100% |
+| Years 1 to 30 | 90% |
+| Years 31 to 35 | 80% falling to 40% |
 
-D.C.’s Housing in Downtown awards are competitive annual abatement amounts inside fiscal-year caps (**$2.5 million** per year in FY24–FY26, rising to **$41 million** in FY28). The Mayor’s office describes the **$41 million** authority as helping deliver about **8,400** downtown units. That framing is disclosed; a full 20-year present-value score for each conditional award is not yet sitting in a single public table. Treat the **~$4,900** per projected unit figure as program marketing math, not a Comptroller-style PV.
+## Calgary: a grant per square foot
 
-## The per-unit ladder, with instruments labeled
+Calgary pays up to **C$75 per square foot** of office space converted to homes. At the time of its latest release, the program supported 21 conversions covering 2.68 million square feet and creating 2,655 homes, alongside 226 hotel rooms. Because the grant money covers hotel and other space too, we do not divide it by the number of homes.
 
-| City / cohort | Instrument | Units in score | Public $ / delivered unit | Notes |
-| --- | --- | ---: | ---: | --- |
-| NYC 467-m (MN S of 59th) | Tax exemption PV | ~14,500 | **~$386k** | $5.6B tax expenditure ÷ units |
-| NYC 467-m (opp. cost / IR) | Opportunity-cost PV | ~3,600 IR | **~$1.4M** | $5.1B ÷ income-restricted units |
-| Calgary completed | Cash grant | ~800 | **~USD $63k** | 925k sf × CAD $75 ÷ homes @ 0.73 FX |
-| Calgary 21-project pipe | Cash grant (illustrative) | 2,667 | **~USD $55k** | 2.7M sf at full take-up of $75/sf |
-| DC Housing in Downtown | Program framing | ~8,400 projected | **~$4.9k** | $41M authority ÷ projected units |
+## Washington, D.C.: a yearly cap
 
-Read the table left to right before ranking winners. Calgary’s grant is mostly paid up front against square footage removed; New York’s dollars arrive as a multi-decade exemption schedule that can run **25–35 years** with a step-down; D.C.’s number is an annual-authority narrative. A desk that ranks only the rightmost column without the instrument column will mis-brief a council.
+The district offers a 20-year tax abatement, limited by a cap on the total given up each year.
 
-## New York: expensive per apartment, pricier still per restricted unit
+| Fiscal year | Cap, US$ millions |
+| --- | ---: |
+| FY24 to 26, total | 2.5 |
+| FY27 | 6.8 |
+| FY28 | 41.0 |
+| FY29 | 42.6 |
 
-467-m requires that **25%** of apartments be permanently income-restricted (on average at about **80% of AMI**) and rent-stabilized. In the Comptroller’s sample, that is about **3,600** restricted units inside **14,500** total. Divide the **$5.1 billion** opportunity cost by those restricted units and the public price is about **$1.4 million** each — **$1.8 million** in Lower Manhattan and **$0.9 million** in the rest of Manhattan south of 59th Street.
+The cap rises 4% a year after FY28. It is an **annual** amount, not the cost of the whole program, so it should not be divided by the number of homes and compared with New York's figure.
 
-That is not an accounting error. In Lower Manhattan, several large conversions were already underwriting before 467-m existed and later received benefits retroactively. For those buildings, the Comptroller’s opportunity-cost counterfactual is a **fully taxable market-rate residential** building, not a continuing office. The program is then buying rent discounts (and neighborhood mix) more than “inducing” the conversion itself. At **25 Water Street**, the note puts opportunity cost near **$538 million** present value against **330** income-restricted units — about **$1.6 million** per restricted apartment, or roughly **$408,000** if spread across all **1,320** units.
+## Sources
 
-Outside Lower Manhattan, the counterfactual leans toward **continuing office** taxation growing slowly. Opportunity cost falls below tax expenditure in that geography, which is the mirror image of downtown’s pattern. The dashboard’s NYC geo-split panel shows both bars and the per-IR-unit line together so the geography of the fiscal story is visible.
+Office of the New York City Comptroller, [The economics of office-to-residential conversions](https://comptroller.nyc.gov/wp-content/uploads/documents/fn_economics_conversions_july.pdf). Washington, D.C. Office of the Deputy Mayor for Planning and Economic Development, [Housing in Downtown program launch](https://dmped.dc.gov/sites/default/files/dc/sites/dmped/page_content/attachments/Housing%20in%20Downtown_DMPED%20March%202024_Launch.pdf). City of Calgary, [news release on office conversions](https://newsroom.calgary.ca/nine-new-office-conversions-build-on-a-momentous-year-of-downtown-transformation/).
 
-## Calgary: pay per square foot removed, not per bedroom created
-
-Calgary’s program is blunt by design. The city wants surplus downtown office square footage gone. Paying **CAD $75 per square foot** of office removed ties the public check to the vacancy problem rather than to unit mix. Eight completed incentivized projects have converted about **925,000** square feet into nearly **800** homes (plus hotel rooms in the wider set). That is roughly **1,150 square feet of former office per home** — a useful yield for translating a square-footage grant into a per-unit cost.
-
-At full take-up of the published rate, the completed residential cohort implies about **CAD $69 million** of grant capacity, or roughly **USD $63,000** per home. The broader **21**-project book (**2.7 million** square feet toward **2,667** homes) pencils near **USD $55,000** per home on the same method. The city also cites roughly **CAD $14 million** of estimated tax uplift so far and a private-leverage story on the order of **four private dollars per public dollar**. Those secondary effects matter for a fiscal scorecard; they do not erase the sticker price on the grant line.
-
-Because the incentive is not structured as a long abatement schedule, Calgary’s public cost is front-loaded and comparatively easy to audit. It is also less explicitly tied to deep affordability set-asides than New York’s statute. Comparing Calgary’s **~$63k** to New York’s **~$386k** without saying “grant versus multi-decade exemption” is how briefings go wrong.
-
-## Washington, D.C.: competitive abatements inside a rising cap
-
-Housing in Downtown offers a **20-year** real property tax abatement for change-of-use projects that deliver at least **ten** residential units and meet affordability floors (**10%** of units at **60% MFI** or **18%** at **80% MFI**). Awards are competitive; DMPED sets the annual dollar amount from pro formas rather than from a rigid square-footage formula (the formula language was stripped in 2024 amendments).
-
-The first conditional cohort is concrete even when award dollars are not fully public: **1625 Massachusetts Avenue NW** (**157** units, at least **15** affordable), **1825 & 1875 Connecticut Avenue NW** (**525** units, at least **69** affordable), and **615 H Street NW** (**72** units, at least **8** affordable) — **754** units and **92** affordable in total. The program’s political math remains the **$41 million** authority versus **~8,400** projected units. Until each reservation letter’s annual abatement is published and discounted, D.C. belongs on the ladder as a **framing** point, not as a Comptroller twin.
-
-## Conversion subsidies versus ground-up public money
-
-Office conversions are often sold as cheaper housing policy because the structure already exists. Public cost is a different question from hard construction cost. Rough ground-up benchmarks still help bound the conversation:
-
-- New York **4% LIHTC** equity capacity is often modeled near **~$231,000** per affordable unit; **9% LIHTC** nearer **~$195,000**.
-- Broader city-financed affordable production is frequently cited near **~$714,000** average public capital cost per unit in recent advocacy syntheses of HPD-era figures.
-- Legacy **421-a / 485-x** forgone revenue is enormous in annual tax-expenditure reports (about **$2.0 billion** in FY2025 across hundreds of thousands of units), but that stock figure is not the present value of a newly vested tower and should not be pasted beside 467-m’s pipeline PV without a long footnote.
-
-On that messy canvas, New York’s **~$386k** tax expenditure per converted apartment sits above typical LIHTC equity-per-unit figures and below deep city-capital averages — while the **~$1.4M** per income-restricted conversion unit lands in a different league entirely, because the denominator shrank to the 25% set-aside. Calgary’s grant-per-home figure looks cheap beside both LIHTC and city capital, which is exactly what a vacancy-removal grant is designed to look like when land and shell costs are already sunk in the private basis.
-
-## Caveats that should travel with every per-unit tweet
-
-**Counterfactuals dominate the New York score.** If Lower Manhattan conversions would have happened anyway, opportunity cost is mostly the price of rent restrictions. If midtown conversions needed the exemption to pencil, opportunity cost is closer to forgone office taxes. The Comptroller is explicit that both statements can be partly true.
-
-**Present value is not annual budget pain.** A $386k PV per unit spread over 30-plus years is not a $386k hit to next year’s expense budget. Cash grants reverse that timing.
-
-**Unit mix skews denominators.** Conversion pipelines are studio-heavy. Cost per bedroom can exceed cost per unit when studios dominate, which is why the Comptroller also publishes per-income-restricted-bedroom figures (about **$1.7 million** sample-wide).
-
-**Currency and FX.** Calgary figures move with the CAD/USD rate; this post uses **0.73** as a working conversion, not a Treasury fix.
-
-**Program framing ≠ audited PV.** D.C.’s $4.9k headline is useful for scale talk and dangerous as a cross-city rank.
-
-None of those caveats erase the core pattern: **cities are buying conversions with different instruments, different affordability hooks, and public price tags that span roughly two orders of magnitude per delivered home** once you put New York’s present-value abatement beside Calgary’s cash grant and D.C.’s authority framing.
-
-Sources:
-[NYC Comptroller FN 6-2025]: Office of the New York City Comptroller — Office-to-Residential Conversions in NYC: Economics and Fiscal Estimates (Fiscal Note 6-2025). https://comptroller.nyc.gov/reports/office-to-residential-conversions-in-nyc-economics-and-fiscal-estimates/
-[DC Mayor HID awards]: Mayor’s Office — first Housing in Downtown conditional awards. https://mayor.dc.gov/release/mayor-bowser-announces-first-commercial-residential-conversion-projects-receive-support-dc%E2%80%99s
-[Calgary DOCP]: City of Calgary — Downtown Office Conversion Program. https://www.calgary.ca/development/downtown-office-conversion-program.html
-[Calgary Newsroom 2026]: City of Calgary — program reopen and completed-project yields (June 2026). https://newsroom.calgary.ca/calgarys-downtown-office-conversion-program-reopens-to-new-opportunities/
-[NYC IBO 2025]: NYC Independent Budget Office — housing tax incentives testimony (October 2025). https://www.ibo.nyc.gov/assets/ibo/downloads/pdf/housing-and-buildings/2025/2025-october-city-council-testomony-housing-incentives.pdf
-`,
+**Corrected December 23, 2026:** an earlier version put Washington's cost at about $5,000 per apartment by treating one year's cap as the total, gave Calgary per-home costs that included hotel space, showed the wrong phase-out years for New York and used construction cost benchmarks with no source.`,
   },
   {
     id: "catalogued-orbital-debris-growth-2026",
@@ -8534,92 +8426,62 @@ RentCafe, [office-to-apartment conversions, 2026](https://www.rentcafe.com/blog/
     id: "institutional-share-of-single-family-rentals-2026",
     slug: "institutional-share-of-single-family-rentals-2026",
     title:
-      "Charted: Atlanta Holds 27.9% of Single-Family Rentals Under Institutional Owners",
+      "Charted: Large Investors Held a Quarter of Atlanta's Single-Family Rentals, but About 3% Nationally",
     excerpt:
-      "John Burns puts Atlanta at 27.9% of SFR stock for operators with 100+ homes — about 4× the national average under that cut. GAO’s stricter ≥5,000-home panel still shows Jacksonville at 22% of SFR in 2024, while tip ZIPs in Henry County clear an estimated 40%+ local share.",
+      "Owners of more than 1,000 homes are concentrated in a handful of Sun Belt metros, according to a 2022 estimate from the Government Accountability Office.",
     category: "Real Estate",
     themeId: "institutional-landlords",
     imageUrl:
-      "/images/real-estate-institutional-share-of-single-family-rentals-2026-hero.png",
+      "/images/real-estate-institutional-share-of-single-family-rentals-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic data-viz of suburban house parcels consolidating into institutional ownership blocks with a glowing 27.9% Atlanta SFR share callout",
+      "Bar chart of large investors' share of single-family rentals by metro area",
     publishedAt: "2026-08-23T17:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "institutional-share-of-single-family-rentals-2026",
     layout: "default",
-    content: `Twenty-eight percent. That is how much of Atlanta’s single-family rental stock now sits with operators owning a hundred or more homes — a number your block used to associate with apartment towers, not the house next door. Single-family rentals used to be a mom-and-pop asset class. They still mostly are — until you zoom into the Sun Belt metros where deed records, investor mailing addresses, and portfolio operators pile up. The desk question is not whether institutions “own housing.” It is **what share of the single-family rental stock** they hold in each metro, and **which ZIP codes tip highest** once you leave the MSA average behind.
+    content: `Investors owning more than 1,000 homes held an estimated **25% of single-family rental homes in the Atlanta area** as of 2022. Across the whole country, their share was about **3%**.
 
-John Burns Research and Consulting’s July 2025 metro cut — entities owning **100 or more** properties — puts **Atlanta at 27.9%** of single-family rental stock [JBREC Jul 2025]. That is roughly **four times** the national average under the same threshold (~**7%**). The Government Accountability Office’s stricter 2024 panel — operators with **≥5,000** homes nationwide and holdings in **≥5** metros — still shows **Jacksonville at 22%** of SFR, **Phoenix at 13%**, and **Dallas at 9%**, while **Seattle** sits near **4%**. Those are not competing headlines; they are different nets cast over the same neighborhoods.
+## Where large investors are concentrated
 
-The interactive dashboard above toggles **Metro shares**, **2018–24 path**, **ZIP tips**, **Operators**, and **Definitions**. Filter metros by owner cut (JB ≥100 / GAO ≥1k / GAO ≥5k); highlight one metro on the GAO path; sort tip ZIPs by share, year built, or three-bedroom density. Check your own block before you check the national average.
+| Metro area | Share of single-family rentals held by owners of over 1,000 homes, 2022 |
+| --- | ---: |
+| Atlanta | 25% |
+| Jacksonville | 21% |
+| Charlotte | 18% |
+| Tampa | 15% |
+| Phoenix | 14% |
+| Orlando | 13% |
+| Raleigh | 13% |
+| Indianapolis | 12% |
+| Memphis | 11% |
+| Nashville | 11% |
+| Las Vegas | 10% |
+| Birmingham | 10% |
+| Seattle | 9% |
+| Dallas | 7% |
+| Houston | 7% |
+| Kansas City | 6% |
+| Cincinnati | 5% |
+| Miami | 5% |
+| St. Louis | 4% |
+| Columbus | 2% |
 
-## Atlanta is the tip of the SFR ownership map
+These estimates are from the U.S. Government Accountability Office (GAO), using Urban Institute data. They cover selected areas, not every metro.
 
-Atlanta’s **27.9%** figure is the cleanest top-metro print in the mid-2020s public desk literature under a mid-size institutional cut. It sits above Charlotte’s **18.3%** and Tampa’s **15.3%** on GAO’s earlier **≥1,000-home** 2022 table, and above Jacksonville’s **22%** on the stricter **≥5,000-home** 2024 panel — even though those comparisons are imperfect. The directional story survives the definition hop: Southeast build-for-rent and bulk-buy corridors concentrate ownership in a way coastal gateway metros do not.
+## The definition changes the number
 
-AEI-style cuts that measure institutional ownership as a share of **all** single-family homes — not just rentals — compress Atlanta toward the low single digits (around **4%** in one widely cited metro print). That is not a contradiction. Single-family rentals are a minority of the housing stock; institutions are a minority of that minority. A **4%** all-SF print and a **28%** SFR print can describe the same metro on the same weekend.
+A lower threshold counts more owners. John Burns Research and Consulting, as cited by the Georgia Public Policy Foundation, put the Atlanta share for owners of **100 or more** homes at **27.9%**. GAO notes that there is no consistent definition of an institutional investor.
 
-| Metro | SFR institutional share | Owner cut | As-of | All-SF share (desk) |
-| --- | ---: | --- | --- | ---: |
-| Atlanta | **27.9%** | JB ≥100 | Jul 2025 | ~4.2% |
-| Jacksonville | **22%** | GAO ≥5,000 | 2024 | ~3% |
-| Charlotte | **18.3%** | GAO ≥1,000 | 2022 | ~2.8% |
-| Tampa | **15.3%** | GAO ≥1,000 | 2022 | ~2.4% |
-| Phoenix | **13%** | GAO ≥5,000 | 2024 | ~3% |
-| Dallas–Fort Worth | **9%** | GAO ≥5,000 | 2024 | ~2.5% |
-| Seattle | **4%** | GAO ≥5,000 | 2024 | <1% |
+## What the figure is a share of
 
-Read the table as a **definition-aware ladder**, not a single ranked league. Atlanta’s top row uses the widest institutional net in this post; Seattle’s bottom row uses the strictest.
+These are shares of **single-family homes that are rented**, not of all homes. Most single-family homes are lived in by their owners, so the share of all homes is much smaller.
 
-## Definitions decide whether the market looks “captured”
+## Sources
 
-Three thresholds dominate public reporting:
+GAO, [highlights of report GAO-24-106643](https://www.manufacturedhomepronews.com/wp-content/uploads/2025/03/gao-24-106643-highlightsRentalHousingMarketPercentageOwnedbyInstitutionalInvestors1PagePDF-MHProNews.pdf) (copy hosted by a trade news site). Congressional Research Service, [report R49015](https://www.everycrsreport.com/reports/R49015.html). Georgia Public Policy Foundation, [institutional investors and housing affordability in metro Atlanta](https://www.georgiapolicy.org/publications/institutional-investors-and-housing-affordability-in-metro-atlanta/).
 
-1. **John Burns ≥100 properties** — mid-size and large operators. National SFR share near **7%**; Atlanta **27.9%**.
-2. **GAO ≥1,000 homes** — large institutional. Top-20 MSA aggregate SFR share **10.7%** in 2022; Atlanta **25.0%**, Jacksonville **20.5%**, Charlotte **18.3%**.
-3. **GAO ≥5,000 homes + multi-metro** — mega operators only. Six-metro 2024 SFR shares from **4%** (Seattle) to **22%** (Jacksonville); all-SF shares stay **≤3%**.
-
-Census Rental Housing Finance Survey (RHFS) structure data reinforce the background fact that most rental units nationally still sit with smaller landlords — which is why metro SFR *institutional* shares in the teens and twenties remain newsworthy rather than universal. CoreLogic-style investor purchase shares during 2021–2022 acquisition waves often ran higher than *stock* ownership shares; flow and stock are different objects. This post is a **stock** piece: who owns the rental house today, not who won yesterday’s closing.
-
-## Jacksonville’s path shows how fast a share can move
-
-GAO’s six-metro panel (Cincinnati, Dallas, Jacksonville, Nashville, Phoenix, Seattle) is the best public time series for a consistent mega-operator definition. Jacksonville’s institutional SFR share rose from about **7% in 2018** to **22% in 2024** [GAO 2025]. Phoenix and Dallas hold more absolute investor homes — roughly **30,000** each in 2024 — but their larger rental bases keep *shares* lower (**13%** and **9%**). Seattle barely moves above **4%**. The largest year-to-year increases clustered in **2021–2023**; 2024 prints cooled even as absolute counts stayed elevated.
-
-That path matters for policy desks that only watch national averages. A national all-SF institutional share near **1–3%** can coexist with a Jacksonville SFR share above **20%**. Averaging washes out the local rent roll.
-
-## ZIP tips beat metro averages
-
-Every neighborhood has its own ledger, and the metro average does not read it. Metro percentages understate neighborhood concentration. Desk estimates built from county deed patterns and investor-share overlays put several Atlanta-area ZIPs — notably **30228 (Hampton / Henry County)** and **30281 (Stockbridge)** — near **38–41%** of local SFR stock under institutional mailing and portfolio markers. Jacksonville’s **32256**, Phoenix’s **85048**, Charlotte’s **28269**, and Tampa’s **33647** clear the high twenties to mid-thirties on the same estimated lens.
-
-These ZIP tips share a product recipe: three-bedroom homes built mostly **1995–2005**, cul-de-sac density that fits remote property management, and price bands that cleared institutional underwriting during the low-rate acquisition window. They are not downtown condos and not the most expensive suburbs. They are the **manageable middle** of the single-family stock — which is exactly where portfolio operators scale.
-
-Treat ZIP shares as **estimated**, not as a Census RHFS microdata release. Deed-record investor flags misclassify trusts, LLCs, and overlapping entities; confidence labels in the dashboard exist for a reason.
-
-## Operators are concentrated even when metros look diffuse
-
-Invitation Homes, Progress Residential, American Homes 4 Rent, FirstKey, Tricon, and Amherst-scale vehicles still account for a large slice of the *recognized* institutional SFR brand landscape — on the order of tens of thousands of homes each in carried tallies. Their tip metros overlap the share map: Atlanta, Phoenix, Tampa, Charlotte, Dallas, Jacksonville. A metro can show a high institutional *share* with a short operator list, or a moderate share with many mid-size funds. The dashboard’s operator ladder is a scale sketch, not a complete ownership census.
-
-RHFS and GAO both remind readers that “institutional” is a threshold, not a moral category. A 120-home regional operator and a publicly traded REIT both clear some nets and miss others. For renters, the lived difference is lease software, renewal pricing, and maintenance SLAs — not the footnote that defined the chart.
-
-## Caveats and how not to misuse the chart
-
-- **Denominator risk.** Share of *all single-family homes* ≠ share of *single-family rentals* ≠ share of *recent purchases*. Mixing them invents fake disagreement.
-- **Threshold risk.** Atlanta **27.9%** (JB ≥100) is not comparable 1:1 to Jacksonville **22%** (GAO ≥5,000). Always read the cut.
-- **Vintage risk.** GAO ≥1,000 figures are **2022**; GAO ≥5,000 paths end **2024**; JB Atlanta tip is **Jul 2025**. Markets moved.
-- **ZIP estimation risk.** Tip ZIPs are desk estimates from deed / investor-share patterns, not a single disclosed ZIP census.
-- **Not a rent-control brief.** Higher institutional shares correlate with professionalized leasing; they do not, by themselves, prove a metro-wide rent spike attributable only to institutions.
-- **Coverage.** This panel emphasizes Sun Belt and GAO sample metros. Midwest and coastal gateways with thin mega-operator footprints will look “low” even when small landlords dominate rentals.
-
-## What the map says for 2026 desks
-
-If the question is “who owns America’s houses?”, the honest answer remains: mostly households and small landlords. If the question is “where does institutional capital already control a meaningful slice of the *single-family rental* stock?”, the answer is geographic and definitional: **Atlanta near 28% under a ≥100-property cut**, **Jacksonville near 22% under a ≥5,000-home cut**, and **selected ZIPs above 35–40%** on estimated local shares. The dashboard is built so those statements stay attached to their nets.
-
-For acquisition and policy work, the actionable cut is the ZIP tip overlay on top of the metro ladder — not a single national percentage repeated without a denominator. The newsletter will keep printing the block-level numbers; that is where the neighborhood actually lives.
-
-Sources:
-[JBREC Jul 2025]: John Burns Research & Consulting (via Georgia Public Policy Foundation) — SFR institutional ownership by metro, July 2025 cut (100+ properties). https://www.georgiapolicy.org/publications/institutional-investors-and-housing-affordability-in-metro-atlanta/
-[GAO 2025]: US Government Accountability Office / Urban Institute — large-institution single-family rental ownership panel (≥1,000 and ≥5,000 homes), 2022–2024. https://www.gao.gov
-[CRS R49015]: Congressional Research Service — Institutional Investors and Single-Family Housing: In Brief. https://www.congress.gov/crs-product/R49015`,
+**Corrected December 23, 2026:** an earlier version showed a ZIP code chart and a year-by-year path that we could not find in any source, and gave a national share of 10.7%.`,
   },
   {
     id: "trucking-spot-rates-versus-carrier-exits-2026",
@@ -9127,69 +8989,68 @@ Sources: USGS SIR 2023–5143 (McGuire and Strauch) area-weighted water-level an
     id: "veterinary-antibiotic-sales-vs-human-use-2026",
     slug: "veterinary-antibiotic-sales-vs-human-use-2026",
     title:
-      "Charted: Livestock Antibiotics Still Dominate Tonnes — Europe's Biomass Ruler Flips the Story",
+      "Charted: In the EU, People Now Use More Antibiotics Than Farm Animals, Kilo for Kilo",
     excerpt:
-      "FDA livestock sales of medically important antibiotics were 6,100 tonnes in 2023; China's 2020 food-animal ledger cleared ~32,800 tonnes. On JIACRA's shared mg/kg biomass ruler, though, EU/EEA humans sat at 125.0 versus 92.6 in food animals — mg/PCU and DDD are not interchangeable scoreboards.",
+      "Europe's 2024 figures were 137.6 mg per kg for people and 89.2 for food animals. U.S. farm antibiotic sales rose 16% the same year.",
     category: "Global Systems",
     themeId: "antimicrobial-resistance",
     imageUrl:
-      "/images/global-systems-veterinary-antibiotic-sales-vs-human-use-2026-hero.png",
+      "/images/global-systems-veterinary-antibiotic-sales-vs-human-use-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic illustration of livestock silhouettes and antibiotic capsules facing a human medical dose icon across conflicting measurement scales",
+      "Bar chart comparing EU antimicrobial use in people and food animals",
     publishedAt: "2026-08-23T14:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "veterinary-antibiotic-sales-vs-human-use-2026",
     layout: "default",
-    content: `Ask how livestock antibiotic tonnage compares with human consumption and you will get three honest answers that refuse to collapse into one ranking. In absolute mass, the largest food-animal systems still move thousands of tonnes of active ingredient each year — China's 2020 national food-animal ledger alone reported about **32,776 tonnes**, and the U.S. Food and Drug Administration's Center for Veterinary Medicine logged **6,100 tonnes** of *medically important* antimicrobials sold for food-producing animals in 2023. On a shared biomass ruler inside Europe, however, the Joint Interagency Antimicrobial Consumption and Resistance Analysis (JIACRA IV) put **human** antimicrobial consumption at **125.0 mg per kg of estimated biomass** in 2021 against **92.6 mg/kg** in food-producing animals. And on the human clinical side, ECDC's ESAC-Net still speaks in **defined daily doses (DDD) per 1,000 inhabitants per day** — **20.0** for the EU population-weighted total in 2023 — a unit that does not convert to livestock milligrams without a full Anatomical Therapeutic Chemical (ATC) mass bridge.
+    content: `In the European Union in 2024, people consumed **137.6 milligrams** of antimicrobials for each kilogram of body weight, and food-producing animals **89.2 milligrams**. Measured this way, the human rate is now the higher one.
 
-The dashboard above is built for that collision. Toggle **Absolute tonnes**, **Intensity ladder**, **EU animal × human**, **EU PCU & US path**, and **US species mix**. Dim estimated bars when you want only disclosed national ledgers. The point is not to crown a single "worst" sector; it is to show which ruler you are holding before you write the headline.
+## Why measure per kilogram
 
-## Absolute tonnes still favour the livestock ledger
+Farm animals together weigh far more than people, so total tonnes mostly reflect how many animals there are. Dividing by estimated body weight puts the two on a comparable footing. The figures come from a joint report by three European agencies.
 
-Mass is the blunt instrument. Mulchandani and colleagues (PLOS Global Public Health, 2023) modelled global antimicrobial use in cattle, sheep, pigs, and chickens at roughly **99,500 tonnes** in 2020, with China, Brazil, India, the United States, and Australia together near **58%** of that total. China's disclosed food-animal figure (~32,800 tonnes in 2020) is in a different league from the European Union's mandatory-scope antibacterial veterinary medicinal product sales of about **4,381 tonnes** in 2023 (ESUAvet). The United States sits in between on the medically important slice: **6,100 tonnes** in 2023, down **37%** from the 2015 peak, with swine (~44%) and cattle (~41%) dominating species attribution.
+| User, EU, 2024 | mg per kg of estimated biomass |
+| --- | ---: |
+| People | 137.6 |
+| Food animals | 89.2 |
 
-Brazil, India, and Australia appear in the absolute-tonnes panel as **modelled** bars. They rank among Mulchandani's top five consumers, but they do not publish the kind of open, annual sales ledger the FDA and EMA do. Treat those bars as order-of-magnitude placements calibrated to WOAH regional intensity — not as customs receipts.
+## Europe's trend for animals
 
-WOAH's ninth ANIMUSE report, focused on 2022, estimated **70,648 tonnes** reported by 107 participants and an adjusted upper bound near **74,035 tonnes** after coverage corrections. That is lower than Mulchandani's 2020 global model, partly because WOAH does not freely extrapolate every non-respondent and partly because Chinese AMU fell sharply earlier in the last decade before plateauing. Different scopes, different years, different missing-data strategies — the tonnes panel is a ranking of large producers, not a reconciled global census.
+| Year | Sales for farmed animals, mg/PCU |
+| --- | ---: |
+| 2018 | 118.3 |
+| 2019 | 95.6 |
+| 2020 | 101.5 |
+| 2021 | 96.9 |
+| 2022 | 84.8 |
+| 2023 | 85.9 |
+| 2024 | 89.9 |
+| 2025 | 96.5 |
 
-## mg/PCU is not mg/kg, and neither is a DDD
+PCU, or population correction unit, is the older European measure of animal weight. The EU aims for 59.2 mg/PCU by 2030. In the newer per-kilogram measure, 2025 sales were 49.0 mg/kg, up 6.1% from 2024.
 
-Europe's Farm-to-Fork antimicrobial sales target still tracks **milligrams per population correction unit (mg/PCU)** using the legacy ESVAC biomass recipe. The 2018 reference sits at **118.3 mg/PCU**; the 2030 aspiration is **59.2 mg/PCU**. Aggregated EU sales were **88.5 mg/PCU** in 2023 and **89.6 mg/PCU** in 2024 — roughly halfway to the cut on the 2018 baseline, but rising for a second consecutive year after a 2022 low watermark.
+## The United States counts tonnes
 
-Since mandatory ESUAvet reporting, EMA also publishes **mg per kilogram of animal biomass** under a *different* biomass guideline. EU aggregated sales were **45.1 mg/kg** in 2023 and **46.1 mg/kg** in 2024. Those numbers look "better" than the PCU series only because the denominator is larger and constructed differently. EMA is explicit: ESUAvet mg/kg is **not directly comparable** with historical ESVAC mg/PCU.
+| Year | Medically important antimicrobials sold for food animals, tonnes |
+| --- | ---: |
+| 2015 | 9,703 |
+| 2016 | 8,356 |
+| 2017 | 5,559 |
+| 2018 | 6,032 |
+| 2019 | 6,189 |
+| 2020 | 6,002 |
+| 2021 | 5,990 |
+| 2022 | 6,246 |
+| 2023 | 6,128 |
+| 2024 | 7,097 |
 
-Human surveillance refuses the livestock vocabulary. ESAC-Net's primary indicator is **DDD per 1,000 inhabitants per day** for ATC group J01. A DDD is an assumed average maintenance dose for a main indication in adults — a clinical bookkeeping unit, not a milligram of active substance divided by livestock liveweight. JIACRA exists precisely because desks kept trying to compare those apples to feedlot oranges. By converting human consumption into **mg/kg of estimated human biomass**, JIACRA IV could place humans and food animals on one axis for 2019–2021. On that axis, Europe's animals were **below** humans in 2021 — a stewardship story that absolute global tonnes obscure.
+U.S. sales rose **16%** in 2024. Swine accounted for 42.7% and cattle 41.1%. **Medically important** means drug classes also used in human medicine. These are sales figures, not a record of what was given to animals, and they are in tonnes, so they cannot be set directly against the European rates.
 
-| Metric | Sector | What it divides | Desk trap |
-| --- | --- | --- | --- |
-| mg/PCU | Food animals (ESVAC legacy) | Sales ÷ population correction unit | Breaks vs ESUAvet biomass after 2023 |
-| mg/kg biomass | Animals (WOAH/ESUAvet) or humans (JIACRA) | Sales or consumption ÷ estimated live biomass | Agency biomass recipes differ |
-| DDD / 1 000 / day | Humans (ESAC-Net) | Assumed daily doses ÷ population-time | Not tonnes without ATC mass conversion |
-| Tonnes active ingredient | Either (sales/import ledgers) | Absolute mass | Ignores population size and species mix |
+## Sources
 
-## Europe's country map: high tonnes are not always high intensity
+European Medicines Agency with ECDC and EFSA, [JIACRA V report](https://www.ema.europa.eu/en/documents/report/ema-ecdc-efsa-fifth-joint-inter-agency-report-integrated-analysis-antimicrobial-agent-consumption-occurrence-antimicrobial-resistance-bacteria-humans-food-producing-animals-eu-eea-jiacra-v_en.pdf), and [annual veterinary antimicrobial sales report, 2025](https://www.ema.europa.eu/en/documents/report/european-sales-use-antimicrobials-veterinary-medicine-annual-surveillance-report-2025_en.pdf). U.S. Food and Drug Administration, [sales and distribution data, 2015 to 2024](https://www.fda.gov/media/189753/download?attachment).
 
-ESUAvet 2023 country prints make the distinction concrete. Spain sold about **1,175 tonnes** for food-producing animals at **87.9 mg/kg**. Italy sold **651 tonnes** at a higher intensity of **104.7 mg/kg**. Germany's **520 tonnes** landed at only **37.4 mg/kg**. France's **254 tonnes** sat near **16.2 mg/kg**. The Netherlands combined modest mass (**113 tonnes**) with low intensity (**22.0 mg/kg**). Cyprus is a small-mass, high-intensity outlier (**23 tonnes**, **112.9 mg/kg**).
-
-Pair those animal intensities with ESAC-Net human DDD and the scatter refuses a neat diagonal. Some countries run relatively high on both axes; others decouple. That is expected: hospital and community prescribing cultures do not move in lockstep with pig and poultry densification. The dashboard's bubble chart sizes points by veterinary tonnes so mass and intensity stay visually distinct.
-
-## The United States: medically important mass after the peak
-
-FDA CVM's annual sales summary is the cleanest large-market livestock ledger outside Europe. Medically important antimicrobials — those judged important for human medicine — were **6.1 million kg** in 2023 (about **6,100 tonnes**), a **2%** dip from 2022 and **37%** below the 2015 peak. They accounted for roughly **56%** of all antimicrobial sales for food-producing animals; ionophores and other animal-only classes fill much of the remainder and are often excluded from "medically important" headlines.
-
-Species attribution in 2023 still concentrates risk in swine and cattle. Chicken's share of medically important sales is tiny (~2%) relative to production volume — a reminder that intensity and absolute mass can diverge by species as sharply as they do by country. FDA now publishes biomass-adjusted interactive summaries, but it does not replace ESAC-Net with a single U.S. human mg/kg twin. U.S. outpatient surveillance leans on prescription counts (CDC: about **252 million** oral outpatient antibiotic prescriptions in 2023). Prescriptions are not tonnes; tonnes are not DDD. Cross-walking them for a U.S. JIACRA-style panel remains a research exercise, not a routine federal scoreboard.
-
-## Global WOAH intensity and the HPCIA slice
-
-WOAH's trend analysis for 85 participants that consistently reported from 2020 to 2022 shows animal AMU intensity falling about **5%**, from **102 mg/kg** in 2020 to **97 mg/kg** in 2022, covering roughly **62%** of global animal biomass. WOAH also stresses that only a small share of animal antimicrobials fall in the highest-priority critically important antimicrobial (HPCIA) classes for human medicine — on the order of **8%** in 2022 narrative materials — while tetracyclines and penicillins still dominate mass. That composition matters: a tonne of tetracycline is not a tonne of colistin in resistance politics, even if both appear in the same sales total.
-
-Coverage remains the soft underbelly. Many of the world's largest meat exporters still do not publish transparent national AMU ledgers. Regional WOAH aggregates hide national policy performance. Models fill gaps; they also import assumptions about intensity by species and production system. When a briefing slide says "animals use most antibiotics worldwide," ask whether the slide means **tonnes**, **mg/kg**, or **share of medically important classes**.
-
-## Caveats before the memo leaves the building
-
-Sales are not on-farm use. FDA and EMA both warn that distribution volumes need not equal administered doses. Biomass denominators change when methodology changes — Europe's 2023 ESUAvet break is the textbook case. Years do not align across China (2020 national), Mulchandani (2020 model), FDA (2023), ESUAvet (2023–2024), WOAH (2022 focus), and JIACRA (2019–2021). Companion animals are a rounding error in European tonnes (~1.6% in ESUAvet 2023) but can matter for specific critically important classes. Human hospital and community DDD mask indication quality; livestock sales mask prophylaxis versus treatment versus historical growth promotion where still practiced.
-
-The usable synthesis for desks is narrower and stronger than a viral chart. **Absolute tonnes** still concentrate in a handful of livestock-heavy producers, with China in a class of its own on disclosed national mass. **Europe's biomass-aligned comparison** shows food animals below humans on JIACRA's 2021 mg/kg ruler, while Farm-to-Fork mg/PCU remains only partly on track for 2030 and ticked up in 2023–2024. **Human DDD** remain the right language for clinical stewardship targets and the wrong language for a livestock tonnage scoreboard. Hold the ruler you mean — mg/PCU, mg/kg, DDD, or tonnes — and the livestock-versus-human story stops being a single number and starts being a measurable system.`,
+**Rewritten December 23, 2026:** an earlier version used older editions, showed wrong values for several years in Europe and the United States, and included China and worldwide figures that we have not rechecked. Those have been removed.`,
   },
   {
     id: "single-owner-subsea-cable-risk-2026",

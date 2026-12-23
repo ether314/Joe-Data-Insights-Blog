@@ -160,7 +160,7 @@ const POSTS = [
   },
   {
     slug: "ev-electricity-cost-per-mile-versus-gasoline-cost-per-mile-2026",
-    marker: "EV vs gasoline cents per mile",
+    marker: "Energy cost of driving a mile",
     forbidden: "Loading interactive charts",
   },
   {
@@ -230,7 +230,7 @@ const POSTS = [
   },
   {
     slug: "jail-adp-versus-property-crime-after-2019-2026",
-    marker: "Headline — ADP still 10.4% below 2019; property ~4.5% below",
+    marker: "Jail population and property crime",
     forbidden: "Loading interactive charts",
   },
   {
@@ -341,7 +341,7 @@ const POSTS = [
   },
   {
     slug: "us-farmland-values-usda-nass-2026",
-    marker: "USDA NASS Land Values · regional cropland & pasture",
+    marker: "Farmland values by region",
     forbidden: "Loading interactive charts",
   },
   {
@@ -396,7 +396,7 @@ const POSTS = [
   },
   {
     slug: "subsidy-cost-per-converted-apartment-2026",
-    marker: "Public $ per converted unit",
+    marker: "Public support for office conversions",
     forbidden: "Loading interactive charts",
   },
   {
@@ -521,7 +521,7 @@ const POSTS = [
   },
   {
     slug: "institutional-share-of-single-family-rentals-2026",
-    marker: "Atlanta · 27.9% of SFR stock",
+    marker: "Who owns rented houses",
     forbidden: "Loading interactive charts",
   },
   {
@@ -561,7 +561,7 @@ const POSTS = [
   },
   {
     slug: "veterinary-antibiotic-sales-vs-human-use-2026",
-    marker: "Metric clash · mg/PCU vs DDD",
+    marker: "Antibiotics in people and farm animals",
     forbidden: "Loading interactive charts",
   },
   {
