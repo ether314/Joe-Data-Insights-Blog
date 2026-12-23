@@ -644,6 +644,17 @@ Seventh round (older posts):
 | remote-sales-tax-collection-after-wayfair-2026 | fabricated | withdrawn (files kept) |
 | registered-apprenticeships-vs-trades-retirements-2026 | fabricated | withdrawn (files kept) |
 
+Eighth round (older posts):
+
+| Post | Verdict | Action |
+|---|---|---|
+| catalogued-orbital-debris-growth-2026 | fabricated series | rebuilt from the CelesTrak catalog |
+| cheap-metro-rent-convergence-2026 | fabricated metro figures | rebuilt from Census and Zillow data |
+| corn-and-soybean-export-chokepoints-2026 | fabricated path and port shares | rebuilt from USDA data |
+| egg-price-shocks-and-pass-through-2026 | wholesale series mostly estimated | rebuilt from BLS and USDA data |
+| spot-container-freight-vs-blank-sailings-2026 | fabricated | withdrawn (files kept) |
+| credit-outcomes-of-gig-dependent-households-2026 | fabricated | withdrawn (files kept) |
+
 132 near-duplicate sequel posts were redirected (301, firebase.json) into the 20 main articles, with the owner's approval.
 
 Still to do: audit the rest of the archive; pre-correction hero images of rewritten articles are no longer referenced and can be deleted from public/images.
