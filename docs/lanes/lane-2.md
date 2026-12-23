@@ -105,4 +105,6 @@ NODE_OPTIONS="--import $PWD/scripts/lane2/use-system-chromium.mjs" node scripts/
   Annual totals are sums of unadjusted months.
 - Batch 19 (hourly round): one post, U.S. banknotes by denomination (Federal
   Reserve tables; needs `pdftotext` for the overseas estimate).
+- Batch 20 (hourly round): one post, size of new single-family homes (Census
+  Characteristics of New Housing; needs LibreOffice to read the workbooks).
 - Before each batch: merge `master` and read `docs/fact-check-log.md` (lane 3).

@@ -34,6 +34,7 @@ const iceData = await load("sea-ice");
 const degreeData = await load("degrees");
 const householdData = await load("households");
 const movingData = await load("moving");
+const homeSizeData = await load("home-size");
 const banknoteData = await load("banknotes");
 const applicationData = await load("applications");
 const contractData = await load("contract-months");
@@ -326,7 +327,16 @@ const banknoteHero = () => {
   return frame("Hundreds Pass Ones", "Billions of U.S. notes in circulation, 2005 to 2025", [["$100 bills", BLUE], ["$1 bills", ORANGE]], body);
 };
 
+const homeSizeHero = () => {
+  const rows = homeSizeData.SIZES;
+  const max = Math.max(...rows.map((r) => r.median.us));
+  const line = `<polyline fill="none" stroke="${BLUE}" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" points="${rows.map((r, i) => `${(LEFT + (i * WIDTH) / (rows.length - 1)).toFixed(1)},${(BOTTOM - (r.median.us / max) * (BOTTOM - TOP - 30)).toFixed(1)}`).join(" ")}"/>`;
+  const body = `${line}${text(LEFT + 30, BOTTOM + 44, "1973", 24, MUTED)}${text(LEFT + WIDTH - 30, BOTTOM + 44, "2025", 24, MUTED)}`;
+  return frame("New Homes Are Shrinking", "Median square feet of new U.S. single-family homes, scale from zero", [["Median floor area", BLUE]], body);
+};
+
 const HEROES = {
+  "real-estate-new-homes-are-smaller-than-in-2015": homeSizeHero,
   "finance-more-100-dollar-bills-than-1-dollar-bills": banknoteHero,
   "economics-record-business-applications-fewer-planned-wages": applicationHero,
   "economics-americans-moving-rate-record-low": movingHero,
