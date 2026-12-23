@@ -736,7 +736,7 @@ const POSTS = [
   },
   {
     slug: "consumer-finance-markets-research-2026",
-    marker: "Consumer finance & household balance sheets — BEA · NY Fed · Z.1",
+    marker: "US household debt · New York Fed",
     forbidden: "Loading interactive charts",
   },
   {
