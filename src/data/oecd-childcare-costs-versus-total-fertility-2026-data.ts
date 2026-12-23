@@ -10,10 +10,10 @@
 export const HEADLINE = {
   oecdAvgNetCostPctAW: 13,
   sampleN: 33,
-  pearsonR: 0.244,
-  pearsonRExclOutliers: 0.373,
+  pearsonR: 0.243,
+  pearsonRExclOutliers: 0.37,
   lowCostMeanTfr: 1.388,
-  highCostMeanTfr: 1.531,
+  highCostMeanTfr: 1.551,
   maxNetCostPctAW: 37,
   maxNetCostCountry: "New Zealand",
   minTfr: 0.778,
@@ -120,12 +120,12 @@ export const COUNTRIES: CountryRow[] = [
     iso3: "IRL",
     name: "Ireland",
     region: "Anglosphere" as RegionId,
-    netCostPctAW: 29,
-    feePctAW: 36,
+    netCostPctAW: 30,
+    feePctAW: 37,
     benefitPctAW: -7,
     taxPctAW: 0,
     otherPctAW: 0,
-    singleNetCostPctAW: 19,
+    singleNetCostPctAW: 18,
     tfr: 1.51,
     tfrYear: 2022
   },
@@ -134,7 +134,7 @@ export const COUNTRIES: CountryRow[] = [
     name: "United Kingdom",
     region: "Anglosphere" as RegionId,
     netCostPctAW: 23,
-    feePctAW: 50,
+    feePctAW: 49,
     benefitPctAW: -26,
     taxPctAW: 0,
     otherPctAW: 0,
@@ -172,9 +172,9 @@ export const COUNTRIES: CountryRow[] = [
     iso3: "CHE",
     name: "Switzerland",
     region: "Continental" as RegionId,
-    netCostPctAW: 20,
+    netCostPctAW: 19,
     feePctAW: 60,
-    benefitPctAW: -35,
+    benefitPctAW: -36,
     taxPctAW: -5,
     otherPctAW: 0,
     singleNetCostPctAW: 5,
@@ -198,12 +198,12 @@ export const COUNTRIES: CountryRow[] = [
     iso3: "BEL",
     name: "Belgium",
     region: "Continental" as RegionId,
-    netCostPctAW: 16,
+    netCostPctAW: 13,
     feePctAW: 18,
     benefitPctAW: -3,
-    taxPctAW: 0,
+    taxPctAW: -3,
     otherPctAW: 0,
-    singleNetCostPctAW: 5,
+    singleNetCostPctAW: 4,
     tfr: 1.53,
     tfrYear: 2022
   },
@@ -446,7 +446,7 @@ export const COUNTRIES: CountryRow[] = [
     name: "Estonia",
     region: "Central-Eastern" as RegionId,
     netCostPctAW: 4,
-    feePctAW: 9,
+    feePctAW: 10,
     benefitPctAW: -5,
     taxPctAW: -1,
     otherPctAW: 0,
@@ -485,8 +485,8 @@ export const COUNTRIES: CountryRow[] = [
     name: "Italy",
     region: "Southern Europe" as RegionId,
     netCostPctAW: 0,
-    feePctAW: 40,
-    benefitPctAW: -40,
+    feePctAW: 38,
+    benefitPctAW: -38,
     taxPctAW: 0,
     otherPctAW: 0,
     singleNetCostPctAW: 0,
@@ -519,16 +519,16 @@ export const COST_BANDS = [
   {
     id: "mid" as const,
     label: "8-19% AW",
-    n: 15,
-    meanNetCost: 11.1,
-    meanTfr: 1.523,
+    n: 16,
+    meanNetCost: 11.4,
+    meanTfr: 1.515,
   },
   {
     id: "high" as const,
     label: "20%+ AW",
-    n: 8,
-    meanNetCost: 26.8,
-    meanTfr: 1.531,
+    n: 7,
+    meanNetCost: 27.9,
+    meanTfr: 1.551,
   },
 ];
 
@@ -542,7 +542,7 @@ export const REGION_AGG = [
   {
     region: "East Asia" as RegionId,
     n: 2,
-    meanNetCost: 8,
+    meanNetCost: 8.0,
     meanTfr: 1.019
   },
   {
@@ -560,19 +560,19 @@ export const REGION_AGG = [
   {
     region: "Continental" as RegionId,
     n: 7,
-    meanNetCost: 11.6,
+    meanNetCost: 11.0,
     meanTfr: 1.481
   },
   {
     region: "Other OECD" as RegionId,
     n: 1,
-    meanNetCost: 14,
+    meanNetCost: 14.0,
     meanTfr: 2.89
   },
   {
     region: "Anglosphere" as RegionId,
     n: 6,
-    meanNetCost: 28.8,
+    meanNetCost: 29.0,
     meanTfr: 1.561
   }
 ];

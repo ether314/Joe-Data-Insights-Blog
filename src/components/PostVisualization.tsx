@@ -678,21 +678,6 @@ const BankCommercialCreditResearchDashboard = dynamic(
   },
 );
 
-const CommercialAircraftFinalAssemblyGeography2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/CommercialAircraftFinalAssemblyGeography2026Dashboard"
-    ).then((m) => m.CommercialAircraftFinalAssemblyGeography2026Dashboard),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
 const FiscalPlumbingResearchDashboard = dynamic(
   () =>
     import("@/components/visualizations/FiscalPlumbingResearchDashboard").then(
@@ -2853,10 +2838,6 @@ export function PostVisualization({
 
   if (type === "bank-commercial-credit-research-2026") {
     return <BankCommercialCreditResearchDashboard />;
-  }
-
-  if (type === "commercial-aircraft-final-assembly-geography-2026") {
-    return <CommercialAircraftFinalAssemblyGeography2026Dashboard />;
   }
 
   if (type === "fiscal-plumbing-research-2026") {

@@ -2263,82 +2263,80 @@ None of those forces refund the 2022 overpayment in the cart. An index catch-up 
     id: "median-age-at-first-marriage-versus-never-married-share-2026",
     slug: "median-age-at-first-marriage-versus-never-married-share-2026",
     title:
-      "30.8 and 28.4: Median Age at First Marriage Versus Never-Married Share Ages 25–34",
+      "Charted: Most Americans Aged 25 to 34 Have Never Married",
     excerpt:
-      "Census Table MS-2 puts men’s median age at first marriage at a record 30.8 in 2025 and women’s at 28.4 — about eight years above the 1956 trough. Alongside that delay, roughly half of adults ages 25–34 have never married, up from about 12% in 1960.",
+      "The share was 58.2% in 2025, against 12% in 1960. The median man now marries first at 30.5 and the median woman at 28.6.",
     category: "Economics",
     themeId: "first-marriage-timing",
     imageUrl:
-      "/images/economics-median-age-at-first-marriage-versus-never-married-share-2026-hero.png",
+      "/images/economics-median-age-at-first-marriage-versus-never-married-share-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic dual-series graphic with rising teal and rose first-marriage age curves beside ascending never-married share bars for ages 25–34, Visual Capitalist-style editorial thumbnail",
+      "Bar chart of the never-married share of adults aged 25 to 34",
     publishedAt: "2026-08-30T16:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "median-age-at-first-marriage-versus-never-married-share-2026",
     layout: "default",
-    content: `Two Census facts travel together, and desks often treat them as the same story. They are not. The **median age at first marriage** answers when people who marry do so. The **never-married share** of adults ages 25–34 answers how many people in that age band have not married yet. A rising median is consistent with later marriage, with less marriage, or with both. Separating the two requires putting Table MS-2 next to marital-status cuts — and that pairing is the point of this brief.
+    content: `The median American man marrying for the first time was **30.5 years old** in 2026, and the median woman **28.6**, according to the Census Bureau. In 1960 the figures were 22.8 and 20.3.
 
-In **2025**, the Census Bureau’s Table MS-2 estimates put men’s median age at first marriage at **30.8 years** — the highest reading in a series that begins in 1890 — and women’s at **28.4**. Those prints sit roughly **eight years** above the mid-1950s trough (22.5 for men and 20.1 for women in **1956**). Alongside the age series, published Census and Pew Research tabulations show that the never-married share of adults ages **25–34** has climbed from about **12% in 1960** to roughly **half** in the early 2020s — on the order of **57% of men** and **49% of women** in the latest desk composite. Delay and non-marriage both moved. The interactive dashboard above holds them on one canvas: dual-track path, age series, never-married bars, age×share scatter, state ladder, and a sex-gap / education panel.
+## Later first marriage
 
-## What Table MS-2 actually measures
+| Year | Men | Women |
+| --- | ---: | ---: |
+| 1950 | 22.8 | 20.3 |
+| 1960 | 22.8 | 20.3 |
+| 1970 | 23.2 | 20.8 |
+| 1980 | 24.7 | 22.0 |
+| 1990 | 26.1 | 23.9 |
+| 2000 | 26.8 | 25.1 |
+| 2010 | 28.2 | 26.1 |
+| 2019 | 29.8 | 28.0 |
+| 2023 | 30.2 | 28.4 |
+| 2024 | 30.2 | 28.6 |
+| 2025 | 30.8 | 28.4 |
+| 2026 | 30.5 | 28.6 |
 
-MS-2 reports the estimated **median age at first marriage** by sex. Half of first marriages in the reference period occur at younger ages than the median; half occur at older ages. The series is built from decennial Census estimates for 1890–1940 and from the Current Population Survey’s Annual Social and Economic Supplement from 1947 forward. Starting in **2019**, the estimates include same-sex married couples — a documented coverage change that sits on top of a long-running rise already visible before 2019.
+These are estimates from a household survey, so a change of a few tenths from one year to the next may not be meaningful.
 
-The median is silent on people who never marry. It is also silent on remarriage. Those limits are features for this brief, not bugs: MS-2 isolates first-marriage timing. When commentators say “Americans marry later,” they are usually summarizing this line. When they say “Americans are not marrying,” they need a different table.
+## More young adults who have never married
 
-## The 1956 trough — not a vanished tradition of early marriage
+Among people aged 25 to 34, **58.2%** had never married in 2025: 62.8% of men and 53.5% of women. Pew Research Center puts the share for that age group at 12% in 1960.
 
-Ask when Americans married young, and cultural memory often points to a deep past. The MS-2 record points somewhere narrower. In **1890**, the median man married at **26.1** and the median woman at **22.0** — already older than the **1956** lows of **22.5** and **20.1**. The mid-century decade is the trough of the series, not a timeless baseline.
-
-From that trough the line climbs, with few interruptions, for seven decades. Selected MS-2 anchors:
-
-| Year | Men | Women | Sex gap (yrs) |
+| Year | Men 25 to 34 | Women 25 to 34 | Both |
 | --- | ---: | ---: | ---: |
-| 1956 | 22.5 | 20.1 | 2.4 |
-| 1970 | 23.2 | 20.8 | 2.4 |
-| 1990 | 26.1 | 23.9 | 2.2 |
-| 2010 | 28.2 | 26.1 | 2.1 |
-| 2020 | 30.5 | 28.1 | 2.4 |
-| 2025 | 30.8 | 28.4 | 2.4 |
+| 2010 | 52.5% | 41.6% | 47.1% |
+| 2015 | 57.7% | 47.3% | 52.5% |
+| 2019 | 60.7% | 50.1% | 55.5% |
+| 2023 | 61.4% | 52.0% | 56.8% |
+| 2024 | 62.3% | 52.8% | 57.6% |
+| 2025 | 62.8% | 53.5% | 58.2% |
 
-Men’s 2025 print is a record. Women’s 2025 print sits just below the **28.6** reached in 2021 and 2024. The sex gap has narrowed from about **4.1 years in 1890** to **2.4 years** today as women’s ages rose faster over the long run — even though the recent gap has been sticky near two years.
+"Never married" includes people who live with a partner.
 
-## Never-married share ages 25–34: the second series
+## It varies by state
 
-If MS-2 were the only chart on the wall, a reader could still ask whether later marriage simply compresses the calendar or whether a larger share of young adults remain never married at ages that once implied family formation. Historical marital-status reports and Pew Research Center analyses of Census and ACS microdata answer that question for the **25–34** band.
+In 2024 the median age at first marriage was 30.8 for men and 28.8 for women on the American Community Survey, a different survey from the one behind the national series above.
 
-In **1960**, about **16%** of men ages 25–34 had never married; the combined share for both sexes was about **12%**. Census P20 age-band averages put 1970 near **14%** for men and **8%** for women in that ten-year band. By **1980** the men’s average of the 25–29 and 30–34 bands was already about **25%**; by **1992** it was about **39%** for men and **26%** for women. Pew’s 2010 cut — **52%** of men and **42%** of women ages 25–34 never married — is the clean modern anchor. Recent ACS/CPS composites push the combined share into the low **50s**, with men still several points above women.
+| State | Men | Women |
+| --- | ---: | ---: |
+| Massachusetts | 32.4 | 30.9 |
+| Connecticut | 32.4 | 30.3 |
+| New Hampshire | 32.4 | 30.0 |
+| District of Columbia | 32.2 | 32.3 |
+| Rhode Island | 32.2 | 30.9 |
+| West Virginia | 27.7 | 26.8 |
+| Mississippi | 27.5 | 26.5 |
+| South Dakota | 27.5 | 26.2 |
+| Arkansas | 27.2 | 25.8 |
+| Utah | 27.2 | 25.2 |
 
-That is not the same fact as a rising median. A society can marry later while nearly everyone still marries by 40. The United States has been doing something stronger: the stock of never-married adults in the prime family-formation ages has roughly **quadrupled** since 1960 on the combined measure Pew highlighted for the early 2010s, and the line has not rolled over.
+The table shows the five places with the oldest and the five with the youngest first marriages for men, counting the District of Columbia.
 
-Fine age bands sharpen the picture. In 1970, about **19%** of men ages 25–29 and **9%** of men ages 30–34 had never married. By the early 2020s those bands sit far higher — on the order of two-thirds of men in their late twenties and close to half of men in their early thirties in estimated ACS-era cuts. Women track lower at each age but follow the same shape.
+## Sources
 
-## Delay and non-marriage on one scatter
+U.S. Census Bureau, [Table MS-2, median age at first marriage](https://www2.census.gov/programs-surveys/demo/tables/families/time-series/marital/ms2.xls) and American Community Survey tables B12002 and B12007 ([2025 B12002 file](https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b12002.dat)); shares for ages 25 to 34 are our calculation. [Pew Research Center, 2014](https://www.pewresearch.org/social-trends/2014/09/24/chapter-4-never-married-young-adults-on-the-marriage-market/) for 1960.
 
-Put median age on the x-axis and the never-married share on the y-axis for years where both series are available, and the points march up and to the right. The 1960s and 1970s cluster near the lower-left: early twenties medians and never-married shares near or below 15%. The 1990s sit mid-chart. The 2010–2023 points sit in the upper-right: medians near 28–31 and never-married shares near or above 50%.
-
-Correlation is not a causal claim. Housing costs, student debt, women’s educational attainment, cohabitation, and shifting preferences all appear in the literature. MS-2 and the never-married share document the **scale** of the shift; they do not assign weights to mechanisms. The dashboard’s dual-track panel is useful precisely because it refuses to collapse the two series into one slogan.
-
-## Geography: Northeast highs, Mountain West lows
-
-National medians hide state dispersion. ACS 2024 Table B12007 estimates assembled by the National Center for Family and Marriage Research put the U.S. median near **30.8 for men** and **28.8 for women** — close to the CPS MS-2 national path. Massachusetts, Connecticut, and New Hampshire print men’s medians near **32.4**. Utah and Arkansas sit near **27.2** for men; Utah women’s median is about **25.2**. The Northeast and coastal high-education states occupy the top of the ladder; several Mountain West and South Central states occupy the bottom.
-
-State ranks are not destiny for any household. They do show that “the” U.S. marriage age is a blend of labor markets and norms that differ by several years across state lines — enough to matter for how desks compare peer cohorts.
-
-## Education, first birth, and caveats
-
-Education cuts (modeled from ACS marital-status × attainment patterns) push in the expected direction: bachelor-or-higher cohorts show later median ages and higher never-married shares at 25–34 than high-school or less-than-high-school groups. That gradient helps explain why state ladders and national medians moved together as college attainment rose.
-
-Vital statistics add a parallel milestone. NCHS estimates put the **mean age of mothers at first birth** at **21.4 in 1970** and **27.5 in 2023** — a climb that rhymes with later marriage without being identical to it. First birth and first marriage are related sequences, not the same event; cohabitation and nonmarital births sit in between for many cohorts.
-
-Caveats belong in the open. Recent never-married shares for the exact 25–34 band are **composites** where the published age bands require averaging; confidence tags in the data module mark disclosed Pew/Census anchors versus estimated recent years. MS-2 is a median for people who marry, not a lifetime marriage probability. ACS state medians (B12007) and CPS MS-2 are related but not identical survey systems. Same-sex coverage begins in 2019. None of those caveats reverse the headline: first marriage is later than at any point in the modern record for men, near the modern high for women, and the never-married share of 25–34-year-olds is several times its 1960 level.
-
-## What the paired series imply for desks
-
-For labor, housing, and household-formation desks, the practical implication is sequencing. When the median first marriage sits near **30–31** for men and **28–29** for women, and when half or more of 25–34-year-olds have never married, “young adult” household formation is no longer a synonym for newlywed household formation. Roommate and parental coresidence patterns, dual-earner timing, and fertility calendars all inherit that delay. The MS-2 line tells you the marriage calendar moved. The never-married share tells you the stock of unmarried adults in the critical decade did not merely stretch — it thickened.
-
-The dashboard’s controls let you isolate men, women, or combined series; filter the state ladder by Census region; and toggle from the dual-track path into scatter and education panels. Use MS-2 for timing. Use the never-married panels for stock. Keep them labeled separately — that is the analytical gain over a single chart with a single moral.
-`,
+**Rewritten December 23, 2026:** an earlier version showed never-married shares that were too low, wrong figures for most states and a breakdown by education with no source. These have been replaced or removed.`,
     format: "data-story",
     keyPoints: [
       "MS-2 2025: men 30.8 (record), women 28.4 — ~+8 years vs 1956 trough",
@@ -3056,89 +3054,53 @@ For now the split is sharp enough for a one-line desk note: **coffee at 156, wag
     id: "nfip-repetitive-loss-properties-versus-policies-in-force-2026",
     slug: "nfip-repetitive-loss-properties-versus-policies-in-force-2026",
     title:
-      "2.5% of NFIP Policies, 48% of Claim Dollars: The Repetitive-Loss Imbalance",
+      "Charted: Unprotected Properties That Keep Flooding Are Up 73% Since 2009",
     excerpt:
-      "Unmitigated repetitive-loss properties are about 2.5% of NFIP policies in force, yet properties with two or more losses have absorbed 48% of cumulative claim dollars. GAO and FEMA put the fiscal skew in plain numbers.",
+      "The count of unmitigated repetitive loss properties reached 227,000 in 2026. About half are insured by the federal flood program.",
     category: "Politics",
     themeId: "nfip-repetitive-loss",
     imageUrl:
-      "/images/politics-nfip-repetitive-loss-properties-versus-policies-in-force-2026-hero.png",
+      "/images/politics-nfip-repetitive-loss-properties-versus-policies-in-force-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic flooded street and house with amber and teal abstract bars comparing a thin policy share to a tall claim-dollar share, Visual Capitalist-style editorial",
+      "Bar chart of repetitive loss properties rising from 2009 to 2026",
     publishedAt: "2026-08-26T18:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "nfip-repetitive-loss-properties-versus-policies-in-force-2026",
     layout: "default",
-    content: `Congress built the National Flood Insurance Program (NFIP) to do two things at once: keep flood coverage available and affordable for property owners who need it, and keep the federal balance sheet from eating every large flood. Those goals collide hardest on **repetitive-loss (RL) properties** — structures that file paid flood claims again and again. The March 2026 GAO testimony that updated FEMA’s own counts puts the collision in a single pair of percentages: unmitigated RL properties are about **2.5% of NFIP policies in force**, while properties with two or more losses have drawn **48% of cumulative NFIP claim dollars**.
+    content: `The number of properties that have flooded repeatedly and have not been protected against it rose by about **73%**, from 131,000 in 2009 to **227,000** in 2026, according to the Government Accountability Office.
 
-That is the book question this piece answers. Not “where does it flood,” and not “what should premiums be,” but **what share of the policy book versus the paid-loss book sits in the repeatedly damaged slice**. The interactive dashboard above walks the policy-versus-claim split, the growth of the unmitigated RL stock, the decade-scale widening of the imbalance, FEMA’s mitigation method mix, and a state inventory of multiple-loss and severe repetitive-loss (SRL) properties.
+## The count
 
-## What “repetitive loss” means in FEMA’s vocabulary
+| Year | Unmitigated repetitive loss properties |
+| --- | ---: |
+| 2009 | 131,000 |
+| 2018 | 176,000 |
+| 2026 | 227,000 |
 
-FEMA tracks more than one definition, and the distinctions matter for reading any table. **NFIP repetitive loss** generally means an insured structure with two or more claim payments of at least $1,000 in any rolling ten-year window. **Flood Mitigation Assistance (FMA) repetitive loss** uses a damage-to-value threshold (repairs averaging at least 25% of structure value on two occasions, with Increased Cost of Compliance coverage in force on the second event). **Severe repetitive loss** is the hardest-hit tier: four or more claims above $5,000 that cumulatively exceed $20,000, or two building-only claim payments that exceed the building’s fair market value, with timing rules that prevent double-counting near-simultaneous claims.
+"Unmitigated" means a property has not been bought out, raised or otherwise protected.
 
-GAO’s headline 2.5% / 48% pair mixes those lenses carefully. The **policy share** refers to unmitigated RL properties as a fraction of policies in force. The **claim-dollar share** refers to cumulative payments to properties that have experienced two or more losses — a multi-loss history lens that is closely related to, but not identical with, the live RL policy count. Treat them as the best public book-level comparison FEMA and GAO have put in front of Congress, not as a perfect one-to-one mapping of today’s insured RL roster to every historical dollar.
+## Cost to the flood insurance program
 
-## The book split: 2.5% of policies, 48% of claim dollars
+Of the 227,000, **112,640** were insured by the National Flood Insurance Program in January 2026. That is about **2.5%** of its 4.58 million policies.
 
-| Segment | Share of policies in force | Share of cumulative claim $ |
-| --- | ---: | ---: |
-| Unmitigated / multi-loss RL book | 2.5% | 48% |
-| Rest of NFIP book | 97.5% | 52% |
+A related figure, often quoted alongside it, is that **48%** of claim dollars had gone to properties with two or more losses, as of December 2021. The two numbers describe groups defined differently and at different dates, so dividing one by the other does not give a reliable ratio.
 
-Source: GAO-26-109045 (March 2026), citing FEMA. Policies in force: **4.58 million** as of December 2025. RL properties still insured by NFIP: **112,640** as of January 2026 (≈2.5% of that book). Claim-dollar share (48%) is cumulative through December 2021 for properties with two or more losses.
+## Mitigation so far
 
-The arithmetic overweight is brutal. If a segment holds 2.5% of policies and 48% of claim dollars, it is absorbing roughly **nineteen times** as much paid loss as a proportional book share would imply. The rest of the program — nearly every other policy — still pays a majority of claim dollars in absolute terms (52%), but it does so from **97.5%** of the policy base. Cross-subsidy language is often vague; this table is not.
+| Method, 1989 to 2025 | Properties |
+| --- | ---: |
+| Bought out | 69,415 |
+| Elevated | 22,039 |
+| Other methods | 4,308 |
 
-Two caveats keep the comparison honest. First, multi-loss properties also tend to face **higher full-risk premiums** under Risk Rating 2.0, so they are not free riders in every sense — they are still a concentrated claim engine. Second, cumulative claim dollars through 2021 embed the Gulf Coast mega-events of the mid-2000s and later storms; the share is a stock of history, not a single-year loss ratio.
+These 95,762 properties were protected through federal hazard mitigation grants. Not all of them were repetitive loss properties: 12,972 were.
 
-## The unmitigated stock is still growing
+## Sources
 
-Mitigation has not kept pace with new RL designations. GAO’s updated stock series shows unmitigated RL properties rising from about **131,000 in 2009** to **176,000 in 2018** and **227,000 in 2026** — roughly a **73%** increase from the 2009 baseline to the 2018 print alone, and continued growth into 2026. Over the same long window FEMA mitigated only **12,972** repetitive-loss properties across its grant programs (1989–2025). Not every mitigated structure was NFIP-insured, and not every unmitigated RL structure still carries a policy, which is why the **insured** RL count (112,640 in January 2026) sits well below the broader unmitigated stock (227,000).
+[Government Accountability Office testimony to the House Financial Services Committee, March 2026](https://docs.house.gov/meetings/BA/BA04/20260326/119111/HHRG-119-BA04-Wstate-CackleyA-20260326.pdf).
 
-The gap between stock growth and mitigation throughput is the operational version of the fiscal problem. Every year the program can acquire, elevate, relocate, or floodproof only a thin slice of the repeatedly damaged inventory, while storms and mapping updates keep minting new RL designations.
-
-## How the imbalance widened since the older GAO framing
-
-A decade and a half ago, GAO’s shorthand was already alarming but smaller: RL properties were about **1% of policies** and **25–30% of claims** (GAO-10-1063T). The 2021–2026 FEMA/GAO framing — **2.5% of policies**, **48% of claim dollars** — is not a perfect apples-to-apples replacement (definitions and windows differ), but the direction is unambiguous. The repeatedly damaged slice of the book has become both a larger policy footprint and a much larger claim-dollar footprint.
-
-That widening matters for reauthorization politics. NFIP’s current authorization is set to expire on **September 30, 2026**. Debates about rate caps, means-tested assistance, and mitigation budgets all orbit the same fiscal fact: a small inventory drives a large share of paid losses, and the inventory is not shrinking.
-
-## Mitigation exists — and mostly buys houses out
-
-When FEMA does mitigate flood risk at the property level, it leans heavily on **acquisition**. From fiscal years 1989 through 2025, FEMA mitigated **95,762** properties across its hazard-mitigation assistance programs. **Acquisitions** accounted for **69,415** of them (**≈72.5%**). **Elevation** accounted for another **22,039** (**≈23%**). Relocation and floodproofing fill the remainder. About **77%** of mitigated properties were funded through the Hazard Mitigation Grant Program (HMGP), with Flood Mitigation Assistance and the Building Resilient Infrastructure and Communities (BRIC) lineage covering most of the rest — noting that BRIC’s 2025 termination fight and subsequent court order sit outside the RL-share question but shape future capacity.
-
-GAO’s earlier cost benchmarks (2008–2014 FEMA data) put average federal cost near **$136,000 per acquisition** and **$107,000 per elevation**. Acquisition eliminates residual flood risk by converting the parcel to open space in perpetuity; elevation reduces risk but leaves the structure in place. Both are expensive relative to annual premiums, and both face the process frictions GAO catalogs: multi-year timelines, local capacity limits, nonfederal cost shares, and voluntary-participation “checkerboarding.”
-
-For the book question, the mitigation mix is a reminder that the federal answer to RL concentration has mostly been **buyouts**, not rate engineering alone — and buyouts have not scaled to the stock.
-
-## Where the multiple-loss inventory concentrates geographically
-
-OpenFEMA’s NFIP Multiple Loss Properties inventory — and public compilations drawn from it — puts the national multiple-loss count near **237,000** properties, with roughly **35,000** classified as severe repetitive loss. The top of the state list is familiar Gulf and Atlantic flood geography: **Texas, Louisiana, and Florida** lead multiple-loss counts, followed by **New York and New Jersey**, then North Carolina, Pennsylvania, Virginia, Mississippi, and Alabama. SRL shares within those state inventories vary; New Jersey’s SRL fraction of its multiple-loss stock is notably higher than New York’s in the compiled ranks.
-
-These state ranks are **inventory counts**, not policy-share percentages. A state can lead the multiple-loss list because it has a large insured coastal book, a deep historical claim file, or both. Still, for congressional district politics and FMA targeting, the concentration is the point: the national 2.5% / 48% imbalance is not evenly sprinkled across the map.
-
-## Risk Rating 2.0, surcharges, and the premium shortfall
-
-In April 2023 FEMA implemented a pricing approach that more closely aligns premiums with risk. RL policies can face an additional surcharge after more than one loss on or after April 1, 2023 — GAO’s South Carolina single-family example shows a base premium of $1,507 picking up a **$482** surcharge after a second claim and **$964** after a third. That is a direct price signal aimed at the multi-loss book.
-
-Price signals alone do not close the fiscal gap quickly. As of December 2022, GAO estimated that **66%** of NFIP policies still carried discounted premiums, that the 2023 premium shortfall was about **$2.7 billion**, and that the path to 95% of policies at full-risk premiums stretched toward **2037** under statutory annual increase caps — with a multi-year shortfall in the mid-twenties of billions of dollars. Since 2005, FEMA has borrowed about **$38.5 billion** from Treasury to pay NFIP claims. Flooding remained the most expensive U.S. natural-disaster type in FEMA’s 2024 damage accounting (**over $8 billion** that year alone).
-
-GAO’s policy recommendation set pairs mitigation targeting — aim scarce buyout and elevation dollars at properties driving the premium shortfall, which disproportionately include RL — with congressional options such as means-tested assistance instead of blunt rate caps. As of March 2026, FEMA had implemented four of nine GAO recommendations from the related body of work; Congress had not enacted the means-tested assistance redesign.
-
-## Caveats and reading rules
-
-A few limits should travel with every share cited here. **Definition drift**: RL, FMA-RL, and SRL are not interchangeable, and the 48% claim-dollar figure is a multi-loss cumulative, not a live RL-policy loss ratio for calendar 2025. **Vintage mismatch**: policies in force (Dec 2025) and insured RL counts (Jan 2026) are newer than the December 2021 claim-dollar cumulative. **Mitigation incompleteness**: FEMA’s property-mitigation totals include non-RL structures; RL-specific mitigations (12,972) are a subset. **State inventories** compiled from OpenFEMA are labeled estimated in our dashboard where GAO does not publish a matching policy-share cut. **Affordability**: concentrating mitigation on the highest-risk, highest-shortfall properties can improve actuarial soundness and, over time, affordability for remaining owners — but acquisition removes households from neighborhoods, and elevation does not erase residual risk.
-
-None of those caveats erase the headline. A thin slice of the NFIP book still sits on a thick slice of the paid-loss history. Until mitigation throughput or rate design changes that arithmetic, repetitive-loss properties will remain the clearest single window into NFIP’s fiscal exposure.
-
-### Sources
-
-- [GAO-26-109045 — Flood Risk Mitigation (March 2026)](https://www.gao.gov/products/gao-26-109045)
-- [GAO-23-105977 — FEMA rate-setting and NFIP fiscal exposure](https://www.gao.gov/products/gao-23-105977)
-- [FEMA OpenFEMA — NFIP Multiple Loss Properties v1](https://www.fema.gov/openfema-data-page/nfip-multiple-loss-properties-v1)
-- [GAO-10-1063T — earlier RL policy/claims framing](https://www.gao.gov/assets/gao-10-1063t.pdf)
-`,
+**Rewritten December 23, 2026:** an earlier version dated the 73% rise to the wrong years, computed a ratio from two figures that cannot be compared and showed state counts we could not verify against federal data. These have been corrected or removed.`,
   },
   {
     id: "cso-communities-versus-remaining-overflow-volume-2026",
@@ -8286,83 +8248,68 @@ Sources:
     id: "biologically-unsustainable-stocks-share-2026",
     slug: "biologically-unsustainable-stocks-share-2026",
     title:
-      "Charted: 37.7% of Assessed Fish Stocks Are Fished at Biologically Unsustainable Levels",
+      "Charted: More Than a Third of Assessed Fish Stocks Are Overfished",
     excerpt:
-      "FAO SOFIA’s long-run panel puts biologically unsustainable marine stocks at 37.7% in 2021 — up from 35.4% in 2019 and 10% in 1974. Landings-weighted, 76.9% of catch still comes from sustainable stocks. The share is still rising; management success is uneven by ocean.",
+      "The share reached 37.6% in 2023, up from 10% in 1974. Weighted by how much is landed, most catch comes from stocks fished sustainably.",
     category: "Global Systems",
     themeId: "capture-fisheries",
     imageUrl:
-      "/images/global-systems-biologically-unsustainable-stocks-share-2026-hero.png",
+      "/images/global-systems-biologically-unsustainable-stocks-share-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic chart of rising red overfished stock share against a shrinking teal sustainable band over deep-ocean contours",
+      "Bar chart of the overfished share of assessed fish stocks since 1974",
     publishedAt: "2026-08-23T23:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "biologically-unsustainable-stocks-share-2026",
     layout: "default",
-    content: `FAO’s State of World Fisheries and Aquaculture keeps a deliberately stubborn scoreboard: the share of assessed marine stocks fished at biologically unsustainable levels. In the 2024 edition, that share reaches **37.7%** for reference year **2021** [FAO SOFIA 2024]. It was **35.4%** in 2019 and about **10%** when the modern series opens in **1974**. The interactive dashboard above walks the stock-count path, the FAO Major Fishing Area ladder, the overfished / maximally fished / underfished split, and the management contrasts that separate a bleak equal-stock average from a less bleak tonnage-weighted one.
+    content: `In 2023, **37.6%** of the marine fish stocks assessed by the United Nations Food and Agriculture Organization were overfished, meaning their numbers were below the level that can produce the best lasting catch. The other **62.4%** were fished within biologically sustainable limits.
 
-This is not a harvest-tonnage story and not an aquaculture-majority story. It is a biological-status story: for each assessed stock unit in FAO’s long-run panel, is biomass below the level that can produce maximum sustainable yield? Count those units equally and the unsustainable share keeps grinding higher. Weight them by landings and the picture softens — **76.9%** of 2021 landings from monitored stocks still came from biologically sustainable stocks [FAO SOFIA 2024] — because larger, better-watched fisheries pull the average. Both statements are true. Policy desks that quote only one of them are choosing a frame.
+## The long view
 
-## The equal-stock path is still climbing
+| Year | Overfished | Maximally sustainably fished | Underfished |
+| --- | ---: | ---: | ---: |
+| 1974 | 10% | 50.8% | 39.2% |
+| 1980 | 13.3% | 49.2% | 37.5% |
+| 1990 | 18.1% | 49.5% | 32.4% |
+| 2000 | 27.2% | 47.9% | 24.9% |
+| 2010 | 29.7% | 59.6% | 10.7% |
+| 2015 | 33.3% | 59.5% | 7.2% |
+| 2019 | 35.4% | 57.3% | 7.2% |
+| 2021 | 35.5% | 49.4% | 15.1% |
+| 2023 | 37.6% | 46.9% | 15.5% |
 
-SOFIA’s Figure 18 family is the continuity series for Sustainable Development Goal 14.4 tracking. Treating each assessed stock the same, regardless of catch size, the unsustainable share moved from **10%** (1974) to **37.7%** (2021). That is a **+27.7 percentage-point** rise across roughly five decades, with a recent **+2.3 pp** jump from 2019 to 2021 alone. FAO describes the multi-decade sustainable-share decline as roughly **0.5–1 percentage point per year** on average. The last two reported steps did not break that pattern; they reinforced it.
+The 2026 edition of the report also revises the 2021 overfished share to 35.5%, so figures from earlier editions should not be set beside these.
 
-Sustainable stocks are the sum of two FAO classes: maximally sustainably fished and underfished. In 2021 those slices were about **50.5%** and **11.8%** of assessed stocks, so the sustainable total is **62.3%**. The underfished slice is thin and has been thin for years; most of the “sustainable” column is stocks already pressed near MSY, not unused surplus sitting politely offshore.
+## Counting stocks or counting fish
 
-Early decades in the dashboard path include chart-approximate midpoints from the published SOFIA figure; the 2013–2021 prints are disclosed edition values. The direction does not depend on the midpoints: every modern SOFIA print in the 2010s and early 2020s shows the unsustainable share higher than the one before it.
+Each stock counts once in the figures above, whatever its size. Weighted by the amount landed, **72.6%** of landings from assessed stocks came from sustainable ones in 2023. The assessment covers 2,665 stocks. Among tuna stocks, 91.3% were sustainable.
 
-## Stock-count vs landings: two honest denominators
+## By ocean area
 
-Equal-stock math answers “what fraction of monitored populations are overfished?” Landings-weighted math answers “what fraction of the monitored catch still comes from stocks that are not overfished?” In 2021 those answers diverge: **37.7%** unsustainable by stock count versus about **23.1%** unsustainable by landings weight (because **76.9%** of landings ride on sustainable stocks).
+| FAO major fishing area | Stocks that are sustainable, 2023 |
+| --- | ---: |
+| Antarctic | 100.0% |
+| Northeast Pacific | 89.3% |
+| Southwest Pacific | 86.8% |
+| Western Central Atlantic | 68.5% |
+| Northeast Atlantic | 67.3% |
+| Northwest Pacific | 67.0% |
+| Eastern Indian | 65.1% |
+| Eastern Central Pacific | 64.0% |
+| Southeast Atlantic | 60.0% |
+| Northwest Atlantic | 58.5% |
+| Western Indian | 58.3% |
+| Southwest Atlantic | 55.2% |
+| Western Central Pacific | 55.1% |
+| Southeast Pacific | 52.0% |
+| Eastern Central Atlantic | 47.1% |
+| Mediterranean and Black Sea | 45.7% |
 
-That gap is not a rounding trick. The ten species with the largest landings averaged about **78.9%** sustainably fished in 2021 — well above the world stock-count mean [FAO SOFIA 2024]. Major commercial tuna stocks sit near **87%** sustainably fished, with FAO noting that roughly **99%** of tuna catch comes from stocks healthy on abundance [FAO SOFIA 2024]. Large, RFMO-watched fisheries are simply not the average stock in the panel. Small, data-poor, coastal stocks are over-represented in the equal-count pain and under-represented in the tonnage-weighted comfort.
+## Sources
 
-Recent landings-weighted prints also moved the wrong way after a brief improvement: narrative reconciliations around SOFIA put landings-weighted sustainability near the low-80%s in 2019 before the 2021 print of **76.9%**. Stock-count and landings-weighted series can therefore worsen together even while landings-weighted levels remain far above stock-count levels. The dashboard’s weight dual path is there so desks do not collapse those two lenses into one slogan.
+Food and Agriculture Organization, [The State of World Fisheries and Aquaculture 2026, status of fishery resources](https://www.fao.org/3/cd8357en/online/sofia-2026/the-status-fishery-resources.html) and [Figure 1.18 data, 1974 to 2023](https://doi.org/10.4060/cd8357en-fig1.18).
 
-## Where the map is worst — and where management shows up
-
-FAO’s Major Fishing Area cuts for 2021 still show a wide spread [FAO SOFIA 2024]. Eastern Central Pacific, Northeast Atlantic, Northeast Pacific, and Southwest Pacific clear roughly the mid-70%s to mid-80%s on sustainable stock share. Mediterranean and Black Sea sits near **37.5%** sustainable. Southeast Pacific is about **33.3%** sustainable on a stock-count basis even though anchoveta weight means most of that area’s *landings* still come from sustainable stocks. Northwest Pacific — the world’s largest marine-landings region — is only about **44%** sustainable. Eastern Central Atlantic worsened sharply versus 2019, falling to about **48.7%** sustainable.
-
-Northeast Atlantic’s climb into the high-70%s sustainable band is the clearest public reminder that the global path is not destiny for every basin. Where assessment capacity, catch limits, and compliance thicken, stock-status scores can improve on the same FAO definitions that keep deteriorating globally. The area ladder in the dashboard is sorted so that contrast is visible without pretending every ocean is on the same management trajectory.
-
-| FAO area (2021) | Sustainable stock % | Unsustainable stock % | Why it matters |
-| --- | ---: | ---: | --- |
-| Eastern Central Pacific (77) | **84.2** | 15.8 | Best stock-count score in the published set |
-| Northeast Atlantic (27) | **79.4** | 20.6 | Rebuild signal after decades of pressure |
-| Northwest Pacific (61) | **44.0** | 56.0 | Largest marine landings region |
-| Mediterranean & Black Sea (37) | **37.5** | 62.5 | Long-stressed enclosed basin |
-| Southeast Pacific (87) | **33.3** | 66.7 | Worst stock-count score; landings still anchoveta-heavy |
-
-## Composition: overfished is the rising slice
-
-The 2021 pie is not a three-way stalemate. Overfished stocks are **37.7%**. Maximally sustainably fished stocks are about **50.5%**. Underfished stocks are about **11.8%**. Most of the “good” column is already fully used under FAO’s biomass bands; the underfished residual is too small to absorb a global expansion of effort without converting green cells to amber and then red.
-
-FAO’s definitions are biomass-relative to MSY targets (with conventional bands around BMSY), not socioeconomic sustainability, ecosystem integrity, or bycatch externalities. A stock can be “maximally sustainably fished” on biomass and still sit inside a degraded habitat, a high-bycatch gear mix, or a food-security squeeze. The SOFIA status share is a necessary indicator, not a sufficient ocean-health index.
-
-## Why the 2025 Review must not be spliced onto 1974–2021
-
-In 2025 FAO published a broader Review of the state of world marine fishery resources covering on the order of **2,570** stocks [FAO Review 2025]. That census prints about **64.5%** sustainable and **35.5%** overfished, with landings-weighted sustainability near **77.2%**. Those levels look slightly “better” than the SOFIA 2021 equal-stock print — and that is exactly why desks must not draw a line from 37.7% (2021 SOFIA) to 35.5% (2025 Review) and call it a turn.
-
-The SOFIA panel is a fixed long-run assessment list designed for continuity. The Review is a wider stock census with different coverage and aggregation choices. Different nets catch different fish. The dashboard’s census scatter keeps both points visible as a methodology contrast, not as adjacent years on one path. If a 2026 SOFIA edition reprints the long-run panel, that will be the next legitimate continuity point — not a crosswalk from a parallel product.
-
-## What is still rising — and what that does not prove
-
-The core question in the brief is binary enough to answer plainly: **yes, the biologically unsustainable share is still rising** on the SOFIA continuity panel. 2019→2021 added **2.3 pp**. The multi-decade climb from **10%** to **37.7%** did not flatten into a plateau in the latest print. Managed cohorts (large species, tunas, some North Atlantic and North Pacific areas) show that recovery is possible where institutions bite. The global equal-stock average is not yet reflecting a world that has generalized those institutions.
-
-Caveats that should travel with the headline:
-
-- **Panel coverage.** The long-run SOFIA panel monitors on the order of a few hundred aggregated stocks covering roughly seven-tenths of marine landings — not every coastal stock on Earth.
-- **Equal-stock vs landings weight.** Quoting 37.7% without the 76.9% landings-weighted companion overstates how much of the *catch* is biologically unsustainable; quoting only 76.9% understates how many *populations* are overfished.
-- **Assessment quality varies.** Some areas lean on full analytical assessments; others lean on catch trends and expert judgment. Data-poor regions can look artificially stable or noisy.
-- **Biomass ≠ ecosystem health.** MSY status ignores habitat loss, climate-driven recruitment shifts, and species interactions except insofar as they already moved biomass.
-- **Edition lag.** SOFIA 2024’s status chapter is a 2021 reference year. The ocean has not been frozen since then; it also has not been re-measured yet on this panel.
-- **Do not splice the 2025 Review.** Broader census, different scope, not a drop-in replacement for the SDG continuity series.
-
-The honest one-line read for desks: **37.7% of assessed stocks were biologically unsustainable in 2021, still rising, while most monitored tonnage still comes from sustainable stocks — and that combination is exactly why management replication, not slogan choice, is the binding constraint.**
-
-Sources:
-[FAO SOFIA 2024]: FAO — The State of World Fisheries and Aquaculture 2024, The Status of Fishery Resources chapter (62.3% sustainable / 37.7% unsustainable in 2021; landings-weighted 76.9%; top-10 species 78.9%; tuna 87% sustainable / 99% of catch). https://www.fao.org/3/cd0683en/online/sofia/2024/status-of-fishery-resources.html
-[FAO Review 2025]: FAO — Review of the State of World Marine Fishery Resources 2025 (2,570 stocks; 64.5% sustainable, 35.5% overfished; landings-weighted 77.2%). https://www.fao.org/newsroom/detail/fao-releases-the-most-detailed-global-assessment-of-marine-fish-stocks-to-date/en`,
+**Rewritten December 23, 2026:** an earlier version treated 2021 as the latest year although the 2026 report had been published, and showed several ocean areas and years with wrong values. It now uses the 2026 report.`,
   },
   {
     id: "instant-domestic-rails-vs-swift-for-retail-2026",
@@ -8567,88 +8514,57 @@ Sources:
     id: "orbital-launch-cadence-by-operator-2026",
     slug: "orbital-launch-cadence-by-operator-2026",
     title:
-      "Charted: One Operator Now Flies ~51% of the World’s Orbital Launches",
+      "Charted: SpaceX Made Half of All Orbital Launch Attempts in 2025",
     excerpt:
-      "SpaceX accounted for 50.8% of worldwide orbital launches in 2025 — 165 of ~325 flights — up from 24.3% in 2020. World cadence roughly tripled while a single commercial operator absorbed most of the increment. China’s absolute launches rose too, but its share slipped; mass-to-orbit is even more concentrated than launch count.",
+      "It flew 165 of 324 attempts, up from 25 of 114 in 2020. China went from 39 to 92 over the same years.",
     category: "Technology",
     themeId: "orbital-space",
     imageUrl:
-      "/images/technology-orbital-launch-cadence-by-operator-2026-hero.png",
+      "/images/technology-orbital-launch-cadence-by-operator-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic space hero with cyan rocket launch trails and geometric operator-share bars rising against Earth’s limb",
+      "Bar chart of orbital launch attempts by operator in 2025",
     publishedAt: "2026-08-24T12:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "orbital-launch-cadence-by-operator-2026",
     layout: "default",
-    content: `For most of the Space Age, “who launches” was a country question: national agencies, national vehicles, national pads. That framing still matters for geopolitics. It is the wrong unit for the 2020s cadence story. **One commercial operator now flies about half of every orbital rocket that leaves Earth.**
+    content: `SpaceX made **165** of the world's **324** orbital launch attempts in 2025, or **50.9%**. In 2020 it made 25 of 114. These counts leave out Starship test flights; including them, SpaceX's 2025 share is 170 of 329.
 
-In 2025, SpaceX lofted **165** orbital missions — almost all Falcon 9 — out of roughly **325** worldwide attempts tracked in McDowell / BryceTech / SpaceNews year-end tallies. That is a **50.8%** share. Five years earlier, the same operator flew **26** of about **107** worldwide flights (**24.3%**). Absolute world cadence rose about **3×**; SpaceX’s own cadence rose about **6×**. The interactive dashboard above walks the share path, the 2025 operator ladder, five-year deltas, mass-versus-count divergence, bloc stacks, and the U.S. operator mix.
+## Year by year
 
-## Scoreboard: the half-world operator
+| Year | All attempts | SpaceX | China | Everyone else |
+| --- | ---: | ---: | ---: | ---: |
+| 2020 | 114 | 25 | 39 | 50 |
+| 2021 | 146 | 31 | 56 | 59 |
+| 2022 | 186 | 61 | 64 | 61 |
+| 2023 | 221 | 96 | 67 | 58 |
+| 2024 | 259 | 134 | 68 | 57 |
+| 2025 | 324 | 165 | 92 | 67 |
 
-| Cut | Year | Metric | Value |
-| --- | ---: | --- | ---: |
-| SpaceX share of world orbital launches | 2025 | Launch-count share | **50.8%** |
-| SpaceX share | 2020 | Launch-count share | **24.3%** |
-| Share change | 2020→2025 | Percentage points | **+26.5 pp** |
-| SpaceX flights | 2025 | Orbital launches | **165** |
-| World flights | 2025 | Orbital launches | **~325** |
-| China (all vehicles) | 2025 | Orbital launches / share | **92 / 28.3%** |
-| U.S. + China combined | 2025 | Country share of attempts | **~88%** |
-| SpaceX mass-to-orbit (est.) | 2025 | Share of payload mass | **~80%** |
-| Rocket Lab | 2025 | Orbital launches | **18** |
+## Who launched in 2025
 
-The table’s punchline is not “SpaceX is busy.” It is that **operator concentration and market growth arrived together**. The pie did not stay fixed while one slice expanded; the pie grew, and one baker cooked most of the new loaves.
+| Group | Attempts | Share |
+| --- | ---: | ---: |
+| SpaceX | 165 | 50.9% |
+| China, state (CASC) | 73 | 22.5% |
+| China, other | 19 | 5.9% |
+| Rocket Lab | 18 | 5.6% |
+| All other | 18 | 5.6% |
+| Russia | 17 | 5.2% |
+| Europe | 8 | 2.5% |
+| ULA | 6 | 1.9% |
 
-## How a 24% operator became a 51% operator
+CASC is China's main state space contractor. Europe's figure includes its own rockets and, in earlier years, Soyuz flights from French Guiana: it made 7 attempts in 2020 and 8 in 2025.
 
-In 2020, China as a whole still out-launched SpaceX (about **35** versus **26**). By 2023, SpaceX’s share had already climbed into the low-to-mid **40s**. In **2024** the operator briefly crossed **half** the world manifest on some tallies; **2025** held near **51%** even as total flights jumped another quarter. The share path in the dashboard is not a smooth monopoly curve — it is a step-change enabled by booster reuse, pad throughput at Cape Canaveral and Vandenberg, and a captive constellation customer (Starlink) that absorbs dozens of flights a year.
+## What a launch count misses
 
-Reuse is the industrial story behind the statistical one. A Falcon first stage that flies thirty-plus times collapses the marginal hardware cost of cadence. Competitors that still treat each booster as mostly expendable cannot match a two-to-three-day average gap between flights without building an unaffordable factory. That is why Europe’s Ariane transition, Russia’s constrained Soyuz/Angara tempo, and legacy U.S. expendable lines show up as **share losers** even when their absolute flight counts are merely flat.
+A launch is counted once whether it carries one small satellite or many tonnes. Failures are included, since these are attempts.
 
-## China rose in rockets and still lost share
+## Sources
 
-China’s **92** orbital attempts in 2025 were a clear acceleration versus the mid-60s plateau of 2022–2024. Long March vehicles still dominate that stack; Chinese commercial light and medium vehicles add a second tier of roughly a dozen flights. Absolute growth did not buy share. China’s world share slipped from about **33%** in 2020 to about **28%** in 2025 because SpaceX’s increment was larger.
+[J. McDowell, General Catalog of Artificial Space Objects, launch list](https://planet4589.org/space/gcat/tsv/launch/launch.tsv), version updated December 22, 2026. Grouping by rocket family and totals are ours.
 
-That pattern — **rising volumes, falling shares** — is the cleanest way to see concentration. Rocket Lab also roughly doubled flights (about **7** to **18**) and still edged down in share. Roscosmos and European operators lost more ground. When the global denominator grows by two hundred launches and one firm takes most of them, everyone else’s percentage shrinks unless they can grow even faster.
-
-Treat “China” carefully in operator math. It is a **country aggregate**, not a single company like SpaceX. CASC’s Long March family is the bulk; Galactic Energy, CAS Space, LandSpace, ExPace and peers are real but still mid-teens combined. Collapsing them into one bar is useful for geography; it overstates single-firm concentration on the Chinese side.
-
-## Cadence share is not mass share
-
-Launch count is the right metric for pad congestion, range safety load, and “how often does something go up.” It is a weak metric for how much hardware reaches orbit. BryceTech-style mass-to-orbit estimates put SpaceX near **~80%** of payload mass in 2025 — far above its **~51%** flight share — because Starlink stacks and Falcon fairings move a lot of kilograms per mission relative to smallsat Electron-class flights.
-
-The scatter panel in the dashboard makes the mismatch visible: Rocket Lab can post a mid-single-digit launch share while contributing well under one percent of mass. ULA and European heavy missions sit closer to the diagonal. SpaceX sits high and right. If your risk model cares about **debris surface area** or **constellation replenishment**, weight the mass axis. If it cares about **range ops and insurance event rates**, weight the count axis. Do not pretend they are the same concentration story.
-
-UCS Satellite Database context reinforces why the mass/count split exists: operational satellites are dominated by large LEO broadband fleets. Those fleets create a closed loop — more sats need more launches; more launches deploy more sats — that is hard for a pure rideshare or GEO-centric competitor to interrupt.
-
-## Inside the U.S. stack, concentration is sharper
-
-Once you restrict the frame to U.S.-associated orbital activity (including Rocket Lab’s Mahia flights in many country scorecards), SpaceX’s share jumps into the mid-**80%** range. Rocket Lab is a distant second; ULA, Blue Origin’s early New Glenn flights, and a thin “other” tier fill the remainder. FAA AST licensing and forecasting documents have tracked this commercial reordering for years: the United States regained launch leadership not by spreading flights across many providers, but by one provider industrializing reuse.
-
-That has policy implications. Range capacity, FAA AST staffing, and insurance markets now hinge disproportionately on one company’s manifest. Diversification rhetoric (“many NewSpace entrants”) and realized cadence (“one firm flies most U.S. rockets”) can both be true. The dashboard’s U.S. mix panel is the local version of the global half-world chart.
-
-## What the five-year delta actually measures
-
-Toggle the five-year delta panel between **share %** and **launch count**. On counts, SpaceX and China both surge; Rocket Lab rises; Europe shrinks; ULA is roughly flat. On shares, only SpaceX posts a large positive delta (**+26.5 pp**). China, Rocket Lab, Roscosmos, ULA, and Europe all print negative or near-flat share changes. That is the definition of a concentration episode during a boom: **absolute winners can still be relative losers**.
-
-A useful mental model is incremental capture. Of the ~**218** additional worldwide flights between 2020 and 2025, SpaceX took about **139**. That is roughly **two-thirds of net new cadence**. No other operator came close. Even China’s +57 flights, impressive on any historical agency yardstick, were outpaced.
-
-## Caveats and perimeter
-
-These figures are **year-end orbital tallies**, not a live Space-Track query scraped for this page. Different desks disagree by a handful of attempts on partial failures, air-launched systems, and whether certain test flights count as orbital. Payload’s McDowell-based 2025 scorecard cites **329** attempts and **321** successes; SpaceNews / BryceTech round to the mid-**320s**. We use **325** world / **165** SpaceX as the central 2025 pair so shares stay comparable to the SpaceNews narrative; treat ±2–3 pp as noise, not a different story.
-
-Starship integrated test flights are **excluded** from the SpaceX orbital count unless a flight is catalogued as reaching orbit. Including them would raise SpaceX’s activity further without changing the Falcon-dominated commercial cadence thesis. Suborbital tourism and sounding rockets are out of perimeter.
-
-“Operator” for SpaceX is unambiguous. For China it is deliberately aggregated. For Rocket Lab we follow common practice of counting Electron flights regardless of pad country. Mass-to-orbit shares are **estimates** with wider error bars than launch counts. UCS and Space-Track inform constellation and catalog context; they are not the primary launch-count ledger.
-
-None of this prices launch markets in dollars. A GEO mission sold at a premium can matter more commercially than a Starlink stack even when it barely moves the cadence chart. This post answers a cadence-concentration question, not a revenue-share question.
-
-## Reading the dashboard
-
-Start with **Share path** to see the 2020–2025 climb. Use **Operator ladder** with region filters to isolate U.S., China, or residual operators. Switch **Five-year delta** between share and count to separate volume from concentration. **Mass vs cadence** shows why Starlink-heavy flight lists overstate or understate influence depending on the axis. **Bloc stack** shows where the world’s new flights piled up. **U.S. mix** zooms into the domestic operator pie.
-
-The through-line is simple enough to print on a briefing slide: **in five years, a single operator went from roughly one-quarter to roughly one-half of Earth’s orbital launch cadence — and an even larger share of mass-to-orbit — while the rest of the industry grew in rockets and shrank in percentage points.**`,
+**Rewritten December 23, 2026:** an earlier version had wrong 2020 figures, said Europe was launching less when its count had not fallen, and showed payload-mass shares with no source. It has been rebuilt from the launch catalog.`,
   },
   {
     id: "us-housing-permits-vs-household-formation-2026",
@@ -10317,7 +10233,7 @@ Sources:
     title:
       "Charted: OECD Net Childcare Costs vs Fertility — The Scatter Is a Cloud, Not a Slope",
     excerpt:
-      "The family-policy slogan says cheaper childcare means more babies. Across 33 countries, dual-earner net childcare runs near 13% of average wage while the correlation with TFR is a soft r = 0.24 — and the cheapest-care countries average lower fertility than the most expensive ones.",
+      "The family-policy slogan says cheaper childcare means more babies. Across 33 countries, dual-earner net childcare averages about 12.5% of average wage while the correlation with TFR is a soft r = 0.24 — and the cheapest-care countries average lower fertility than the most expensive ones.",
     category: "Economics",
     themeId: "fertility-childcare",
     imageUrl:
@@ -10328,7 +10244,7 @@ Sources:
     featured: true,
     visualization: "oecd-childcare-costs-versus-total-fertility-2026",
     layout: "default",
-    content: `Make childcare cheaper and births should follow — or so the family-policy argument runs. The OECD's TaxBEN net-childcare series lets us test that claim in a hard way: not with a slogan, but with a scatter. For a dual-earner couple on **100% + 67% of average wage** with two toddlers in full-time centre-based care, **net childcare cost averages roughly 13% of average wage** across the OECD (the Family Database's own summary puts the multi-year figure "just under 14%") [OECD TaxBEN]. Join that series to World Bank total fertility rates for 2022 and the cross-section is blunt: **Pearson r = 0.24** across 33 countries [World Bank WDI]. That is a cloud, not a tidy inverse slope. If anything, countries in the **under-8% AW** cost band average **TFR 1.39**, while the **20%+ AW** band averages **1.53**.
+    content: `Make childcare cheaper and births should follow — or so the family-policy argument runs. The OECD's TaxBEN net-childcare series lets us test that claim in a hard way: not with a slogan, but with a scatter. For a dual-earner couple on **100% + 67% of average wage** with two toddlers in full-time centre-based care, **net childcare cost averages about 12.5% of average wage** across the 33 OECD countries compared here [OECD TaxBEN]. Join that series to World Bank total fertility rates for 2022 and the cross-section is blunt: **Pearson r = 0.24** across 33 countries [World Bank WDI]. That is a cloud, not a tidy inverse slope. If anything, countries in the **under-8% AW** cost band average **TFR 1.39**, while the **20%+ AW** band averages **1.55**.
 
 The dashboard is built for that discomfort: a country scatter (dual-earner or lone-parent lens), mean TFR by cost band, regional means, and a gross-fee-versus-offset decomposition that makes Italy's near-zero net cost look nothing like Germany's.
 
@@ -10336,23 +10252,23 @@ The dashboard is built for that discomfort: a country scatter (dual-earner or lo
 
 OECD TaxBEN does not report the sticker price on a daycare invoice. **Net childcare cost** is the reduction in family disposable income from purchasing full-time centre-based care for two children aged 2–3, after fee rebates, childcare benefits, and tax changes. Where fees are set locally, the model typically uses capital-city schedules. The dual-earner case used here — earnings at **100% and 67% of average wage** — is the standard middle-income couple benchmark in the Family Database.
 
-That definition matters for interpretation. A country can post a **low net cost** either because gross fees are low (Germany's roughly **1% of AW**) or because large benefits nearly cancel a high gross fee (Italy: fee near **40% of AW**, benefits near **−40%**, net near **0%**). Korea sits in the same structural family: gross fee around **16% of AW**, benefits of similar magnitude, **net about 5%** — yet Korea records the sample's lowest fertility at **TFR 0.78**. Net cost is a fiscal outcome, not a guarantee of available places, quality, or evening coverage.
+That definition matters for interpretation. A country can post a **low net cost** either because gross fees are low (Germany's roughly **1% of AW**) or because large benefits nearly cancel a high gross fee (Italy: fee near **38% of AW**, benefits near **−38%**, net near **0%**). Korea sits in the same structural family: gross fee around **16% of AW**, benefits of similar magnitude, **net about 5%** — yet Korea records the sample's lowest fertility at **TFR 0.78**. Net cost is a fiscal outcome, not a guarantee of available places, quality, or evening coverage.
 
 ## The scatter is a cloud — and the slope has the wrong sign
 
-Here is where the slogan goes to be tested. Plot dual-earner net cost (% of average wage) on the x-axis and 2022 TFR on the y-axis. New Zealand anchors the high-cost end at **37% of AW** with TFR **1.67**. The United States (**32%**), Canada (**30%**), and Ireland (**29%**) cluster nearby. At the other end, Latvia and Italy sit near **0% net cost** with TFRs of **1.47** and **1.24**. Germany is almost free on this metric (**1%**) at TFR **1.46**. Israel is the fertility outlier: mid-teens net cost (**14%**) with TFR **2.89**.
+Here is where the slogan goes to be tested. Plot dual-earner net cost (% of average wage) on the x-axis and 2022 TFR on the y-axis. New Zealand anchors the high-cost end at **37% of AW** with TFR **1.67**. The United States (**32%**), Canada (**30%**), and Ireland (**30%**) cluster nearby. At the other end, Latvia and Italy sit near **0% net cost** with TFRs of **1.47** and **1.24**. Germany is almost free on this metric (**1%**) at TFR **1.46**. Israel is the fertility outlier: mid-teens net cost (**14%**) with TFR **2.89**.
 
 The Pearson correlation across the 33-country join is **+0.24**. Drop Israel and Korea and it rises to **+0.37** — still positive, still weak. The naive family-policy story predicts a **negative** slope (cheaper care, higher fertility). The OECD/WDI cross-section delivers the opposite sign and a cloud wide enough that no honest analyst would call childcare prices the binding fertility constraint on their own.
 
 ## Cost bands: cheaper care, lower mean TFR
 
-Bucket countries by dual-earner net cost. **Under 8% of AW** (10 countries) averages TFR **1.388**. The **8–19%** band (15 countries) averages **1.523**. The **20%+** band (8 countries, mostly Anglophone) averages **1.531**. Mean net cost in those bands is **3.5%**, **11.1%**, and **26.8%** of AW respectively.
+Bucket countries by dual-earner net cost. **Under 8% of AW** (10 countries) averages TFR **1.388**. The **8–19%** band (16 countries) averages **1.515**. The **20%+** band (7 countries, mostly Anglophone) averages **1.551**. Mean net cost in those bands is **3.5%**, **11.4%**, and **27.9%** of AW respectively.
 
 That ordering is the chart's quiet rebuke. The cheapest childcare fiscal packages in the OECD sample do **not** deliver the highest fertility. Southern Europe's low-to-moderate net costs sit beside some of the lowest TFRs in the club. East Asia combines moderate-to-low net costs with the sample floor. The Anglosphere pays the highest net bills and still clears a higher mean TFR than the cheap-care South.
 
 ## Regions tell different stories with the same metric
 
-Regional means underline composition. **Southern Europe** averages about **5.8% of AW** net cost and TFR **1.29**. **East Asia** averages roughly **8%** net cost and TFR **1.02**. **Nordics** sit near **8.8%** and TFR **1.48**. **Continental Europe** averages about **11.6%** and TFR **1.48**. The **Anglosphere** averages **28.8%** net cost — more than triple the Southern European mean — with TFR **1.56**.
+Regional means underline composition. **Southern Europe** averages about **5.8% of AW** net cost and TFR **1.29**. **East Asia** averages roughly **8%** net cost and TFR **1.02**. **Nordics** sit near **8.8%** and TFR **1.48**. **Continental Europe** averages about **11.0%** and TFR **1.48**. The **Anglosphere** averages **29.0%** net cost — more than triple the Southern European mean — with TFR **1.56**.
 
 If childcare net cost were destiny, the Anglosphere should be the fertility laggard. It is not. Housing markets, partnership timing, leave entitlements, migrant age structure, and norms around maternal employment all move in the same years as fee schedules. The regional panel is a reminder that **one fiscal ratio cannot carry a demographic regime**.
 
@@ -10360,7 +10276,7 @@ If childcare net cost were destiny, the Anglosphere should be the fertility lagg
 
 The fee/benefit decomposition separates gross centre fees from the benefit and tax offsets that produce the net figure. New Zealand's gross fee near **50% of AW** is pulled down by benefits around **−14%**, leaving net **37%**. The US shows a high fee with little offset in this dual-earner case (**net 32%**). Canada posts fee near **37%** with modest tax relief and net **30%**.
 
-Contrast Italy and Korea: large gross fees almost fully neutralized by benefits, yielding near-zero or mid-single-digit nets. Germany barely needs offsets because the fee itself is tiny. Reading only the net column collapses those regimes into a false peer group. A parent facing a **40% gross fee** that is later rebated lives a different cash-flow year than a parent whose posted fee was **1%** from day one — even when TaxBEN nets match.
+Contrast Italy and Korea: large gross fees almost fully neutralized by benefits, yielding near-zero or mid-single-digit nets. Germany barely needs offsets because the fee itself is tiny. Reading only the net column collapses those regimes into a false peer group. A parent facing a **38% gross fee** that is later rebated lives a different cash-flow year than a parent whose posted fee was **1%** from day one — even when TaxBEN nets match.
 
 Lone-parent schedules add another lens. At **67% of average wage**, many countries drive lone-parent net costs far below the dual-earner case (the UK and Australia are sharp examples). The United States is the glaring exception in this sample: lone-parent net cost remains about **32% of AW**, matching the dual-earner burden. Canada's lone-parent schedule even flips slightly negative — a net income *gain* relative to the no-care counterfactual under TaxBEN assumptions — while dual earners still face roughly **30%**. Fertility, however, is a population rate, not a lone-parent subsample, so the dual-earner scatter remains the headline test for the "make dual careers affordable" claim.
 
@@ -10368,17 +10284,19 @@ Lone-parent schedules add another lens. At **67% of average wage**, many countri
 
 Cross-section is not causation — say it twice before quoting this chart at a policy dinner. Countries that subsidize childcare heavily may already have low desired fertility, aging age structures, or housing markets that dominate the birth decision. TaxBEN assumes full-time centre-based care for two toddlers; many families use informal care, grandparents, or part-time slots. Capital-city fee schedules can misrepresent national averages. TFR is a period rate sensitive to tempo effects — delayed births depress current TFR even when cohort fertility holds up.
 
-None of those caveats rescue the simple slogan. If lower net dual-earner childcare costs were a reliable cross-country predictor of higher fertility in 2022, the scatter would slope down. It does not. The OECD average net cost of roughly **13% of AW** is a useful fiscal fact. The join to TFR is a useful demography fact. Together they say: **price the care, but do not pretend the price tag alone writes the birth rate.** The cloud wins; the slogan goes home.
+None of those caveats rescue the simple slogan. If lower net dual-earner childcare costs were a reliable cross-country predictor of higher fertility in 2022, the scatter would slope down. It does not. The average net cost of about **12.5% of AW** is a useful fiscal fact. The join to TFR is a useful demography fact. Together they say: **price the care, but do not pretend the price tag alone writes the birth rate.** The cloud wins; the slogan goes home.
 
 | Band (dual-earner net cost) | Countries | Mean net cost (% AW) | Mean TFR (2022) |
 | --- | ---: | ---: | ---: |
 | Under 8% AW | 10 | 3.5 | 1.388 |
-| 8–19% AW | 15 | 11.1 | 1.523 |
-| 20%+ AW | 8 | 26.8 | 1.531 |
+| 8–19% AW | 16 | 11.4 | 1.515 |
+| 20%+ AW | 7 | 27.9 | 1.551 |
 
 Sources:
-[OECD TaxBEN]: OECD — Family Database, net childcare costs (PF3.4; dual-earner couple, 100%+67% AW, two children aged 2–3). https://www.oecd.org/els/soc/PF3_4_Net_childcare_costs.pdf
-[World Bank WDI]: World Bank — World Development Indicators, SP.DYN.TFRT.IN (fertility rate, total, births per woman, 2022). https://data.worldbank.org/indicator/SP.DYN.TFRT.IN`,
+[OECD TaxBEN]: OECD — TaxBEN net childcare cost data, 2022 (dual-earner couple, 100%+67% AW, two children aged 2–3). https://sdmx.oecd.org/public/rest/data/OECD.ELS.JAI,DSD_TAXBEN_NCC@DF_NCC,/all?startPeriod=2022&endPeriod=2022&format=csvfilewithlabels
+[World Bank WDI]: World Bank — World Development Indicators, SP.DYN.TFRT.IN (fertility rate, total, births per woman, 2022). https://data.worldbank.org/indicator/SP.DYN.TFRT.IN
+
+**Corrected December 23, 2026:** values for Belgium, Switzerland, Ireland, Italy, Estonia and the United Kingdom were brought in line with the current OECD table, and the cost bands recalculated. The overall conclusion is unchanged.`,
   },
   {
     id: "cement-clinker-process-emissions-by-country-2026",
@@ -11384,88 +11302,18 @@ These measure different things. A guarantee is only a cost if borrowers default 
   {
     id: "commercial-aircraft-final-assembly-geography-2026",
     slug: "commercial-aircraft-final-assembly-geography-2026",
-    title:
-      "Charted: Renton Alone Assembles 31.7% of Large-Jet Deliveries — Top 3 Sites Hold 66%",
-    excerpt:
-      "Ignore the Boeing/Airbus scoreboard for a moment. Attributed across eight final-assembly campuses, 2025’s 1,408 large-jet handovers concentrate hard: Renton 31.7%, top three sites 66%, US FALs 54.5%. COMAC’s Shanghai line is still ~1%.",
-    themeId: "heavy-industrial-capacity",
-    content: `Airline press releases frame commercial aviation as a **two-OEM duel**. Delivery wraps say Airbus **793**, Boeing **600**, COMAC **15**. That scoreboard is real — and incomplete. The industrial question underneath is *which campuses actually turn the last bolt*. Attribute calendar-**2025** large-jet handovers to final-assembly (FAL) sites and the map tightens: **Renton alone is 31.7%** of the **1,408**-aircraft large-jet pool; the **top three sites hold 66%**; **US campuses still clear 54.5%** even though Airbus spreads lines across Europe, China, and Alabama.
-
-This post is the **site lens** companion to our earlier [commercial aircraft final-assembly 2025](/blog/commercial-aircraft-final-assembly-2025) map, which counted disclosed FAL *lines* and OEM totals. Here the unit is **assembly-line share by site** — estimated where OEMs do not publish per-gate tallies — using FlightGlobal / Cirium delivery wraps plus OEM line disclosures. Embraer’s São José dos Campos E-Jet print (~140) appears in the dashboard as a regional comparator; it is **excluded** from the large-jet concentration core.
-
-## The site scoreboard that OEM headlines hide
-
-| Rank | Final-assembly site | OEM | 2025 del. (attrib.) | Share of large-jet pool | Confidence |
-| --- | --- | ---: | ---: | ---: | --- |
-| 1 | Renton, WA | Boeing | 447 | **31.7%** | Program-tied (737 MAX) |
-| 2 | Hamburg | Airbus | 268 | 19.0% | Line-estimated (A320) |
-| 3 | Toulouse | Airbus | 214 | 15.2% | Line-estimated + program (A330/A350) |
-| 4 | Mobile, AL | Airbus | 168 | 11.9% | Line-estimated (A320 + A220) |
-| 5 | Tianjin | Airbus | 143 | 10.2% | Line-estimated (A320) |
-| 6 | Charleston, SC | Boeing | 88 | 6.3% | Program-tied (787) |
-| 7 | Everett, WA | Boeing | 65 | 4.6% | Program-tied (777F/767) |
-| 8 | Shanghai | COMAC | 15 | 1.1% | Disclosed-site (C919) |
-
-**Top three campuses = 929 aircraft = 66.0%.** Site HHI on this eight-campus set is about **1,908** (10,000 would be a pure monopoly). That is not “one factory runs the world,” but it is far from a flat network of interchangeable FALs. Toggle the dashboard to **Site share** and switch units between aircraft and percent: Renton’s amber bar dominates because the 737 MAX is still the densest single-program handover machine in commercial aviation.
-
-## Duopoly framing vs site framing
-
-The dashboard’s **OEM vs site framing** panel puts the same pool on two axes. Airbus’s OEM share is roughly **56%** of large-jet deliveries; Boeing’s is about **43%**; COMAC is **~1%**. Those are the numbers cable news repeats. Site framing answers a different question: **one US narrowbody campus (Renton) out-delivers any single Airbus city**, and the **top three sites** jointly clear what a casual reader might assume requires an entire OEM.
-
-That matters for industrial policy and risk. A MAX-rate cut in Renton is not “Boeing had a soft quarter” in geographic terms — it is a **one-zip-code shock** to nearly a third of global large-jet handovers. An A320 supply snag that hits Hamburg harder than Mobile redistributes Airbus volume across continents without changing the OEM headline. Our [global shipbuilding GT delivery concentration](/blog/global-shipbuilding-gt-delivery-concentration-2026) piece makes the same methodological point in steel: **builder share and site/geography share are not the same story**.
-
-## Narrowbodies are the concentration engine
-
-Filter **Class → Narrowbody**. The large-jet pool is mostly single-aisle metal: A320 family, 737 MAX, A220, and a thin C919 print. Widebody campuses — Charleston (787) and Everett (777F/767) — matter strategically and for long-haul fleets, but they do not drive the concentration ladder. Renton’s **447** MAX deliveries alone exceed the **combined** widebody print from Charleston and Everett (**153**).
-
-Airbus’s A320 family (~**607** deliveries) is the geographic counterweight. Unlike Boeing’s US-only commercial FAL map, Airbus splits that family across **Hamburg, Toulouse, Tianjin, and Mobile**, with Mobile also absorbing the **A220** (~**93**). The dashboard’s line-estimated split is not an audited gate tally — it weights disclosed FAL counts and public ramp notes — but the qualitative fact survives any reasonable reallocation: **Airbus’s narrowbody volume is multi-continental; Boeing’s is Pacific Northwest–centric for the volume king**.
-
-## Geography: US campuses still clear a majority
-
-Open the **Geography** tab. Region rollups on the large-jet pool land near **North America 54.5%**, **Europe 34.2%**, **Asia 11.2%**. The US share is not “Boeing only.” Mobile’s Airbus lines and Boeing’s three commercial campuses together keep American soil on the majority side of final assembly even as Airbus’s Tianjin second FAL and Mobile second A320 line push capacity outward.
-
-Asia’s **11%** is mostly **Airbus Tianjin**, not COMAC. Shanghai’s C919 **15** handovers are industrially important as a third OEM foothold and a Chinese state industrial project — they are not yet a concentration story. Anyone selling a “duopoly is over” narrative from 2025 deliveries is arguing from **capability and backlog optionality**, not from this year’s site shares.
-
-The bubble map makes the asymmetry visual: one large amber circle over Puget Sound, a sky-blue cluster over northwest Europe, cyan on the US Gulf, rose on the Bohai rim. South America appears only when you include Embraer’s regional comparator — a reminder that **regional-jet geography is a different industry**, even when the metal looks similar from the terminal window.
-
-## Throughput: lines are not destiny
-
-Switch to **Throughput**. Scatter deliveries against disclosed FAL line counts. Hamburg’s **four** A320 lines and Toulouse’s multi-program campus do not automatically out-deliver Renton’s **two**-line 737 complex — program mix and rate matter more than line count as a vanity metric. Charleston’s dual 787 lines at **88** deliveries illustrate the opposite: high-value widebody throughput with lower annual counts.
-
-The A320 **rate path** panel on the Concentration tab is the forward tell. Airbus’s disclosed **75/month** 2027 target is a **network** rate across FALs, not a single-hangar ambition. If that ramp lands, site shares inside Airbus will shift again — Mobile and Tianjin’s second lines exist precisely to pull volume off European bottlenecks — but the **global** concentration ladder will still be dominated by whichever campuses run the densest narrowbody schedules.
-
-## Who is exposed under a site lens
-
-**Exposed:** lessors and airlines whose delivery slots cluster on one FAL campus during a quality escape, labor action, or supplier break; US Pacific Northwest communities tied to MAX cadence; any industrial-policy narrative that treats “Airbus vs Boeing” as geographically diversified when **one site is a third of world large-jet handovers**.
-
-**Relative winners under current geography:** Airbus’s multi-continent FAL network as a hedge against single-jurisdiction disruption; Mobile and Tianjin as political and logistics hedges inside the A320 system; Charleston as the consolidated 787 industrial base after Everett’s widebody mix thinned.
-
-**What would change the story:** a sustained COMAC ramp that moves Shanghai out of the 1% rounding error; a Boeing geographic diversification of 737 final assembly beyond Renton/Everett expansion narratives; an Airbus rate shortfall that reconcentrates A320 volume onto Hamburg/Toulouse; or a widebody boom large enough to lift Charleston and Everett shares without shrinking narrowbody dominance.
-
-## Caveats and methodology
-
-- **Site shares for multi-FAL A320 volume are line-estimated**, not audited per-gate deliveries. Reasonable reallocations among Hamburg / Toulouse / Tianjin / Mobile change ranks 2–5 more than they change Renton’s lead.
-- **Program-tied Boeing sites** (Renton MAX, Charleston 787, Everett 777F/767) track OEM family deliveries more closely; Everett’s mix excludes a meaningful 777X delivery print in 2025.
-- **Large-jet core excludes Embraer** regional E-Jets; including them would dilute US/Europe shares and add a South America node without changing the Renton headline much.
-- **COMAC C919 = 15** follows 2025 wrap / briefing prints; certification and airline acceptance rates can diverge from production capability.
-- **FAL line counts** are manufacturer-disclosed facility tallies; a “line” is not a standardized throughput unit across OEMs.
-- **Delivery year ≠ production year** for every airframe; calendar handovers are the public comparable used in FlightGlobal / Cirium wraps.
-- **HHI and top-N shares** are sensitive to whether A220 is booked to Mobile (as here) and whether Toulouse’s widebodies are co-mingled with its A320 estimate.
-
-## The shareable takeaway
-
-Outside the Boeing/Airbus duel framing, **2025 large-jet assembly is a site-concentration story**: **Renton 31.7%**, **top three campuses 66%**, **US FALs 54.5%**, **COMAC Shanghai ~1%**, site HHI ~**1,900**. Airbus’s multi-continent FAL network diversifies *OEM* risk without erasing a world where a handful of hangars still finish most of the metal. Watch **rates and site shares**, not just order races, to see where heavy industrial capacity actually sits.
-
-Related reading: [Commercial aircraft final-assembly 2025 (FAL map)](/blog/commercial-aircraft-final-assembly-2025) and [Global shipbuilding GT delivery concentration](/blog/global-shipbuilding-gt-delivery-concentration-2026).`,
+    title: "Withdrawn: Where commercial aircraft are assembled",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Industry",
-    imageUrl:
-      "/images/industry-commercial-aircraft-final-assembly-geography-2026-hero.png",
-    imageAlt:
-      "Dark navy world map with glowing commercial-aircraft final-assembly site bubbles — Renton dominant in amber, European Airbus hubs in sky blue, China and Mobile marked",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-20T22:00:00Z",
-    featured: true,
-    visualization: "commercial-aircraft-final-assembly-geography-2026",
-    layout: "default",
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "The delivery counts for each assembly site were not real. The largest aircraft family is assembled at several sites, and we found no published count of its deliveries by site.",
+    },
   },
   {
     id: "bank-commercial-credit-research-2026",

@@ -150,7 +150,7 @@ const POSTS = [
   },
   {
     slug: "median-age-at-first-marriage-versus-never-married-share-2026",
-    marker: "First-marriage age vs never-married share",
+    marker: "Later marriage in the United States",
     forbidden: "Loading interactive charts",
   },
   {
@@ -195,7 +195,7 @@ const POSTS = [
   },
   {
     slug: "nfip-repetitive-loss-properties-versus-policies-in-force-2026",
-    marker: "RL share of policies and of paid losses",
+    marker: "Properties that keep flooding",
     forbidden: "Loading interactive charts",
   },
   {
@@ -481,7 +481,7 @@ const POSTS = [
   },
   {
     slug: "biologically-unsustainable-stocks-share-2026",
-    marker: "Unsustainable stock %",
+    marker: "The state of marine fish stocks",
     forbidden: "Loading interactive charts",
   },
   {
@@ -496,7 +496,7 @@ const POSTS = [
   },
   {
     slug: "orbital-launch-cadence-by-operator-2026",
-    marker: "Operator launch share",
+    marker: "Who is launching to orbit",
     forbidden: "Loading interactive charts",
   },
   {
@@ -667,11 +667,6 @@ const POSTS = [
   {
     slug: "fiscal-plumbing-research-2026",
     marker: "Fiscal plumbing — trust funds",
-    forbidden: "Loading interactive charts",
-  },
-  {
-    slug: "commercial-aircraft-final-assembly-geography-2026",
-    marker: "Assembly-line share by final-assembly site",
     forbidden: "Loading interactive charts",
   },
   {
