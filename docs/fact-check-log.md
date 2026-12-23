@@ -787,6 +787,17 @@ Twentieth round (older posts):
 | us-nevi-corridor-gaps-2026 | fabricated | withdrawn (files kept) |
 | usace-lock-unavailability-versus-barge-tonnage-2026 | fabricated lock hours | withdrawn (files kept); can be rebuilt from the Corps annual lock unavailability report |
 
+Twenty-first round (older posts):
+
+| Post | Verdict | Action |
+| --- | --- | --- |
+| aging-out-counts-versus-young-adult-housing-instability-2026 | fixable, some exit totals wrong | updated to FY2025 from AFCARS and NYTD |
+| real-wage-growth-by-wage-quintile-2026 | fabricated quintile split | rewritten by quartile from the Atlanta Fed tracker; inflation adjustment is ours |
+| colorado-river-compact-vs-actual-flows-2026 | sound (natural flows match; the use-versus-entitlement panel is labeled illustrative) | none |
+| employer-coverage-of-glp-1-weight-loss-drugs-2026 | fixable, outdated | updated to the KFF 2026 survey |
+| farm-share-of-the-food-dollar-2026 | fixable, superseded values | updated to 2025 from USDA ERS |
+| first-time-buyer-share-versus-30-year-mortgage-rates-2026 | fixable, outdated and partly unchecked | rebuilt for 2021 to 2026 from NAR and Freddie Mac; 2021 to 2024 NAR values confirmed by search summary only |
+
 Also rewrote the key takeaways on seven earlier corrected posts, which still showed the old figures.
 
 132 near-duplicate sequel posts were redirected (301, firebase.json) into the 20 main articles, with the owner's approval.

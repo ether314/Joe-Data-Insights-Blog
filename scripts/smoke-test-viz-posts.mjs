@@ -40,7 +40,7 @@ const POSTS = [
   },
   {
     slug: "first-time-buyer-share-versus-30-year-mortgage-rates-2026",
-    marker: "First-time share 21%",
+    marker: "First-time buyers and mortgage rates",
     forbidden: "Loading interactive charts",
   },
   {
@@ -236,7 +236,7 @@ const POSTS = [
   {
     slug: "aging-out-counts-versus-young-adult-housing-instability-2026",
     marker:
-      "Headline — 15,379 aged out in FY2024; 26% of NYTD 21-year-olds reported homelessness in the prior two years",
+      "Aging out of foster care",
     forbidden: "Loading interactive charts",
   },
   {
@@ -376,7 +376,7 @@ const POSTS = [
   },
   {
     slug: "real-wage-growth-by-wage-quintile-2026",
-    marker: "Quintile real growth spread",
+    marker: "Pay raises after inflation",
     forbidden: "Loading interactive charts",
   },
   {
@@ -516,12 +516,12 @@ const POSTS = [
   },
   {
     slug: "employer-coverage-of-glp-1-weight-loss-drugs-2026",
-    marker: "GLP-1 employer coverage · Rx spend tilt",
+    marker: "Employer coverage of weight-loss drugs",
     forbidden: "Loading interactive charts",
   },
   {
     slug: "farm-share-of-the-food-dollar-2026",
-    marker: "Headline — USDA ERS Food Dollar",
+    marker: "Where the food dollar goes",
     forbidden: "Loading interactive charts",
   },
   {

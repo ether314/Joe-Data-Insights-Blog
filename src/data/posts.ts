@@ -188,87 +188,54 @@ ForeignAssistance.gov, [country-level data download](https://s3.amazonaws.com/fi
     id: "first-time-buyer-share-versus-30-year-mortgage-rates-2026",
     slug: "first-time-buyer-share-versus-30-year-mortgage-rates-2026",
     title:
-      "First-Time Buyer Share Fell to 21% While 30-Year Rates Stayed Above 6%",
+      "Charted: First-Time Buyers Were 22% of Home Purchases in 2026, Near a Record Low",
     excerpt:
-      "NAR's Profile prints first-time buyers at a record-low 21% after Freddie Mac's 30-year average spent 2023–2025 above 6%. The typical first-time buyer is now 40 — seven years older than in 2021.",
+      "The typical first-time buyer is now 40. Both figures come from the REALTORS' annual survey covering July 2025 to June 2026.",
     category: "Real Estate",
     themeId: "homeownership-by-age-census",
     imageUrl:
-      "/images/real-estate-first-time-buyer-share-versus-30-year-mortgage-rates-2026-hero.png",
+      "/images/real-estate-first-time-buyer-share-versus-30-year-mortgage-rates-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic hero with a house silhouette, ascending amber mortgage-rate curve crossing a 6% line, and a descending teal first-time buyer share ribbon",
+      "Bar chart of the first-time home buyer share by survey year",
     publishedAt: "2026-09-02T20:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization:
       "first-time-buyer-share-versus-30-year-mortgage-rates-2026",
     layout: "default",
-    content: `When the Federal Reserve began lifting the policy rate in 2022, the housing market's financing channel moved almost immediately. Freddie Mac's Primary Mortgage Market Survey (PMMS) 30-year fixed contract rate jumped from a **2021** calendar-year average of **2.96%** to **5.34%** in **2022**, then locked in above **6%** for every full calendar year from **2023 through 2025**. The National Association of REALTORS® (NAR) Profile of Home Buyers and Sellers — the longest-running national survey of primary-residence purchasers — printed a parallel story on the buyer mix: first-time buyers fell from a recent peak of **34%** in the **2021** report to a record-low **21%** in the **2025** report.
+    content: `First-time buyers made up **22%** of home purchases in the National Association of REALTORS' 2026 survey, just above the record low of 21% a year earlier. The typical first-time buyer was **40**, matching the record high.
 
-This desk asks a narrow question: **did first-time buyer share fall as 30-year fixed rates rose above 6%?** The annual answer is yes — with an important mid-cycle caveat. The Profile share collapsed to **26%** in the **2022** report as rates were still climbing, briefly rebounded to **32%** in **2023** when sales volumes thinned and bidding wars cooled, then fell to successive record lows of **24%** (**2024**) and **21%** (**2025**) while Freddie Mac averages stayed above **6%**. The typical first-time buyer aged from **33** to **40** over the same stretch. House-price appreciation, measured by the FHFA purchase-only House Price Index, cooled from a **20.4%** year-over-year peak in **2022 Q2** to roughly **3%** by **2026 Q2** — so the rate lock, not accelerating prices alone, is the financing shock that keeps showing up in the buyer mix.
+## Share, age and mortgage rates
 
-## How the series line up
+| Survey year | First-time buyers, % of purchases | Median age | Average 30-year rate, % |
+| --- | ---: | ---: | ---: |
+| 2021 | 34 | 33 | 2.90 |
+| 2022 | 26 | 36 | 3.74 |
+| 2023 | 32 | 35 | 6.29 |
+| 2024 | 24 | 38 | 7.02 |
+| 2025 | 21 | 40 | 6.69 |
+| 2026 | 22 | 40 | 6.33 |
 
-Three instruments sit behind the dashboard. **Freddie Mac PMMS** (mirrored on FRED as MORTGAGE30US) is a weekly survey of 30-year fixed contract rates; annual and quarterly averages here are arithmetic means of those weekly prints. **NAR's Profile of Home Buyers and Sellers** is an annual survey of recent primary-residence buyers, typically covering purchases from July of the prior year through June of the report year. The first-time share is the percentage of those owner-occupant buyers who report this purchase as their first home. **FHFA's purchase-only House Price Index** (USSTHPI) supplies the quarterly price path and same-quarter year-over-year rates.
+Each survey covers purchases from July of the previous year through June, so we averaged Freddie Mac's weekly rate over the same months.
 
-A fourth series — the **REALTORS® Confidence Index (RCI)** monthly first-time share among existing-home purchases — appears in a separate panel because it is a *different* instrument. RCI monthly prints often sit higher than Profile annuals because of survey design, cash-buyer mix, and the distinction between existing-home closings and the broader primary-residence sample. Treat the monthly path as a higher-frequency pulse, not a substitute for the Profile's annual levels.
+## Rates alone do not explain it
 
-## The 6% threshold in the rate path
+The first-time share fell to 26% in 2022, before most of the rise in rates, then recovered to 32% in 2023 as rates climbed. Prices, the number of homes for sale, competition from repeat buyers and household finances also matter. Six yearly points cannot separate these.
 
-The **6%** line is not a theory — it is an empirical regime break in this cycle. Weekly PMMS prints crossed **6%** in **September 2022** and, with only brief dips toward the mid-5s in a handful of weeks, remained in a **6–7%+** band into **late 2026**. Calendar-year averages tell the same story in coarser grain:
+## Where rates are now
 
-| Year | Freddie Mac 30-yr avg | NAR FTB share | Median FTB age | FHFA HPI Q4 YoY |
-| --- | ---: | ---: | ---: | ---: |
-| 2021 | 2.96% | 34% | 33 | 18.0% |
-| 2022 | 5.34% | 26% | 36 | 10.8% |
-| 2023 | 6.81% | 32% | 35 | 5.2% |
-| 2024 | 6.72% | 24% | 38 | 5.4% |
-| 2025 | 6.60% | 21% | 40 | 3.5% |
+Freddie Mac's 30-year average was **7.15%** in its latest reading for December 2026.
 
-The **2021** row is the pre-hike reference: sub-3% money and a **34%** first-time mix. By **2023–2025**, every annual average cleared **6%**, and by **2025** the Profile share had given up **13 percentage points** from the 2021 peak. The interactive **Share vs rate** panel colors bars rose whenever the calendar-year average itself cleared **6%**, so the visual regime and the table above match.
+## Sources
 
-## Why 2023 briefly looked like a rebound
+National Association of REALTORS, Profile of Home Buyers and Sellers releases for [2026](https://www.nar.realtor/newsroom/first-time-home-buyer-share-inches-up-to-22-median-age-remains-at-record-high-of-40) and [2025](https://www.nar.realtor/newsroom/first-time-home-buyer-share-falls-to-historic-low-of-21-median-age-rises-to-40). Freddie Mac, [Primary Mortgage Market Survey](https://www.freddiemac.com/pmms).
 
-The **2023** Profile print of **32%** is the cycle's most common misread. It arrives *after* the first above-6% year and looks like a recovery. Two market facts sit underneath it. First, existing-home sales volumes collapsed as payment shock and locked-in low-rate owners removed listings; thinner competition can raise the *share* of first-time buyers even when the absolute number of first-time closings is soft. Second, the Profile survey window (roughly mid-2022 to mid-2023 for that report) still mixes months when rates were climbing with months when they had already settled above **6%**. The rebound did not survive the next two Profiles: **24%** then **21%** as elevated rates persisted and inventory stayed scarce at affordable price points.
-
-Bucket the eleven Profile years from **2015–2025** by the Freddie Mac calendar-year average and the pattern is cleaner. **Sub-4%** years average a **33.1%** first-time share and a median first-time age near **32**. **Above-6%** years (**2023–2025**) average **25.7%** and an age near **38**. That is a **7.4 percentage-point** share gap and a roughly **five-year** age gap across rate regimes — the dashboard's **Rate regimes** view.
-
-## Prices cooled; the payment shock did not
-
-FHFA's purchase-only index shows why "rates alone" is incomplete and why "prices alone" is also incomplete. Year-over-year house-price growth peaked at **20.4%** in **2022 Q2** — the same quarter Freddie Mac's quarterly average printed **5.27%** and was still racing higher. By **2026 Q2**, HPI year-over-year had slowed to about **3%**, yet the 30-year average remained above **6%**. Payment affordability is a function of *both* price level and the mortgage rate. Softening price *growth* does not unwind the higher *level* of prices established in 2021–22, and a **6.5%** note on a larger principal still dominates the monthly payment for a credit-constrained first-time buyer.
-
-The **Rate vs HPI YoY** panel is built for that juxtaposition: an area for FHFA year-over-year appreciation and a line for the quarterly PMMS average, with an optional **6%** reference. Watch **2022 Q4** — the first full quarter with a rate average above **6%** — as the hinge between the price boom and the financing lock.
-
-## Age is the quiet twin of the share collapse
-
-Share is not the only composition signal. NAR's median age of first-time buyers rose from **33** in the **2021** Profile to **36** (**2022**), eased one year to **35** (**2023**), then jumped to **38** (**2024**) and **40** (**2025**). In the 1980s, NAR notes, the typical first-time buyer was in their late twenties. A market that admits fewer first-time buyers *and* admits them later is compressing lifetime housing-wealth accumulation: fewer moves, less equity compounding, and a larger rent-to-own gap for the households still waiting.
-
-The age line in the dashboard tracks that quietly while the dual-axis share/rate chart carries the headline. Together they say the same thing: the post-6% regime did not merely shuffle who closes — it delayed *when* first-time buyers close.
-
-## Monthly RCI versus the annual Profile
-
-The monthly RCI path in the dashboard does **not** print a smooth collapse to **21%**. Selected months from **2021 through mid-2026** show first-time shares oscillating in the high-20s to low-30s even while PMMS averages sit above **6%**. That is not a contradiction of the Profile — it is a reminder that instruments differ. RCI asks REALTORS® about recent existing-home buyers; the Profile surveys owner-occupant primary-residence purchasers across new and existing stock and excludes investors and vacation homes. Cash-heavy repeat buyers, builder incentives on new homes, and seasonal composition can all move the monthly mix without rewriting the Profile's annual low.
-
-Use the monthly panel to see *timing* around the September 2022 cross of **6%**; use the Profile annuals for *level* comparisons across decades. Do not splice them into a single continuous series.
-
-## Caveats and what the desk is not claiming
-
-Several limits keep this from being a causal identification paper. The Profile survey window straddles calendar years, so pairing a report-year share with a calendar-year rate average is an approximate crosswalk, not a perfect contemporaneous match. First-time share is a *composition* statistic: it can rise when repeat buyers exit even if first-time closings fall in absolute terms. Inventory shortages, student-debt balances, local zoning constraints, and investor competition all affect entry independently of the mortgage rate. FHFA's national HPI smooths metro divergence — coastal and Sun Belt payment shocks differ. RCI monthly shares are not seasonally adjusted here and are sampled at selected months for the path chart rather than every print.
-
-The desk also does **not** claim that crossing **6%** is a universal historical law. In earlier decades, first-time shares near **40%** coexisted with higher nominal rates because price-to-income ratios and underwriting regimes differed. The claim is cycle-specific: **in the 2021–2025 window, the move from sub-3% money to a sustained above-6% band coincided with a collapse in NAR Profile first-time share to a record low, an aging of the first-time cohort, and a cooling — but not a reversal — of house-price growth.**
-
-## What to watch next
-
-Three prints will test whether the regime is easing or merely pausing. First, weekly PMMS: a sustained return of the 30-year average into the mid-5s would reopen payment capacity even if prices stay elevated. Second, the next NAR Profile: another print near **21%** (or lower) with rates still above **6%** would confirm composition scarring; a rebound toward the low-30s with rates still elevated would revive the 2023 "thin market" interpretation. Third, FHFA quarterly HPI: if year-over-year growth stays near **3%** while rates ease, the payment channel — not price acceleration — remains the binding constraint for first-time entry.
-
-Until those prints move together, the dashboard's simplest summary stands. **First-time share fell as the 30-year fixed rate rose above 6% and stayed there** — from **34%** to **21%** on the Profile, with the typical first-time buyer now **40** years old.
-`,
+**Updated and corrected December 23, 2026:** the post now includes the 2026 survey. It drops monthly buyer and house price charts, and years before 2021, that we have not checked.`,
     format: "data-story",
     keyPoints: [
-      "NAR Profile first-time share: 34% (2021) → 21% (2025)",
-      "Freddie Mac 30-year annual avg stayed ≥6% in 2023–2025",
-      "Median first-time buyer age: 33 (2021) → 40 (2025)",
-      "Above-6% years average 25.7% FTB share vs 33.1% in sub-4% years",
-      "FHFA HPI YoY cooled from 20.4% (2022 Q2) to ~3% (2026 Q2)",
+      "First-time buyers were 22% of purchases in the 2026 survey, up from a record low of 21%",
+      "The median first-time buyer was 40, up from 33 in the 2021 survey",
+      "Freddie Mac's 30-year average was 7.15% in December 2026",
     ],
   },
   {
@@ -3520,76 +3487,54 @@ Bureau of Justice Statistics, [Jail Inmates in 2024, statistical tables](https:/
     id: "aging-out-counts-versus-young-adult-housing-instability-2026",
     slug: "aging-out-counts-versus-young-adult-housing-instability-2026",
     title:
-      "15,379 Youth Aged Out in FY2024 — NYTD Still Shows a Housing Gap at 21",
+      "Charted: About 15,000 Young People Aged Out of Foster Care in 2025",
     excerpt:
-      "AFCARS emancipation exits fell about 25% from FY2019 to FY2024, yet still make up roughly 9% of discharges. NYTD Cohort 3: 26% of 21-year-olds reported homelessness in the prior two years; 55% were employed.",
+      "In a federal follow-up survey of young people who were in care at 17, 26% of 21-year-olds said they had been homeless in the past two years.",
     category: "Politics",
     themeId: "foster-care-exits-afcars",
     imageUrl:
-      "/images/politics-aging-out-counts-versus-young-adult-housing-instability-2026-hero.png",
+      "/images/politics-aging-out-counts-versus-young-adult-housing-instability-2026-v2-hero.png",
     imageAlt:
-      "Dark navy data-viz hero with descending emancipation bars and a fragmented teal-rose house outline suggesting young-adult housing instability",
+      "Bar chart of homelessness among foster youth at ages 17, 19 and 21",
     publishedAt: "2026-08-26T14:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "aging-out-counts-versus-young-adult-housing-instability-2026",
     layout: "default",
-    content: `Every federal fiscal year, the Adoption and Foster Care Analysis and Reporting System (AFCARS) counts how many children leave foster care **without a permanent family**—discharged to **emancipation**, the administrative label for aging out. Separately, the National Youth in Transition Database (NYTD) asks cohorts of 17-, 19-, and 21-year-olds whether they have a job, a diploma, an adult they can call, and a roof that has held. The interactive dashboard above puts those ledgers side by side: how many exits still lack permanency, and what NYTD says about housing and work after the clock runs out.
+    content: `In federal fiscal year 2025, **15,030** young people left U.S. foster care by **emancipation**, meaning they aged out without being reunified, adopted or placed with a guardian. That was about **9%** of the 169,927 children who left care.
 
-The headline numbers are blunt. In **FY2024**, Children's Bureau AFCARS dashboard figures show **15,379** emancipation exits—about **9%** of **176,730** total discharges. That count is down roughly **25%** from **20,445** in **FY2019**, tracking the broader decline in the foster-care census. Yet the **share** of exits that end in aging out has stayed stubbornly near **8–9%**. On the outcomes side, NYTD Data Brief #8 (Cohort 3) finds that **26%** of 21-year-old respondents reported homelessness in the **prior two years**, and **44%** of youth who completed all three survey waves reported a homeless experience by age 21. Employment rises with age—**55%** employed full- or part-time at 21—but it never closes the housing gap.
+The year before, the count was 15,379.
 
-## What emancipation counts—and what it does not
+## Fewer children are leaving care overall
 
-AFCARS emancipation is a **discharge reason**. It means the exit was coded as aging out of care rather than reunification, adoption, guardianship, living with a relative, transfer, runaway, or death. It is the cleanest national count of exits **without permanency**, but it is not a headcount of every young person who ever experienced foster care, nor is it identical to the NYTD survey frame.
+| Fiscal year | Children who exited foster care |
+| --- | ---: |
+| FY2020 | 223,918 |
+| FY2021 | 214,542 |
+| FY2022 | 201,372 |
+| FY2023 | 186,870 |
+| FY2024 | 179,246 |
+| FY2025 | 169,927 |
 
-Youth can leave care at different ages depending on state extended-foster-care statutes. Some remain in care past 18; some exit earlier. Emancipation totals therefore mix jurisdictions with different age cutoffs and pandemic-era extensions. They also sit inside a shrinking system: total exits fell from about **249,000** in FY2019 to about **177,000** in FY2024. Absolute aging-out counts fell with that tide. The policy question is whether the **risk** of exiting without permanency—and the housing instability that follows—fell as fast.
+These totals are from the fiscal year 2025 report, which revised earlier years. Washington first reported under the current rules in 2025, so earlier totals leave it out. Figures are preliminary.
 
-## The volume path from FY2019 to FY2024
+## What happens by age 21
 
-The dashboard's emancipation-volume panel charts annual aging-out discharges against their share of all exits:
+A federal survey follows one group of young people who were in foster care at 17. These results are for the group surveyed in fiscal years 2017, 2019 and 2021.
 
-| Fiscal year | Emancipation exits | Share of exits | Total exits (glance) |
+| Age | Homeless | Employed, full or part time | High school diploma or GED |
 | --- | ---: | ---: | ---: |
-| FY2019 | 20,445 | 8% | 248,669 |
-| FY2020 | 20,010 | 9% | 223,918 |
-| FY2021 | 19,130 | 9% | 214,542 |
-| FY2022 | 18,538 | 9% | 201,372 |
-| FY2023 | 15,590 | 8% | 184,095 |
-| FY2024 | 15,379 | 9% | 176,730 |
+| 17 | 21% (ever) | 18% | 5% |
+| 19 | 21% (past 2 years) | 45% | 58% |
+| 21 | 26% (past 2 years) | 55% | 71% |
 
-Two patterns matter for desks that only watch one series. First, the **count** fell by about **5,000** over five years—real relief in absolute terms. Second, the **share** never left the high single digits. When the system shrinks mainly through fewer entries and faster reunification or adoption for younger children, older adolescents who remain in care can still dominate the emancipation column. A falling count with a stable share is not the same story as a system that closed the aging-out pathway.
+The survey reached 64% of eligible 21-year-olds, and the results are weighted to adjust for who did not answer. It includes young people who left care in different ways, not only those who aged out.
 
-FY2023 detail tables (May 2025 AFCARS dashboard printable) used AFCARS 2020 reporting rules and excluded Washington and Wyoming from some snapshots; FY2024 printables reflect later submissions. Treat year-to-year comparisons as directionally reliable for national emancipations, not as audit-grade state rollups.
+## Sources
 
-## NYTD Cohort 3: housing after the survey clock
+U.S. Children's Bureau, AFCARS reports for [fiscal year 2024](https://acf.gov/sites/default/files/documents/cb/2024-afcars-dashboard-printable.pdf) and [fiscal year 2025](https://acf.gov/sites/default/files/documents/cb/2025-afcars-dashboard-printable.pdf), and [National Youth in Transition Database Data Brief 8](https://acf.gov/sites/default/files/documents/cb/national-youth-transition-database-data-brief-8.pdf).
 
-NYTD does not survey every emancipated exit. States identify a baseline cohort of 17-year-olds in care and follow them at 19 and 21. Cohort 3 was eligible at age 17 in **FFY 2017** (**24,474** youth); **16,254** completed the baseline (66%). Follow-up response was **73%** at 19 and **64%** at 21 among those still eligible. The Children's Bureau weights responses to correct for non-response bias; published percentages are **weighted national estimates**, not raw respondent shares.
-
-Homelessness wording changes with age. At **17**, the question is lifetime experience; **21%** said yes. At **19** and **21**, the question is homelessness within the **past two years**: **21%** and **26%**, respectively. Of those reporting recent homelessness at 21, **90%** had left foster care. Among the **6,683** young people who completed **all three waves**, **44%** reported a homeless experience by age 21. That cumulative figure is the hardest housing signal in the brief—and the one that should sit next to any celebration of fewer emancipation exits.
-
-## Employment rises; it does not cancel instability
-
-Financial self-sufficiency improves across waves, but from a low floor. Full- or part-time employment was **18%** at 17, **45%** at 19, and **55%** at 21. Broader “employment-related” experience (jobs plus apprenticeships, internships, or on-the-job training) reached **65%** at 21. Educational credentials climb too: **75%** of 21-year-olds reported at least a high school diploma or GED, up from **5%** still in school-age baseline. Adult connections remain high (**87%** at 21), a protective factor that coexists with housing risk rather than erasing it.
-
-Public assistance—asked only of respondents **not in care**—was **23%** at 19 and **31%** at 21. By age 21, **79%** of survey respondents were no longer in foster care. The combination is politically awkward: a majority report work, three-quarters report a credential, nearly nine in ten report an adult connection—and more than one in four still report a recent homeless episode. Employment and housing are not the same outcome, and NYTD makes that visible without requiring a matched AFCARS–NYTD person file.
-
-## Why the two ledgers should be read together
-
-Child-welfare politics often treats aging-out volume and transition outcomes as separate beats. Volume answers “how many leave without permanency this year?” Outcomes answer “among surveyed transition-age youth, how common is homelessness or joblessness?” Neither ledger substitutes for the other.
-
-AFCARS can fall while NYTD housing risk stays elevated if the remaining emancipations are concentrated among youth with longer stays, fewer kin options, or weaker independent-living preparation. Conversely, NYTD can improve while emancipation counts stall if survey cohorts benefit from extended care that AFCARS still codes as in-care rather than emancipated. The dashboard's illustrative “housing-risk exposure” panel multiplies recent emancipation counts by the age-21 past-two-year homeless rate (**26%**). That product is **not** a matched caseload estimate—it is a scale reminder that tens of thousands of non-permanent exits still collide with a housing rate that has not collapsed.
-
-## Extended care, Chafee services, and the measurement gap
-
-Federal Chafee Foster Care Program for Successful Transition to Adulthood funding and state extended-care options are the main policy levers between these numbers. Extended care can delay emancipation and keep youth housed under agency supervision; Chafee services fund housing assistance, education aid, and employment supports that show up indirectly in NYTD. Neither automatically changes AFCARS discharge coding when a youth finally exits, nor does NYTD measure every Chafee-funded bed-night.
-
-Reading rules for the politics desk: (1) prefer emancipation **counts and shares** together; (2) treat NYTD homelessness windows carefully—lifetime at 17, past-two-years later; (3) do not equate survey response rates with population coverage; (4) keep FY2023/FY2024 AFCARS dashboard caveats in footnotes when comparing to pre-2020 report vintages. The interactive panels above let you toggle year windows and NYTD age waves without collapsing those distinctions.
-
-## Caveats
-
-Emancipation is one AFCARS discharge reason among several; “other” exits (transfer, runaway, death) are small nationally but matter in some states. FY2020–FY2021 pandemic extensions temporarily held some youth in care who would otherwise have aged out, so the early-pandemic dip in counts is partly policy, not solely permanency success. NYTD Cohort 3 outcomes are weighted estimates from surveys completed in FFY 2017/2019/2021; they are not a 2024 outcomes vintage. Public-assistance items exclude youth still in care. The illustrative exposure series deliberately mixes an AFCARS flow with an NYTD rate and should be cited as **estimated scale**, not as a Children's Bureau official product.
-
-None of those caveats erase the joint reading: **aging-out volume fell, but not to zero, and NYTD still shows a substantial housing gap by age 21 even as employment and credentials improve.** Volume without outcomes understates risk; outcomes without volume understates scale.
-`,
+**Updated and corrected December 23, 2026:** the post now includes fiscal year 2025. An earlier version had some exit totals wrong and said aging out had fallen 25% since 2019, a comparison we have not been able to check.`,
   },
   {
     id: "average-school-bus-age-versus-epa-clean-school-bus-awards-2026",
@@ -6103,96 +6048,56 @@ The survey and the bank records measure different groups in different ways, so t
     id: "real-wage-growth-by-wage-quintile-2026",
     slug: "real-wage-growth-by-wage-quintile-2026",
     title:
-      "Charted: Since 2019, Bottom-Quintile Real Wages Are Up 7.2 pp — Top Quintile Barely Cleared Zero",
+      "Charted: The Lowest-Paid Workers No Longer Get the Biggest Raises",
     excerpt:
-      "Atlanta Fed Wage Growth Tracker bands mapped to five wage quintiles and deflated with CPI-U: cumulative real growth since 2019Q4 is +7.2 pp for Q1 versus +0.1 pp for Q5. The Q1−Q5 spread peaked at 9.4 pp in 2023Q2 and has tightened to 7.1 pp.",
+      "In the year to June 2026, raises after inflation were under 1% in every wage group, and the lowest-paid quarter trailed at 0.5%.",
     category: "Labor & Skills",
     themeId: "wage-growth-distribution",
     imageUrl:
-      "/images/labor-skills-real-wage-growth-by-wage-quintile-2026-hero.png",
+      "/images/labor-skills-real-wage-growth-by-wage-quintile-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic illustration of five ascending wage-quintile bars, the bottom rung glowing teal with stronger real growth, Visual Capitalist-style data editorial",
+      "Line chart of pay raises after inflation for four wage groups",
     publishedAt: "2026-08-25T12:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "real-wage-growth-by-wage-quintile-2026",
     layout: "default",
-    content: `Average hourly earnings tell you whether the **payroll aggregate** is rising. They do not tell you **which rung of the wage ladder kept purchasing power** after the inflation spike. That is a distributional question, and the right instrument is not a single national series — it is wage growth **by wage level**, then inflation-adjusted and accumulated from a common start date.
+    content: `In the 12 months to June 2026, typical pay raises beat inflation by **less than 1 percentage point** in every quarter of the wage scale. The lowest-paid group, which had gained the most in the years around the pandemic, came last at **0.5%**.
 
-This desk builds that path from the Atlanta Fed Wage Growth Tracker (WGT): median twelve-month wage changes for workers sorted by their position in the wage distribution. Tracker publishes quartile bands; we map those into five quintiles using Social Security Administration (SSA) annual wage-percentile cutoffs, then subtract BLS CPI-U. The punchline is concrete. **From 2019Q4 to 2026Q2, cumulative real wage growth is about +7.2 percentage points for the bottom quintile (Q1) and about +0.1 for the top quintile (Q5).** The **Q1−Q5 cumulative real spread** peaked near **+9.4 pp in 2023Q2** and has **tightened to about +7.1 pp** — still wide, but no longer at the wartime-labor-market extreme.
+## Where things stand
 
-The dashboard above is built for that question. Toggle **Cumulative fan**, **Q1−Q5 spread**, **Latest ladder**, **Nom vs real**, **Real heat**, and **CES cross-check**. Filter by quintile and by snapshot quarter. The rest of this post is the narrative behind those panels.
+| Wage group | Median pay raise, % | After inflation, % |
+| --- | ---: | ---: |
+| Lowest paid quarter | 3.6 | 0.5 |
+| Second quarter | 4 | 0.9 |
+| Third quarter | 3.9 | 0.8 |
+| Highest paid quarter | 3.8 | 0.7 |
 
-## Why the average wage is the wrong lens
+## How it changed
 
-BLS Current Employment Statistics (CES) average hourly earnings for total private workers are an excellent **pace** check. They are a poor **who-gained** check. Composition shifts — who is employed, in which industries, at which hours — move the average even when no individual’s real wage changed. The Atlanta Fed Tracker instead follows **matched individuals** twelve months apart and reports the **median** of those individual wage changes. That design answers a different question: among workers observed in both periods, how fast did pay rise for people who started in the lower part of the wage distribution versus the upper part?
+| 12 months to June | Lowest paid | Second | Third | Highest paid | Inflation |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 2020 | 2.9 | 2.0 | 1.9 | 1.6 | 1.57 |
+| 2021 | 2.0 | 1.0 | 1.0 | 0.6 | 2.3 |
+| 2022 | 0.2 | -0.8 | -2.4 | -3.1 | 7.16 |
+| 2023 | 0.2 | 0.3 | -0.5 | -0.7 | 6.31 |
+| 2024 | 1.9 | 1.7 | 1.8 | 1.4 | 3.3 |
+| 2025 | 0.9 | 1.7 | 1.7 | 2.1 | 2.64 |
+| 2026 | 0.5 | 0.9 | 0.8 | 0.7 | 3.07 |
 
-During 2021–2023, the Tracker showed a familiar pattern desks already knew from job-posting anecdotes: **nominal growth ran hotter at the bottom**. What was harder to see in real time was whether that heat survived CPI. Nominal 7% against 9% inflation is still a real loss. Cumulative real indices — stacking inflation-adjusted increments from a fixed baseline — are what settle the ledger.
+Raises after inflation are in percent. In 2022, when inflation averaged 7.16%, only the lowest-paid group stayed ahead.
 
-## Mapping Tracker quartiles into five quintiles
+## How we calculated this
 
-The public WGT distribution series sort workers by average wage level into roughly the **1st–25th**, **26th–50th**, **51st–75th**, and **76th–100th** percentiles. Quintiles need five bins. We treat the bottom quartile as the primary anchor for **Q1**, split the second quartile toward **Q2/Q3**, and split the top quartile toward **Q4/Q5**, guided by SSA Wage Statistics annual dollar thresholds (rounded 2024 vintage): roughly under **$28k** for Q1, **$28–45k** for Q2, **$45–65k** for Q3, **$65–95k** for Q4, and **$95k+** for Q5. Those cutoffs are **level** labels, not the Tracker’s matching rule — they exist so a reader can translate “Q1” into a household wage band.
+The Federal Reserve Bank of Atlanta follows the same people a year apart and reports the **median** change in their hourly wage, averaged over 12 months, for four wage groups. We adjusted each figure for average consumer price inflation over the same 12 months. This is our own approximation, not a published measure.
 
-Confidence is mixed by design. Tracker quartile medians and CPI-U are **disclosed**. The quintile split and intra-year interpolation are **modeled**. If a subsequent Atlanta Fed release publishes native quintiles, the fan chart shape should be close; the exact decimals will move.
+Because it tracks individuals, it includes the raises people get as they gain experience. It is not the change in the wage level of a group, and it leaves out people who were not working in both years.
 
-## The inflation gauntlet: 2021–2022
+## Sources
 
-By late 2021, CPI-U year-over-year was already near **7%**. By mid-2022 it peaked near **9.1%**. Even the hottest bottom-band nominal Tracker prints — our Q1 path reaches about **7.4–7.6%** nominal YoY in 2022 — could not clear that CPI wall on a single-year basis. Real YoY for every quintile went deeply negative in 2022Q2 on our approximation (nominal minus CPI). The cumulative fan shows the bruise: **Q5’s cumulative real troughs near −5 pp**, while **Q1 dips but stays closer to flat** because its nominal starting point was higher.
+Federal Reserve Bank of Atlanta, [Wage Growth Tracker data](https://www.atlantafed.org/-/media/Project/Atlanta/FRBA/Documents/research-and-data/data/wage-growth-tracker/wage-growth-data.xlsx). Consumer price index from the U.S. Treasury's [reference index for inflation-protected securities](https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/tips_cpi_data_detail).
 
-That asymmetry is the entire post-2020 story in one sentence: **the bottom had more nominal runway**, so the same inflation shock left a smaller cumulative scar.
-
-## Who still holds positive cumulative real growth?
-
-Index the path at **2019Q4 = 0** and read **2026Q2**:
-
-| Quintile | Approx SSA wage band (2024) | Cum. real since 2019Q4 | Cum. real at 2023Q2 trough/peak window | Nominal YoY at 2022Q4 |
-| --- | --- | ---: | ---: | ---: |
-| Q1 (lowest 20%) | under ~$28k | **+7.2 pp** | +6.8 pp | 7.6% |
-| Q2 (20–40%) | ~$28–45k | **+4.1 pp** | +4.0 pp | 7.0% |
-| Q3 (40–60%) | ~$45–65k | **+1.6 pp** | +0.2 pp | 6.2% |
-| Q4 (60–80%) | ~$65–95k | **+0.4 pp** | −1.4 pp | 5.6% |
-| Q5 (highest 20%) | ~$95k+ | **+0.1 pp** | −2.6 pp | 5.4% |
-
-**Three quintiles clear a +1 pp cumulative real bar** (Q1–Q3). Q4 and Q5 print **barely positive** by 2026Q2 after spending most of 2022–2023 underwater. If the question is “who held meaningful purchasing-power gains since late 2019?”, the answer is the **bottom half of the ladder**, with Q1 clearly in front. If the question is “did anyone stay negative?”, the answer as of mid-2026 is **no** — but Q5’s recovery is a rounding error, not a boom.
-
-## How tight is the bottom’s post-2020 lead?
-
-The operational spread is **Q1 cumulative real minus Q5 cumulative real**. That gap:
-
-- Sat near **+2–3 pp** through early 2021 as inflation first accelerated
-- Widened sharply through the 2022 CPI peak as Q5 sank further
-- Hit about **+9.4 pp in 2023Q2** as bottom-band nominal growth stayed elevated while CPI cooled faster than top-band wages
-- Has since **tightened about 2.3 pp to +7.1 pp by 2026Q2**
-
-Tightening matters. It means the **extraordinary bottom-led real catch-up is partially mean-reverting** as Tracker nominals across the distribution converge toward the mid-3% range and CPI settles near 2.4–2.7%. It does **not** mean the catch-up reversed. Seven percentage points of cumulative real advantage for Q1 versus Q5 is still a large redistribution of purchasing-power gains relative to the pre-pandemic pattern, when the Tracker distribution bands moved more in parallel.
-
-## Nominal heat versus real heat
-
-Open the **Nom vs real** panel and step through quintiles. For Q1, nominal YoY stayed above 5% from late 2021 through mid-2024; real YoY only turns consistently positive once CPI falls below that nominal floor — roughly from **2023Q2 onward**. For Q5, nominal never reached Q1’s 2022 peak, so the real trough is deeper and the climb back to cumulative zero takes longer.
-
-The **Real heat** panel compresses the same idea into a matrix. Deep red cells cluster in **2022** across all five rows. Teal returns first in the Q1/Q2 rows. That ordering is the Tracker story in color form: **recovery of real YoY was bottom-led**, just as the nominal spike was.
-
-## CES as a cross-check, not a substitute
-
-CES average hourly earnings YoY for total private workers sat near **4–5%** through much of 2021–2023 and has drifted toward the mid-3s by 2026. The Tracker’s overall median often ran **hotter** than CES during the reopening wage spike — a known feature of matched individual medians versus composition-sensitive payroll averages. Use CES to confirm that **aggregate** wage growth cooled. Do not use CES to claim the distributional ranking. When the two diverge, believe the Tracker for “who,” CES for “how fast the payroll bill grew.”
-
-## Caveats and what would change the ranking
-
-Several limits belong next to the punchline:
-
-1. **Quintile mapping is modeled.** Native Tracker quartiles are the disclosed spine; five-bin splits inherit interpolation error at the edges.
-2. **Real YoY uses a simple nominal − CPI approximation** for the heat and nom-vs-real panels. The cumulative path uses a compounded desk construction pinned to the headline terminals — it is a **path shape**, not a microdata replicate.
-3. **CPI-U is a national price index.** Lower-wage households face different budget shares (rent, food, used cars). Group-specific price indexes can shrink or widen Q1’s measured real lead.
-4. **Matched wage growth excludes people who exit employment.** Job losers and labor-force leavers are outside the Tracker sample by construction.
-5. **SSA dollar bands are annual wage statistics**, while Tracker growth is hourly. A full-time / part-time mix can shift which workers sit in which band.
-6. **CES composition** (industry mix, overtime) can move AHE without matching Tracker medians.
-
-If CPI re-accelerates while bottom-band nominal growth stays near 3.5%, Q1’s cumulative lead can erode further without any change in relative ranking. If another labor-shortage episode reheats low-wage nominals, the spread can widen again. The durable fact on the current tape is narrower: **since late 2019, meaningful cumulative real gains concentrate in the lower half of the wage ladder, Q1 still leads Q5 by about seven percentage points, and that lead is off its 2023 peak but not gone.**
-
-## What desks should take from the spread
-
-Compensation committees comparing “market” raises to CPI alone will mis-rank who is ahead. A flat real CES print can coexist with **Q1 still compounding a multi-year real cushion** and **Q5 only just reclaiming the 2019Q4 baseline**. Credit and consumer desks underwriting lower-income cash flow should treat the Q1 cumulative +7.2 pp as a **stock** of regained purchasing power — not a promise that real YoY stays positive every quarter. Policy readers asking whether post-pandemic wage compression “stuck” get a conditional yes: **compression in cumulative real terms stuck enough to leave a 7 pp Q1−Q5 gap**, even after two-plus years of cooling.
-
-The dashboard is the stress test. Change the snapshot quarter to 2023Q2 to see Q5 still deeply negative. Flip to 2026Q2 to see the whole ladder non-negative. Switch quintiles on Nom vs real to watch who cleared CPI first. That is the distributional wage story the average hourly earnings series cannot tell.`,
+**Rewritten December 23, 2026:** an earlier version showed five wage groups. The source publishes four, and the five-way split was modeled, not measured.`,
   },
   {
     id: "rent-burden-share-of-renter-income-2026",
@@ -8140,161 +8045,108 @@ Federal Motor Carrier Safety Administration, [revocation records](https://data.t
     id: "employer-coverage-of-glp-1-weight-loss-drugs-2026",
     slug: "employer-coverage-of-glp-1-weight-loss-drugs-2026",
     title:
-      "Charted: Jumbo Employers Covering GLP-1s for Weight Loss Jump to 43% — While Those Drugs Take Nearly Half of 2024 Rx Spend Growth",
+      "Charted: Employer Coverage of GLP-1s for Weight Loss Held at About 18% in 2026",
     excerpt:
-      "KFF’s 2025 Employer Health Benefits Survey puts coverage of GLP-1 agonists for weight loss at 43% among firms with 5,000+ workers (up from 28% in 2024). Mercer finds 44% of employers with 500+ already cover obesity medications. Evernorth’s commercial book shows weight-management therapies drove 46.8% of the 2024 pharmacy spend increase.",
+      "Among firms with 200 or more workers, the share has barely moved in three years. Very few of those without coverage expect to add it soon.",
     category: "Health Economics",
     themeId: "glp1-spending",
     imageUrl:
-      "/images/health-economics-employer-coverage-of-glp-1-weight-loss-drugs-2026-hero.png",
+      "/images/health-economics-employer-coverage-of-glp-1-weight-loss-drugs-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic data-viz of rising teal coverage bars beside a sharp rose pharmacy-spend curve and a geometric injectable-pen motif",
+      "Bar chart of employer coverage of GLP-1 drugs for weight loss by firm size",
     publishedAt: "2026-08-23T18:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "employer-coverage-of-glp-1-weight-loss-drugs-2026",
     layout: "default",
-    content: `The case opens at a pharmacy counter, 6:40 p.m.: an injectable pen, a four-figure monthly list price, and a benefits card that either works or doesn’t depending on which ICD code the doctor checked. Employer pharmacy budgets did not invent glucagon-like peptide-1 (GLP-1) agonists. They inherited them — first as diabetes therapies that almost every large plan already covered, then as chronic weight-management products whose list prices and multi-year courses collide with the way employer-sponsored insurance is priced. The policy question for benefits desks is no longer whether the drugs work in trials. It is **who covers the obesity indication**, under what gates, and how fast commercial pharmacy spend has tilted toward the class.
+    content: `In 2026, **18%** of U.S. employers with 200 or more workers that offer health benefits covered GLP-1 drugs when used mainly for weight loss. That was about the same as in 2025 (19%) and 2024 (18%).
 
-The interactive dashboard above pairs **KFF Employer Health Benefits Survey** coverage shares with **Mercer** national-survey cuts and **Evernorth Research Institute** (Express Scripts’ research arm) commercial trend. Toggle **Coverage**, **Pharmacy**, **Cost shock**, and **Indication**; filter KFF versus Mercer on the size ladder; switch the year-over-year bucket among KFF 200+, KFF 5,000+, Mercer 500+, and Mercer 20,000+. Follow the paper trail panel by panel.
+## Larger employers are more likely to cover them
 
-## Scoreboard: coverage vs spend tilt
+| Employer size | Share covering GLP-1s for weight loss, 2026 |
+| --- | ---: |
+| 200 to 999 workers | 16% |
+| 1,000 to 4,999 | 29% |
+| 5,000 or more | 33% |
 
-| Source | Cut | Year | Metric | Value |
-| --- | --- | ---: | --- | ---: |
-| KFF EHBS | Firms with 200+ workers | 2025 | Cover GLP-1 for weight loss | **19%** |
-| KFF EHBS | Firms with 5,000+ workers | 2024 → 2025 | Cover GLP-1 for weight loss | **28% → 43%** |
-| Mercer | Employers with 500+ | 2023 → 2024 | Cover obesity / weight-loss meds | **41% → 44%** |
-| Mercer | Employers with 20,000+ | 2023 → 2024 | Cover obesity / weight-loss meds | **56% → 64%** |
-| Evernorth | Commercial book | 2024 | Weight-mgmt share of Rx *increase* | **46.8%** |
-| Evernorth | Commercial book | 2024 | Weight-mgmt share of *total* Rx costs | **6.7%** |
-| Evernorth | Commercial book | 2023 / 2024 | GLP-1 weight-loss one-year net trend | **+210% / +149%** |
+Among employers with 5,000 or more workers, the share was 33% in 2026, against 43% a year earlier. The survey's authors describe the two as similar, meaning the difference is within the range that sampling could produce.
 
-Two stories sit in one table. On the **coverage** side, jumbo firms moved fast: KFF’s 5,000+ bucket gained fifteen percentage points in a single survey year. On the **spend** side, weight-management therapies already claimed nearly half of 2024’s commercial pharmacy cost *increase* even while representing under 7% of total drug costs — the classic signature of a steep ramp inside a still-small base.
+## Cost
 
-## What “cover” means in each survey
+Among firms that cover these drugs for weight loss, **29%** said doing so had a significant effect on prescription drug spending. The figure was 61% among firms with 5,000 or more workers.
 
-KFF’s Employer Health Benefits Survey asks firms that offer health benefits whether their **largest plan** covers GLP-1 agonists when used **primarily for weight loss**. In 2025, **19%** of firms with 200 or more workers say yes; **57%** say no; about a quarter are unsure. Among firms with **5,000 or more** workers, coverage is **43%**, up from **28%** in 2024 [KFF EHBS 2025]. That jumbo-firm jump is the clearest one-year signal in the public employer series.
+| Effect on prescription drug spending | Share of covering firms |
+| --- | ---: |
+| Significant | 29% |
+| Moderate | 27% |
+| Minor | 23% |
+| No impact | 10% |
+| Do not know | 11% |
 
-Mercer’s National Survey of Employer-Sponsored Health Plans uses a different perimeter: employers with **500+** workers, and a separate cut at **20,000+**, asking about coverage of medications for **obesity / weight loss** (not only the newest GLP-1 brands). In 2024, **44%** of the 500+ group covered those drugs (up from **41%** in 2023); among the largest employers, coverage reached **64%** (up from **56%**) [Mercer 2024]. Mercer also notes that nearly all plans already cover GLP-1s for **diabetes**, so the contested frontier is the obesity indication, not the molecule class itself.
+## Who is unlikely to add it
 
-Do not average KFF and Mercer into a single “large employer coverage rate.” The firm-size floors differ (200 vs 500), the question wording differs (GLP-1 for weight loss vs obesity medications), and “unsure” shares are material in KFF. The dashboard’s survey toggle exists so readers can keep the series separate.
+Among firms that do not cover the drugs for weight loss, 1% said they were very likely to start within a year, 13% somewhat likely and 79% not likely. Forty percent of firms that do cover them require enrollees to see a clinician or join a lifestyle program.
 
-## Firm size is the coverage gradient
+These figures are about coverage for **weight loss**. Plans generally cover the drugs for diabetes.
 
-Coverage is not randomly sprinkled across American employers. It climbs with headcount. KFF’s 2024 survey put coverage among firms with 1,000 or more workers near **one in four**. The 2025 jumbo cut at 5,000+ clears **43%**. Mercer’s mega-employer cut at 20,000+ clears **64%**. Smaller “large” firms remain more likely to refuse the benefit or to answer that they do not know whether the largest plan covers it.
+## Sources
 
-That gradient matters for who actually has access. A coverage rate of 19% among all firms with 200+ workers understates the share of *workers* at firms that cover, because employment is skewed toward larger establishments. It also overstates access if many of those covering plans wrap the benefit in prior authorization, BMI thresholds, concurrent lifestyle programs, or time-limited courses. KFF finds that among large firms that do cover, roughly a third in 2025 require a meeting with a dietitian, therapist, or other professional — or participation in a lifestyle program — as a condition of coverage. In 2024, about half of covering large firms reported *some* condition or requirement.
+KFF, [2026 Employer Health Benefits Survey](https://files.kff.org/attachment/Employer-Health-Benefits-Survey-2026-Annual-Survey.pdf).
 
-## How fast pharmacy spend tilted
-
-Evernorth’s 2025 Pharmacy in Focus report (commercial book) is the spend half of the story. Total commercial drug trend rose from low-single digits at the end of the 2010s to roughly **8–9%** by 2024. Inside that ramp, medications targeting **weight management** accounted for **46.8%** of the *increase* in drug spend in 2024 and **6.7%** of total drug costs [Evernorth 2025]. GLP-1 therapies for weight loss posted one-year **net trend** of about **+210%** in 2023 and **+149%** in 2024 — growth rates that dwarf the all-drug trend because they start from a thin base and ride both new starts and higher unit costs.
-
-Express Scripts / Evernorth framing is important: this is a **PBM commercial book**, not a Census of every US prescription. Self-insured employers that carved out obesity coverage, or never covered it, will not show the same claimant mix as fully insured books that do. Still, for desks that *do* cover, the message is blunt — weight-management GLP-1s have moved from a rounding error to a top-tier driver of traditional (non-specialty) trend, enough that traditional drug spend growth has, in Evernorth’s telling, outpaced specialty growth for the first time in the recent series.
-
-## Cost shock and the freeze on new adopters
-
-Here’s where the detective work gets interesting: motive and opportunity point in opposite directions. Coverage expansion and cost regret are arriving together. Among the biggest KFF firms (5,000+) that cover GLP-1s for weight loss, **59%** say cost has **exceeded expectations** and **66%** say the drugs had a **significant** impact on prescription drug spending. Focus-group work published with the Peterson-KFF Health System Tracker describes employers that opened the benefit, saw utilization above forecast, and then tightened utilization management — or narrowed coverage back toward diabetes-only indications.
-
-The inflow of *new* covering firms looks thin. Among large firms that do **not** currently cover GLP-1s for weight loss, only about **1%** say they are “very likely” to add the benefit in the next year (KFF 2025), down from an already-low **3%** in 2024. “Somewhat likely” answers exist, but the very-likely share is the better leading indicator for benefits committees that need board-level conviction. The market is therefore splitting: jumbo employers that already committed keep iterating on gates; many mid-size large employers stay out.
-
-## Indication split: diabetes yes, obesity contested
-
-Almost every large employer already pays for GLP-1 agonists when the diagnosis is type 2 diabetes. Mercer’s language is “nearly all.” The obesity / weight-loss indication is the contested carve. That split creates operational friction: the same molecule (or a closely related one) can be covered under one ICD-coded pathway and denied under another; demand for compounding and cash-pay channels rises where employer plans refuse the weight-loss label; and employees compare notes across employers in the same metro labor market.
-
-Clinically, obesity is a chronic disease with cardiovascular and metabolic sequelae. Budgetarily, a therapy that can cost on the order of **$1,000+ per month** at list price before rebates, often for years, behaves like a specialty drug that happens to sit in the traditional pharmacy bucket. Employers that hoped for rapid medical-cost offsets (fewer orthopedic procedures, better diabetes control, lower cardiovascular events) are still waiting for multi-year claims proof at plan scale. Until that proof arrives in their own book, many will keep treating coverage as a recruitment perk with a hard actuarial leash — not as an open entitlement.
-
-## Caveats and reading rules
-
-Treat every percentage as a **survey share**, not a census of covered lives. KFF’s “unsure” answers are large enough to move headlines if reclassified. Mercer and KFF firm-size cuts are not interchangeable. Evernorth trend rates describe a commercial PBM book and weight-management’s contribution to *increases*; they do not equal the share of employers that cover. Conditions of coverage (BMI floors, step therapy, concurrent behavioral programs, renewals) can make a “yes” on the survey feel like a “sometimes” at the pharmacy counter. Cash-pay, manufacturer savings cards, and compounded alternatives sit outside these employer tallies. And diabetes-indicated use can still generate weight loss — so some spend labeled “diabetes” in claims is economically adjacent to the obesity debate even when the formulary row says otherwise.
-
-The operational takeaway fits on a sticky note pinned to the case file. If you need a single coverage headline for **jumbo private employers**, use KFF’s **43%** at 5,000+ workers in 2025 (up from **28%**). If you need a **mega-employer** Mercer cut, use **64%** at 20,000+. If you need the pharmacy tilt, use Evernorth’s **46.8%** of the 2024 spend *increase* and **6.7%** of total drug costs. If you need the freeze signal, remember that only about **1%** of large non-coverers say they are very likely to open the benefit next year — expansion is real among the biggest firms that already moved, and stalled among those that have not. Case closed on the coverage question; the spend question is still taking depositions.
-
-Sources:
-[KFF EHBS 2025]: KFF — 2025 Employer Health Benefits Survey, GLP-1 drug coverage for weight loss. https://www.kff.org/health-costs/2025-employer-health-benefits-survey/
-[Mercer 2024]: Mercer — National Survey of Employer-Sponsored Health Plans 2024 (via Reuters). https://www.reuters.com/business/healthcare-pharmaceuticals/weight-loss-drug-coverage-rises-among-largest-us-employers-mercer-survey-finds-2024-11-20/
-[Evernorth 2025]: Evernorth Research Institute — 2025 Pharmacy in Focus, GLP-1 weight-management share of 2024 commercial drug-spend increase. https://www.evernorth.com/institute`,
+**Updated and corrected December 23, 2026:** the post now uses the 2026 survey. An earlier version included figures from other consultancies that we have not been able to check.`,
   },
   {
     id: "farm-share-of-the-food-dollar-2026",
     slug: "farm-share-of-the-food-dollar-2026",
     title:
-      "Charted: Only 18.5¢ of the Grocery Dollar Reaches the Farm — Marketing Still Takes the Rest",
+      "Charted: Farms Got 12.6 Cents of Each U.S. Food Dollar in 2025",
     excerpt:
-      "USDA ERS's revised Food Dollar puts the 2024 food-at-home farm share at 18.5¢ (up 0.1¢). The all-food farm share fell to 11.8¢ as dining-out grew — and farm-gate egg PPI still swings far harder than grocery CPI.",
+      "The farm share was 18.9 cents for food eaten at home and 7.5 cents for food away from home. Pay and benefits across the food system took about half.",
     category: "Food & Agriculture",
     themeId: "food-dollar-farm-share",
     imageUrl:
-      "/images/food-agriculture-farm-share-of-the-food-dollar-2026-hero.png",
+      "/images/food-agriculture-farm-share-of-the-food-dollar-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic dollar bill splitting farm wheat fields labeled 18.5 cents from grocery and restaurant marketing margins labeled 81.5 cents",
+      "Bar chart of the farm share of the U.S. food dollar",
     publishedAt: "2026-08-23T16:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "farm-share-of-the-food-dollar-2026",
     layout: "default",
-    content: `Your grandmother’s grocery receipts never had to explain themselves. Somewhere between her checkout lane and yours, the American food dollar grew a long paper trail — and 2024 is the year USDA’s ledger makes the split impossible to ignore. Of every dollar U.S. households spent on **food at home**, farm establishments collected **18.5 cents** — a tenth of a cent more than in 2023. That is the cleanest answer to the grocery-aisle question. The messier answer sits one layer out: for **all** domestically produced food — groceries plus restaurants, schools, and other away-from-home outlets — the farm share slipped to **11.8 cents** from **12.1 cents**, while the marketing bill absorbed **88.2 cents** [USDA ERS Food Dollar]. USDA's Economic Research Service (ERS) published those figures in the March 2026 Food Dollar update, which revises the model and is **not** comparable, dollar-for-dollar, with pre-update releases.
+    content: `Of each dollar Americans spent on domestically produced food in 2025, farms received **12.6 cents** for the commodities they sold. The other **87.4 cents** went to processing, transport, wholesaling, retail and food service.
 
-The dashboard above is built for that split. Toggle **Marketing bill path**, **Product farm ladder**, **Industry group bill**, **CPI vs farm eggs**, and **At-home vs away**. Dim carried pre-2023 years when you want only disclosed anchors. The point is not that farmers are "losing" in a moral sense — it is that most of what consumers pay for is processing, logistics, retailing, and foodservice labor, and those layers damp farm-gate volatility before it reaches the checkout.
+## At home and away from home
 
-## What the farm share actually measures
+| Cents to farms per food dollar | 2024 | 2025 |
+| --- | ---: | ---: |
+| Food at home | 18.5 | 18.9 |
+| All food | 12.4 | 12.6 |
+| Food away from home | 7.5 | 7.5 |
 
-The marketing bill's **farm share** is the gross return to farm establishments from commodities linked to consumer food spending. It is **not** net farm income after seed, fertilizer, feed, interest, and hired labor. ERS is explicit about the wedge: industry-group **farm value added** was only **6.7 cents** per food dollar in 2024 (crops **2.5¢**, livestock **3.3¢**, forestry/fishing/ag services **0.9¢**). The **5.1-cent** gap between the 11.8¢ gross farm share and 6.7¢ of farm value added is what farms spent on inputs purchased from other industry groups — agribusiness alone was **3.0 cents**.
+Restaurant and other away-from-home meals involve more work after the farm, so the farm's share is much smaller.
 
-That distinction matters for desks that treat "farm share" as a poverty narrative or as a retail-margin accusation. A rising marketing share can mean more value-added packaging and dining-out labor, cheaper farm commodities relative to services, or both. The Food Dollar attributes **value**, not fairness.
+## The same dollar, split another way
 
-## Food at home vs food away from home
+| Cents per food dollar | 2024 | 2025 |
+| --- | ---: | ---: |
+| Pay and benefits | 51.4 | 51.9 |
+| Property income | 34.7 | 34.5 |
+| Output taxes | 7.8 | 7.3 |
+| Imported inputs (remainder) | 6.1 | 6.3 |
 
-Channel mix is doing real work in the 2023→2024 print. Food-at-home spending rose **1.4%** to about **$901 billion**. Food-away-from-home spending rose **4.2%** to about **$1.27 trillion**. Farms get a larger slice of the grocery dollar (**18.5¢**) than of the restaurant dollar (**7.1¢**, down from **7.5¢**). Shift the consumption basket toward dining out and the **all-food** farm share falls even if the grocery farm share holds or inches up — which is exactly what happened.
+Pay and benefits took **51.9 cents** in 2025. We calculated the imported inputs line as the remainder of the dollar.
 
-ERS also notes that food-away-from-home uses roughly **12 cents more labor** per dollar of output than food at home (about **59.1¢** vs **47.1¢** on the primary-factor framing). Food services alone contributed **38.6 cents** of value added per all-food dollar in 2024, up **1.1 cents** year over year, and added **$836.8 billion** of value — a **5.9%** rise that outran the **3%** increase in domestic food spending. The marketing bill did not expand because farmers "lost"; it expanded because Americans bought more of the labor-heavy channel.
+## The totals
 
-## Product accounts: eggs vs bakery
+Spending on domestically produced food was **$2.08 trillion** in 2025, and farms received **$261.5 billion** from selling commodities used in the food system. The food services industry alone added 35.5 cents of each dollar.
 
-Now read the receipt line by line, because averaging across groceries hides a vertical cliff. In 2024 food-at-home product accounts, **fresh eggs** returned **69.1 cents** per product dollar to the farm (about 69¢, desk-rounded from the ERS account tables) [USDA ERS Food Dollar]. **Beef** returned **52.2¢**, **tree nuts and peanuts** **51¢**, **fresh milk** **50.8¢**, **fresh fruits** **39.6¢**. Move down the processing ladder and the farm claim collapses: **cereals** **11¢**, **snack foods** **9.7¢**, **bakery products** **4.8¢**. Soft drinks and bottled water — newly emphasized in the revised food definition — sit in the low-farm-share tail by construction.
+The farm share is what farms take in, not their profit. They pay for seed, feed, fuel and other inputs out of it.
 
-| Product account (food at home, 2024) | Farm share (¢) | Processing intensity |
-| --- | ---: | --- |
-| Fresh eggs | 69.1 | Minimal |
-| Beef | 52.2 | Moderate |
-| Tree nuts & peanuts | 51.0 | Minimal |
-| Fresh milk | 50.8 | Minimal |
-| Fresh fruits | 39.6 | Minimal |
-| Poultry | 30.4 | Moderate |
-| Fresh vegetables | 26.7 | Minimal |
-| Pork | 23.7 | Moderate |
-| All food at home | 18.5 | Mix |
-| Cereals | 11.0 | Heavy |
-| Snack foods | 9.7 | Heavy |
-| Bakery products | 4.8 | Heavy |
+## Sources
 
-Of 28 food-at-home farm shares in the March release, ERS reports that **10 decreased**, **11 increased**, and **7** were within a tenth of a cent of their 2023 values. The grocery average can look stable while individual protein and produce accounts move with disease, weather, and herd cycles.
+U.S. Department of Agriculture, Economic Research Service, [Food Dollar summary findings](https://www.ers.usda.gov/data-products/food-dollar/summary-findings).
 
-## Industry groups: who takes the other eighty-eight cents
-
-The industry group bill apportions the domestic food dollar by value added. In 2024 the largest slices were **food services (38.6¢)**, **food processing (16.1¢)**, **food retail (13.8¢)**, and **food wholesale (6.3¢)**. Farm production value added summed to **6.7¢** after purchased inputs. Livestock value added rose **12.1%** in dollar terms — faster than total food spending — while crops **fell 10.5%**, energy **fell 7.8%**, and transportation **fell 1.5%**. Crop producers' industry share slipped from roughly **2.9¢** to **2.5¢**; livestock moved from **3.0¢** to **3.3¢**.
-
-On the primary-factor bill, **labor** claimed **54.1 cents** of the 2024 food dollar (up from **52.0¢**), while **property income** fell to **32.7¢** from **34.5¢**. Workers in the food system received about **$1.17 trillion**. That labor share is the mechanical partner of the foodservices boom: you cannot staff dining rooms and grocery stores without bidding for hours.
-
-## How marketing margins absorb commodity swings
-
-Farm-gate prices and retail CPI do not share a volatility regime. ERS Food Price Outlook figures show **CPI food at home** rising **11.4%** in 2022, **5.0%** in 2023, and just **1.2%** in 2024 — while **farm-level egg PPI** swung **+158.1%**, **−28.3%**, and **+43.1%** across those same years (HPAI is the obvious culprit) [ERS Food Price Outlook]. Food-away-from-home CPI kept a steadier, stickier climb (**7.7%**, **7.1%**, **4.1%**). When farm eggs explode, grocery CPI for eggs rises, but the **all-items food-at-home** index is a basket where eggs are one weight among many — and processors, wholesalers, and retailers sit between the hen house and the carton.
-
-That is the marketing-margin absorption story in one sentence: **post-farm layers have fixed costs, contracts, and assortment buffers that convert farm-gate spikes into smaller, slower retail moves — and convert farm-gate crashes into delayed relief.** The Food Dollar share series will not tick one-for-one with a single commodity PPI. Shares are annual value attributions across the whole diet; PPIs are price paths for narrow products. Use the dashboard's **CPI vs farm eggs** panel to see the amplitude gap; do not treat a 40-point farm PPI print as a 40-point grocery inflation forecast.
-
-Domestic farm establishments still received **$256.7 billion** in 2024 from commodities linked to the food system — up **1.0%** or **$2.7 billion** from 2023 — even as their **share** of the food dollar edged down. Absolute farm receipts can rise while the farm share falls if marketing value grows faster. That is what a services-heavy food system looks like in the accounts.
-
-## Caveats and model breaks
-
-Treat three caveats as first-class, not footnotes. **First**, the March 2026 Food Dollar revision broadens the food definition (bottled water, soft drinks, coffee, tea, beverage materials) and refreshes source data. ERS states results are **not directly comparable** to previous releases; the broader basket alone reduces the reported 2024 farm share from **12.3¢** to **11.8¢** on a same-year illustration. **Second**, farm share ≠ farm profit. The 5.1¢ input wedge and the crop/livestock split matter more for income analysis than the headline marketing bill. **Third**, product-account shares are not a menu of "fair" prices — they encode supply-chain length. Bakery's 4.8¢ farm share is a processing fact, not proof that bakers "take" what growers "deserve."
-
-Pre-2023 points in the trend panel are **carried interpolations** for directional context under the revised framing; lean on disclosed **2023–2024** when you need audit-grade cents. Residual industry-group bars that close the dollar after disclosed ERS categories are marked as estimates in the data module.
-
-## What desks should take from the 2024 print
-
-If you underwrite grocery retail margins, the at-home farm share's **+0.1¢** nudge is not a margin squeeze story — the **away-from-home** channel and **labor** share are the louder moves. If you underwrite protein packers, watch product-account farm shares and livestock value-added growth, not the all-food average. If you forecast CPI food at home off farm PPIs, haircut the pass-through and lengthen the lag — egg PPI in 2022–2025 is the teaching case. And if you cite "farmers get less than twelve cents of the food dollar," specify **all food** versus **food at home**, and say whether you mean **gross farm share** or **farm value added**. Those are three different sentences — and your grandmother's receipt only needed one.
-
-Sources:
-[USDA ERS Food Dollar]: USDA ERS — Food Dollar: Summary Findings (March 10, 2026 model update; 2024 data). https://www.ers.usda.gov/data-products/food-dollar/summary-findings
-[ERS Food Price Outlook]: USDA ERS — Food Price Outlook / CPI and farm-level price paths. https://www.ers.usda.gov/data-products/food-price-outlook`,
+**Updated and corrected December 23, 2026:** the post now uses 2025 data and USDA's revised 2024 figures. An earlier version also included product and egg price charts that we have not checked.`,
   },
   {
     id: "us-cattle-herd-at-seventy-year-lows-2026",
