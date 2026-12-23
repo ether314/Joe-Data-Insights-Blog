@@ -28,6 +28,7 @@ const lakes = await load("lake-levels");
 const hurricanes = await load("hurricane-season");
 const federal = await load("federal-rules");
 const mailData = await load("mail-volume");
+const lightningData = await load("lightning-deaths");
 const contractData = await load("contract-months");
 const recallData = await load("product-recalls");
 
@@ -284,7 +285,12 @@ function mailHero() {
   return frame("The Letter Recedes", "U.S. first-class mail, 1926 to 2025", [], columns(mailData.FIRST_CLASS.map((v) => ({ v: v.millions ?? 0 })), [["v", BLUE]], ["1926", "2025"]));
 }
 
+function lightningHero() {
+  return frame("Lightning Deaths Collapsed", "U.S. deaths from lightning per year, 1940 to 2025", [], columns(lightningData.YEARS.map((y) => ({ v: y.lightning })), [["v", ORANGE]], ["1940", "2025"]));
+}
+
 const HEROES = {
+  "global-systems-us-lightning-deaths-down-since-1940": lightningHero,
   "transport-logistics-first-class-mail-lowest-since-1960s": mailHero,
   "economics-federal-contract-spending-september-rush": contractsHero,
   "industry-consumer-product-recalls-most-since-2007": recallsHero,

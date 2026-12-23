@@ -18,6 +18,7 @@ export const LANE2_SMOKE_POSTS = [
   { slug: "major-atlantic-hurricanes-cluster-in-six-weeks", marker: "When Atlantic storms reach full strength" },
   { slug: "federal-final-rules-fewest-since-1995", marker: "What the Federal Register publishes" },
   { slug: "first-class-mail-lowest-since-1960s", marker: "A century of American mail" },
+  { slug: "us-lightning-deaths-down-since-1940", marker: "Eight decades of lightning deaths" },
   { slug: "federal-contract-spending-september-rush", marker: "The September contract rush" },
   { slug: "consumer-product-recalls-most-since-2007", marker: "How product recalls have changed" },
 ].map((post) => ({ ...post, forbidden: "Loading interactive charts" }));
