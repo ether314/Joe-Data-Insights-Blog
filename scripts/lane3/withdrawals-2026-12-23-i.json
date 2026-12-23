@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-23",
+  "posts": [
+    {
+      "slug": "issuer-count-in-municipal-distress-versus-go-ratings-2026",
+      "title": "Withdrawn: Municipal issuers in distress versus rating downgrades",
+      "reason": "The issuer counts and the breakdowns behind them were assembled by hand, and we found no published source that counts them."
+    },
+    {
+      "slug": "ransomware-payments-vs-uninsured-losses-2026",
+      "title": "Withdrawn: Ransomware payments versus uninsured losses",
+      "reason": "The headline figure, that insurers cover about 32% of ransomware costs, came from a study's figure for all kinds of cyber claims. We found no published figure for ransomware alone."
+    }
+  ]
+}

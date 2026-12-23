@@ -1249,21 +1249,6 @@ const BiologicallyUnsustainableStocksShare2026Dashboard = dynamic(
   },
 );
 
-const RansomwarePaymentsVsUninsuredLosses2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/RansomwarePaymentsVsUninsuredLosses2026Dashboard"
-    ).then((m) => m.RansomwarePaymentsVsUninsuredLosses2026Dashboard),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
 const ElectricianAndPlumberAgeCohorts2026Dashboard = dynamic(
   () =>
     import(
@@ -1969,21 +1954,6 @@ const AgingOutCountsVersusYoungAdultHousingInstability2026Dashboard = dynamic(
     ).then(
       (m) => m.AgingOutCountsVersusYoungAdultHousingInstability2026Dashboard,
     ),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
-const IssuerCountInMunicipalDistressVersusGoRatings2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/IssuerCountInMunicipalDistressVersusGoRatings2026Dashboard"
-    ).then((m) => m.IssuerCountInMunicipalDistressVersusGoRatings2026Dashboard),
   {
     ssr: false,
     loading: () => (
@@ -2995,10 +2965,6 @@ export function PostVisualization({
     return <BiologicallyUnsustainableStocksShare2026Dashboard />;
   }
 
-  if (type === "ransomware-payments-vs-uninsured-losses-2026") {
-    return <RansomwarePaymentsVsUninsuredLosses2026Dashboard />;
-  }
-
   if (type === "electrician-and-plumber-age-cohorts-2026") {
     return <ElectricianAndPlumberAgeCohorts2026Dashboard />;
   }
@@ -3185,10 +3151,6 @@ export function PostVisualization({
 
   if (type === "aging-out-counts-versus-young-adult-housing-instability-2026") {
     return <AgingOutCountsVersusYoungAdultHousingInstability2026Dashboard />;
-  }
-
-  if (type === "issuer-count-in-municipal-distress-versus-go-ratings-2026") {
-    return <IssuerCountInMunicipalDistressVersusGoRatings2026Dashboard />;
   }
 
   if (type === "jail-adp-versus-property-crime-after-2019-2026") {

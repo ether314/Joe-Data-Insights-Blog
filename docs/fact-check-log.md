@@ -710,6 +710,17 @@ Thirteenth round (older posts):
 | oecd-childcare-costs-versus-total-fertility-2026 | fixable, minor | values updated to the current OECD table |
 | orbital-launch-cadence-by-operator-2026 | fixable, wrong 2020 figures and unsourced mass shares | rebuilt from the GCAT launch list |
 
+Fourteenth round (older posts):
+
+| Post | Verdict | Action |
+| --- | --- | --- |
+| us-atc-delay-minutes-by-cause-2026 | fixable, superseded by 2025 data and an invented airline breakdown | rebuilt from FAA OPSNET and BTS |
+| us-traffic-deaths-per-vmt-vs-peer-countries-2026 | fixable, per-vehicle rates shown as per-mile | rebuilt from NHTSA and CDC |
+| issuer-count-in-municipal-distress-versus-go-ratings-2026 | fabricated, hand-assembled counts | withdrawn (files kept) |
+| public-dc-fast-chargers-vs-ev-stock-2026 | fabricated headline, guessed vehicle stocks | rebuilt from IEA Global EV Outlook 2026 |
+| ransomware-payments-vs-uninsured-losses-2026 | fabricated central claim | withdrawn (files kept) |
+| alliance-capacity-share-on-transpacific-2026 | fixable, unsupported carrier and coast figures | rebuilt from Alphaliner (via The Loadstar) and Sea-Intelligence |
+
 132 near-duplicate sequel posts were redirected (301, firebase.json) into the 20 main articles, with the owner's approval.
 
 Still to do: audit the rest of the archive; pre-correction hero images of rewritten articles are no longer referenced and can be deleted from public/images.

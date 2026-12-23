@@ -234,11 +234,6 @@ const POSTS = [
     forbidden: "Loading interactive charts",
   },
   {
-    slug: "issuer-count-in-municipal-distress-versus-go-ratings-2026",
-    marker: "Defaulted issuers vs IG-to-junk GOs",
-    forbidden: "Loading interactive charts",
-  },
-  {
     slug: "aging-out-counts-versus-young-adult-housing-instability-2026",
     marker:
       "Headline — 15,379 aged out in FY2024; 26% of NYTD 21-year-olds reported homelessness in the prior two years",
@@ -475,11 +470,6 @@ const POSTS = [
     forbidden: "Loading interactive charts",
   },
   {
-    slug: "ransomware-payments-vs-uninsured-losses-2026",
-    marker: "Insured share of ransomware loss",
-    forbidden: "Loading interactive charts",
-  },
-  {
     slug: "biologically-unsustainable-stocks-share-2026",
     marker: "The state of marine fish stocks",
     forbidden: "Loading interactive charts",
@@ -516,7 +506,7 @@ const POSTS = [
   },
   {
     slug: "alliance-capacity-share-on-transpacific-2026",
-    marker: "Top-alliance TEU share",
+    marker: "Who carries the Pacific trade",
     forbidden: "Loading interactive charts",
   },
   {
@@ -601,7 +591,7 @@ const POSTS = [
   },
   {
     slug: "us-traffic-deaths-per-vmt-vs-peer-countries-2026",
-    marker: "US traffic deaths per VMT vs peer countries — road-safety lens",
+    marker: "Road deaths, the United States and its peers",
     forbidden: "Loading interactive charts",
   },
   {
@@ -621,7 +611,7 @@ const POSTS = [
   },
   {
     slug: "public-dc-fast-chargers-vs-ev-stock-2026",
-    marker: "Public DC fast chargers · BEV stock coverage",
+    marker: "Electric vehicles and public chargers",
     forbidden: "Loading interactive charts",
   },
   {
@@ -631,7 +621,7 @@ const POSTS = [
   },
   {
     slug: "us-atc-delay-minutes-by-cause-2026",
-    marker: "US ATC delay minutes by cause — aviation ops lens",
+    marker: "What delays U.S. air traffic",
     forbidden: "Loading interactive charts",
   },
   {
