@@ -356,7 +356,7 @@ const POSTS = [
   },
   {
     slug: "cheap-metro-rent-convergence-2026",
-    marker: "Burden-share gap narrowing",
+    marker: "Rent burden in 20 metro areas",
     forbidden: "Loading interactive charts",
   },
   {
@@ -377,11 +377,6 @@ const POSTS = [
   {
     slug: "survival-curves-of-pandemic-era-startups-2026",
     marker: "One-year survival share",
-    forbidden: "Loading interactive charts",
-  },
-  {
-    slug: "credit-outcomes-of-gig-dependent-households-2026",
-    marker: "Delinquency gap vs W-2 — 2.8 pp",
     forbidden: "Loading interactive charts",
   },
   {
@@ -431,7 +426,7 @@ const POSTS = [
   },
   {
     slug: "catalogued-orbital-debris-growth-2026",
-    marker: "Catalogue grew — but active sats grew faster",
+    marker: "What is in orbit, by object type",
     forbidden: "Loading interactive charts",
   },
   {
@@ -471,7 +466,7 @@ const POSTS = [
   },
   {
     slug: "egg-price-shocks-and-pass-through-2026",
-    marker: "Wholesale-to-retail lag",
+    marker: "Egg prices, wholesale and retail",
     forbidden: "Loading interactive charts",
   },
   {
@@ -611,7 +606,7 @@ const POSTS = [
   },
   {
     slug: "corn-and-soybean-export-chokepoints-2026",
-    marker: "Staple crop markets · corn & soybean export chokepoints",
+    marker: "Who exports the world’s corn and soybeans",
     forbidden: "Loading interactive charts",
   },
   {
@@ -652,11 +647,6 @@ const POSTS = [
   {
     slug: "public-dc-fast-chargers-vs-ev-stock-2026",
     marker: "Public DC fast chargers · BEV stock coverage",
-    forbidden: "Loading interactive charts",
-  },
-  {
-    slug: "spot-container-freight-vs-blank-sailings-2026",
-    marker: "SCFI vs blank-sail %",
     forbidden: "Loading interactive charts",
   },
   {

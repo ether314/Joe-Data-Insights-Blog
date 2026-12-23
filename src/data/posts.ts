@@ -6159,71 +6159,65 @@ For state librarians, mayors, and budget officers, the actionable cut is the qua
     id: "cheap-metro-rent-convergence-2026",
     slug: "cheap-metro-rent-convergence-2026",
     title:
-      "Charted: Once-Cheap Metros Closed 6.1 pp of the Coastal Rent-Burden Gap",
+      "Charted: Rent Burden in Inland Metros Has Nearly Caught Up With the Coasts",
     excerpt:
-      "ACS ≥30% rent-burden medians for 12 interior metros rose from 40.9% in 2019 to 49.4% in 2024 while eight coastal metros moved only 50.1%→52.5%. The coastal–interior gap narrowed from 9.2 to 3.1 percentage points as ZORI rent indexes in the interior cohort jumped a median 47%.",
+      "The gap between the typical coastal and inland metro in this comparison shrank from 3.3 points in 2019 to 0.5 in 2024. The share of burdened renters rose in all 20.",
     category: "Real Estate",
     themeId: "rent-burden-acs",
     imageUrl:
-      "/images/real-estate-cheap-metro-rent-convergence-2026-hero.png",
+      "/images/real-estate-cheap-metro-rent-convergence-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic split skyline with teal inland towers and amber coastal towers under two converging rent-burden trend lines, Visual Capitalist-style data editorial",
+      "Bar chart of the share of cost-burdened renters in inland and coastal metros",
     publishedAt: "2026-08-25T18:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "cheap-metro-rent-convergence-2026",
     layout: "default",
-    content: `For a decade the rental map told a simple story: coastal metros were expensive and burdened; Sun Belt and Mountain metros were the escape hatch. That story is breaking. Across a tracked panel of **12 interior** and **8 coastal** large metros, the unweighted median share of renter households paying **≥30% of income on gross rent** (Census ACS table B25070 / DP04) climbed from **40.9% in 2019 to 49.4% in 2024** for the interior cohort, while the coastal cohort moved only from **50.1% to 52.5%**. The **coastal–interior burden gap** therefore shrank from **9.2 percentage points to 3.1** — a **6.1 pp** narrowing in five years.
+    content: `In 2019, the typical coastal metro in this comparison had a larger share of cost-burdened renters than the typical inland one, by **3.3 percentage points**. By 2024 the gap was **0.5**. A renter household counts as cost-burdened when rent and utilities take 30% or more of its income.
 
-That convergence is not a coastal collapse. Coastals barely budged. It is an interior catch-up: once-affordable metros absorbed a pandemic-era demand shock that showed up first in asking rents (Zillow Observed Rent Index) and then in ACS burden shares. The interactive dashboard above walks the gap path, individual metro trajectories, a ZORI-versus-burden scatter, an interior rise ladder, and how much of each metro’s 2019 distance to the coastal median closed by 2024.
+The share rose in all 20 metros. It rose faster inland.
 
-## What rent burden measures — and what it does not
-Rent burden is a **share of households**, not a rent index. ACS asks what fraction of renter households devote at least 30% of household income to gross rent (rent plus utilities when reported that way). Severe burden uses a **50%** threshold. The metric can rise because rents rise, because renter incomes stall, because the renter mix shifts toward lower-income households, or because all three move together. It is the Census Bureau’s primary public signal for housing cost stress at metro scale.
+| Median of the group | 2019 | 2024 |
+| --- | ---: | ---: |
+| 12 inland metros | 46.0% | 51.3% |
+| 8 coastal metros | 49.3% | 51.8% |
 
-It is not a substitute for a full Joint Center for Housing Studies rental audit. ACS 1-year estimates cover large metros; 2020 ACS 1-year was suppressed, so 2020 cells in this panel are **linear interpolations** between 2019 and 2021 (modeled). Cohort medians are **unweighted metro medians** of the tracked sample — not population-weighted national totals. ZORI is a repeat-rent asking-rent index, seasonally adjusted and indexed to January 2019 = 100 for each metro here; cumulative percent change is end index over start index minus one. Treat the dashboard as a coincidence map of price pressure and household stress, not a causal identification of remote work alone.
+## Metro by metro
 
-## The gap path: coastals flat, interiors climb
-In 2019 the interior median sat near **41%** burdened while coastals sat near **50%**. By 2021 the interior median had already cleared **44%**; by 2022 it was past **47%**; by 2024 it printed **49.4%**. Coastal medians inched from **50.1%** to **52.5%** over the same window — roughly **+2.4 pp** versus the interior’s **+8.5 pp**. The gap series in the dashboard’s first panel is the arithmetic consequence: **9.2 → 3.1 pp**.
+| Metro | Burdened 2019 | Burdened 2024 | Asking rent change |
+| --- | ---: | ---: | ---: |
+| Miami | 61.6% | 65.8% | 56.7% |
+| Tampa | 52.6% | 61.2% | 56.1% |
+| San Diego | 55.7% | 58.3% | 43.6% |
+| Los Angeles | 56.0% | 57.3% | 29.3% |
+| Atlanta | 49.4% | 56.1% | 40.1% |
+| Phoenix | 46.6% | 54.0% | 46.6% |
+| Nashville | 45.3% | 53.4% | 34.1% |
+| Dallas | 46.9% | 52.5% | 29.9% |
+| New York | 50.0% | 52.0% | 31.3% |
+| Boston | 48.6% | 51.5% | 29.2% |
+| Boise | 47.9% | 51.4% | 48.4% |
+| Raleigh | 44.6% | 51.3% | 34.8% |
+| Salt Lake City | 44.5% | 50.3% | 35.5% |
+| Seattle | 47.3% | 50.3% | 27.4% |
+| Charlotte | 45.0% | 49.9% | 39.6% |
+| Austin | 46.9% | 49.7% | 21.6% |
+| Kansas City | 43.4% | 48.5% | 42.0% |
+| Washington, DC | 45.9% | 48.4% | 26.4% |
+| San Francisco | 43.9% | 48.1% | 9.1% |
+| Oklahoma City | 44.9% | 48.0% | 35.1% |
 
-Every one of the **12 interior** metros in the sample raised its ≥30% burden share by **at least 5 pp** from 2019 to 2024. Boise (+**11.4**), Tampa (+**8.9**), Salt Lake City (+**10.0**), and Austin (+**8.5**) led the climb. Coastal metros mostly added **1–3 pp**; San Francisco and New York stayed high but comparatively stable as asking-rent growth cooled and, in some years, turned negative after 2022.
+The last column is the change in Zillow's typical asking rent from January 2019 to December 2024. The median rise was 37.5% inland and 29.2% on the coast. Asking rents describe homes listed for rent, while the Census shares describe what tenants already pay, so the two need not move together.
 
-## ZORI shows where the price shock landed first
-Zillow’s Observed Rent Index is the market’s early-warning tape. From January 2019 through December 2024, the **interior cohort median cumulative ZORI gain was 47.1%**; the **coastal median was 25.5%**. Boise (~**63%**), Tampa (~**58%**), Phoenix (~**54%**), and Nashville (~**52%**) sit at the top of the interior ladder. Seattle printed roughly **25%** cumulative gains; San Francisco only about **8%** — both far below the Sun Belt surge even though their absolute rent levels remain higher.
+## Limits
 
-Peak year-over-year ZORI prints clustered in **2021** across almost the entire panel: Boise near **+28%**, Tampa near **+26%**, Phoenix near **+24%**, Austin near **+23%**. Coastal peaks were softer — often **9–14%** YoY outside Miami. San Francisco’s cumulative ZORI gain was only about **8%** over the full window; Seattle printed roughly **25%**. Miami is the coastal exception that behaves more like an interior boom metro on the rent tape (**~53%** cumulative ZORI; severe burden still above **35%** in 2024). The dashboard’s scatter puts cumulative ZORI on one axis and ACS burden-share change on the other: interiors cluster up and right; most coastals sit lower-left. Correlation is not proof that remote migration caused every basis point, but the coincidence is hard to ignore.
+The 20 metros were chosen for this comparison and are not a national sample. Census figures are survey estimates with margins of error, so small differences between metros may not be real. Metro boundaries were revised between 2019 and 2024.
 
-| Metro | Cohort | Burden 2019 | Burden 2024 | Δ burden | ZORI cum. % |
-| --- | --- | ---: | ---: | ---: | ---: |
-| Boise | Interior | 38.2% | 49.6% | +11.4 pp | 62.8% |
-| Salt Lake City | Interior | 37.6% | 47.6% | +10.0 pp | 49.2% |
-| Tampa | Interior | 44.2% | 53.1% | +8.9 pp | 58.4% |
-| Austin | Interior | 43.1% | 51.6% | +8.5 pp | 41.6% |
-| Phoenix | Interior | 42.6% | 51.2% | +8.6 pp | 54.2% |
-| Nashville | Interior | 40.4% | 49.8% | +9.4 pp | 52.1% |
-| Seattle | Coastal | 46.2% | 49.1% | +2.9 pp | 24.6% |
-| San Francisco | Coastal | 44.8% | 47.2% | +2.4 pp | 8.4% |
-| Boston | Coastal | 48.4% | 51.2% | +2.8 pp | 31.2% |
-| Interior median | — | 40.9% | 49.4% | +8.5 pp | 47.1% |
-| Coastal median | — | 50.1% | 52.5% | +2.4 pp | 25.5% |
+## Sources
 
-## Severe burden rose with the headline share
-The ≥50% severe-burden cut tells the same directional story with sharper household stakes. Boise’s severe share moved from **17.4% to 24.1%**; Tampa from **21.4% to 27.2%**; Phoenix from **20.1% to 25.6%**. Coastal severe shares mostly edged up **1–2 pp** from already elevated bases — Los Angeles and San Diego remain near **30%** severe. Convergence in the ≥30% metric therefore did not spare lower-income renters in boom metros; the whole distribution of cost stress shifted.
+[Census American Community Survey, table B25070](https://data.census.gov/table/ACSDT1Y2024.B25070), one-year estimates for 2019 and 2024. Shares leave out households for which the Census could not compute a ratio. [Zillow Observed Rent Index](https://www.zillow.com/research/data/).
 
-Income composition matters here. If higher-income remote workers enter a metro and bid up rents while incumbent lower-income renters stay, burden shares can rise even as mean incomes look healthier in the ACS aggregates. The dashboard does not decompose income mix; it only shows that **household-level cost stress** widened in the same places asking rents exploded.
-
-## Closing the distance to the coastal median
-Another way to read convergence is metro-by-metro: how far below the coastal median was each interior city in 2019, and how much of that distance closed by 2024? Salt Lake City and Boise started furthest below the coastal bar and closed the most ground. Atlanta and Tampa started closer and still narrowed. A few interiors — Dallas–Fort Worth, Charlotte — closed less because their 2019 starting burdens were already mid-pack and their 2024 prints sit near the new interior median rather than overshooting the coastal line.
-
-Important nuance: **closing the gap is not the same as becoming “coastal expensive” in absolute rent dollars**. San Francisco’s asking rents remain far above Boise’s. What converged is the **share of local renters under stress relative to local incomes**. A $1,800 unit can burden a Boise household the way a $3,200 unit burdens a coastal one if wages and household composition differ. Policymakers who only watch absolute rent levels will miss the stress signal ACS is sending.
-
-## Remote work, supply, and other confounders
-The pandemic remote-work wave is the leading narrative for interior demand, and the 2021 ZORI peaks line up with that timing. It is not the only force. Household formation after lockdowns, investor purchases of single-family rentals in Sun Belt metros, construction lags, insurance and tax pass-throughs in Florida and elsewhere, and local income growth all move rents and burdens. Coastal cooling after 2022 — soft tech hiring, return-to-office mandates, and new supply in some coastal submarkets — also narrowed the gap from the high side by a little.
-
-Caveats to keep next to the headline. The panel is **20 metros**, not the full ACS metro universe; small and mid-size markets can diverge. Unweighted medians overweight Boise relative to Dallas. ZORI tracks asking rents for a repeat sample and can diverge from ACS contract rents. Burden shares embed income and household-size change. Interpolated 2020 cells should not be cited as published Census prints. And Miami’s coastal label is geographic, not behavioral — its rent tape looks like a boom interior.
-
-## What to watch next
-Three tapes decide whether the 6.1 pp gap closing sticks or reverses. First, **ACS 1-year 2025** burden shares: if interior metros stabilize near 49–51% while coastals drift, the new equilibrium is a permanently thinner affordability premium for “cheap” metros. Second, **ZORI YoY** prints: sustained negative or flat asking-rent growth in Boise, Phoenix, and Austin would take pressure off future burden rises; a second leg up would push interiors through the coastal median. Third, **migration and employment** microdata — IRS county migration, Census Pulse remote-work shares, and local payroll employment — will show whether demand is still relocating or has already repriced.
-
-For one-line briefings: **the coastal–interior ACS rent-burden gap narrowed about 6.1 percentage points from 2019 to 2024 (9.2→3.1) as twelve once-cheap metros each raised ≥30% burden shares by at least five points while coastal medians barely moved, and interior ZORI cumulative gains outran coastal ones by roughly twenty points.**`,
+**Rewritten December 23, 2026:** an earlier version overstated how much the gap had narrowed and showed metro figures that did not match Census or Zillow data.`,
     tags: [
       "rent burden",
       "ACS",
@@ -6610,107 +6604,18 @@ The dashboard’s controls let you flip survival versus exit, filter eras, toggl
   {
     id: "credit-outcomes-of-gig-dependent-households-2026",
     slug: "credit-outcomes-of-gig-dependent-households-2026",
-    title:
-      "Charted: Gig-Primary Households Show a 2.8 pp Card Delinquency Gap vs Matched W-2 Peers",
-    excerpt:
-      "Desk-harmonized CFPB credit-panel and Fed SHED cuts put gig-primary card 60+ DPD at 8.4% versus 5.6% for matched W-2-only households — a 2.8 percentage-point gap — with a 19 pp thinner $400 cash buffer.",
+    title: "Withdrawn: Credit delinquency among gig-dependent households",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Consumer Finance",
-    themeId: "gig-income-volatility",
-    imageUrl:
-      "/images/consumer-finance-credit-outcomes-of-gig-dependent-households-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic illustration of gig-income pulse waves versus W-2 paycheck bars feeding a credit delinquency gauge",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-25T21:00:00Z",
-    featured: true,
-    visualization: "credit-outcomes-of-gig-dependent-households-2026",
-    layout: "default",
-    content: `Platform work is no longer a footnote in household cash flow. Federal Reserve Survey of Household Economics and Decisionmaking (SHED) modules put **any gig or side-platform participation near 16% of adults**, while a thinner slice — about **4%** in our desk cut — reports platform earnings as **half or more** of household income. That gig-primary group is small enough to miss in headline delinquency charts and large enough to matter for revolving-credit stress, because income arrives in irregular pulses rather than a predictable paycheck.
-
-The desk question for this note is narrow: **do households that rely on platform income show different delinquency and cash-buffer patterns than comparable W-2-only households?** Comparable means matched on broad income band and age, not a raw population average that mixes retirees, dual-earner professionals, and gig drivers into one mean. The interactive dashboard above synthesizes **CFPB Consumer Credit Panel–style past-due rates** with **SHED emergency-expense buffers** and a volatility map that links month-to-month income swing to card 60+ day past-due (DPD) rates.
-
-## Headline: a 2.8 percentage-point card delinquency gap
-
-On revolving credit, **gig-primary households print an estimated 8.4% card 60+ DPD rate** against **5.6% for matched W-2-only peers** — a **2.8 percentage-point gap**. That is the headline number. Auto loans show a **2.1 pp** gap; unsecured personal loans a **3.1 pp** gap; first-lien mortgages stay under **1 pp**. Secured credit compresses the differential; revolving and personal credit amplify it.
-
-The gap is not a pandemic artifact. Desk vintages from 2019 through 2024 show the card differential **compressed to roughly 1.3–1.4 pp in 2020–21**, when stimulus and forbearance lowered past-due rates across segments, then **widened every year through 2024** as revolving stress returned. Gig-primary delinquency climbed faster than the W-2 path once the temporary supports faded. For credit-risk desks that only watch the aggregate card 60+ series, that separation is invisible — the national print averages away a dependence premium that is economically large for the households that carry it.
-
-## How we define gig-primary, gig-secondary, and W-2-only
-
-Definitions matter more than branding. **Gig-primary** means platform or contingent platform-like earnings account for **≥50% of household earnings** in the reference window. **Gig-secondary** means some platform earnings under that threshold — typically a side stream on top of W-2 wages. **W-2-only** means no reported platform earnings in the matching frame, drawn from the same income and age cells so the comparison is not "gig workers versus everyone else."
-
-SHED does not publish an official three-way CCP delinquency table. The rates here are **desk-harmonized**: CCP-style product past-due rates are applied to segment cells whose income and age mix approximate SHED gig participants, with **estimated** labels where the join is imperfect. Treat the levels as research synthesis, not a regulatory tabulation.
-
-Population shares in the dashboard — roughly **4% gig-primary**, **12% gig-secondary**, and a large W-2-only majority among working-age adults — are order-of-magnitude guides. Exact SHED wording on "gig," "side activity," and "app-based work" shifts across vintages; we keep the labels stable for charting. Secondary earners are the majority of platform participants; primary-dependent households are the minority that drives most of the credit differential.
-
-## Product gaps: revolving and personal credit lead
-
-Toggle **Product gaps** in the dashboard. Grouped bars show 60+ DPD by product for all three segments. Three patterns stand out:
-
-1. **Cards dominate the absolute gap.** Gig-primary at 8.4% versus W-2 at 5.6% is the clearest revolving stress signal. Utilization also runs hotter — about **62% mean revolving utilization** for gig-primary versus **44%** for matched W-2 — so the same income miss hits closer to the limit.
-2. **Personal loans show the widest relative gap** (+3.1 pp). That product often fills short-term cash holes when platform weeks go soft; higher past-due rates are consistent with that use case.
-3. **Mortgages barely move.** A 0.9 pp gap on first liens is economically small and may partly reflect selection: households that clear underwriting already look different on credit history, even when current income is volatile.
-
-Filter by product to isolate one bar cluster. The story does not reverse: every product shows gig-primary above W-2; only the magnitude changes. Auto sits between cards and mortgages, as expected for a secured installment product with less discretionary drawdown than revolving lines.
-
-## Cash buffers: a 19-point $400-expense gap
-
-Delinquency is a lagging credit outcome. Liquidity is the leading one. On the SHED-aligned **ability to cover a $400 unexpected expense with cash or cash-equivalent**, gig-primary households sit near **48%**, gig-secondary near **58%**, and matched W-2 near **67%** — a **19 percentage-point buffer gap** between gig-primary and W-2.
-
-The **Cash buffers** panel traces 2019–2024. Every segment improved in 2020–21. Gig-primary peaked near **54%** able to cover $400, then slipped back toward the high-40s as inflation and the end of transfers hit irregular earners first. W-2 buffers settled near two-thirds and held. The parallel **would borrow or sell** coping share runs the other way: **41%** gig-primary versus **24%** W-2, consistent with thinner liquid reserves.
-
-Buffers and delinquency are not the same population event — a household can miss a card payment without failing a hypothetical $400 question, and vice versa — but they travel together in the segment averages. Thin buffers make a soft platform week more likely to become a past-due cycle. That is the operational link between SHED liquidity modules and CCP past-due tapes: cash-flow irregularity shows up first as buffer failure, then as missed revolving minimums.
-
-## Volatility map: swing predicts past-due inside income bands
-
-Income *level* does not exhaust the story. Month-to-month **swing** matters. Desk medians put gig-primary MoM income variation near **28%**, gig-secondary near **14%**, and W-2 near **6%**. The **Volatility map** scatter plots those swings against card 60+ DPD inside income bands (<$40k, $40–80k, >$80k).
-
-Within every income band, gig-primary cells sit further right (more swing) and usually higher (more past-due) than W-2 cells. Low-income gig-primary is the stressed corner — roughly **11% card 60+** at a **34%** median swing. High-income W-2 is the calm corner — about **3%** past-due at a **4%** swing. Gig-secondary occupies the middle of the cloud.
-
-Filter the scatter by segment to see each cloud alone. The slope is not a causal claim: volatile work sorts into certain credit products and utilization patterns. It is a descriptive regularity that survives the income-band cut — which is the minimum bar for arguing that volatility, not only poverty, belongs in the monitoring frame.
-
-## Reliance ladder: outcomes step with platform share
-
-If platform income is continuous rather than binary, outcomes should step as the platform share of earnings rises. The **Reliance ladder** does that: 0% (W-2 only), 1–24%, 25–49%, 50–74%, and 75%+. Card 60+ DPD rises from **5.6%** to **9.1%** across those rungs; $400 coverage falls from **67%** to **44%**; revolving utilization climbs from **44%** to **68%**.
-
-Toggle the ladder metric among delinquency, buffer, and utilization. The monotone pattern is the finding: **dependence intensity**, not merely "any gig participation," tracks credit and liquidity stress. That is why blending all platform participants into one "gig worker" average flattens the risk picture — secondary earners dilute the primary-dependent tail. Lenders and policymakers who only see "gig" as a binary flag will understate stress in the ≥50% earnings group and overstate it among casual side-hustlers.
-
-## Vintage: the gap after support winds down
-
-The **Gap vintage** panel overlays gig-primary and W-2 card 60+ rates with the percentage-point gap on a second axis. 2019 opens near **1.9 pp**. 2020–21 compress. 2022–24 reopen to **2.8 pp**. The path matches a simple narrative: temporary income support and forbearance reduced missed payments broadly; when those faded, households with choppier cash flow re-separated from paycheck peers.
-
-This is not a claim that platforms *caused* the 2023–24 revolving cycle. Macro rates, utilization, and lender risk appetite moved for everyone. The claim is thinner and more useful: **among households with similar income and age, platform dependence correlates with a durable delinquency premium** that widened as the support overlay lifted. Watching only the national card past-due series will keep missing that wedge.
-
-## Outcome table and reading rules
-
-The **Outcome table** panel (and the markdown table below) consolidates the desk metrics. Use it as a one-screen brief; use the charts for composition and vintage.
-
-| Metric | Gig-primary | Gig-secondary | W-2 only | Note |
-| --- | --- | --- | --- | --- |
-| Card 60+ DPD rate | 8.4% | 6.5% | 5.6% | Matched income/age CCP cells |
-| Auto 60+ DPD rate | 5.9% | 4.4% | 3.8% | Matched income/age CCP cells |
-| Revolving utilization | 62% | 51% | 44% | Mean utilized / limit |
-| Can cover $400 expense | 48% | 58% | 67% | SHED cash/equivalent |
-| Would borrow or sell | 41% | 32% | 24% | SHED emergency coping |
-| Median MoM income swing | 28% | 14% | 6% | Platform vs paycheck volatility |
-
-## Caveats and what this does not show
-
-**Matching is imperfect.** CCP and SHED are different samples with different gig identifiers. Desk joins on income and age reduce, but do not eliminate, selection bias — people who choose platform-primary work may differ on unobserved credit behavior.
-
-**Estimated rows are labeled.** Where CFPB or Fed publications do not publish the exact crosstab, we carry forward adjacent cells or apply Chase Institute–style volatility patterns to CCP past-due rates. Do not cite a single cell as an official government statistic.
-
-**Mortgage and auto underwriting select survivors.** Lower gaps on secured products partly reflect who gets the loan, not only who pays on time after origination.
-
-**Platform mix shifts.** Delivery, rideshare, and task platforms have different pay volatility and tip shares; a national average hides that. Regional labor markets and app take-rates also move.
-
-**No causal identification.** We do not instrument platform entry or randomize income volatility. The dashboard is a monitoring lens for delinquency and buffer gaps, not a structural model of credit risk.
-
-## Why the 2.8 pp gap is the desk number
-
-For consumer-finance monitoring, the useful headline is not "gig workers are riskier" in the abstract. It is that **households for whom platform income is the paycheck show a roughly three-point card delinquency premium versus matched W-2 peers**, with a **nineteen-point thinner $400 cash buffer** and roughly **four times the month-to-month income swing**. Product gaps, the reliance ladder, and the post-stimulus vintage all point the same direction: dependence intensity and cash-flow volatility travel with revolving stress.
-
-That framing keeps the conversation on measurable credit outcomes — past-due rates, utilization, emergency liquidity — rather than on culture-war debates about gig work itself. Platforms can be flexible income for secondary earners and a hard primary paycheck for others. The credit tape treats those groups differently. The dashboard is built so you can see that split without averaging it away.
-`,
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "None of the cited sources measures loan delinquency by gig work, so the comparison at the center of the article had no basis.",
+    },
   },
   {
     id: "remote-sales-tax-collection-after-wayfair-2026",
@@ -7621,98 +7526,54 @@ Sources:
     id: "catalogued-orbital-debris-growth-2026",
     slug: "catalogued-orbital-debris-growth-2026",
     title:
-      "Charted: ~40,000 Catalogued Objects Orbit Earth — Only ~11,000 Are Working Satellites",
+      "Charted: 17,641 of the 35,444 Cataloged Objects in Orbit Are Working Satellites",
     excerpt:
-      "ESA’s end-2024 catalogue shows ~40,000 tracked objects versus ~11,000 active payloads — about 3.6 catalogued objects per working satellite. Active sats grew faster than the full catalogue after 2015, but LEO shells near 500–600 km still host debris and operations at the same order of magnitude.",
+      "About 50% of the objects in the public orbit catalog are working satellites. Debris is most crowded well above the heights where most of them fly.",
     category: "Technology",
     themeId: "orbital-space",
     imageUrl:
-      "/images/technology-catalogued-orbital-debris-growth-2026-hero.png",
+      "/images/technology-catalogued-orbital-debris-growth-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic Earth limb with an orange debris shell and teal operational satellite ring in mid-LEO, subtle stepped catalog-count bars in the starfield",
+      "Bar chart of cataloged objects in orbit by type",
     publishedAt: "2026-08-24T14:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "catalogued-orbital-debris-growth-2026",
     layout: "default",
-    content: `The public catalogue of objects in Earth orbit is often treated as a debris ledger. That is only half right. **By the end of 2024, space-surveillance networks tracked about 40,000 objects with maintained orbits — and only about 11,000 of them were active payloads**, according to ESA’s Space Environment Report 2025. The rest is a mix of inactive satellites, rocket bodies, fragmentation debris, and mission-related hardware. The interactive dashboard above walks the catalogue path, LEO altitude-band densities, regime composition, growth indexes, and the end-2024 class mix.
+    content: `The public catalog of objects in Earth orbit listed **35,444** of them when we downloaded it on December 23, 2026. **17,641**, or 50%, were satellites marked as working. The rest is debris, dead satellites and spent rocket stages.
 
-The sharper question for operators and insurers is not “how many pieces of junk exist?” It is **how fast the catalogue is growing versus the operational fleet, and which altitude bands concentrate both**. NASA’s Orbital Debris Program Office (ODPO) frames the same decade split differently: below 1,000 km, 2005–2015 was dominated by two mega-breakups; 2015–2025 was dominated by CubeSats and large constellations. Both stories are true. Fragmentation still injects thousands of new tracks in a bad year. Constellation traffic is what changed the slope of *working* satellites.
+## What is up there
 
-## Scoreboard: catalogue vs active fleet
+| Type | Objects in orbit |
+| --- | ---: |
+| Working satellites | 17,641 |
+| Debris | 12,525 |
+| Dead satellites | 2,960 |
+| Rocket bodies | 2,310 |
+| Unidentified | 8 |
 
-| Cut | Epoch | Metric | Value |
-| --- | --- | --- | ---: |
-| Tracked catalogue | End-2024 (ESA) | Objects with maintained orbits | ~40,000 |
-| Active payloads | End-2024 (ESA) | Operational spacecraft | ~11,000 |
-| Objects per active | End-2024 | Catalogue ÷ actives | ~3.6× |
-| Active spacecraft | 2025 ODPO cut | Working sats | ~12,400 |
-| Defunct spacecraft | 2025 ODPO cut | Dead sats still catalogued | ~2,500 |
-| New fragments | 2024 | Catalogued from significant fragmentations | >3,000 |
-| Modelled >10 cm | ESA MASTER | Estimated population | >50,000 |
-| Modelled 1–10 cm | ESA MASTER | Estimated population | ~1.2 million |
+"Working" here means a satellite that CelesTrak marks as operational, partly operational, on standby, spare or on an extended mission.
 
-The headline ratio — **roughly three to four catalogued objects for every working satellite** — is already a softer congestion signal than the mid-2010s, when the same ratio sat near **13–17×** in our reconstructed path. That improvement is not because debris vanished. It is because **active payloads grew at roughly 18% CAGR from 2015 to 2024 while the full catalogue grew at about 9%**. Working traffic outran the tracked junk pile — and still left mid-LEO denser than any other shell humans use.
+## Where it is
 
-## Two clocks: fragments vs constellations
+| Orbit | Objects |
+| --- | ---: |
+| Low Earth orbit | 29,254 |
+| Elliptical and other | 3,795 |
+| Medium orbit | 1,170 |
+| Geostationary | 892 |
 
-Treat the catalogue as two clocks that sometimes tick together and sometimes diverge.
+Within low Earth orbit, the two groups sit at different heights. Working satellites are most numerous between 400 and 500 kilometers, with 10,468. Everything else is most numerous between 800 and 900 kilometers, with 2,771.
 
-**Clock one is fragmentation.** ESA notes that non-deliberate fragmentations still average about **10.5 per year** over the last two decades. Most of those events are environmentally minor once fragment lifetime is considered; a much smaller subset produces long-lived clouds. When a “significant” year arrives, the catalogue jumps: **2024 alone added more than 3,000 newly catalogued fragments** from such events. Historical spikes — Fengyun-1C (2007), Iridium 33 × Cosmos 2251 (2009), Cosmos 1408 (2021) — still explain large shares of the debris rows in mid-to-upper LEO.
+## What the catalog leaves out
 
-**Clock two is constellation traffic.** ODPO’s 2025 briefing is blunt: spacecraft counts, including roughly **12,400 active and 2,500 defunct**, have **significantly surpassed fragmentation debris** in the U.S. catalogue cut they present. CubeSats and mega-constellations drove that flip. The catalogue is no longer a museum of Cold War breakups with a thin operational varnish. It is increasingly a live traffic system with a debris underlay.
+The catalog holds objects large enough to be tracked and whose records are published. Much smaller debris is not in it. The European Space Agency's [2025 environment report](https://www.esa.int/Space_Safety/Space_Debris/ESA_Space_Environment_Report_2025) counted about 40,000 tracked objects, including some that are not in this public list, and estimated more than 1.2 million pieces larger than one centimeter. This article shows a single snapshot, not a trend.
 
-The dashboard’s **growth index** panel (2015 = 100) makes the dual-clock intuition numeric. Active-payload indexes climb steeply after 2019; debris-fragment indexes rise, but far more slowly until 2024’s fragmentation burst. The full-catalogue line sits between them. If you only watch total tracked objects, you miss that **the mix is shifting toward payloads** even as absolute debris still rises.
+## Sources
 
-## Where density actually lives
+[CelesTrak satellite catalog](https://celestrak.org/pub/satcat.csv). Height is the average of each object's highest and lowest points.
 
-Raw object counts by regime mislead if you stop at “LEO is crowded.” LEO is a stack of shells with different drag, different mission economics, and different debris heritage.
-
-ESA’s MASTER-aligned picture for 2024 puts the **peak active-payload concentration around 500–600 km**. In that band, **the density of active objects is now the same order of magnitude as catalogued debris** — a qualitative shift from a world where centimetre-class fragments dominated the threat narrative by sheer count. Preferential constellation altitudes create the peak; about a **quarter of constellation actives now sit below 500 km**, where drag helps disposal but conjunction screening stays busy.
-
-Higher LEO bands tell a different story. **700–900 km** still carries heritage from Fengyun-1C and Iridium–Cosmos fragment clouds. **900–1,200 km** is thinner in active density but slower to self-clean. Below **300 km**, both actives and debris are transient — drag removes many objects on human-planning timescales — which is why short-lived shells can look sparse in a year-end catalogue even when they are operationally intense month to month.
-
-The dashboard’s altitude-density and band-scatter panels index these shells so the **500–600 km peak equals 100**. Use them as ordinal guides, not as absolute number densities from a single radar pass. Sensor limits, catalogue maintenance rules, and solar-cycle drag all move the measurable population.
-
-## Regime ladder: LEO owns the count, crossings own the debris share
-
-An October 2025 public catalogue snapshot (DISCOS-class taxonomy) puts **LEO at about 24,100 objects** — more than half of the multi-regime total in that cut — with **payloads ~13,800**, **rocket bodies ~940**, and **debris/unidentified ~9,300**. LEO’s non-payload share is “only” about **42%**, which sounds reassuring until you remember that many “payload” rows are inactive satellites.
-
-Crossings and transfers invert the mix. **MEO–GEO crossing (MGO)**, **LEO–MEO crossing (LMO)**, **GTO**, and **HEO** regimes show non-payload shares above **96%** in the same snapshot. Extended GEO (EGO) is nearly **90%** non-payload. These orbits matter because they **sweep through altitude bands** that circular-shell operators treat as separate neighbourhoods. A fragment or upper stage on a crossing path can create conjunction opportunities that never appear in a single-shell density chart.
-
-GEO’s narrow ring remains payload-heavy (**~18%** non-payload in the snapshot), which is why graveyard practices and east-west station-keeping dominate the GEO debris conversation more than raw fragment counts. Navigation shells look similar: payload-led, with a stubborn inventory of rocket bodies.
-
-## What the catalogue does *not* count
-
-Every public catalogue number in this post is a **lower bound on risk-relevant objects**, not a census of the environment.
-
-ESA’s MASTER modelling estimates **more than 50,000 objects larger than 10 cm** and about **1.2 million between 1 and 10 cm**. Mission-ending risk for many spacecraft is driven by the centimetre class that catalogues do not maintain as individual tracks. NASA ODPO makes the same point: the U.S. catalogue shows objects roughly **10 cm and larger**; small debris dominates many lethality calculations.
-
-Surveillance improvements also inflate the catalogue without a physical population jump. Better sensors and correlation pipelines bring previously untracked fragments into maintained orbits. When you see a year-over-year catalogue rise, ask whether the increment is **new breakups**, **new launches**, or **new knowledge**. All three are real; only the first two change the physical environment.
-
-Mass and area tell yet another story. Intact rocket bodies and dead large satellites dominate mass; fragments dominate object counts and conjunction message volume. A catalogue that is “only” 40,000 tracks can still represent **well over 10,000 tonnes** of human-made mass in orbit.
-
-## Mitigation is improving — and still insufficient
-
-ESA’s 2025 report is not a counsel of despair on operations. Controlled rocket-body re-entries **outnumbered uncontrolled ones for the first time in 2024**. Roughly **1,200 intact objects** re-entered that year amid high solar activity. Post-mission disposal adherence for lighter constellation-class payloads in LEO is far higher than for heavy legacy buses. Policy is tightening: ESA’s own standard moved the LEO clearance lifetime target from **25 years toward 5**.
-
-None of that yet stabilises the long-term environment under current launch traffic and residual fragmentation rates. ESA is explicit: **even with no further launches**, collisions among objects already on orbit would continue to grow the debris population over centuries. Active debris removal and stricter passivation remain part of the required toolkit, not optional branding.
-
-For desks that underwrite launches, constellations, or in-orbit services, the practical read is narrower. Watch **three series together**: (1) tracked catalogue totals, (2) active-payload counts, and (3) altitude-band density — especially the **500–600 km** shell. A falling objects-per-active ratio can coexist with rising absolute risk if density concentrates where relative velocities stay high and manoeuvre authority is uneven.
-
-## Caveats (read before you quote the ratio)
-
-- **Catalogue ≠ environment.** Tracked objects (~40k) understate MASTER’s >10 cm and 1–10 cm populations.
-- **Payload ≠ active.** Regime tables count payload-*class* objects; many are dead satellites.
-- **Year-path rows before 2020 are estimated** to match disclosed anchors and ODPO’s era narrative; treat them as shape, not audit-grade year-ends.
-- **Density indexes are ordinal** (peak band = 100), not absolute objects per cubic kilometre from a single campaign.
-- **Sensor and solar-cycle effects** move catalogue levels independently of launches and breakups.
-- **Source cuts differ.** ESA’s ~11,000 actives (end-2024) and ODPO’s ~12,400 actives (later 2025) are consistent with growth, not a contradiction to force into one cell.
-
-## What desks should watch next
-
-If constellation replenishment continues while fragmentation stays near ~10 non-deliberate events per year, expect **active counts to keep compressing the catalogue-per-active ratio** even as absolute tracks climb through the mid-40,000s. The stress test is a bad fragmentation year in a dense shell — or a collision involving an intact massive object — which can re-steepen the debris clock faster than launches can dilute it.
-
-For one-line briefings: **the public catalogue now holds about 40,000 tracks against roughly 11,000 working satellites, growth since 2015 is increasingly operational rather than fragment-led, and the densest LEO bands already host actives and debris at the same order of magnitude.**`,
+**Rewritten December 23, 2026:** an earlier version showed yearly counts, altitude figures and a class breakdown that no source had published. They have been removed.`,
   },
   {
     id: "oecd-strike-days-per-1-000-employees-2026",
@@ -8392,103 +8253,56 @@ Sources:
     id: "egg-price-shocks-and-pass-through-2026",
     slug: "egg-price-shocks-and-pass-through-2026",
     title:
-      "Charted: Egg Wholesale Spikes Hit Shelves Late — and Unwind Slower Still",
+      "Egg Prices Halved in Two Months at Wholesale. Stores Took at Least Seven",
     excerpt:
-      "In the 2025 HPAI crest, AMS national loose wholesale peaked near $8.05/doz while BLS retail hit $6.23 about four weeks later. Wholesale then fell ~30% Mar→Apr; retail dropped only ~18% in the first month of unwind.",
+      "Wholesale eggs went from $8.22 to $3.72 a dozen between February and April 2025. The average store price stayed above half its peak into the fall.",
     category: "Food & Agriculture",
     themeId: "food-dollar-farm-share",
     imageUrl:
-      "/images/food-agriculture-egg-price-shocks-and-pass-through-2026-hero.png",
+      "/images/food-agriculture-egg-price-shocks-and-pass-through-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic dual price paths: teal wholesale spike peaking early and amber retail curve lagging behind, egg-carton silhouettes",
+      "Bar chart of egg store prices falling slowly after the March 2025 peak",
     publishedAt: "2026-08-23T12:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "egg-price-shocks-and-pass-through-2026",
     layout: "default",
-    content: `When highly pathogenic avian influenza empties barns, the first price that moves is not the sticker on a grocery carton. It is the negotiated trucklot quote for graded loose Large white eggs — the USDA Agricultural Marketing Service (AMS) print that volume buyers watch daily. Only later does the Bureau of Labor Statistics (BLS) average price for Grade A large eggs catch up. The interactive dashboard above tracks that wholesale-to-retail lag across the 2022–23, 2024, and 2025 HPAI waves: how fully spikes reached shelves, and how slowly cartons came back down once barns started to refill.
+    content: `Egg prices peaked in early 2025 and then fell at very different speeds. The wholesale price fell from **$8.22** a dozen in February to **$3.72** in April, less than half in two months. The average store price peaked a month later at **$6.23** and did not drop below half of that for at least seven months.
 
-The 2025 crest is the cleanest recent illustration. On the February 28, 2025 AMS Egg Markets Overview week, national loose Large white trucklots printed near **$8.05 per dozen**, with Midwest cartoned warehouse formula at **$8.30** and New York retailer delivery at **$8.53** [USDA AMS Eggs]. BLS’s city-average carton price for March 2025 hit a series high of **$6.23 per dozen** [BLS CPI]. That is not a contradiction. Wholesale is a thin spot market for bulk product; retail is a sticky shelf average that blends private-label, branded, cage-free, and promotional mix. The gap between an $8 wholesale print and a $6 retail average is the story of pass-through friction — not a data error.
+## Month by month around the peak
 
-## Wholesale moves first; shelves follow by weeks
+| Month | Store price per dozen | Wholesale per dozen |
+| --- | ---: | ---: |
+| January 2025 | $4.95 | $6.41 |
+| February 2025 | $5.90 | $8.22 |
+| March 2025 | $6.23 | $5.13 |
+| April 2025 | $5.12 | $3.72 |
+| June 2025 | $3.77 | $3.01 |
+| September 2025 | $3.49 | $2.31 |
+| November 2025 | $2.86 | $2.36 |
+| April 2026 | $2.25 | $0.63 |
+| October 2026 | $2.32 | $0.67 |
 
-Across the three HPAI episodes in the dashboard, retail peaks lag wholesale peaks by roughly **two to four weeks**. In 2022–23 the lag compressed toward three weeks as winter demand and depleted inventories pulled cartons up almost in lockstep with the spot market. In 2025 the lag stretched toward **four weeks**: wholesale cresting in late February, retail cresting in March.
+By September 2025 the store price was still $3.49. No October 2025 figure was published, and in November it was $2.86. The latest store price, for November 2026, is $2.30; the latest wholesale figure, for October 2026, is $0.67.
 
-That lag has a mechanical reading. Grocers and distributors buy ahead. Cartons already on the shelf were purchased at last week’s cost. Feature ads are locked days or weeks in advance. Foodservice contracts reset on their own calendars. When AMS negotiated loose quotes jump a dollar overnight, the BLS average price — collected across urban outlets for a representative dozen — cannot teleport. It ratchets.
+## Yearly averages
 
-The pass-through ratio at the crest is incomplete. Desk arithmetic that compares the 2025 wholesale peak ($8.05) with the retail peak ($6.23) against a quiet-period baseline near $2 puts crest pass-through around **72%** — lower than the **~86%** estimated for the 2022–23 crest. Retail did not fully “catch” the wholesale spike; it absorbed most of it with a delay, then stopped short of the trucklot extreme.
+| Year | Store | Wholesale |
+| --- | ---: | ---: |
+| 2022 | $2.86 | $2.74 |
+| 2023 | $2.80 | $1.94 |
+| 2024 | $3.17 | $2.97 |
+| 2025 | $4.25 | $3.65 |
 
-## The unwind is asymmetric
+## Reading the two prices
 
-Pass-through is not just about the way up. The politically salient question after every HPAI wave is how fast shoppers get relief. Here the asymmetry is stark.
+The store price is the Bureau of Labor Statistics average for a dozen large grade A eggs in U.S. cities. The wholesale price is the Agriculture Department's combined regional figure for large grade A eggs. They are collected differently, so the difference between them is not a measure of any retailer's profit. The data alone do not explain why store prices moved more slowly.
 
-CRS’s synthesis of AMS monthly wholesale averages shows March 2025 wholesale near **$5.33/doz** falling to **$3.74** in April — a drop of about **30%** in a single month. BLS retail fell from **$6.23** in March to **$5.12** in April — about **18%**. By May, retail was **$4.55** while wholesale kept grinding lower. Indexed from the late-February wholesale peak, wholesale was near half its crest within roughly **six weeks**; retail needed on the order of **fourteen weeks** to cut its peak in half.
+## Sources
 
-By the August 22, 2025 AMS report week, national loose had steadied near **$2.19**, Midwest cartoned near **$2.53**, and New York cartoned near **$2.61** — drops of **69–73%** from the late-February prints on the same channels. BLS retail in August was still **$3.59**. The shelf had come down, but not at wholesale’s pace. That sticky retail residual is what households feel as “eggs are still expensive” long after traders declare the spot market broken.
+[BLS average price of eggs, via FRED](https://fred.stlouisfed.org/series/APU0000708111); [USDA Economic Research Service wholesale prices](https://www.ers.usda.gov/media/5538/wholesale-prices.xlsx).
 
-## Why retail sticks when wholesale collapses
-
-Several stacking frictions explain the slow unwind without requiring a conspiracy theory about grocer margins.
-
-**Inventory valuation.** Chains that paid $6–$8 for product in February still have that cost in the pipeline. Selling through at the new $2 wholesale replacement cost would crystallize a loss; they bleed it down over weeks.
-
-**Promotion calendars.** Egg ads are high-traffic loss leaders. When supply is uncertain, retailers pull promotions rather than race the spot market lower. When supply returns, they reintroduce ads cautiously.
-
-**Mix shift.** BLS’s average price includes cage-free, organic, and specialty cartons whose wholesale benchmarks (especially California-compliant quotes) stayed elevated longer. A conventional-only shopper may see faster relief than the city-average series implies.
-
-**Risk premia.** After consecutive HPAI winters, buyers and sellers price optionality for the next barn depopulation. Spot can crash on a quiet week; contract and shelf pricing embeds a buffer.
-
-None of these frictions mean pass-through is “broken.” They mean pass-through is **state-dependent**: fast and incomplete on the way up, slow and incomplete on the way down.
-
-## Layer losses set the amplitude, not the lag
-
-USDA APHIS tallies since February 2022 put cumulative HPAI-affected birds near **175 million** across all poultry and wild birds, with commercial table-egg layers taking repeated concentrated hits — table-egg layers alone account for roughly **three-quarters** of total poultry loss [APHIS/CRS R48518]. Early 2025 alone saw on the order of **30+ million** layers depopulated in the first months of the year across multiple states — enough to remove a meaningful share of the conventional caged flock in a single season [USDA AMS Eggs].
-
-Annual layer-loss tallies in the dashboard line up with wholesale amplitude: larger loss seasons produce higher wholesale highs. They do **not** by themselves predict the shelf lag. Lag is a distribution and pricing-process variable. Amplitude is a supply variable. Conflating them produces bad forecasts: “we lost X million birds, therefore retail will peak in Y weeks at Z dollars” is one equation with three unknowns.
-
-The 2024 autumn rebuild is a useful foil. Wholesale and retail both rose into year-end, but the lag stayed shorter and the pass-through ratio sat between the 2022 and 2025 extremes. Losses were large; the marketing calendar and inventory position differed from mid-winter 2025.
-
-## Reading the dual series without confusing them
-
-AMS Market News and BLS average prices answer different questions.
-
-| Series | What it measures | Frequency feel | Best use |
-| --- | --- | --- | --- |
-| AMS national loose Large white | Negotiated trucklot f.o.b. dock | Weekly / daily undertone | Spot supply stress |
-| AMS Midwest cartoned warehouse | Formula sales delivered to warehouse | Weekly | Regional wholesale |
-| AMS NY cartoned to retailers | Formula delivery to store | Weekly | Gateway retail cost |
-| BLS APU0000708111 | City-average Grade A large carton | Monthly | Household shelf reality |
-| AMS national retail ad average | Featured ad price, not all SKUs | Weekly | Promo intensity |
-
-Comparing a weekly AMS loose print to a monthly BLS average without acknowledging the frequency mismatch will invent “gaps” that are partly measurement. The dashboard’s monthly spread panel therefore anchors wholesale to month-scale AMS/CRS averages where disclosed, and marks carried interpolations between report weeks. Treat those carried months as directional, not audit-grade.
-
-Also note what BLS itself warns: average prices are best for **level** comparisons in a month, while CPI index values are preferred for pure inflation rates. This post uses average dollars per dozen because the pass-through question is about levels households and buyers actually quote.
-
-## What “full pass-through” would have looked like
-
-If retail had matched the February 2025 wholesale crest one-for-one from a ~$2 quiet baseline, March BLS would have needed to clear something near **$8**, not $6.23. It did not. If retail had matched the wholesale unwind one-for-one, April and May cartons would have fallen faster toward the $3 handle. They did not.
-
-A more honest benchmark is **lagged partial pass-through**: most of the wholesale shock arrives at shelves within a month; a residual wedge persists for a quarter or more; and on the way down, retail half-lives run **two to three times** wholesale half-lives. That pattern repeated, with different amplitudes, in 2023’s unwind after the January 2023 retail peak of **$4.82** [BLS CPI] and again after the 2025 March peak.
-
-Regional AMS quotes reinforce the national story. The California-compliant cartoned benchmark peaked at **$10.35** on February 28, 2025 and was still **$3.09** in late August — a slower percentage drop than national loose on some weeks, consistent with regulatory and cage-free mix constraints that do not bind the Midwest conventional plant the same way [USDA AMS Eggs].
-
-## Caveats and confidence
-
-- **Wholesale monthly series** mixes disclosed AMS report-week anchors and CRS monthly averages with carried interpolations. Do not treat every month as a published AMS monthly mean.
-- **Pass-through percentages** are desk ratios against a quiet baseline, not econometric elasticities with confidence intervals.
-- **Layer-loss millions** are order-of-magnitude APHIS-linked tallies by season; they are not a formal regression input.
-- **BLS October 2025** is missing in the published average-price table (appropriations lapse marker); the path skips that month.
-- **Retail ads** on AMS can print far below BLS averages during promotions — a different object than the city-average series.
-- Organic and specialty SKUs can dominate local sticker shock even when conventional wholesale has normalized.
-
-## Bottom line for desks
-
-HPAI egg shocks are a two-clock problem. The wholesale clock runs in days and weeks; the retail clock runs in months. In 2025, an ~**$8** loose wholesale crest translated into a **$6.23** retail crest about **four weeks** later at roughly **three-quarters** pass-through, then wholesale halved while retail was still working off the first fifth of its decline. Anyone reading only one series will mis-time both the pain and the relief.
-
-Sources:
-[BLS CPI]: US Bureau of Labor Statistics — CPI average price, eggs Grade A large ($6.23/doz March 2025 record; $4.82 January 2023; August 2025 $3.59; FRED APU0000708111). https://fred.stlouisfed.org/series/APU0000708111
-[USDA AMS Eggs]: USDA AMS — Egg Markets Overview weekly (loose Large white wholesale ~$8.05 peak Feb 28, 2025 week; CA-compliant benchmark crest $10.35 on Feb 28, 2025, still $3.09 Aug 22, 2025). https://www.ams.usda.gov/market-news/eggs
-[CRS IF12949]: Congressional Research Service — U.S. Egg Production and Retail Prices (In Focus): retail fell from $6.23 in March to $5.12 in April 2025 as AMS monthly wholesale dropped from $5.33 to $3.74 per dozen. https://www.congress.gov/crs-product/IF12949
-[APHIS/CRS R48518]: USDA APHIS confirmations summarized by CRS R48518 — ~168.6 million birds affected by HPAI since February 2022 as of April 2025; table-egg layers ≈75% of poultry loss. https://www.congress.gov/crs_external_products/R/PDF/R48518/R48518.pdf`,
+**Rewritten December 23, 2026:** an earlier version filled most of the monthly wholesale series with estimates and understated how long store prices took to fall. It has been rebuilt from the published monthly figures.`,
   },
   {
     id: "generic-price-declines-versus-manufacturer-exits-2026",
@@ -10798,81 +10612,67 @@ The usable synthesis for desks is narrower and stronger than a viral chart. **Ab
     id: "corn-and-soybean-export-chokepoints-2026",
     slug: "corn-and-soybean-export-chokepoints-2026",
     title:
-      "Charted: Brazil + US Hold ~86% of Soybean Exports — Corn Top-3 Clears ~78%",
+      "Charted: Brazil and the US Ship 83% of the World’s Soybean Exports",
     excerpt:
-      "USDA WASDE 2026/27 puts world soybean exports near 190 Mt with Brazil alone at ~62%. Corn trade is less tip-heavy but still concentrated: the US, Brazil, and Argentina together clear about 78% of ~210 Mt. A few load-port corridors move most of those tons.",
+      "Brazil’s share of soybean exports went from 40.9% to 61.2% in ten years. China buys 59.6% of all soybean imports.",
     category: "Global Systems",
     themeId: "staple-crop-markets",
     imageUrl:
-      "/images/global-systems-corn-and-soybean-export-chokepoints-2026-hero.png",
+      "/images/global-systems-corn-and-soybean-export-chokepoints-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic data-viz of amber corn and green soybean export streams flowing into glowing Gulf, Santos, and Black Sea port silhouettes",
+      "Bar chart of shares of world soybean exports by country",
     publishedAt: "2026-08-23T14:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "corn-and-soybean-export-chokepoints-2026",
     layout: "default",
-    content: `Feed, fuel, and food-oil systems do not float on “global grain.” They float on a short list of countries that can ship net-exportable corn and soybeans — and on an even shorter list of elevators and harbors that can load those tons onto vessels. The USDA World Agricultural Supply and Demand Estimates (WASDE) for the 2026/27 marketing year put world **corn** exports near **210 million tonnes** and world **soybean** exports near **190 million tonnes**. Those are trade envelopes, not farm-gate production. The interactive dashboard above asks two linked questions: how concentrated are the *origin* shares of that trade, and what share of national flows still clears through a few *ports*?
+    content: `Two countries supply most of the soybeans traded across borders. In the 2025/26 marketing year, Brazil shipped **61.2%** of world exports and the United States **22.1%**. Ten years earlier they were almost level, at 40.9% and 39.8%.
 
-Toggle **Origins**, **Ports**, **Exportable supply**, and **Share path**. Flip the crop between **Soybeans** and **Corn**. The punchline is deliberately asymmetric. On soybeans, **Brazil alone holds about 62%** of world exports and **Brazil + the United States hold about 86%**. On corn, the tip is plural but still thick: the **United States (~39%)**, **Brazil (~21%)**, and **Argentina (~18%)** together clear roughly **78%** of world corn trade, and adding Ukraine’s Black Sea slice pushes the Top-4 near **88%**.
+## Soybeans: Brazil pulled away
 
-## Scoreboard: top-origin share
+| Year | Brazil | United States | Argentina |
+| --- | ---: | ---: | ---: |
+| 2015/16 | 40.9% | 39.8% | 7.5% |
+| 2016/17 | 42.7% | 39.9% | 4.8% |
+| 2017/18 | 49.6% | 37.9% | 1.4% |
+| 2018/19 | 50.2% | 32.0% | 6.1% |
+| 2019/20 | 55.6% | 27.6% | 6.0% |
+| 2020/21 | 49.4% | 37.3% | 3.1% |
+| 2021/22 | 51.2% | 37.9% | 1.9% |
+| 2022/23 | 55.6% | 31.4% | 2.4% |
+| 2023/24 | 58.6% | 26.1% | 2.9% |
+| 2024/25 | 56.0% | 27.9% | 4.3% |
+| 2025/26 | 61.2% | 22.1% | 4.8% |
 
-| Metric | Value | Why it matters |
-| --- | ---: | --- |
-| World corn exports (WASDE 2026/27) | **~210 Mt** | Trade envelope for feed grain |
-| World soybean exports (WASDE 2026/27) | **~190 Mt** | Trade envelope for oilseed beans |
-| US corn export share | **~39%** | Largest single corn origin |
-| Brazil soybean export share | **~62%** | Dominant oilseed tip |
-| Corn Top-3 (US · Brazil · Argentina) | **~78%** | How few origins clear feed trade |
-| Soy Top-2 (Brazil · US) | **~86%** | How few origins clear bean trade |
-| US Gulf share of US grain exports (desk) | **~58%** | Domestic port chokepoint |
-| Santos share of Brazil soy exports (desk) | **~34%** | Single-port share inside Brazil |
-| Ukrainian Black Sea share of UA corn (desk) | **~78%** | Corridor risk on a mid-size origin |
+Demand is concentrated too. China took **59.6%** of world soybean imports in 2025/26.
 
-Read the table as two concentration layers. The middle rows are **origin concentration** — WASDE-disclosed export tons as shares of world trade. The bottom rows are **port concentration** — analytical shares of *national* export tons moving through named load corridors. A shock to Santos is not the same object as a shock to “Brazil,” even when Brazil is the tip of the world soy ledger.
+## Corn: more sellers, and a changing leader
 
-## Soybeans: a two-origin market with a one-country tip
+| Year | United States | Brazil | Argentina | Ukraine |
+| --- | ---: | ---: | ---: | ---: |
+| 2015/16 | 40.0% | 11.6% | 17.9% | 13.8% |
+| 2016/17 | 36.0% | 19.5% | 16.1% | 13.2% |
+| 2017/18 | 41.4% | 16.1% | 15.0% | 12.1% |
+| 2018/19 | 28.7% | 21.7% | 20.4% | 16.6% |
+| 2019/20 | 26.1% | 20.3% | 21.0% | 16.7% |
+| 2020/21 | 38.1% | 11.4% | 22.4% | 13.0% |
+| 2021/22 | 30.3% | 23.3% | 16.8% | 13.0% |
+| 2022/23 | 23.4% | 30.0% | 14.0% | 15.0% |
+| 2023/24 | 29.7% | 19.8% | 18.8% | 15.3% |
+| 2024/25 | 38.9% | 22.4% | 15.5% | 10.7% |
+| 2025/26 | 40.3% | 17.6% | 21.3% | 10.3% |
 
-On the July–August 2026 WASDE framing used here, Brazil’s soybean exports sit near **118 Mt** against a world envelope of about **190 Mt**. That is roughly **three-fifths** of seaborne (and border) bean trade in a single producer. The United States follows near **45 Mt** (~**24%**). Argentina’s *bean* export line is thin — about **6 Mt** — because the Argentine complex still routes a large crush share into meal and oil rather than whole-bean exports. Paraguay and Canada fill smaller disclosed slices; the residual “other” bucket is deliberately carried.
+The United States shipped the most corn in 2025/26, 40.3% of the world total, but it has not always led: in 2022/23 Brazil did.
 
-Cumulative Top-k maths make the tip visible without slogans. Top-1 (Brazil) is already **62%**. Top-2 (Brazil + US) jumps to about **86%**. Top-3 and Top-4 add only a few points. That is what “top-origin share” means operationally: most of the world’s importable soybean supply is not a diversified auction across a dozen peer exporters. It is a Brazil-led pipe with a US swing, plus a thin set of secondary origins.
+## What this does not show
 
-Destination absorption reinforces the same geometry from the demand side. China still takes on the order of **half or more** of world soybean imports in PSD/COMTRADE-style framings, with the EU, Mexico, Egypt, and a broad “other Asia” residual behind. Origin concentration and destination concentration are not the same risk — a Brazilian harvest shock and a Chinese demand shock hit different contracts — but both shrink the number of balance sheets that matter when the basis blows out.
+These are shares by country of origin. They do not show which ports or waterways the grain passes through. The 2025/26 figures are still estimates and can be revised. Each country's marketing year starts in a different month.
 
-## Corn: plural origins, still a short list
+## Sources
 
-Corn trade looks more competitive than soybeans if you stop at the Top-1. The United States leads near **81 Mt** (~**39%** of world corn exports), not a Brazil-style majority. Brazil (~**44 Mt**) and Argentina (~**38 Mt**) keep the Americas as a three-way contest, and Ukraine (~**22 Mt** after August WASDE corridor cuts) remains large enough that Black Sea logistics still move world feed prices.
+USDA Foreign Agricultural Service, [Production, Supply and Distribution database](https://apps.fas.usda.gov/psdonline/app/index.html): soybean and corn exports and imports, downloaded December 23, 2026.
 
-Concentration shows up when you stop pretending that the fifth through fifteenth exporters are a deep bench. Top-3 Americas exporters clear about **78%** of world corn trade. Top-4 with Ukraine approaches **88%**. The EU and Russia appear as smaller estimated slices; the residual “other” bucket is real but not a substitute for Gulf, Paraná, or Black Sea clearances when those corridors clog.
-
-The share-path panel in the dashboard tracks how those origin weights have drifted across recent marketing years. US corn share thickened into the mid-to-high thirties as South American and Black Sea availability shifted; Brazil’s soybean share climbed from the low-to-mid fifties toward the low sixties. Those paths are WASDE-carried desk series, not a claim that every monthly WASDE revision printed identical shares — the point is direction and tip thickness, not decimal worship.
-
-## Exportable supply is not the same as production
-
-Production headlines mislead desks that trade *exports*. The United States produces enormous corn crops — on the order of **400 Mt** in recent WASDE vintages — but domestic feed, ethanol, and residual use absorb most of that tonnage. Exports near **81 Mt** are only about **one-fifth** of US corn production. Argentina and Ukraine sit at the other extreme: exportable shares of production near **70%**, because domestic disappearance is thin relative to the crop. Brazil sits in between for corn and much higher for soybeans, where bean exports near **118 Mt** against production near **186 Mt** imply an exportable share above **60%** even after a large domestic crush.
-
-That balance lens is why “who grows the crop” and “who can put net tons on the water” diverge. Argentina’s soybean *production* is large, but bean *exports* are small once crush claims the seed. The United States can lead corn *trade* without leading every production year if South American weather or Black Sea logistics constrain competitors. The dashboard’s exportable-supply view stacks production, domestic use, and exports so that export dependence is visible as a ratio, not only as a ranking of absolute Mt.
-
-## Ports: where national tips become physical chokepoints
-
-Origin concentration answers who has the surplus. Port concentration answers which berths, draft windows, and river stages must clear that surplus. The port panels are labeled **estimated** for a reason: WASDE does not publish a Santos-versus-Paranaguá line item. Industry throughput patterns still show the geometry clearly enough to trade as risk, not as folklore.
-
-For the United States, the **Gulf complex** — Lower Mississippi elevators plus Gulf load ports — still handles on the order of **three-fifths** of combined US corn and soybean export tons in desk share maths, with the Pacific Northwest as the primary Asia-facing alternative. For Brazil’s soy complex, **Santos** alone often clears about **one-third** of national soy export tons, with **Paranaguá** and **Rio Grande** as the next southern legs. For Argentina, the **Greater Rosario / Up-River** elevator complex dominates corn (and meal) clearances on the Paraná. For Ukraine, **Black Sea ports** still move the large majority of corn exports when the corridor functions; river and rail alternatives are thinner substitutes, not peer capacity.
-
-The scatter panel plots national origin share against a port’s approximate share of *world* crop trade. Santos sits in the high-origin / high-port quadrant because Brazil is the world tip *and* Santos is a thick slice of Brazil. US Gulf corn sits lower on origin share than Brazil soy but still clears a double-digit share of world corn tons through one domestic corridor family. Ukrainian Black Sea corn is mid-origin and high corridor-dependence: a smaller world share with less redundancy behind the berth.
-
-## What COMTRADE adds — and where it disagrees
-
-UN Comtrade / WITS quantity series for cereals and oilseeds are useful mirrors, not drop-in replacements for WASDE. HS codes split beans from meal and oil; marketing years and calendar years disagree; re-exports and mirror statistics can invent fake bilateral intensity. This post therefore treats COMTRADE as a **destination and product-coverage check**, while keeping WASDE as the **export-envelope anchor** for origin shares. Where port literature and Comtrade disagree on a corridor’s weight, the dashboard prefers the conservative label: estimated, with the source note on-screen.
-
-Caveats stack honestly. WASDE export figures are projections that revise; August 2026 already cut Ukrainian corn exports relative to July while lifting US corn export assumptions on stronger demand and constrained Black Sea shipments. Domestic crush capacity in Brazil continues to compete with bean exports for seed. Argentine policy and tax regimes can swing the bean-versus-meal mix faster than production. Drought, low water on the Mississippi or Paraná, labor actions at elevators, and security events on the Black Sea can reorder *effective* chokepoints without changing the annual WASDE average that desks quote in June.
-
-## Reading the map without collapsing it
-
-Three mistakes are common. First, averaging corn and soy into “grains” erases the tip difference: soy is a **two-origin** market with a **one-country** majority tip; corn is a **three-to-four origin** market with no single majority exporter. Second, treating Argentina as a major *bean* exporter because it is a major *oilseed complex* exporter confuses seed trade with crush products. Third, treating “Brazil” or “the US” as interchangeable with their busiest ports ignores draft, rail, and barge constraints that can strand inland surplus even when national balances look comfortable.
-
-The operational takeaway is narrower. If you need a single headline for soybean trade risk, use **Brazil’s ~62% origin share** and the **Santos / southern Brazil load-port cluster**. If you need a headline for corn trade risk, use the **~78% Top-3 Americas share** and watch the **US Gulf**, **Rosario Up-River**, and **Ukrainian Black Sea** corridors as the physical valves. Top-origin share is the stock of exportable supply; port share is the plumbing. Both have to clear for importable feed and oilseed to show up where crushers and feed mills expect it.
-`,
+**Rewritten December 23, 2026:** an earlier version showed port shares and a year-by-year path that no source had published. They have been removed.`,
   },
   {
     id: "us-work-stoppage-idleness-versus-union-density-2026",
@@ -11582,87 +11382,18 @@ Sources:
   {
     id: "spot-container-freight-vs-blank-sailings-2026",
     slug: "spot-container-freight-vs-blank-sailings-2026",
-    title:
-      "Charted: SCFI Spot Rates vs Blank-Sail Shares on East–West Trades",
-    excerpt:
-      "Asia–USEC blanks briefly hit ~42% of weekly capacity in May 2025 while soft weeks still printed double-digit FEU drops. Golden Week FEWB blanks near 25% coexisted with SCFI Europe near $1,052/TEU. Blanks buy time — not a guaranteed rate floor.",
+    title: "Withdrawn: Container spot rates and canceled sailings",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Industry",
-    themeId: "container-shipping",
-    imageUrl:
-      "/images/industry-spot-container-freight-vs-blank-sailings-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic maritime scene with amber blank-sailing line and cyan SCFI freight rate bars over a container-ship horizon",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-23T07:00:00Z",
-    featured: true,
-    visualization: "spot-container-freight-vs-blank-sailings-2026",
-    layout: "default",
-    content: `The number that opens this file is 42%: in a single week of May 2025, that share of Asia–USEC capacity vanished — the sharpest blank-sailing print of the post-pandemic tariff shock, and yet spot rates kept falling through it. Container markets run on two dials that rarely move in lockstep: the **Shanghai Containerized Freight Index (SCFI)** and the share of **blank sailings** — scheduled sailings cancelled before departure. When demand softens, carriers blank voyages to shrink offered TEU; when demand firms, blanks shrink and rates can reprice even without dramatic cancellations. The operational question for East–West trades: **how did Shanghai–US and Shanghai–EU spot prints move with blank shares**, and when did blanks fail to defend a floor?
-
-The dashboard pairs the two series as a rate-versus-capacity view. The spot metric switches among **USWC**, **USEC**, **N. Europe**, **Med**, and the **SCFI composite**; focus panels cover the dual-axis tape, a blank-by-spot scatter, a blank-mix breakdown, and peak-event bars. The lesson is deliberately two-sided: blank intensity can spike while rates still fall, and rates can rebound with only modest blank shares when cargo demand returns.
-
-## What SCFI measures — and what blanks measure
-
-SCFI is a Shanghai Shipping Exchange weekly survey of **spot** ocean freight plus seaborne surcharges on major export routes from Shanghai [SSE SCFI]. Europe and Mediterranean legs are typically quoted in **$/TEU**; US west- and east-coast legs in **$/FEU**. It is quote-sensitive: it can lead or lag loaded cargo when carriers announce FAK levels that the booking market has not fully cleared.
-
-Blank sailings are a **capacity** instrument. Tracker shops (Sea-Intelligence, Drewry Capacity Insight, Linerlytica and peers) count cancelled sailings or withdrawn TEU against the announced schedule. A **28% blank share** on Asia–USWC means nearly three-tenths of that week’s scheduled Transpac west-coast capacity did not sail — not that rates must rise 28%. Mixing the two series without naming the corridor invents a false causal law.
-
-UNCTAD’s maritime reviews supply the structural backdrop: fleet deliveries, schedule reliability, and chokepoint risk (Suez / Red Sea, canals) change the *effective* capacity that reaches destinations even when nominal sailings look intact. This post stays on the SCFI × blank tape; it does not restate the full fleet census.
-
-## The May 2025 tariff blank surge
-
-The sharpest blank prints in the recent sample sit in the **May 2025** tariff-adjustment window. Sea-Intelligence-style coverage put Asia–USWC blanks near **28%** of weekly capacity in a peak week and Asia–USEC near **42%** in another — demand expectations revised down so fast that carriers cancelled sailings in batches rather than sail half-empty [Sea-Intelligence May 2025]. Drewry’s blank tracker in the same season attributed roughly **56%** of near-term blanked sailings to Transpac trades, with Asia–Europe around **31%** and the transatlantic a thinner slice [Drewry Blanks 2025].
-
-Spot did **not** treat those blanks as a hard floor. Nearby SCFI-style USWC and USEC prints still moved **about −17%** across the blank window in the event table — capacity came off, but the booking market kept repricing lower as importers paused or redirected cargo. The lesson is narrow: **a 40% blank share is a demand confession**, not a guarantee that next week's FEU print holds.
-
-Linerlytica-style restatements of Transpac capacity removal after the tariff shock — on the order of **~200,000 TEU** and dozens of ships shifted or idled — show how large the physical adjustment can be. Those TEU figures are illustrative tracker windows, not a full-year blank census. Use them for scale, not for precise P&L attribution.
-
-## Golden Week blanks and the Europe soft print
-
-Seasonal blanks behave differently from tariff blanks. In the **October 2025 Golden Week** window, industry updates put roughly **11%** of scheduled sailings cancelled across weeks 39–43, with Transpac absorbing about **53%** of those blanks and Asia–Europe/Med about **31%**. On the Far East–Westbound Europe leg, peak-week capacity blanks near **~25%** coincided with SCFI Europe printing around **$1,052/TEU** — among the softest 2025 Europe levels cited in market updates, roughly **~47%** below a mid-year local peak.
-
-That pairing is the post’s second clock. Carriers blanked aggressively into the holiday demand dip, and Europe spot still printed soft because **oversupply and rate competition** outran the blank lever. A single soft Transpac week in the same season saw USWC FEU drop on the order of **~31%** week-on-week and USEC about **~23%** even while blank shares remained elevated. Blanks slowed the bleed; they did not erase it.
-
-Post–Golden Week, the SCFI composite index rebounded to about **2,185 points** by late October (with Europe leg prints recovering toward **$2,226/TEU** after GRI attempts) as blanks normalized toward high-single-digit scheduled shares [SSE SCFI]. The sequence — blank spike, soft print, then partial rebound — is why the dashboard's dual-axis tape matters more than any one week's blank percentage.
-
-## Correlation is soft — and lane-specific
-
-Across the monthly tape, the analytical correlation between Transpac blank share and SCFI USWC sits only around **+0.38** — positive but far from a tight rule. Asia–Europe blank share versus SCFI Europe prints closer to **slightly negative (−0.12)** in this sample: blanks rise into soft demand while rates keep falling, so the scatter cloud tilts the wrong way for anyone who expected blanks to lift Europe TEU prints one-for-one.
-
-Scatter points in the dashboard make the geometry visible. High-blank months can sit at **low** spot levels (demand-gap blanks). Low-blank months can sit at **high** spot levels (firm demand, full schedules). The interesting outliers are high-blank / still-soft cells — May and October 2025 on Transpac and Europe — where capacity discipline arrived after the market had already priced weakness.
-
-Treat these correlations as **descriptive on this tape**, not as structural elasticities. Weekly peak blanks smoothed into monthly averages mute the spikes that shippers actually felt when a single sailing disappeared from the booking screen.
-
-## Corridor scorecard
-
-| Corridor | Blank peak % | Typical blank % | Soft spot | Firm spot | Unit |
-| --- | ---: | ---: | ---: | ---: | --- |
-| Shanghai → USWC | 28 | ~9 | ~1,850 | ~6,800 | $/FEU |
-| Shanghai → USEC | 42 | ~10 | ~2,800 | ~9,500 | $/FEU |
-| Shanghai → N. Europe | 25 | ~8 | ~1,052 | ~4,400 | $/TEU |
-| Shanghai → Med | ~18 | ~7 | ~1,550 | ~4,950 | $/TEU |
-
-Read the table as a **family of maps**. USEC owns the blank-peak extreme in this sample. Europe owns the clearest soft-print coexistence with large seasonal blanks. USWC and Med sit between those poles. Firm 2026 prints (August-style USWC near **~$6,800/FEU** and USEC near **~$9,500/FEU** on WCI/SCFI-style paths) arrived with only **modest** blank shares — evidence that demand can reprice the market without a blank crisis.
-
-## When blanks work — and when they do not
-
-Blanks work best as a **short-horizon inventory tool**: remove sailings for a holiday week, a port congestion pocket, or a sudden booking cancellation wave. They work poorly as a substitute for **structural demand**. When importers defer cargo after a tariff shock, blanking 40% of USEC capacity stops some empty slots from sailing; it does not recreate the missing bookings. When Asia–Europe is oversupplied after cascade redeployments, blanking a quarter of FEWB capacity can still leave enough tonnage to keep SCFI Europe soft.
-
-August 2026-style firmness on Transpac — rates rising while blank shares stayed near high single digits — is the mirror case. Space tightened because cargo showed up, not because carriers cancelled half the string. Anyone watching only blank calendars misses the demand half of the clearing price.
-
-Redeployment complicates the story further. Capacity pulled from Transpac can reappear on Asia–Europe or Med strings within weeks, so a blank on one corridor is sometimes a **transfer**, not a net global cut. Blank-mix pies in the dashboard (Transpac vs Asia–Europe vs transatlantic shares of blanked sailings) keep that geography honest: who cancels where is not the same question as how much net TEU left the water.
-
-## Caveats and how to use this tape
-
-Several limits apply. SCFI is a **Shanghai-export spot survey**, not a global all-in contract index and not identical to Drewry WCI or booking-exchange prints. Blank percentages come from **schedule trackers** with differing universes (sailings vs TEU; announced vs executed). Monthly averages **smooth** peak weeks — the May USEC **42%** print is a weekly peak, not a monthly mean. Red Sea routing and canal constraints change effective capacity without appearing as “blanks.” Confidence tags in the data module mark disclosed tracker windows versus estimated/carried monthly paths.
-
-Use the dashboard to stress-test a claim, not to replace carrier advisories. If a procurement memo says "blanks will floor rates next month," ask which corridor, which blank share, and whether demand is pausing or merely seasonal. The 2025–2026 East–West tape says blanks are a real lever — and a frequently over-credited one.
-
-**Bottom line:** Peak Asia–USEC blanks near **42%** and Golden Week FEWB blanks near **25%** show carriers will cut sailings hard. Soft SCFI Europe near **$1,052/TEU** and double-digit FEU drops inside blank-heavy weeks show the market can still clear lower. Watch SCFI and blank share **together**, by lane — never as a single slogan.
-
-Sources:
-[Sea-Intelligence May 2025]: Sea-Intelligence — Transpacific blank-sailing analysis, May 2025 tariff-shock windows (via trade-press coverage). https://www.sea-intelligence.com
-[Drewry Blanks 2025]: Drewry — Capacity Insight blank-sailing tracker, 2025. https://www.drewry.co.uk/container-research
-[SSE SCFI]: Shanghai Shipping Exchange — Shanghai Containerized Freight Index weekly prints. https://en.sse.net.cn/indices/scfinew.jsp`,
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "The monthly rates and canceled-sailing shares were made by hand. The article showed rates falling in May 2025 when the Shanghai Containerized Freight Index rose sharply.",
+    },
   },
   {
     id: "correspondent-banking-corridor-retreat-2026",
