@@ -8937,7 +8937,7 @@ Construction and land loans saw the clearest change, from -3.7 to +15.5. Standar
 
 ## Late payments
 
-These are delinquency rates at all US commercial banks, as of the third quarter of each year.
+These are seasonally adjusted delinquency rates at all US commercial banks for the fourth quarter of 2019 and the third quarters of 2025 and 2026.
 
 | Loan type | 2019 Q4 | 2025 Q3 | 2026 Q3 |
 | --- | ---: | ---: | ---: |
@@ -9077,7 +9077,7 @@ A negative figure means a country exports more energy than it imports. Australia
 | System | Oil | Gas | Coal | Nuclear | Renewables |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | World | 32% | 24% | 26% | 4% | 15% |
-| China | 18% | 9% | 53% | 2% | 18% |
+| China | 18% | 9% | 53% | 2% | 17% |
 | United States | 38% | 34% | 8% | 8% | 12% |
 | EU-27 | 39% | 21% | 8% | 10% | 22% |
 | India | 27% | 6% | 57% | 1% | 9% |
@@ -10237,7 +10237,7 @@ Robot density counts the robots in use for every 10,000 people employed in manuf
 | World average | 152 |
 | Mexico | 64 |
 
-China ranks 19th. The IFR's China figure now uses employment data from that country's National Economic Census, so it should not be compared with the much higher figure published a year earlier.
+China ranks 19th. The IFR's China figure now uses employment data from that country's National Economic Census. [An IFR release in April 2026](https://ifr.org/ifr-press-releases/news/robot-density-surges-in-europe-asia-and-americas), using updated data from China's National Bureau of Statistics, put China at 166 robots per 10,000 workers in 2024, ranked 22nd.
 
 ## What comes next
 
@@ -10451,7 +10451,7 @@ U.S. Geological Survey, [Mineral Commodity Summaries 2026, graphite](https://pub
     excerpt: "Fed SA data for 2026 Q1: net charge-offs hit 3.84% on credit cards versus 0.17% on CRE. Delinquency headlines about office loans miss the loss ledger — cards still dominate realized bank credit costs.",
     content: `Banking commentary still orbits **commercial real estate**. Office vacancies, regional-bank CRE shares, and “extend and pretend” dominate the narrative. The Federal Reserve’s own charge-off table tells a different loss story. In **2026 Q1**, seasonally adjusted **net charge-offs** on credit cards were **3.84%** of average card loans. On commercial real estate loans booked in domestic offices, the same meter printed **0.17%**. Cards write off roughly **23×** what CRE does.
 
-Unlike our [CRE delinquency by bank size](/blog/bank-commercial-credit-research-2026) piece — which charts *past-due* rates and the top-100 vs smaller-bank split — this post focuses on **realized losses**: net charge-offs (charge-offs minus recoveries, annualized). Unlike our [household debt delinquency split](/blog/consumer-finance-markets-research-2026) — NY Fed borrower-side transitions — this is the **bank Call Report** loss ledger that hits provision expense and capital.
+Unlike our [bank lending roundup](/blog/bank-commercial-credit-research-2026), which charts *past-due* rates, this post focuses on **realized losses**: net charge-offs (charge-offs minus recoveries, annualized). Unlike our [household debt delinquency split](/blog/consumer-finance-markets-research-2026) — NY Fed borrower-side transitions — this is the **bank Call Report** loss ledger that hits provision expense and capital.
 
 ## The loss ledger, not the past-due headline
 
@@ -10492,7 +10492,7 @@ Plot each category’s **delinquency** against its **charge-off** and the CRE/re
 
 That scatter is the analytical heart of the post. **Delinquency rankings ≠ loss rankings.** CRE ranks near the middle of delinquency and near the bottom of charge-offs. Cards rank #1 on losses and near the top on delinquency. Commentators who treat “rising CRE delinquency” as synonymous with “banks are eating CRE losses at scale” are conflating two Fed tables that disagree on magnitude by an order of magnitude.
 
-Our [CRE size-split](/blog/bank-commercial-credit-research-2026) analysis showed the **100 largest banks** printing **higher** CRE delinquency than smaller banks — already a counter-narrative to the regional-bank-only story. Charge-offs add a second counter-narrative: even where CRE is past due, **realized industry losses remain small** relative to consumer credit.
+Charge-offs add a point that delinquency rates alone miss: even where CRE is past due, **realized industry losses remain small** relative to consumer credit.
 
 ## Who wins, who is exposed
 
@@ -10518,7 +10518,7 @@ Several developments would rewrite the interpretation. A **CRE charge-off breako
 
 In **2026 Q1**, US banks charged off credit cards at **3.84%** and CRE at **0.17%** — about a **23×** gap — while CRE delinquency (**1.56%**) still looks more alarming than CRE losses. Cards never leave the top of the charge-off ranking. The banking stress story that fits the Fed’s **loss** table is still **consumer revolving credit**, not office towers. Watch both meters; do not let the louder headline overwrite the quieter P&L.
 
-Related reading: [CRE delinquency by bank size](/blog/bank-commercial-credit-research-2026) and [household debt’s two-speed delinquency](/blog/consumer-finance-markets-research-2026).`,
+Related reading: [bank lending and late payments](/blog/bank-commercial-credit-research-2026) and [household debt’s two-speed delinquency](/blog/consumer-finance-markets-research-2026).`,
     category: "Finance",
     themeId: "bank-commercial-credit",
     imageUrl: "/images/finance-bank-loan-chargeoffs-2026-hero.png",

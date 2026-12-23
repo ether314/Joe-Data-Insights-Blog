@@ -951,3 +951,12 @@ Thirty-fourth round (research roundups, next three):
 | consumer-finance-markets-research-2026 | sound | left as is |
 | chokepoint-commodities-research-2026 | fixable | corrected the import reliance column and noted which totals leave out US output |
 | ai-compute-demand-research-2026 | sound | renamed one chart series so the two meanings of Everyone else differ |
+
+Thirty-fifth round (research roundups, next three):
+
+| Post | Verdict | Action |
+| --- | --- | --- |
+| industrial-robotics-research-2026 | fixable | replaced a wrong sentence about an earlier China robot density figure |
+| bank-commercial-credit-research-2026 | sound | corrected how one table is introduced |
+| energy-systems-research-2026 | fixable | corrected one cell |
+| bank-loan-chargeoffs-2026 | stale links | removed references to a bank-size split the linked post no longer has |
