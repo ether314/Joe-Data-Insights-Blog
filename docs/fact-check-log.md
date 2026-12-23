@@ -960,3 +960,12 @@ Thirty-fifth round (research roundups, next three):
 | bank-commercial-credit-research-2026 | sound | corrected how one table is introduced |
 | energy-systems-research-2026 | fixable | corrected one cell |
 | bank-loan-chargeoffs-2026 | stale links | removed references to a bank-size split the linked post no longer has |
+
+Thirty-sixth round (research roundups, next four):
+
+| Post | Verdict | Action |
+| --- | --- | --- |
+| fiscal-plumbing-research-2026 | sound | clarified one sentence |
+| geopolitics-institutions-research-2026 | tried, IMF figures unverifiable | added today's veto, linked the UN Library list and added a note |
+| migration-humanitarian-research-2026 | partly unverifiable | removed an untraced 2026 funding share and added a note |
+| ai-financing-research-2026 | fixable | corrected a bond description and two totals |

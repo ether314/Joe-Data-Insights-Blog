@@ -8868,7 +8868,7 @@ Total outlays were about $7.4 trillion. Net interest passed $1 trillion and was 
 | Both combined | 2034 | $2.44 trillion |
 | Medicare hospital insurance (Part A) | 2033 | |
 
-Running out of reserves does not mean payments stop. Income keeps arriving: the trustees estimate it would cover 78% of retirement and survivor benefits at the OASI date, or 83% of scheduled benefits if the two Social Security funds were combined.
+Running out of reserves does not mean payments stop. Income keeps arriving: the trustees estimate it would cover 78% of retirement and survivor benefits at the OASI date, or 83% of scheduled benefits from 2034 if the two Social Security funds were combined.
 
 ## Loans and guarantees
 
@@ -9325,15 +9325,15 @@ Five permanent members can each veto a substantive resolution. France and the Un
 | 2023 | 3 | 3 | 1 |
 | 2024 | 3 | 4 | 1 |
 | 2025 | 2 | 2 | 0 |
-| 2026 (to 30 Oct) | 0 | 3 | 2 |
+| 2026 (to 23 Dec) | 0 | 4 | 2 |
 
-From 2011 through 30 October 2026, Russia cast 38 vetoes, China 16 and the United States 12. A draft vetoed by two members counts once for each.
+From 2011 through 23 December 2026, Russia cast 39 vetoes, China 16 and the United States 12. A draft vetoed by two members counts once for each.
 
 ## Sources
 
-[IMF members' quotas and voting power](https://www.imf.org/en/about/executive-board/members-quotas), read through [a reproduction on Wikipedia](https://en.wikipedia.org/wiki/International_Monetary_Fund) because the IMF page refused automated access; [World Bank IBRD voting table](https://thedocs.worldbank.org/en/doc/a16374a6cee037e274c5e932bf9f88c6-0330032021/original/IBRDCountryVotingTable.pdf); [IMF DataMapper](https://www.imf.org/external/datamapper/PPPSH@WEO); [UN veto data](https://data.humdata.org/dataset/f67cf146-1cda-44e3-b468-2b086d85cb5a); [IMF paper on the consent extension](https://www.imf.org/en/publications/policy-papers/issues/2026/05/13/extension-of-the-period-for-consent-to-increase-quotas-under-the-sixteenth-general-review-576053).
+[IMF members' quotas and voting power](https://www.imf.org/en/about/executive-board/members-quotas), read through [a reproduction on Wikipedia](https://en.wikipedia.org/wiki/International_Monetary_Fund) because the IMF page refused automated access; [World Bank IBRD voting table](https://thedocs.worldbank.org/en/doc/a16374a6cee037e274c5e932bf9f88c6-0330032021/original/IBRDCountryVotingTable.pdf); [IMF DataMapper](https://www.imf.org/external/datamapper/PPPSH@WEO); [UN Library list of vetoes](https://research.un.org/en/docs/sc/quick/veto); [IMF paper on the consent extension](https://www.imf.org/en/publications/policy-papers/issues/2026/05/13/extension-of-the-period-for-consent-to-increase-quotas-under-the-sixteenth-general-review-576053).
 
-**Rewritten December 23, 2026:** an earlier version of this article had wrong veto counts for most years and GDP shares that did not match the IMF's data. It also described the quota increase as already done, and charted a reform path and seat groupings that no source had published. Those have been corrected or removed.`,
+**Rewritten December 23, 2026:** an earlier version of this article had wrong veto counts for most years and GDP shares that did not match the IMF's data. It also described the quota increase as already done, and charted a reform path and seat groupings that no source had published. Those have been corrected or removed. We have not been able to check the IMF figures against the IMF itself, which refuses our requests.`,
     category: "Politics",
     themeId: "geopolitics-institutions",
     imageUrl:
@@ -9805,7 +9805,7 @@ Every lever has incidence stories — workers vs firms, homeowners vs renters, p
 
 These are the twelve largest plans. Across all of them in the overview, donors gave $16.1 billion of $45.5 billion. The totals are our sum of figures in OCHA's Financial Tracking Service on December 23, 2026, and can still change as late money is recorded. When OCHA reported on 31 October 2025, the figure stood at 23.4%.
 
-For 2026, OCHA's latest overview puts funding at 45%. The appeal for 2027, launched on 7 December, asks for **$37 billion** to reach 148 million people.
+The appeal for 2027, launched on 7 December, asks for **$37 billion** to reach 148 million people.
 
 ## Where refugees are
 
@@ -9832,9 +9832,9 @@ Most displaced people never cross a border: they are displaced inside their own 
 
 ## Sources
 
-[UNHCR Global Trends](https://www.unhcr.org/global-trends) and [population data](https://api.unhcr.org/population/v1/population/); [UN News on Global Trends 2025](https://news.un.org/en/story/2026/06/1167693); [OCHA Financial Tracking Service](https://fts.unocha.org/); [OCHA on the 2027 appeal](https://www.unocha.org/news/un-and-partners-launch-37-billion-aid-appeal-2027-imploring-world-choose-solidarity).
+[UNHCR Global Trends](https://www.unhcr.org/global-trends) and [population data](https://api.unhcr.org/population/v1/population/); [UN News on Global Trends 2025](https://news.un.org/en/story/2026/06/1167693); [the Associated Press report of the displacement total](https://www.ctvnews.ca/world/article/nearly-118-million-people-were-displaced-by-conflict-and-persecution-last-year-un-says/); [OCHA Financial Tracking Service](https://fts.unocha.org/); [OCHA on the 2027 appeal](https://www.unocha.org/news/un-and-partners-launch-37-billion-aid-appeal-2027-imploring-world-choose-solidarity).
 
-**Rewritten December 23, 2026:** an earlier version of this article used a mid-2025 estimate as the 2025 total and a funding share from October 2025. Several host country figures, regional funding shares and one interpolated year were wrong, and some donor figures could not be checked. Those have been updated or removed.`,
+**Rewritten December 23, 2026:** an earlier version of this article used a mid-2025 estimate as the 2025 total and a funding share from October 2025. Several host country figures, regional funding shares and one interpolated year were wrong, and some donor figures could not be checked. Those have been updated or removed. We have not been able to recheck the host-country table, the history chart or the 73% and 67% shares against the UN Refugee Agency's data.`,
     category: "Politics",
     themeId: "migration-humanitarian",
     imageUrl: "/images/politics-migration-humanitarian-research-2026-v2-hero.png",
@@ -10086,7 +10086,7 @@ Microsoft still covered its spending with room to spare. Amazon and Oracle were 
 
 ## The bond market fills part of the gap
 
-The five sold **$288.5 billion** of SEC-registered bonds in 2026 up to 15 December, against $108.5 billion in all of 2025, according to Yield Theory's count. The total leaves out private deals, such as Amazon's $13 billion convertible notes, and bank loans.
+The five sold **$288.6 billion** of SEC-registered bonds in 2026 up to 15 December, against $108.4 billion in all of 2025, according to Yield Theory's count. Company rows below are rounded, so they may not add exactly to these totals. The total leaves out private deals, such as Amazon's $13 billion convertible notes, and bank loans.
 
 | Company | Bonds, 2025 | Bonds, 2026 to 15 Dec |
 | --- | ---: | ---: |
@@ -10100,7 +10100,7 @@ In July, Goldman Sachs had [forecast about $250 billion](https://finance.yahoo.c
 
 ## What it costs
 
-Borrowing was getting dearer by mid-year. A [Reuters analysis published in late July](https://www.channelnewsasia.com/business/hyperscaler-debt-binge-pushes-yields-up-investor-demand-cools-6286196) found that 78 of 91 comparable bonds issued by these companies in 2026 were trading at wider spreads than at issue. In July, S&P cut Oracle's rating to BBB-, one step above junk.
+Borrowing was getting dearer by mid-year. A [Reuters analysis published in late July](https://www.channelnewsasia.com/business/hyperscaler-debt-binge-pushes-yields-up-investor-demand-cools-6286196) found that 78 of 91 comparable bonds issued by these companies in 2026 were trading at higher yields than at issue. In July, S&P cut Oracle's rating to BBB-, one step above junk.
 
 Debt is not the only source. [FactSet reported](https://insight.factset.com/hyperscalers-tap-external-financing-as-ai-capex-outruns-cash-flow) that Alphabet priced an $84.75 billion share sale in June, of which $40 billion is a gradual market program mainly covering employee tax bills. It also found that new debt had risen from 9% of the five companies' capital spending in fiscal 2024 to 32% in the year to mid-2026, a balance-sheet shift from paying almost entirely out of cash flow.
 
