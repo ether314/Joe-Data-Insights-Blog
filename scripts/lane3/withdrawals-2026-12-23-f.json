@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-23",
+  "posts": [
+    {
+      "slug": "epa-pm2-5-smoke-days-versus-population-2026",
+      "title": "Withdrawn: Smoke days and the number of people exposed",
+      "reason": "The counts of people exposed to smoke were estimates presented as data. Our own recount from Environmental Protection Agency air quality records could not support totals near that size."
+    },
+    {
+      "slug": "global-5g-auction-proceeds-vs-coverage-2026",
+      "title": "Withdrawn: 5G auction prices and network coverage",
+      "reason": "The coverage figures were our own estimates presented as data, and the text and chart disagreed with each other."
+    }
+  ]
+}
