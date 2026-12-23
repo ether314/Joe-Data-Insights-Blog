@@ -863,6 +863,52 @@ Twenty-seventh round (older posts):
 | pit-homelessness-versus-rental-vacancy-in-large-cocs-2026 | fixable, incomplete panel and vacancy rates | rebuilt from HUD and Census |
 | sports-admissions-cpi-versus-median-weekly-earnings-2026 | history sound, headline quarter not traceable | rebuilt on 2019 to 2024 |
 
+Twenty-eighth round (older posts):
+
+| Post | Verdict | Action |
+| --- | --- | --- |
+| state-prison-population-versus-violent-crime-rates-2026 | sound with small errors; 2022 violent rates not checked | Hawaii rate, national path and source fixed |
+| stranded-spent-fuel-at-shutdown-reactor-sites-2026 | sound | one share fixed; note added on the Palisades restart |
+| streaming-video-cpi-versus-cable-and-satellite-tv-cpi-2026 | sound | month count in data fixed |
+| undergraduate-enrollment-versus-high-school-graduate-cohorts-2026 | stale headline | rebuilt through fall 2024 |
+| us-caffeine-drink-disappearance-versus-beverage-cpi-2026 | wrong price series | rewritten with the right series; soft drink volumes removed |
+| us-billion-dollar-weather-disasters-ms94skof | duplicate with wrong yearly figures | merged into the other copy with a 301 |
+| us-billion-dollar-weather-disasters-2026 | duplicate target | rebuilt from the NOAA event file |
+
+Twenty-ninth round (last of the older posts):
+
+| Post | Verdict | Action |
+| --- | --- | --- |
+| us-pet-owning-households-versus-veterinary-cpi-2026 | fixable, mixed bases and unchecked history | rebuilt on 1998 to 2024 |
+| us-spent-fuel-in-wet-pools-versus-dry-cask-inventory-2026 | fixable, invented 2010 to 2020 points | rebuilt from the end-2024 inventory |
+| uscis-n-400-pending-forms-versus-completions-2026 | invented field office figures | rewritten from USCIS files |
+| usda-honey-bee-colony-loss-versus-almond-pollination-acres-2026 | stale, conclusion reversed | rebuilt through 2025-26 |
+| usps-cost-coverage-by-product-class-2026 | wrong values for FY2021 to FY2023 | rebuilt from the PRC report |
+| usps-first-class-decline-versus-shipping-packages-2026 | stale | rebuilt FY2019 to FY2026 |
+| va-disability-claims-pending-versus-average-days-to-complete-2026 | real data, small errors | rebuilt from 16 weekly reports |
+
+Thirtieth round (posts the first check list missed):
+
+| Post | Verdict | Action |
+| --- | --- | --- |
+| us-brokerage-fintech-investing-bonuses | 663 rows with no source, one checked offer wrong | withdrawn |
+| global-ai-data-center-build-tracker | not supported, no source links, double counting | withdrawn |
+| major-ai-brands-token-consumption-2022-2026 | comparison mostly estimates | rewritten on Google quarterly statements |
+| global-last-mile-delivery-robotics-2026 | untraced totals | rewritten on China Daily figures |
+| ai-gpu-packaging-memory-bottleneck-2025 | forecasts shown as results, contradicted itself | rebuilt from TrendForce |
+| goldman-sachs-ai-capex-chips-data-centers-2027-2028 | core correct, supplier table unchecked | unchecked tables removed |
+
+Thirty-first round (posts the first check list missed):
+
+| Post | Verdict | Action |
+| --- | --- | --- |
+| global-electricity-generation-mix-2024 | wrong country count and low-carbon sum | rebuilt on 2025 data |
+| china-us-india-gdp-30-years | mixed dollar bases, wrong peak and per-person gap | rebuilt from World Bank data |
+| irena-renewable-capacity-record-2024 | stale record claim | rebuilt through 2025 |
+| money-market-funds-vs-deposits-2026 | central claim wrong | rebuilt from OFR and H.8 |
+| phosphate-fertilizer-export-dependence-2026 | volume chart contradicted its source | rebuilt from TFI |
+| bank-loan-chargeoffs-2026 | sound for 2026 Q1 | left as is |
+
 Also rewrote the key takeaways on seven earlier corrected posts, which still showed the old figures.
 
 132 near-duplicate sequel posts were redirected (301, firebase.json) into the 20 main articles, with the owner's approval.

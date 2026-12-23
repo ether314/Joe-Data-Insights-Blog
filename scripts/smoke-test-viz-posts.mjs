@@ -60,7 +60,7 @@ const POSTS = [
   },
   {
     slug: "usda-honey-bee-colony-loss-versus-almond-pollination-acres-2026",
-    marker: "Winter loss vs almond acres",
+    marker: "Honey bee losses and almond acres",
     forbidden: "Loading interactive charts",
   },
   {
@@ -70,7 +70,7 @@ const POSTS = [
   },
   {
     slug: "uscis-n-400-pending-forms-versus-completions-2026",
-    marker: "Headline — pending 393,563 → 648,583",
+    marker: "Citizenship applications awaiting decision",
     forbidden: "Loading interactive charts",
   },
   {
@@ -80,7 +80,7 @@ const POSTS = [
   },
   {
     slug: "va-disability-claims-pending-versus-average-days-to-complete-2026",
-    marker: "Pending vs days-to-complete",
+    marker: "VA disability claims and backlog",
     forbidden: "Loading interactive charts",
   },
   {
@@ -105,7 +105,7 @@ const POSTS = [
   },
   {
     slug: "undergraduate-enrollment-versus-high-school-graduate-cohorts-2026",
-    marker: "Undergrad headcount vs HS graduate cohort",
+    marker: "Undergraduates and high school completers",
     forbidden: "Loading interactive charts",
   },
   {
@@ -160,7 +160,7 @@ const POSTS = [
   },
   {
     slug: "us-pet-owning-households-versus-veterinary-cpi-2026",
-    marker: "Pet households vs veterinary CPI",
+    marker: "Vet prices and pet ownership",
     forbidden: "Loading interactive charts",
   },
   {
@@ -175,7 +175,7 @@ const POSTS = [
   },
   {
     slug: "us-caffeine-drink-disappearance-versus-beverage-cpi-2026",
-    marker: "Gallons and pounds versus beverage CPI",
+    marker: "Coffee supply and drink prices",
     forbidden: "Loading interactive charts",
   },
   {
@@ -256,7 +256,7 @@ const POSTS = [
   },
   {
     slug: "us-spent-fuel-in-wet-pools-versus-dry-cask-inventory-2026",
-    marker: "Pool 42,037 vs dry 48,926 MTiHM",
+    marker: "Spent fuel in pools and dry casks",
     forbidden: "Loading interactive charts",
   },
   {
@@ -271,7 +271,7 @@ const POSTS = [
   },
   {
     slug: "usps-cost-coverage-by-product-class-2026",
-    marker: "Cost coverage % by class",
+    marker: "Postal cost coverage by class",
     forbidden: "Loading interactive charts",
   },
   {
@@ -296,7 +296,7 @@ const POSTS = [
   },
   {
     slug: "usps-first-class-decline-versus-shipping-packages-2026",
-    marker: "Piece mix vs revenue mix",
+    marker: "First-Class Mail and packages",
     forbidden: "Loading interactive charts",
   },
   {
@@ -690,23 +690,13 @@ const POSTS = [
     forbidden: "Loading interactive charts",
   },
   {
-    slug: "global-ai-data-center-build-tracker",
-    marker: "Tracked sites",
-    forbidden: "Loading interactive charts",
-  },
-  {
     slug: "china-us-india-gdp-30-years",
-    marker: "The Great Divergence",
+    marker: "China, India and the U.S. since 1995",
     forbidden: "Loading interactive charts",
   },
   {
     slug: "us-industrial-subsidies-vs-tariffs-30-years",
     marker: "Total market support vs customs duties",
-    forbidden: "Loading interactive charts",
-  },
-  {
-    slug: "us-brokerage-fintech-investing-bonuses",
-    marker: "programs",
     forbidden: "Loading interactive charts",
   },
   {
@@ -716,7 +706,7 @@ const POSTS = [
   },
   {
     slug: "global-electricity-generation-mix-2024",
-    marker: "Generation mix by source",
+    marker: "Where the world's electricity came from",
     forbidden: "Loading interactive charts",
   },
   {
@@ -726,12 +716,12 @@ const POSTS = [
   },
   {
     slug: "ai-gpu-packaging-memory-bottleneck-2025",
-    marker: "CoWoS packaging",
+    marker: "AI memory and packaging",
     forbidden: "Loading interactive charts",
   },
   {
     slug: "major-ai-brands-token-consumption-2022-2026",
-    marker: "June 2026 provider comparison",
+    marker: "Tokens through Google's model APIs",
     forbidden: "Loading interactive charts",
   },
   {
@@ -741,12 +731,12 @@ const POSTS = [
   },
   {
     slug: "global-last-mile-delivery-robotics-2026",
-    marker: "Fleet size by company",
+    marker: "China's driverless delivery vehicles",
     forbidden: "Loading interactive charts",
   },
   {
     slug: "goldman-sachs-ai-capex-chips-data-centers-2027-2028",
-    marker: "Baseline AI capex by layer",
+    marker: "A scenario for AI spending",
     forbidden: "Loading interactive charts",
   },
   {
@@ -771,12 +761,12 @@ const POSTS = [
   },
   {
     slug: "phosphate-fertilizer-export-dependence-2026",
-    marker: "Top-3 exporter share",
+    marker: "Who exports phosphate fertilizer",
     forbidden: "Loading interactive charts",
   },
   {
     slug: "us-billion-dollar-weather-disasters-2026",
-    marker: "Adaptation economics",
+    marker: "Billion-dollar weather disasters",
     forbidden: "Loading interactive charts",
   },
   {
@@ -791,7 +781,7 @@ const POSTS = [
   },
   {
     slug: "irena-renewable-capacity-record-2024",
-    marker: "renewable",
+    marker: "Renewable power capacity through 2025",
     forbidden: "Loading interactive charts",
   },
   {
@@ -801,7 +791,7 @@ const POSTS = [
   },
   {
     slug: "money-market-funds-vs-deposits-2026",
-    marker: "money market",
+    marker: "Money market funds and bank deposits",
     forbidden: "Loading interactive charts",
   },
   {

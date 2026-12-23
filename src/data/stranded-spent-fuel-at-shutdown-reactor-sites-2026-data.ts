@@ -16,7 +16,7 @@
  *   consolidated interim storage acceptance as of report date).
  *
  * Headline: 20 all-shutdown (Group A) sites still hold ~12,310 MTU of SNF on
- * site; 17 of those are dry-storage-only (A1). Seven EIA-flagged ISFSI-only LWR
+ * site; 18 of those are dry-storage-only (A1). Six EIA-flagged ISFSI-only LWR
  * licenses account for ~1,729 MTU of the oldest stranded inventory.
  */
 
@@ -80,7 +80,7 @@ export const HEADLINE = {
 };
 
 export const ANALYTICS = {
-  shareOfNationalMtuPct: 13.5, // 12310 / 90963 ≈ 13.5% of NPR site total (Table 2.5)
+  shareOfNationalMtuPct: 13.6, // 12310 / (90963 - 674 away from reactors) (Table 2.5)
   a1ShareOfGroupAMtuPct: 78.7, // 9683 / 12310
   pre2000A1Mtu: 2815,
   post2000A1Mtu: 6868,

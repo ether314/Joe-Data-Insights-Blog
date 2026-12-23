@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-23",
+  "posts": [
+    {
+      "slug": "us-brokerage-fintech-investing-bonuses",
+      "title": "Withdrawn: US finance referral programs",
+      "reason": "The table of 663 referral offers gave no source for any row, offers change often, and at least one we checked was wrong."
+    },
+    {
+      "slug": "global-ai-data-center-build-tracker",
+      "title": "Withdrawn: AI data center tracker",
+      "reason": "No site in the tracker had a source link, some capacity was counted twice, and the totals could not be traced."
+    }
+  ]
+}

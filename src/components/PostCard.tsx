@@ -2,19 +2,11 @@ import Link from "next/link";
 import type { Post } from "@/types/post";
 import { formatPostDate } from "@/lib/utils";
 import { PostImage } from "./PostImage";
-import { BrokerageBonusesThumbnail } from "./visualizations/BrokerageBonusesThumbnail";
-import { AiDataCentersThumbnail } from "./visualizations/AiDataCentersThumbnail";
-import { GdpPostThumbnail } from "./visualizations/GdpPostThumbnail";
 import { CcpNomenklaturaThumbnail } from "./visualizations/CcpNomenklaturaThumbnail";
 import { ChinaFiscalRevenueThumbnail } from "./visualizations/ChinaFiscalRevenueThumbnail";
 import { SubsidiesTariffsThumbnail } from "./visualizations/SubsidiesTariffsThumbnail";
-import { ElectricityGenerationMixThumbnail } from "./visualizations/ElectricityGenerationMixThumbnail";
 import { RefugeeHostingBurdenThumbnail } from "./visualizations/RefugeeHostingBurdenThumbnail";
-import { AiPackagingBottleneckThumbnail } from "./visualizations/AiPackagingBottleneckThumbnail";
-import { AiTokenConsumptionThumbnail } from "./visualizations/AiTokenConsumptionThumbnail";
 import { DeflationaryGrowth2025Thumbnail } from "./visualizations/DeflationaryGrowth2025Thumbnail";
-import { LastMileDeliveryRoboticsThumbnail } from "./visualizations/LastMileDeliveryRoboticsThumbnail";
-import { GoldmanSachsAiCapexThumbnail } from "./visualizations/GoldmanSachsAiCapexThumbnail";
 
 interface PostCardProps {
   post: Post;
@@ -51,17 +43,8 @@ function PostThumbnail({
     );
   }
 
-  if (post.visualization === "gdp-analysis") {
-    return <GdpPostThumbnail />;
-  }
   if (post.visualization === "subsidies-tariffs") {
     return <SubsidiesTariffsThumbnail />;
-  }
-  if (post.visualization === "brokerage-bonuses") {
-    return <BrokerageBonusesThumbnail />;
-  }
-  if (post.visualization === "ai-data-centers") {
-    return <AiDataCentersThumbnail />;
   }
   if (post.visualization === "ccp-nomenklatura") {
     return <CcpNomenklaturaThumbnail />;
@@ -69,26 +52,11 @@ function PostThumbnail({
   if (post.visualization === "china-fiscal-revenue") {
     return <ChinaFiscalRevenueThumbnail />;
   }
-  if (post.visualization === "electricity-generation-mix") {
-    return <ElectricityGenerationMixThumbnail />;
-  }
   if (post.visualization === "refugee-hosting-burden") {
     return <RefugeeHostingBurdenThumbnail />;
   }
-  if (post.visualization === "ai-packaging-bottleneck") {
-    return <AiPackagingBottleneckThumbnail />;
-  }
-  if (post.visualization === "ai-token-consumption") {
-    return <AiTokenConsumptionThumbnail />;
-  }
   if (post.visualization === "deflationary-growth-2025") {
     return <DeflationaryGrowth2025Thumbnail />;
-  }
-  if (post.visualization === "last-mile-delivery-robotics") {
-    return <LastMileDeliveryRoboticsThumbnail />;
-  }
-  if (post.visualization === "goldman-sachs-ai-capex") {
-    return <GoldmanSachsAiCapexThumbnail />;
   }
   return (
     <PostImage

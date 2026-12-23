@@ -640,95 +640,58 @@ U.S. Bureau of Labor Statistics consumer price index, series for [insurance](htt
     id: "usda-honey-bee-colony-loss-versus-almond-pollination-acres-2026",
     slug: "usda-honey-bee-colony-loss-versus-almond-pollination-acres-2026",
     title:
-      "Winter Colony Loss Hit 40% as Almond Acres Still Need ~2.8M Rented Hives",
+      "Charted: Honey Bee Winter Losses Eased After a Record Year",
     excerpt:
-      "BIP/AIA winter loss reached 40.2% in 2024–25 while California almond bearing acres held near 1.39 million. At a conventional 2 colonies per acre, implied hive demand (~2.78M) now exceeds the USDA Jan-1 U.S. stock (~2.63M).",
+      "Beekeepers lost an estimated 30.3% of colonies over winter 2025–26, against 40.2% a year earlier.",
     category: "Food & Agriculture",
     themeId: "usda-honey-bee-colonies",
     imageUrl:
-      "/images/food-agriculture-usda-honey-bee-colony-loss-versus-almond-pollination-acres-2026-hero.png",
+      "/images/food-agriculture-usda-honey-bee-colony-loss-versus-almond-pollination-acres-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic almond orchard rows meeting migratory hive stacks, amber acreage area and rose winter-loss line overlay, Visual Capitalist-style editorial thumbnail",
+      "Bar chart of honey bee colony losses in two survey years",
     publishedAt: "2026-08-30T20:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization:
       "usda-honey-bee-colony-loss-versus-almond-pollination-acres-2026",
     layout: "default",
     format: "explainer",
-    content: `Every February, California's Central Valley becomes the largest temporary livestock market in American agriculture. Almond bloom still depends on rented honey bee colonies trucked in from across the country. The interactive dashboard above asks a narrow question with two public clocks: **how high are winter and annual colony loss rates**, and **how large is the almond acreage that still needs those rented hives**?
+    content: `U.S. beekeepers lost an estimated **30.3%** of their honey bee colonies over the winter of 2025–26, down from a record **40.2%** a year earlier.
 
-The latest prints do not line up comfortably. The 2024–25 national survey from Auburn University and the Apiary Inspectors of America (continuing the Bee Informed Partnership / AIA loss series) estimated **40.2%** winter loss and **55.6%** annual loss — record or near-record mortality rates. USDA NASS, meanwhile, put California **bearing almond acres at 1.39 million** for the 2025 crop. At the industry's conventional stocking rate of about **two colonies per acre**, that acreage implies roughly **2.78 million** hives for a single crop. USDA NASS counted only about **2.63 million** U.S. colonies on January 1, 2025 for operations with five or more colonies. Loss rates and pollination demand are not the same series — but they now collide in the same winter window.
+## Losses in the last two survey years
 
-## Two clocks that share one February
+| Share of colonies lost, % | 2024–25 | 2025–26 |
+| --- | ---: | ---: |
+| Summer | 28.3 | 23.3 |
+| Winter | 40.2 | 30.3 |
+| Full year | 55.6 | 39.9 |
 
-Colony **loss rates** from BIP / AIA are mortality rates, not population change. Beekeepers can lose a third of their stock over winter and still enter almond bloom with a rebuilt inventory if they split, buy packages, or import queens aggressively in the preceding months. High loss therefore does not automatically mean fewer colonies on January 1 — it means more replacement work, more cash burn, and more fragile logistics before the first Nonpareil flowers open.
+A survey year runs from April to April. The figures come from beekeepers who answer a voluntary survey, and have wide margins of error. A loss rate is a death rate, not the change in the number of colonies, because beekeepers replace lost colonies.
 
-Almond **bearing acres** are a slower clock. USDA NASS California almond tables show bearing acreage climbing from **950,000** in 2015 to **1.39 million** by 2025 — about a **46%** increase in a decade. Nonbearing plantings have slowed from the mid-2010s boom, but the bearing base that must be pollinated each February remains near its peak. Conventional mature orchards still budget roughly **two hives per acre**; heavier set targets and older varieties can push toward **2.5**. Newer self-fertile plantings can lean lower, which is why the dashboard's stocking ladder shows **1.5 / 2.0 / 2.5** scenarios rather than a single official "hive census."
+## The number of colonies
 
-The policy and market question is whether **rising acreage that still needs rented bees** is compatible with **winter loss rates that keep clearing the ~20–22% "acceptable" threshold** beekeepers themselves report in the same surveys.
+| First day of | Colonies, millions |
+| --- | ---: |
+| Jan 2025 | 2.64 |
+| Apr 2025 | 2.88 |
+| Jul 2025 | 3.12 |
+| Oct 2025 | 2.95 |
+| Jan 2026 | 2.81 |
+| Apr 2026 | 2.84 |
 
-## Winter loss versus the almond acreage ramp
+The U.S. Department of Agriculture counts operations with five or more colonies. The January 2026 count, 2.81 million, was 6% higher than a year before.
 
-Pair each winter season with the almond bloom that follows:
+## Almonds
 
-| Bloom year | Winter season | Winter loss | Annual loss | CA bearing acres (000s) | Implied demand @ 2/acre (M) | U.S. Jan-1 colonies (M) | Demand / stock |
-| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2016 | 2015-16 | 28.1% | 40.5% | 970 | 1.94 | 2.59 | 75% |
-| 2018 | 2017-18 | 30.7% | 40.1% | 1,090 | 2.18 | 2.64 | 83% |
-| 2019 | 2018-19 | 37.7% | 40.4% | 1,180 | 2.36 | 2.67 | 88% |
-| 2021 | 2020-21 | 33.5% | 50.8% | 1,310 | 2.62 | 2.92 | 90% |
-| 2023 | 2022-23 | 37.4% | 48.2% | 1,380 | 2.76 | 2.70 | 102% |
-| 2024 | 2023-24 | 37.3% | 55.1% | 1,380 | 2.76 | 2.67 | 103% |
-| 2025 | 2024-25 | 40.2% | 55.6% | 1,390 | 2.78 | 2.63 | 106% |
+California's bearing almond acreage was initially estimated at **1,385,870** acres for 2026, below 1,401,097 in 2025. The Almond Board called it the first fall in decades.
 
-Two patterns stand out. First, **winter loss is volatile** — 21–23% troughs in 2016–17 and 2019–20, then 37%+ peaks in 2018–19, 2022–23, 2023–24, and a new high at **40.2%** in 2024–25. Second, **almond acres are not volatile downward**. Even after soft almond prices in 2022–23 and grower removals of some young plantings, bearing acres stayed glued near **1.38–1.39 million**. The dual-axis panel in the dashboard makes the asymmetry visible: the rose loss line spikes and dips; the teal acreage area only ratchets up.
+If growers rent two colonies per acre, which is a common working assumption and not a measured figure, those acres would need about 2.77 million colonies. That is close to the whole January count.
 
-## When implied demand crossed the national stock
+## Sources
 
-Hive demand here is a **scenario**, not a USDA contract count. Multiply bearing acres by two colonies per acre and you get a February labor ask. Compare that ask with NASS January 1 colony inventories for operations with five or more colonies — the commercial and serious sideline universe that actually moves for almonds.
+Apiary Inspectors of America survey results for [2025–26](https://apiaryinspectors.org/US-beekeeping-survey-25-26) and [2024–25](https://apiaryinspectors.org/US-beekeeping-survey-24-25). USDA National Agricultural Statistics Service, [Honey Bee Colonies](https://esmis.nal.usda.gov/sites/default/release-files/796006/hcny0726.txt). Almond Board of California, [acreage release](https://www.almonds.org/about-us/press-room/bearing-almond-acreage-drops-first-time-decades), using Land IQ estimates.
 
-Through the late 2010s, implied demand usually sat **under** the national Jan-1 stock: about **75–90%** of inventory. From the **2022–23** season onward, the ratio flips above **100%**. That does not mean California literally needs every U.S. colony. It means the conventional stocking math for one crop now exceeds the published national commercial inventory on the date that matters for bloom logistics. Migratory colonies that NASS attributes to California in January are already mostly almond-bound; colonies still sitting in the Dakotas, Florida, or Texas have to move, and replacements after a 40% winter must be built before trucks roll.
-
-The demand-versus-stock panel plots both levels and the share line. The share crossing 100% is the visual headline: almond acres kept their claim on the national hive pool even as loss rates made that pool more expensive to maintain.
-
-## Annual loss is the quieter, harder number
-
-Winter gets the press. **Annual** loss — April to April — is often worse because summer mortality compounds with winter. AIA's 2023–24 survey put annual loss at **55.1%**, then called 2024–25 at **55.6%**. BIP's 2020–21 print was already **50.8%**. Those rates do not mean the national colony count halves each year; they mean commercial operators are continuously replacing stock through splits, packages, and nucs. Replacement capacity is finite, especially when queens, labor, and feed costs jump in the same seasons Varroa and viruses spike.
-
-For almond desks, annual loss matters because it shapes **how many colonies enter fall** — and therefore how brutal the winter rebuild must be before February contracts. A 55% annual mortality environment with 1.39 million bearing acres is a different risk regime from a 40% annual environment with 950,000 acres a decade earlier.
-
-## Stocking rates still decide the gap
-
-Not every acre needs two hives forever. Self-fertile varieties and thinner bloom sets can cut demand. The stocking ladder panel holds 2025 acres fixed and varies colonies per acre:
-
-- **1.5 / acre** → about **2.09M** colonies (~79% of Jan-1 stock)
-- **2.0 / acre** → about **2.78M** (~106%)
-- **2.5 / acre** → about **3.48M** (~132%)
-
-Self-fertile adoption is real but incomplete. As long as the bearing base is dominated by varieties that still rent bees at conventional rates, the **2.0** scenario remains the planning default growers and brokers use. The ladder is there to show how sensitive the "shortage" narrative is to agronomy, not to declare a hard physical shortfall.
-
-## What the scatter does not prove
-
-Plot winter (or annual) loss against almond acres and you will see later years clustering at high acres and high loss. That is **not** evidence that almond acres *cause* colony loss. Almond bloom is a concentrated pesticide, forage, and transport stress window, and researchers debate its contribution relative to Varroa, viruses, nutrition, and weather. This post does not estimate a causal elasticity. It documents **coincidence under constraint**: the crop that rents the largest share of U.S. commercial colonies is near peak acreage in the same winters when survey mortality is near peak.
-
-Treat the scatter as a risk map for logistics desks — high-acre, high-loss years are the ones where pollination pricing and trucking scramble hardest — not as a regression claim.
-
-## Caveats and source boundaries
-
-Several boundaries keep the story honest:
-
-1. **BIP / AIA loss rates are survey totals**, not a census. Coverage is a minority of colonies (often mid-teens percent of the honey-producing inventory). Bootstrapped confidence intervals are wide in recent years.
-2. **NASS Honey Bee Colonies** covers operations with **five or more** colonies and uses a different questionnaire than BIP. Jan-1 totals are the right stock anchor for commercial logistics, but they are not identical to BIP's "colonies at risk" denominators.
-3. **Implied hive demand** assumes a uniform 2 colonies per acre. Actual contracts vary by variety, bloom density, and grower preference. Self-fertile acres pull the true aggregate below the 2.0 line; heavy-set contracts push it above.
-4. **Loss ≠ inventory decline.** High mortality with aggressive replacement can leave Jan-1 counts roughly flat — which is exactly what the long NASS series shows around **2.6–2.9 million**. The stress shows up in costs and fragility, not always in the headline colony total.
-5. **California acres are not national pollination demand.** Almonds dominate the February peak, but other crops rent bees later. This piece isolates almonds because they set the winter bottleneck.
-
-Sources for the dashboard and table: USDA NASS California Almond Forecast (May 2025 acreage), USDA NASS Honey Bee Colonies reports (Jan-1 inventories), and BIP / AIA published national total loss rates through the 2024–25 survey.
-
-## Why the dual series still matters
-
-If winter loss had drifted back toward the long-run average near **29%** while acres held, the story would be "expensive but manageable replacement." If acres had rolled over while losses spiked, the story would be "beekeeping stress without a growing February ask." The uncomfortable case is the one in the data: **acres near peak, losses at records, and a 2-per-acre demand scenario that now exceeds the published Jan-1 national stock**. That is the chart pair the dashboard is built to keep in view — not as panic copy, but as a measurable tension between a perennial crop's pollination math and a livestock system that must remake itself every year before the first almond bloom.
-`,
+**Corrected December 23, 2026:** an earlier version stopped at 2024–25 and said almond acreage only rises.`,
   },
   {
     id: "domestic-passenger-yield-versus-load-factor-2026",
@@ -813,86 +776,58 @@ Bureau of Transportation Statistics, [domestic load factor, all U.S. and foreign
     id: "uscis-n-400-pending-forms-versus-completions-2026",
     slug: "uscis-n-400-pending-forms-versus-completions-2026",
     title:
-      "N-400 Backlog: Pending Naturalization Forms Hit 660k as Quarterly Completions Lag Receipts",
+      "Charted: 826,000 Citizenship Applications Were Awaiting a Decision",
     excerpt:
-      "USCIS civilian N-400 pending inventory climbed from 393,563 in FY2024 Q1 to 648,583 by FY2026 Q2 — a 65% rise — while quarterly completions in that window repeatedly fell short of receipts and median processing time stretched from 4.7 to 7.4 months.",
+      "Pending civilian applications rose from 524,972 in September 2025 to 826,104 in September 2026 as quarterly decisions fell.",
     category: "Politics",
     themeId: "uscis-naturalization-backlog",
     imageUrl:
-      "/images/politics-uscis-n-400-pending-forms-versus-completions-2026-hero.png",
+      "/images/politics-uscis-n-400-pending-forms-versus-completions-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic USCIS naturalization queue with rising amber pending bars and teal completion flow lines, Visual Capitalist-style editorial data visualization",
+      "Bar chart of citizenship applications awaiting a decision by quarter",
     publishedAt: "2026-08-31T06:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "uscis-n-400-pending-forms-versus-completions-2026",
     layout: "default",
-    content: `Every naturalization story eventually lands on Form N-400 — the Application for Naturalization. For applicants, the form is a threshold: English and civics tests, biometrics, interviews, and the oath ceremony. For agency desks, it is inventory math. **Receipts** add cases to the queue. **Completions** — USCIS counts approvals and denials together in its quarterly workload tables — remove them. **Pending** is the stock left at the end of each fiscal quarter.
+    content: `On September 30, 2026, **826,104** civilian applications for U.S. citizenship were awaiting a decision, up from **524,972** a year earlier. U.S. Citizenship and Immigration Services (USCIS) decided **58,453** in the latest quarter and received **155,074**.
 
-The question this cut asks is blunt: **did pending N-400 inventory fall as completions rose, or are receipts still filling the queue?** On the eight quarters USCIS published in its FY2026 Q2 workload file, the answer is the second story. Civilian pending climbed from **393,563** at FY2024 Q1 to **648,583** at FY2026 Q2 — a **65%** increase and the highest point in that published series. Total pending including military naturalization categories reached **660,692**. Quarterly completions in FY2026 Q2 (**95,990** civilian) trailed receipts (**135,586**). Median processing time stretched from **4.7** months at FY2024 Q4 to **7.4** months at FY2026 Q2. The interactive dashboard above maps the dual path of pending versus completions, receipts-versus-outflows flow, military stack, annual fiscal-year context, processing-month drift, a field-office scatter cloud, and denial-share composition so readers can see when the queue drained — and when it refilled anyway.
+## Five quarters
 
-## Two clocks that do not always agree
-
-Pending inventory and quarterly completions are related but not synchronized. A quarter with strong completions can still leave pending higher if receipts arrive faster. Conversely, completions can dip while pending inches up because cases age in place awaiting interview slots, security checks, or post-adjudicative updates.
-
-USCIS publishes N-400 workload in its **Immigration and Citizenship Data** quarterly extracts — the same files Congress mandated in the Consolidated Appropriations Act reporting line for form-level receipts, approvals, denials, pending counts, and processing times. The FY2026 Q2 file (quarterly_all_forms_fy2026_q2_v1.xlsx) carries eight fiscal quarters for civilian Application for Naturalization, from FY2024 Q1 through FY2026 Q2. (FY2024 Q2 is absent from that published slice — a gap readers should note when comparing year-over-year quarters.)
-
-| Fiscal quarter | Received | Completions | Pending | Median processing |
+| Quarter | Received | Decided | Pending at end | Median months to decide |
 | --- | ---: | ---: | ---: | ---: |
-| FY2024 Q1 | 191,731 | 196,401 | 393,563 | 5.2 mo |
-| FY2024 Q4 | 271,180 | 220,503 | 507,412 | 4.7 mo |
-| FY2025 Q3 | 245,879 | 260,025 | 519,918 | 5.5 mo |
-| FY2026 Q2 | 135,586 | 95,990 | 648,583 | 7.4 mo |
+| Jul–Sep 2025 | 236,898 | 233,528 | 524,972 | 5.7 |
+| Oct–Dec 2025 | 247,840 | 161,618 | not available | not available |
+| Jan–Mar 2026 | 135,586 | 95,984 | 648,583 | 7.4 |
+| Apr–Jun 2026 | 140,179 | 67,565 | 727,371 | 9.5 |
+| Jul–Sep 2026 | 155,074 | 58,453 | 826,104 | 12.1 |
 
-The table’s asymmetry is the headline. Only **FY2024 Q3** and **FY2025 Q3** show completions materially above receipts in the civilian series. **FY2024 Q4** is the inflection: receipts jumped to **271,180** while completions slid to **220,503**, draining net capacity and pushing pending above half a million. After that, pending never retreated below **519,918**, even when individual quarters cleared more cases than they received.
+"Decided" counts approvals and denials. We derived the October to December 2025 receipts and decisions from the year-to-date columns of the next report, and have no pending count for that quarter. Military applications are counted separately: 14,471 were pending on September 30, 2026.
 
-## Annual context: record receipts, softer completions
+## Field offices with the most pending
 
-Quarterly files tell the near-term plumbing. USCIS’s **FY2024 Annual Statistical Report** anchors the longer fiscal-year arc. Agency-wide, USCIS received about **994,100** N-400 filings in FY2024 — **166,500** more than FY2023 — while completing roughly **903,600**, down **74,500** from the prior year. Persons actually naturalized totaled **818,500** in FY2024 versus **878,500** in FY2023, with military naturalizations rising to about **16,300**.
+| Field office | Civilian applications pending, September 30, 2026 |
+| --- | ---: |
+| Dallas | 33,459 |
+| Houston | 32,766 |
+| Chicago | 26,763 |
+| San Jose | 25,878 |
+| San Francisco | 21,434 |
+| Philadelphia | 21,219 |
+| San Antonio | 20,397 |
+| Atlanta | 20,348 |
+| Newark | 20,319 |
+| Seattle | 20,204 |
+| New York | 19,997 |
+| Boston | 19,424 |
 
-That annual pattern mirrors the quarterly stock story: **FY2022** remains the recent peak for completions (**1,075,700**) against **781,200** receipts — a clearance rate above 130% that would shrink any queue if sustained. By FY2024, receipts outran completions again. The annual panel in the dashboard plots receipts, completions, and naturalized persons for FY2020–FY2024 so readers can see the post-pandemic surge and the more recent softening without mistaking one strong quarter for a structural fix.
+A large office handles more applications, so a high count does not by itself mean a longer wait. The file gives no processing time by office.
 
-Receipts respond to eligibility waves — permanent residents who waited the statutory period, mid-decade surges in green-card grants, election-cycle citizenship drives, and fee-policy changes. Completions respond to adjudicator headcount, interview capacity, field-office geography, and policy shifts on interview waivers and evidence requests. When those two response curves diverge, pending is where the tension shows up first.
+## Sources
 
-## Receipts still win most quarters
+USCIS quarterly reports: [all forms, July to September 2026](https://www.uscis.gov/sites/default/files/document/data/quarterly_all_forms_fy2026_q4_v1.xlsx), with earlier quarters in the matching files, and [naturalization applications by field office](https://www.uscis.gov/sites/default/files/document/data/n400_performance_data_fy2026_q4_v1.xlsx).
 
-The flow-balance view is the mechanical heart of the piece. For each quarter, net drain equals completions minus receipts. Positive net drain shrinks inventory; negative net drain adds to pending even if completions are numerically large.
-
-In the civilian series, **FY2024 Q4**, **FY2025 Q1**, **FY2025 Q2**, **FY2025 Q4**, and **FY2026 Q2** all show receipts exceeding completions. FY2026 Q2 is especially stark: completions collapsed to **95,990** — partly a function of quarter length and reporting cutoffs in USCIS’s published tables — while receipts, though lower than peak 2025 quarters, still outpaced outflows by nearly **40,000** cases. Pending jumped **123,591** from FY2025 Q4 to FY2026 Q2, the largest two-quarter rise in the published window.
-
-That is not the profile of a queue that is “healing because completions rose.” It is a queue that **mostly refilled** once receipts reasserted dominance. Completions did rise in several mid-2025 quarters — FY2025 Q2 completions hit **254,306** — but those bursts were not large enough, or not sustained enough, to reverse the half-million-case plateau established after FY2024 Q4.
-
-## Military naturalization: smaller stack, faster clock, same direction
-
-USCIS separates **Application for Naturalization (Military)** in the same quarterly files. Military pending is far smaller — **12,109** at FY2026 Q2 versus **648,583** civilian — but it follows a similar upward path, from **6,882** at FY2024 Q1. Processing times for military categories often read lower (**2.0** months at FY2025 Q1) because statutory expedite authorities and smaller caseloads can shorten the path for service members.
-
-The stacked-bar panel lets readers toggle civilian-only versus total pending. Including military adds roughly **12k** cases at the latest quarter — not the driver of the national story, but relevant for veterans’ advocates tracking whether expedited channels are themselves congested. FY2024 military naturalizations in the annual report rose **34%** year over year even as overall naturalizations fell, underscoring that growth in one channel does not automatically relieve civilian wait months.
-
-## Field offices: where the inventory sits
-
-National pending is an aggregation of field-office queues, and USCIS’s quarterly N-400 by field office files show uneven geography. The dashboard’s office cloud plots pending inventory against median processing months for a FY2025 Q4 snapshot of the largest stacks — **Miami**, **Los Angeles**, **Queens**, **Houston**, and **San Francisco** among the highest pending counts, with San Francisco carrying some of the longest median clocks (**7.8** months in that quarter).
-
-Regional filters in the chart isolate Northeast, Southeast, Midwest, Southwest, and West offices. The spread matters politically: naturalization backlogs are not only a “border state” phenomenon; high-pending offices sit in coastal metros with large immigrant populations and dense interview schedules. When national completions dip, these offices are where applicants feel the delay first — in biometrics reuse timelines, interview reschedules, and oath ceremony batching.
-
-USCIS’s public **processing-times** tool and office-level workload files are the operational companions to the national quarterly tables. This article does not reproduce every office row; it highlights that **pending concentration** and **processing-month dispersion** can widen even when national receipt counts moderate.
-
-## Denials, completions definition, and what “throughput” means
-
-USCIS quarterly **completions** sum approvals and denials — not approvals alone. Denial shares in the civilian series hover around **10–11%** of completions in most quarters, with slight variation. The denial-share panel stacks approved versus denied counts and plots the denial percentage line so readers do not confuse higher completions with higher naturalization rates.
-
-A quarter with more denials still counts as higher completions in USCIS workload accounting because the case left the pending stack. Policy analysts therefore separate **naturalization ceremonies** (persons sworn in) from **case completions** (administrative closure). The annual naturalized-persons line in the FY panel is the closer proxy for citizenship output; quarterly completions are the better proxy for queue drainage.
-
-## Caveats, gaps, and confidence
-
-Several limits bind this analysis. **First**, the published eight-quarter slice omits FY2024 Q2; year-over-year comparisons that skip from Q1 to Q3 understate or overstate seasonal receipt patterns. **Second**, USCIS revises quarterly files when systems reconcile post-adjudicative outcomes; figures here match the FY2026 Q2 v1 extract retrieved in August 2026. **Third**, pending is a stock at quarter-end, not a flow; big oath batches can temporarily lower pending even when underlying receipt pressure persists. **Fourth**, field-office panels sample top pending offices from one quarterly file — useful for geography, not a census of every USCIS site. **Fifth**, processing time is a published median for the form category; individual cases deviate sharply based on interview waivers, Requests for Evidence, and name-check delays. **Sixth**, this cut is Form N-400 only; it does not capture the I-485 adjustment path to citizenship or consular naturalization of children.
-
-DHS **Yearbook of Immigration Statistics** provides longer-run naturalization counts and demographic detail; USCIS annual and quarterly products remain the authoritative source for operational backlog math. Readers comparing this piece to oath-ceremony headlines should align definitions before inferring “backlog cleared.”
-
-## What to watch next
-
-Three levers will shape the next quarterly print. **Receipt seasonality** — FY2024 Q4’s receipt spike shows how election-adjacent filing waves can refill inventory even when adjudication capacity is flat. **Adjudicator and interview capacity** — without sustained completions above **260k** per quarter nationally, pending near **650k** will not unwind quickly. **Processing-time publication** — median months already rebounded from the FY2024 Q4 trough; further increases would signal that aging cases, not just new receipts, are inflating the stock.
-
-For applicants, the practical read is unchanged: eligibility does not guarantee timeliness. For desks tracking immigration operations, the analytic read is sharper: **pending N-400 inventory did not fall because completions rose** in the recent published window. Receipts and completion shortfalls rebuilt the queue to series highs, and the median clock lengthened again. Until completions consistently outpace receipts for several consecutive quarters — the profile seen briefly in FY2022 at the annual level — the naturalization backlog remains in refill mode, not drain mode.
-`,
+**Rewritten December 23, 2026:** an earlier version had field office figures and processing times that did not come from the file it named.`,
   },
   {
     id: "structurally-deficient-bridges-versus-daily-traffic-2026",
@@ -981,87 +916,78 @@ U.S. Department of Transportation, [National Transportation Atlas Database, Nati
     id: "va-disability-claims-pending-versus-average-days-to-complete-2026",
     slug: "va-disability-claims-pending-versus-average-days-to-complete-2026",
     title:
-      "VA Rating Claims: Pending Inventory Fell 42% From Peak as Average Days to Complete Dropped Below 80",
+      "Charted: The VA Disability Claims Backlog Fell Sharply From Its Early 2024 Level",
     excerpt:
-      "VBA Monday Morning Workload Reports show rating-bundle pending claims peaking near 1.10 million in October 2023, a backlog crest of about 418,000 in January 2024, and an August 2026 read of roughly 633,000 pending with average days to complete (FYTD) near 76 — well below the PACT Act surge.",
+      "Claims waiting more than 125 days went from 417,855 on Jan 6, 2024 to 74,448 on September 26, 2026.",
     category: "Politics",
     themeId: "va-disability-claims",
     imageUrl:
-      "/images/politics-va-disability-claims-pending-versus-average-days-to-complete-2026-hero.png",
+      "/images/politics-va-disability-claims-pending-versus-average-days-to-complete-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic editorial showing stacked claim folders fading into a descending timeline of average days, amber backlog bars shrinking beside cyan speed markers, Visual Capitalist-style data aesthetic",
+      "Bar chart of VA disability claims waiting more than 125 days",
     publishedAt: "2026-08-30T21:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization:
       "va-disability-claims-pending-versus-average-days-to-complete-2026",
     layout: "default",
     format: "explainer",
-    content: `The Department of Veterans Affairs rates disability compensation claims on a clock that veterans feel in weeks and Congress tracks in months. Two numbers dominate that clock: **how many rating claims are still pending**, and **how many days, on average, it takes VBA to finish the ones it completes**. After the Honoring our PACT Act of 2022 opened new presumptive toxic-exposure pathways, both series spiked. The question for 2026 is whether the surge left a permanent plateau — or whether inventory and speed have both come back down.
+    content: `On September 26, 2026, the Department of Veterans Affairs (VA) had **670,845** disability rating claims pending, of which **74,448** had waited more than 125 days. VA calls those the backlog.
 
-This cut uses the Veterans Benefits Administration **Monday Morning Workload Report (MMWR)** Rating Bundle for **USA – All Missions Total**, plus the Transformation national end-product view for claim mix. Average days pending (ADP) describes how old the open inventory is; average days to complete (ADC) — month-to-date and fiscal-year-to-date — describes how long finished claims took. A claim is **backlogged** once it has sat in inventory more than **125 days**. Those definitions matter because pending can fall while backlog share rises if the remaining stock is older, and early-month ADC MTD can look artificially fast when few claims have completed yet.
+The backlog was **82.2% smaller** than on Jan 6, 2024, when it stood at 417,855. Pending claims were 38.9% below their Oct 7, 2023 level of 1,098,487.
 
-The interactive dashboard above walks a dual-axis of pending inventory against ADC, the backlog share of pending, a scatter of pending versus ADC FYTD by phase, end-product ladders from peak to latest, original-versus-supplemental mix, and fiscal-year completion totals. The narrative below anchors the same workbook numbers.
+## Selected weeks
 
-## What the PACT Act surge did to the rating bundle
+| Week ending | Pending | Over 125 days | Average days pending | Average days to complete, fiscal year to date |
+| --- | ---: | ---: | ---: | ---: |
+| Sep 30, 2023 | 1,091,853 | 303,307 | 103.3 | 130.4 |
+| Oct 7, 2023 | 1,098,487 | 306,747 | 104.4 | 140.2 |
+| Oct 28, 2023 | 1,094,619 | 297,534 | 107.7 | 151.4 |
+| Nov 25, 2023 | 1,081,910 | 313,028 | 114.4 | 148.6 |
+| Dec 23, 2023 | 1,052,504 | 391,445 | 118.3 | 149.0 |
+| Jan 6, 2024 | 1,048,765 | 417,855 | 122.4 | 149.8 |
+| Jul 6, 2024 | 973,183 | 274,151 | 111.3 | 152.9 |
+| Sep 28, 2024 | 980,156 | 235,962 | 101.0 | 152.1 |
+| Dec 28, 2024 | 950,453 | 256,486 | 104.4 | 139.9 |
+| Jan 18, 2025 | 956,215 | 252,406 | 104.5 | 141.5 |
+| Jul 5, 2025 | 741,577 | 184,186 | 95.5 | 130.4 |
+| Sep 27, 2025 | 634,240 | 134,048 | 86.4 | 121.0 |
+| Jan 3, 2026 | 576,253 | 105,830 | 84.1 | 83.6 |
+| Aug 1, 2026 | 611,453 | 70,529 | 63.9 | 76.8 |
+| Aug 22, 2026 | 632,774 | 71,364 | 62.9 | 76.2 |
+| Sep 26, 2026 | 670,845 | 74,448 | 63.5 | 75.4 |
 
-PACT Act claims did not arrive as a gentle ramp. VBA’s published Rating Bundle inventory climbed from about **709,000** pending in early January 2023 to a series peak of **1,098,487** on **October 7, 2023** — a little more than **1.10 million** open rating-bundle claims. That peak sits roughly **55%** above the January 2023 level in this desk cut. The agency was simultaneously receiving new toxic-exposure filings, completing record volumes, and watching older claims age past the 125-day line.
+These are 16 chosen weeks, not every weekly report, so a higher or lower week may fall between them. Averages for days to complete early in a fiscal year rest on few claims.
 
-Inventory is not the same as backlog. Pending peaked in October 2023; the **backlog** crest arrived later, at **417,855** on **January 6, 2024**, when nearly **40%** of pending claims were older than 125 days. That lag is the aging math: even as total pending started to ease after October, a large cohort crossed the backlog threshold in late 2023 and early 2024. Average days to complete followed a similar delayed crest — ADC MTD printed **158.6 days** on that same early-January 2024 workbook, with ADC FYTD near **150 days**.
+## Claims completed
 
-VA leadership publicly framed the surge as a temporary overload rather than a permanent new normal, citing hiring, automation of rating-bundle steps, and a deliberate choice not to starve non-PACT work. The MMWR series is the ledger that tests that claim: if pending and ADC both compress after the crest, the surge looks like a wave; if either sticks, the wave left a higher waterline.
+| Fiscal year | Claims completed |
+| --- | ---: |
+| FY2023 | 1,981,854 |
+| FY2024 | 2,507,708 |
+| FY2025 | 2,974,067 |
+| FY2026 | 3,073,364 |
 
-## Pending inventory: from 1.10 million to about 633,000
+Each figure is the running total in the last September report we used for that year. VA's fiscal year ends September 30, so the final totals can differ slightly.
 
-By **August 22, 2026**, Rating Bundle pending stood at **632,774** — down **42.4%** from the October 2023 peak. The path was not a straight line. Mid-2024 still showed inventories near **970,000**; December 2024 remained above **950,000**. The steeper descent shows up in 2025: July 2025 pending near **742,000**, September 2025 near **634,000**, and a January 2026 trough around **576,000** before a modest rebound into the low-to-mid 600,000s by late August.
+## What was pending on September 26, 2026
 
-That rebound deserves a caveat. Pending rose from the January 2026 trough even while backlog stayed near decade-low shares. Receipts, seasonal filing patterns, and the mix of supplemental versus original claims can lift inventory without restoring the 2023–2024 backlog crisis. The cleaner story is the peak-to-latest drop: more than **465,000** fewer pending rating-bundle claims than at the October 2023 crest.
+| Type | Pending | Over 125 days |
+| --- | ---: | ---: |
+| Original claims | 164,025 | 32,937 |
+| Supplemental claims | 502,044 | 38,854 |
+| Other | 4,776 | 2,657 |
 
-| Workbook date | Pending | Backlog (>125d) | Backlog share | ADP (days) | ADC FYTD (days) |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| Jan 7, 2023 | 709,131 | 200,456 | 28.3% | 109.4 | 129.9 |
-| Oct 7, 2023 (peak pending) | 1,098,487 | 306,747 | 27.9% | 104.4 | 140.2 |
-| Jan 6, 2024 (peak backlog) | 1,048,765 | 417,855 | 39.8% | 122.4 | 149.9 |
-| Sep 27, 2025 | 634,240 | 134,048 | 21.1% | 86.4 | 121.0 |
-| Aug 22, 2026 (latest) | 632,774 | 71,364 | 11.3% | 62.9 | 76.2 |
+## Sources
 
-The table’s last row is the headline for backlog pressure: **71,364** claims older than 125 days, or about **11.3%** of pending — versus nearly **40%** at the January 2024 crest. Backlog is down **82.9%** from that peak in this series.
+Veterans Benefits Administration, [Monday Morning Workload Reports](https://www.benefits.va.gov/reports/detailed_claims_data.asp), Rating Bundle, national total. The latest used is the [report for September 26, 2026](https://www.benefits.va.gov/REPORTS/mmwr/2026/MMWR-09-26-2026.xlsx).
 
-## Average days to complete after the surge
-
-Did speed improve once the surge crest passed? The FYTD ADC series says yes. Pre-surge January 2023 ADC FYTD was already elevated at about **130 days**. During the crest window it ran near **150 days**. By late FY2025 (September 2025 workbook) ADC FYTD had compressed to about **121 days**, and by August 22, 2026 it printed **76.2 days** — roughly **half** the early-2024 FYTD pace and well below the January 2023 baseline in this cut.
-
-ADC MTD is noisier. Early-month prints can swing when the completion base is thin: the August 1, 2026 workbook showed ADC MTD near **48 days** on only a few hundred month-to-date completions, while August 22 MTD settled near **69 days** on a much larger base. Prefer **ADC FYTD** for fiscal-year speed and mid/late-month ADC MTD for point-in-time reads. Average days pending followed a cleaner descent — from **122 days** at the backlog peak to about **63 days** in late August 2026 — meaning the open inventory is not only smaller but younger.
-
-VA press releases in 2025–2026 have highlighted record-low average processing times and backlog milestones under 100,000 and then under 70,000. The MMWR Rating Bundle numbers in this desk cut are consistent with that direction even when the exact press-round figure and the Rating Bundle All Missions Total differ slightly by scope and as-of date. Treat press headlines as communication; treat the workbook as the reproducible series.
-
-## Completions: record throughput, not a quiet year
-
-Inventory falls for two reasons: fewer receipts, or more completions. The fiscal-year completion totals lean hard on the second. VA reported about **2.49 million** compensation and pension completions in FY2024 and a new record of **3,001,734** in FY2025 — more than **3.0 million** decisions in a single fiscal year. That is not a story of a quiet claims shop waiting out the surge; it is a story of output rising enough to chew through an elevated stock while new PACT-related and non-PACT claims continued to arrive.
-
-Throughput does not automatically mean every veteran’s wait fell evenly. Supplemental entitlement claims dominate the Transformation mix — roughly three-quarters of pending in both the October 2023 peak view and the August 2026 latest view. Original entitlement is a smaller slice of inventory but often a larger share of political attention because it is a veteran’s first rating decision. End-product detail shows EP 020 increase claims still the largest pending bucket, with EP 040 AMA supplemental and EP 110/010 originals carrying higher backlog shares than increase work even after the national backlog collapse.
-
-## End products and original-versus-supplemental mix
-
-At the October 28, 2023 Transformation peak view, EP 020 (increases) alone held about **527,000** pending claims. By August 22, 2026 that bucket was about **269,000**. EP 040 AMA supplemental fell from about **269,000** to about **197,000**; EP 110 originals with seven or fewer issues from about **152,000** to about **87,000**. Survivors (EP 140) and pension originals (EP 180) are smaller absolute stocks but still show backlog-share compression.
-
-The mix pie barely moved in percentage terms: original entitlement near **25%** of pending at peak and about **25%** again in August 2026; supplemental near **74–75%**. Absolute levels fell across the board. That stability is useful: the post-surge inventory is smaller, not a radically different species of claim. What changed more is age structure — backlog shares inside each major EP — more than the original/supplemental composition of the pile.
-
-## Caveats, definitions, and what this desk cut does not claim
-
-Several limits keep the story honest. First, **Rating Bundle USA – All Missions Total** is not identical to every public “claims backlog” press figure; press rooms sometimes cite compensation and pension backlog or other inventory frames. Second, **ADC MTD** early in a month is a thin sample — do not treat a single early-August print as the year’s speed. Third, **completed** counts in MMWR are workload metrics, not grant rates; faster average days do not by themselves say approval rates rose or fell. Fourth, PACT-related versus non-PACT splits appear in separate PACT Act dashboards and can show different average days than the all-missions Rating Bundle average. Fifth, fiscal-year completion totals reset each October 1, so mid-year FYTD completion levels are not comparable to full-year records without that calendar in mind.
-
-This post also does not forecast FY2027 receipts. A new legislative expansion, exam-capacity shock, or systems outage could rebuild inventory even with today’s faster ADC. The evidence in the August 2026 workbook is historical: pending well below the 2023 peak, backlog near an **11%** share of pending, and ADC FYTD near **76 days** after a crest near **150**.
-
-## Reading the dashboard and the bottom line
-
-Use the dual-axis panel for the core question — pending (or backlog) against ADC across the full window, the surge window, or since January 2025. Switch ADC FYTD versus ADC MTD to see how much early-month noise matters. The backlog-share area chart isolates aging pressure. The scatter colors phases from pre-surge through post-recovery. The EP ladder and mix panels show *which* claims remain; the FY completions bars show *how much* output cleared the pile.
-
-**Bottom line:** VBA’s Rating Bundle did absorb a PACT Act–era surge that pushed pending near **1.10 million** and backlog near **418,000**. By late August 2026, pending was about **633,000** (−42% from peak), backlog about **71,000** (−83% from peak), and ADC FYTD about **76 days** — substantially faster than the surge crest and faster than the early-2023 baseline in this series. Average days to complete did fall after the PACT Act surge. The remaining question for veterans is distributional — which end products and which stations still sit above the national average — not whether the national inventory is still stuck at the 2023 peak.`,
+**Corrected December 23, 2026:** an earlier version understated claims completed in fiscal 2023, stopped in August 2026 and included claims about highs and lows that the data used did not show.`,
     keyPoints: [
-      "Rating-bundle pending peaked at 1,098,487 on Oct 7, 2023; latest Aug 22, 2026 read is 632,774 (−42.4%).",
-      "Backlog (>125 days) peaked at 417,855 on Jan 6, 2024 and stood at 71,364 (11.3% of pending) by Aug 22, 2026 (−82.9%).",
-      "ADC FYTD fell from ~150 days near the crest to 76.2 days by Aug 22, 2026 — below the Jan 2023 baseline (~130 days).",
-      "FY2025 completions hit a record 3,001,734 compensation and pension claims, helping chew through elevated inventory.",
+      "670,845 rating claims pending on September 26, 2026",
+      "74,448 had waited more than 125 days",
+      "That backlog was 82.2% below Jan 6, 2024",
+      "3,073,364 claims completed in fiscal 2026 through September 26",
     ],
   },
   {
@@ -1350,93 +1276,81 @@ Only dams regulated by a state are counted here. That excludes federally regulat
     id: "undergraduate-enrollment-versus-high-school-graduate-cohorts-2026",
     slug: "undergraduate-enrollment-versus-high-school-graduate-cohorts-2026",
     title:
-      "−14.8% vs −5.5%: Undergrad Headcount Versus HS Graduate Cohorts",
+      "Charted: Undergraduate Enrollment Is Down 9% Since 2010",
     excerpt:
-      "NCES fall undergraduate enrollment fell from 18.1 million in 2010 to 15.4 million in 2022 while recent high-school completer cohorts stayed near 3.0–3.2 million — the enrollment gap is mostly intensity, not a vanishing graduating class.",
+      "There were 16.39 million undergraduates in fall 2024. The number of recent high school completers was about the same as in 2010.",
     category: "Economics",
     themeId: "college-enrollment-nces",
     imageUrl:
-      "/images/economics-undergraduate-enrollment-versus-high-school-graduate-cohorts-2026-hero.png",
+      "/images/economics-undergraduate-enrollment-versus-high-school-graduate-cohorts-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic dual-ribbon graphic with descending teal undergraduate enrollment curve versus a flat amber high-school graduate cohort ribbon, Visual Capitalist-style editorial thumbnail",
+      "Line chart of undergraduate enrollment against high school completers since 2010",
     publishedAt: "2026-08-30T18:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization:
       "undergraduate-enrollment-versus-high-school-graduate-cohorts-2026",
     layout: "default",
     format: "data-story",
     keyPoints: [
-      "Fall undergrad headcount: 18.08M (2010) → 15.40M (2022), −14.8% from the peak",
-      "CPS recent HS completers: 3.16M (2010) → 2.99M (2022), only −5.5%; 3.22M by 2024",
-      "Undergrads per completer: 5.72 → 5.15 — a ~10% compression of intensity",
-      "Almost all of the lost headcount sits in 2-year institutions (−39%); 4-year rose +3%",
+      "Undergraduates: 18.08 million in 2010, 16.39 million in 2024",
+      "Recent high school completers: 3.16 million in 2010, 3.22 million in 2024",
+      "Two-year institutions fell 38.9%; four-year rose 12.4%",
+      "The low was fall 2022",
     ],
-    content: `Two series, not one story. The National Center for Education Statistics publishes fall undergraduate enrollment in degree-granting postsecondary institutions through the IPEDS Fall Enrollment component (Digest table 303.70). Separately, the October Current Population Survey counts recent high-school completers ages 16 to 24 and the share enrolled in college by that October (Digest table 302.10). Pair them and the post-2010 campus story stops looking like a simple “fewer graduates.” From **2010 to 2022**, undergrad headcount fell **14.8%** while the completer cohort fell only **5.5%**. The ratio of undergrads to same-year completers compressed from **5.72** to **5.15**.
+    content: `U.S. colleges had **16.39 million** undergraduates in fall 2024, **9.4% fewer** than in fall 2010. Over the same years the number of recent high school completers was little changed: 3.16 million in 2010 and 3.22 million in 2024.
 
-The interactive dashboard above keeps that pairing open. **Dual track** indexes both series (toggle **2010 = 100** or **2019 = 100**). **Ratio** plots undergrads per completer. **2yr vs 4yr** shows where the headcount left. **Immediate rate** splits October enrollment of recent completers into 2-year and 4-year paths. **Gap** contrasts the 2010 peak, a 2022 counterfactual that holds the 2010 ratio, and the observed 2022 stock. **Scatter** places each year in completer-index × undergrad-index space.
+Enrollment was lowest in 2022, at 15.40 million, and has risen since.
 
-## Peak headcount, softer pipelines
+## Year by year
 
-Fall 2010 remains the modern high-water mark for undergraduate enrollment: **18.08 million** students. By fall 2022 — the latest actual IPEDS cut used here — the stock was **15.40 million**, a loss of **2.69 million** seats, or **14.8%**. That decline was not a one-year pandemic shock. Enrollment drifted lower through the 2010s, then stepped down again in **2020–21**. The pandemic years account for a large slice of the cumulative drop from peak, but they sit on top of a decade-long slide rather than inventing it.
+| Fall | Undergraduates, millions | Completers, millions | Enrolled by October, % |
+| --- | ---: | ---: | ---: |
+| 2010 | 18.08 | 3.16 | 68.1 |
+| 2011 | 18.08 | 3.08 | 68.2 |
+| 2012 | 17.74 | 3.2 | 66.2 |
+| 2013 | 17.48 | 2.98 | 65.9 |
+| 2014 | 17.29 | 2.87 | 68.4 |
+| 2015 | 17.05 | 2.96 | 69.2 |
+| 2016 | 16.87 | 3.14 | 69.8 |
+| 2017 | 16.77 | 2.87 | 66.7 |
+| 2018 | 16.62 | 3.21 | 69.1 |
+| 2019 | 16.56 | 3.18 | 66.2 |
+| 2020 | 15.88 | 3.12 | 62.7 |
+| 2021 | 15.45 | 2.73 | 61.8 |
+| 2022 | 15.4 | 2.99 | 62.0 |
+| 2023 | 15.83 | 3.09 | 61.4 |
+| 2024 | 16.39 | 3.22 | 62.8 |
 
-High-school completer counts tell a quieter story. CPS estimates put recent completers at **3.16 million** in 2010 and **2.99 million** in 2022 (−5.5%). Completer prints bounce with sampling noise — 2012 printed **3.20 million**, 2021 printed a soft **2.73 million**, and **2024** rebounded to **3.22 million**. The important qualitative point is stability near **three million**, not a collapse that could mechanically explain a **2.7 million** undergrad drawdown on its own.
+## Two-year and four-year colleges
 
-## The intensity meter: undergrads per completer
+| Fall | Four-year, millions | Two-year, millions |
+| --- | ---: | ---: |
+| 2010 | 10.4 | 7.68 |
+| 2011 | 10.57 | 7.51 |
+| 2012 | 10.57 | 7.17 |
+| 2013 | 10.51 | 6.97 |
+| 2014 | 10.58 | 6.71 |
+| 2015 | 10.55 | 6.5 |
+| 2016 | 10.78 | 6.09 |
+| 2017 | 10.82 | 5.95 |
+| 2018 | 10.86 | 5.75 |
+| 2019 | 10.97 | 5.59 |
+| 2020 | 10.95 | 4.93 |
+| 2021 | 10.76 | 4.68 |
+| 2022 | 10.74 | 4.66 |
+| 2023 | 11.11 | 4.72 |
+| 2024 | 11.69 | 4.7 |
 
-Dividing fall undergrad headcount by that year’s completer count is a rough **intensity** meter. It is not a yield rate for a single graduating class: undergrad stock includes continuing students, adult learners, international students, and multi-year spells. It does ask a useful desk question — how many undergrads does the system carry per recent completer?
+From 2010 to 2024, undergraduate enrollment at two-year institutions fell 38.9% and at four-year institutions rose 12.4%. Institutions are classed by the degrees they award, so a college that starts offering bachelor's degrees moves between groups.
 
-| Year | Undergrad (M) | HS completers (K) | Ratio | Immediate college % |
-| --- | ---: | ---: | ---: | ---: |
-| 2010 | 18.08 | 3,160 | 5.72 | 68.1 |
-| 2015 | 17.05 | 2,965 | 5.75 | 69.2 |
-| 2019 | 16.56 | 3,178 | 5.21 | 66.2 |
-| 2020 | 15.88 | 3,118 | 5.09 | 62.7 |
-| 2021 | 15.45 | 2,731 | 5.66 | 61.8 |
-| 2022 | 15.40 | 2,987 | 5.15 | 62.0 |
+The completer figures come from a household survey and carry sampling error of roughly 100,000. They count only people aged 16 to 24 who finished high school that year, while undergraduates are of all ages.
 
-From **2010 to 2022** the ratio fell about **10%**. Hold the **2010** ratio against the **2022** completer count and the implied undergrad stock is about **17.1 million**. Observed enrollment was **15.4 million** — a gap near **1.7 million** students relative to that simple counterfactual. Cohort shrinkage explains part of the undergrad decline; the larger remainder is weaker attachment of enrollment to each completer cohort.
+## Sources
 
-## Immediate enrollment softened — mostly at 2-year colleges
+National Center for Education Statistics, Digest of Education Statistics, [table 303.70](https://nces.ed.gov/programs/digest/d25/tables/dt25_303.70.asp) (undergraduate enrollment) and [table 302.10](https://nces.ed.gov/programs/digest/d25/tables/dt25_302.10.asp) (recent high school completers).
 
-CPS immediate college enrollment — the share of recent completers enrolled in a 2- or 4-year institution by October — peaked near **70%** in **2009** and printed **68.1%** in **2010**. By **2022** it was **62.0%**; **2024** recovered only to **62.8%**. The composition shift inside that total is sharper than the headline.
-
-In **2010**, **26.7%** of recent completers were at 2-year colleges and **41.4%** at 4-year institutions. By **2022**, the 2-year immediate rate had fallen to **16.9%** while the 4-year rate rose to **45.1%**. In **2024** the 2-year rate bounced to **20.7%** and the 4-year rate eased to **42.1%**, but the decade-scale pattern remains: **community-college immediate enrollment absorbed most of the rate loss**. That matches the IPEDS level split below.
-
-## Almost all of the lost headcount is 2-year
-
-IPEDS undergrad enrollment by institution level makes the stock story concrete. **2-year** undergrad enrollment fell from **7.68 million** in 2010 to **4.66 million** in 2022 — a **39%** decline. **4-year** undergrad enrollment rose from **10.40 million** to **10.74 million** (+**3.3%**). The national undergrad drawdown is, to a first approximation, a community-college and 2-year-sector story, not a uniform retreat from bachelor’s campuses.
-
-That matters for interpretation. A desk that reads “college enrollment is down 15%” as “selective 4-year demand collapsed” misplaces the geography of the loss. Four-year stocks held or edged up even as total headcount fell. Two-year stocks shed millions of students — the same sector where immediate enrollment rates among recent completers fell hardest.
-
-## Why cohorts alone do not close the gap
-
-Three mechanisms sit between a stable graduating class and a thinner undergrad stock.
-
-**First, participation intensity.** Lower immediate enrollment rates, especially into 2-year colleges, mean fewer completers enter the stock each autumn. Even a flat completer count produces a smaller inflow if the October take-up rate falls five to six percentage points.
-
-**Second, continuing-student dynamics.** Undergrad headcount is a stock. Retention, stop-out, and time-to-degree change how many prior cohorts remain enrolled. A weaker inflow compounds if continuing enrollment also softens.
-
-**Third, composition beyond recent high-school completers.** Adult learners, international undergraduates, and nontraditional pathways are inside IPEDS totals but outside the CPS “recent completer” frame. For-profit and 2-year private segments also reshaped during the 2010s. The ratio compression is therefore a system-wide intensity signal, not a pure high-school-to-college conversion rate.
-
-A useful arithmetic check: if completers had fallen **14.8%** like undergrad headcount, the 2022 completer print would be near **2.69 million**. Actual 2022 completers were **2.99 million**. The cohort did not shrink enough to carry the enrollment decline by itself.
-
-## Caveats and concept bridges
-
-**Completers ≠ public diploma graduates alone.** Table 302.10 counts ages 16–24 who completed high school or an equivalency credential. Public high-school diploma graduates (Digest graduation tables) are a related but narrower series. Treat CPS completers as the cohort companion NCES pairs with immediate enrollment rates.
-
-**Ratio ≠ single-cohort yield.** Dividing a multi-year undergrad stock by one year’s completers produces an intensity index, not the share of that class that eventually enrolls. Use the immediate enrollment rate for the October take-up question.
-
-**IPEDS actuals stop at fall 2022 in this cut.** Digest table 303.70 prints later years as projections. This post does not treat those projected undergrad levels as observed headcount. Completer and immediate-rate series extend through **2024** from Digest 2025 table 302.10.
-
-**Sampling error on CPS.** Completer counts and enrollment rates carry standard errors. Year-to-year jumps (for example 2021’s soft completer print) can reflect noise as well as real demography. Multi-year slopes are the more reliable read.
-
-**Degree-granting perimeter.** IPEDS figures cover degree-granting institutions participating in Title IV aid. Changes in institutional coverage and sector classification over decades can affect long comparisons; the 2010–2022 window used here is the clean post-recession peak-to-trough span.
-
-## What to watch next
-
-Three prints will decide whether the intensity gap narrows. First, whether fall undergrad headcount in subsequent IPEDS actuals climbs back toward the mid-16 millions or stalls near **15.4–16 million**. Second, whether the immediate 2-year enrollment rate sustains its **2024** bounce above **20%** or reverts toward the **2022–23** lows near **16%**. Third, whether completer cohorts stay near **3.2 million** as the smaller birth cohorts of the late 2000s move through high school — a demographic headwind that would make intensity, not cohort size, even more decisive for total enrollment.
-
-Until those prints move, the headline remains a dual meter: **undergraduate headcount down nearly 15% from the 2010 peak** against **high-school completer cohorts that barely shrank**. The graduating class did not disappear. The system’s undergrad intensity did.`,
+**Corrected December 23, 2026:** an earlier version stopped at fall 2022 although the figures for 2023 and 2024 were out.`,
   },
   {
     id: "hud-point-in-time-sheltered-versus-unsheltered-counts-2026",
@@ -2248,83 +2162,60 @@ U.S. Energy Information Administration, [average price of electricity, table 5.3
     id: "us-pet-owning-households-versus-veterinary-cpi-2026",
     slug: "us-pet-owning-households-versus-veterinary-cpi-2026",
     title:
-      "Pet Households Hold Steady While Veterinary CPI Nearly Quadruples",
+      "Charted: Vet Prices Rose Far Faster Than Prices Overall Since 1998",
     excerpt:
-      "AVMA puts dogs in 42.6% of U.S. households and cats in 32.6%. BLS veterinarian-services CPI sits at 393 on a 1997=100 scale versus ~201 for all-items — a 193-point outrun.",
+      "Veterinary service prices rose 260% from 1998 to 2024, against 92% for all consumer prices.",
     category: "Economics",
     themeId: "companion-animal-economy",
     imageUrl:
-      "/images/economics-us-pet-owning-households-versus-veterinary-cpi-2026-hero.png",
+      "/images/economics-us-pet-owning-households-versus-veterinary-cpi-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic hero of dog and cat silhouettes beside a clinic window with amber rising price curves, visualizing pet ownership versus veterinary inflation",
+      "Line chart of veterinary service prices against all consumer prices since 1998",
     publishedAt: "2026-08-30T16:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "us-pet-owning-households-versus-veterinary-cpi-2026",
     layout: "default",
-    content: `The United States is a pet economy. According to the American Veterinary Medical Association’s 2025 Pet Ownership and Demographic Sourcebook, **58.6%** of households — about **77.5 million** homes — keep at least one companion animal. Dogs live in **42.6%** of households (**56.3 million** homes; **87.3 million** animals). Cats live in **32.6%** (**43.1 million** homes; **76.3 million** animals). Those shares answer the first half of the brief: pet ownership is not a niche lifestyle. It is a majority household fact, with dogs still the modal species and cats a large, overlapping second.
+    content: `Prices for veterinary services rose **260%** from 1998 to 2024. Consumer prices overall rose **92%**.
 
-The second half of the brief is a price question. The Bureau of Labor Statistics CPI-U item for **veterinarian services** (series **CUUR0000SS62054**, December 1997 = 100) averaged **393.2** in calendar **2025**. Rebased all-items CPI-U (**CUUR0000SA0**) sits near **200.6** on the same 1997 = 100 scale. That is a **193-point** gap: clinic prices have nearly **quadrupled** since the series began, while the broad urban basket has roughly **doubled**. On a shorter 2019 = 100 window the same story softens but does not reverse — veterinary CPI prints about **147** versus **126** for all-items, a **21-point** post-pandemic outrun.
+Pets are common: in 2025, **58.6%** of U.S. households had one, according to the American Veterinary Medical Association (AVMA).
 
-The dashboard above races those CPI series, fills the gap as an area, plots ownership waves, maps species shares on a radar, compares year-over-year inflation bars, and scatters dog-household shares against the veterinary index. Toggle the index base (1997 vs 2019), the ownership frame (AVMA vs APPA), and the species focus without leaving the chart.
+## Vet prices and all prices
 
-## How large is the companion-animal footprint?
+| Year, 1998 = 100 | Vet services | All consumer prices |
+| --- | ---: | ---: |
+| 1998 | 100.0 | 100.0 |
+| 2000 | 112.1 | 105.6 |
+| 2002 | 126.5 | 110.3 |
+| 2004 | 141.2 | 115.9 |
+| 2006 | 156.2 | 123.7 |
+| 2008 | 177.0 | 132.1 |
+| 2010 | 193.6 | 133.8 |
+| 2012 | 209.0 | 140.8 |
+| 2014 | 222.1 | 145.2 |
+| 2016 | 238.9 | 147.2 |
+| 2018 | 250.4 | 154.0 |
+| 2020 | 270.4 | 158.8 |
+| 2022 | 306.7 | 179.5 |
+| 2024 | 360.4 | 192.4 |
 
-AVMA’s 2025 public tables are the cleanest published household shares for dogs and cats. Dogs average **1.6** animals per owning household; cats average **1.8**. Mean veterinary spending reported in the same release is **$598** per dog-owning household per year and **$529** per cat-owning household — not the full cost of petkeeping, but a useful anchor for the services stratum that BLS prices.
+These are price indexes. They do not show what a household spends at the vet.
 
-Other species remain small in household share but real in absolute counts: fish (**2.6%** of households), reptiles (**1.8%**), birds (**1.6%**), small mammals (**0.8%**), poultry (**0.7%**), rabbits (**0.6%**), and horses (**0.4%**). The radar panel compresses that hierarchy: dogs and cats dominate the household-percent scale; everything else sits near the origin.
+## Who has pets
 
-APPA’s National Pet Owners Survey / State of the Industry frame runs **higher**. APPA reported **66%** any-pet ownership in the early-2020s wave (**86.9 million** households) and, for 2025, dog ownership at **53%** (**71 million** households) and cat ownership at **39%** (**53 million**). Industry expenditures reached **$158 billion** in 2025. Those numbers are not interchangeable with AVMA’s — different instruments, sampling frames, and species definitions — but they confirm direction: petkeeping is a mass market, and veterinary care is a large share of the wallet (APPA puts vet care near **29%** of dog-owner spend and **28%** of cat-owner spend in recent reports).
+| 2025 | Households, % |
+| --- | ---: |
+| Any pet | 58.6 |
+| Dogs | 42.6 |
+| Cats | 32.6 |
 
-## Ownership waves, not a single number
+We do not show a trend in ownership, because we could not check the earlier survey figures.
 
-Household ownership is a sparse survey history, not a monthly CPI. AVMA waves used here run **1996 → 2011 → 2016 → 2020 → 2022 → 2024 → 2025**. Dog household share rose from **31.6%** in 1996 to a **45.5%** print in 2024, then eased to **42.6%** in 2025. Cat share fell into the mid-2010s (about **25%** in 2016) before recovering to **32.1%** in 2024 and **32.6%** in 2025. The 2025 dog dip against a still-elevated level is a reminder that survey waves move; it is not proof of a sudden destocking of the national kennel.
+## Sources
 
-What matters for the economics story is the **level**, not the last one-year tick. Even at 42.6%, dog ownership remains more than ten percentage points above the mid-1990s baseline. Cat ownership has regained roughly seven points from its mid-2010s trough. Any-pet ownership at 58.6% (AVMA) or the higher APPA any-pet prints both say the same institutional thing: a large share of U.S. consumer units faces veterinary price growth as a recurring budget line.
+U.S. Bureau of Labor Statistics through [DBnomics](https://api.db.nomics.world/v22/series?series_ids=BLS/cu/CUUR0000SS62054,BLS/cu/CUUR0000SA0&observations=1), annual averages calculated by us. AVMA 2025 ownership figures as [reported by dvm360](https://www.dvm360.com/view/avma-marks-national-pet-week-as-us-pet-ownership-reaches-77-5-million-households).
 
-## Veterinary CPI versus all-items CPI
-
-BLS began publishing the veterinarian-services item in **1997**. The annual averages climb almost without pause: **100** in 1997, **198** by 2010, **267** in 2019, **314** in 2022, **344** in 2023, **369** in 2024, and **393** in 2025. A provisional 2026 composite near **411** continues the slope. All-items CPI, rebased to 1997 = 100, reaches only about **201** by 2025. Average annual inflation over that span is roughly **5.0%** for veterinary services versus **2.5%** for all-items — veterinary inflation running about **twice** the broad rate.
-
-The post-2019 window isolates the pandemic and reopening shock. Veterinary CPI rose **47%** from 2019 to 2025; all-items rose about **26%**. Year-over-year bars show the acute years: veterinary services jumped **8.8%** in 2022 and **9.4%** in 2023, while all-items peaked at **8.0%** in 2022 and cooled to **4.1%** in 2023. Clinic inflation stayed hot longer.
-
-| Year | Vet CPI (1997=100) | All-items (1997=100) | Gap (pp) | Vet YoY % | All YoY % |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| 1997 | 100.0 | 100.0 | 0.0 | — | — |
-| 2010 | 198.4 | 135.9 | 62.5 | 3.7 | 1.7 |
-| 2019 | 267.2 | 159.3 | 107.9 | 4.1 | 1.8 |
-| 2022 | 314.3 | 182.4 | 131.9 | 8.8 | 8.0 |
-| 2023 | 343.9 | 189.8 | 154.1 | 9.4 | 4.1 |
-| 2024 | 369.4 | 195.5 | 173.9 | 7.4 | 3.0 |
-| 2025 | 393.2 | 200.6 | 192.7 | 6.5 | 2.6 |
-
-The table is the brief in seven rows: ownership is widespread; veterinary prices have permanently diverged from the all-items path.
-
-## What the price index does — and does not — measure
-
-CPI for veterinarian services tracks the **price of a fixed basket of clinical services**, not the household’s total pet budget and not the quality-adjusted cost of a healthier animal. A higher index can reflect labor costs, pharmaceuticals, imaging, after-hours capacity, malpractice insurance, and the mix of procedures urban consumers buy. It does **not** say every household paid 3.9× more cash for the same visit; substitution, insurance, and deferred care all sit outside the strip.
-
-Nor does CPI measure access. Rural clinic closures, appointment wait times, and the shift toward specialty medicine can raise effective costs without appearing as a separate series. AVMA’s own spending averages ($598 / $529) are survey means, not CPI strata. Treat them as complementary: CPI shows **unit prices**; AVMA shows **reported annual outlays** among owners.
-
-## Why ownership and prices belong on one page
-
-Putting household shares beside veterinary CPI is not a claim that ownership *causes* inflation or that inflation *causes* ownership. It is a demand-context chart. When nearly three in five households keep a pet, veterinary services are a recurring consumer category with political and household salience — closer to dental or auto repair than to a luxury discretionary item. When that category’s CPI outruns all-items by nearly a factor of two in cumulative terms, the distributional question writes itself: who absorbs the gap, who postpones care, and which species and income bands show the sharpest cutbacks.
-
-APPA’s 2025 industry note already hints at behavioral adjustment — more value-seeking, some owners spending less overall even as ownership holds. That is consistent with a world where unit clinic prices rise faster than the broad CPI while households refuse to exit petkeeping entirely. The scatter panel (dog household share vs veterinary index by survey year) is deliberately sparse: it shows coexistence of high ownership with rising prices, not a fitted elasticity.
-
-## Caveats and confidence
-
-- **Survey frames differ.** AVMA and APPA should not be averaged. Use AVMA for the dog/cat household shares featured in the headline; use APPA as a higher parallel estimate and for industry spend.
-- **Ownership years are discrete.** Linear lines between waves are visual guides, not continuous official series.
-- **2026 CPI is provisional.** Treat the latest composite as directional until BLS publishes a full annual average.
-- **CPI ≠ expenditure.** Households can face higher prices and still report stable or falling total spend if they visit less often or shift to lower-intensity care.
-- **Species overlap.** Dog and cat household shares are not additive; many homes keep both.
-- **Opt-in weighting.** AVMA’s 2025 release notes an opt-in online survey weighted to Census household demographics — better than an unweighted convenience sample, still not a census.
-
-Confidence is **high** on BLS annual CPI levels, **medium-high** on AVMA point estimates, and **medium** on APPA levels used only for contrast.
-
-## Bottom line
-
-**58.6%** of U.S. households own a pet on the AVMA 2025 print; dogs sit in **42.6%** and cats in **32.6%**. Over the same long window in which those shares stayed elevated, BLS veterinarian-services CPI climbed to roughly **3.9×** its 1997 base while all-items CPI climbed to about **2.0×**. The outrun is the story: a mass pet-owning public facing clinic inflation that has systematically beaten the headline consumer price index for nearly three decades.`,
+**Corrected December 23, 2026:** an earlier version compared the two price series on different starting points, showed a 2026 figure for a year that was not over, and included ownership and spending figures we could not check.`,
   },
   {
     id: "airline-fares-cpi-versus-jet-fuel-prices-2026",
@@ -2492,99 +2383,68 @@ U.S. Bureau of Labor Statistics through [DBnomics](https://api.db.nomics.world/v
     id: "us-caffeine-drink-disappearance-versus-beverage-cpi-2026",
     slug: "us-caffeine-drink-disappearance-versus-beverage-cpi-2026",
     title:
-      "Coffee Disappearance Recovered After 1995 — Soft Drinks Peaked, Then Prices Outran Both",
+      "Charted: U.S. Coffee Supply per Person Fell After 1970, Then Partly Recovered",
     excerpt:
-      "USDA coffee green-bean per capita rose ~30% from its 1995 trough to 2015, still below 1970. Soft-drink gallons peaked at 53 in 1997. Beverage CPI indexed to 1990 hit 229 by 2025.",
+      "It went from 13.6 pounds in 1970 to 7.9 in 1995 and 10.2 in 2015. Drink prices jumped after 2019.",
     category: "Food & Agriculture",
     themeId: "caffeine-beverage-cpi",
     imageUrl:
-      "/images/food-and-agriculture-us-caffeine-drink-disappearance-versus-beverage-cpi-2026-hero.png",
+      "/images/food-agriculture-us-caffeine-drink-disappearance-versus-beverage-cpi-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic hero with coffee bag and soda bottle silhouettes, amber volume recovery trail, teal declining soda line, rose CPI climb, bold 10.2 LB and CPI 229 callouts",
+      "Bar chart of U.S. coffee supply per person since 1970",
     publishedAt: "2026-08-26T22:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "us-caffeine-drink-disappearance-versus-beverage-cpi-2026",
     layout: "default",
-    content: `Did Americans keep drinking more coffee and soda while shelf prices jumped? The short answer from USDA disappearance and BLS price indexes is **no — not as a single rising volume story**. Coffee green-bean pounds per capita recovered after a mid-1990s trough but never reclaimed the early-1970s levels. Carbonated soft drinks rose hard through the 1980s–90s, peaked near **53 gallons** per person in **1997** on the USDA Statistical Abstract series, and then drifted lower on the sparse industry extension that fills the gap after ERS removed Beverage Marketing Corporation soft-drink files from the Food Availability system. Meanwhile the BLS **nonalcoholic beverages** CPI (CUUR0000SAF116), rebased to **1990 = 100**, sits near **229** in **2025** — more than double the base year — and coffee’s own item index has accelerated again in 2025–26.
+    content: `The U.S. coffee supply fell from **13.6 pounds** per person in 1970 to **7.9 pounds** in 1995, then recovered to **10.2 pounds** in 2015, the last year in the file we used. These are pounds of green beans.
 
-The interactive dashboard above races volume indexes against beverage CPI, then flips through decade bars, a price–volume scatter, era snapshots, volume−price gaps, and a selected-year table. The rest of this piece walks the sources, the split between coffee and soda, and the caveats that keep the story honest.
+Prices moved sharply later. From 2019 to 2024, carbonated drink prices rose **34.8%**, nonalcoholic drinks overall 29.0% and coffee 21.7%.
 
-## What “disappearance” actually measures
+## Coffee supply per person
 
-USDA Economic Research Service **food availability** (often called disappearance) is a balance-sheet residual: production plus imports and stock changes, minus measurable nonfood uses and exports, divided by population. It is a national **supply available for consumption** proxy, not a household diary or scanner panel. For coffee, ERS converts roasted and instant forms onto a **green-bean equivalent** and also publishes retail-weight pounds. Fluid gallons in this post follow ERS’s documented conversion of **60 six-ounce cups per retail pound** of regular roasted coffee (and the parallel instant factor in the source table), which works out to **2.8125 gallons per retail pound**.
+| Year | Pounds of green beans per person |
+| --- | ---: |
+| 1970 | 13.6 |
+| 1975 | 12.2 |
+| 1980 | 10.3 |
+| 1985 | 10.5 |
+| 1990 | 10.3 |
+| 1995 | 7.9 |
+| 2000 | 10.3 |
+| 2005 | 9.5 |
+| 2010 | 9.2 |
+| 2015 | 10.2 |
 
-That framing matters when prices enter the frame. CPI tracks what shoppers pay for a fixed market basket. Disappearance tracks how much coffee (or soda) the marketing system absorbs. The two can diverge for years: prices can spike while volume stagnates, or volume can boom while real prices ease. The question here is specifically whether **per-capita volumes kept rising** through the same decades when **beverage CPI** climbed — and especially through the post-2019 inflation spike.
+This is the supply available to the whole country divided by the population. It is not a survey of what people drank.
 
-## Coffee: a trough, then a partial climb
+## Prices since 1990
 
-On the archived ERS coffee table (series through **2015**), green-bean per capita starts the modern window high: about **13.6 lb** in **1970**. It falls through the frost-shock 1970s, drifts near **10 lb** in the 1980s, then slides to a trough near **7.9 lb** in **1995**. From that low to the last ERS print in **2015** (**10.2 lb**), coffee disappearance rises roughly **30%**. Indexed to **1990 = 100**, 2015 coffee volume sits near **99** — essentially flat versus 1990 — while nonalcoholic beverage CPI on the same base is already near **185**.
+| Year, 1990 = 100 | Coffee | Nonalcoholic drinks | Carbonated drinks |
+| --- | ---: | ---: | ---: |
+| 1990 | 100.0 | 100.0 | 100.0 |
+| 1995 | 138.9 | 116.0 | 106.6 |
+| 2000 | 131.1 | 121.3 | 110.1 |
+| 2005 | 137.2 | 127.1 | 117.7 |
+| 2010 | 158.7 | 142.3 | 138.0 |
+| 2015 | 175.0 | 147.9 | 142.4 |
+| 2019 | 164.5 | 150.5 | 151.2 |
+| 2022 | 194.0 | 177.8 | 183.4 |
+| 2024 | 200.2 | 194.1 | 203.8 |
 
-So coffee’s post-trough recovery is real, and it is **not** a continuous boom from 1970. Specialty café culture, single-serve pods, and foodservice roast demand can coexist with a per-capita green-bean series that never recovers the Vietnam-era peak. The dashboard’s dual-axis race makes that visible: the amber volume area rebounds after 1995; the rose CPI line keeps walking higher.
+## The latest year
 
-ERS has not refreshed the coffee availability workbook past 2015 in the archived FADS download. That is a hard stop for official disappearance, not a claim that Americans stopped drinking coffee. Any 2016–2026 coffee-volume story would need import, roast, or industry panel data with different definitions — outside this post’s USDA spine.
+| Prices | 12 months to November 2026, % |
+| --- | ---: |
+| Coffee | 2.5 |
+| Nonalcoholic drinks | 3.5 |
+| Carbonated drinks | 5.4 |
 
-## Soft drinks: the boom that stopped
+## Sources
 
-Carbonated soft drinks tell the opposite mid-period story. The USDA / Statistical Abstract gallons series (sourced to ERS Food Consumption, Prices, and Expenditures and related unpublished worksheets) rises from **24.3 gallons** per capita in **1970** to **46.3** in **1990** and **53.0** in **1997** — the peak year in that published government table. Diet and regular both participated; the Abstract’s diet share grew from a couple of gallons in 1970 to more than **11** by the mid-1990s while regular kept climbing.
+U.S. Department of Agriculture, Economic Research Service, [food availability data](https://www.ers.usda.gov/data-products/food-availability-per-capita-data-system). U.S. Bureau of Labor Statistics price indexes through [DBnomics](https://api.db.nomics.world/v22/series?series_ids=BLS/cu/CUUR0000SEFP01,BLS/cu/CUUR0000SAF114,BLS/cu/CUUR0000SEFN01&observations=1) and the [November 2026 CPI release](https://fedprimerate.com/docs/CPI/Fed-Prime-Rate--Inflation--Consumer-Price-Index-CPI--NOVEMBER--2026.pdf), in a copy hosted by fedprimerate.com.
 
-Then the official series ends. At Beverage Marketing Corporation’s request, ERS **removed** BMC soft-drink (and related) series from the Food Availability website, and the Census of Manufactures path that briefly replaced BMC also ages out of the Abstract’s annual refresh. For the post-1998 window this post therefore uses **sparse industry-extension markers** (openly cited Beverage Digest / IBISWorld-style levels): roughly **53** around 2000, drifting toward the low-**40s** by the early 2020s (**42.9** in a 2021 print; **41.9** in a 2025 estimate). Those points are labeled as extensions in the dashboard table — useful for direction, not for pretending ERS still publishes annual CSD disappearance.
-
-The directional punchline does not depend on the tenth of a gallon: **soda volumes peaked before the big CPI acceleration of the 2020s**, and the extension sits **below** the 1990 USDA level even as beverage CPI more than doubles.
-
-## Prices: the line that did keep rising
-
-BLS CPI-U **nonalcoholic beverages** (CUUR0000SAF116) annual averages move from **129.3** in **1990** to **252.5** in **2019**, **295.6** in **2025** (eleven published months; October missing during the appropriations lapse), and about **300.1** for the **2026** year-to-date average through July. On a **1990 = 100** scale that is roughly **195** by 2019 and **229** by 2025 — a steady march, then a sharper post-2021 step.
-
-Item indexes sharpen the caffeine lens. **Coffee CPI** (CUUR0000SEFP01) is famously jagged: the mid-1990s commodity spike, the 2011 run-up, a softer late-2010s stretch near the 2019 average of **193**, then a jump to **266** in **2025** and a **2026** YTD average near **298**. **Carbonated drinks CPI** (CUUR0000SEFW01) is smoother: **123.6** in 1990, **230.1** in 2019, **278.5** in 2025. From 2019 to 2025, coffee’s item index rises about **38%**, soda’s about **21%**, and the broader nonalcoholic beverage index about **17%**.
-
-Volumes did not mirror that price path. Coffee disappearance was already flat-to-recovering on a 1990 base when CPI was compounding. Soda disappearance was rolling over while soda CPI kept grinding higher.
-
-## Decade math: when volume and price disagreed
-
-The dashboard’s decade bars summarize the mismatch:
-
-- **1990s:** Coffee volume ends the decade still below the 1990 base after the mid-decade trough; CSD gallons (through the 1997 USDA peak) are up mid-teens percent versus 1990; beverage CPI is up about **31%** by 1999.
-- **2000s:** Coffee green-bean per capita edges lower into 2009; the CSD extension falls from the ~53 peak region toward the mid-**40s**; beverage CPI rises another **~26%**.
-- **2010s:** Coffee recovers into the 2015 ERS close; CSD extension keeps easing; beverage CPI adds another **~13%** by 2019.
-- **2020s (partial):** No ERS coffee print; CSD extension is roughly flat-to-down from 2021 to 2025; beverage CPI rises about **15%** from 2020 to 2025.
-
-That is the opposite of “volumes kept rising while prices jumped.” Prices jumped on a volume path that was **recovering selectively (coffee)** or **already in long decline (soda)**.
-
-## Price–volume scatter and the widening gap
-
-On the scatter panel, each coffee year is a point with beverage CPI index on the X axis and coffee volume index on the Y axis (both 1990 = 100). Early-1990s points cluster near the diagonal. As X marches past **150** and **180**, Y stays near **90–100**. The 45-degree reference line is the “volume kept up with prices” fiction; coffee points fall below it for most of the post-2000 window.
-
-The gap panel subtracts beverage CPI index from volume index. Coffee’s gap deepens into large negative territory by 2015. CSD’s gap turns negative once the boom ends and CPI keeps compounding — and the sparse extension years sit deeper still.
-
-## Selected years at a glance
-
-| Year | Coffee (green-bean lb) | CSD (gal) | CSD source | Bev CPI | Coffee CPI | Soda CPI |
-|------|------------------------:|----------:|:-----------|--------:|-----------:|---------:|
-| 1970 | 13.63 | 24.3 | USDA/Abstract | — | — | — |
-| 1990 | 10.33 | 46.3 | USDA/Abstract | 129.3 | 117.5 | 123.6 |
-| 1995 | 7.88 | 51.6 | USDA/Abstract | 153.9 | 163.1 | 143.9 |
-| 1997 | 9.10 | 53.0 | USDA/Abstract | 162.8 | 168.0 | 148.2 |
-| 2015 | 10.23 | 43.5 | Industry ext. | 239.5 | 205.5 | 215.0 |
-| 2019 | — | — | — | 252.5 | 193.2 | 230.1 |
-| 2025 | — | 41.9 | Industry ext. | 295.6 | 265.7 | 278.5 |
-
-Coffee gallons (ERS retail conversion) move with retail pounds: about **22 gal** per capita in 1990 and **22 gal** again in 2015 — another reminder that the green-bean recovery from 1995 did not recreate a 1970s fluid boom.
-
-## Caveats and confidence
-
-**Disappearance ≠ intake.** Plate waste, preparation waste, and foodservice vs at-home splits are not fully observed. Coffee’s green-bean series is sensitive to roast and instant conversion factors.
-
-**Soft-drink continuity is broken.** USDA’s published gallons through 1997 are the high-confidence spine. Post-1998 markers are industry composites used only to show direction after ERS removed BMC files. Do not treat 2010 or 2025 CSD cells as ERS official disappearance.
-
-**CPI basket vs volume mix.** Nonalcoholic beverages include juices, bottled water, and other non-caffeine items. Coffee and carbonated item indexes are the tighter caffeine price lenses; the headline beverage CPI is the broad shelf-price context the brief requested.
-
-**Calendar quirks.** 2025 CPI annuals omit October during the appropriations lapse. 2026 figures in the data module are January–July averages, not full-year prints.
-
-**No causal claim.** This post does not estimate demand elasticities or attribute volume decline to sugar taxes, bottled-water substitution, or energy-drink cannibalization. It answers a narrower question: whether the official volume series kept rising through the price climb. They did not — coffee recovered from a trough without reclaiming old highs; soda peaked in the late 1990s; beverage CPI kept rising into 2025–26.
-
-## Bottom line for the aisle
-
-If the mental model is “Americans drank ever more caffeine drinks while prices exploded,” the USDA–BLS tape rejects it. Coffee disappearance **partially healed** after 1995 and then **froze in the official record** after 2015. Soft-drink gallons **topped out** near the turn of the millennium on the government series and look **lower** on the industry extension. Prices, especially the broad nonalcoholic beverage CPI and the coffee item index after 2021, are the series that **kept climbing**. Gallons and pounds did not keep pace with that CPI path.`,
+**Rewritten December 23, 2026:** an earlier version used the price series for alcoholic drinks and beer in place of nonalcoholic and carbonated drinks, so its drink price figures were wrong. We removed its soft drink volume figures, which we could not source.`,
   },
   {
     id: "coffee-and-carbonated-drink-cpi-versus-typical-wages-2026",
@@ -3427,6 +3287,8 @@ Use **path buckets** for the national split (19 / 19 and smaller residual classe
 After 2010, the United States ran a large **imprisonment drawdown** that the violent-crime series did not match one-for-one. Nationally, custody fell about five times as much as violence in percentage terms. Across states, the map split: roughly equal blocs of **aligned declines** and **custody cuts with rising violence**, plus a thin set of flat or rising-prison paths. Any claim that "prison and crime moved together" after 2010 fails the state panel. Any claim that "cutting prison always raises violence" fails it too. The data support a narrower statement: **year-end custody and reported violence decoupled in a large share of states**, and the national averages hide that fracture.
 
 Sources: BJS *Prisoners in 2010* and *Prisoners in 2022 – Statistical Tables* (NPS); FBI UCR / Crime Data Explorer estimated violent crime; Census resident population denominators as used by BJS and FBI.
+
+**Corrected December 23, 2026:** we fixed Hawaii’s 2010 violent crime rate and five years of the national imprisonment rate in the charts, and now cite the revised 2010 crime table. We could not check the 2022 violent crime rates against an FBI file.
 `,
     keyPoints: [
       "National imprisonment rate fell 29% from 500 to 355 per 100,000 (2010–2022)",
@@ -3517,7 +3379,7 @@ U.S. Children's Bureau, AFCARS reports for [2019](https://acf.gov/sites/default/
     id: "stranded-spent-fuel-at-shutdown-reactor-sites-2026",
     slug: "stranded-spent-fuel-at-shutdown-reactor-sites-2026",
     title:
-      "Stranded Spent Fuel: 20 Shutdown US Sites Still Host 12,310 MTU with No Repository Path",
+      "Stranded Spent Fuel: 20 Shutdown US Sites Held 12,310 MTU at the End of 2022",
     excerpt:
       "PNNL’s end-2022 inventory puts about 12,310 metric tons of uranium at 20 all-shutdown reactor campuses. Eighteen of those sites are dry-storage-only; six EIA-flagged ISFSI-only LWR licenses still hold roughly 1,729 MTU of the oldest stranded fuel while Yucca Mountain and consolidated interim storage remain closed paths.",
     category: "Energy",
@@ -3530,9 +3392,11 @@ U.S. Children's Bureau, AFCARS reports for [2019](https://acf.gov/sites/default/
     featured: true,
     visualization: "stranded-spent-fuel-at-shutdown-reactor-sites-2026",
     layout: "default",
-    content: `When a US power reactor permanently shuts down, the electricity stops. The used fuel usually does not leave. Until the federal government opens a geologic repository — or an accepted consolidated interim storage facility that can actually take commercial canisters — that inventory stays on the former generating campus, increasingly in dry casks on an Independent Spent Fuel Storage Installation (ISFSI).
+    content: `*Note added December 23, 2026: the counts here are as of December 31, 2022. Palisades, one of the 20 sites, [returned to operational status](https://world-nuclear-news.org/articles/palisades-re-enters-operational-status) in August 2025. We also corrected one share below from 13.5% to 13.6%.*
 
-Pacific Northwest National Laboratory’s 2024 inventory report (PNNL-33938 Rev. 1.1), built from DOE’s GC-859 survey through **31 December 2022**, labels these campuses **Group A**: every reactor on the site is permanently shutdown, and spent nuclear fuel (SNF) remains on site. That census counts **25 reactors on 20 sites** holding about **12,310 metric tons of uranium (MTU)** in **39,221 assemblies**. Roughly **13.5%** of the commercial light-water inventory still sitting at nuclear power reactor sites is already stranded at places that no longer make power.
+When a US power reactor permanently shuts down, the electricity stops. The used fuel usually does not leave. Until the federal government opens a geologic repository — or an accepted consolidated interim storage facility that can actually take commercial canisters — that inventory stays on the former generating campus, increasingly in dry casks on an Independent Spent Fuel Storage Installation (ISFSI).
+
+Pacific Northwest National Laboratory’s 2024 inventory report (PNNL-33938 Rev. 1.1), built from DOE’s GC-859 survey through **31 December 2022**, labels these campuses **Group A**: every reactor on the site is permanently shutdown, and spent nuclear fuel (SNF) remains on site. That census counts **25 reactors on 20 sites** holding about **12,310 metric tons of uranium (MTU)** in **39,221 assemblies**. Roughly **13.6%** of the commercial light-water inventory still sitting at nuclear power reactor sites is already stranded at places that no longer make power.
 
 The interactive dashboard above ranks those sites by remaining MTU, maps Census regions, splits license status (classic ISFSI-only versus active decommissioning with an onsite pad), plots years-since-shutdown against mass, and walks the cumulative cohort path as early retirements stack onto the 1990s wave.
 
@@ -3677,78 +3541,60 @@ Punjala and colleagues, Transplantation Proceedings, 2024; Liyanage and colleagu
     id: "us-spent-fuel-in-wet-pools-versus-dry-cask-inventory-2026",
     slug: "us-spent-fuel-in-wet-pools-versus-dry-cask-inventory-2026",
     title:
-      "US Spent Fuel: Dry Casks Hold 48,926 MTiHM vs 42,037 Still in Wet Pools",
+      "Charted: 56% of U.S. Spent Nuclear Fuel Was in Dry Casks at the End of 2024",
     excerpt:
-      "As of 31 December 2022, commercial light-water spent fuel tipped further into dry ISFSI storage — 53.8% of mass in casks versus 46.2% still cooling in pools — after the first dry-over-pool crossover in 2021.",
+      "At the end of 2024, 53,332 metric tons were in casks and 41,785 in cooling pools.",
     category: "Energy",
     themeId: "spent-nuclear-fuel-storage",
     imageUrl:
-      "/images/energy-us-spent-fuel-in-wet-pools-versus-dry-cask-inventory-2026-hero.png",
+      "/images/energy-us-spent-fuel-in-wet-pools-versus-dry-cask-inventory-2026-v2-hero.png",
     imageAlt:
-      "Dark navy editorial split of cyan wet-pool fuel rods versus amber dry storage casks with pool 42,037 and dry 48,926 MTiHM labels",
+      "Bar chart of spent nuclear fuel in dry casks and pools",
     publishedAt: "2026-08-26T06:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "us-spent-fuel-in-wet-pools-versus-dry-cask-inventory-2026",
     layout: "default",
-    content: `Every commercial reactor in the United States discharges spent nuclear fuel into a water-filled pool. That is not a policy choice so much as physics: assemblies leave the core too hot and radioactive for immediate dry storage. After years of cooling, utilities can load assemblies into thick-walled dry casks and move them onto an Independent Spent Fuel Storage Installation (ISFSI) pad — usually still at the plant fence line. The national question is no longer whether dry storage works. It is **how much metric tonnage of initial heavy metal (MTiHM) still sits in pools versus how much has already crossed into casks** while a geologic repository remains deferred.
+    content: `At the end of 2024, **56.1%** of U.S. commercial spent nuclear fuel was in dry casks: **53,332 metric tons** of the 95,117 total, measured by the uranium it first contained. The other **41,785 tons** were in cooling pools.
 
-This desk anchors on the U.S. Department of Energy Nuclear Fuel Data Survey (EIA Form **GC-859**) through 31 December 2022 and the companion inventory print **PNNL-33938 Rev. 1.1**. Together they report **90,963 MTiHM** of commercial light-water spent fuel at nuclear power reactor sites and licensed ISFSIs, including the Morris, Illinois away-from-reactor pool. Of that mass, **42,037 MTiHM** remain in wet storage and **48,926 MTiHM** sit in dry cask systems — a dry lead of roughly **6,900 MTiHM**, or about **53.8%** of the commercial stock by mass. The interactive dashboard above walks the national crossover path, state-level pool–dry stacks, NRC regional shares, and site-group scatter without treating every reactor as identical.
+## Two years of change
 
-## Dry mass crossed the pool line in 2021
+|  | Dry casks, metric tons | Pools, metric tons |
+| --- | ---: | ---: |
+| End of 2022 | 48,926 | 42,037 |
+| End of 2024 | 53,332 | 41,785 |
 
-Pools were the entire story for the first decades of commercial nuclear power. Dry storage at U.S. plants began in earnest in the mid-1980s as pool racks filled and utilities sought licensed overflow capacity. Loading accelerated through the 2000s and 2010s as more sites ran out of practical wet space and as shutdown reactors emptied pools into pads as part of decommissioning.
+The amount in casks grew by 4,406 tons, while the amount in pools changed little.
 
-PNNL’s end-2021 inventory print was the first to show **more commercial spent-fuel mass in dry storage than in pools**: about **44,741 MTiHM dry** versus **44,139 MTiHM wet**, on a commercial total near **88,880 MTiHM**, with **3,563** loaded casks. One year later the gap had widened. End-2022 dry inventory reached **48,926 MTiHM** in **3,862** casks, while pool inventory fell to **42,037 MTiHM**. The dry share of mass moved from a knife-edge plurality to a clear majority. Assembly counts tell the same story in a different unit: **169,181** assemblies in dry storage versus **145,697** still in pools, of **314,878** assemblies reported on GC-859.
+## Where it is, end of 2024
 
-The crossover is structural, not a one-year blip. Operating plants continue to discharge roughly two thousand metric tons of heavy metal per year into pools, but annual dry loading has been large enough — especially at shutdown sites emptying pools — that the **stock** balance keeps tilting toward casks. DOE budget materials citing the same inventory family now speak of commercial used nuclear fuel on the order of **~97,000 MTHM** in later snapshots; this article stays with the audited end-2022 GC-859 / PNNL tables so pool-versus-dry shares remain internally consistent.
+| Nuclear Regulatory Commission region | Dry casks | Pools |
+| --- | ---: | ---: |
+| Region I (Northeast) | 14,887 | 9,769 |
+| Region II (Southeast) | 15,994 | 13,399 |
+| Region III (Midwest) | 10,995 | 10,663 |
+| Region IV (West) | 11,457 | 7,953 |
 
-## What the national split actually means
+| Largest states by total | Dry casks, metric tons | Pools, metric tons |
+| --- | ---: | ---: |
+| Illinois | 5,379 | 6,760 |
+| Pennsylvania | 4,830 | 3,947 |
+| South Carolina | 3,409 | 2,378 |
+| New York | 3,121 | 1,836 |
+| North Carolina | 1,697 | 3,185 |
+| Alabama | 2,705 | 1,914 |
+| Florida | 1,889 | 2,140 |
+| Georgia | 2,018 | 1,723 |
+| Michigan | 1,994 | 1,742 |
+| New Jersey | 2,012 | 1,613 |
 
-A 54/46 dry/pool split by mass does **not** mean half the country’s nuclear sites are “done” with wet storage. Operating reactors (PNNL **Group C**) still hold the largest pool stock: about **37,958 MTiHM** wet against **35,945 MTiHM** dry at those sites. In other words, the fleet that is still making electricity remains pool-heavy even while the national total flipped. Shutdown-only sites (**Group A**) look almost the opposite: roughly **11,306 MTiHM** dry and only **1,004 MTiHM** still in pools — the residue of sites that have not finished pool-to-pad campaigns. Mixed-status **Group B** sites sit in between. **Group F** is a special case: Morris holds **674 MTiHM** entirely in an away-from-reactor pool — the only non-DOE pool ISFSI of its kind — and contributes zero dry mass.
+There were **4,169** casks and canisters in dry storage. Casks are still an interim step: the fuel stays at or near reactor sites.
 
-Mass and assemblies also diverge because pressurized-water and boiling-water assemblies carry different initial uranium loadings. GC-859 Summary 1 attributes **58,953 MTiHM** to PWR fuel and **32,010 MTiHM** to BWR fuel across all storage modes. PWR assemblies are fewer but heavier on average; BWR counts are larger for a given tonnage. Dashboards that show only assembly percentages therefore understate the PWR share of the waste-management problem measured in heavy metal.
+## Sources
 
-| Storage mode (end-2022) | Assemblies | MTiHM | Share of mass | Loaded casks |
-| --- | ---: | ---: | ---: | ---: |
-| Wet pool (incl. Morris) | 145,697 | 42,037 | 46.2% | — |
-| Dry cask (ISFSI) | 169,181 | 48,926 | 53.8% | 3,862 |
-| **Commercial total** | **314,878** | **90,963** | **100%** | **3,862** |
+Idaho National Laboratory, [spent fuel and reprocessing waste inventory, as of December 31, 2024](https://curie.pnnl.gov/system/files/FY25%20Inventory%20Report_INL_RPT-25-88353%20Rev.%20002.pdf). The 2022 figures are from the [previous edition by Pacific Northwest National Laboratory](https://curie.pnnl.gov/system/files/SNF%20and%20Rep%20Waste%20Inventory%20PNNL%2033938%20Rev.%201.1_0.pdf).
 
-## States where pools still dominate
-
-State tables from PNNL Appendix D make the geography concrete. **Illinois** is the largest commercial host by mass — about **11,577 MTiHM** on site — and remains pool-leaning: **6,607 MTiHM** wet versus **4,971 MTiHM** dry, helped by dense BWR fleets and the Morris pool. **North Carolina** shows an even sharper pool tilt (**3,086** wet vs **1,585** dry). **Texas**, **Ohio**, **Connecticut**, and **Kansas** likewise keep more mass in pools than on pads. Filter the dashboard to “pool only” and those names rise quickly.
-
-Other states have already finished the wet chapter for shutdown units. **Iowa**, **Maine**, **Massachusetts**, **Oregon**, and **Vermont** report **zero pool MTiHM** in the end-2022 state table — their commercial inventories sit entirely in dry casks. **California** and **Virginia** still hold some pool mass but already store most of their commercial inventory dry. **Pennsylvania** is large on both sides (**4,490** dry / **3,882** pool), a reminder that size and storage mode are not the same axis.
-
-NRC regional aggregates reinforce the pattern. **Region I** (Northeast) and **Region II** (Southeast) already keep dry mass ahead of pool mass. **Region IV** (West / South-Central) also tips dry. **Region III** (Midwest) is the outlier that still shows slightly more pool than dry MTiHM — Illinois and neighboring fleets pull the regional average back toward wet storage even as national totals move the other way.
-
-## Why pools empty slowly even after the crossover
-
-Dry storage does not instantly clear pools. Assemblies typically need several years of wet cooling before they meet thermal and dose limits for cask loading. Utilities also pace campaigns around outage schedules, cask-system licensing, crane capacity, and capital budgets. At operating plants, every reload adds new hot assemblies to the pool while older, cooler assemblies leave — so pool inventory can fall even while annual discharges continue.
-
-Shutdown sites behave differently. Once a reactor permanently ceases operation, the economic and regulatory incentive is to empty the pool, demolish wet structures, and leave a dry ISFSI for long-term storage. That is why Group A is nearly dry-only and why the national crossover coincided with a wave of post-2010s retirements moving fuel onto pads. The remaining wet tons at shutdown sites are transitional: they are scheduled for loading, not intended as indefinite wet storage. Caveat: “scheduled” is not the same as “loaded this year.” Licensing amendments, canister fabrication queues, and site-specific hardware can stretch campaigns across multiple seasons.
-
-## Caveats, scope, and what this inventory excludes
-
-These figures are **commercial light-water reactor spent fuel** reported through GC-859 and reconciled in the PNNL inventory. They exclude early fuel reprocessed at West Valley, Three Mile Island Unit 2 debris transferred off-site, Fort St. Vrain high-temperature gas reactor fuel, and most DOE research or defense inventories. Naval fuel and university research reactors are outside the commercial NPR/ISFSI tables used here. Masses are **initial** heavy metal / initial uranium — the uranium (and some plutonium) loaded into the fresh assembly — not the slightly lower heavy-metal mass after burnup, and not a volume or canister count by itself.
-
-Morris is counted under wet storage even though it is an ISFSI, because it is a pool. That classification choice matters for anyone who wants a pure “at-reactor pool versus dry pad” cut; the national pool total would be a few hundred MTiHM lower if Morris were carved out. Cask counts come from StoreFuel-linked sources as cited by PNNL and can lag or lead assembly moves by reporting vintage. Pre-2020 points on the dashboard’s crossover path are desk reconstructions for trend context; the **reported** anchors are end-2021 and end-2022.
-
-Finally, dry storage is **interim** under U.S. statute and licensing practice. Casks are designed for decades of passive cooling, not as a substitute for a repository or consolidated interim storage decision. The inventory numbers answer how the country is managing the waiting room. They do not answer when the waiting room empties into a permanent disposition pathway.
-
-## What to watch next
-
-Three observables will decide whether the dry lead keeps widening. First, **annual dry loading** versus **annual discharges**: if loading stays near recent multi-thousand-MTiHM paces while discharges remain ~2,000 MTiHM per year, pool stocks keep bleeding down. Second, **operating-fleet pool capacity**: Group C still holds nearly **38,000 MTiHM** wet; any slowdown in pad campaigns at large multi-unit sites shows up there first. Third, **shutdown completions**: each Group A pool that goes to zero removes wet inventory permanently from the commercial ledger.
-
-For readers scanning one headline: as of the last full GC-859 / PNNL commercial cut, **dry casks already hold more spent-fuel mass than wet pools** — **48,926** versus **42,037 MTiHM** — and the operating fleet is the main reason pools have not emptied faster. The national majority is dry; the day-to-day nuclear plant still lives with a pool.
-
-### Sources
-
-- [DOE / EIA Form GC-859 Nuclear Fuel Data Survey summaries](https://gc859.pnnl.gov/summary) (assemblies and MTiHM through 31 Dec 2022)
-- [PNNL-33938 Rev. 1.1 Spent Nuclear Fuel and Reprocessing Waste Inventory](https://curie.pnnl.gov/system/files/SNF%20and%20Rep%20Waste%20Inventory%20PNNL%2033938%20Rev.%201.1_0.pdf) (pool/dry, state, region, and site-group tables)
-- [DOE FY 2027 Nuclear Waste Disposal budget narrative](https://www.energy.gov/documents/doe-fy-2027-volume-3-nwd) (later commercial UNF context)
-- [NRC spent fuel storage overview](https://www.nrc.gov/waste/spent-fuel-storage.html) (pool and ISFSI licensing frame)
-`,
+**Corrected December 23, 2026:** an earlier version stopped at 2022 and charted estimates for 2010 to 2020 that did not come from a source.`,
   },
   {
     id: "state-unclaimed-property-holdings-versus-dollars-returned-2026",
@@ -3928,106 +3774,52 @@ Administrative Office of the U.S. Courts, [Judicial Business, Table T-3](https:/
     id: "usps-cost-coverage-by-product-class-2026",
     slug: "usps-cost-coverage-by-product-class-2026",
     title:
-      "USPS Cost Coverage by Class: Periodicals at 74.8%, Flats Still Fail After DFA Reset",
+      "Charted: Periodicals Are the One Mail Class That Does Not Cover Its Costs",
     excerpt:
-      "PRC compliance data through FY2025 shows Periodicals remains the only non-compensatory Market Dominant class at 74.8% cost coverage. Marketing Mail flats fell to 73.7% while competitive product failures doubled to 18.",
+      "Periodicals covered 74.82% of attributable costs in fiscal 2025, up from 53.24% in fiscal 2021.",
     category: "Industry",
     themeId: "usps-parcel-mix",
     imageUrl:
-      "/images/industry-usps-cost-coverage-by-product-class-2026-hero.png",
+      "/images/industry-usps-cost-coverage-by-product-class-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic bar chart of USPS product class cost coverage with a red 100% break-even line, flats below threshold in crimson, Visual Capitalist-style data editorial",
+      "Bar chart of postal cost coverage by mail class",
     publishedAt: "2026-08-26T04:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "usps-cost-coverage-by-product-class-2026",
     layout: "default",
-    content: `Delivering for America promised a leaner postal network, sharper rate design, and products that cover their attributable costs. The Postal Regulatory Commission's Annual Compliance Determination is where that promise meets arithmetic. Each fiscal year the PRC tests whether Market Dominant and Competitive products generate enough revenue to cover the costs the Postal Service can trace to them — and flags the classes and products that do not.
+    content: `In fiscal 2025, revenue from U.S. Postal Service periodicals covered **74.82%** of the costs that class caused. It was the only market-dominant class that did not pay its way.
 
-Through FY2025, the headline is not uniform progress. Periodicals remains the only Market Dominant **class** that fails cost coverage, at **74.82%**. Flat-shaped products inside otherwise compensatory classes still leak money: USPS Marketing Mail Flats at **73.7%**, Alaska Bypass at **78.43%**. Aggregate losses from non-compensatory Market Dominant classes and products totaled **$711.6 million** in FY2025 — slightly worse than FY2024's **$705.8 million** despite years of rate authority and network consolidation. On the Competitive side, products failing the cost-coverage test under 39 U.S.C. § 3633(a)(2) jumped from **10** in FY2024 to **18** in FY2025, even though Competitive mail collectively still covers its appropriate share of institutional costs.
+Cost coverage is revenue divided by the costs a product causes. Below 100% means a loss on those costs. It leaves out the Postal Service's general overhead.
 
-The dashboard above maps class trajectories, product-level bars against the 100% break-even line, loss components, and the widening Competitive compliance gap. What follows is the compliance narrative: what cost coverage measures, which classes cleared the bar, where flats still fall short, and why the DFA reset has not yet closed the structural gap.
+## By class
 
-## What cost coverage measures — and what it does not
+| Coverage, % | FY2021 | FY2022 | FY2023 | FY2024 | FY2025 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| First-Class Mail | 193.7 | 210.7 | 211.2 | 241.6 | 246.8 |
+| Special Services | 141.0 | 155.5 | 163.0 | 230.7 | 244.3 |
+| Marketing Mail | 130.53 | 143.48 | 136.32 | 169.76 | 174.34 |
+| Package Services | 93.17 | 102.22 | 102.34 | 115.87 | 122.82 |
+| Periodicals | 53.24 | 61.06 | 60.05 | 72.97 | 74.82 |
 
-Cost coverage is attributable revenue divided by attributable cost, expressed as a percentage. At **100%**, a product or class exactly covers the costs the Postal Service assigns to it through the costing models the PRC reviews. Above 100%, revenue exceeds attributable cost and the product contributes margin toward institutional overhead. Below 100%, the product is **non-compensatory**: it loses money on a fully attributed basis.
+These are the market-dominant classes, where the Postal Service faces little competition and prices are regulated.
 
-That frame differs from the operating profit lines in the USPS Form 10-K. The 10-K reports category revenue and volume; the ACD applies product-level cost models, workshare discount rules, and statutory tests under the Postal Accountability and Enhancement Act. A class can show growing revenue in the 10-K while still failing ACD cost coverage if attributable costs rise faster than rates, if mix shifts toward lower-yield work, or if costing methodology changes reallocate costs across products.
+## Products that lost money in FY2025
 
-The PRC publishes results in its Annual Compliance Determination, drawing on the Postal Service's Annual Compliance Report and library references (PRC-LR-ACR2025-* for FY2025). Figure III-1 in each ACD is the product report card: green checkmarks for compensatory products, red flags for those below 100%. Class-level tables (III-1 through III-8) provide five-year trajectories. We anchor the analysis on FY2024 and FY2025 — the first full fiscal years after major DFA network and rate actions — with FY2021–FY2023 as context for whether gaps are closing or merely moving.
+| Product | Coverage, % |
+| --- | ---: |
+| Marketing Mail flats | 73.66 |
+| Periodicals, outside county | 74.53 |
+| Alaska Bypass Service | 78.43 |
+| Periodicals, in county | 79.34 |
 
-Caveat: cost coverage is model-dependent. Commenters routinely dispute whether attributable costs for flats reflect true operational efficiency or accounting reallocations after the Flats Study and supplemental plans. Nominal percentages are not inflation-adjusted. Competitive product failures often sit inside Non-Published Rate contracts where list-rate coverage can mask sub-component shortfalls. Treat the ACD as the regulatory scoreboard, not the only economic truth.
+The Postal Regulatory Commission put the losses from these market-dominant classes and products at **$711.6 million**. Separately, it found 18 competitive products whose revenue did not cover their costs.
 
-## Market Dominant classes: two fully clean, one chronic gap
+## Source
 
-USPS reports five Market Dominant classes: First-Class Mail, USPS Marketing Mail, Periodicals, Package Services, and Special Services. In FY2025, **two classes were fully compensatory at both the class and every product level**: First-Class Mail and Special Services.
+Postal Regulatory Commission, [Annual Compliance Determination for fiscal 2025](https://www.prc.gov/sites/default/files/reports/Annual%20Compliance%20determination.pdf).
 
-First-Class Mail posted class-level cost coverage of **246.8%** in FY2025, up from **241.6%** in FY2024. Every First-Class product in the FY2024 report card — single-piece letters, presorted letters, flats, international — cleared 100%. That aligns with the broader story of letter-mail yield: volume falls, but price and presort mix lift revenue per piece faster than attributable cost for most letter products. First-Class is not the compliance problem child; it subsidizes the portfolio through positive contribution.
-
-Special Services reached **244.3%** class coverage in FY2025 versus **230.7%** in FY2024. Post office box services, ancillary services, money orders, and address management all show coverage well above break-even. These are not high-volume products, but they are disproportionately profitable on an attributed basis.
-
-Package Services covered costs at the class level (**122.82%** in FY2025, **115.9%** in FY2024) because Bound Printed Matter and Media Mail/Library Mail products compensate. The exception is **Alaska Bypass Service**, which fell to **78.43%** in FY2025 from **99.3%** in FY2024 — narrowly non-compensatory one year, clearly so the next. Unit attributable costs rose **34.2%** in FY2025 while unit revenue grew only **6.0%**. Rural bypass mail is small in volume but symbolic: even within a compensatory class, geographic service obligations can produce persistent gaps.
-
-USPS Marketing Mail is compensatory at the class level (**174.3%** in FY2025) but only because letters, parcels, carrier route, and saturation products over-earn. **USPS Marketing Mail Flats** remain the largest single-product hole: **73.7%** coverage and a **$404 million** negative contribution in FY2025. The class looks healthy; the flat-shaped slice does not.
-
-Periodicals is the sole non-compensatory **class**, at **74.82%** in FY2025 (**73.0%** in FY2024). That is improvement — up from **60.1%** in FY2023 — but still **$297 million** of negative contribution. Both In-County and Outside County products fail individually. The class has failed cost coverage every year in the modern ACD record; DFA cost cuts and maximum rate authority have narrowed the gap without closing it.
-
-## The flats problem: same shape, same shortfall
-
-Flat-shaped mail is the through-line. Periodicals, Marketing Mail Flats, and some Package Services products share processing and delivery paths — bundle preparation, flat sorters, carrier route sequencing — that DFA was supposed to rationalize. The PRC's FY2025 Flats chapter notes improvement at the margin: five of eight flats products covered costs in FY2025 versus three in FY2024, and unit revenue rose across all eight categories. Yet unit costs for **non-compensatory** flats rose sharply, and service performance for most flat categories missed targets.
-
-Marketing Mail Flats illustrates the tension. Cost coverage **improved** from FY2023 to FY2024 (**76.3%**, up **11.8** points) as unit costs fell, then **declined** to **73.7%** in FY2025 when attributable cost per piece jumped from **80¢** to **92¢** — a **14.7%** increase driven by processing and delivery. Volume fell **13.9%**; total revenue fell despite **10.7%** higher unit revenue. The product has cumulatively lost **$10.3 billion** on an attributed basis since FY2008.
-
-Periodicals Outside County — **91.4%** of class volume — saw unit attributable cost hit a five-year high in FY2025. In-County Periodicals coverage slipped as costs rose **13.4%** per piece even while Outside County improved modestly. Weight and advertising content in Outside County mail continue to drift down, limiting yield on heavier-rate schedules.
-
-The regulatory response is repetitive: whenever Marketing Mail rates adjust, flats must increase **at least two percentage points above the class average** (39 C.F.R. § 3030.221). Periodicals can tap an extra **two points** of class rate authority as a non-compensatory class (§ 3030.222). Those tools lift unit revenue but have not yet pushed any chronic flat product above 100%. Commenters from mailer groups argue the Postal Service is pricing flats toward volume collapse; the Postal Service argues volume would be worse without rate authority. The ACD records both views; it does not resolve the elasticity debate.
-
-## Competitive products: collective pass, individual failures
-
-Market Dominant mail is only half the compliance story. Competitive products — Priority Mail, USPS Ground Advantage, international parcels, and contract NSAs — face a different statutory bundle under § 3633: no cross-subsidy from Market Dominant revenue, each product must cover attributable cost, and the Competitive portfolio collectively must cover an appropriate share of institutional costs.
-
-FY2025 passes the collective tests. The PRC found no Market Dominant subsidy of Competitive products (§ 3633(a)(1)) and confirmed Competitive mail met the appropriate share floor (§ 3633(a)(3)). But **18 Competitive products** failed individual cost coverage (§ 3633(a)(2)), up from **10** in FY2024. The failures cluster in Non-Published Rate domestic contracts and international sub-components: five domestic NPR contracts and six international sub-products did not cover costs even when parent products did.
-
-That pattern matters for oversight. A contract can look compensatory in aggregate while individual service tiers inside the contract bleed margin — exactly the kind of intra-product cross-subsidy the statute tries to prevent. Pitney Bowes and other commenters cite the FY2025 data as proof Competitive mail remains broadly compliant; the PRC still names eighteen specific products requiring remediation. Rate filings and NSA renegotiations are the correction channel, not network cuts.
-
-## Five-year trajectory: improvement without resolution
-
-Pulling back to the five-year class paths sharpens the picture. Periodicals climbed from roughly **55%** coverage in FY2021 to **74.8%** in FY2025 — a **20-point** gain — yet remains the only class below 100%. First-Class Mail and Special Services trend upward on coverage as rates outrun attributed cost growth. Package Services and Marketing Mail classes sit comfortably above break-even at the aggregate level even as internal products wobble.
-
-Aggregate non-compensatory losses fell from **$892 million** (FY2021) toward **$706–712 million** (FY2024–FY2025). That is real progress measured in dollars, but the plateau near **$700 million** suggests diminishing returns from price alone. FY2025 losses ticked up slightly despite Periodicals improvement because Marketing Mail Flats worsened and Alaska Bypass crossed below 100%.
-
-| FY2025 snapshot | Cost coverage | Compensatory? | Negative contribution |
-| --- | --- | --- | --- |
-| Periodicals (class) | 74.82% | No | $297M |
-| Marketing Mail flats | 73.7% | No | $404M |
-| Alaska Bypass | 78.43% | No | ~$11M |
-| Marketing Mail (class) | 174.3% | Yes | — |
-| First-Class Mail (class) | 246.8% | Yes | — |
-| Package Services (class) | 122.82% | Yes | — |
-| Special Services (class) | 244.3% | Yes | — |
-| Competitive products failing §3633(a)(2) | — | 18 products | — |
-
-The table is the compliance scoreboard in one view. Letters and ancillary services fund the system; flats and bypass products drain it; Competitive compliance frays at the contract tier even when totals look fine.
-
-## Delivering for America versus the compliance ledger
-
-DFA's operational pillars — consolidating processing facilities, tightening service standards, repositioning flats operations after the Flats Study — were supposed to lower attributable costs for hard-to-handle mail. The FY2025 ACD flats chapter confirms partial success: more flats products crossed above 100%, and compensatory flats saw **22%** higher unit contribution year over year. Non-compensatory flats, however, saw unit contribution fall **13.2%**. Bundle breakage, purchased transportation, and delivery cost inflation ate into savings.
-
-Network consolidation also interacts with cost coverage in ways the 10-K does not capture. Fewer facilities can raise attributed costs for products that still require flat sorting even as letter mail benefits from density. Rate incentives for First-Class and Marketing Mail letters (approved in Docket No. R2023-3) generated additional rate authority by FY2025, but those incentives target letter volume — not flats. Workshare passthrough debates (whether presort discounts sit below avoided cost) continue to draw commenter fire; the PRC notes most high-volume letter passthroughs remain above the **85%** regulatory floor between rate cases, but timing lags mean discounts approved under old avoided costs can slip out of compliance before the next filing.
-
-For congressional and investor readers, the question is not whether USPS revenue grew — it did — but whether each statutory product class covers its attributable cost after the reset. On that test, DFA has delivered letter-mail resilience and Special Services margin, stabilized Periodicals without fixing it, and left flats products in the same structural hole. Competitive mail passed the portfolio tests while failing more individual product lines than the year before.
-
-## What to watch in FY2026 rate proceedings
-
-Three markers will show whether compliance gaps narrow or harden.
-
-First, **Periodicals rate choices** in the next Market Dominant filing. The class can take an extra two points of authority; commenters from publishers argue against using it. Coverage improved to **74.8%** without reaching break-even — another large increase may lift unit revenue but risks accelerating Outside County volume decline.
-
-Second, **Marketing Mail Flats pricing and cost**. The PRC will expect at least class-plus-two-percent increases whenever Marketing Mail adjusts. Watch whether processing and delivery unit costs retreat after supplemental Flats Plan reporting — or whether FY2025's **14.7%** cost spike persists.
-
-Third, **Competitive NPR remediation**. Eighteen failing products require contract-level fixes. The count doubling year over year is a warning that package pricing under DFA is not automatically cost-covering at the finest granularity regulators enforce.
-
-Cost coverage is a dry statistic until you map it to product shape. After the Delivering for America reset, letters and ancillary services carry the portfolio; flats, periodicals, and selected bypass and contract products still do not pay for themselves on attributed costs. The PRC's FY2025 scorecard is improved in places — but not yet a clean sheet.
-`,
+**Corrected December 23, 2026:** an earlier version had wrong class figures for fiscal 2021 to 2023.`,
   },
   {
     id: "ncsc-civil-pending-caseload-per-judge-2026",
@@ -4404,88 +4196,57 @@ National Center for Education Statistics, [Digest of Education Statistics, table
     id: "usps-first-class-decline-versus-shipping-packages-2026",
     slug: "usps-first-class-decline-versus-shipping-packages-2026",
     title:
-      "USPS First-Class vs Shipping: Pieces at Index 76.5, Package Revenue at 143 — Mix Flip",
+      "Charted: The Postal Service Now Earns More From Shipping Than First-Class Mail",
     excerpt:
-      "Since FY2019, First-Class pieces fell 23.5% while revenue edged up 5.5%. Shipping pieces rose only 11%, but revenue jumped 43% — Shipping now takes 55.8% of the First-Class-plus-Shipping revenue pair.",
+      "Since fiscal 2019, First-Class pieces fell 27.5% and shipping and package revenue rose 49.7%.",
     category: "Industry",
     themeId: "usps-parcel-mix",
     imageUrl:
-      "/images/industry-usps-first-class-decline-versus-shipping-packages-2026-hero.png",
+      "/images/industry-usps-first-class-decline-versus-shipping-packages-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic split of fading blue letters versus growing amber packages with dual trend lines, Visual Capitalist-style data editorial",
+      "Line chart of First-Class Mail revenue against shipping and package revenue",
     publishedAt: "2026-08-26T03:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "usps-first-class-decline-versus-shipping-packages-2026",
     layout: "default",
-    content: `The United States Postal Service still moves more First-Class pieces than packages by a wide margin. That fact can hide the economic story that matters for rates, network design, and congressional oversight: since fiscal year 2019, First-Class volume has fallen sharply while Shipping and Packages revenue has pulled far ahead of letter mail. Piece mix and revenue mix no longer tell the same tale.
+    content: `The U.S. Postal Service handled **27.5% fewer** pieces of First-Class Mail in fiscal 2026 than in fiscal 2019, yet took in 7.1% more from it. Over the same years, shipping and package revenue rose **49.7%** on 4.7% more pieces.
 
-Using USPS service-category tables from Form 10-K and Form 8-K results releases for FY2019 through FY2025, we index First-Class Mail and Shipping and Packages to FY2019 equals 100, then compare whether revenue followed pieces. The short answer is no. First-Class pieces sit near index **76.5** in FY2025 — a **23.5%** decline from **54.9 billion** to **42.0 billion** pieces — while First-Class revenue is still slightly above the 2019 baseline at index **105.5**. Shipping pieces rose only about **11%**; Shipping revenue rose about **43%**, to index **143**. Shipping now claims **55.8%** of the combined First-Class-plus-Shipping revenue pair, up from **48.3%** in FY2019.
+## Revenue
 
-The interactive dashboard above walks the same series as dual indexes, stacked mix areas, diverging percent-change bars, revenue-per-piece yields, and year-by-year scatter plots. What follows is the narrative cut: what the category tables measure, where First-Class and Shipping diverged, and why dollars stopped tracking pieces.
+| Fiscal year | First-Class Mail, US$ billion | Shipping and packages, US$ billion |
+| --- | ---: | ---: |
+| 2019 | 24.4 | 22.8 |
+| 2020 | 23.8 | 28.5 |
+| 2021 | 23.3 | 32.0 |
+| 2022 | 24.0 | 31.3 |
+| 2023 | 24.5 | 31.6 |
+| 2024 | 25.4 | 32.3 |
+| 2025 | 25.9 | 32.4 |
+| 2026 | 26.2 | 34.1 |
 
-## The question the category tables can answer
+## Pieces
 
-USPS reports operating revenue and volume by service category: First-Class Mail, Marketing Mail, Shipping and Packages, International, Periodicals, and Other. Those rollups are not product-level RPW detail, but they are the cleanest public frame for asking how far letter mail has fallen relative to packages, and whether dollars moved with pieces.
+| Fiscal year | First-Class Mail, billion | Shipping and packages, billion |
+| --- | ---: | ---: |
+| 2019 | 54.9 | 6.2 |
+| 2020 | 52.6 | 7.3 |
+| 2021 | 50.7 | 7.6 |
+| 2022 | 49.0 | 7.2 |
+| 2023 | 46.0 | 7.1 |
+| 2024 | 44.3 | 7.3 |
+| 2025 | 42.0 | 6.8 |
+| 2026 | 39.9 | 6.5 |
 
-We treat FY2019 as the pre-pandemic anchor. The pandemic years matter — Shipping surged in FY2020–FY2021 as e-commerce volume jumped — but the endpoint comparison through FY2025 shows the surge did not fully reverse. Shipping revenue stayed elevated even as package pieces cooled from their peak. First-Class pieces kept grinding lower every year in the window.
+Of the revenue from these two categories together, shipping and packages made up **56.6%** in fiscal 2026, up from 48.3% in 2019. The other categories, such as marketing mail, are not in that share.
 
-Caveat: category definitions are not frozen. First-Class Package Service was folded into USPS Ground Advantage during FY2023–FY2024, which reshuffles Shipping sub-lines. Category totals remain the intended comparison frame in USPS releases; sub-product charts would tell a noisier story. RPW reports in thousands of pieces and dollars can also differ slightly from the rounded millions in news-release tables. We stick to the service-category millions for consistency across years. Nominal dollars are not inflation-adjusted; real First-Class revenue would look softer than the nominal index of 105.5.
+Revenue is not adjusted for inflation, and it rose partly because prices rose. The figures come from successive annual reports, which restate earlier years slightly.
 
-## First-Class pieces fell; First-Class revenue did not
+## Sources
 
-In FY2019, First-Class Mail brought in **$24.4 billion** on **54.9 billion** pieces. By FY2025, pieces were **42.0 billion** — about **12.9 billion** fewer — yet revenue was **$25.8 billion**. That is the classic postal pricing and mix pattern: fewer letters, higher average yield per piece, and price increases that more than offset volume loss for the category in nominal dollars.
+U.S. Postal Service annual reports on Form 10-K for [2020](https://about.usps.com/what/financials/10k-reports/fy2020.pdf), [2021](https://about.usps.com/what/financials/10k-reports/fy2021.pdf), [2023](https://about.usps.com/what/financials/10k-reports/fy2023.pdf), [2025](https://about.usps.com/what/financials/10k-reports/fy2025.pdf) and [2026](https://about.usps.com/what/financials/10k-reports/fy2026.pdf).
 
-Revenue per First-Class piece rose from about **$0.45** in FY2019 to about **$0.61** in FY2025. That is a yield story, not a volume recovery. Electronic diversion of correspondence, statements, and payments continues. Single-piece letters have fallen faster than some presort streams in recent RPW detail, but the category total is unambiguous: every fiscal year from 2019 through 2025 shows fewer First-Class pieces than the year before in the service-category series we use here.
-
-The dashboard dual-index panel makes the split visible: the piece area sinks below 100 while the revenue line holds or climbs. The FY2025 results release itself framed the same tension — First-Class revenue up about **1.5%** on a **5.0%** piece decline versus FY2024. One year of that pattern is noise; six years of pieces down and revenue flat-to-up is structure.
-
-The policy implication is asymmetric. Volume decline pressures the network on density and delivery-point cost. Revenue resilience from prices can fund operations in the short run while masking how much less letter work remains in the plant and on the street. Piece counts, not just category revenue, still matter for staffing models and facility footprints.
-
-## Shipping grew more in dollars than in pieces
-
-Shipping and Packages started FY2019 at **$22.8 billion** and **6.2 billion** pieces. FY2025 closed at **$32.6 billion** and **6.8 billion** pieces. Piece growth of roughly **11%** looks modest next to a **43%** revenue gain. Revenue per shipping piece rose from about **$3.70** to about **$4.77**.
-
-The path was not linear. FY2020–FY2021 marked the e-commerce spike: Shipping revenue jumped from **$22.8 billion** to **$32.0 billion** in two years, and pieces peaked near **7.6 billion** in FY2021. After that peak, pieces eased — **7.2 billion** in FY2022, **7.1 billion** in FY2023, **7.3 billion** in FY2024, then **6.8 billion** in FY2025 — while revenue stayed near the **$31–$33 billion** band. The FY2025 results release noted Shipping revenue up about **1%** on a **5.7%** piece decline versus FY2024. That is the opposite of First-Class: packages can lose pieces and still hold or grow dollars if mix and rates cooperate.
-
-Competitive intensity from national and regional parcel carriers keeps volume soft even when e-commerce demand is firm. USPS response has emphasized product simplification (Ground Advantage) and network redesign under Delivering for America. Those initiatives show up in the revenue-per-piece climb more clearly than in piece-count records.
-
-## Piece mix barely moved; revenue mix flipped
-
-Among First-Class and Shipping alone, First-Class still dominates pieces — about **90%** of the pair in FY2019 and **86%** in FY2025. Packages remain a thin slice of total piece count. On revenue, the pair flipped toward packages: Shipping rose from **48.3%** to **55.8%** of combined First-Class-plus-Shipping dollars.
-
-Widen the lens to all operating revenue. Shipping share of total operating revenue rose from about **32%** in FY2019 to about **40%** in FY2025, while First-Class slipped from about **34%** to about **32%**. Marketing Mail remains large on pieces and smaller on dollars — still tens of billions of pieces, but only about **$15.7 billion** of revenue in FY2025. The donut view in the dashboard — FY2019 versus FY2025 — shows Shipping as the category that gained weight in the revenue pie.
-
-That divergence is the headline for rate cases and product strategy. A network that is still mostly letter pieces by count is increasingly package dollars by finance. Unit cost allocation, contribution margins, and competitive pricing for Ground Advantage and Priority Mail sit on top of that mix shift. Boards and oversight hearings that quote only total operating revenue miss the internal reallocation: the Postal Service is financing more of itself with packages while still sorting a letter-heavy piece stream.
-
-## Did revenue follow pieces? A category scorecard
-
-| Category | Pieces FY19→FY25 | Revenue FY19→FY25 | Did revenue follow pieces? |
-| --- | ---: | ---: | --- |
-| First-Class Mail | −23.5% | +5.5% | No — revenue rose while pieces fell |
-| Shipping & Packages | +10.9% | +43.0% | No — revenue outran piece growth |
-| Marketing Mail | −25.0% | −3.8% | Partially — both down; revenue fell less |
-| Total operating | −23.8% | +13.1% | No — system pieces down, dollars up |
-
-The scorecard answers the brief directly. For First-Class, revenue did not follow pieces down. For Shipping, revenue did not merely follow pieces up — it amplified them. System-wide, total mail and package volume fell from **142.6 billion** pieces to **108.7 billion** while operating revenue rose from **$71.1 billion** to **$80.5 billion**. Prices, mix, and package contribution explain the wedge.
-
-Indexes make the same point without percentages. First-Class piece index **76.5** versus revenue index **105.5** leaves a **29-point** gap. Shipping piece index **110.9** versus revenue index **143.0** leaves a **32-point** gap — both categories show revenue outrunning pieces, but First-Class does it while shrinking and Shipping does it while expanding.
-
-## Why the wedge exists
-
-Three mechanisms sit behind the indexes. First, scheduled price authority and market-dominant rate changes lift First-Class yield even as electronic diversion removes pieces. Second, competitive Shipping products reprice more freely and shifted toward higher-yield offerings, including Ground Advantage after the FY2023 launch. Third, the pandemic permanently lifted the package baseline relative to 2019 even after the peak cooled — FY2025 Shipping revenue remains about **$10 billion** above FY2019 despite pieces only about **670 million** above that baseline.
-
-None of those mechanisms requires First-Class volume to stabilize. They require enough remaining volume and enough package demand for yield strategies to work. If First-Class pieces keep falling toward the mid-30 billions over the next decade while Shipping plateaus near seven billion, contribution from letters shrinks as a share of work even if letter revenue stays sticky in nominal terms. Delivery density then becomes the binding constraint: fewer letters per stop does not automatically cut the cost of visiting the stop when packages still require a truck.
-
-A fourth, quieter mechanism is Marketing Mail’s simultaneous piece collapse. Marketing pieces fell about **25%** from FY2019 to FY2025. That removes advertising flats and letters from the same network that still must deliver packages six or seven days a week. The First-Class-versus-Shipping comparison is the cleanest two-category cut; the broader piece drought is the operating backdrop.
-
-## Reading limits and what to watch next
-
-This cut uses category totals, not cost coverage by product. Contribution after attributable cost — the Postal Regulatory Commission and Cost and Revenue Analysis lens — can differ from raw revenue rankings. A high-revenue Shipping category can still show thin contribution on some products after delivery costs. Weight also differs: Shipping pounds dwarf First-Class pounds even when pieces are fewer. A weight-based mix chart would look even more package-heavy than the piece chart.
-
-Product reclassifications inside Shipping mean year-over-year sub-line comparisons around FY2023–FY2024 need care. International and Periodicals continue to shrink and are not the focus here. Marketing Mail’s piece collapse is its own story; we include it only as context for the wider piece drought. Inflation adjustments would compress the First-Class revenue “win” and shrink Shipping’s real gain, but they would not reverse the piece-path divergence.
-
-What to watch in the next RPW and 10-K cycle: whether Shipping pieces stabilize near **7 billion** or keep drifting down; whether First-Class revenue can keep rising with piece indexes still sliding; and whether Shipping’s share of the First-Class-plus-Shipping revenue pair holds above **55%**. Piece mix and revenue mix have already diverged. The open question is how far that wedge widens before network and rate design catch up.
-`,
+**Corrected December 23, 2026:** an earlier version stopped at fiscal 2025.`,
   },
   {
     id: "epa-lead-service-line-unknown-share-by-state-2026",
@@ -10608,115 +10369,18 @@ Advanced packaging joins AI processors to their memory. In June, [TrendForce rep
   {
     id: "us-billion-dollar-weather-disasters-ms94skof",
     slug: "us-billion-dollar-weather-disasters-ms94skof",
-    title:
-      "Charted: US Billion-Dollar Disasters Average $149B a Year — and Decade Increments Keep Widening",
-    excerpt:
-      "NOAA’s CPI-adjusted ledger shows 2020–24 averaging $149.3B per year in billion-dollar weather disasters — 6.8× the 1980s — while each decade’s added cost/year is larger than the last.",
-    content: `## Start with the inflation-adjusted annual total
-
-The right headline for US extreme-weather economics is not last year’s viral storm. It is the **CPI-adjusted annual total** on NOAA NCEI’s Billion-Dollar Weather and Climate Disasters ledger.
-
-In **2020–2024**, events that individually clear **$1 billion** (2024 dollars) averaged **$149.3 billion per year**. In the **1980s** the same yardstick averaged **$22.0 billion**. That is a **6.8×** rise in the inflation-adjusted annual bill — before any argument about attribution, insurance, or federal outlays.
-
-Frequency moved with cost: **23.0** billion-dollar events per year in 2020–24 versus **3.3** in the 1980s (**~7×**). Across **1980–2024**, NOAA counts **403** such disasters and roughly **$2.915 trillion** in cumulative CPI-adjusted damage.
-
-**Unlike our [global electricity generation mix](/blog/global-electricity-generation-mix-2024) post, this is not a fuel-share snapshot — it is the rising damage ledger coasts, floodplains, and grids keep paying.**
-
-## Acceleration is about first differences
-
-A high level is not the same as accelerating. The sharper test is whether **decade-to-decade increments** in annual cost keep getting larger.
-
-| Step | Change in cost / year (2024$) |
-|------|-------------------------------|
-| 1980s → 1990s | **+$11.5B** |
-| 1990s → 2000s | **+$28.7B** |
-| 2000s → 2010s | **+$37.3B** |
-| 2010s → 2020–24 | **+$49.8B** |
-
-Every step’s increment exceeds the prior one. That is the acceleration signal in the official series: not only “costs are elevated,” but “the climb itself is steepening.” The **2010s** already averaged **$99.5B/year**; the partial **2020–24** window runs **$149.3B/year**. The **2022–24** three-year average is hotter still at **$153.9B/year**.
-
-The dashboard’s waterfall panel encodes those first differences as amber rises stacked on an invisible pedestal — a visual that levels charts alone cannot give you.
-
-## CPI dollars and GDP shares tell different stories
-
-CPI adjustment strips general inflation. It does **not** strip the fact that the US capital stock and economy are far larger than in 1980. Dividing decade average disaster cost by a BEA nominal-GDP midpoint is a second, rougher normalization:
-
-| Period | Cost / year (2024$) | ≈ GDP midpoint | Cost share of GDP |
-|--------|---------------------|----------------|-------------------|
-| 1980s | $22.0B | ~$4.3T | **0.51%** |
-| 1990s | $33.5B | ~$7.6T | **0.44%** |
-| 2000s | $62.2B | ~$13.1T | **0.48%** |
-| 2010s | $99.5B | ~$18.2T | **0.55%** |
-| 2020–24 | $149.3B | ~$25.7T | **0.58%** |
-
-On CPI dollars the 2020–24 average indexes to about **679** if the 1980s equal **100**. On GDP share the rise is real but slower — from roughly half a percent of GDP to a bit under **0.6%**. Spike years still puncture the average: **2017** alone approached **~2% of that year’s GDP** when Harvey, Irma, and Maria stacked.
-
-Toggle the dashboard’s **Normalize** control between CPI dollars, index (1980s=100), and % of GDP. The dual-line panel is built for that comparison: same decades, two meters.
-
-Climate.gov’s per-capita framing is harsher than GDP share. Five-year-average disaster cost per US resident rose from about **$150** in the early 2000s to above **$400** by the late 2010s and has stayed elevated. Population growth alone does not absorb the CPI climb.
-
-## 2024: busy on counts, concentrated on dollars
-
-**2024** logged **27** billion-dollar disasters and **$182.7 billion** in CPI-adjusted damage — second only to **2023’s record 28 events**, and fourth on the cost ranking behind **2017** ($395.9B), **2005** ($268.5B), and **2022** ($183.6B). Fatalities tied to these events reached **568**.
-
-Severe storms dominate the **count** (17 of 27 in the Climate.gov grouping). Hurricanes dominate the **bill**: Helene (~$78.7B) and Milton ($34.3B) alone topped **$100B** across the Southeast in roughly two weeks. Beryl added another **$7.2B**; a May tornado outbreak added **$6.6B**.
-
-That split is the adaptation-economics problem in miniature. A year can look “busy” because localized convective storms keep clearing the $1B threshold, while the fiscal and insurance shock concentrates in a handful of tropical cyclones.
-
-The US has now posted **14 consecutive years** (2011–2024) with **10 or more** billion-dollar events. Over **2015–2024**, Climate.gov counts **190** separate billion-dollar disasters and about **$1.4 trillion** in damage.
-
-## Hazard mix: frequency engine vs severity engine
-
-Over **1980–2024**, **severe storms** lead event counts (**203**) but average only about **$2.5B** each. **Tropical cyclones** are rarer (**67**) yet average about **$23B** and account for roughly **$1.54 trillion** — more than half of cumulative cost. Drought (~$368B), inland flooding (~$203B), wildfire (~$148B), and winter storms (~$104B) fill out the ledger.
-
-So “is disaster risk rising?” depends on which series you watch:
-
-- **Frequency:** severe storms are the volume engine that pushes more years over the artificial $1B line.
-- **Severity of the bill:** hurricanes still write the largest checks.
-- **Human cost:** tropical cyclones also lead cumulative deaths in the NOAA table, with drought/heat close behind.
-
-For insurers and federal disaster budgets, the portfolio is many mid-size convective losses plus fat-tailed hurricane years — not a single smooth trend.
-
-## Where the exposure sits
-
-Climate.gov’s state narrative concentrates cumulative cost in the Gulf and Atlantic hurricane corridor: **Florida** leads at roughly **$450B** since 1980; **Texas** is close behind (~$436B) with the highest event count; **Louisiana** is third (~$314B). Inland floodplains and the Western wildland–urban interface fill the rest of the map.
-
-NOAA is explicit that rising losses mix **exposure** (more assets in harm’s way), **vulnerability** (how we build and insure), and **climate-driven extremes**. This post does **not** attribute shares among those drivers; attribution science and building-code studies sit outside the NCEI ledger.
-
-Readers tracking fiscal pressure from another angle may want our [US industrial subsidies vs tariffs](/blog/us-industrial-subsidies-vs-tariffs-30-years) piece — adaptation and disaster outlays compete in the same long-run budget with industrial policy, interest, and tax expenditures. For a power-system contrast rather than a damage ledger, see [IRENA renewable capacity](/blog/irena-renewable-capacity-record-2024).
-
-## What would change the story
-
-The interactive dashboard is built to stress-test the acceleration claim: waterfall first differences, dual-line CPI vs GDP normalization, and an annual band against the **$64.8B** 45-year average and the **$149.3B** five-year average.
-
-What would reverse the working conclusion:
-
-- A sustained multi-year stretch back toward the long-run **9.0 events / $64.8B** averages without a compensating mega-hurricane year.
-- Material downward revisions to 2020–24 costs as claims settle the other way (historically revisions more often rise).
-- A GDP boom that outruns CPI-adjusted losses enough to push cost/GDP share back toward 1990s levels even if dollar losses stay high.
-
-None of those appears in the January 2025 Climate.gov / NCEI update. The working answer to the core question — **is normalized disaster cost accelerating?** — is **yes on CPI-adjusted annual totals and decade increments**, while GDP-normalized shares are elevated and slowly rising rather than exploding.
-
-## Caveats and methodology
-
-- **Threshold artifact:** Events just under $1B (2024$) are excluded; 57 older events crossed the line only after CPI adjustment.
-- **Partial decade:** 2020–24 is five years, not ten — comparisons use per-year averages.
-- **Cost revisions:** 2024 totals (analysis through early January 2025) can still rise as claims data settle.
-- **GDP shares are estimated:** NOAA costs are disclosed; dividing by BEA nominal GDP midpoints is our normalization, not an NCEI field.
-- **No driver split:** The series does not isolate climate change vs exposure vs vulnerability.
-- **Direct damages only:** Broader macroeconomic and health costs are out of scope.
-- **State figures are approximate:** Climate.gov narrative roundings (~$450B / ~$436B / ~$314B), not a full NCEI state download.
-
-**Primary sources:** [NOAA NCEI Billion-Dollar Disasters](https://www.ncei.noaa.gov/access/billions/) and [Climate.gov’s 2024 wrap-up](https://www.climate.gov/news-features/blogs/beyond-data/2024-active-year-us-billion-dollar-weather-and-climate-disasters); GDP context from [BEA](https://www.bea.gov/data/gdp/gross-domestic-product).`,
+    title: "Merged: US billion-dollar weather disasters",
+    excerpt: "This article was merged into our billion-dollar disasters article.",
+    content: "",
     category: "Energy",
-    themeId: "adaptation-economics",
-    imageUrl: "/images/energy-us-billion-dollar-weather-disasters-ms94skof-hero.png",
-    imageAlt:
-      "Dark navy data visualization of rising US billion-dollar weather disaster costs with $149B/yr callout and storm motifs",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-07-31T16:10:00.000Z",
-    featured: true,
-    visualization: "billion-dollar-disasters",
-    layout: "fullscreen",
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "This was a second copy of our billion-dollar disasters article, which has the corrected figures.",
+    },
   },
   {
     id: "macro-growth-trade-research-2026",
@@ -11011,84 +10675,63 @@ Related reading: [CRE delinquency by bank size](/blog/bank-commercial-credit-res
   {
     id: "irena-renewable-capacity",
     slug: "irena-renewable-capacity-record-2024",
-    title: "Charted: Renewables Added a Record 585 GW in 2024 — China Took 64%",
-    excerpt: "IRENA’s 2025 capacity highlights: world renewable power stock hit 4,448 GW after +15.1% growth. Solar alone was 77% of additions; Africa got 0.7%. Even repeating 2024’s pace still misses the COP28 tripling path.",
-    content: `Energy headlines love generation mix pie charts — who burned what last year. IRENA’s Renewable Capacity Highlights for 2024 force a different meter: **who is installing gigawatts now**. The world added a record **585 GW** of renewable power capacity in 2024, lifting the stock to **4,448 GW** (+**15.1%**). Solar alone supplied **452 GW** — **77.3%** of renewable additions — and **China alone accounted for 63.9%** of the global renewable build.
+    title: "Charted: The World Added a Record 693 GW of Renewable Capacity in 2025",
+    excerpt: "Total renewable capacity reached 5,155 GW, and solar and wind made up 97% of the year's increase.",
+    content: `The world added about **693 gigawatts (GW)** of renewable power capacity in 2025, more than the 586 GW of 2024. Total capacity reached **5,155 GW**.
 
-Unlike our [global electricity generation mix](/blog/global-electricity-generation-mix-2024) map — which shows *how countries generate TWh today* — this post tracks *capacity additions and stocks*: the industrial pipeline that will shape tomorrow’s mix. Unlike our nuclear under-construction ledger — which counts reactors being poured — this is the intermittent-plus-hydro buildout that now dominates *all* power-capacity expansion (**92.5%** of total new power capacity in 2024, up from **85.8%** in 2023).
+Solar and wind made up 97% of the increase.
 
-## The headline ledger
+## Added each year
 
-| Metric (2024, IRENA) | Value |
-| --- | --- |
-| Renewable stock, end-2024 | 4,448 GW |
-| Net renewable additions | 585 GW |
-| Stock growth | +15.1% |
-| Solar additions | 452 GW (77.3%) |
-| Wind additions | 113 GW |
-| Solar + wind share of renewables adds | 96.6% |
-| Renewables’ share of *all* power capacity expansion | 92.5% |
-| China’s share of renewable additions | 63.9% (373.6 GW) |
-| Africa’s share of renewable additions | 0.7% (4.2 GW) |
-| COP28 2030 triple path (IRENA) | ~11.2 TW |
-| Path if 2024 growth persists | ~10.4 TW |
+| Year | Renewable capacity added, GW |
+| --- | ---: |
+| 2015 | 152.7 |
+| 2016 | 168.5 |
+| 2017 | 166.3 |
+| 2018 | 170.6 |
+| 2019 | 183.8 |
+| 2020 | 269.2 |
+| 2021 | 266.0 |
+| 2022 | 302.1 |
+| 2023 | 496.5 |
+| 2024 | 585.9 |
+| 2025 | 693.4 |
 
-The non-obvious cut is not “renewables are rising” — everyone already knows that. It is **concentration plus shortfall**: a record year that is still *too China-centric* and *still short* of the COP28 tripling arithmetic IRENA publishes alongside the celebration.
+These are changes in installed capacity from one year end to the next. Capacity is the most a plant can produce at one moment, not the electricity it generates over a year.
 
-## Solar ate the year
+## Total capacity at year end
 
-Technology composition in 2024 was almost a single-fuel story. Solar’s **452 GW** dwarfed wind’s **113 GW**. Hydropower (excluding pure pumped storage) added about **15 GW**; bioenergy **4.6 GW**; geothermal **0.4 GW**; marine effectively **0**. Solar plus wind were **96.6%** of renewable additions. Everything else is rounding error on the flow — even though hydro remains a large *stock* (**1,283 GW**, **29%** of renewable capacity).
+| Year | Solar, GW | Wind, GW | Hydropower and other, GW |
+| --- | ---: | ---: | ---: |
+| 2020 | 721 | 733 | 1,357 |
+| 2021 | 866 | 824 | 1,387 |
+| 2022 | 1,058 | 903 | 1,418 |
+| 2023 | 1,424 | 1,018 | 1,433 |
+| 2024 | 1,883 | 1,133 | 1,446 |
+| 2025 | 2,397 | 1,291 | 1,467 |
 
-That flow-vs-stock gap is the first analytical fork. End-2024 renewable stock is still a three-pillar mix: **solar 42% / hydro 29% / wind 25%**, with other renewables about **4%**. Solar has overtaken hydro as the largest renewable stock, but hydro’s installed base still stabilizes grids that solar’s annual torrent has not yet replaced. Debates that treat “renewables” as synonymous with “solar farms” are describing the *addition* curve, not the *fleet* that actually exists.
+## Largest solar additions in 2025
 
-Wind’s **11.1%** stock growth looks healthy in isolation and small next to solar’s **32.2%**. Policy narratives that bundle “solar and wind” as one growth machine obscure a solar monopoly on *incremental* GW. If your mental model of the energy transition is a balanced solar–wind–storage triad, 2024’s addition ledger says the world is mostly buying solar modules at industrial scale — and China is selling and installing most of them.
+| Country | Solar capacity added, GW |
+| --- | ---: |
+| China | 315.1 |
+| India | 37.9 |
+| United States | 34.0 |
+| Germany | 16.0 |
+| Brazil | 11.6 |
+| Spain | 9.0 |
 
-## China is the buildout; Africa is the footnote
+## Sources
 
-Asia took **421.5 GW** of renewable additions — **72%** of the world total — on a stock of **2,382 GW** (**53.6%** of global renewable capacity). Inside that Asia number, China’s **373.6 GW** is the system. Europe added **70.1 GW**; North America **45.9 GW**; South America **22.5 GW**. Africa added **4.2 GW** — **0.7%** of global renewable additions — on a stock of only **67 GW**.
+International Renewable Energy Agency figures as published by Our World in Data: [capacity by technology](https://ourworldindata.org/grapher/installed-global-renewable-energy-capacity-by-technology.csv?v=1&csvType=full&useColumnShortNames=true) and [solar capacity by country](https://ourworldindata.org/grapher/installed-solar-pv-capacity.csv?v=1&csvType=full&useColumnShortNames=true). Recent years are often revised.
 
-That is the shareable geopolitical cut. A continent with enormous solar resource and rising electricity demand received less than one percent of the world’s renewable capacity growth in the record year. Middle East additions (**3.3 GW**) were in the same rounding-error band. Oceania’s **8.7 GW** on a small base produced a **13.3%** regional growth rate — faster than Europe — without changing the global concentration story.
-
-Country solar leaders make the China outlier visceral: China **278 GW** of solar alone, then the United States **38.3**, India **24.5**, Brazil **15.2**, Germany **15.1**, South Korea **3.1**. China added more solar than the next five countries *combined*. Our nuclear construction piece showed China holding roughly half the world’s reactor build pipeline; IRENA shows China holding roughly two-thirds of renewable *capacity* additions. Different technologies, same industrial-scale concentration.
-
-## Renewables now dominate *all* expansion — and still miss the path
-
-IRENA’s second chart that markets under-read is the renewable share of *total* power capacity expansion: **85.8% in 2023 → 92.5% in 2024**. Fossil and other non-renewable capacity additions have been crowded to the margin of the *flow*. That does not mean fossil fleets are gone — stocks linger for decades — but it does mean the *new* machine the world is buying is overwhelmingly renewable, and overwhelmingly solar.
-
-Yet IRENA’s own COP28 tripling arithmetic remains unmet on current trajectories. The published path needs roughly **11.2 TW** of renewable capacity by 2030. End-2024 stock is **4.45 TW**. Even if the world *repeats* 2024’s **15.1%** growth every year through 2030, IRENA’s published arithmetic lands near **10.4 TW** — still about **0.8 TW short**. Persist at the slower 2018–23 CAGR and the shortfall widens toward an **8 TW** world. Record years can be both historically large and strategically insufficient.
-
-That dual message is why this post pairs celebration panels with a path panel. “Record additions” without the 2030 gap is marketing. “Missed path” without the 92.5% expansion share is doom without industrial evidence. Both are in the same IRENA release.
-
-## Who wins, who is exposed
-
-**Winners of the 2024 capacity machine:** Chinese module makers, EPC contractors, and grid operators absorbing hundreds of GW; countries and firms that can finance and interconnect solar at multi-GW annual rates; hydro-heavy systems that still provide the stock ballast while solar scales. **Exposed:** African grids and industry that remain off the addition map; European and US narratives that treat domestic GW as the global story when they are single-digit shares of the world flow; climate diplomacy that counts pledges in TWh rhetoric while GW concentration sits in one national industrial system; and any planner who assumes wind and hydro will co-expand with solar at similar rates — 2024 says they will not.
-
-Pair this with [US data-center power vs grid capacity](/blog/ai-power-grid-research-2026): demand spikes in one country can still outrun local interconnection even while *global* renewable additions set records. Global GW and local electrons are different constraints.
-
-## Historical context and what would change the story
-
-Renewable capacity growth at **15.1%** in 2024 is not a gentle continuation of the 2010s. Solar’s cost collapse and China’s manufacturing scale turned capacity addition into a volume industry. The renewable share of *all* expansion climbing into the low-90s means the remaining non-renewable additions are a thin residual — interesting for peaking and backup debates, less interesting as the growth engine.
-
-Several developments would rewrite the interpretation. A **collapse in Chinese additions** without offsetting US/India/EU growth would puncture both the record and the tripling path. A **sustained African GW ramp** into double-digit global shares would change the equity reading without necessarily changing the China stock lead. A **wind rebound** that rebalances the 96.6% solar–wind solar monopoly would reopen the “balanced portfolio” narrative. Faster **storage and transmission** deployment would convert capacity GW into firmer energy services — IRENA’s capacity meter deliberately does not measure that conversion. And if 2025–26 additions *accelerate* above 15.1%, the 10.4 TW path arithmetic moves; if they decelerate, the shortfall compounds.
-
-## Caveats and methodology
-
-- **Capacity ≠ generation.** IRENA reports installed power capacity (GW), not energy produced (TWh). Capacity factors differ enormously across solar, wind, and hydro; our [generation mix](/blog/global-electricity-generation-mix-2024) post is the complementary ledger.
-- **Hydropower definition.** Stock figures exclude pure pumped storage (**142 GW** additional in IRENA’s note). Including pumped storage changes the hydro stock without changing the solar-addition story.
-- **Estimated path anchors.** 2018–22 renewable shares of total expansion in the dashboard are trend anchors around disclosed 2023–24 endpoints, not a full year-by-year IRENA reconstructiontreat pre-2023 path points as estimated.
-- **Net additions.** Figures are net capacity changes; retirements and repowering affect interpretation at the margin.
-- **COP28 path is arithmetic, not a forecast model.** IRENA’s “if 2024 growth persists” line is compounding math on the published stock, not a probabilistic scenario with policy shocks.
-
-## The shareable takeaway
-
-2024 was a record renewable year — **585 GW** added, stock **4,448 GW**, renewables **92.5%** of all power-capacity expansion — and still a China story (**64%** of additions) with Africa nearly absent (**0.7%**). Solar ate **77%** of renewable additions. Even repeating that record pace leaves IRENA’s COP28 tripling path short by about **0.8 TW** by 2030. The world is installing green GW faster than ever, in fewer places than the speeches imply, and still not quite fast enough on the path it published.
-
-Related reading: [how major economies generate power today](/blog/global-electricity-generation-mix-2024) and who is building nuclear reactors now.`,
+**Updated December 23, 2026:** an earlier version called 2024 the record year after 2025 had already passed it, and included share estimates we could not trace.`,
     category: "Energy",
     themeId: "energy-systems",
-    imageUrl: "/images/energy-irena-renewable-capacity-record-2024-hero.png",
-    imageAlt: "Dark navy visualization of record renewable capacity additions",
+    imageUrl: "/images/energy-irena-renewable-capacity-record-2024-v2-hero.png",
+    imageAlt: "Bar chart of renewable power capacity added each year",
     publishedAt: "2026-07-31T17:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "irena-renewable-capacity",
     layout: "default",
@@ -11180,82 +10823,40 @@ Related reading: [Who hosts the world's refugees](/blog/global-refugee-hosting-b
   {
     id: "money-market-funds-deposits",
     slug: "money-market-funds-vs-deposits-2026",
-    title: "Charted: $7.85T Sits in Money Market Funds — Still 3.3 pp Above Bank Savings Yields",
-    excerpt: "ICI puts US money market fund assets at $7.85 trillion as of late July 2026. Government funds are 82% of the pile, and YE 2025 taxable MMF yields still beat money-market deposit accounts by about 3.3 percentage points.",
-    content: `Bank deposit rates get the headlines when the Federal Reserve cuts. The quieter cash story is where households and institutions actually parked money during — and after — the hiking cycle. As of the week ended **29 July 2026**, the Investment Company Institute puts US money market fund (MMF) assets at **$7.85 trillion**. That is more than double the **$3.63 trillion** year-end 2019 stock. Government funds alone are **$6.47 trillion** — **82.4%** of the total.
+    title: "Charted: Money Funds and Bank Deposits Both Grew Into Mid-2026",
+    excerpt: "Money market funds rose 11.7% in the year to June 2026 and bank deposits excluding large time deposits rose 6.2%.",
+    content: `U.S. money market funds held **US$8.4 trillion** at the end of June 2026, 11.7% more than a year earlier. Bank deposits, leaving out large time deposits, averaged **US$16.22 trillion** that month, up 6.2%.
 
-Unlike our personal saving rate piece — which tracks the *flow* of saving out of disposable income — this post maps the *stock* of cash that left (or never entered) bank checking and savings books and instead sat in money market share classes. The Fed’s own November 2025 FEDS Note on deposit–MMF substitution is the bridge: when policy rates rose, deposits excl. large time deposits stalled near **$15 trillion** while MMF AUM kept climbing, and the MMF share of the combined cash pile jumped from the low-20s into the low-30s.
+So money was not simply leaving banks for funds: both grew, with funds growing faster.
 
-## The headline pile: $7.85T and still growing
+## Month by month
 
-| Slice (29 Jul 2026) | Assets | Share |
-| --- | --- | --- |
-| Government MMFs | $6.47T | 82.4% |
-| Prime MMFs | $1.23T | 15.7% |
-| Tax-exempt MMFs | $0.15T | 1.9% |
-| Total | $7.85T | 100% |
-| Retail share classes | $3.08T | 39.2% |
-| Institutional share classes | $4.78T | 60.8% |
+| Month | Money market funds, US$ trillion | Bank deposits, US$ trillion | Funds' share of the two, % |
+| --- | ---: | ---: | ---: |
+| Jun 2025 | 7.52 | 15.27 | 33.0 |
+| Dec 2025 | 8.31 | 15.59 | 34.8 |
+| Jan 2026 | 8.24 | 15.66 | 34.5 |
+| Feb 2026 | 8.35 | 15.8 | 34.6 |
+| Mar 2026 | 8.25 | 15.91 | 34.1 |
+| Apr 2026 | 8.17 | 16.0 | 33.8 |
+| May 2026 | 8.4 | 16.12 | 34.3 |
+| Jun 2026 | 8.4 | 16.22 | 34.1 |
 
-The composition is the first non-obvious fact. Retail brokerage UIs make prime and “cash” sweep products feel ubiquitous, but the dollar majority of US MMFs is **government** — funds that hold Treasuries, agency paper, and repo against government collateral. That matters for stress narratives: the 2026 cash pile is not a return of 2008-style prime commercial-paper risk at the same scale. It is a government-dominated parking lot that grew because yields cleared bank deposit pricing.
+Fund totals are month-end figures and deposits are monthly averages, so the two are not measured on exactly the same days. Deposits cover banks chartered in the United States and are seasonally adjusted. The fund total comes from the Office of Financial Research and is larger than the widely quoted Investment Company Institute total, so the two should not be mixed.
 
-Institutional share classes still outweigh retail (**$4.78T vs $3.08T**). Both nearly doubled since 2019 YE (**retail $1.37T → $3.08T**; **institutional $2.26T → $4.78T**). The retail boom is real — app-based brokerage cash and high-yield savings alternatives pulled household dollars — but the institutional channel remains the larger ledger.
+## Sources
 
-## Two cash piles: MMFs rose while deposits stalled
+[Office of Financial Research money market fund total](https://data.financialresearch.gov/v1/series/timeseries?mnemonic=MMF-MMF_TOT-M) and the [Federal Reserve's H.8 release of August 7, 2026](https://www.federalreserve.gov/releases/h8/20260807/).
 
-The Fed FEDS Note (Im, Li, and Wang, November 2025) frames the substitution cleanly. Domestically chartered bank deposits *excluding large time deposits* sat near **$15 trillion** as of May 2025, while MMFs were about **$7 trillion**. In our dual-path series, MMF AUM rises from **$3.63T** (2019 YE) to **$7.85T** (Jul 2026) while the deposit pile — after the COVID stimulus peak — flattens in the mid-teens. The MMF share of the combined pile moves from roughly **23%** pre-hike into the **low-30s**, hitting about **34%** by mid-2026 on our estimated deposit path.
-
-That share shift is the monetary-policy transmission story banks underplay. When the Fed hiked, wholesale funding costs rose immediately; many banks lagged on retail deposit betas. Money market funds, by design, pass through higher short-rate income quickly. Households and corporates that could move cash did. The FEDS Note estimates a substitution elasticity around **−0.21** on weekly growth — not one-for-one, but large enough that deposit franchise value and MMF AUM became two sides of the same rate-cycle coin.
-
-Pair this with our [credit-card APR](/blog/consumer-finance-markets-research-2026) chart: cards stuck near **21%** while policy rates fell. Banks can be slow to cut lending rates *and* slow to raise deposit rates. The MMF industry is the residual claimant on that stickiness — it harvests the yield gap households notice when they open a brokerage cash screen.
-
-## The yield gap that pulled the cash
-
-Year-end 2025 ICI Fact Book commentary puts the average taxable MMF yield near **3.9%** versus about **0.6%** on money-market deposit accounts — a **3.3 percentage-point** gap. Earlier in the hiking cycle the gap was wider still; our estimated path peaks near **4.6 pp** around 2023 as policy rates crested and deposit betas lagged. Even after the first cuts, the gap did not collapse to zero. That is why AUM kept rising into 2026 instead of reversing the moment the Fed pivoted.
-
-The gap is not a mystery of “financial literacy.” It is industrial organization. MMFs compete on yield and same-day liquidity within a regulated wrapper. Banks compete on branch networks, payment rails, FDIC insurance framing, and relationship pricing that often underpays the marginal cash saver. As long as the overnight complex clears above what banks choose to pay on MMDAs and savings, the cash will keep a toehold in fund share classes — even if some dollars eventually rotate into T-bills or short bond ETFs.
-
-Government-fund dominance reinforces the point. Investors did not need to take prime credit risk to earn a competitive cash yield. They could buy government MMFs and still beat the bank quote by hundreds of basis points at the cycle peak.
-
-## Who wins and who is exposed
-
-**Winners:** MMF complexes and the brokerages that distribute them; Treasury and agency markets that absorb government-fund demand; households and CFOs who moved cash and captured the gap. **Exposed:** regional and community banks whose deposit betas stayed low and whose funding mix leaned on non-maturity deposits that proved rate-sensitive once alternatives were one click away; any soft-landing narrative that treats “deposits stable” as proof households are flush when a large cash stock simply relocated.
-
-The exposure is asymmetric. A $15T deposit pile that is flat is still enormous. But *marginal* funding — the next dollar of loan growth — got more expensive when the alternative yield was visible. That is how a 3.3 pp MMDA-vs-MMF gap shows up in loan officer surveys and in net interest margin compression even when headline deposit levels look calm.
-
-Institutional cash managers matter for market plumbing. When institutional MMF assets grow by trillions, overnight repo and Treasury bill markets deepen as absorption valves. When they shrink, the reverse can tighten funding. The 2026 stock is large enough that any future rapid reverse — a sudden deposit-rate war or a flight into duration — would move short-rate markets, not just fund marketing decks.
-
-## Historical context: from COVID cash to hike-era parking
-
-2019 YE MMFs at **$3.63T** were already a mature industry. COVID fiscal and monetary stimulus then flooded bank deposits; MMF totals rose more modestly into 2021 as yields collapsed toward zero and the opportunity cost of leaving cash in a checking account vanished. The regime change was 2022–23: policy rates ripped higher, MMF yields followed within weeks, and bank deposit pricing followed slowly. That is when AUM accelerated — **$4.79T** (2022) → **$5.92T** (2023) → **$6.85T** (2024) → **$7.75T** (2025 YE) → **$7.85T** (Jul 2026 weekly).
-
-The composition shift toward government funds is itself a post-2010 regulatory legacy. Reform after the financial crisis made prime funds less convenient for many investors; government funds became the default institutional cash sleeve. The hike cycle poured gasoline on that already-preferred wrapper. So the 2026 chart is not “speculation returned to prime” — it is “safe cash got paid.”
-
-## What would change the story
-
-A **sustained bank deposit-rate war** that closes the MMDA–MMF gap under 1 pp would slow inflows and could reverse some retail AUM. A **sharp Fed easing cycle** that drives taxable MMF yields toward 1% would shrink the opportunity cost of inertia — cash might stay put in funds out of habit, or rotate into short-duration bond products. A **regulatory shock** to MMF liquidity fees or gates could temporarily push cash back to insured deposits. A **Treasury bill shortage** that compresses government-fund yields relative to bank specials would flip relative pricing. None of those are in the Jul 2026 weekly snapshot — the snapshot still shows a wide gap and a rising stock.
-
-## Caveats and methodology
-
-- **Deposit path points outside May 2025 are estimated** from the FEDS Note narrative and H.8 trends; only the May 2025 ~$15T deposits excl. large time deposits figure is treated as disclosed in that note. MMF totals from ICI weekly and Fact Book year-ends are disclosed.
-- **Yield gap history before YE 2025** uses estimated anchors; the **3.9% vs 0.6%** YE 2025 comparison follows ICI Fact Book commentary and should not be read as a daily mark-to-market series.
-- **MMF share of the combined pile** depends on the deposit definition (excl. large time). Including large time deposits would shrink the MMF share; the FEDS Note’s definition is the relevant one for substitution analysis.
-- **2026 composition** is a mid-year weekly snapshot, not a year-end Fact Book totallevels can move week to week with bill supply and rate expectations.
-- **Retail vs institutional** is share-class reporting, not a perfect household-vs-corporate split; some household cash sits in institutional channels via advisers.
-
-## The shareable takeaway
-
-US money market funds hold **$7.85 trillion** — with **government funds at 82%** — and YE 2025 taxable yields still cleared bank money-market deposit accounts by about **3.3 percentage points**. Deposits excl. large time deposits stalled near **$15 trillion** while the MMF share of the combined cash pile climbed into the **low-30s**. The hiking cycle did not just raise loan rates; it relocated a multi-trillion-dollar cash stock into a yield-sensitive wrapper banks were slow to match.
-
-Related reading: US personal saving rate and [credit card APRs vs fed funds](/blog/consumer-finance-markets-research-2026).`,
+**Corrected December 23, 2026:** an earlier version said deposits had stalled near US$15 trillion, which was wrong, and compared yields we could not check.`,
     category: "Consumer Finance",
     themeId: "consumer-finance-markets",
-    imageUrl: "/images/consumer-finance-money-market-funds-vs-deposits-2026-hero.png",
-    imageAlt: "Dark navy chart of money market fund assets versus bank deposits",
+    imageUrl: "/images/consumer-finance-money-market-funds-vs-deposits-2026-v2-hero.png",
+    imageAlt: "Bar chart of money market fund assets and bank deposits",
     publishedAt: "2026-07-31T16:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
-    visualization: "money-market-funds-deposits",
-    layout: "canvas",
+    visualization: "money-market-funds-deposits",
   },
   {
     id: "commercial-aircraft-assembly",
@@ -11544,94 +11145,56 @@ Primary source: World Bank Migration and Development Brief 41 (December 2024) bl
     id: "phosphate-fertilizer-export",
     slug: "phosphate-fertilizer-export-dependence-2026",
     title:
-      "Charted: Morocco, China, and Saudi Arabia Control 67% of Phosphate Fertilizer Exports",
+      "Charted: Four Countries Supply 82% of Phosphate Fertilizer Exports",
     excerpt:
-      "Processed phosphate fertilizers — not just rock — are a seaborne chokepoint. TFI puts Morocco, China, and Saudi Arabia at 67% of MAP/DAP/TSP exports; add Russia and the top four clear ~82%. India's, Kenya's, and Brazil's DAP origins show which food systems sit downstream.",
-    content: `## The nutrient that has to arrive on a ship
+      "Morocco, China, Saudi Arabia and Russia dominate exports, and world shipments in 2024 were still 7% below 2021.",
+    content: `Four countries supplied **82%** of the world's exports of the main phosphate fertilizers: Morocco, China, Saudi Arabia and Russia. The figures come from The Fertilizer Institute (TFI), a U.S. industry group, and run through 2024.
 
-Phosphorus has no agricultural substitute. Farmers can stretch nitrogen with better timing and they can recycle some organic matter, but commercial grain systems still depend on **processed phosphate fertilizers** — chiefly **monoammonium phosphate (MAP)**, **diammonium phosphate (DAP)**, and **triple superphosphate (TSP)** — to replace what each harvest removes from soil. More than half of those finished products enter international trade. That is the chokepoint this post maps: **who exports the bags**, not who digs the rock.
+## Exports and production
 
-USGS mine and reserve tables show a related split: Morocco owns the geologic inventory, while China digs the most rock. This dashboard answers a different question — **which food systems depend on a short list of phosphate fertilizer exporters** — with shares from The Fertilizer Institute (TFI), corridor evidence from IFPRI, and trade-context from FAO and UN Comtrade patterns.
+| Country | Share of exports, % | Share of production, % |
+| --- | ---: | ---: |
+| Morocco | 30 | 14 |
+| China | 21 | 44 |
+| Saudi Arabia | 16 | 9 |
+| Russia | 15 | 9 |
+| United States | 4 | 8 |
 
-## Top-3 exporter share: 67%
+China produced far more than anyone else but exported less than Morocco.
 
-TFI's 2025 phosphorus brief ranks **22 exporting countries** for processed phosphates and finds a brutal concentration at the top:
+## Less on the market since 2021
 
-| Rank | Exporter | Export share | Production share |
-|---|---|---:|---:|
-| 1 | Morocco | **30%** | 14% |
-| 2 | China | **21%** | 44% |
-| 3 | Saudi Arabia | **16%** | 9% |
-| 4 | Russia | 15% | 9% |
-| 5 | United States | 4% | 8% |
-| — | Other | 14% | 16% |
+| Year | Exports compared with 2021, % |
+| --- | ---: |
+| 2022 | -18 |
+| 2023 | -10 |
+| 2024 | -7 |
 
-**Morocco + China + Saudi Arabia = 67% of world exports.** Add Russia and the **top four reach about 82%** — the same ballpark IFPRI cites when it says China, Morocco, Russia, and Saudi Arabia constitute roughly **80% of global DAP and MAP exports**. Production is also tight: TFI puts the **top five producers above 80%** of MAP/DAP/TSP output among roughly **30 producing countries**, with **China alone at 44%**.
+The comparison is in nutrient tons. China and Morocco together exported 1.9 million fewer metric tons of the two most traded products in 2024 than in 2021, although world production was 4% higher.
 
-The scatter and gap charts above make the asymmetry visible. **China produces far more than it exports** — a food-security state that keeps nutrient tons at home when domestic rice and maize affordability stays tight. **Morocco and Saudi Arabia export well above their production shares** — they are the seaborne swing suppliers when Chinese licensing bites.
+## Where U.S. imports came from, 2024
 
-## China closed the tap; the rest did not refill it
+| Supplier | Share of U.S. phosphate imports, % |
+| --- | ---: |
+| Saudi Arabia | 38 |
+| Israel | 13 |
+| Mexico | 12 |
+| Jordan | 9 |
+| Egypt | 6 |
 
-IFPRI's March 2025 review is blunt about the 2021–2024 shock path. China exported an average of about **9 million metric tons** of ammoniated phosphates in 2019–2020, hit a record **10 Mt in 2021**, then used export restrictions and licensing to prioritize the domestic market. By **2024**, Chinese exports were only **6.6 Mt** — roughly a **one-third cut** from the peak.
+## Source
 
-Russia and Saudi Arabia were already near capacity; IFPRI expects little volume relief until new plants arrive around **2027–2028**. Morocco raised exports after 2022, but gradually, and diverted more of its processed mix into **TSP**, which many DAP/MAP-habituated farmers treat as a second-best product. The stacked area in the dashboard shows the shape of that story: China's band shrinks after 2021; peers inch up without restoring the old seaborne surplus.
+The Fertilizer Institute, [phosphorus market summary](https://www.tfi.org/wp-content/uploads/2025/10/phosphorus-one-pager-1.pdf).
 
-FAO's fertilizer focus note puts global phosphate trade near **30.4 Mt in 2023** — a rebound of about 1 Mt year-over-year, yet still **more than 4 Mt below 2021**. TFI adds that **2024 processed-phosphate exports were about 7% below 2021** even though **global production exceeded 2021 by roughly 4%**. Tons were made. They were not all allowed onto the water.
-
-## Which food systems sit downstream
-
-Export concentration becomes a food-system risk only when importers cannot diversify origins. IFPRI's corridor work shows how thin that diversification often is:
-
-- **India (2023 DAP):** China about **39%**, Saudi Arabia ~18%, Morocco ~13%, Russia ~10%. China's share of Indian DAP swung from **19% in 2022 to 39% in 2023** as licensing eased — proof that New Delhi's planting calendar still tracks Beijing's permit desk.
-- **Brazil (2023 DAP):** a more plural mix, but still dominated by Morocco, Russia, and China (China alone ~**20%**, down from 27% in 2021 and up from 14% in 2022). Stocks looked healthier than in South Asia, yet much of the inventory was high-priced material that deterred farmer purchases.
-- **Kenya (2023 DAP):** a **two-origin market** — Saudi Arabia **83%**, Morocco **17%**. Russia held an 11% share in 2021 and then disappeared. That is not a contestable commodity market; it is a bilateral logistics relationship.
-- **European Union:** Morocco remains the primary origin, with Russia still material because fertilizers were exempted from EU sanctions — a political carve-out that keeps European phosphorus exposed to a sanctioned-state exporter.
-
-Toggle the **Food-system importers** lens above to see origin donuts and single-origin dominance bars. The pattern repeats: large agrarian importers do not face "the world phosphate market." They face **two to four state-linked supply systems**.
-
-## Rock chokepoint vs fertilizer chokepoint
-
-Readers who know the USGS rock table sometimes assume fertilizer trade mirrors mine ranks. It does not. China's **44% production / 21% export** split is the clearest proof: the largest processor can starve the seaborne market while still running plants. Morocco's **14% production / 30% export** split is the mirror: OCP's integrated system is built to ship. Saudi Arabia punches similarly above its production weight.
-
- Rock reserves answer "who owns the century." Fertilizer exports answer "who can cancel next season's application rates in India, Kenya, or Bangladesh." The same molecule; different binding constraint.
-
-For another physical chokepoint with a dig-versus-process split, see [copper mine vs refinery geography](/blog/copper-mine-vs-refinery-geography-2026). For a one-country mine monopoly in battery anodes, see [natural graphite](/blog/natural-graphite-mine-concentration-2024). Phosphate fertilizer is closer to copper's midstream logic than to graphite's mine monopoly — except the "midstream" here is acidulation and ammoniation of rock into MAP/DAP, and the customers are food systems rather than cable mills.
-
-## Prices, affordability, and the slow yield risk
-
-All fertilizer prices fell from 2022 peaks, but IFPRI notes phosphate remains roughly **double** early-2020 levels while urea is closer to **1.5×**. Affordability — phosphate cost relative to crop prices — deteriorated because crop prices retreated faster than phosphate. IFA's November 2024 update revised phosphate demand growth down for 2024–2025 versus earlier forecasts.
-
-The failure mode is slow. Skipping nitrogen shows up in the next harvest. Skipping phosphate can look fine for a season or two because soils buffer phosphorus — until they do not. IFPRI flags historical-low stocks in major markets by end-2024 and DAP scarcity protests during Indian sowing windows. Sub-Saharan application rates start low; Kenya still saw phosphate use contract about **42%** over 2020–2022. The global calorie system can absorb a one-year skim. A multi-year skim is how you bake lower yields into food prices.
-
-## Who is exposed, who benefits, what would change the story
-
-**Exposed:** South Asian and East African DAP buyers with two-to-four origin lists; any importer that treated 2019–2020 Chinese export volumes as a permanent feature of the market; US growers facing AD/CVD duties on Moroccan and Russian phosphates since 2019 that shifted imports toward costlier origins while domestic Florida plants took hurricane hits.
-
-**Relative beneficiaries under current geography:** Morocco/OCP as the scalable seaborne alternative; Saudi and Russian exporters running near capacity into a short market; traders who can arbitrate TSP versus DAP acceptance.
-
-**What would change the story:** Chinese licensing that returns exports toward the **9–10 Mt** band; greenfield capacity in Saudi Arabia, Morocco, and elsewhere that IFPRI dates to **2027–2028**; a lasting shift in farmer acceptance of TSP/NPKs; or phosphorus recycling at a scale that actually dents primary MAP/DAP demand — still small relative to tens of millions of nutrient tons.
-
-## Caveats
-
-- **Export and production shares are TFI aggregates for MAP/DAP/TSP**, not USGS phosphate-rock mine shares; do not mix the two tables.
-- **China export Mt figures are IFPRI-reported ammoniated phosphate exports**; product definitions can differ slightly from TFI share denominators.
-- **Importer corridor percentages** are IFPRI DAP-origin shares for cited years; Bangladesh is an illustrative South Asian pattern, not a primary IFPRI table reprint.
-- **Stacked volume history** anchors IFPRI's China 10→6.6 Mt path and interpolates peer volumes for visualization — treat peer Mt as approximate, not customs microdata.
-- **UN Comtrade HS codes** for phosphatic fertilizers fragment across DAP, MAP, and other headings; we use secondary research syntheses rather than a raw Comtrade scrape for headline shares.
-- **Western Sahara / Morocco** reporting conventions in rock statistics can differ from fertilizer-brand export statistics; TFI exporter shares follow commercial trade practice.
-
-## Methodology
-
-Headline top-3 and top-4 export shares and production shares: TFI Phosphorus/phosphate one-pager (2025). China export volumes 2019–2024 and qualitative capacity notes: IFPRI (March 2025). Importer DAP origin shares for India, Brazil, Kenya, and EU context: IFPRI fertilizer-trade analyses (2021–2023 updates). Global phosphate trade tonnage: FAO Focus on Fertilizers. Dashboard gaps and scatter positions are derived from the disclosed TFI share pairs. This post is about **processed fertilizer trade dependence**; rock geology remains covered in the linked USGS-based companion.
-
-**Unlike our helium supply concentration map — a two-country industrial-gas bottleneck — phosphate fertilizer exports are a four-country food-system bottleneck whose binding constraint is often an export license, not a depleted mine.**`,
+**Corrected December 23, 2026:** we removed a volume history that was partly interpolated and contradicted its source, and import shares for other countries that we could not check.`,
     category: "Global Systems",
     themeId: "chokepoint-commodities",
     imageUrl:
-      "/images/global-systems-phosphate-fertilizer-export-dependence-2026-hero.png",
+      "/images/global-systems-phosphate-fertilizer-export-dependence-2026-v2-hero.png",
     imageAlt:
-      "Dark navy data-viz hero of phosphate fertilizer export routes dominated by Morocco, China, and Saudi Arabia with a 67% top-3 callout",
+      "Bar chart of phosphate fertilizer export and production shares by country",
     publishedAt: "2026-07-31T10:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "phosphate-fertilizer-export",
     layout: "default",
@@ -11639,104 +11202,69 @@ Headline top-3 and top-4 export shares and production shares: TFI Phosphorus/pho
   {
     id: "billion-dollar-disasters",
     slug: "us-billion-dollar-weather-disasters-2026",
-    title: "Charted: US Billion-Dollar Disasters Now Cost $149B a Year — and the Increments Keep Growing",
+    title: "Charted: U.S. Billion-Dollar Disasters Averaged $149 Billion a Year in 2020 to 2024",
     excerpt:
-      "NOAA’s CPI-adjusted ledger shows annual US billion-dollar disaster costs averaging $149.3B in 2020–24 — 6.8× the 1980s — while decade-to-decade cost increments keep widening.",
-    content: `## The inflation-adjusted total is the right headline
+      "That is 6.8 times the average of the 1980s, after adjusting for inflation.",
+    content: `From 2020 through 2024, U.S. weather and climate disasters that each cost at least $1 billion averaged **$149.3 billion a year**, in 2024 dollars. In the 1980s the average was **$22.0 billion**. That is **6.8 times** as much.
 
-Everyone remembers the year a hurricane breaks the damage record. Fewer people ask whether **normalized** disaster cost is still accelerating after you strip out general inflation — and after you scale by the size of the economy.
+The yearly count of such events rose from 3.3 to 23.0.
 
-NOAA NCEI’s Billion-Dollar Weather and Climate Disasters series answers the first half cleanly. All costs are **CPI-adjusted to 2024 dollars**. On that yardstick, the **2020–2024** average is **$149.3 billion per year** in direct damages from events that individually clear **$1 billion**. In the **1980s** the average was **$22.0 billion**. That is a **6.8×** jump in the annual CPI total — not a media-cycle illusion.
+## By period
 
-Event frequency moved in parallel: **23.0** billion-dollar disasters per year in 2020–24 versus **3.3** in the 1980s (**~7×**). Over the full **1980–2024** window NOAA counts **403** such events and **$2.915 trillion** in cumulative CPI-adjusted cost.
+| Period | Events | Events a year | US$ billion a year |
+| --- | ---: | ---: | ---: |
+| 1980s | 33 | 3.3 | 22.0 |
+| 1990s | 57 | 5.7 | 33.5 |
+| 2000s | 67 | 6.7 | 62.2 |
+| 2010s | 131 | 13.1 | 99.4 |
+| 2020–24 | 115 | 23.0 | 149.3 |
 
-**Unlike our [electricity generation mix](/blog/global-electricity-generation-mix-2024) map, this post is not about how grids are fueled — it is about the rising damage ledger those grids, coasts, and floodplains keep paying.**
+## The last eleven years
 
-## Acceleration means first differences, not just levels
+| Year | Events | Cost, US$ billion |
+| --- | ---: | ---: |
+| 2014 | 10 | 25.5 |
+| 2015 | 11 | 30.9 |
+| 2016 | 15 | 61.2 |
+| 2017 | 19 | 395.9 |
+| 2018 | 16 | 116.0 |
+| 2019 | 14 | 55.5 |
+| 2020 | 22 | 120.6 |
+| 2021 | 20 | 164.3 |
+| 2022 | 18 | 183.7 |
+| 2023 | 28 | 95.2 |
+| 2024 | 27 | 182.7 |
 
-A level can be high without still accelerating. The sharper test is whether the **decade-to-decade increment** in annual cost keeps getting larger.
+## By kind of event, 1980 to 2024
 
-| Step | Change in cost / year (2024$) |
-|------|-------------------------------|
-| 1980s → 1990s | **+$11.5B** |
-| 1990s → 2000s | **+$28.7B** |
-| 2000s → 2010s | **+$37.3B** |
-| 2010s → 2020–24 | **+$49.8B** |
+| Kind | Events | US$ billion |
+| --- | ---: | ---: |
+| Tropical cyclones | 67 | 1,543 |
+| Severe storms | 203 | 514 |
+| Drought | 32 | 368 |
+| Flooding | 45 | 203 |
+| Wildfire | 23 | 148 |
+| Winter storms | 24 | 104 |
+| Freezes | 9 | 37 |
 
-Each step’s increment is larger than the last. That is the acceleration signal in the official ledger: not merely “costs are high,” but “the climb itself is steepening.” The **2010s** already averaged **$99.5B/year**; the partial **2020–24** decade is running **$149.3B/year** — and the **2022–24** three-year average is even hotter at **$153.9B/year**.
+In all there were 403 events costing about $2.92 trillion. Each is counted in the year it began, except the California flooding of December 2022 to March 2023, which we count in 2023.
 
-Frequency tells the same story at the count level. The US has now posted **14 consecutive years** (2011–2024) with **10 or more** billion-dollar events. Over the last ten years (**2015–2024**), NOAA’s Climate.gov wrap counts **190** separate billion-dollar disasters and roughly **$1.4 trillion** in damage.
+## What this does not show
 
-## 2024: second-most events, fourth-costliest year
+Costs are adjusted for general inflation, not for growth in the number and value of buildings in harm's way. A higher bill does not by itself show how much of the rise comes from the weather. Adjusting for inflation also lets more past storms cross the $1 billion line.
 
-**2024** logged **27** billion-dollar disasters and **$182.7 billion** in CPI-adjusted damage — second only to **2023’s record 28 events**, and fourth on the cost ranking behind **2017** ($395.9B), **2005** ($268.5B), and **2022** ($183.6B). Fatalities tied to these events reached **568**, among the higher years in the 45-year record.
+## Source
 
-Severe storms dominated the **count** (17 of 27 when tornado outbreaks and hail/wind events are grouped with the broader severe-weather category in Climate.gov’s narrative). Hurricanes dominated the **bill**: Helene (~$78.7B) and Milton ($34.3B) alone topped **$100B** across the Southeast in roughly two weeks. Beryl added another **$7.2B**; a May tornado outbreak added **$6.6B**.
+National Oceanic and Atmospheric Administration, National Centers for Environmental Information, [billion-dollar disaster events, 1980 to 2024](https://www.ncei.noaa.gov/access/billions/events-US-1980-2024.csv). Averages and totals are our calculations.
 
-That split matters for adaptation economics. A year can look “busy” on the event counter because localized severe storms keep clearing the $1B threshold, while the fiscal and insurance shock still concentrates in a handful of tropical cyclones.
-
-## Count vs dollars: two different hazard regimes
-
-Over **1980–2024**, **severe storms** lead event counts (**203**) but average only about **$2.5B** each. **Tropical cyclones** are rarer (**67**) yet average about **$23B** and account for roughly **$1.54 trillion** of cumulative cost — more than triple severe-storm dollar totals. Drought (~$368B cumulative), inland flooding (~$203B), wildfire (~$148B), and winter storms (~$104B) fill out the ledger.
-
-So “is disaster risk rising?” depends on which series you watch:
-
-- **Frequency:** severe storms are the volume engine pushing more years over the artificial $1B line.
-- **Severity of the bill:** hurricanes still write the largest checks.
-- **Human cost:** tropical cyclones also lead cumulative deaths in the NOAA table, with drought/heat close behind.
-
-For insurers, municipalities, and federal disaster budgets, the practical implication is portfolio-shaped: many mid-size convective losses plus fat-tailed hurricane years — not a single smooth trend line.
-
-## GDP normalization softens the story — it does not erase it
-
-CPI adjustment removes general inflation. It does **not** remove the fact that the US economy and capital stock are much larger than in 1980. Dividing decade average disaster cost by a BEA nominal-GDP midpoint is a rough second normalization:
-
-| Period | Cost / year (2024$) | ≈ GDP midpoint | Cost share of GDP |
-|--------|---------------------|----------------|-------------------|
-| 1980s | $22.0B | ~$4.3T | **0.51%** |
-| 1990s | $33.5B | ~$7.6T | **0.44%** |
-| 2000s | $62.2B | ~$13.1T | **0.48%** |
-| 2010s | $99.5B | ~$18.2T | **0.55%** |
-| 2020–24 | $149.3B | ~$25.7T | **0.58%** |
-
-On this yardstick the rise is real but slower than the raw CPI multiple: from about **half a percent of GDP** in the 1980s to a bit under **0.6%** in 2020–24. Spike years still puncture the average — **2017** alone was on the order of **2% of that year’s GDP** when Harvey, Irma, and Maria stacked.
-
-Climate.gov’s per-capita framing is harsher than the GDP share: five-year-average disaster cost per US resident rose from roughly **$150** in the early 2000s to above **$400** by the late 2010s and has stayed elevated. Population growth alone does not absorb the CPI-adjusted climb.
-
-Readers tracking fiscal pressure from another angle may want our [US industrial subsidies vs tariffs](/blog/us-industrial-subsidies-vs-tariffs-30-years) piece — adaptation and disaster outlays compete in the same long-run budget with industrial policy, interest, and tax expenditures.
-
-## Who is exposed — and what would change the story
-
-Exposure concentrates where people and property keep filling hazard zones: Gulf and Atlantic hurricane coasts (Florida’s cumulative cost leads the state map at roughly **$450B** since 1980; Texas is close behind on both cost and event count), inland floodplains, and the Western wildland–urban interface. NOAA is explicit that rising losses mix **exposure** (more assets in harm’s way), **vulnerability** (how we build and insure), and **climate-driven extremes**. This post does **not** attribute shares among those drivers; attribution science and building-code studies sit outside the NCEI ledger.
-
-The interactive dashboard above is built to stress-test the acceleration claim: toggle the rolling average between **CPI dollars**, **event counts**, and **GDP share**, and switch the window between **5** and **10** years. CPI dollars and counts rise steeply; GDP share rises more slowly — which is exactly why “normalized” needs a definition before the headline.
-
-What would change the story:
-
-- A sustained multi-year stretch back toward the long-run **9.0 events / $64.8B** averages without a compensating mega-hurricane year.
-- Material downward revisions to 2020–24 costs as claims settle the other way (historically revisions more often rise).
-- A GDP boom that outruns CPI-adjusted losses enough to push the cost/GDP share back toward 1990s levels even if dollar losses stay high.
-
-None of those is visible in the January 2025 Climate.gov update. The working conclusion: **yes — inflation-adjusted annual totals are still accelerating on a decade-difference basis**, while GDP-normalized shares are elevated and slowly rising rather than exploding.
-
-## Caveats and methodology
-
-- **Threshold artifact:** Events just under $1B (2024$) are excluded; 57 older events crossed the line only after CPI adjustment.
-- **Partial decade:** 2020–24 is five years, not ten — comparisons use per-year averages.
-- **Cost revisions:** 2024 totals (analysis through early January 2025) can still rise as claims data settle.
-- **GDP shares are estimated:** NOAA costs are disclosed; dividing by BEA nominal GDP midpoints is our normalization, not an NCEI field.
-- **No driver split:** The series does not isolate climate change vs exposure vs vulnerability.
-- **Direct damages only:** Broader macroeconomic and health costs are out of scope.
-
-**Primary sources:** [NOAA NCEI Billion-Dollar Disasters](https://www.ncei.noaa.gov/access/billions/) and [Climate.gov’s 2024 wrap-up](https://www.climate.gov/news-features/blogs/beyond-data/2024-active-year-us-billion-dollar-weather-and-climate-disasters); GDP context from [BEA](https://www.bea.gov/data/gdp/gross-domestic-product).
-
-**Unlike our [Goldman Sachs AI capex](/blog/goldman-sachs-ai-capex-chips-data-centers-2027-2028) scenario stack, this post tracks realized weather losses — not forward infrastructure spend.**`,
+**Corrected December 23, 2026:** rebuilt from the event file. We also merged a second copy of this article into this one; its yearly figures for 2014 to 2024 were wrong in most years.`,
     category: "Energy",
     themeId: "adaptation-economics",
-    imageUrl: "/images/energy-us-billion-dollar-weather-disasters-2026-hero.png",
+    imageUrl: "/images/energy-us-billion-dollar-weather-disasters-2026-v2-hero.png",
     imageAlt:
-      "Dark navy data visualization of rising US billion-dollar weather disaster bars morphing into storm systems with $149B/yr callout",
+      "Bar chart of average yearly cost of billion-dollar disasters by decade",
     publishedAt: "2026-07-31T11:20:00.000Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "billion-dollar-disasters",
     layout: "fullscreen",
@@ -11874,158 +11402,93 @@ All reserve levels, trust fund ratios, depletion years, and payable percentages 
   {
     id: "goldman-sachs-ai-capex",
     slug: "goldman-sachs-ai-capex-chips-data-centers-2027-2028",
-    title: "Charted: Goldman Sachs Puts 2027 AI Capex at $961B — Chips and Data Centers",
+    title: "Charted: A Goldman Sachs Scenario Puts AI Spending at $1 Trillion in 2027",
     excerpt:
-      "Goldman's Tracking Trillions model: $661B on compute and $300B on data centers in 2027, rising to $808B and $353B in 2028. A scenario framework — not a forecast — but the clearest public split of the AI build-out.",
-    content: `## The direct answer from Goldman
+      "The baseline has $661 billion for computing hardware, $300 billion for data centers and $50 billion for power in 2027. It is a scenario, not a forecast.",
+    content: `In April 2026 the Goldman Sachs Global Institute published a baseline scenario with **$961 billion** of spending on computing hardware and data centers in 2027, and **$1,011 billion** including power.
 
-Goldman Sachs Global Institute published the most detailed public breakdown of global AI infrastructure spending in **[Tracking Trillions: The Assumptions Shaping the Scale of the AI Build-Out](https://www.goldmansachs.com/insights/articles/tracking-trillions-the-assumptions-shaping-scale-of-the-ai-build-out)** (April 2026, authors George Lee and Lucas Greenbaum).
+It is a scenario, not a forecast, and the authors say it is not a product of Goldman Sachs Global Investment Research.
 
-The interactive chart above maps their baseline scenario model. For the years most investors ask about:
+## The baseline, 2026 to 2031
 
-| Year | Compute / chips | Data centers | Chips + DC | Total incl. power |
-|------|-----------------|--------------|------------|-------------------|
-| **2027** | **$661B** | **$300B** | **$961B** | **$1,011B** |
-| **2028** | **$808B** | **$353B** | **$1,161B** | **$1,220B** |
+| US$ billion | Compute | Data centers | Power | Total |
+| --- | ---: | ---: | ---: | ---: |
+| 2026 | 494 | 232 | 39 | 765 |
+| 2027 | 661 | 300 | 50 | 1,011 |
+| 2028 | 808 | 353 | 59 | 1,220 |
+| 2029 | 934 | 393 | 65 | 1,392 |
+| 2030 | 1,073 | 433 | 72 | 1,579 |
+| 2031 | 1,127 | 436 | 73 | 1,636 |
 
-"Compute" is accelerators and systems (GPUs and ASICs including node costs) — the closest line to **chips**. "Data centers" is shell, cooling, and fit-out at a baseline **$15M per MW**. Power generation is reported separately and remains small relative to the other two layers.
+Over the six years the total is **$7.6 trillion**. Figures are rounded, so a row may not add up exactly.
 
-## Not a forecast — read the disclaimer first
+"Compute" means processors and the systems built around them. "Data centers" means the buildings, cooling and fit-out.
 
-Goldman is explicit that this is **not a house forecast**. The report describes itself as a *scenario-based framework* to explore how infrastructure assumptions affect aggregate capital requirements. The disclaimer states it was prepared by the **Goldman Sachs Global Institute** and **is not a product of Goldman Sachs Global Investment Research**.
+## The cost of a data center changes the answer
 
-That distinction matters because a different Goldman number circulates constantly: **~$1.14 trillion in hyperscaler capex for 2027** (Investment Research base case, strategist Ryan Hammond, June 2026). That figure is **narrower** — hyperscaler spending only, not all-in global AI infrastructure. Street consensus on hyperscaler capex sits near **$920B**. Do not mix the scopes.
+The baseline assumes $15 million per megawatt (MW). The report shows what other costs would mean for the data center line.
 
-## What drives the data center line
+| Cost assumption | 2027, US$ billion | 2028, US$ billion |
+| --- | ---: | ---: |
+| $11M per MW | 220 | 259 |
+| $13M per MW | 260 | 306 |
+| $15M per MW | 300 | 353 |
+| $17M per MW | 340 | 400 |
+| $19M per MW | 380 | 447 |
 
-The data center capex figure is the most assumption-sensitive piece. Goldman's baseline uses **$15M/MW**. Legacy hyperscale cloud was built around **$10M/MW**; next-generation AI facilities are running **$15–20M/MW** with upside as density and redundancy rise.
+Other baseline assumptions include a 75% NVIDIA share of compute spending.
 
-At **$11M/MW**, 2027 data center capex drops to **$220B** and 2028 to **$259B**. At **$19M/MW**, those rise to **$380B** and **$447B**. The compute line is unchanged — only the facility cost assumption moves.
+## Source
 
-## Cumulative build-out: $7.6 trillion
+George Lee and Lucas Greenbaum, [Tracking Trillions: The Assumptions Shaping the Scale of the AI Build-Out](https://www.goldmansachs.com/insights/articles/tracking-trillions-the-assumptions-shaping-scale-of-the-ai-build-out), Goldman Sachs Global Institute, April 2026.
 
-Across **2026–2031**, the baseline model totals:
-
-- **$5.1T** compute
-- **$2.1T** data centers
-- **$358B** power
-- **$7.6T** all-in
-
-Compute alone crosses **$1T annually by 2030** ($1,073B) in the baseline path.
-
-## Chip stack: top-down model vs bottom-up checks
-
-Tracking Trillions does **not** roll compute into a single semiconductor industry revenue forecast. Global Institute builds the **$661B / $808B** compute lines top-down from accelerator shipments; equity research sizes suppliers separately. Those bottom-up figures — Broadcom AI silicon, HBM, MediaTek ASICs, TSMC capex — are in the **chip & component table** in the chart above, not in the main scenario model.
-
-Worth noting outside that table: Goldman **raised its 2027 HBM market estimate from $75B to $116B**, a signal that memory is tightening faster than earlier assumptions.
-
-## What actually moves the total
-
-Goldman ranks four assumptions as decisive:
-
-1. **Economic useful life of AI silicon** — does not change annual compute capex but swings implied depreciation by hundreds of billions
-2. **Data center cost per MW** — the biggest lever on the facility line
-3. **Chip and architecture mix**
-4. **Elongation from power, labor, and equipment bottlenecks**
-
-It argues three widely debated factors — training vs inference mix, per-chip memory growth, and behind-the-meter vs grid power — affect returns and value distribution but **do not materially change aggregate capital required**.
-
-## Methodology
-
-All figures from Goldman Sachs Global Institute, **Tracking Trillions** (April 2026). Baseline assumptions: NVIDIA forward data center revenue estimates (March 3, 2026), 75% NVIDIA share of compute, VR200 at $80.5K/GPU and 3,000W, $15M/MW data center cost, $2,500/kW new power, PUE 1.2, 15–30% brownfield space exclusion rising through 2031. Hyperscaler cross-check figures from GS Investment Research via public reporting, June 2026. Chip/component rows in the dashboard from GS equity research (Broadcom, MediaTek, TSMC) and Lee/Schneider memory research, 2026.
-
-**Primary source:** [Tracking Trillions: The Assumptions Shaping the Scale of the AI Build-Out](https://www.goldmansachs.com/insights/articles/tracking-trillions-the-assumptions-shaping-scale-of-the-ai-build-out)`,
+**Corrected December 23, 2026:** we removed a table of supplier estimates and a comparison with other forecasts that we could not check.`,
     category: "Technology",
-    imageUrl: "/images/technology-goldman-sachs-ai-capex-hero.png",
+    imageUrl: "/images/technology-goldman-sachs-ai-capex-chips-data-centers-2027-2028-v2-hero.png",
     imageAlt:
-      "Goldman Sachs AI capex forecast 2027 2028 — stacked bar chart of compute chips and data center spending on dark navy background",
+      "Stacked scenario of AI spending on compute, data centers and power",
     publishedAt: "2026-07-28T22:30:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
-    visualization: "goldman-sachs-ai-capex",
-    layout: "canvas",
+    visualization: "goldman-sachs-ai-capex",
   },
   {
     id: "last-mile-delivery-robotics",
     slug: "global-last-mile-delivery-robotics-2026",
-    title: "Charted: 60,000 Delivery Robots — and China Owns 88% of Them",
+    title: "Charted: Two Companies Run Nine in Ten of China's Driverless Delivery Vehicles",
     excerpt:
-      "Neolix and Zelos operate 45,000 road-legal robovans while Starship, Serve, and Coco fight over 7,500 sidewalk bots. The global last-mile robotics race looks nothing like Western headlines suggest.",
-    content: `## Two industries, one label
+      "Zelos had 25,000 and Neolix 17,000 of about 47,000 vehicles in the first quarter of 2026.",
+    content: `China had about **47,000** driverless delivery vehicles in the first quarter of 2026, up from around 10,000 in 2024. **Two companies** accounted for nine in ten of them.
 
-Western coverage frames last-mile delivery robotics as a race between **Starship**, **Serve Robotics**, and **Coco** — each operating 1,000–3,000 sidewalk bots in US and European cities. That story is real, but it describes a **rounding error** in the global fleet.
+## Who runs them
 
-The interactive chart above tracks **12 operators** with disclosed fleet counts totaling **~60,600 vehicles** as of July 2026. **Chinese robovans** — road-legal vans carrying 200–500 kg for parcel carriers — account for **~53,000 units (88%)**. The entire sidewalk-class fleet worldwide is **~7,600**.
+| Company | Vehicles in operation | Share, % |
+| --- | ---: | ---: |
+| Zelos | 25,000 | 53.2 |
+| Neolix | 17,000 | 36.2 |
+| All others | about 5,000 | 10.6 |
 
-**Neolix** alone fields **25,000+ vehicles** across 300 cities. **Zelos** (merged with Alibaba's Cainiao AV unit in January 2026) operates **20,000+**. Together they outnumber every Western sidewalk operator combined by roughly **six to one**.
+The figures for all others are what remains after subtracting the two leaders.
 
-## Why China chose a bigger vehicle
+## How fast it grew
 
-The Chinese winners skipped the sidewalk entirely. Instead of 10 kg of takeout for consumers, they built **road-legal vans** for **B2B parcel contracts** with SF Express, China Post, JD Logistics, and DiDi Freight.
+The fleet was more than four times larger than in 2024. More than 100 cities allowed these vehicles on public roads. Soochow Securities, a Chinese brokerage, projected more than 100,000 by the end of 2026. That is a projection, not a count.
 
-That choice changes the economics:
+These are road vehicles. They are not the small sidewalk robots used in some U.S. cities, and we found no count that puts the two on the same basis.
 
-- **Route density** — one van replaces dozens of sidewalk trips
-- **Revenue per vehicle** — B2B parcel fees dwarf per-delivery food commissions
-- **Regulatory path** — ~300 Chinese cities had unmanned-vehicle frameworks by February 2026
+## Source
 
-Neolix reported **~$140M revenue** in FY2025 and monthly profitability in H1'25. Zelos signed a **7,000-unit order** with China Post. Serve Robotics — the only listed Western pure-play — guided **$26M revenue** on **~2,000 deployed bots**.
+China Daily, [report citing the China Communications and Transportation Association](https://global.chinadaily.com.cn/a/202606/15/WS6a2f5a94a310986e2b45ff05.html), June 15, 2026.
 
-## The Western sidewalk story
-
-Sidewalk-class operators are not idle. **Starship** claims **3,000+ robots** across 300 service areas and says it is profitable. **Serve** is public on Nasdaq (SERV) with **812 daily-active robots** averaging Q1 2026. **Coco** targets **10,000 units** with a **1,000/month production** goal after an **$80M round** in June 2025.
-
-But capital markets have soured. Serve fell from an **$18.64** 52-week high to roughly **$4.81** — a **~$372M market cap** — even as revenue grew **578% year over year**. Investors price the gap between fleet size and revenue: roughly **$13,000 annual revenue per robot**.
-
-## Platforms hold the leverage
-
-Almost no Western operator owns its customer. **Uber Eats** runs Serve, Coco, Cartken, Avride, and historically Nuro. **DoorDash** runs both Coco and Serve. Multi-sourcing is deliberate — it caps per-order pricing and means **no robot vendor can hold a platform hostage**.
-
-Barclays sizes the profit unlocked for delivery platforms at roughly **$16B per year**. ABI Research puts robotic last-mile **revenue** at only **~$260M in 2025** growing to **$1.74B by 2032**. The value accrues to platforms, not robot builders.
-
-## Consolidation and the graveyard
-
-The sector is consolidating fast:
-
-- **Alibaba's Cainiao** folded its AV unit into **Zelos** (Jan 2026)
-- **Amazon** bought **RIVR** (Mar 2026), re-entering delivery robotics 3.5 years after killing Scout
-- **Serve** acquired **Vayu Robotics** and **Diligent Robotics** (hospital bots)
-- **Grab** bought **Infermove/Carri** for Singapore's Punggol testbed (late 2026)
-
-**23 companies** that appear on "top robotics startup" lists are now **acquired, dead, or repositioned** — including programs from **Amazon, FedEx, Waymo, and Alibaba**. Sidewalk-robot VC funding collapsed from **~$1.09B in 2021** to **~$86M in 2025** (Tracxn).
-
-## Where robots actually deploy
-
-City-level counts are rarely published. The best-documented deployments:
-
-| City | Robots | Operators |
-|------|--------|-----------|
-| Qingdao | 1,200 | Neolix |
-| Los Angeles | 800 | Serve, Coco |
-| Shenzhen | 432 | Neolix, MINIEYE, White Rhino |
-| Abu Dhabi | ~300 | Neolix, Zelos |
-| Tokyo | 24 | Rakuten, Panasonic, LOMBY |
-
-Japan remains **demo-scale** — Rakuten's **10 robots** in Chuo Ward is the largest disclosed fleet. Korea is the only APAC market outside China with genuine commercial consumer robot delivery via **Yogiyo/Neubility** and **Baemin/Dilly**.
-
-## What to watch
-
-- **Neolix HK IPO** — targeting 2026 at a **$10–15B** analyst corridor
-- **Serve unit economics** — can revenue per robot close the gap with Chinese robovans?
-- **Chicago pilot expiry** — May 2027; one alderman froze expansion after **83.7%** ward opposition
-- **UK legislation** — Starship says it would place **10,000+ robots** and build a UK factory if pavement law is clarified
-- **Grab/Carri Singapore testbed** — eight-operator government program launching late 2026
-
-## Methodology
-
-Fleet counts from company press releases, SEC filings (Serve), Estonian Business Register (Starship subsidiary), and trade press (Caixin, 36Kr, SCMP, TechCrunch) as of **28 July 2026**. Sidewalk class = 10–30 kg PDDs; robovan class = 200–500 kg road-legal vehicles. Drone delivery and indoor-only robots excluded. City counts mix disclosed figures and allocations from company totals (±40% where estimated). Revenue in USD; Chinese figures converted at approximate prevailing rates where cited in RMB.`,
+**Rewritten December 23, 2026:** an earlier version gave a worldwide total and company fleets that we could not trace to a source, and that did not agree with the national figure.`,
     category: "Technology",
-    imageUrl: "/images/technology-last-mile-delivery-robotics-hero.png",
+    imageUrl: "/images/technology-global-last-mile-delivery-robotics-2026-v2-hero.png",
     imageAlt:
-      "Global last-mile delivery robotics fleet comparison — Chinese robovans dwarf Western sidewalk robots on a dark navy data visualization",
+      "Bar chart of driverless delivery vehicles in China by company",
     publishedAt: "2026-07-28T20:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
-    visualization: "last-mile-delivery-robotics",
-    layout: "canvas",
+    visualization: "last-mile-delivery-robotics",
   },
   {
     id: "china-fiscal-revenue",
@@ -12143,228 +11606,101 @@ Leadership roster compiled from CRS IF12505 (Apr 2026), 20th Central Committee p
   {
     id: "ai-data-centers",
     slug: "global-ai-data-center-build-tracker",
-    title: "Mapped: The Global AI Data Center Boom — 107 Megaprojects Racing for Power",
-    excerpt:
-      "Stargate, Meta Hyperion, xAI Colossus, and 100+ more — every major AI data center build tracked by site, country, cost, IT load, and completion timeline.",
-    content: `## The terawatt arms race
-
-Hyperscalers and neoclouds are building AI infrastructure faster than the grid can keep up. OpenAI's **Stargate** program alone spans multiple gigawatt-scale campuses across Texas, Michigan, and the UAE. Meta is planning **5 GW at Hyperion** in Louisiana. xAI's **Colossus** campuses in Memphis and Mississippi are already live while Colossus 3 ramps in 2026.
-
-The interactive tracker above maps **107 publicly announced AI-focused sites** across seven regions — from 38 MW in Lagos to 15 GW in China's national AI grid program. Filter by region and status, sort by IT load or estimated cost, and explore regional share in the charts.
-
-## North America dominates planned load
-
-The US and Canada account for the bulk of tracked megawatt capacity: Stargate, Fairwater, Project Rainier, Meta Prometheus/Hyperion, CoreWeave, Crusoe, and dozens of greenfield gigasites in Wyoming, Utah, and Indiana. BloombergNEF counted **~16 GW under construction in the US alone** as of late 2025 — this tracker captures the named projects driving that figure.
-
-## Power is the product
-
-Annual energy in the table assumes **90% capacity factor** on disclosed IT load (MW × 8,760 hours × 0.9). A single 1 GW campus can draw nearly **8 TWh per year** — comparable to a small country's electricity consumption. That is why developers are signing nuclear PPAs, building behind-the-meter gas, and siting in Malaysia, India, and Poland where grid queues are shorter.
-
-## Cost estimates are messy
-
-Disclosed capex ranges from **$720M** (Ascenty São Paulo) to **$400B** (Stargate program-level). Many rows show "Part of …" or "Undisclosed" because hyperscalers bundle shell, power, and GPU fit-out differently. The cost rollup chart sums only rows with parseable dollar figures — umbrella programs are excluded to avoid double counting.
-
-## What to watch
-
-- **2026 completions:** Stargate Abilene, Fairwater Wisconsin, AWS Rainier phases, and dozens of neocloud halls targeting H2 2026
-- **Grid bottlenecks:** Tokyo and Seoul queues stretch 7–10 years — pushing builds to Southeast Asia and the Middle East
-- **China's parallel build:** NDRC's **$295B** national AI infrastructure program targets 15 GW across Guizhou, Inner Mongolia, and Ningxia hubs
-
-## Methodology
-
-Site list compiled from public announcements, SEC filings, press releases, and industry trackers (BNEF, McKinsey/JLL) as of **June 2026**. IT load figures reflect developer-disclosed peak capacity, not always energization dates. Status: Operational, Partially Live, Under Construction, or Planned. This is not exhaustive of every colocation or enterprise facility globally.`,
+    title: "Withdrawn: AI data center tracker",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Technology",
-    imageUrl: "/images/technology-ai-data-centers-hero.png",
-    imageAlt: "107 AI megaprojects — the global race for terawatts of data center power",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-07-05T23:30:00Z",
-    featured: true,
-    visualization: "ai-data-centers",
-    layout: "canvas",
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "No site in the tracker had a source link, some capacity was counted twice, and the totals could not be traced.",
+    },
   },
   {
     id: "ai-packaging-bottleneck",
     slug: "ai-gpu-packaging-memory-bottleneck-2025",
-    title: "Charted: The Real AI GPU Bottleneck — HBM Memory & CoWoS Packaging, Not 3nm Fabs",
+    title: "Charted: AI's Memory and Packaging Supply Runs Through Very Few Firms",
     excerpt:
-      "TSMC CoWoS is sold out through 2026 while HBM hits $46.7B — SK hynix, Amkor, and OSAT partners matter more than another fab line. 27 sourced supply-chain records across capacity, demand, and allocation.",
-    content: `## The bottleneck moved downstream
+      "Three companies make high-bandwidth memory, with SK hynix forecast at 52.3% of the market in 2025.",
+    content: `AI processors need two things that few firms can supply: high-bandwidth memory (HBM) and advanced packaging that joins the memory to the processor. For 2025, the research firm TrendForce forecast that **SK hynix** would hold **52.3%** of the HBM market.
 
-Headlines still obsess over **3nm and 2nm wafer capacity** at TSMC and Samsung. But in 2025 the binding constraint on AI accelerator shipments shifted to **two packaging layers**: **High Bandwidth Memory (HBM)** stacked beside the GPU die, and **CoWoS** (Chip-on-Wafer-on-Substrate) — the only production-proven 2.5D integration technology that wires them together.
+## Memory
 
-TSMC Chairman C.C. Wei said CoWoS was **sold out through 2025 and into 2026**. Every NVIDIA Blackwell, AMD MI300, and Google TPU needs both a CoWoS slot and an HBM allocation. Without both, a finished AI GPU cannot ship — no matter how many front-end wafers exist.
+| HBM market share, 2025 forecast | Share, % |
+| --- | ---: |
+| SK hynix | 52.3 |
+| Samsung | 28.7 |
+| Micron | 19.0 |
 
-The interactive chart above tracks **27 sourced supply-chain records** across HBM vendors, CoWoS capacity, customer allocations, and OSAT outsourcing.
+These were forecasts made in August 2025, not final results. TrendForce put Samsung's share the year before at 41%.
 
-## HBM: a $46.7B market sold out
+One customer provided about 27% of SK hynix's total revenue in the first half of 2025. The company did not name it; industry sources pointed to NVIDIA.
 
-TrendForce projects the global HBM market reaches **$46.7 billion in 2025** — up **156%** from $18.2B in 2024. HBM will account for **34% of total DRAM revenue** and **85% of HBM shipments will be HBM3E**, driven by NVIDIA Blackwell.
+## Packaging
 
-The supplier hierarchy is stark:
+TSMC's main packaging method for AI chips is called CoWoS. In June 2026, TrendForce relayed a Taiwanese newspaper report that demand exceeded supply by about **20%**, and that the gap could narrow to about **10%** by the end of 2026.
 
-- **SK hynix — 52.3%** HBM market share (TrendForce, Aug 2025); sold out for 2025, taking 2026 orders
-- **Samsung — 28.7%**; down from 41% as 12-hi HBM3E NVIDIA verification lagged
-- **Micron — 19.0%**; ramping Idaho and Malaysia lines toward 20–25% share
+The same report said TSMC's monthly capacity could reach 120,000 to 140,000 wafers in 2026, with another 50,000 to 60,000 from other packaging firms. These are analysts' estimates.
 
-NVIDIA alone drove an estimated **27% of SK hynix total revenue** in 1H25 — more than any other customer in the company's history. BofA forecasts HBM TAM reaches **$54.6B in 2026** (+58% YoY).
+## Sources
 
-## CoWoS: capacity doubles, demand triples
+TrendForce, [HBM shares and SK hynix's largest customer](https://www.trendforce.com/news/2025/08/18/news-nvidia-reportedly-drives-27-of-sk-hynix-revenue-in-1h25-cementing-ai-chip-partnership), August 2025, and [the CoWoS supply gap](https://www.trendforce.com/news/2026/06/15/news-tsmc-cowos-supply-demand-gap-reportedly-seen-narrowing-from-20-to-10-by-end-2026-as-capacity-expands), June 2026.
 
-TSMC expanded CoWoS from roughly **37,500 wpm at end-2024** to a target of **75,000 wpm by end-2025** — nearly doubling output via AP8 (ex-Innolux) and Taichung lines. The 2026 target: **120,000–130,000 wpm**.
-
-Yet demand outruns supply:
-
-| Year | CoWoS demand | TSMC capacity (annualized) |
-|------|-------------|---------------------------|
-| 2024 | ~370K wafers | ~450K wafers |
-| 2025 | ~670K wafers | ~900K wafers |
-| 2026 | ~1.0M wafers | ~1.5M wafers (target) |
-
-Even at the 2026 capacity target, lines stay **fully booked** with **52–78 week lead times**. Capacity growth ≠ availability when demand grows faster.
-
-## Who gets the slots?
-
-**NVIDIA** dominates allocation: an estimated **400,000 CoWoS wafers in 2025** (~60% of TSMC output), rising to **700,000 in 2026** as Blackwell Ultra and Vera Rubin ramp. The remainder is split among AMD (~55K), Google (~80K rising to 240K target), Broadcom custom ASICs (~40K), and Marvell.
-
-Google's TPU v7 push illustrates the squeeze: target demand of **240,000 wafers in 2026**, but GlobalSemiResearch estimates TSMC can deliver only **150,000–180,000** — enough for ~3.2M TPUs against a ~6M unit goal.
-
-## OSAT: TSMC's relief valve
-
-TSMC is outsourcing a growing share of CoWoS workload to OSAT partners:
-
-- **Amkor — 180,000–190,000 wafers/yr** (2026), Arizona and Vietnam
-- **SPIL/ASE — 60,000–80,000 wafers/yr** (2026), Taiwan
-- **Combined OSAT — 240,000–270,000 wafers/yr**
-
-NVIDIA reportedly outsources **50% of CoWoS in 2025** and **70–80% in 2026** as CoWoS-L complexity rises. OSAT is not a full substitute — TSMC retains CoWoS-L with silicon bridge interposers — but it relieves CoWoS-S substrate bottlenecks.
-
-## Why this is not a fab problem
-
-Leading-edge **N2 and A16 nodes** at TSMC are also tight, but the queue mechanics differ. Fab capacity expands on predictable cadences; CoWoS requires **specialized cleanroom bays, interposer fabs, and substrate supply chains** that cannot be cloned in 12 months. HBM needs **TSV drilling, stacking, and logic-die proximity** that conventional DRAM lines cannot produce.
-
-The compound constraint: a single B200 module needs **~192GB HBM3E** (8 stacks × 24GB) **and** a CoWoS-L package **and** a reticle-limited 4NP logic die. Missing any one component zeros the shipment.
-
-## What to watch in 2025–2026
-
-- **HBM4 qualification** for NVIDIA Vera Rubin — SK hynix and Samsung both qualified by mid-2026
-- **CoWoS-L to CoPoS transition** — TSMC's next-gen panel-level packaging for 2027+
-- **Amkor Arizona ramp** — first major US advanced-packaging volume for AI chips
-- **Samsung HBM recovery** — whether 12-hi HBM3E share recovers or Micron takes slot 3 permanently
-- **Custom ASIC HBM demand** — Goldman projects +82% YoY for ASIC-attached HBM, diversifying beyond NVIDIA
-- **CoWoS pricing** — packaging BOM reportedly +20% on AI accelerator builds in 2026
-
-## Methodology
-
-Supply-chain records compiled from **TrendForce** (HBM market sizing, supplier share, CoWoS capacity), **TSMC investor disclosures** (C.C. Wei, Jun He), **SK hynix** investor materials, **Silicon Analysts** CoWoS capacity tracker, and **GlobalSemiResearch** customer allocation estimates. Primary data year **2025**; 2026 figures are publicly sourced forecasts and capacity targets, not realized output. CoWoS capacity in wafer starts per month (wpm); annual demand in wafers per year. HBM market share figures are TrendForce revenue-based estimates (Aug 2025). OSAT outsourcing figures trace to GlobalSemiResearch sell-side models — medium confidence, single-source. This dataset tracks the packaging/memory bottleneck specifically; it does not include leading-edge fab utilization or substrate (ABF) supply, which are separate constraints.`,
+**Corrected December 23, 2026:** an earlier version presented forecasts as results, said CoWoS demand had tripled although its own table did not show that, and included market sizes we could not trace.`,
     category: "Technology",
-    imageUrl: "/images/technology-ai-packaging-bottleneck-hero.png",
+    imageUrl: "/images/technology-ai-gpu-packaging-memory-bottleneck-2025-v2-hero.png",
     imageAlt:
-      "HBM memory stacks and CoWoS packaging wafer — the binding AI GPU supply-chain bottleneck beyond 3nm fabs",
+      "Bar chart of high-bandwidth memory market share by company",
     publishedAt: "2026-07-11T00:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
-    visualization: "ai-packaging-bottleneck",
-    layout: "canvas",
+    visualization: "ai-packaging-bottleneck",
   },
   {
     id: "ai-token-consumption",
     slug: "major-ai-brands-token-consumption-2022-2026",
     title:
-      "Charted: Chinese Models Now Process More AI Tokens Than American Ones (Updated November 2026)",
+      "Charted: Google's Model APIs Went From 7 Billion to 32 Billion Tokens a Minute",
     excerpt:
-      "19 providers, 836 records, refreshed November 16. China's national count now tops 500 trillion tokens a day, Google's API is running at about 46 trillion tokens a day, and the gap between what companies claim and what the market pays for is still the real story.",
-    content: `## November 2026 update: what changed since June
+      "Direct API use of Google's own models rose more than fourfold in a year, according to its quarterly statements.",
+    content: `Google says customers using its own models through its programming interfaces (APIs) now send and receive **nearly 32 billion tokens per minute**. A year earlier the figure was 7 billion.
 
-This piece was first published on July 10 and refreshed on November 16 with every new disclosure we could verify. The model below still ends in June 2026: apart from Google, no provider has published a comparable figure since, and extrapolating the other eighteen would mean inventing data. The new evidence sits on top of it instead.
+A token is a small piece of text, often part of a word. It is how AI services measure use.
 
-- **China's national count now tops 500 trillion tokens a day.** It was reported as of June 2026 ([TechNode](https://technode.com/2026/08/28/chinas-daily-ai-token-usage-tops-500-trillion-as-compute-demand-grows/), citing CCTV) and repeated in October by Tencent Cloud's Dowson Tong, who dated it to July. The March figure was 140 trillion a day. That is a 3.6x jump in one quarter, faster than any single provider disclosed, and the counting rules are unpublished. It does soften the puzzle below: ByteDance's 180 trillion a day is now about 36% of the national figure instead of exceeding it.
-- **Google's API is running at about 46 trillion tokens a day.** Alphabet's [Q3 call](https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/) on October 28 put first-party model APIs at roughly 46 trillion tokens a day (Google quotes the meter per minute; this is the same rate over a day): up 40% in a quarter and more than 4x in a year.
-- **Most labs stayed quiet.** ByteDance's newest figure is still June's 180 trillion a day. OpenAI's DevDay and Alibaba's Apsara conference produced no new throughput number in the coverage we reviewed.
+## Five quarters
 
-## The blind spot in every Western token chart
+| Reported with results for | Tokens per minute | Google's wording |
+| --- | ---: | ---: |
+| Q3 2025 | 7 billion | 7 billion |
+| Q4 2025 | 10 billion | over 10 billion |
+| Q1 2026 | 16 billion | more than 16 billion |
+| Q2 2026 | 22 billion | approximately 22 billion |
+| Q3 2026 | 32 billion | nearly 32 billion |
 
-Tokens are the atomic unit of AI economics — they drive inference cost, API pricing, and data center power draw. Almost no lab publishes a clean "tokens processed" figure, so most public estimates are built from whatever US companies happen to mention on stage.
+At the latest rate, that is roughly 46 trillion tokens a day.
 
-That produces a badly distorted picture. An earlier version of this dataset tracked eight American and Canadian brands and put global volume near 127 trillion tokens a day. **It was missing the single largest token processor on earth, and eight more Chinese providers behind it.**
+## What this leaves out
 
-The rebuilt dashboard above tracks **836 records** across **19 providers** — ten Chinese, seven American, plus Mistral and Cohere — from November 2022 through June 2026. Rows sitting on a published figure are flagged **disclosed**; the rest are interpolated between anchors.
+This is one company and one channel: direct API use of Google's own models. It does not include Google's consumer products. Google has also reported a much larger total across all its services, on a different basis, so the two should not be mixed.
 
-## The numbers do not reconcile, and that is the story
+We do not compare companies. Others publish figures on different bases, or none at all.
 
-China's National Data Administration said the **entire country** processed 140 trillion tokens a day in March 2026. Three months later ByteDance said **one of its model families** does 180 trillion a day. Both could not be true on a common basis, and then the national figure was restated at more than 500 trillion a day, a 3.6x jump in a quarter that no provider's disclosures explain. The arithmetic now works; the definitions still do not, because nobody publishes counting rules.
+## Sources
 
-At Volcano Engine's FORCE conference in June 2026, president Tan Dai disclosed that the **Doubao model family processes over 180 trillion tokens per day** — 1,500x its May 2024 launch volume of 120 billion a day. ByteDance has published a figure at nearly every FORCE conference since December 2024, which makes it the fullest public series of any provider on earth:
+Chief executive's remarks on Alphabet results: [Q3 2025](https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2025/), [Q4 2025](https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q4-2025/), [Q1 2026](https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q1-2026/), [Q2 2026](https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q2-2026/) and [Q3 2026](https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/).
 
-| Date | Tokens per day | Multiple of launch |
-|------|----------------|--------------------|
-| May 2024 (launch) | 120B | 1x |
-| Dec 2024 | 4T | 33x |
-| Mar 2025 | 12.7T | 106x |
-| Sep 2025 | 30T | 250x |
-| Dec 2025 | 50T | 417x |
-| Mar 2026 | 120T | 1,000x |
-| **Jun 2026** | **180T** | **1,500x** |
-
-Tan Dai also confirmed the crucial caveat himself: the figure **"includes both internal and external use, as well as usage within the Doubao App itself."** It is a company-wide inference meter, not a sales figure.
-
-That makes it comparable to exactly one Western number. Google disclosed about **107 trillion tokens per day** at I/O 2026 — also all-surfaces, spanning Search, YouTube, Workspace and Gemini — up almost 7x from roughly 16 trillion a day a year earlier. OpenAI and Anthropic disclose nothing at all; OpenAI's only public throughput figure is about **22 trillion API tokens per day** as of March 2026 (OpenAI quotes the meter per minute).
-
-Doubao's claim exceeding Google's, on a far smaller user base, should not be read as a clean result. ByteDance credits AI **video generation** for much of the growth, and video tokenizes into enormous counts. The company has not published its counting rules.
-
-## What the market actually pays for
-
-Set the headline claims aside and look at what customers buy. IDC measures public-cloud model services sold to **external customers only**, explicitly excluding first-party calls from Douyin, the Doubao app and Jimeng. On that basis China averaged about **5.3 trillion tokens a day** across 2025, against headline claims 10 to 20 times larger.
-
-The revenue attached to that volume is the most striking number in the dataset. China's entire public-cloud model market earned **RMB 3.07 billion (~$430 million)** in 2025. That works out to roughly **22 cents per million tokens**, blended nationwide.
-
-A useful rule of thumb: **divide Chinese headline figures by five to ten** to approximate commercially-served tokens.
-
-## Why Chinese volume runs so high
-
-Price helped Chinese labs win developers, but that edge is eroding.
-
-**But the "China is cheap" story is inverting, and almost nobody has written it.** Zhipu raised API prices **83%** cumulatively and still reports customers queuing. Alibaba told analysts its "ability to supply this demand is not able to keep up" and expects to **raise** prices while costs fall. Kimi K3 launched in July 2026 at premium pricing rather than undercutting. Alibaba Cloud raised AI compute prices up to 34% in March 2026. The 2024–25 price war is over; the binding constraint has moved from demand to supply.
-
-Two structural factors still amplify Chinese volume. **Open weights** mean DeepSeek, Qwen and GLM run on hardware their authors do not own and cannot meter — Qwen passed **1 billion cumulative Hugging Face downloads** in January 2026, overtaking Llama, with 200,000+ derivative models. Every Chinese token figure is therefore a floor. And **agentic workloads** multiply consumption: the open-source agent framework OpenClaw, which spread across every Chinese cloud in weeks from February 2026, can burn 200,000 tokens in a single session.
-
-## The official Chinese numbers
-
-China is the only country publishing an official national series:
-
-- **Early 2024:** ~100 billion tokens/day
-- **June 2025:** over 30 trillion/day
-- **End 2025:** 100 trillion/day
-- **March 2026:** over 140 trillion/day
-- **Mid-2026:** over 500 trillion/day (reported as of June by state media; Tencent Cloud's Dowson Tong later dated it to July)
-
-Frost & Sullivan's enterprise study — which includes private and on-premises deployment — found corporate calls rising from 10.2T/day in H1 2025 to **37.0T/day in H2 2025**, with Alibaba Qwen at 32.1% share, Doubao at 21.3% and DeepSeek at 18.4%.
-
-Note that IDC and Frost & Sullivan rank different leaders and **both are correct**. IDC covers external public cloud only and puts Volcano Engine first at 49.5%. Frost & Sullivan includes private deployment, where open-weight Qwen dominates. The two share tables must never be combined.
-
-## Read these numbers carefully
-
-1. **Headline figures are company-wide meters, not sales.** ByteDance's own executives say so. Only ByteDance and Google publish on a comparable all-surfaces basis.
-2. **Summing providers no longer matches the national total in either direction.** Against March's 140 trillion a day the provider stack overshot, partly because open weights get re-served by third-party clouds and counted twice; against the 500 trillion a day reported for mid-2026 it falls about 24% short.
-3. **Chinese tokenization is a red herring.** Measured on identical meaning, Chinese needs only 8–12% more tokens on Chinese-native tokenizers. It explains almost none of the volume gap.
-4. **The unit itself is unstable.** Reasoning models emit far more tokens per answer than 2023-era chat, and agentic requests use roughly 15x more tokens than human chat. A meaningful part of the "1,000x growth" is redefinition, not usage.
-5. **A brief lead, then a durable one.** DeepSeek's R1 moment briefly put Chinese providers ahead in early 2025 before US providers regained the lead; the durable crossover in this dataset is January 2026.
-
-## What to watch
-
-- **Whether US labs start disclosing** — Google publishes throughput every quarter (about 46 trillion API tokens a day at Q3 2026); OpenAI and Anthropic still do not
-- **Huawei's memory supply** — DeepSeek has said further price cuts depend on Ascend 950 supernodes scaling. The real ceiling is CXMT's HBM stacking yield, not logic dies, which makes Chinese token prices a function of Chinese memory yield
-- **Whether rising prices slow adoption** — the switching argument weakens if the 30x spread compresses
-- **DeepSeek's shape** — its curve is non-monotonic, and charts drawing it as smooth exponential growth are wrong
-- **A standardized metric** — an audited "tokens served" definition would resolve most of the ambiguity here
-- **A definition for China's 500 trillion a day** — until the national count says what a "call" is, it cannot be reconciled with provider meters
-- **ByteDance's next disclosure** — its newest figure is still June's 180 trillion a day`,
+**Rewritten December 23, 2026:** an earlier version compared companies and countries using mostly estimated figures.`,
     category: "Technology",
-    imageUrl: "/images/technology-major-ai-brands-token-consumption-2022-2026-hero.png",
+    imageUrl: "/images/technology-major-ai-brands-token-consumption-2022-2026-v2-hero.png",
     imageAlt:
-      "Global AI token consumption 2022–2026 — Chinese providers led by ByteDance Doubao overtake US providers in token volume",
+      "Bar chart of tokens per minute through Google's model APIs by quarter",
     publishedAt: "2026-07-10T18:00:00Z",
     updatedAt: "2026-11-16T18:00:00Z",
     featured: true,
-    visualization: "ai-token-consumption",
-    layout: "canvas",
+    visualization: "ai-token-consumption",
   },
   {
     id: "deflationary-growth-2025",
@@ -12419,17 +11755,18 @@ Here is the punchline textbooks skip: in 2025, **deflation was not the villain �
   {
     id: "brokerage-bonuses",
     slug: "us-brokerage-fintech-investing-bonuses",
-    title: "US Finance Referral Programs — Master Table",
-    excerpt:
-      "663 referral programs across banks, credit cards, investing, crypto, lending, and more — who pays what, payout tiers, requirements, and annual cost.",
+    title: "Withdrawn: US finance referral programs",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
     content: "",
     category: "Finance",
-    imageUrl: "/images/finance-referral-programs-hero.png",
-    imageAlt: "663 US finance referral programs — who pays you to refer friends",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-07-05T22:30:00Z",
-    featured: true,
-    visualization: "brokerage-bonuses",
-    layout: "fullscreen",
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "The table of 663 referral offers gave no source for any row, offers change often, and at least one we checked was wrong.",
+    },
   },
   {
     id: "subsidies-tariffs",
@@ -12504,127 +11841,110 @@ Three dynamics will define the next chapter:
   {
     id: "gdp-analysis",
     slug: "china-us-india-gdp-30-years",
-    title: "Charted: 30 Years of GDP — China, the US & India",
+    title: "Charted: China's Economy Went From 10% to 63% of U.S. Size Since 1995",
     excerpt:
-      "From $738B to $20T: how China closed the gap with America, why India is rising, and what per-capita income reveals about the real story.",
-    content: `## The great divergence
+      "China peaked at 76.7% of U.S. GDP in 2021. In 2025 the figure was 63.4%.",
+    content: `China's economy was **9.7%** the size of the U.S. economy in 1995 and **63.4%** in 2025. The ratio was highest in 2021, at 76.7%.
 
-The line chart above tells a story of two speeds. America's economy grew steadily — tech booms, housing busts, pandemic stimulus — but never at the breakneck pace of an industrializing China. From WTO accession in 2001 through the 2008 stimulus and the 2010s property boom, China repeatedly posted double-digit real growth that translated into massive USD gains.
+## GDP in current U.S. dollars
 
-India's arc is quieter but unmistakable. Liberalization in the 1990s, the IT services revolution, and a young demographic profile pushed GDP from $760B to $4T. In several recent years, India has actually outpaced China in growth rate — a shift visible in the growth-gap charts.
+| Year | United States, US$ trillion | China, US$ trillion | India, US$ trillion |
+| --- | ---: | ---: | ---: |
+| 1995 | 7.64 | 0.74 | 0.36 |
+| 2000 | 10.25 | 1.22 | 0.47 |
+| 2005 | 13.04 | 2.32 | 0.82 |
+| 2010 | 15.05 | 6.19 | 1.68 |
+| 2015 | 18.3 | 11.28 | 2.1 |
+| 2020 | 21.38 | 15.0 | 2.67 |
+| 2021 | 23.73 | 18.2 | 3.17 |
+| 2025 | 30.77 | 19.5 | 3.91 |
 
-## China closing the gap
+These figures are not adjusted for inflation, and they move with exchange rates. A country can fall relative to the United States because its currency weakened, even while it produces more.
 
-Perhaps the most striking single metric is China's GDP as a percentage of America's. It crossed the halfway mark around 2011–2012, peaked near 70% in 2020, and has moderated slightly as China's property sector cooled and the yuan softened.
+## Per person, 2025
 
-Absolute convergence does not mean parity. American GDP per capita remains roughly **6× higher** than China's and **8× higher** than India's. Population is the denominator that changes everything: China peaked at 1.41 billion and is now declining; India surpassed China as the world's most populous nation in 2023.
+| Country | GDP per person, US$ |
+| --- | ---: |
+| United States | 90,027 |
+| China | 13,862 |
+| India | 2,670 |
 
-## Growth rate face-off
+U.S. output per person was about 6.5 times China's and 34 times India's.
 
-Who outgrew whom, year by year? Over the full 30-year window, China beat US growth by an average of **+5.8 percentage points** per year. India beat the US by **+3.2 pp**. China beat India by **+2.6 pp** — but that gap has narrowed dramatically in the 2020s.
+## Sources
 
-### Pivotal years
+World Bank, [GDP in current U.S. dollars](https://api.worldbank.org/v2/country/CHN;USA;IND/indicator/NY.GDP.MKTP.CD?date=1995:2025&format=json&per_page=200) and [population](https://api.worldbank.org/v2/country/CHN;USA;IND/indicator/SP.POP.TOTL?date=1995:2025&format=json&per_page=200), as updated in December 2026.
 
-- **2001:** China joins the WTO — locks in lower tariffs and becomes the anchor of global manufacturing supply chains
-- **2008:** Financial crisis — China launches a $586B stimulus; USD GDP spikes 25% YoY while the US contracts
-- **2020:** COVID — China is the only major economy with positive growth; China reaches 70% of US GDP
-- **2023:** India overtakes the UK as fifth-largest economy; China reopens after zero-COVID but consumer confidence stays weak
-- **2026 (est.):** IMF projects China at $20.9T, US at $32.4T, India at $4.2T — together representing roughly half of world GDP
-
-## Per-capita: the human scale
-
-Aggregate GDP dazzles, but per-capita income tells you how ordinary people live. In 2026 (est.):
-
-- **United States:** ~$91,000 per person
-- **China:** ~$14,400 per person
-- **India:** ~$2,700 per person
-
-China's middle class is real and growing — hundreds of millions lifted out of poverty since 1995. But the average Chinese citizen still earns a fraction of their American counterpart. India's challenge is scale: enormous growth potential, but starting from a much lower base.
-
-## What to watch next
-
-Three forces will shape the next decade of this rivalry:
-
-- **Demographics:** China's shrinking workforce vs India's youth bulge
-- **Technology:** AI, semiconductors, and export controls reshaping who captures value
-- **Property & debt:** China's real estate slump and local-government debt remain unresolved headwinds
-
-Absolute GDP parity between China and the US could arrive by the 2030s if current trajectories hold. Per-capita parity is a story for mid-century — if it happens at all.
-
-## Methodology
-
-All GDP figures are rebased to constant 2025 US dollars using the US CPI (World Bank FPCPITOTLZGUSA). Year-over-year growth rates are computed from those rebased levels. Population data from World Bank WDI; 2025–2026 GDP from IMF WEO April 2026. Exchange-rate movements still affect how foreign economies appear in USD, but inflation is stripped out for apples-to-apples comparison.`,
+**Corrected December 23, 2026:** an earlier version mixed inflation-adjusted and unadjusted dollars, misdated the peak of China's size relative to the United States, and badly understated the per-person gap with India.`,
     category: "Economics",
-    imageUrl: "/images/economics-gdp-china-us-india-hero.png",
-    imageAlt: "China, US, and India GDP race over 30 years — who wins next",
+    imageUrl: "/images/economics-china-us-india-gdp-30-years-v2-hero.png",
+    imageAlt: "Line chart of U.S., Chinese and Indian GDP from 1995 to 2025",
     publishedAt: "2026-07-05T17:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "gdp-analysis",
   },
   {
     id: "electricity-generation-mix",
     slug: "global-electricity-generation-mix-2024",
-    title: "Mapped: How Every Major Economy Powers Its Grid in 2024",
+    title: "Charted: Fossil Fuels Made 57% of the World's Electricity in 2025",
     excerpt:
-      "Coal still supplies a third of world electricity — but France runs on nuclear, Brazil on hydro, and the US on gas. Compare generation mix across 21 economies totaling 30.9 PWh.",
-    content: `## The global split
+      "Coal supplied 33.0% of world electricity in 2025 and low-carbon sources 42.6%. Compare 18 large producers.",
+    content: `Fossil fuels produced **57.4%** of the world's electricity in 2025. Coal alone produced **33.0%**.
 
-In 2024 the world generated **30.9 PWh** of electricity. Fossil fuels still account for **59.1%** of that total — coal alone delivers **34.3%**, more than hydro, nuclear, solar, and wind combined. Yet the picture varies wildly by country: Norway and Sweden exceed **98% low-carbon** generation, while India and South Africa remain above **75% fossil**.
+## The world in 2025
 
-The interactive chart above compares **21 major economies** plus the world aggregate. Filter by region, sort by total generation or coal share, and inspect source-by-source breakdowns for each grid.
+| Source | Share of generation, % |
+| --- | ---: |
+| Coal | 33.0 |
+| Gas | 21.8 |
+| Oil | 2.6 |
+| Nuclear | 8.8 |
+| Hydro | 14.0 |
+| Wind | 8.5 |
+| Solar | 8.7 |
+| Other renewables | 2.6 |
 
-## Coal's last strongholds
+The world generated 31,772 terawatt-hours (TWh). Low-carbon sources, which include nuclear power as well as renewables, supplied 42.6%.
 
-Coal remains the dominant fuel in **China (58%)**, **India (75%)**, **Indonesia (61%)**, **Poland (54%)**, and **South Africa (82%)**. China alone produced **10.1 PWh** in 2024 — roughly one-third of global output — and still relies on coal for nearly three-fifths of its mix despite record solar and wind installations.
+## Eighteen countries
 
-The US has moved faster: coal fell to **14.9%** of American generation in 2024, displaced by **42.5% gas** and rising wind and solar. The UK is effectively off coal (**0.8%**), leaning on **30% wind**, **30% gas**, and **14.5% nuclear**.
+| Country | Generation, TWh | Coal, % | Gas, % | Solar and wind, % | Low-carbon, % |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| China | 10,583 | 54.3 | 3.2 | 21.8 | 41.7 |
+| United States | 4,520 | 16.3 | 40.0 | 18.9 | 43.0 |
+| India | 2,082 | 70.8 | 2.3 | 14.4 | 26.7 |
+| Russia | 1,193 | 18.4 | 44.7 | 0.5 | 35.7 |
+| Japan | 1,030 | 32.1 | 32.8 | 11.1 | 32.7 |
+| Brazil | 751 | 2.3 | 7.3 | 27.5 | 88.7 |
+| Canada | 652 | 4.1 | 17.8 | 9.4 | 77.0 |
+| South Korea | 625 | 31.1 | 27.9 | 6.6 | 40.0 |
+| France | 570 | 0.3 | 3.0 | 13.7 | 94.9 |
+| Germany | 500 | 20.6 | 16.5 | 45.1 | 59.1 |
+| Mexico | 357 | 3.0 | 61.6 | 13.4 | 25.9 |
+| Vietnam | 310 | 48.1 | 6.2 | 12.1 | 45.4 |
+| United Kingdom | 292 | 0.1 | 31.1 | 36.0 | 64.4 |
+| Australia | 286 | 42.7 | 16.4 | 33.3 | 38.6 |
+| South Africa | 243 | 81.4 | 0.0 | 12.7 | 17.8 |
+| Poland | 173 | 50.4 | 14.3 | 25.5 | 31.5 |
+| Sweden | 171 | 0.0 | 0.1 | 25.4 | 98.8 |
+| Norway | 161 | 0.0 | 0.6 | 8.8 | 99.0 |
 
-## Gas, hydro, and nuclear anchors
+Of these, Norway had the highest low-carbon share and South Africa relied most on coal. The list is a selection of large electricity producers, not every country. Indonesia and Saudi Arabia are left out because the file had no complete 2025 data for them.
 
-Natural gas is the backbone of several large grids:
+## Source
 
-- **Mexico:** 60.8% gas — cheap US pipeline imports and peaker plants
-- **Russia:** 44.4% gas — domestic reserves feed both export and home demand
-- **Saudi Arabia:** 63.3% gas plus **34.5% oil** — almost entirely fossil
-- **United States:** 42.5% gas — the shale revolution reshaped the fuel mix this century
+[Our World in Data energy dataset](https://raw.githubusercontent.com/owid/energy-data/master/owid-energy-data.csv), which draws on Ember and the Energy Institute. Recent years are revised often.
 
-Hydro defines **Brazil (55.7%)**, **Canada (55.3%)**, **Norway (88.7%)**, and **Vietnam (31.3%)**. Nuclear anchors **France (68%)** and **South Korea (30.3%)**, while Germany exited nuclear entirely in 2023 and replaced capacity with **28% wind** and **15% solar**.
-
-## Renewables acceleration
-
-Solar and wind are no longer niche. **Germany** gets **43%** of generation from wind and solar combined. **Australia** reaches **29.5%**. Even **China** — often framed as a coal story — generated more absolute wind and solar TWh than any other country in 2024 because of scale.
-
-Globally, solar reached **6.9%** and wind **8.1%** of generation. Add hydro and the low-carbon share crosses **40.9%** — a milestone, but still short of what IPCC pathways require for a 1.5°C-aligned power sector by mid-century.
-
-## Why the mix matters
-
-Electricity is the lever for decarbonizing transport, buildings, and industry. A grid dominated by coal — as in India or South Africa — means every new EV or heat pump inherits a carbon-intensive upstream fuel. Conversely, France and Sweden offer near-zero-carbon power for electrification.
-
-For investors and policymakers, generation mix signals:
-
-- **Energy security:** gas-importing Europe vs. resource-rich North America and Middle East
-- **Transition speed:** UK and Germany retiring coal; Asia-Pacific still building coal capacity
-- **AI and data centers:** hyperscale siting decisions increasingly hinge on available clean power and interconnection queues
-
-## What to watch in 2025–2026
-
-- **China's coal plateau:** whether absolute coal TWh peaks as renewable additions accelerate
-- **India's solar surge:** 280 GW target and rising share from 6.5% solar in 2024
-- **US IRA effects:** tax credits pushing solar/wind share above 25% nationally
-- **European gas displacement:** LNG dependence vs. offshore wind build-out in the North Sea
-- **Nuclear restarts:** Japan and South Korea extending reactor lifetimes; SMR pilots in the US
-
-## Methodology
-
-Country-level data from **Our World in Data** (Ember & Energy Institute energy mix dataset), year **2024**. Generation totals in terawatt-hours; source shares as percent of national generation. Renewables aggregate includes hydro, solar, wind, and biofuels per OWID definitions. Regions assigned for dashboard grouping. World total is the OWID global aggregate row, not a sum of listed countries.`,
+**Updated and corrected December 23, 2026:** we moved to 2025 data and removed two errors about how many countries were covered and what makes up the low-carbon share.`,
     category: "Economics",
-    imageUrl: "/images/economics-electricity-generation-mix-hero.png",
+    imageUrl: "/images/economics-global-electricity-generation-mix-2024-v2-hero.png",
     imageAlt:
-      "Stacked bar chart of 2024 electricity generation mix across 21 major economies — coal, gas, nuclear, hydro, solar, and wind shares on a dark navy data-viz background",
+      "Bar chart of the world's electricity by source in 2025",
     publishedAt: "2026-07-10T22:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
-    visualization: "electricity-generation-mix",
-    layout: "canvas",
+    visualization: "electricity-generation-mix",
   },
   {
     id: "refugee-hosting-burden",

@@ -1,49 +1,29 @@
 /**
- * QA: phosphate fertilizer export dependence post.
- * // viz-types: treemap, scatter, stacked-area, donut, lollipop | layout: default
- * Usage: node scripts/qa-phosphate-fertilizer-export-dependence-2026.mjs
+ * QA: phosphate-fertilizer-export-dependence-2026
+ * // viz-types: panels | layout: default
  */
-import fs from "node:fs";
+import assert from "node:assert/strict";
 import path from "node:path";
 import { chromium } from "playwright";
 import { startStaticServer, stopStaticServer } from "./lib/static-server.mjs";
 
-const root = process.cwd();
 const slug = "phosphate-fertilizer-export-dependence-2026";
-const markers = [
-  "Top-3 exporter share",
-  "Export share treemap — processed phosphates",
-  "Production vs export share",
-  "Major exporter volumes — China shock path",
-];
-
-async function main() {
-  const outDir = path.join(root, "out");
-  if (!fs.existsSync(outDir)) {
-    console.error("✗ Missing out/ — run npm run build first");
-    process.exit(1);
-  }
-  const port = Number(process.env.SMOKE_PORT || 4180);
-  const server = await startStaticServer(outDir, port);
-  const browser = await chromium.launch({ headless: true });
+const port = Number(process.env.SMOKE_PORT || 4306);
+const server = await startStaticServer(path.join(process.cwd(), "out"), port);
+const browser = await chromium.launch({ headless: true });
+try {
   const page = await browser.newPage();
-  try {
-    await page.goto(`http://127.0.0.1:${port}/blog/${slug}.html`, {
-      waitUntil: "networkidle",
-      timeout: 45000,
-    });
-    for (const m of markers) {
-      await page.getByText(m, { exact: false }).first().waitFor({ timeout: 20000 });
-      console.log(`✓ ${m}`);
-    }
-    console.log(`✓ QA passed: ${slug}`);
-  } finally {
-    await browser.close();
-    await stopStaticServer(server);
+  const errors = [];
+  page.on("pageerror", (err) => errors.push(String(err)));
+  await page.goto(`http://127.0.0.1:${port}/blog/${slug}.html`, { waitUntil: "domcontentloaded" });
+  await page.waitForSelector(`[data-viz="${slug}"] svg.recharts-surface`, { timeout: 20000 });
+  for (const name of ["Since 2021", "U.S. imports", "Shares"]) {
+    await page.locator(`[data-viz="${slug}"] button`, { hasText: name }).first().click();
+    await page.waitForSelector("svg.recharts-surface", { timeout: 8000 });
   }
+  assert.deepEqual(errors, []);
+  console.log("✓ QA passed:", slug);
+} finally {
+  await browser.close();
+  await stopStaticServer(server);
 }
-
-main().catch((e) => {
-  console.error(e);
-  process.exit(1);
-});
