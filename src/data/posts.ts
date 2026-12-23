@@ -13243,99 +13243,59 @@ Three coincident signals will tell you whether this remains managed stress or be
     id: "consumer-finance-markets-research-2026",
     slug: "consumer-finance-markets-research-2026",
     title:
-      "Charted: $18.4T Household Debt — Cards Delinquent at 7.2% While Mortgages Hold Near 1.1%",
+      "Charted: US Household Debt Reaches $19.1 Trillion",
     excerpt:
-      "NY Fed–style household debt sits near $18.4 trillion; credit-card 90+ day delinquency runs about 7.2% against ~1.1% for mortgages. The personal saving rate is back near 3.9%, card APRs still clear fed funds by ~17 pp, and liquid cash splits between ~$15T deposits and $7.85T MMFs.",
-    content: `Household finance headlines usually pick one ledger: **saving**, **borrowing**, or **where the cash parked**. The balance sheet only makes sense when you put all three on the same screen. As of **Q4 2025 / early 2026**, US household debt sits near **$18.42 trillion** on a New York Fed–style aggregate. Mortgages still dominate — roughly **70%** of balances — but the stress signal is not in first-lien housing. **Credit-card 90+ day delinquency transition rates** run about **7.2%**, while **mortgage** transitions sit near **1.1%**. Auto loans are in between near **5.3%**. The personal saving rate has settled near **3.9%**, a world away from the **26.2%** stimulus spike of 2021 Q2. Card APRs hover near **21.4%** against fed funds around **4.25%** — a **~17 percentage-point** wedge. And the liquid-cash map still shows **~$15 trillion** in bank deposits beside **$7.85 trillion** in money market funds.
+      "Households owed $19.1 trillion in September 2026. Credit cards have the highest share of balances 90 days late, at 12.9%, and student loans have climbed to 10.9%.",
+    content: `American households owed **$19.1 trillion** at the end of September 2026, according to the Federal Reserve Bank of New York. That is $5.0 trillion more than at the end of 2019.
 
-This post is the theme roll-up for consumer finance markets: how households **save**, **borrow**, and **allocate retail money** after the pandemic cash flood, the hiking cycle, and the first cuts. It deliberately sits above our product-level charts on the personal saving rate, [household debt delinquency split](/blog/consumer-finance-markets-research-2026), [credit-card APRs vs fed funds](/blog/consumer-finance-markets-research-2026), and [money market funds vs deposits](/blog/money-market-funds-vs-deposits-2026) — those pieces zoom; this one stitches the household balance sheet.
+## What makes up the debt
 
-## The three-ledger scoreboard
+Mortgages are by far the largest part, at $13.37 trillion, or 70% of the total.
 
-| Ledger | Latest snapshot | Why it matters |
-| --- | ---: | --- |
-| Total household debt | **$18.42T** | Aggregate leverage stock |
-| Mortgage share of debt | **~69.8%** | Still the dominant product |
-| Credit-card balances | **$1.21T** | Small stock, loud stress |
-| Card 90+ delinq. transition | **~7.2%** | Revolving stress elevated |
-| Mortgage 90+ delinq. transition | **~1.1%** | Housing credit still calm |
-| Personal saving rate | **~3.9%** | Flow of new saving thin |
-| Card APR − fed funds | **~17.2 pp** | Borrowing cost sticky |
-| Household net worth (Z.1 era) | **~$169T** | Asset boom still dominates |
-| Equities / funds share of assets | **~34%** | Market beta in wealth |
-| Housing share of assets | **~28%** | Home equity as ballast |
-| Bank deposits (ex-large time) | **~$15T** | Sticky cash at banks |
-| Money market fund AUM | **$7.85T** | Yield-sensitive cash sleeve |
+| Type | 2019 Q4 | 2025 Q3 | 2026 Q3 |
+| --- | ---: | ---: | ---: |
+| Mortgage | $9.56T | $13.07T | $13.37T |
+| Home equity lines | $0.39T | $0.42T | $0.48T |
+| Auto loans | $1.33T | $1.66T | $1.73T |
+| Student loans | $1.51T | $1.65T | $1.66T |
+| Credit cards | $0.93T | $1.23T | $1.28T |
+| Other | $0.43T | $0.55T | $0.57T |
+| **Total** | **$14.15T** | **$18.58T** | **$19.10T** |
 
-Read the table left-to-right and the contradiction appears: **wealth is high**, **new saving is low**, **mortgage credit is calm**, and **revolving credit is not**. That is the 2026 household regime in one paragraph.
+The New York Fed notes that about half of the third-quarter rise in mortgage balances came from balances being reported again after a gap in the previous quarter, so read that one-quarter jump with care.
 
-## Debt grew — but stress concentrated in revolving credit
+## Who is falling behind
 
-From year-end **2019** to **2025**, total household debt climbed from about **$14.2T** to **$18.4T**. Mortgages did most of the dollar work (**$9.6T → $12.9T**). Credit cards rose from **$0.93T** to **$1.21T** after a brief pandemic dip. Student loans remain a large installment stock near **$1.6T**; auto loans sit near **$1.6T**.
+Two measures matter. The first is the share of all balances that are **already 90 or more days late**. The second is the share that **newly became 90 days late**, which the New York Fed publishes as a four-quarter sum.
 
-Dollar growth alone is a weak stress meter. The delinquency panel is the better one. Card and auto **90+ day transition rates** fell hard in 2020–21 under forbearance, stimulus, and tight labor markets, then climbed through 2023–25. Mortgages barely moved — locked-in low coupons, strong home equity, and underwriting that never fully reverted to pre-GFC looseness kept first-lien performance dull in the best sense. Student-loan delinquency collapsed during the payment pause and re-emerged as reporting normalized — a series break, not a clean cycle comparison.
+| Type | 90+ late, 2019 Q4 | 2025 Q3 | 2026 Q3 | Newly 90+ late, 2019 Q4 | 2025 Q3 | 2026 Q3 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Mortgage | 1.1% | 0.8% | 1.1% | 1.1% | 1.3% | 1.6% |
+| Auto loans | 4.9% | 5.0% | 5.7% | 2.4% | 3.0% | 3.0% |
+| Credit cards | 8.4% | 12.4% | 12.9% | 5.3% | 7.0% | 6.9% |
+| Student loans | 11.1% | 9.4% | 10.9% | 9.2% | 14.3% | 7.7% |
 
-The shareable contrast for social cards is intentional: **7.2% vs 1.1%**. Revolving credit is where rate stickiness, spent pandemic buffers, and softer subprime cohorts show up first. Housing is where the equity cushion still absorbs shocks. For bank income-statement color on how that maps into charge-offs, see our [bank loan charge-offs](/blog/bank-loan-chargeoffs-2026) dashboard.
+**Credit cards** have the highest share of late balances, 12.9%. The flow of newly late card debt, 6.9%, has been roughly level with a year earlier.
 
-## The saving rate collapsed from a stimulus peak into a thin flow
+**Student loans** changed the most. Their late share was 0.5% at the end of 2024 and 10.9% in September 2026. The earlier figure was held down by pandemic-era relief that kept missed federal payments off credit reports, so the jump reflects reporting resuming as well as borrowers struggling. For comparison, it was 11.1% at the end of 2019, so the current level is close to where it stood before the pandemic.
 
-BEA’s personal saving rate is a **flow**: saving as a share of disposable personal income. It spiked to **26.2%** in **2021 Q2** when transfers flooded incomes while services spending was still constrained. Annual averages then crashed into the low single digits — about **3.3%** in 2022, **4.5%** in 2023, **4.1%** in 2024, and roughly **3.9–4.0%** into early 2026 on our estimated path.
+**Mortgages** remain low: 1.1% of balances are 90 or more days late, though the flow into late status rose from 1.3% to 1.6% over the year.
 
-A low saving rate does **not** mean households are “broke.” Z.1 net worth near **$169 trillion** says otherwise. It means the *marginal* dollar of income is mostly consumed, so buffers are rebuilt slowly even while asset prices and home equity keep aggregate wealth elevated. That split — rich stock, thin flow — is why delinquency can rise in revolving products while headline wealth charts still look serene.
+## Limits of the data
 
-Our dedicated saving-rate post walks the excess-saving unwind in more detail. Here the point is simpler: after the transfer cliff, US households did not re-establish a mid-teens saving norm. They re-established a **pre-pandemic-like** low-single-digit flow on top of a **much larger** balance sheet.
+These figures come from a sample of Equifax credit reports. They describe balances, not households, so they do not show how many families are behind or how stretched they are relative to income. Nothing here is financial advice.
 
-## Wealth allocation: equities and housing still dwarf deposits
+## Source
 
-Fed Z.1 household (plus nonprofit) accounts put the asset mix in a different light than bank marketing. In our snapshot, **corporate equities and mutual funds** are about **34%** of assets (~**$58T**), **owner-occupied real estate** about **28%** (~**$48T**), and **pension entitlements** about **17%**. **Deposits and currency** are “only” ~**9%** (~**$15T**) — enormous in dollars, modest as a share of total wealth. Money market funds add another ~**4.6%** (~**$7.85T**).
+[New York Fed Quarterly Report on Household Debt and Credit, 2026 Q3 data](https://www.newyorkfed.org/medialibrary/interactives/householdcredit/data/xls/HHD_C_Report_2026Q3.xlsx).
 
-Two implications follow. First, household “cash” debates that ignore equities and housing miss most of the balance sheet. Second, market and home-price drawdowns hit net worth far harder than deposit-rate tweaks. The hiking cycle’s real consumer-finance story was never only about savings yields; it was about **whether asset wealth and locked-in mortgages** would offset higher revolving costs. So far, for the median mortgage holder with equity, they largely did. For revolving borrowers without that cushion, they did not.
-
-## Liquid cash still lives in two piles — and MMFs still pay more
-
-Deposits excl. large time deposits remain near **$15 trillion**. Money market funds sit at **$7.85 trillion** as of late July 2026 on the ICI weekly. Indicative taxable MMF yields near **3.9%** still clear money-market deposit accounts near **0.6%** by about **3.3 percentage points**. Direct short Treasuries / T-bills (estimated) add another yield-sensitive sleeve.
-
-That dual-pile map is why “households are flush with cash” and “banks are fighting for deposits” can both be true. Cash relocated into yield wrappers without disappearing from the household sector. Our [MMF vs deposits](/blog/money-market-funds-vs-deposits-2026) piece is the deep dive; this dashboard’s liquid-cash panel is the balance-sheet reminder that retail money allocation is a **rate-beta** decision sitting beside mortgage lock-in and card APR stickiness.
-
-## The APR gap: borrowing costs stayed high after funds peaked
-
-Commercial-bank credit-card APRs rose from the mid-teens into the **low-20s** as the Fed hiked, then barely retreated even as effective fed funds eased from the **5%+** peak toward roughly **4.25%**. The **APR − funds** gap widened into the **mid-to-high teens** and sits near **17 pp** in our 2026 snapshot.
-
-Sticky lending rates plus lagged deposit betas are the same industrial-organization story from opposite sides of the bank book. Cards remain expensive relative to policy rates; cash alternatives remain attractive relative to MMDAs. Households that revolvingly finance consumption at **21%** while parking emergency cash at **sub-1%** deposit yields are paying a brutal wedge — one reason delinquency stress shows up in cards first. Pair with the dedicated [APR vs fed funds](/blog/consumer-finance-markets-research-2026) chart for the rate path alone.
-
-## What would change the household regime
-
-Several regimes could rewrite the scoreboard:
-
-- **A deposit-rate war** that closes the MMDA–MMF gap would pull some cash back onto bank books and ease funding pressure — without fixing card APRs.
-- **A sharp unemployment rise** would hit auto and card delinquency harder than mortgages at first, then test housing if equity cushions erode.
-- **Faster Fed easing** that finally forces card APR compression would shrink the borrowing wedge; if deposit betas still lag, the cash pile may stay in MMFs anyway.
-- **Home-price softness** concentrated among recent cohort buyers would raise mortgage stress from today’s calm baseline — still a different product cycle than revolving credit.
-- **Student-loan reporting and repayment normalization** will continue to distort cross-product delinquency comparisons until the series re-stabilizes.
-
-None of those are required to explain 2026’s snapshot. The snapshot already says: **leverage stock high, housing calm, revolving stressed, saving thin, wealth equity-heavy, cash yield-sensitive.**
-
-## Caveats and methodology
-
-- **Debt and delinquency figures** follow NY Fed Quarterly Report on Household Debt and Credit anchors; mid-path or latest-year points may be labeled **estimated** when linearly interpolated between disclosed quarters.
-- **Personal saving rate** follows BEA NIPA Table 2.1; 2025–2026Q1 values in the dashboard path include estimated anchors.
-- **Wealth shares and net worth** are Z.1-style household + NPISH compositions rounded for visualization — not a substitute for the full Financial Accounts release tables.
-- **Deposit and MMF levels** cross-check Fed H.8 / FEDS Note framing and ICI weekly; deposit definitions (ex-large time) matter for shares.
-- **Card APR and fed funds** use Board G.19 / commercial bank rate series and effective funds; the gap is arithmetic, not a risk-adjusted credit spread model.
-- **Delinquency is not charge-off**; transition rates into 90+ days are early stress, not ultimate loss given default.
-- This post **aggregates** theme posts; product-level posts remain authoritative for their single-series deep dives.
-
-## Bottom line
-
-US households enter the mid-2020s with an **$18.4 trillion** debt stock that is still **mortgage-dominated**, a **saving rate near 4%**, **card delinquency near 7%** against **mortgage delinquency near 1%**, **card APRs still ~17 pp over funds**, and liquid cash split between **~$15T deposits** and **$7.85T MMFs** under a **~$169T** net-worth umbrella heavy on equities and housing. The household is not “one story.” It is three ledgers that disagree until you read them together.
-
-Related reading: [money market funds vs deposits](/blog/money-market-funds-vs-deposits-2026), [credit-card APR gap](/blog/consumer-finance-markets-research-2026), and [household debt delinquency split](/blog/consumer-finance-markets-research-2026).`,
+**Rewritten December 23, 2026:** an earlier version of this article had several figures that did not match its sources, including the flow into serious delinquency for auto and student loans and the personal saving rate. It has been replaced with figures from one New York Fed release.`,
     category: "Consumer Finance",
     themeId: "consumer-finance-markets",
     imageUrl:
-      "/images/consumer-finance-consumer-finance-markets-research-2026-hero.png",
+      "/images/consumer-finance-consumer-finance-markets-research-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic data-viz of household debt stacks, card delinquency line, and liquid cash allocation",
+      "Bar chart of US household debt by type in 2026 Q3, totaling $19.1 trillion",
     publishedAt: "2026-08-20T18:00:00Z",
     updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
@@ -13569,114 +13529,80 @@ Related reading: [US billion-dollar weather disasters](/blog/us-billion-dollar-w
     id: "chokepoint-commodities-research-2026",
     slug: "chokepoint-commodities-research-2026",
     title:
-      "Charted: The Physical Inputs the Economy Assumes Will Always Be There",
+      "Charted: China Leads Production in 16 of 29 Mineral Stages",
     excerpt:
-      "Across 20 mine, midstream, and export stages — from gallium (China ~98%) to graphite (China ~79%) to copper refining (China ~44%) — a handful of countries hold the thin edges of supply. The dashboard ranks concentration, US import reliance, and mine-to-midstream flips.",
-    content: `Modern economies price energy, labor, and interest rates obsessively. They treat a quieter class of inputs as background: refined gallium for compound semiconductors, natural graphite for battery anodes, separated rare earths for magnets, cobalt chemicals for cathodes, helium for fab purge and MRI magnets, phosphate fertilizers for caloric yield. The U.S. Geological Survey’s Mineral Commodity Summaries 2025 — read as a **cross-mineral ledger** rather than twenty separate PDFs — answers a blunt question: **what physical inputs does the economy assume will always be available, and where is supply thin?**
+      "USGS estimates for 2025 put China first in 16 of 29 mineral and metal stages, with at least half of world output in 11. The full table shows each leader and how much the US relies on imports.",
+    content: `China is the largest producer in **16 of 29** mineral and metal stages that we ranked from the US Geological Survey's 2026 data. In **11** of them it makes at least half of the world's supply.
 
-The interactive dashboard above tracks **20 stages** (mine, midstream processing, or export). **China leads 12 of them.** **Eight stages** have a single country above **70%** of world output. Gallium refining sits near **98%** China. Natural graphite mining sits near **79%** China. Copper’s midstream story — China refining **~44%** while mining **~8%** — still looks mild next to gallium, yet it is the everyday metal that wires grids and EVs. Pair this synthesis with our [copper mine vs refinery geography](/blog/copper-mine-vs-refinery-geography-2026) deep dive and our [natural graphite mine concentration](/blog/natural-graphite-mine-concentration-2024) map: those posts zoom one mineral; this one ranks the thin edges together.
+The shares below are for 2025, which USGS still labels as estimates. Each one is a country's output divided by world output at that stage. Mining and refining are counted separately where USGS reports both.
 
-## The silent assumptions
+## Where China dominates
 
-Markets and models usually assume:
+China supplies 70% or more of gallium (primary) (99%), bismuth (refined) (88%), silicon metal (87%), magnesium metal (86%), tungsten (79%), graphite (natural) (78%), vanadium (75%), titanium sponge (70%).
 
-1. **Continuity of mine output** in a handful of jurisdictions (Chilean copper, Congolese cobalt, Australian lithium, Moroccan phosphate rock, South African platinum).
-2. **Continuity of midstream chemistry** — smelting, refining, separation, anode coating, chemical conversion — often in a *different* country than the pit.
-3. **Continuity of export licenses** for processed fertilizers and strategic metals, even when mine reserves look abundant.
-4. **Substitutability on policy timescales** — that gallium, helium, or separated NdPr can be replaced or ramped elsewhere inside an election cycle.
+The copper pair shows why the stage matters. Chile leads copper mining with 23% of world output, while China leads refining with 48%.
 
-Those assumptions are usually fine until they are not. Export controls, mine disruptions, processing bottlenecks, and shipping chokepoints do not show up as “commodity scarcity” in the same way a wheat drought does; they show up as **lead-time spikes**, **qualification delays**, and **single-vendor dependencies** inside already complex supply chains. The dashboard’s scatter panel puts **top-1 country share** against **US net import reliance**: the upper-right quadrant is where concentration and US exposure compound.
+## Concentration that is not about China
 
-## A cross-mineral scoreboard
+Other countries hold at least half of world output in several stages: Brazil in niobium (93%), DR Congo in cobalt (mined) (74%), South Africa in platinum (71%), Indonesia in nickel (mined) (67%), DR Congo in tantalum (52%).
 
-Selected 2024e stages from the ledger (USGS MCS 2025 primary; IEA processing shares labeled secondary in the data module):
+## The full table
 
-| Stage | Leader | Top-1 share | Top-3 share | US net import reliance |
+"US reliance" is the USGS net import reliance: the share of American consumption met by net imports. "E" means the US is a net exporter, and "NA" means no figure is published.
+
+| Stage | Largest producer | Its share | Top three | US reliance (%) |
 | --- | --- | ---: | ---: | ---: |
-| Gallium (refined) | China | **~98%** | ~99% | 100% |
-| Graphite anode processing (IEA) | China | **~90%** | ~95% | 100% |
-| Rare-earth separation | China | **~90%** | ~98% | ~80% |
-| Tungsten (mine) | China | **~83%** | ~92% | ~50% |
-| Natural graphite (mine) | China | **~79%** | ~90% | 100% |
-| Cobalt (refined) | China | **~76%** | ~90% | ~76% |
-| Cobalt (mine) | Congo (Kinshasa) | **~74%** | ~85% | ~76% |
-| Platinum (mine) | South Africa | **~71%** | ~92% | ~79% |
-| Rare earths (mine) | China | **~69%** | ~88% | ~80% |
-| Lithium chemicals (IEA) | China | **~65%** | ~85% | ~25% |
-| Germanium (refined) | China | **~60%** | ~85% | ~50% |
-| Nickel (mine) | Indonesia | **~50%** | ~70% | ~48% |
-| Antimony (mine) | China | **~48%** | ~78% | ~85% |
-| Copper (refined) | China | **~44%** | ~60% | ~45% |
-| Phosphate rock (mine) | China | **~41%** | ~68% | ~9% |
-| Helium (production) | United States | **~40%** | ~85% | ~0% |
-| Lithium (mine) | Australia | **~37%** | ~78% | ~25% |
-| Phosphate fertilizer exports | Morocco | **~28%** | **~67%** | ~9% |
-| Copper (mine) | Chile | **~23%** | ~48% | ~45% |
+| Gallium (primary) | China | 99% | 100% | 100 |
+| Niobium | Brazil | 93% | 99% | 100 |
+| Bismuth (refined) | China | 88% | 97% | 92 |
+| Silicon metal | China | 87% | 94% | >50 |
+| Magnesium metal | China | 86% | 94% | >75 |
+| Tungsten | China | 79% | 85% | >50 |
+| Graphite (natural) | China | 78% | 86% | 100 |
+| Vanadium | China | 75% | 98% | 41 |
+| Cobalt (mined) | DR Congo | 74% | 91% | 79 |
+| Platinum | South Africa | 71% | 93% | 89 |
+| Titanium sponge | China | 70% | 91% | 100 |
+| Indium (refined) | China | 69% | 91% | 100 |
+| Rare earths (mined) | China | 69% | 90% | 67 |
+| Nickel (mined) | Indonesia | 67% | 79% | 41 |
+| Fluorspar | China | 60% | 90% | 100 |
+| Tantalum | DR Congo | 52% | 84% | 100 |
+| Copper (refined) | China | 48% | 64% | 57 |
+| Chromium | South Africa | 45% | 76% | 79 |
+| Palladium | Russia | 44% | 89% | 57 |
+| Phosphate rock | China | 44% | 66% | 16 |
+| Helium | United States | 43% | 85% | E |
+| Manganese | South Africa | 38% | 73% | 100 |
+| Antimony | China | 36% | 85% | 91 |
+| Bauxite | Guinea | 34% | 76% | >75 |
+| Lithium (mined) | Australia | 32% | 72% | >50 |
+| Zinc (mined) | China | 32% | 52% | 73 |
+| Potash | Canada | 31% | 64% | 92 |
+| Tin (mined) | China | 24% | 57% | 77 |
+| Copper (mined) | Chile | 23% | 49% | 57 |
 
-Read the table as **stages**, not as “minerals.” Graphite mine concentration and graphite anode processing are different chokepoints. Cobalt mine (DRC) and cobalt refine (China) are different chokepoints. Copper dig (Chile) and copper refine (China) are different chokepoints. Policy that only counts pits will mis-target.
+The US relies on net imports for all of its consumption of gallium (primary), niobium, graphite (natural), titanium sponge, indium (refined), fluorspar, tantalum, manganese.
 
-## Mine monopolies versus midstream monopolies
+## What the table does not show
 
-The dashboard’s **Mine → midstream** panel isolates five families where both ends of the chain are measured:
+- **Reserves and capacity.** These are production shares, not what could be mined or built.
+- **Later processing.** Battery anodes, rare-earth separation, magnets and chemicals are not in this table because USGS does not publish comparable country totals for them here.
+- **Withheld data.** USGS withholds some US output to protect individual companies, including lithium and antimony, so the US cannot be ranked for those.
+- **Where imports come from.** A country can depend heavily on imports and still buy them from several suppliers.
+- **Rounding.** World totals are rounded. For gallium the rounded total equals China's own figure, so we summed the country figures instead.
 
-- **Graphite and rare earths:** China already leads the mine *and* the midstream. Diversifying pits without diversifying separation or anode plants leaves the binding constraint untouched.
-- **Cobalt:** Congo (Kinshasa) dominates dug tons; China dominates refined metal. That is a classic **stage flip** — African mine risk plus Asian processing risk.
-- **Lithium:** Australia leads the mine map (~37%); China leads chemicals (~65%). The public narrative often stops at spodumene prices; the industrial narrative is conversion capacity.
-- **Copper:** Chile leads mine tons (~23%); China leads refining (~44%) while mining only ~8%. Our dedicated [copper geography post](/blog/copper-mine-vs-refinery-geography-2026) unpacks the dumbbells; here the point is comparative: copper midstream concentration is *moderate* next to gallium or graphite anode, yet copper tonnage is enormous, so absolute midstream throughput at risk is still vast.
+## Source and method
 
-**Midstream is where assumptions hide.** Mines are visible on satellite imagery and in USGS tables. Separation plants, anode coaters, and specialty refiners are fewer, harder to permit, and slower to qualify for aerospace, auto, and fab customers. A country can “onshore mining” and still import the chemical form that actually enters a cathode or wafer line.
+[USGS Mineral Commodity Summaries 2026](https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf) and its companion data release. The ranking and shares are our calculation. The choice of stages is ours and is not an official critical-minerals list, so read the count of 16 out of 29 with that in mind.
 
-## Batteries, chips, and food are not the same map
-
-Filter the dashboard by sector and the geography rearranges:
-
-- **Batteries & EVs:** Graphite mine (~79% China), graphite anode (~90% China), cobalt mine (DRC), cobalt refine (China), nickel (Indonesia), lithium mine (Australia) vs lithium chemicals (China). The anode and chemical layers are often tighter than the lithium pit layer.
-- **Semiconductors:** Gallium and germanium refining, helium, tungsten, antimony — a stack of specialty inputs with extreme or high concentration and high US import reliance on several lines.
-- **Permanent magnets:** Rare-earth mine plus separation — China-heavy at both stages.
-- **Fertilizers / food:** Phosphate rock looks plural enough at first glance; [phosphate fertilizer export dependence](/blog/phosphate-fertilizer-export-dependence-2026) shows the binding constraint is often **processed product trade** (Morocco + China + Saudi Arabia near **two-thirds** of exports), not rock reserves alone.
-- **Industrial gases:** Helium is a **US–Qatar–Algeria** production story — different from China-centric battery metals, but still a thin market with limited substitutes for cryogenic and fab uses. See also global helium supply concentration.
-
-Sector filters matter because **“critical minerals” as a single phrase conceals incompatible risk maps**. A battery OEM, a foundry, and a fertilizer importer do not share the same chokepoint country — but they *do* share the structural feature that **top-1 shares above ~50%** are common, not rare, once you include midstream.
-
-## Who holds the most top-1 stages
-
-The **Who leads** panel counts how many tracked stages each country tops. China sits alone at the top of the scoreboard — not because every mineral is Chinese at the pit, but because midstream chemistry and several mine monopolies overlap. Congo (Kinshasa), Indonesia, Chile, Australia, Morocco, South Africa, Russia, and the United States each lead at least one stage. That plurality is real. It does not cancel China’s midstream gravity.
-
-For the United States specifically, USGS net import reliance is **100%** on several lines in this ledger (gallium, natural graphite) and high on cobalt, platinum, antimony, and rare earths. Helium is the exception where the US is a top producer — and even there, global supply is a few-country market. Import reliance is not destiny, but it is the correct denominator for “how fast can domestic policy change the exposure?”
-
-## What would change the story
-
-Observables that would force a rewrite of this ledger:
-
-1. **Gallium or graphite anode top-1 share falling below 70%** for two consecutive MCS years — evidence that non-China refining/processing is scaling, not just announcing.
-2. **Rare-earth separation capacity outside China** reaching a durable double-digit world share with auto- and defense-qualified product — not only oxide mining.
-3. **DRC cobalt mine share falling under 50%** *and* refined cobalt outside China rising — both ends of the stage flip moving, not one.
-4. **Copper refine share for China falling toward its mine share** — midstream rebalancing, not just new South American pits.
-5. **Phosphate fertilizer export top-3 share falling under 50%** without a parallel spike in export controls — a more plural food-input trade map.
-6. **Sustained helium capacity additions** outside the US–Qatar corridor that actually clear into merchant liquid markets.
-
-Until several of those print together, the default forecast is not “running out of rocks.” It is **running industrial systems through narrow chemical and jurisdictional gates**.
-
-## Caveats and methodology
-
-- **Stages ≠ minerals.** Counting “lithium” once understates midstream concentration; counting every chemical form can double-count narratives. We publish both mine and midstream rows where the data justify it.
-- **USGS rounded totals.** Country and world figures are rounded; shares are approximate. 2024 values are USGS estimates (e).
-- **IEA processing shares** (graphite anode, lithium chemicals, some rare-earth separation narrative) are **secondary** and labeled as such — not interchangeable with USGS mine tables.
-- **HHI values are approximate**, constructed from leading-country shares for ranking, not a full reconstructed global distribution for every mineral.
-- **Substitution difficulty** is a 1–5 editorial score for near-term industrial substitutability, not a lab property.
-- **US net import reliance** follows USGS MCS definitions; a low reliance number can coexist with concentrated *global* supply (helium, phosphate rock).
-- **Export-stage phosphate** uses fertilizer-trade sources distinct from phosphate-rock mine tables — see the linked fertilizer post for corridor detail.
-- This post is a **synthesis**. For mineral-specific dumbbells and import pies, use the copper, graphite, helium, and phosphate pieces linked above.
-
-## The shareable takeaway
-
-The economy’s quiet assumption is that specialty and bulk physical inputs keep flowing through a few jurisdictions. On a 20-stage USGS/IEA ledger, **China leads twelve**, **eight stages clear 70% top-1 share**, and midstream chemistry is often tighter than the mine map. Gallium near **98%**, graphite mine near **79%**, copper refine near **44%** against an **8%** mine share — different minerals, same structural lesson: **availability is a geography of processing and licenses, not just reserves.**`,
+**Rewritten December 23, 2026:** an earlier version of this article used a hand-built table with several figures that did not match USGS, including China's share of mined antimony and US import reliance for lithium and platinum. It also mixed in processing and export shares we could not verify.`,
     category: "Global Systems",
     themeId: "chokepoint-commodities",
     imageUrl:
-      "/images/global-systems-chokepoint-commodities-research-2026-hero.png",
+      "/images/global-systems-chokepoint-commodities-research-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic map with glowing trade arcs bottlenecking into concentrated commodity nodes and uneven concentration bars",
+      "Bar chart of the leading producer's share of world output for 29 mineral stages, with China highlighted",
     publishedAt: "2026-08-20T12:00:00Z",
     updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
