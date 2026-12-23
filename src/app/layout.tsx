@@ -3,7 +3,7 @@ import { GoogleAnalytics } from "@/components/GoogleAnalytics";
 import { Header } from "@/components/Header";
 import { SiteJsonLd } from "@/components/JsonLd";
 import { ADSENSE_CLIENT } from "@/lib/adsense";
-import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site";
+import { SITE_DESCRIPTION, SITE_LOGO_PATH, SITE_NAME, SITE_URL } from "@/lib/site";
 import type { Metadata } from "next";
 import { Source_Sans_3, Source_Serif_4 } from "next/font/google";
 import "./globals.css";
@@ -30,11 +30,14 @@ export const metadata: Metadata = {
   authors: [{ name: SITE_NAME, url: SITE_URL }],
   creator: SITE_NAME,
   publisher: SITE_NAME,
+  // "./" resolves to each page's own path; the site also answers on its firebaseapp.com twin.
+  alternates: { canonical: "./" },
   openGraph: {
     type: "website",
     siteName: SITE_NAME,
     locale: "en_US",
-    url: SITE_URL,
+    url: "./",
+    images: [{ url: SITE_LOGO_PATH, width: 1024, height: 1024, alt: SITE_NAME }],
     title: `${SITE_NAME} | Research & Visual Analytics`,
     description: SITE_DESCRIPTION,
   },

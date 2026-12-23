@@ -50,6 +50,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     publisher: SITE_NAME,
     openGraph: {
       type: "article",
+      url: "./",
+      siteName: SITE_NAME,
+      locale: "en_US",
       title: post.title,
       description: post.excerpt,
       publishedTime: post.publishedAt,
