@@ -1,267 +1,81 @@
 /**
- * Multi-source AI infrastructure spend totals & scenarios (2024–2031).
- * Synthesizes company guidance, GS Investment Research, GS Global Institute,
- * Street consensus, and McKinsey cumulative frameworks — scopes intentionally distinct.
+ * Cash paid for property and equipment, as filed with the SEC (10-Q and 10-K XBRL).
+ * USD billions per calendar quarter, differenced from year-to-date filings by
+ * scripts/lane3/sec-capex-quarters.py. Oracle's quarters end a month earlier
+ * (Feb, May, Aug, Nov) and are placed in the calendar quarter holding their middle.
+ * Retrieved December 23, 2026.
  */
 
-export const SOURCE_NOTE =
-  "Big-5 2024–2025 from company filings / Q4 calls; 2026 midpoints from Q1 2026 guidance (Amazon $200B, Microsoft ~$190B CY, Alphabet $180–190B midpoint $185B, Meta $125–145B midpoint $135B, Oracle ~$50B). CreditSights ~$750B post-earnings aggregate. GS Investment Research hyperscaler base/bull via public reporting (June 2026). GS Global Institute all-in AI infra from Tracking Trillions (April 2026). McKinsey cumulative AI data-center capex scenarios from The Cost of Compute (April 2025). AI-attributed factor ≈75% of gross hyperscaler capex (CreditSights). Figures USD billions; roundings apply.";
+export const COMPANIES = ["Amazon", "Microsoft", "Alphabet", "Meta", "Oracle"] as const;
+export type Company = (typeof COMPANIES)[number];
+
+export const COMPANY_COLORS: Record<Company, string> = {
+  Amazon: "#f59e0b",
+  Microsoft: "#0ea5e9",
+  Alphabet: "#22c55e",
+  Meta: "#6366f1",
+  Oracle: "#ef4444",
+};
+
+export type QuarterRow = { quarter: string } & Record<Company, number>;
+
+export const QUARTERS: QuarterRow[] = [
+  { quarter: "2023 Q1", Amazon: 14.21, Microsoft: 6.61, Alphabet: 6.29, Meta: 6.82, Oracle: 2.63 },
+  { quarter: "2023 Q2", Amazon: 11.46, Microsoft: 8.94, Alphabet: 6.89, Meta: 6.13, Oracle: 1.91 },
+  { quarter: "2023 Q3", Amazon: 12.48, Microsoft: 9.92, Alphabet: 8.05, Meta: 6.5, Oracle: 1.31 },
+  { quarter: "2023 Q4", Amazon: 14.59, Microsoft: 9.73, Alphabet: 11.02, Meta: 7.59, Oracle: 1.08 },
+  { quarter: "2024 Q1", Amazon: 14.93, Microsoft: 10.95, Alphabet: 12.01, Meta: 6.4, Oracle: 1.67 },
+  { quarter: "2024 Q2", Amazon: 17.62, Microsoft: 13.87, Alphabet: 13.19, Meta: 8.17, Oracle: 2.8 },
+  { quarter: "2024 Q3", Amazon: 22.62, Microsoft: 14.92, Alphabet: 13.06, Meta: 8.26, Oracle: 2.3 },
+  { quarter: "2024 Q4", Amazon: 27.83, Microsoft: 15.8, Alphabet: 14.28, Meta: 14.43, Oracle: 3.97 },
+  { quarter: "2025 Q1", Amazon: 25.02, Microsoft: 16.75, Alphabet: 17.2, Meta: 12.94, Oracle: 5.86 },
+  { quarter: "2025 Q2", Amazon: 32.18, Microsoft: 17.08, Alphabet: 22.45, Meta: 16.54, Oracle: 9.08 },
+  { quarter: "2025 Q3", Amazon: 35.09, Microsoft: 19.39, Alphabet: 23.95, Meta: 18.83, Oracle: 8.5 },
+  { quarter: "2025 Q4", Amazon: 39.52, Microsoft: 29.88, Alphabet: 27.85, Meta: 21.38, Oracle: 12.03 },
+  { quarter: "2026 Q1", Amazon: 44.2, Microsoft: 30.88, Alphabet: 35.67, Meta: 19.0, Oracle: 18.64 },
+  { quarter: "2026 Q2", Amazon: 54.21, Microsoft: 35.8, Alphabet: 44.92, Meta: 30.12, Oracle: 16.49 },
+  { quarter: "2026 Q3", Amazon: 77.26, Microsoft: 39.37, Alphabet: 51.35, Meta: 33.94, Oracle: 28.5 },
+];
+
+export function quarterTotal(row: QuarterRow): number {
+  return COMPANIES.reduce((sum, c) => sum + row[c], 0);
+}
+
+/** Sum of the first three calendar quarters of a year, per company. */
+export function nineMonths(year: number): Record<Company, number> {
+  const rows = QUARTERS.filter((r) => [1, 2, 3].some((q) => r.quarter === `${year} Q${q}`));
+  return Object.fromEntries(
+    COMPANIES.map((c) => [c, Math.round(rows.reduce((s, r) => s + r[c], 0) * 10) / 10]),
+  ) as Record<Company, number>;
+}
 
 export const SOURCES = [
   {
-    label: "Goldman Sachs Global Institute — Tracking Trillions",
-    url: "https://www.goldmansachs.com/insights/articles/tracking-trillions-the-assumptions-shaping-scale-of-the-ai-build-out",
+    company: "Amazon",
+    label: "Amazon XBRL: PaymentsToAcquireProductiveAssets (SEC EDGAR)",
+    url: "https://data.sec.gov/api/xbrl/companyconcept/CIK0001018724/us-gaap/PaymentsToAcquireProductiveAssets.json",
   },
   {
-    label: "McKinsey — The Cost of Compute (April 2025)",
-    url: "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/the-cost-of-compute-a-7-trillion-dollar-race-to-scale-data-centers",
-  },
-] as const;
-
-export const HEADLINE = {
-  big5_2026: 760, // guidance midpoints sum (200+190+185+135+50)
-  creditsights_2026: 750,
-  gsGi_2026: 765,
-  gsIr_2027_base: 1140,
-  gsIr_2027_bull: 1400,
-  street_2027: 920,
-  mckinsey_base_ai_tn: 5.2,
-  mckinsey_total_base_tn: 6.7,
-  gsGi_cumulative_tn: 7.6,
-  aiShareOfGross: 0.75,
-} as const;
-
-export const HYPERSCALERS = [
-  "Amazon",
-  "Microsoft",
-  "Alphabet",
-  "Meta",
-  "Oracle",
-] as const;
-
-export type Hyperscaler = (typeof HYPERSCALERS)[number];
-
-export const COMPANY_COLORS: Record<Hyperscaler, string> = {
-  Amazon: "#ff9900",
-  Microsoft: "#00a4ef",
-  Alphabet: "#34a853",
-  Meta: "#0668e1",
-  Oracle: "#f80000",
-};
-
-export type CapexYear = "2024" | "2025" | "2026" | "2027" | "2028";
-
-/** Gross company capex (USD bn). 2024–2025 actuals/estimates; 2026 guidance midpoints; 2027–2028 directional consensus. */
-export const HYPERSCALER_GROSS_BN: Record<CapexYear, Record<Hyperscaler, number>> = {
-  "2024": { Amazon: 75, Microsoft: 56, Alphabet: 52, Meta: 39, Oracle: 9 },
-  "2025": { Amazon: 104, Microsoft: 80, Alphabet: 80, Meta: 60, Oracle: 20 },
-  "2026": { Amazon: 200, Microsoft: 190, Alphabet: 185, Meta: 135, Oracle: 50 },
-  "2027": { Amazon: 240, Microsoft: 230, Alphabet: 220, Meta: 145, Oracle: 70 },
-  "2028": { Amazon: 280, Microsoft: 270, Alphabet: 250, Meta: 160, Oracle: 90 },
-};
-
-export const YEAR_CONFIDENCE: Record<CapexYear, "actual" | "guidance" | "consensus" | "projected"> = {
-  "2024": "actual",
-  "2025": "actual",
-  "2026": "guidance",
-  "2027": "consensus",
-  "2028": "projected",
-};
-
-export function big5Total(year: CapexYear, aiOnly: boolean): number {
-  const row = HYPERSCALER_GROSS_BN[year];
-  const gross = HYPERSCALERS.reduce((s, c) => s + row[c], 0);
-  return aiOnly ? Math.round(gross * HEADLINE.aiShareOfGross) : gross;
-}
-
-export function companySeries(aiOnly: boolean): Array<Record<string, string | number>> {
-  return (Object.keys(HYPERSCALER_GROSS_BN) as CapexYear[]).map((year) => {
-    const row: Record<string, string | number> = { year };
-    let total = 0;
-    for (const c of HYPERSCALERS) {
-      const v = aiOnly
-        ? Math.round(HYPERSCALER_GROSS_BN[year][c] * HEADLINE.aiShareOfGross)
-        : HYPERSCALER_GROSS_BN[year][c];
-      row[c] = v;
-      total += v;
-    }
-    row.total = total;
-    return row;
-  });
-}
-
-export type ResearchScenario = {
-  id: string;
-  house: string;
-  scope: string;
-  y2026: number | null;
-  y2027: number | null;
-  y2028: number | null;
-  color: string;
-  note: string;
-};
-
-/** Annual spend scenarios — do not mix scopes when comparing. */
-export const RESEARCH_SCENARIOS: ResearchScenario[] = [
-  {
-    id: "gs-gi",
-    house: "GS Global Institute",
-    scope: "All-in AI infra (compute + DC + power)",
-    y2026: 765,
-    y2027: 1011,
-    y2028: 1220,
-    color: "#06b6d4",
-    note: "Tracking Trillions baseline scenario framework",
+    company: "Microsoft",
+    label: "Microsoft XBRL: PaymentsToAcquirePropertyPlantAndEquipment (SEC EDGAR)",
+    url: "https://data.sec.gov/api/xbrl/companyconcept/CIK0000789019/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json",
   },
   {
-    id: "gs-ir-base",
-    house: "GS Investment Research (base)",
-    scope: "Hyperscaler gross capex",
-    y2026: 750,
-    y2027: 1140,
-    y2028: null,
-    color: "#3b82f6",
-    note: "Ryan Hammond / IR base case, June 2026",
+    company: "Alphabet",
+    label: "Alphabet XBRL: PaymentsToAcquirePropertyPlantAndEquipment (SEC EDGAR)",
+    url: "https://data.sec.gov/api/xbrl/companyconcept/CIK0001652044/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json",
   },
   {
-    id: "gs-ir-bull",
-    house: "GS Investment Research (bull)",
-    scope: "Hyperscaler gross capex",
-    y2026: null,
-    y2027: 1400,
-    y2028: null,
-    color: "#8b5cf6",
-    note: "Bull path if demand stays ahead of supply into 2H27",
+    company: "Meta",
+    label: "Meta XBRL: PaymentsToAcquirePropertyPlantAndEquipment (SEC EDGAR)",
+    url: "https://data.sec.gov/api/xbrl/companyconcept/CIK0001326801/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json",
   },
   {
-    id: "street",
-    house: "Street consensus",
-    scope: "Hyperscaler gross capex",
-    y2026: 725,
-    y2027: 920,
-    y2028: 1060,
-    color: "#64748b",
-    note: "Pre/post Q1 2026 Street blend; 2028 Dell'Oro-style CAGR path",
-  },
-  {
-    id: "creditsights",
-    house: "CreditSights",
-    scope: "Hyperscaler gross capex",
-    y2026: 750,
-    y2027: null,
-    y2028: null,
-    color: "#f59e0b",
-    note: "Raised aggregate after Q1 2026 earnings",
-  },
-  {
-    id: "big5-guide",
-    house: "Big-5 company guidance",
-    scope: "Hyperscaler gross capex (midpoints)",
-    y2026: 760,
-    y2027: 905,
-    y2028: 1050,
-    color: "#10b981",
-    note: "Sum of disclosed midpoints / directional consensus by company",
+    company: "Oracle",
+    label: "Oracle XBRL: PaymentsToAcquirePropertyPlantAndEquipment (SEC EDGAR)",
+    url: "https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json",
   },
 ];
 
-export type McKinseyScenario = {
-  id: string;
-  label: string;
-  incrementalGw: number;
-  aiCapexTn: number;
-  totalCapexTn: number;
-  color: string;
-};
-
-export const MCKINSEY_SCENARIOS: McKinseyScenario[] = [
-  {
-    id: "constrained",
-    label: "Constrained",
-    incrementalGw: 78,
-    aiCapexTn: 3.7,
-    totalCapexTn: 5.2,
-    color: "#94a3b8",
-  },
-  {
-    id: "base",
-    label: "Base case",
-    incrementalGw: 125,
-    aiCapexTn: 5.2,
-    totalCapexTn: 6.7,
-    color: "#3b82f6",
-  },
-  {
-    id: "accelerated",
-    label: "Accelerated",
-    incrementalGw: 205,
-    aiCapexTn: 7.9,
-    totalCapexTn: 9.4,
-    color: "#f43f5e",
-  },
-];
-
-export const GS_GI_LAYERS = [
-  { year: "2026", compute: 494, dataCenters: 232, power: 39, total: 765 },
-  { year: "2027", compute: 661, dataCenters: 300, power: 50, total: 1011 },
-  { year: "2028", compute: 808, dataCenters: 353, power: 59, total: 1220 },
-  { year: "2029", compute: 934, dataCenters: 393, power: 65, total: 1392 },
-  { year: "2030", compute: 1073, dataCenters: 433, power: 72, total: 1579 },
-  { year: "2031", compute: 1127, dataCenters: 436, power: 73, total: 1636 },
-] as const;
-
-export const SCOPE_ROWS = [
-  {
-    label: "Big-5 guidance midpoints (2026)",
-    valueBn: 760,
-    scope: "Five companies, gross PP&E",
-  },
-  {
-    label: "CreditSights aggregate (2026)",
-    valueBn: 750,
-    scope: "Hyperscaler gross",
-  },
-  {
-    label: "GS GI all-in AI infra (2026)",
-    valueBn: 765,
-    scope: "Global compute + DC + power",
-  },
-  {
-    label: "Street hyperscaler consensus (2027)",
-    valueBn: 920,
-    scope: "Hyperscaler gross",
-  },
-  {
-    label: "GS IR hyperscaler base (2027)",
-    valueBn: 1140,
-    scope: "Hyperscaler gross",
-  },
-  {
-    label: "GS IR hyperscaler bull (2027)",
-    valueBn: 1400,
-    scope: "Hyperscaler gross",
-  },
-  {
-    label: "GS GI all-in AI infra (2027)",
-    valueBn: 1011,
-    scope: "Global compute + DC + power",
-  },
-] as const;
-
-export function fmtBn(n: number): string {
-  if (n >= 1000) return `$${(n / 1000).toFixed(2).replace(/\.?0+$/, "")}T`;
-  return `$${n.toLocaleString()}B`;
-}
-
-export function fmtTn(n: number): string {
-  return `$${n.toFixed(1)}T`;
-}
-
-export function scenarioValue(
-  s: ResearchScenario,
-  year: "2026" | "2027" | "2028",
-): number | null {
-  if (year === "2026") return s.y2026;
-  if (year === "2027") return s.y2027;
-  return s.y2028;
-}
+export const SOURCE_NOTE =
+  "Source: company 10-Q and 10-K filings (SEC EDGAR XBRL). Cash purchases of property and equipment for the whole company, not only AI; finance leases are excluded. Oracle's quarters end one month before the calendar quarter.";

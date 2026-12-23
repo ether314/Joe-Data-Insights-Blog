@@ -16673,91 +16673,51 @@ Watch three coincident signals, not intensity alone: (1) **FCF margin** by compa
   {
     id: "ai-capex-spend-research-2026",
     slug: "ai-capex-spend-research-2026",
-    title: "Charted: AI Capex Hits $760B in 2026 Guidance — and $1.4T in the Bull Case",
+    title: "Charted: Five Tech Giants Spent $560B on Capital Projects in Nine Months",
     excerpt:
-      "Big-5 midpoints sum to ~$760B for 2026. Goldman’s Investment Research base puts 2027 hyperscaler spend at $1.14T (bull $1.4T), while its Global Institute all-in AI path and McKinsey’s $5.2T cumulative framework answer a different question.",
-    content: `## The number everyone quotes is not one number
+      "Amazon, Microsoft, Alphabet, Meta and Oracle paid $560B for property and equipment from January through September 2026, about double the $281B of a year earlier, according to their SEC filings.",
+    content: `Amazon, Microsoft, Alphabet, Meta and Oracle paid **$560B** for property and equipment from January through September 2026. In the same nine months of 2025 they paid **$281B**. The new total is already larger than the $412B the five spent in all of 2025.
 
-Ask how large AI infrastructure spending is and you will hear **$725 billion**, **$750 billion**, **$765 billion**, **$1.14 trillion**, **$1.4 trillion**, **$5.2 trillion**, and **$7.6 trillion** — often in the same briefing deck. Those figures are not disagreements about arithmetic. They are answers to **different questions**: which companies, which year, which layers of the stack, and whether the total is an **annual run-rate** or a **multi-year cumulative**.
+Every figure here comes from the companies' own quarterly and annual reports to the Securities and Exchange Commission. It is money that has been spent, not guidance or an analyst forecast.
 
-The interactive dashboard above is a spend map across those scopes. Toggle **2026 / 2027 / 2028**, switch between **gross** hyperscaler capex and an **AI-attributed (~75%)** slice, and compare research-house fans against McKinsey’s cumulative scenarios. The point is not to pick a single “true” total. It is to keep the scopes honest so markets can debate substance instead of mixing labels.
+## Quarter by quarter
 
-## What company guidance actually says for 2026
+The five spent $37B in the first quarter of 2023 and **$230B** in the third quarter of 2026, more than six times as much. A year earlier, the third-quarter figure was $106B. Over the four quarters to September 2026 the total was **$691B**.
 
-After Q1 2026 earnings, the five largest cloud / AI infrastructure spenders disclosed or reaffirmed calendar-ish guidance that midpoints near:
+## Company by company
 
-| Company | 2026 guidance (mid / point) | Notes |
-|---------|----------------------------|--------|
-| **Amazon** | **$200B** | Reaffirmed; largest single program |
-| **Microsoft** | **~$190B** CY | Raised; component pricing called out |
-| **Alphabet** | **$185B** midpoint | Raised to $180–190B range |
-| **Meta** | **$135B** midpoint | Raised to $125–145B; memory inflation cited |
-| **Oracle** | **~$50B** | OCI / Stargate-linked build |
+| Company | 2023 | 2024 | 2025 | Jan–Sep 2025 | Jan–Sep 2026 | Change |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Amazon | $53B | $83B | $132B | $92B | $176B | +90% |
+| Microsoft | $35B | $56B | $83B | $53B | $106B | +99% |
+| Alphabet | $32B | $53B | $91B | $64B | $132B | +107% |
+| Meta | $27B | $37B | $70B | $48B | $83B | +72% |
+| Oracle | $7B | $11B | $35B | $23B | $64B | +171% |
+| **Five together** | **$154B** | **$239B** | **$412B** | **$281B** | **$560B** | **+100%** |
 
-Sum those midpoints and you land near **$760B** of **gross company capital expenditure** for 2026 — not a pure “AI-only” ledger. CreditSights’ post-earnings aggregate (~**$750B**) sits in the same neighborhood. Apply the commonly used **~75% AI-attributed** factor and the AI-specific slice of that stack is roughly **$545–570B**.
+Amazon is the largest, at 31% of the 2026 total. Oracle grew fastest, up 171% on a year earlier, and Meta grew slowest, up 72%. Oracle has since reported the quarter that ended November 30, 2026: $31B, which is not included above.
 
-That company stack is the cleanest near-term **observed** number markets have: it is grounded in guidance, not in a top-down silicon model. It is also incomplete. It excludes non-hyperscaler buyers, sovereign AI programs, much of the colocation / power ecosystem, and the full global compute + facility + generation stack that Goldman Sachs Global Institute models separately.
+## What these numbers do and do not measure
 
-## Annual scenarios diverge hard by 2027
+- **The whole company, not only AI.** The filings do not split AI from other spending. Amazon's figure, for example, also covers its warehouses and delivery network.
+- **Cash paid for property and equipment.** Assets acquired through finance leases are not in this line, so the total understates the capacity some companies are adding.
+- **Before offsets.** Proceeds from sales of equipment and incentives are not subtracted.
+- **Calendar quarters.** Microsoft's fiscal year ends in June; its quarters line up with the calendar and are regrouped here. Oracle's quarters end a month early (February, May, August, November) and are placed in the calendar quarter that holds their middle.
+- **Differenced quarters.** Companies report year-to-date totals, so each quarter is one filing's total minus the previous one.
 
-Where guidance ends, research scenarios take over — and the spread widens.
+Spending money is not the same as switching on capacity. Our [global AI data center build tracker](/blog/global-ai-data-center-build-tracker) looks at that gap. This article is not investment advice.
 
-**Goldman Sachs Investment Research** (hyperscaler gross scope) has circulated a **2027 base near $1.14T** against **Street consensus near $920B**, with a **bull path around $1.4T** if cloud backlogs and token demand keep supply short into the second half of 2027. That is the origin of many “trillion-dollar AI capex” headlines. It is still a **hyperscaler** frame: five (or so) balance sheets, gross PP&E, not every watt and every accelerator worldwide.
+## Sources
 
-**Goldman Sachs Global Institute**’s *Tracking Trillions* baseline — covered in depth in our [chips-and-data-centers breakdown](/blog/goldman-sachs-ai-capex-chips-data-centers-2027-2028) — is a **different object**. It is an **all-in AI infrastructure** scenario (compute + data centers + power) of **$765B in 2026**, **$1.01T in 2027**, and **$1.22T in 2028**, compounding toward roughly **$7.6T cumulative from 2026–2031**. GS is explicit that the Global Institute product is a **sensitivity framework**, not a house forecast from Investment Research.
+SEC EDGAR XBRL data for Amazon (PaymentsToAcquireProductiveAssets) and for Microsoft, Alphabet, Meta and Oracle (PaymentsToAcquirePropertyPlantAndEquipment), retrieved December 23, 2026.
 
-Put the two Goldman families side by side and the 2027 comparison looks paradoxical until you read the scopes: IR’s **hyperscaler base ($1.14T)** can sit **above** GI’s **all-in AI total ($1.01T)** because IR is counting **entire company capex programs**, while GI is counting **AI infrastructure layers** with a different perimeter and methodology. Mixing them produces fake contradictions.
-
-Street and CreditSights prints for 2026 cluster with company guidance. Into 2027–2028, consensus paths that apply Dell’Oro-style growth rates on top of today’s run-rate typically land **below** Goldman’s IR base — which is exactly why IR argues consensus is too conservative.
-
-## Cumulative frameworks answer a longer question
-
-McKinsey’s *Cost of Compute* work (April 2025) does not try to pin a single calendar-year hyperscaler total. It frames **global data-center capital intensity through 2030** under constrained, base, and accelerated demand:
-
-- **Constrained:** ~**78 GW** incremental capacity · **~$3.7T** AI-specific · ~**$5.2T** total DC
-- **Base:** ~**125 GW** · **~$5.2T** AI-specific · **~$6.7T** total
-- **Accelerated:** ~**205 GW** · **~$7.9T** AI-specific · **~$9.4T** total
-
-These are **multi-year cumulative** dollars. Annualizing the base AI figure naively (~$5.2T / 6 years ≈ **$870B/year**) produces a useful order-of-magnitude check against 2026–2027 run-rates — but it is not a substitute for company guidance or for Goldman’s year-by-year GI path. The dashboard’s McKinsey panel is there so readers can see **scenario width** without pretending the units match an Amazon 10-K line item.
-
-GS Global Institute’s **~$7.6T (2026–2031)** cumulative sits in a similar “era-scale” conversation as McKinsey’s base/accelerated band, again with different layer definitions. The right use of both is **direction and sensitivity**, not false precision to the nearest $10B.
-
-## Intensity and financing sit next to the totals
-
-Dollar totals alone do not tell you whether the cycle is sustainable. Capex **as a share of revenue** for the same companies has moved into ranges last associated with telecom build-outs. Meta’s FY25 intensity near **35%** of revenue is the vivid example; Microsoft and Alphabet have also stepped well above their early-2020s norms. On the physical side, our [global AI data-center build tracker](/blog/global-ai-data-center-build-tracker) shows how announced megawatts and live campuses still diverge — spend authorized is not the same as capacity energized.
-
-Funding is shifting with the scale. Public reporting around Goldman’s financing work has pointed to investment-grade hyperscaler issuance rising toward roughly **a third of capex** by 2026–2027 as free cash flow cannot stretch as fast as the build plan. That does not invalidate the demand signal — signed cloud backlogs and multi-year GPU / power commitments are real — but it does mean **credit markets** now co-price the cycle alongside equity narratives.
-
-Physical constraints bind the other side. US data-center capacity shortfalls measured in **tens of gigawatts** by late-decade (Goldman / Morgan Stanley prints in market commentary), CoWoS and HBM bottlenecks on the silicon side, and skilled-labor shortages on the construction side all argue that **dollars authorized ≠ megawatts energized on the same schedule**. Spend totals can keep rising even while delivered capacity lags the press-release curve.
-
-## How to read the dashboard without mixing scopes
-
-Use this checklist when a headline throws a big AI spend number:
-
-1. **Company or system?** Big-5 guidance / CreditSights / GS IR ≈ hyperscaler gross. GS GI ≈ global AI infra layers. McKinsey ≈ cumulative global DC.
-2. **Year or era?** $760B is a **2026** run-rate family. $5.2T / $7.6T are **cumulative** decade-edge figures.
-3. **Gross or AI-attributed?** A 75% haircut is a research convention, not a line item in the 10-K.
-4. **Base or bull?** GS IR’s **$1.14T vs $1.4T** 2027 pair is a scenario fan, not a point forecast with error bars.
-5. **Sensitivity levers?** In the GI framework, **$/MW data-center cost** and silicon useful life dominate; training-vs-inference mix matters more for returns than for aggregate capital required.
-
-If two numbers fail any of those checks, they are not in conflict — they are simply not comparable.
-
-## Caveats and methodology
-
-- **2026 company figures** are guidance midpoints and post-earnings aggregates, not final audited totals. Ranges (especially Meta and Alphabet) mean the true year-end print can miss the midpoint.
-- **2027–2028 company paths** in the stacked area are **directional consensus / projected** values for visualization continuity; treat them as softer than 2026 guidance.
-- **AI-attributed (~75%)** is a CreditSights-style factor applied uniformly here for interaction — actual AI shares differ by company and year.
-- **GS Global Institute** figures are a **scenario framework**, not Goldman Sachs Global Investment Research forecasts. **GS IR** hyperscaler figures come from public secondary reporting of research notes.
-- **McKinsey** scenarios are cumulative through ~2030 and include traditional IT as well as AI loads in the “total DC” series.
-- Totals may not sum across houses because **perimeters differ** (leases, power, non-hyperscaler buyers, geographic coverage).
-- This post is explanatory data journalism, **not investment advice**.
-
-**Primary synthesis sources:** company Q1 2026 earnings guidance; CreditSights aggregate commentary; Goldman Sachs Global Institute [*Tracking Trillions*](https://www.goldmansachs.com/insights/articles/tracking-trillions-the-assumptions-shaping-scale-of-the-ai-build-out) (April 2026); Goldman Sachs Investment Research hyperscaler scenario figures via public reporting (June 2026); McKinsey & Company, *The Cost of Compute* (April 2025).`,
+**Rewritten December 23, 2026:** an earlier version of this article labeled 2025 figures as actual that did not match the companies' filings (Amazon was shown as $104B; it filed $132B), and charted 2027 and 2028 amounts for each company with no traceable source. It has been replaced with filed figures only.`,
     category: "Finance",
-    imageUrl: "/images/finance-ai-capex-spend-research-2026-hero.png",
+    imageUrl: "/images/finance-ai-capex-spend-research-2026-v2-hero.png",
     imageAlt:
-      "Dark navy data-viz hero of rising AI infrastructure capex bars and scenario layers from hundreds of billions toward trillions",
+      "Bar chart of capital spending by five technology companies, January to September: $281B in 2025 and $560B in 2026",
     publishedAt: "2026-07-31T12:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "ai-capex-spend-research-2026",
   },
