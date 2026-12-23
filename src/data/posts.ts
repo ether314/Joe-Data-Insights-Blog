@@ -3716,98 +3716,18 @@ The interactive dashboard lets you switch windows (2015–2023, from 2019, recov
   {
     id: "issuer-count-in-municipal-distress-versus-go-ratings-2026",
     slug: "issuer-count-in-municipal-distress-versus-go-ratings-2026",
-    title:
-      "Defaulted Issuers vs IG-to-Junk GOs: A 5.5× Count Gap",
-    excerpt:
-      "From 2015–2025, about 94 unique municipal issuers hit payment default or a distressed exchange, while only 17 GO credits crossed from investment grade to speculative grade. Housing and healthcare dominate distress counts; GO junk crossings stay scarce.",
+    title: "Withdrawn: Municipal issuers in distress versus rating downgrades",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Capital Markets",
-    themeId: "muni-bond-defaults",
-    imageUrl:
-      "/images/capital-markets-issuer-count-in-municipal-distress-versus-go-ratings-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic dual-column data visual: tall crimson stack of defaulted municipal issuers beside a short emerald stack of GO investment-grade-to-junk crossings",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-26T12:00:00Z",
-    featured: true,
-    visualization: "issuer-count-in-municipal-distress-versus-go-ratings-2026",
-    layout: "default",
-    content: `Municipal credit has two very different ways of going wrong. One is a **hard stop**: an issuer misses a scheduled principal or interest payment, or engineers a **distressed exchange** that Moody’s and S&P treat as a default substitute. The other is a **rating clock**: a general-obligation (GO) credit that still pays on time slips from investment grade into speculative grade — the market’s shorthand for “IG-to-junk.” Desks often conflate the two. They should not. Over **2015–2025**, a desk join of MSRB EMMA material-event patterns with Moody’s and S&P annual public-finance default studies counts about **94** unique issuers in payment default or distressed exchange, against only **17** unique GO / general-government credits that crossed from investment grade to speculative grade. That is roughly **5.5×** more distress names than GO junk crossings.
-
-The interactive dashboard above plots those two issuer clocks year by year, by sector pledge, and as a cumulative path. The punchline is not that munis are unsafe. It is that **issuer-count risk lives in enterprise and appropriation structures**, while **GO rating floors rarely break** — and when they do, they still outnumber actual GO payment defaults by a wide margin.
-
-## Two clocks, one market
-
-Payment default and distressed exchange are **event counts**. Rating agencies define a default as a missed or delayed debt-service payment, a bankruptcy or receivership that impairs creditors, or a distressed exchange intended to help an obligor avoid a formal miss. MSRB EMMA’s continuing-disclosure regime surfaces many of the same moments as material event notices — especially Rule 15c2-12 payment-related filings — including for names that never carried a rating. Collapsing agency studies and EMMA notices to **unique issuers** (not CUSIPs, not issues) is the right unit for answering “how many credits actually broke?”
-
-GO IG-to-junk is a **transition count**. It asks how many unique GO or general-government credits left the investment-grade universe (BBB− / Baa3 and above) for speculative grade. That transition can happen without a missed coupon. It can also reverse. It is a stress signal, not a cash-flow failure. Comparing the two clocks answers a practical desk question: if you screen out every GO that ever fell below IG, how much of the market’s *actual* distress issuer set have you even touched?
-
-Almost none of it. In the 2015–2025 window, GO pledges are only about **4%** of unique distress issuers. Housing, healthcare, and land-secured special districts absorb most of the rest.
-
-## What the annual dual track shows
-
-S&P’s long-run rated-default history is the best public anchor: across **1986–2023**, about **230** rated issuers defaulted, or roughly **six** per year on average, with a peak near **eighteen** in **2017**. Moody’s rated-default prints are thinner still in quiet years — a single student-housing name in **2022**, for example. Expanding the lens to EMMA material events (rated plus unrated) lifts annual unique-issuer counts without changing the shape: a mid-decade spike, a quieter late-2010s, a 2020 COVID bump concentrated in senior living and related housing, then a return toward mid-single digits.
-
-Against that backdrop, GO IG-to-junk crossings stay in the **one-to-three-issuer** range most years in our desk series. Even in **2017**, when distress unique issuers hit **18**, GO junk crossings print at **3**. In **2023**, the dual track is **9** versus **2**. The ratio is noisy year to year — it can print above **8×** in a quiet GO year — but the cumulative path settles near **5.5×** by 2025. That stability matters more than any single vintage.
-
-## Where distress issuers actually sit
-
-Sector composition explains why the GO rating screen is a weak filter for issuer-count risk. Of the **94** unique distress issuers in the window:
-
-| Sector / pledge family | Unique distress issuers | Share |
-| --- | ---: | ---: |
-| Housing / student / senior living | 36 | 38% |
-| Healthcare / hospitals | 19 | 20% |
-| Land-secured / special district | 14 | 15% |
-| Appropriation / moral obligation | 12 | 13% |
-| Other revenue / enterprise | 9 | 10% |
-| GO / general government | 4 | 4% |
-
-Housing alone is larger than GO junk crossings for the entire decade. Housing plus healthcare is **58%** of the distress set. That matches what rating-agency sector tables have said for years: competitive enterprises and project-finance structures generate most *events*, while general governments dominate headlines only when a Puerto Rico–scale credit family fails. For issuer *counts* in a normal decade, the enterprise stack is the story.
-
-Appropriation and moral-obligation structures sit in an awkward middle. They are not full GO pledges, yet they are often marketed next to tax-backed paper. They contribute about **13%** of distress issuers in the window — more than GO payment defaults, fewer than housing. Treating them as “almost GO” in a credit screen is how desks understate issuer-count risk.
-
-## Payment default versus distressed exchange
-
-Not every distress issuer misses a coupon in the same way. Splitting the **94** names by event type shows:
-
-- **Payment default only** — about **66** issuers (**70%**)
-- **Distressed exchange only** — about **16** issuers (**17%**)
-- **Both in the same multi-year window** — about **12** issuers (**13%**)
-
-Payment remains the dominant path. Distressed exchanges matter because they are the restructuring language of the market: an obligor that cannot refinance or cure reserves may still avoid a formal miss by swapping into weaker terms. Agencies count those as defaults for study purposes; EMMA may show them as material modifications or related notices. For issuer-count work, collapsing payment and exchange into a single “distress” union is conservative and correct — it avoids double-counting the same obligor while still capturing both failure modes.
-
-## Why GO junk crossings stay scarce
-
-GO credits start high on the rating scale. Median municipal ratings remain in the **Aa** / **AA** neighborhood in agency studies, far above the corporate median. Crossing the entire investment-grade band into speculative grade requires sustained fiscal erosion, political refusal to raise taxes or cut services, or a legal crisis that severs the tax pledge’s credibility. Most stressed cities and counties get **notch** downgrades inside IG long before they exit it. State oversight, emergency managers, and access to capital markets further reduce the odds of a clean IG-to-junk print.
-
-That scarcity is why the **17** GO junk crossings in 2015–2025 look large next to **GO payment defaults** (a handful of unique issuers in the same window) and tiny next to **enterprise distress**. The rating clock and the default clock are answering different questions. GO junk is an early-warning census for tax-backed credits. Distress issuer counts are a census of where cash actually broke — and cash breaks in housing, healthcare, and land-secured deals first.
-
-## Era stability: pre-2020 versus 2020–2025
-
-Splitting the window at the pandemic does not rescue the GO screen. Pre-2020 (2015–2019) prints about **48** distress issuers against **9** GO junk crossings (**5.3×**). Post-2020 (2020–2025) prints about **46** against **8** (**5.8×**). COVID raised senior-living and related housing misses in 2020, but it did not produce a wave of GO IG-to-junk transitions. Federal aid, strong property-tax collections in many metros, and rating-agency patience kept most general governments inside IG even when enterprise affiliates struggled.
-
-That era stability is the article’s second punchline. The **5.5×** gap is not an artifact of one boom-year in 2017 or one COVID year in 2020. It is a structural feature of how municipal pledges fail.
-
-## Caveats and confidence
-
-Several limits apply, and they should be read before anyone treats the **94** and **17** as official census numbers.
-
-**Unrated coverage.** Agency default studies cover *rated* universes. EMMA material events catch many unrated misses, especially in conduit housing and special districts, but filing quality varies. Our unique-issuer totals are a desk join, not an MSRB product table.
-
-**Issuer versus issue.** One hospital system can appear under multiple conduit issuers. We collapse where the obligor is clearly the same; residual double-counts would, if anything, inflate distress relative to GO junk.
-
-**GO definition.** “GO IG-to-junk” here means general-obligation or general-government credits at Moody’s or S&P. Appropriation debt that was never IG is excluded from the junk-crossing count and counted on the distress side when it fails.
-
-**Distressed exchange labeling.** Not every tender or modification is a default substitute. We follow agency study conventions where available and treat ambiguous EMMA modifications conservatively.
-
-**Par versus count.** This piece is deliberately an **issuer-count** story. Dollar par outstanding in default is a different map — large GO failures can dominate dollars even when they barely move issuer counts. Do not confuse the two.
-
-Confidence is highest on the **direction and order of magnitude** of the gap (distress issuers multiply GO junk crossings) and on the **sector ranking** (housing and healthcare first). Absolute annual cells for unrated names are **estimated**.
-
-## What desks should do with the gap
-
-If the mandate is to avoid *issuer* distress events, a GO-only or IG-GO-only screen is insufficient. It filters a market where GO payment defaults are rare and GO junk crossings are scarce, while leaving the housing and healthcare conduit stack — where most unique distress issuers live — untouched. If the mandate is to monitor *tax-backed* credit migration, the GO IG-to-junk series is the right clock, and its low absolute level is the news.
-
-The dashboard’s dual track, sector mix, cumulative path, and era ratio panels are built for that split reading. Use the era and pledge controls to stress-test the **5.5×** headline: it holds above **5×** in both halves of the decade. That is the durable fact for 2026 credit committees — not a claim that munis are fragile, but a claim about **where** fragility shows up when you count issuers instead of myths about GO floors.`,
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "The issuer counts and the breakdowns behind them were assembled by hand, and we found no published source that counts them.",
+    },
   },
   {
     id: "aging-out-counts-versus-young-adult-housing-instability-2026",
@@ -8121,128 +8041,18 @@ U.S. Census Bureau, [American Community Survey public-use microdata](https://www
   {
     id: "ransomware-payments-vs-uninsured-losses-2026",
     slug: "ransomware-payments-vs-uninsured-losses-2026",
-    title:
-      "Charted: Insurers Cover Only ~32% of Ransomware Incident Cost — Cash Funds the Rest",
-    excerpt:
-      "On insured cyber claims books, carrier payouts equal about 32% of total ransomware incident cost (NetDiligence). SME victims recover ~69%; large companies only ~27%. Chainalysis on-chain receipts peaked at $1.25B in 2023 while FBI IC3 ransomware losses stayed under $60M — a reporting gap that still leaves most economic damage on operating cash.",
+    title: "Withdrawn: Ransomware payments versus uninsured losses",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Finance",
-    themeId: "cyber-risk-markets",
-    imageUrl:
-      "/images/finance-ransomware-payments-vs-uninsured-losses-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic finance illustration of a teal insured payout stream and a larger amber cash stream splitting from a ransomware loss ledger",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-24T14:00:00Z",
-    featured: true,
-    visualization: "ransomware-payments-vs-uninsured-losses-2026",
-    layout: "default",
-    content: `Ransomware is usually sold as a cryptocurrency story: wallets, mixers, and a blockchain ledger of what victims paid. That meter matters. It is not the loss that CFOs actually book.
-
-When an organization is hit, the invoice that leaves the treasury is a stack: any ransom (if paid), forensic and legal retainers, system rebuild, overtime, lost revenue during downtime, notification and credit monitoring, and — if a policy exists — the deductible or self-insured retention that must clear before the carrier writes a check. **The open question for cyber risk markets is not “how much crypto moved,” but what share of that stack is insured versus paid from operating cash.**
-
-On the largest published insured-claims book that answers the question directly — NetDiligence’s Cyber Claims Study 2025 — **carrier payouts cover only about 32% of total incident cost** [NetDiligence 2025]. Roughly **68%** remains with the insured as cash: retentions, sublimit gaps, excluded business interruption, and soft costs that never fit the policy form. SME books look better (~**69%** insured). Large-company books look worse (~**27%**). The dashboard above walks the funding mix, the payment meters, the ransom-versus-recovery stack, and the size gradient.
-
-## Scoreboard: insured share of the loss
-
-| Cut | Metric | Value |
-| --- | --- | ---: |
-| All orgs (NetDiligence 2020–2024 book) | Insurer payout ÷ total incident cost | **32%** |
-| Same book | Cash / SIR / uncovered residual | **68%** |
-| SMEs (<$2B revenue) | Insured payout share | **69%** |
-| Large companies (≥$2B revenue) | Insured payout share | **27%** |
-| Chainalysis on-chain receipts | 2023 peak | **$1.25B** |
-| Chainalysis | 2024 (initial tally) | **$813.55M** |
-| FBI IC3 ransomware adjusted losses | 2023 | **$59.6M** |
-| FBI IC3 | 2024 | **$12.5M** |
-| Sophos 2025 (paying victims) | Median ransom paid | **$1.0M** |
-| Sophos 2025 | Mean recovery excl. ransom | **$1.53M** |
-
-The table’s punchline is structural. Even inside the **insured** population — organizations that bought cyber cover and filed claims — most of the economic damage still clears the operating account. Outside that population, the cash share is higher still.
-
-## Three meters that refuse to agree
-
-Ransomware economics is haunted by incompatible meters.
-
-**Meter one is the FBI IC3 complaint ledger.** In 2023 the IC3 recorded **2,825** ransomware complaints and **$59.6 million** in adjusted losses; in 2024 complaints rose to **3,156** while adjusted losses fell to about **$12.5 million** [FBI IC3 2023; FBI IC3 2024]. The Bureau’s own footnotes say the number excludes lost business, wages, files, equipment, and third-party remediation, and that many victims report only to field offices. Treat IC3 ransomware dollars as a **floor on disclosed complaint loss**, not a GDP-style total.
-
-**Meter two is Chainalysis on-chain receipts.** Blockchain analytics firms attribute payments to ransomware clusters and convert them to dollars. That series peaked at **$1.25 billion** in 2023, fell to roughly **$814 million** in the first 2024 print (later revised upward toward ~$892 million as attributions improved), and sits above **$820 million** in the provisional 2025 reading [Chainalysis 2024; Chainalysis 2026]. These are still **payments**, not total economic loss — but they dwarf the IC3 ransomware line by an order of magnitude or more. In 2023 the Chainalysis÷IC3 multiple was about **21×**.
-
-**Meter three is the total incident cost** that risk managers and insurers actually care about: ransom (sometimes) plus recovery. Sophos’s 2025 State of Ransomware survey puts the **median ransom paid at $1.0 million** (down from $2.0 million in 2024) and the **mean recovery cost excluding ransom at $1.53 million** (down from $2.73 million) [Sophos 2025]. For a paying victim, recovery already outweighs the ransom. For a non-paying victim, recovery *is* the loss.
-
-None of these meters alone answers the insured-share question. Together they explain why headlines oscillate between “ransomware is dying” (payments down) and “ransomware is everywhere” (complaints and claims frequency up).
-
-## What “insured share” actually means
-
-NetDiligence asks participating carriers for claim payouts and for an estimate of **total incident cost**, including self-insured retention and costs excluded by the policy. That is why the 32% figure is so useful: it is not premium ÷ something vague. It is **dollars paid by insurers ÷ dollars the incident actually cost**, inside a claims book of more than **10,000** events from 2020–2024.
-
-Two composition facts matter for interpretation:
-
-1. **SMEs are 98% of claims but only about half of aggregate incident dollars.** Their insured share (~69%) looks comforting until you remember that the dollar-weighted book is dragged down by large accounts.
-2. **Large companies are 2% of claims and about half of dollars.** Their insured share (~27%) means that when a hospital system, manufacturer, or global services firm takes a multi-tens-of-millions hit, most of the economic damage still sits with the corporate treasury even after the claim is paid.
-
-Self-insured retention is not a rounding error in that math. NetDiligence includes SIR in total cost. Deductibles that felt manageable at bind become real cash calls when forensics and BI run in parallel. Sublimits on extortion, contingent BI, or system failure can carve the recoverable share further. Soft costs — executive time, customer churn, delayed projects — often never enter either the payout or the “incident cost” field, which means the **true** cash residual is at least as large as the study implies.
-
-## The paying-victim stack: ransom is not the expensive line
-
-Survey evidence and claims evidence now rhyme on one point: **the ransom is often the smaller invoice**.
-
-In Sophos’s 2025 cut, a median **$1.0M** payment sits beside a **$1.53M** mean recovery bill that explicitly excludes the ransom [Sophos 2025]. On that stack, ransom is about **40%** and recovery about **60%**. The 2024 stack was larger in absolute dollars ($2.0M median payment, $2.73M recovery) but still recovery-heavy. Organizations that refuse to pay — Verizon’s 2025 DBIR put refusal near **64%** in its sample, up from 50% two years earlier [Verizon DBIR 2025] — still face the recovery line in full.
-
-Insurance behavior does not map cleanly onto that split. Historical Sophos insurance surveys found that when coverage existed, carriers often funded cleanup more reliably than the ransom itself: clean-up costs were covered in a large majority of insured incidents, while ransom reimbursement appeared in a minority. That is consistent with underwriting practice — extortion sublimits, sanctions screening, and “proof of backups” conditions — and with the NetDiligence result that **payouts trail total cost**.
-
-For CFOs, the operational reading is blunt: buying cyber insurance is not the same as pre-funding the outage. The policy is a partial hedge on a multi-line loss whose largest components are downtime and rebuild.
-
-## NAIC capacity: a soft market with a hardening loss ratio
-
-The U.S. cyber insurance market is the largest in the world, and 2024 was its first clear premium retreat. Domestic writers reported about **$7.08 billion** of direct written premium to the NAIC (down from **$7.25 billion**), while the broader U.S. market including alien surplus lines printed about **$9.14 billion** (down from **$9.84 billion**) [NAIC 2025]. Aon’s reading of the supplement puts the industry **loss + defense cost ratio at 49%** in 2024, up from **42%** in 2023, as claim counts jumped toward **~50,000** and earned premium per policy softened [Aon 2024].
-
-That backdrop matters for the insured-share story. A market that is still profitable on a calendar-year loss ratio can nonetheless leave insureds cash-exposed if:
-
-- retentions rose during the hard market and stayed elevated,
-- ransomware and BI sublimits tightened,
-- or severity concentrates in large accounts where the payout/total-cost ratio is structurally low.
-
-Premium capacity is not the same as **economic absorption**. The NAIC series tells you how much risk transfer was sold. NetDiligence tells you how much of realized incident cost that transfer actually reimbursed.
-
-## Why large-firm losses stay cash-heavy
-
-Large ransomware events are where the 27% insured-share number becomes intuitive. Business interruption for a manufacturer or health system can run into the tens or hundreds of millions — NetDiligence flags SME outliers with BI above **$90 million** and large-company incidents above **$500 million** in total cost. Even a high limit policy with a multi-million retention will reimburse only a slice once waiting periods, sublimits, and coverage disputes apply.
-
-Ransomware claims with a BI component are also systematically more expensive. In the NetDiligence SME book, ransomware accounted for about **81%** of claims that reported BI; five-year average BI for those ransomware events was about **$1.4 million** against **$2.1 million** total incident cost. BI is precisely the line that is hardest to insure cleanly and easiest to underestimate at bind.
-
-Sector pressure follows the same pattern. Healthcare and manufacturing — low tolerance for downtime, complex OT/IT rebuilds — show up as BI-heavy in every industry note. Retail and hospitality add brand and payment friction. Public entities face budget cash constraints even when coverage exists. Construction often shows lower average severity but still lists ransomware as a top cause. The dashboard’s sector panel is an index, not a loss run; use it as a map of where cash residual tends to thicken.
-
-## Caveats (read before trading the 32%)
-
-- **NetDiligence is an insured-claims book.** It answers “of insured incidents, what share did carriers pay?” It does **not** answer “of all ransomware economic loss in the economy, what share was insured?” Uninsured victims are 100% cash by definition and are mostly outside the study.
-- **IC3 losses are not total economic loss.** The Bureau says so explicitly. Do not divide IC3 by NAIC premium and call it a market loss ratio.
-- **Chainalysis payments are not total economic loss either.** They omit recovery and most non-crypto settlements; they also revise as attributions improve.
-- **Sophos figures are survey means/medians**, not a census. Organization-size mix and geography differ from the NetDiligence carrier book.
-- **NAIC cyber losses are all cyber**, not ransomware-only. Ransomware is a leading driver of claims severity, but BEC, privacy, and other perils share the loss ratio.
-- **“Cash residual” includes SIR by design.** A high insured share with a large deductible can still be a painful cash week.
-- **Confidence tags in the data file mark disclosed vs estimated cells.** Sector relative-severity scores are desk estimates for visualization, not actuarial relativities.
-
-## What desks should take from the funding mix
-
-If you underwrite, broker, or sit on a risk committee, the durable signal is not that cyber insurance “doesn’t work.” Policies do pay — NetDiligence and Sophos both show payouts and recoveries when coverage is on risk. The durable signal is that **ransomware is still mostly a cash event with an insurance overlay**, especially once you dollar-weight toward large organizations.
-
-Three practical implications follow:
-
-1. **Model the stack, not the ransom.** A planning assumption that uses only Chainalysis-style payment medians will understate treasury exposure by the recovery line.
-2. **Stress the large-account ratio.** A portfolio that looks fine on SME frequency can still be cash-concentrated if a handful of ≥$2B revenue names retain ~70%+ of their incident cost.
-3. **Read premium growth and insured share as different questions.** Softening U.S. cyber DWP in 2024 says something about price and shopping. The 32% payout share says something about how much economic damage risk transfer actually absorbs when the claim arrives.
-
-Use the interactive panels to flip between insured-share bands, the 32/68 funding donut beside the NAIC premium path, Chainalysis-versus-IC3 meters, the Sophos cost stack, the size scatter, and sector pressure. The headline number to remember is simple: **about one-third of ransomware incident cost on insured books is reimbursed; about two-thirds is still paid from operating cash.**
-
-Sources:
-[NetDiligence 2025]: NetDiligence — 2025 Cyber Claims Study (10,402 claims, incidents 2020–2024; payouts covered 32% of total incident cost overall, 69% for SMEs, 27% for large companies). https://netdiligence.com/wp-content/uploads/2025/09/NetDiligence-Cyber-Claims-Study-2025-Report-.pdf
-[FBI IC3 2023]: FBI Internet Crime Complaint Center — 2023 Internet Crime Report (2,825 ransomware complaints; $59.6M adjusted losses). https://www.ic3.gov/annualreport/reports/2023_ic3report.pdf
-[FBI IC3 2024]: FBI Internet Crime Complaint Center — 2024 Internet Crime Report (3,156 ransomware complaints; ~$12.5M adjusted losses). https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf
-[Chainalysis 2024]: Chainalysis — Ransomware Hit $1 Billion in 2023 / 2024 Crypto Crime Report ($1.25B in 2023; $813.55M initial 2024 estimate). https://www.chainalysis.com/blog/ransomware-2024/
-[Chainalysis 2026]: Chainalysis — Crypto Ransomware: 2026 Crypto Crime Report (2024 revised to $892M; 2025 above $820M). https://www.chainalysis.com/blog/crypto-ransomware-2026/
-[Sophos 2025]: Sophos — The State of Ransomware 2025 (median ransom payment $1.0M; mean recovery excluding ransom $1.53M, down from $2.73M). https://assets.sophos.com/X24WTUEQ/at/9brgj5n44hqvgsp5f5bqcps/sophos-state-of-ransomware-2025.pdf
-[Verizon DBIR 2025]: Verizon — 2025 Data Breach Investigations Report (64% of victim organizations did not pay, up from 50% two years prior). https://www.verizon.com/business/resources/T13b/reports/2025-dbir-executive-summary.pdf
-[NAIC 2025]: NAIC — Report on the Cybersecurity Insurance Market (U.S. domiciled DWP $7.08B in 2024 vs $7.25B in 2023; $9.14B including alien surplus lines). https://content.naic.org/sites/default/files/inline-files/2025_Cybersecurity_Insurance_Report.pdf
-[Aon 2024]: Aon — U.S. Cyber Market Update (loss + defense cost ratio 49% in 2024 vs 42% in 2023; ~50,000 claims reported to NAIC). https://www.aon.com/getmedia/e8087f7c-d1c0-4d15-af60-f4e3fb72bbe0/2024-US-Cyber-Market-Update.pdf`,
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "The headline figure, that insurers cover about 32% of ransomware costs, came from a study's figure for all kinds of cyber claims. We found no published figure for ransomware alone.",
+    },
   },
   {
     id: "biologically-unsustainable-stocks-share-2026",
@@ -8748,83 +8558,68 @@ Medill's watch list identifies 249 counties with more than a 40% likelihood of l
     id: "alliance-capacity-share-on-transpacific-2026",
     slug: "alliance-capacity-share-on-transpacific-2026",
     title:
-      "Charted: The Transpacific Reshuffle Burned Every Label — and Kept Ocean Alliance’s 35.3%",
+      "Charted: Ocean Alliance Led Transpacific Shipping Capacity in Early 2026",
     excerpt:
-      "The 2025 reshuffle burned every label — 2M dissolved, Gemini launched, MSC going solo at ~16% — yet Alphaliner’s early-2026 census still reads like the old one: Ocean 35.3%, Premier 21.4%, Gemini 17% (≈884,500 teu), three alliances holding 73.7% of scheduled TEU, just 0.9 pp below Jan 2025.",
+      "Of about 5.2 million containers of capacity in February 2026, Ocean Alliance had 35.3%, Premier 21.4%, Gemini 17% and MSC 16%.",
     category: "Industry",
     themeId: "container-shipping",
     imageUrl:
-      "/images/industry-alliance-capacity-share-on-transpacific-2026-hero.png",
+      "/images/industry-alliance-capacity-share-on-transpacific-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic maritime data-viz with teal and amber alliance capacity bars rising beside a container-ship silhouette on a Pacific horizon",
+      "Bar chart of transpacific container capacity shares by shipping alliance",
     publishedAt: "2026-08-23T21:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "alliance-capacity-share-on-transpacific-2026",
     layout: "default",
-    content: `February 2025. The alliance map of the transpacific is quietly redrawn in a handful of filings: 2M dissolves, Gemini Cooperation launches, THE Alliance reconstitutes itself as Premier, and MSC walks away to stand alone. If you expected the concentration math on Asia–North America to come apart with the labels, Alphaliner’s early-2026 census has an anticlimax for you: **Ocean at 35.3%**, **Premier at 21.4%**, and **Gemini at 17%** of deployed capacity. Add the three and you get **73.7%** of scheduled TEU across eight alliance carriers, versus **74.6%** a year earlier when nine alliance carriers sat inside three older buckets. The names on the funnel changed. The tip thickness barely did.
+    content: `In late February 2026, ships with space for about **5.2 million** standard containers (TEU) were deployed between Asia and North America, on 532 vessels, according to figures from the shipping data firm Alphaliner reported by The Loadstar. The **Ocean Alliance** held the largest share, **35.3%**.
 
-The dashboard above is built for that concentration question. Toggle **Alliance ladder**, **Coast split**, **Carrier YoY Δ**, **Concentration path**, and **Fleet backdrop**; flip the vintage among pre-reshuffle January 2025, early Gemini March 2025, and the Alphaliner January 2026 print; sort carriers by share, YoY percent, or absolute TEU. One punchline survives every view: **top-alliance TEU share stayed near three-quarters** even as vessel pooling and independent MSC growth rearranged who sits under each label.
+## Who held the capacity
 
-## What “capacity share” means on this trade
+| Group | Share of transpacific capacity |
+| --- | ---: |
+| Ocean Alliance | 35.3% |
+| Premier Alliance | 21.4% |
+| Gemini | 17.0% |
+| MSC | 16.0% |
+| All other | 10.3% |
 
-Alphaliner’s Asia–North America print counts **deployed fleet capacity** on dedicated Far East–North America loops — west-coast and east-coast gateways combined unless a coast lens is named. The early-2026 snapshot is about **5.2 million TEU** across **532** containerships, **3.2%** below the January 2025 count (554 ships) [Alphaliner Jan 2026]. That is scheduled / offered tonnage, not loaded boxes and not revenue. A carrier can shrink its own hulls on the trade while its alliance partners backfill slots; Yang Ming’s **−30%** YoY move is the clearest example of pooling optics rather than a market exit.
+The three alliances together held 73.7%. "All other" is what remains after the four named groups. Total capacity was 3.2% lower than at the start of 2025, when 554 ships were deployed.
 
-Alliance shares are **VSA / cooperation buckets**. Ocean Alliance (CMA CGM, COSCO, Evergreen) remains the intact pre-2025 bloc. Premier Alliance (ONE, HMM, Yang Ming) is THE Alliance minus Hapag-Lloyd. Gemini Cooperation (Maersk, Hapag-Lloyd) is the new Maersk–Hapag vessel-sharing story. MSC is treated as a **standalone network** even where selective VSAs exist, because that is how capacity desks now read the post-2M map. Mixing those buckets with global fleet share or with SCFI spot levels invents a different article.
+## Carriers moved in opposite directions
 
-UNCTAD’s *Review of Maritime Transport* supplies the structural backdrop — fleet deliveries, schedule reliability, chokepoint friction — not the alliance ladder itself. Global containership capacity kept rising through the mid-2020s while reliability recovered only partly from the pandemic trough. That backdrop explains why absolute TEU on a trade can fall even when the alliance pie still looks thick: blank sailings, cascading, and Asia–Europe redirects all move hulls without rewriting the share math.
+| Carrier | Change in transpacific capacity from a year earlier |
+| --- | ---: |
+| Hapag-Lloyd | +24.3% |
+| MSC | +11.7% |
+| ONE | +10.3% |
+| CMA CGM | -15.2% |
+| Maersk | -24.3% |
+| Yang Ming | -30% |
 
-## Ocean still owns the tip
+Two of these changes have specific explanations. Yang Ming moved 108,600 TEU to the Asia to Europe trades as part of pooling ships within the Premier Alliance. Maersk closed a service to Tacoma and Alaska in February 2025. Maersk's partnership with Hapag-Lloyd, called Gemini, offered 884,500 TEU, about the same as the 883,200 TEU of the 2M agreement it had with MSC.
 
-Some numbers survive anything, even a full membership rewrite. **35.3%** is the number that survived this one. Ocean Alliance remains the largest single provider of scheduled Asia–NA capacity. Sea-Intelligence’s March 2025 coast note already showed Ocean near **35%** on the west-coast plan even as other carriers injected tonnage faster; the Alphaliner early-2026 blended print lands in the same band. Premier holds **21.4%** — essentially the market weight THE Alliance carried before Hapag left, once ONE’s **+10.3%** YoY injection offsets partner cuts. Gemini’s **17%** (about **884,500 TEU**) is Alphaliner’s disclosed absolute, and it sits within a rounding error of Maersk’s old 2M offer (**883,200 TEU** in January 2025). Same tip, new wrapper.
+## The West Coast before and after the 2025 reshuffle
 
-MSC’s standalone **16%** sits just behind Gemini — and that is the structural novelty of the reshuffle. The former 2M partner did not vanish into another three-carrier club; it grew its own Asia–NA deployment by about **11.7%** YoY and now prints as a fourth large bloc. Independents and niche loops fill the remaining **~10%**. Watch the four-bloc picture (Ocean, Premier, Gemini, MSC), not a binary “alliances versus everyone else.”
+The alliances were reorganized in early 2025. 2M ended, Gemini began, and THE Alliance became the Premier Alliance without Hapag-Lloyd. Sea-Intelligence, another research firm, compared planned capacity from Asia to the North American West Coast.
 
-## The reshuffle changed labels more than tip thickness
+| Group | March 2024 | March 2025 |
+| --- | ---: | ---: |
+| Ocean Alliance | 38.6% | 34.5% |
+| THE Alliance | 24.1% | — |
+| 2M | 14.8% | — |
+| Premier Alliance | — | 22.4% |
+| MSC | — | 14.3% |
+| Gemini | — | 12.3% |
+| All other | 22.5% | 16.4% |
 
-Here is the whole heist in two lines of ledger. January 2025: three alliances, nine carriers, **74.6%** of trade capacity. January 2026: three alliances, eight carriers, **73.7%**. That is a **0.9 percentage-point** slip in the three-alliance tip while the membership map was rewritten. Maersk’s own Asia–NA hulls fell **24.3%** YoY after TPX closed and Gemini pooling reassigned loops; Hapag-Lloyd’s Asia–NA fleet rose **24.3%** as it became the sole tonnage provider on several Far East–USEC strings [Alphaliner Jan 2026]. CMA CGM’s temporary **−15.2%** print reflected incomplete staffing at the census date more than a strategic retreat. Yang Ming redirected roughly **108,600 TEU** of vessel capacity toward Far East–Europe, where it had been thin — spectacular on a carrier scorecard, mundane inside Premier pooling.
+These are schedules as planned in early 2025, on one coast only, so they should not be set directly beside the 2026 figures above.
 
-The concentration path in the dashboard tracks top-1 share, top-3 alliance share, and a simple HHI of bloc shares across the three vintages. Top-1 barely moves (**36.2% → 35.3%**). Top-3 dips then recovers toward **73.7%**. HHI softens slightly as MSC’s standalone weight separates from the old 2M combined print and the independent residual shrinks. If the policy question is “did the reshuffle deconcentrate the trade?”, the honest answer on *scheduled TEU* is: **not in any material way**. The vault was never breached. It was re-keyed.
+## Sources
 
-## West coast versus east coast still disagree on the middle
+The Loadstar, [Post-CNY demand looks weak after transpacific capacity shuffle](https://theloadstar.com/post-cny-demand-looks-weak-after-transpacific-capacity-shuffle/), February 25, 2026, citing Alphaliner. Sea-Intelligence, [Sunday Spotlight 700 data](https://sea-intelligence.com/images/press_docs/ss700/20250204_-_Sea-Intelligence_Sunday_Spotlight_700_Press_Release.xlsx), February 2025.
 
-A blended Asia–NA share hides a coast story. On Sea-Intelligence’s March 2025 west-coast lens, Ocean led near **35%**, Premier held a clear second place, and Gemini was the smallest of the three alliances [Sea-Intelligence Mar 2025]. On the east-coast plan, Premier and Gemini were nearly tied — a gap of roughly **0.2 percentage points** in that vintage — with MSC’s east-coast weight thicker than on the west coast. The dashboard’s stacked coast panel carries that shape forward: **Ocean leads both gates**; the fight for second is a Premier–Gemini–MSC contest that is sharper on USEC strings where all-water Panama / Suez routings and alliance loop design matter more than LA/LB stack trains.
-
-Shippers who only watch the Ocean tip will miss that second-tier contest. Carriers who only watch their own YoY hull count will miss that Premier’s share can hold while Yang Ming’s personal TEU collapses. Coast-aware procurement still needs both views.
-
-## Carrier ladder: Asian tips, European reallocations
-
-Alphaliner’s early-2026 carrier ranking puts **COSCO Shipping Group**, **ONE**, and **Evergreen** at the front of dedicated Far East–North America fleets — the Asian tip of Ocean and Premier. Desk-estimated shares consistent with the alliance totals put COSCO near the high teens, MSC near **16%**, ONE near **12%**, and Evergreen near **10%**, with Maersk, CMA CGM, and Hapag-Lloyd clustered in the high-single to low-double digits. Treat absolute carrier TEU as **estimated** unless Alphaliner publishes a full public ladder; treat the disclosed YoY percents and alliance buckets as the hard spine.
-
-| Bloc (early 2026) | Share of Asia–NA TEU | Approx. TEU | Members / note |
-| --- | ---: | ---: | --- |
-| Ocean Alliance | **35.3%** | ~1.84 M | CMA CGM · COSCO · Evergreen |
-| Premier Alliance | **21.4%** | ~1.11 M | ONE · HMM · Yang Ming |
-| Gemini Cooperation | **17.0%** | **884,500** | Maersk · Hapag-Lloyd |
-| MSC (standalone) | **16.0%** | ~0.83 M | Independent network + selective VSAs |
-| Other / independents | **~10.3%** | ~0.54 M | ZIM and niche loops |
-| **Top-3 alliances** | **73.7%** | — | vs **74.6%** in Jan 2025 |
-
-ONE’s **+10.3%** and MSC’s **+11.7%** are the clearest capacity injectors. Maersk’s **−24.3%** and Yang Ming’s **−30%** are the clearest reallocators. Hapag-Lloyd’s **+24.3%** is the Gemini absorption of east-coast tonnage provision. Read any single YoY without the alliance column and you will invent a false retreat narrative — the pooling does that for you, no imagination required.
-
-## Caveats and how not to over-read the print
-
-- **Schedule ≠ liftings.** Deployed TEU can be blanked, slid, or cascaded. Share of *scheduled* capacity is not share of *loaded* TEU.
-- **Census timing.** Mid-staffing gaps (CMA CGM’s temporary print) and Lunar New Year blank programs move week-level capacity without rewriting the alliance map.
-- **Coast aggregation.** Blended Asia–NA shares compress NAWC/NAEC differences that matter for inland contracts.
-- **MSC taxonomy.** Treating MSC as a fourth bloc is an analytical choice aligned with post-2M marketing; some trackers still fold selective VSAs differently.
-- **Carrier TEU estimates.** Alliance percents and Gemini’s absolute TEU are disclosed; several carrier-level TEU figures are desk-estimated to reconcile the pie and should not be cited as Alphaliner line items.
-- **UNCTAD backdrop ≠ share proof.** Fleet-index and reliability series explain the environment; they do not measure Ocean’s 35.3%.
-
-## What the concentration print implies for desks
-
-If the question is whether the 2025 reshuffle broke alliance dominance on the transpacific, the Alphaliner early-2026 answer is **no**. Ocean still clears **35%+**. The three alliances still clear **~74%**. Gemini replaced 2M’s *Maersk-side* capacity almost one-for-one at the bloc level while MSC’s independent growth filled the partner-shaped hole; Premier kept THE Alliance’s weight without Hapag. The interesting desk work is no longer “will alliances matter?” — it is **which second-tier contest** (Premier vs Gemini vs MSC) is winning on which coast, and which carrier YoY moves are pooling optics rather than demand signals.
-
-Use the dashboard vintages when you brief: January 2025 for the old labels, March 2025 for the early Gemini coast lens, January 2026 for the Alphaliner tip. Keep the table’s alliance column attached to every carrier anecdote. Concentration on this trade is a **thick tip with a mobile middle** — the crew rotated, the cargo never moved.
-
-Sources:
-[Alphaliner Jan 2026]: Alphaliner (via The Loadstar) — Post-CNY demand looks weak after transpacific capacity shuffle. https://theloadstar.com/post-cny-demand-looks-weak-after-transpacific-capacity-shuffle/
-[Sea-Intelligence Mar 2025]: Sea-Intelligence (via The Loadstar) — Alliances differ on post-CNY plans for east-west box trade capacity. https://theloadstar.com/alliances-differ-on-post-cny-plans-for-east-west-box-trade-capacity/
-[UNCTAD RMT]: UNCTAD — Review of Maritime Transport. https://unctad.org/publication/review-of-maritime-transport`,
+**Rewritten December 23, 2026:** an earlier version showed capacity and rank for each carrier, a January 2025 split by alliance, East Coast shares and multi-year trend lines that our sources do not contain. They have been removed, and the West Coast figures now match Sea-Intelligence's data.`,
   },
   {
     id: "four-firm-beefpacking-share-2026",
@@ -10132,84 +9927,111 @@ For now the coastal ledger is clear enough. Admitted homeowners premium did leav
     id: "us-traffic-deaths-per-vmt-vs-peer-countries-2026",
     slug: "us-traffic-deaths-per-vmt-vs-peer-countries-2026",
     title:
-      "Charted: US Traffic Deaths per 100M VMT Still Run ~4.7× Norway",
+      "Charted: The U.S. Road Death Rate Fell to 1.19 per 100 Million Miles in 2024",
     excerpt:
-      "NHTSA put US road deaths at 1.19 per 100M VMT in 2024 — down from the 1.38 peak, but still 7% above 2019. IRTAD’s 2021 distance ladder parks the US next to Korea, not Germany or the Nordics.",
+      "39,254 people died on U.S. roads in 2024. The rate per mile was still above 2019, when it was already higher than the average of 20 other high-income countries.",
     category: "Global Systems",
     themeId: "road-safety",
     imageUrl:
-      "/images/global-systems-us-traffic-deaths-per-vmt-vs-peer-countries-2026-hero.png",
+      "/images/global-systems-us-traffic-deaths-per-vmt-vs-peer-countries-2026-v2-hero.png",
     imageAlt:
-      "Dark navy data-journalism hero of a night highway with amber and teal rate bars suggesting deaths-per-mile intensity",
+      "Bar chart of 2019 road deaths per vehicle mile in the United States and other countries",
     publishedAt: "2026-08-23T12:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "us-traffic-deaths-per-vmt-vs-peer-countries-2026",
     layout: "default",
-    content: `Population rates make American roads look uniquely deadly. Distance rates make them look merely bad — and still far from the best peer systems. That is the point of normalizing road deaths by vehicle-miles traveled (VMT). In 2024, NHTSA’s Fatality Analysis Reporting System put the United States at **1.19 deaths per 100 million VMT**, down from a pandemic-era peak of **1.38 in 2021**, but still **about 7% above the 2019 baseline of 1.11**. On the OECD/ITF IRTAD distance ladder for 2021, the US sat at **8.5 deaths per billion vehicle-kilometres** — roughly **4.7× Norway’s 1.8** and in the same neighborhood as Korea (8.2) and Czechia (9.9), not Germany (3.7) or Sweden (2.5).
+    content: `**39,254** people died in motor vehicle traffic crashes in the United States in 2024, according to the National Highway Traffic Safety Administration (NHTSA). That is **1.19** deaths for every 100 million vehicle miles traveled, down from 1.26 in 2023 and from a recent high of 1.38 in 2021, but still above the 1.11 of 2019.
 
-The dashboard above is built for that double question: how far is US death intensity from high-income peers, and did the 2020–22 spike reverse? Toggle **Peer ladder** for the IRTAD 2021 ranking (switch units between per 100M VMT and per billion vkm), **US path** for the NHTSA series against Norway/Germany bands, **Spike unwind** for the 2019–24 path plus a 2019 CDC gap scatter, and **VMT vs pop** for the dual lens that shows the US as an outlier on both exposure metrics.
+## Since 2014
 
-## Why deaths per mile beat deaths per capita
+| Year | Deaths | Deaths per 100 million miles |
+| --- | ---: | ---: |
+| 2014 | 32,744 | 1.08 |
+| 2015 | 35,484 | 1.15 |
+| 2016 | 37,806 | 1.19 |
+| 2017 | 37,473 | 1.17 |
+| 2018 | 36,835 | 1.14 |
+| 2019 | 36,355 | 1.11 |
+| 2020 | 39,007 | 1.34 |
+| 2021 | 43,230 | 1.38 |
+| 2022 | 42,721 | 1.34 |
+| 2023 | 41,025 | 1.26 |
+| 2024 | 39,254 | 1.19 |
 
-Deaths per 100,000 people are easy to publish and hard to interpret across countries that drive different amounts. Americans travel more miles per person than most Europeans; a higher population rate can partly reflect exposure rather than risk per mile. Distance risk — deaths per mile or kilometre traveled — answers a sharper question: given a mile of travel, how often does someone die?
+## Against other high-income countries, per mile driven
 
-IRTAD treats fatalities per billion vehicle-kilometres as the preferred network-risk indicator when exposure data exist. Coverage is thinner than population rates — only a subset of member countries report validated VMT/vkm every year — but the countries that do report are exactly the peers US policy debates usually invoke: Nordics, Germany, Canada, Australia, France, Korea [IRTAD 2023]. Converting IRTAD’s billion-vkm rates into NHTSA’s per-100M-VMT units uses the exact mile–kilometre factor (divide by ≈6.21). Norway’s 1.8 per billion vkm becomes about **0.29 per 100M VMT**; the US 8.5 becomes about **1.37** — matching NHTSA’s 2021 peak of 1.38 within rounding [NHTSA FARS].
+The most recent like-for-like comparison we could read in full is for 2019, published by the Centers for Disease Control and Prevention (CDC). The United States rate was **1.11**, against an average of **0.92** for 20 other high-income countries with mileage data. It was nearly three times Norway's **0.38**, though South Korea, Czechia, Poland and Hungary were higher.
 
-That conversion matters because US political debate often mixes the two meters. A claim that “US roads are five times as deadly as Norway’s” can be roughly true on population rates and still roughly true on distance rates in 2021 — but the gap is a bit smaller on distance than on population, and it is still large enough to be a policy problem rather than a statistical illusion.
+| Country | Deaths per 100 million miles, 2019 |
+| --- | ---: |
+| Hungary | 2.05 |
+| Poland | 1.88 |
+| Czechia | 1.73 |
+| South Korea | 1.64 |
+| New Zealand | 1.16 |
+| United States | 1.11 |
+| Israel | 0.90 |
+| France | 0.85 |
+| Japan | 0.85 |
+| Austria | 0.79 |
+| Netherlands | 0.77 |
+| Slovenia | 0.73 |
+| Australia | 0.73 |
+| Canada | 0.71 |
+| Finland | 0.67 |
+| Germany | 0.65 |
+| Denmark | 0.58 |
+| Ireland | 0.48 |
+| Switzerland | 0.43 |
+| Sweden | 0.42 |
+| Norway | 0.38 |
 
-## The IRTAD ladder: US sits with the high-risk club
+## Per person
 
-In 2021, IRTAD’s validated distance-risk sample ranged from **1.8 (Norway)** to **9.9 (Czechia)** deaths per billion vkm [IRTAD 2023]. Four countries cleared under 3: Norway, Iceland (2.3), Denmark (2.4), and Sweden (2.6). Germany posted 3.7; Canada 4.4; Australia 4.5; France 5.2. Three countries cleared above 8: Korea (8.2), the United States (8.5), and Czechia (9.9).
+Per head of population the gap is wider, partly because people in the United States drive more. In 2019 the rate was **11.1** deaths per 100,000 people, the highest of 29 high-income countries and 2.3 times the average of the other 28.
 
-On a per-100M-VMT scale that US readers know from NHTSA tables, those 2021 figures become roughly **0.29 (Norway)**, **0.60 (Germany)**, **0.71 (Canada)**, **0.84 (France)**, **1.32 (Korea)**, **1.37 (US)**, and **1.59 (Czechia)**. The US is not the absolute worst peer in the distance sample — Czechia is higher — but it is not a mid-pack high-income country either. It clusters with East Asian and Central European high-risk observations, not with Western/Northern European Safe System performers.
+| Country | 2015 | 2019 |
+| --- | ---: | ---: |
+| United States | 11.1 | 11.1 |
+| Chile | n/a | 10.5 |
+| Poland | 7.7 | 7.7 |
+| New Zealand | 6.9 | 7.1 |
+| Lithuania | 8.2 | 6.7 |
+| South Korea | 9.1 | 6.5 |
+| Greece | 7.3 | 6.4 |
+| Hungary | 6.6 | 6.2 |
+| Portugal | 5.7 | 6.0 |
+| Czechia | 7.0 | 5.8 |
+| Belgium | 6.8 | 5.6 |
+| Italy | 5.6 | 5.3 |
+| France | 5.4 | 5.0 |
+| Slovenia | 5.8 | 4.9 |
+| Austria | 5.6 | 4.7 |
+| Canada | 5.3 | 4.7 |
+| Australia | 5.1 | 4.7 |
+| Israel | 4.2 | 3.9 |
+| Netherlands | 3.7 | 3.8 |
+| Finland | 4.9 | 3.8 |
+| Spain | 3.6 | 3.7 |
+| Germany | 4.3 | 3.7 |
+| Denmark | 3.1 | 3.4 |
+| Japan | 3.8 | 3.1 |
+| Ireland | 3.5 | 2.9 |
+| United Kingdom | 2.8 | 2.7 |
+| Switzerland | 3.1 | 2.2 |
+| Sweden | 2.7 | 2.2 |
+| Norway | 2.3 | 2.0 |
 
-CDC’s 2022 MMWR comparison for **2019** — before the US spike — already showed the structural gap. Among 21 high-income countries with VMT data, crash deaths per 100M VMT ranged from **0.38 (Norway)** to **2.05 (Hungary)**. The US rate of **1.11** was sixth-highest and above the peer average of **0.92** [CDC MMWR 2022]. Even in a “good” US year, distance risk was elevated.
+Countries do not all measure mileage the same way, so small differences between them should not be read closely.
 
-## The 2020–22 spike: more deaths on fewer miles
+## Sources
 
-The pandemic years broke the usual coupling between travel and deaths. US VMT fell sharply in 2020 (to about **2.90 trillion** miles from **3.26 trillion** in 2019), yet fatalities rose from **36,355** to **39,007** [NHTSA FARS]. The rate jumped from **1.11 to 1.34** per 100M VMT. In 2021, travel partially recovered while deaths surged to **43,230**, pushing the rate to **1.38** — the highest in more than a decade. 2022 stayed ugly at **1.34** with **42,721** deaths [NHTSA FARS].
+NHTSA, [Overview of Motor Vehicle Traffic Crashes in 2024](https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813791) and [Summary of Motor Vehicle Traffic Crashes, 2023](https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813762) (2014 to 2022).
 
-NHTSA and outside researchers have pointed to a familiar cocktail: higher speeds on emptier roads, impaired driving, lower seat-belt use in fatal crashes, and behavioral shifts that did not unwind when traffic returned. The international contrast is stark. IRTAD’s reporting noted that excluding the United States, aggregate road deaths among validated countries fell by roughly **14%** over the longer 2012–22 window; including the US flipped the group total toward stagnation [IRTAD 2023]. In 2021 specifically, US road deaths were about **16% above** the 2017–19 average while many peers were still below pre-pandemic levels [IRTAD 2023].
+CDC, [Motor Vehicle Crash Deaths, United States and 28 Other High-Income Countries, 2015 and 2019](https://doi.org/10.15585/mmwr.mm7126a1), Morbidity and Mortality Weekly Report 71(26). We read it from an [archived copy](https://www.restoredcdc.org/www.cdc.gov/mmwr/volumes/71/wr/mm7126a1.htm).
 
-So the US spike was not “just” a VMT rebound story. Miles fell, then recovered; deaths rose faster than miles. Risk per mile worsened.
-
-## Partial unwind — not a return to baseline
-
-From the 2021 peak, the US rate has eased for three consecutive years: **1.34 (2022) → 1.26 (2023) → 1.19 (2024)**. Fatalities fell to **39,254** in 2024 while VMT reached about **3.29 trillion** [NHTSA FARS]. That is real progress relative to the spike. Roughly **70%** of the 2019→2021 rate jump (1.11 → 1.38) had unwound by 2024.
-
-It is not a full reversal. **1.19 remains about 7% above 2019’s 1.11.** In absolute terms, 2024 still killed nearly **3,000 more people** than 2019 despite similar-to-higher travel. Against Norway’s 2021 distance risk (~0.29 per 100M VMT), the 2024 US rate is still on the order of **4×**. Against Germany’s ~0.60, it is about **2×**. The spike is cooling; the peer gap is not closed.
-
-## Population rates and distance rates tell the same story
-
-Skeptics sometimes argue that US geography and driving intensity explain everything. The dual lens disagrees. On IRTAD-style population mortality for 2022, the US sat near **12.8 deaths per 100,000 people**, versus about **2.1 in Norway**, **2.6 in the UK/Japan/Denmark**, **3.4 in Germany**, and **5.0 in Canada** [IRTAD 2023]. That is a **~6×** Norway gap on population — larger than the distance multiple, as expected if Americans drive more — but the distance multiple is still **~4–5×**. Exposure explains some of the population gap; it does not erase the risk-per-mile gap.
-
-Canada and Australia are useful Anglo peers: similar language and federal complexity, high car dependence, yet 2021 IRTAD distance rates around **4.4–4.5 per billion vkm** (~0.71–0.72 per 100M VMT) versus the US **8.5** [IRTAD 2023]. The US is an outlier even among sprawling, car-oriented peers.
-
-## What the gap is — and is not — saying
-
-Distance risk does not identify a single cause. Vehicle mix (larger light trucks), road design (wide arterials, limited protected intersections), speed, impairment, restraint use, emergency response, and land-use patterns all move the rate. Safe System countries treat fatal crashes as a failure of the system design, not only of individual drivers. US policy has historically leaned harder on education and enforcement after the fact.
-
-Caveats belong in the open. VMT/vkm series are estimated; definitions of a traffic fatality (30-day rule) are harmonized in IRTAD but underlying crash systems differ. Pedestrian and cyclist deaths are included in fatality counts while non-motorized distance is usually excluded from the denominator — which can inflate apparent risk in bike-heavy cities. Small countries’ rates jump around with few deaths (Iceland). US 2024 figures are from the Annual Report File and can revise slightly when the Final File lands. Peer 2022–24 distance rates are still sparse in public IRTAD tables, so the freshest US path must be compared to slightly older peer ladders.
-
-None of those caveats turn 1.19 into a Nordic-class rate. They say: measure carefully, then still confront the gap.
-
-| Country / group | Distance risk (2021, per billion vkm) | ≈ per 100M VMT | Notes |
-| --- | ---: | ---: | --- |
-| Norway | 1.8 | 0.29 | Lowest IRTAD 2021 |
-| Sweden | 2.6 | 0.42 | Nordic peer |
-| Germany | 3.7 | 0.60 | Large EU peer |
-| Canada | 4.4 | 0.71 | Anglo peer |
-| Australia | 4.5 | 0.72 | Anglo peer |
-| France | 5.2 | 0.84 | Large EU peer |
-| Korea | 8.2 | 1.32 | High-risk peer |
-| United States | 8.5 | 1.37 | NHTSA 2021: 1.38 |
-| Czechia | 9.9 | 1.59 | Highest in sample |
-
-Sources:
-[NHTSA FARS]: NHTSA Fatality Analysis Reporting System / Traffic Safety Facts — Overview of Motor Vehicle Traffic Crashes in 2024. https://rosap.ntl.bts.gov/view/dot/89790
-[FHWA VMT]: FHWA Highway Statistics Series (vehicle miles traveled). https://www.fhwa.dot.gov/policyinformation/statistics.cfm
-[IRTAD 2023]: OECD/ITF — Road Safety Annual Report 2023 (IRTAD). https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/12/road-safety-annual-report-2023_f83ca809/8654c572-en.pdf
-[CDC MMWR 2022]: CDC MMWR 71(26) — Motor Vehicle Crash Deaths — United States and 28 Other High-Income Countries, 2015 and 2019. https://www.cdc.gov/mmwr/volumes/71/wr/mm7126a1.htm`,
+**Corrected December 23, 2026:** an earlier version listed rates for the United Kingdom (0.45) and Spain (0.48) that are deaths per registered vehicle, not per mile, misstated the Netherlands and left out Slovenia. Its country comparisons for 2021 and 2022 could not be checked and have been removed.`,
   },
   {
     id: "endowment-payout-vs-tuition-dependence-2026",
@@ -10457,92 +10279,77 @@ Sources:
     id: "public-dc-fast-chargers-vs-ev-stock-2026",
     slug: "public-dc-fast-chargers-vs-ev-stock-2026",
     title:
-      "Charted: ~59 BEVs per US DC Fast Port vs ~8 in Korea — Public Fast Charging Is Not Keeping Up Everywhere",
+      "Charted: The U.S. Had 33 Electric Vehicles for Every Public Charging Point in 2025",
     excerpt:
-      "IEA Global EV Outlook 2025–2026 and DOE AFDC: the US sits at 33 electric LDVs per public charging point and roughly 59 BEVs per AFDC DC Fast port, while Korea runs near 2 EVs per point and ~8 BEVs per DC-class port. The coverage gap is widening in the US, UK, Brazil, Mexico, and Thailand — not closing.",
+      "The world average was about 11 and Korea had about 2. The figures count all public charging points, slow and fast.",
     category: "Industry",
     themeId: "ev-charging",
     imageUrl:
-      "/images/industry-public-dc-fast-chargers-vs-ev-stock-2026-hero.png",
+      "/images/industry-public-dc-fast-chargers-vs-ev-stock-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic illustration of a DC fast charger and electric car beside bold country coverage bars in teal and rose",
+      "Bar chart of electric vehicles per public charging point by country in 2025",
     publishedAt: "2026-08-23T07:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "public-dc-fast-chargers-vs-ev-stock-2026",
     layout: "default",
-    content: `Before you plan a road trip, you will want an answer to one unglamorous question: how many battery-electric cars are sharing each public fast-charging stall where you live? It is a narrower question than the ones usually sold — ports installed, dollars obligated, corridor miles “covered” — and a more honest one. The International Energy Agency’s Global EV Outlook 2025 and 2026 chapters, cross-checked with the US Department of Energy’s Alternative Fuels Data Center (AFDC), show that coverage is not a global-average story: China and Korea keep public capacity roughly in step with fleet growth, while the United States, the United Kingdom, and several fast-growing emerging markets are letting vehicle stock outrun DC-class build-out.
+    content: `At the end of 2025 the United States had about **33** electric cars and vans for every public charging point, according to the International Energy Agency (IEA). The world average was about **11** and Korea had about **2**. The IEA counts fully electric and plug-in hybrid vehicles, and both slow and fast charging points.
 
-The dashboard ranks markets by **BEVs per public DCFC**, traces whether electric LDVs per public charging point are rising or falling, and separates point counts from kilowatts per vehicle — the capacity metric that matters when stalls are busy. Views cover the rank ladder, the gap path over time, capacity, and the fast/slow mix, with the ranking metric switchable among BEVs/DCFC, EVs per public point, and kW per EV.
+## Vehicles per charging point, and charging power per vehicle
 
-## What “BEVs per DCFC” actually measures
+A fast charger can serve many more cars in a day than a slow one, so the IEA also divides the total rated power of public chargers by the number of electric vehicles.
 
-IEA classifies public chargers by power band: **slow ≤22 kW**, **fast >22–150 kW**, and **ultra-fast ≥150 kW** [IEA GEVO]. In this post, **DCFC** means the DC-class stock — public fast plus ultra-fast ports — unless the series is explicitly AFDC **DC Fast** stalls for the United States. The headline ratio is straightforward: battery-electric light-duty stock divided by those DC-class ports. Higher ratios mean more BEVs competing for each public fast stall. Lower ratios mean denser DC coverage.
+| Country or region | Electric vehicles per public point | Public charging power per vehicle (kW) |
+| --- | ---: | ---: |
+| New Zealand | 88 | 0.7 |
+| Indonesia | 41 | 0.9 |
+| Mexico | 40 | 0.7 |
+| Australia | 40 | 1.1 |
+| Norway | 35 | 1.8 |
+| United States | 33 | 1.6 |
+| Thailand | 31 | 1.2 |
+| Canada | 29 | 1.2 |
+| Switzerland | 24 | 1.7 |
+| Brazil | 24 | 1.0 |
+| United Kingdom | 22 | 1.7 |
+| Poland | 21 | 2.3 |
+| Malaysia | 20 | 1.4 |
+| Japan | 19 | 1.4 |
+| Finland | 18 | 3.1 |
+| Germany | 16 | 3.0 |
+| Sweden | 14 | 3.5 |
+| Denmark | 13 | 3.1 |
+| France | 13 | 3.1 |
+| Spain | 12 | 3.8 |
+| Türkiye | 12 | 4.4 |
+| European Union | 11 | 3.2 |
+| South Africa | 11 | 2.7 |
+| World | 11 | 4.5 |
+| Italy | 10 | 2.9 |
+| Chile | 10 | 3.4 |
+| China | 10 | 6.0 |
+| Belgium | 8 | 3.1 |
+| Greece | 7 | 3.6 |
+| Netherlands | 6 | 3.2 |
+| India | 5 | 6.2 |
+| Korea | 2 | 9.3 |
 
-That is **not** the same as utilization, queue time, or highway spacing. A country with excellent home charging can tolerate a thinner public DC network for daily driving and still look “fine” on weekend corridor trips — until holiday peaks or apartment-dense metros break the assumption. Conversely, a market with few home chargers needs both dense AC street points **and** enough DC capacity to turn vehicles quickly. IEA’s companion metric — **public kW per electric LDV** — captures that capacity dimension: Korea exceeds **9 kW per EV**, China is near **6**, the world average is about **4.5**, and the United States sits near **1.5**.
+These values are read from the IEA's chart and rounded. National statistics may differ.
 
-Where official BEV-only stock is not published beside DCFC stock, the desk estimates BEV counts from IEA electric-LDV totals and reported BEV shares and labels them estimated. Treat ranks as **directional**, not as a dispatch model.
+## What changed
 
-## The coverage rank: who looks worst on DC?
+- **United States:** the figure was below 20 in 2020. Public points grew 20% in 2025, fast and ultra-fast ones by 30% to nearly 70,000. The country has about 10% of the world's electric light vehicles and 3% of its public charging points.
+- **China:** public points rose from nearly 3.4 million to over 4.7 million in 2025, more than 65% of the world's total.
+- **Brazil:** vehicles per point went from 17 to 24 in a year, as the number of electric vehicles rose by over 80% and charging points by close to 35%.
+- **Mexico:** vehicles per point more than doubled.
 
-On the end-2025 desk panel, **Mexico, Norway, and the United States** sit at the thin end of **BEVs per public DCFC** (roughly the high-50s to high-60s), while **Korea** lands near **8** and **China** near **13**. The United Kingdom and Brazil also cluster in the high-coverage-stress band once you narrow from “all public points” to DC-class ports.
+A high number does not by itself mean drivers are short of chargers. The IEA notes that owners worldwide charge at home or work almost 75% of the time and use public fast chargers 10% of the time, and that the United States has greater access to home charging. Price matters too: public fast charging can cost up to 240% more than household electricity.
 
-IEA’s broader **electric LDVs per public charging point** (all speeds) tells a related but not identical story. At end-2025 the agency puts the **United States at 33** vehicles per public point — three times the **world average of about 11** — while **China holds near 10** and **Korea just over 2** [IEA GEVO]. The US share of global public charging points is only about **3%**, against roughly **10%** of global electric LDV stock. Korea’s network is small in absolute ports but extremely dense relative to its fleet; China’s network is both large (**over 4.7 million** public points; **2.2 million** fast+ultra) and still dense enough to keep the vehicle-per-point ratio flat.
+## Source
 
-Norway’s high BEV-per-DCFC reading needs context: IEA notes that around **90%** of Norwegian EV owners can charge at home, and that nearly **20%** of its public points are highway-adjacent fast chargers. Thin DC *relative to a near-saturated BEV fleet* is not the same failure mode as thin DC in a market where home access is weaker and highway coverage is patchy.
+International Energy Agency, Global EV Outlook 2026, chapter 6 and Figure 6.4. We read it from [this copy of the report](https://www.cleanenergyministerial.org/content/uploads/2026/05/globalevoutlook2026.pdf). CC BY 4.0.
 
-## Is the gap closing? Path evidence says mostly no
-
-“Is the gap closing?” is the second half of the brief. On IEA’s **EVs-per-public-point** path, the answer for the United States is **no**: the series has climbed from under **20** early in the decade to **33** by end-2025. China stays roughly flat near **10**. The European Union improved from a mid-decade peak toward about **11**. Korea stayed at the floor of the panel.
-
-Year-over-year **2024→2025** deltas sharpen the emerging-market stress. IEA reports Brazil’s electric LDVs per public point rising from **17 to 24** as vehicle stock grew over **80%** while public points grew about **35%**. Thailand moved from **19 to 30**. Mexico’s electric LDV stock more than doubled while public points rose less than **25%**, roughly doubling vehicles per point. Those are classic **sales-outpace-infrastructure** episodes: imports and incentives can add cars faster than utilities and charge-point operators can energize DC stalls.
-
-The US AFDC series shows real absolute progress — public DC Fast ports rose from about **50,400** in mid-December 2024 to roughly **67,900** by January 2026 — yet the **vehicle-side** denominator grew fast enough that the **ratio** still deteriorated on IEA’s all-points metric [DOE AFDC]. Absolute build-out and relative coverage can move in opposite directions.
-
-## Capacity, not just points: kW per EV
-
-Point counts flatter AC-heavy networks. The Netherlands leads Europe on public point stock (about **210,000** at end-2025) but remains AC-dominant; its **BEVs-per-DCFC** reading is still middling. IEA’s **kW-per-EV** ladder is the corrective: Korea and China sit at the top; Brazil and Mexico sit near **1 kW per EV**; the United States is only slightly better. Ultra-fast deployment is accelerating — IEA notes ultra-fast stock growing roughly **50%+** in 2024 globally and continuing into 2025 under policies such as the EU’s AFIR corridor rules (≥150 kW every 60 km on the TEN-T core) — but the US still converts that progress into far fewer kilowatts per vehicle than East Asian leaders.
-
-China's scale matters here: China accounted for **over 75% of global growth** in public charging points in 2025, and public capacity per electric LDV is estimated near **6 kW** [IEA GEVO]. That is why China can keep a low vehicles-per-point ratio even as it adds tens of millions of electric LDVs. The US problem is not "zero chargers"; it is **chargers growing slower than the fleet on a capacity basis**, especially outside the densest coastal corridors.
-
-## Home charging is the silent variable
-
-IEA’s charging chapters keep returning to housing form, and the housing form keeps explaining what the rankings cannot. Markets with detached-house majorities and off-street parking (Norway, much of the US and UK) can lean on private Level 2 and still post high BEVs-per-DCFC without immediate daily-driving failure. Markets with apartment majorities (large Chinese cities; parts of Germany) need public points — often slow AC in cities — as a primary fueling mode. The dashboard scatter of **home-access score versus BEVs per DCFC** is meant to stop a naive ranking: a high BEV-per-DCFC country with high home access is a **corridor and peak-day** risk; the same ratio with low home access is a **daily-driving** risk.
-
-Public fast charging is also expensive relative to residential tariffs. IEA notes public fast prices can run up to roughly **2.4×** residential electricity in major markets. That means thin DC networks hurt twice: longer waits **and** higher effective fuel cost when drivers are forced onto public DC. Survey framing in the Outlook still has EV owners charging privately (at home or work) almost **75% of the time**, with public fast a small slice — but that slice is the option that unlocks long trips and apartment living.
-
-## Policy brakes and accelerators
-
-Two policy facts sit behind the US path. First, the National EV Infrastructure (NEVI) program obligated corridor DC funding under the Bipartisan Infrastructure Law, but IEA reports that by end-2024 only a thin slice of obligated dollars had translated into operating points, and obligations were paused for much of 2025 before interim guidance restarted state planning into 2026. Second, even with record US public-point additions in 2025, the stock remains a small share of the global total. AFIR-style corridor mandates in the EU, Korea’s fast-charger budget increases, and China’s municipal ultra-fast programs are the contrast cases: they treat DC capacity as a **fleet-scaled** target, not a fixed corridor checklist.
-
-India illustrates a middle path: public points reached about **88,000** by end-2025 (+15%), with oil-marketing companies adding thousands of fast points under FAME-era support, while PM E-DRIVE extends funding toward tens of thousands of additional fast chargers. Coverage can look decent on EVs-per-point while BEV stock is still small — and then deteriorate quickly if sales accelerate.
-
-## What this analysis does not claim
-
-Several caveats matter here. **Ports are not sessions**: a 350 kW stall that is offline, occupied, or incompatible with a vehicle's connector does not serve the theoretical BEV denominator. **PHEVs dilute electric-LDV ratios** in markets such as Brazil (IEA cites roughly **55%** PHEV share of the electric LDV stock), so BEV-only stress can be higher or lower than the all-electric ratio. **Connector standards and open-network rules** differ; AFDC DC Fast includes multiple connector types at the same site. **Highway coverage percentages** (IEA’s every-50 km framing) are a spatial metric orthogonal to national BEV-per-DCFC ranks — a country can score well on one and poorly on the other. Finally, desk BEV stocks and some DCFC splits are **estimated** from IEA aggregates; official national statistics may disagree.
-
-None of this is a forecast of stranded assets or a prescription for subsidy design. It is a coverage map: where public DC-class stock is thinnest relative to battery-electric fleets, and whether 2024–2025 closed that gap.
-
-## Snapshot table — end-2025 coverage panel
-
-| Market | BEVs / DCFC (desk) | EVs / public point (IEA) | Public kW / EV (IEA) | 2024→2025 gap move |
-| --- | ---: | ---: | ---: | --- |
-| Mexico | ~68 | ~28 | ~1.1 | Worsened sharply |
-| Norway | ~63 | ~28 | ~1.6 | Mature / high home access |
-| United States | ~59 | 33 | ~1.5 | Worsened |
-| Netherlands | ~56 | ~8 | ~3.5 | AC-dense, DC middling |
-| Brazil | ~51 | 24 | ~1.0 | Worsened |
-| United Kingdom | ~50 | ~18 | ~1.8 | Worsened |
-| European Union | ~42 | 11 | ~3.0 | Improved |
-| Germany | ~36 | ~12 | ~2.4 | Mixed |
-| Thailand | ~31 | 30 | ~2.2 | Worsened |
-| France | ~30 | ~11 | ~2.5 | Ultra-fast push |
-| Japan | ~23 | ~9 | ~3.2 | Carried estimate |
-| China | ~13 | 10 | ~6.0 | Stable |
-| Korea | ~8 | ~2.1 | >9 | Slightly improved |
-
-Sources:
-[IEA GEVO]: International Energy Agency — Global EV Outlook 2025 & 2026, charging infrastructure chapters. https://www.iea.org/reports/global-ev-outlook-2025
-[DOE AFDC]: US Department of Energy — Alternative Fuels Data Center, public DC Fast charger counts. https://afdc.energy.gov/fuels/electricity-charging`,
+**Rewritten December 23, 2026:** an earlier version compared countries by battery cars per fast charger using vehicle totals that were guesses, and gave wrong per-point figures for several countries, including Mexico, Norway, Japan, the United Kingdom, Germany and India. It now uses the IEA's published comparison.`,
   },
   {
     id: "spot-container-freight-vs-blank-sailings-2026",
@@ -10631,87 +10438,70 @@ The public figures do not name banks or show how much of any single corridor dep
     id: "us-atc-delay-minutes-by-cause-2026",
     slug: "us-atc-delay-minutes-by-cause-2026",
     title:
-      "Charted: Weather Still Takes 61% of US ATC Delay Minutes — Staffing Is Only 4%, But Seven Facilities Own 86% of It",
+      "Charted: Weather Caused 61% of U.S. Air Traffic Delay Minutes in 2025",
     excerpt:
-      "FAA OPSNET 2024: 16.1M reportable delay minutes — weather 61%, volume 18%, runway 10%, other (incl. staffing) 8%, equipment 2%. Staffing alone is 623k minutes, and seven facilities hold 86% of that tail.",
+      "Delays logged by the FAA rose to 474,835, 33% more than in 2024. Weather has been the largest cause in every year since 2015.",
     category: "Industry",
     themeId: "aviation-ops",
-    imageUrl: "/images/industry-us-atc-delay-minutes-by-cause-2026-hero.png",
+    imageUrl: "/images/industry-us-atc-delay-minutes-by-cause-2026-v2-hero.png",
     imageAlt:
-      "Dark navy radar-scope data visualization with cyan weather delay bars and amber staffing segments over a stylized US airspace silhouette",
+      "Bar chart of U.S. air traffic delay minutes by cause in 2025",
     publishedAt: "2026-08-23T06:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "us-atc-delay-minutes-by-cause-2026",
     layout: "default",
-    content: `The gate agent blames staffing. Your seatmate blames the weather. The federal stopwatch — kept since long before either of you reached the airport — disagrees with both of them, quietly and in writing. When flights stack on the taxiway or hold for an EDCT, the FAA's Operations Network (OPSNET) records a **reportable delay**: instrument-flight-rules traffic detained at least **15 minutes** by the ATC system. In **2024**, that stopwatch logged **16.07 million** delay minutes across **359,694** reportable delays, and the cause stack is blunt: **weather took 61.4%** of the minutes, with volume, runway/taxiway, equipment, and the catch-all Other bucket splitting the rest. Staffing — coded only as a secondary cause under Other since mid-2022 — came to **622,669 minutes, 3.9% of the national total**, yet **seven facilities absorbed 86%** of even that modest slice.
+    content: `Weather accounted for **61.4%** of the delay minutes that the Federal Aviation Administration (FAA) logged in 2025. The FAA's operations database, OPSNET, recorded **474,835 delays** adding up to **22.9 million minutes**, 33% more delays and 44% more minutes than in 2024.
 
-Those minutes are the National Airspace System's own accounting — not the passenger's gate-to-gate clock, not the airline's irregular-operations ledger — and the dashboard reads them as both a **share problem** and a **tail problem**: a decade stack and year donut under Cause mix, facility bars plus a fill-rate scatter and concentration curve under Staffing tail, and an OPSNET-vs-BTS view exposing the taxonomy trap behind "weather is only 5% of delays" headlines.
+## Causes in 2025
 
-## Weather still owns the majority of ATC minutes
+| Cause | Delays | Minutes | Share of minutes |
+| --- | ---: | ---: | ---: |
+| Weather | 265,584 | 14,067,663 | 61.4% |
+| Volume | 116,639 | 3,721,225 | 16.2% |
+| Other | 53,552 | 3,133,454 | 13.7% |
+| Runway | 34,589 | 1,783,601 | 7.8% |
+| Equipment | 4,471 | 217,096 | 0.9% |
 
-Primary OPSNET causes are mutually exclusive at the report level: **Weather**, **Volume**, **Equipment**, **Runway/taxiway**, and **Other**. Weather means adverse meteorology that cuts capacity — wind, rain, snow or ice, low ceilings and visibility, thunderstorms. In 2024 weather accounted for **9.86 million minutes** (**61.4%**). That is lower than the late-2010s weather share, when several years cleared **70%+** of minutes, but it remains the dominant primary cause every year in the 2015–2024 window except the pandemic trough.
+The category called "Other" grew from 1.2 million minutes to 3.1 million in a year. The report we used does not break it down.
 
-Absolute weather minutes fell hard in 2020–2021 with traffic, then rebuilt: **7.6M (2022) → 8.7M (2023) → 9.9M (2024)**. The share story is slightly different from the level story. Weather's *percentage* of total minutes drifted down as equipment and Other grew faster off a small base, and as runway minutes jumped in 2024. Watch only the weather share and you can miss that **weather minutes themselves rose more than 1.1 million year over year** even while the share eased from roughly 69% (2023) to 61% (2024).
+## Since 2015
 
-## Volume, runway, and equipment are not interchangeable “non-weather”
+| Year | Delays | Delay minutes | Weather share of minutes |
+| --- | ---: | ---: | ---: |
+| 2015 | 325,381 | 14,445,740 | 75.9% |
+| 2016 | 345,466 | 15,797,028 | 78.1% |
+| 2017 | 444,928 | 21,664,341 | 70.6% |
+| 2018 | 443,533 | 20,711,912 | 80.7% |
+| 2019 | 456,011 | 22,468,039 | 80.7% |
+| 2020 | 92,387 | 3,670,767 | 65.1% |
+| 2021 | 196,386 | 8,021,469 | 62.9% |
+| 2022 | 266,883 | 11,564,449 | 65.7% |
+| 2023 | 296,844 | 12,601,253 | 69.3% |
+| 2024 | 357,089 | 15,913,221 | 61.9% |
+| 2025 | 474,835 | 22,923,039 | 61.4% |
 
-**Volume** is the purity test: delays may be coded volume only when the airport is in an optimum configuration and no impacting condition is reported. In 2024 volume was **2.92 million minutes (18.2%)** — the second-largest primary bucket. Volume is demand pressing against clean capacity, not a synonym for “ATC staffing.”
+Weather was the largest cause in every one of these years, including 2020, when the pandemic cut total delays to 92,387.
 
-**Runway/taxiway** delays — closures and configuration changes — reached **1.65 million minutes (10.3%)** in 2024, the highest runway minute total in the decade outside 2017's construction spike. **Equipment** remains small in share (**318k minutes, 2.0%**) but is no longer negligible in levels: equipment minutes roughly **quadrupled** from 2022 to 2024. Treating “everything that is not weather” as one residual hides that runway and equipment are **infrastructure and outage** stories, while volume is a **schedule-vs-capacity** story.
+## What airlines report
 
-| Cause (2024) | Delay minutes | Share of minutes | Delays | Avg minutes |
-| --- | ---: | ---: | ---: | ---: |
-| Weather | 9,861,692 | 61.4% | 193,056 | 51 |
-| Volume | 2,924,101 | 18.2% | 98,323 | 29 |
-| Runway / taxiway | 1,647,930 | 10.3% | 38,321 | 43 |
-| Other (incl. staffing) | 1,313,470 | 8.2% | 24,174 | 54 |
-| Equipment | 318,122 | 2.0% | 5,820 | 54 |
-| **Total** | **16,065,315** | **100%** | **359,694** | **44** |
+Airlines separately report why their flights arrived late, to the Bureau of Transportation Statistics (BTS). These categories are defined differently from the FAA's, so the two tables should not be added together or compared line by line.
 
-## Other is small nationally — until you open the staffing secondary code
+| Cause reported by airlines | Share of delay minutes, 2024 | Share of delay minutes, 2025 |
+| --- | ---: | ---: |
+| Late-arriving aircraft | 40.8% | 40.0% |
+| Airline | 34.1% | 31.8% |
+| National Aviation System | 18.7% | 21.6% |
+| Extreme weather | 6.2% | 6.5% |
+| Security | 0.2% | 0.1% |
 
-**Other** covers airshows, VIP restrictions, military operations, and, since mid-2022, an explicit **staffing** secondary cause. Other was **8.2% of 2024 minutes** (**1.31 million**). Inside that bucket, staffing exploded: **22k minutes in 2022 → 90k in 2023 → 623k in 2024**. Staffing's share of Other minutes rose from **2% to 47%**. Average staffing delay lengthened from **23 to 49 minutes**.
+Here the largest cause is an aircraft arriving late from its previous flight.
 
-Nationally, staffing is still only **~4% of all OPSNET minutes**. That is the correct headline if the question is "what share of the NAS stopwatch is a staffing code?" It is the wrong headline if the question is "where does the staffing problem live?" Concentration answers that.
+## Sources
 
-## Seven facilities dominate the staffing minute tail
+FAA, [OPSNET delay reports](https://www.aspm.faa.gov/opsnet/sys/Delays.asp), Delay by Cause, calendar years 2015 to 2025. BTS, [Airline On-Time Statistics and Delay Causes](https://www.transtats.bts.gov/OT_Delay/OT_DelayCause1.asp?20=E), January to December 2024 and 2025.
 
-Of **622,669** staffing minutes in 2024, **86%** sat in seven facilities [National Academies OPSNET]:
-
-- **EWR** — 226,370 minutes (AFN fill rate 87%)
-- **PHL** — 183,934 minutes (fill rate 130%)
-- **ZNY** — 37,953 minutes (77%)
-- **N90** — 36,744 minutes (74%)
-- **AUS** — 18,096 minutes (80%)
-- **ZJX** — 16,860 minutes (78%)
-- **SFO** — 16,035 minutes (92%)
-
-Newark and Philadelphia alone exceed **410,000 minutes** — roughly **two-thirds** of the national staffing total. The New York Center and New York TRACON add another **~75,000**. Jacksonville Center and Austin extend the map beyond the Northeast corridor; San Francisco closes the published top seven.
-
-**PHL at 130% fill** is the scatter-plot outlier. National Academies analysis ties Philadelphia's staffing-coded delays to the deliberate transfer of Newark approach control duties — a safety-driven reallocation that shows up as delay minutes even when the receiving facility is overstaffed on paper. Fill rate and delay minutes are related, not identical; the dashboard scatter is built to keep that distinction visible.
-
-## Core-30 geography already owns the delay map
-
-Across **2022–2024**, Core 30 airports plus associated TRACONs and Centers accounted for about **92% of total OPSNET delay minutes** and **93% of Other minutes**. Nineteen facilities staffed at **85% or less** of target represented roughly **22% of operations** but about **39% of total delay minutes** and **45% of Other minutes**. The delay map is not a uniform fog over 500 towers. It is a **hub-and-center geometry** with a thin staffing secondary code that is even more skewed than the primary-cause map.
-
-ARTCC identifiers in the staffing top seven — **ZNY** and **ZJX** — matter for the “which centers dominate the tail?” question. Centers do not need to lead the *national* minute total to dominate the *staffing* tail; they appear when en-route sectors and adjacent TRACON/tower constraints couple. Towers and TRACONs (EWR, PHL, N90, AUS, SFO) still take most of the staffing minute mass in the published ranking.
-
-## OPSNET weather is not BTS “extreme weather”
-
-Bureau of Transportation Statistics On-Time Performance uses a passenger taxonomy: **air carrier**, **late-arriving aircraft**, **National Aviation System (NAS)**, **extreme weather**, and **security**. Extreme weather is a **narrow** bucket — conditions that prevent flying. Most convective weather that slows the system without grounding it is coded **NAS**. Late-arriving aircraft then cascades prior causes into downstream turns.
-
-That is why passenger-facing charts can show extreme weather near **~5%** of delay minutes while OPSNET shows weather near **~61%** of ATC minutes in the same year [BTS On-Time Performance]. The labels collide; the definitions do not. NAS in BTS absorbs volume, non-extreme weather, airport operations, and ATC effects that OPSNET splits across Weather, Volume, Runway, Equipment, and Other. Carrier and late-aircraft categories have **no OPSNET twin**. Comparing the two without a taxonomy bridge produces false “weather is tiny / weather is everything” debates.
-
-## What the minute shares do — and do not — say
-
-OPSNET minutes answer: *when the ATC system detains IFR traffic for 15+ minutes, what primary cause did the facility report, and how long did it last?* They do not answer passenger welfare directly, airline cost fully, or cancelation burden. They understate impacts shorter than 15 minutes. Staffing secondary coding begins mid-2022, so pre-2022 “Other” is not a clean staffing series. Average minutes rose inside Other even as counts swung — duration, not just incidence, moved.
-
-For operations and policy readers, the actionable split is threefold. **First**, weather remains the majority of the NAS stopwatch; capacity and traffic-management investments that shrink weather impact still move the biggest slice. **Second**, runway and equipment are climbing in levels and should not be folded into a vague non-weather residual. **Third**, staffing is a **concentrated tail**: nationally small, locally decisive, with a Northeast corridor core and a handful of out-of-corridor facilities that punch above their operation share. The share question and the facility question are both true — they just describe different moments of the same OPSNET file.
-
-Sources:
-[National Academies OPSNET]: National Academies (TRB ACRP) — FAA OPSNET 2024 delay-minute appendix D, cause and facility tables. https://nap.nationalacademies.org
-[BTS On-Time Performance]: US Bureau of Transportation Statistics — On-Time Performance delay-cause taxonomy. https://www.transtats.bts.gov/ot_delay/OT_DelayCause1.asp
-[FAA OPSNET]: FAA — Operations Network (OPSNET) delay reporting definitions. https://aspm.faa.gov/opsnet/sys/Main.asp`,
+**Corrected December 23, 2026:** an earlier version stopped at 2024, used a superseded 2024 total, showed an airline-reported breakdown for 2024 that was not in the BTS data, and included figures on controller staffing and individual facilities that we could not verify. Those have been removed.`,
   },
   {
   id: "construction-sand-extraction-and-trade-2026",
