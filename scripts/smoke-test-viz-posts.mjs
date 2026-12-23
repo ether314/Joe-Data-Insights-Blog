@@ -205,7 +205,7 @@ const POSTS = [
   },
   {
     slug: "small-system-pfas-detections-versus-large-utilities-2026",
-    marker: "MCL-exceeding share by system size",
+    marker: "PFAS above federal limits by water system size",
     forbidden: "Loading interactive charts",
   },
   {
@@ -356,7 +356,7 @@ const POSTS = [
   },
   {
     slug: "survival-curves-of-pandemic-era-startups-2026",
-    marker: "One-year survival share",
+    marker: "How long new employer firms last",
     forbidden: "Loading interactive charts",
   },
   {
@@ -372,11 +372,6 @@ const POSTS = [
   {
     slug: "cropland-values-versus-farm-incomes-2026",
     marker: "Headline — $/acre vs income index",
-    forbidden: "Loading interactive charts",
-  },
-  {
-    slug: "investor-home-purchases-vs-first-time-buyers-2026",
-    marker: "Investor % of closings vs first-time buyers",
     forbidden: "Loading interactive charts",
   },
   {
@@ -586,7 +581,7 @@ const POSTS = [
   },
   {
     slug: "admitted-homeowners-insurers-exiting-coastal-states-2026",
-    marker: "Admitted HO premium → residual markets",
+    marker: "Insurers of last resort in Florida and California",
     forbidden: "Loading interactive charts",
   },
   {
@@ -601,7 +596,7 @@ const POSTS = [
   },
   {
     slug: "cement-clinker-process-emissions-by-country-2026",
-    marker: "Heavy materials · clinker process CO₂",
+    marker: "Carbon dioxide from making clinker",
     forbidden: "Loading interactive charts",
   },
   {
@@ -867,6 +862,11 @@ const POSTS = [
   {
     slug: "ai-compute-demand-research-2026",
     marker: "Who owns AI compute",
+    forbidden: "Loading interactive charts",
+  },
+  {
+    slug: "us-foreign-aid-obligations-fy1946-fy2025",
+    marker: "U.S. foreign aid since 1946",
     forbidden: "Loading interactive charts",
   },
 ];

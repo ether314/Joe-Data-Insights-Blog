@@ -138,7 +138,6 @@ export interface Post {
     | "real-wage-growth-by-wage-quintile-2026"
     | "platform-earnings-swings-and-household-reliance-2026"
     | "state-sales-tax-bases-vs-the-service-economy-2026"
-    | "investor-home-purchases-vs-first-time-buyers-2026"
     | "cropland-values-versus-farm-incomes-2026"
     | "high-propensity-applications-vs-employer-firms-2026"
     | "health-insurance-coverage-gaps-census-2026"

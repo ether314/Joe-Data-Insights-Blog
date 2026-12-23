@@ -1,390 +1,471 @@
 /**
- * Cement clinker process CO₂ by country (2026 desk).
- *
- * Core question: What share of global cement *process* CO₂ sits in the
- * top three producers, and did intensity fall or did volume swamp it?
- *
- * Anchors: USGS Mineral Commodity Summaries (cement production by
- * country); IEA cement tracking / industry CO₂ notes; GCCA GNR
- * (Getting the Numbers Right) intensity and clinker-ratio trends;
- * IPCC default process factor ~0.52 t CO₂ / t clinker applied to
- * desk clinker estimates. Process = calcination CO₂ only (not kiln
- * fuel). Country process Mt are analytical reconstructions, not
- * plant-level inventories.
+ * Cement process emissions. Built December 23, 2026 from GCP-CEM.
  */
 
-export type Confidence = "disclosed" | "estimated" | "carried";
-
-export const SOURCE_NOTE =
-  "Country cement tonnages lean on USGS Mineral Commodity Summaries (cement). Process CO₂ is reconstructed as estimated clinker × ~0.52 t CO₂/t clinker (IPCC-style calcination factor), cross-checked to Global Carbon Project / Our World in Data cement-process series and IEA industry-process framing. GCCA GNR supplies industry-reported intensity and clinker-to-cementitious trends (member coverage uneven; China coverage historically thin). Figures are desk estimates for 2023e unless noted — not national inventory submissions. Shares and HHI are analytical.";
-
-export const SOURCES = [
+export const TOP = [
   {
-    label: "USGS MCS — Cement",
-    url: "https://pubs.usgs.gov/periodicals/mcs2024/mcs2024-cement.pdf",
+    "country": "China",
+    "Mt": 587.3,
+    "share": 39.8
   },
   {
-    label: "IEA — Cement tracking / industry CO₂",
-    url: "https://www.iea.org/energy-system/industry/cement",
+    "country": "India",
+    "Mt": 204.5,
+    "share": 13.8
   },
   {
-    label: "GCCA — GNR (Getting the Numbers Right)",
-    url: "https://gccassociation.org/gnr/",
+    "country": "Vietnam",
+    "Mt": 57.0,
+    "share": 3.9
   },
   {
-    label: "GCCA — 25% CO₂ intensity cut since 1990 (2023 GNR)",
-    url: "https://gccassociation.org/news/global-cement-industry-reports-25-co2-intensity-reduction-and-calls-for-urgent-government-action-to-accelerate-net-zero-mission/",
+    "country": "Turkey",
+    "Mt": 45.0,
+    "share": 3.0
   },
   {
-    label: "IPCC — mineral industry process emissions (clinker)",
-    url: "https://www.ipcc-nggip.iges.or.jp/public/2006gl/pdf/3_Volume3/V3_2_Ch2_Mineral_Industry.pdf",
-  },
-] as const;
-
-/** Headline punchline — top-3 process CO₂ share */
-export const HEADLINE = {
-  year: 2023,
-  globalProcessMt: 1485,
-  top3ProcessMt: 912,
-  top3SharePct: 61.4,
-  chinaProcessMt: 718,
-  indiaProcessMt: 152,
-  vietnamProcessMt: 42,
-  chinaSharePct: 48.4,
-  indiaSharePct: 10.2,
-  vietnamSharePct: 2.8,
-  gccaIntensityCutPctSince1990: 25,
-  gccaClinkerRatioImprovePct: 10.7,
-  processShareOfCementCo2Pct: 60,
-  intensityIndex1990: 100,
-  intensityIndex2023: 75,
-  volumeIndex1990: 100,
-  volumeIndex2023: 285,
-} as const;
-
-export type CountryId =
-  | "china"
-  | "india"
-  | "vietnam"
-  | "usa"
-  | "indonesia"
-  | "turkey"
-  | "brazil"
-  | "iran"
-  | "russia"
-  | "japan"
-  | "egypt"
-  | "korea"
-  | "saudi"
-  | "mexico"
-  | "other";
-
-export type CountryProcessRow = {
-  id: CountryId;
-  label: string;
-  cementMt: number;
-  clinkerRatio: number;
-  processMt: number;
-  intensityKgPerTCement: number;
-  confidence: Confidence;
-  region: "asia" | "americas" | "emea" | "other";
-};
-
-/**
- * 2023e desk table. Cement Mt ≈ USGS-order magnitudes.
- * Process Mt ≈ cement × clinker ratio × 0.52, rounded; China
- * pinned near GCP/OWID cement-process (~718 Mt).
- */
-export const COUNTRY_PROCESS_2023: CountryProcessRow[] = [
-  {
-    id: "china",
-    label: "China",
-    cementMt: 2030,
-    clinkerRatio: 0.68,
-    processMt: 718,
-    intensityKgPerTCement: 354,
-    confidence: "estimated",
-    region: "asia",
+    "country": "Iran",
+    "Mt": 40.3,
+    "share": 2.7
   },
   {
-    id: "india",
-    label: "India",
-    cementMt: 395,
-    clinkerRatio: 0.74,
-    processMt: 152,
-    intensityKgPerTCement: 385,
-    confidence: "estimated",
-    region: "asia",
+    "country": "United States",
+    "Mt": 36.1,
+    "share": 2.4
   },
   {
-    id: "vietnam",
-    label: "Vietnam",
-    cementMt: 98,
-    clinkerRatio: 0.82,
-    processMt: 42,
-    intensityKgPerTCement: 429,
-    confidence: "estimated",
-    region: "asia",
+    "country": "Indonesia",
+    "Mt": 31.2,
+    "share": 2.1
   },
   {
-    id: "usa",
-    label: "United States",
-    cementMt: 92,
-    clinkerRatio: 0.88,
-    processMt: 42,
-    intensityKgPerTCement: 457,
-    confidence: "estimated",
-    region: "americas",
+    "country": "Egypt",
+    "Mt": 30.9,
+    "share": 2.1
   },
   {
-    id: "indonesia",
-    label: "Indonesia",
-    cementMt: 68,
-    clinkerRatio: 0.8,
-    processMt: 28,
-    intensityKgPerTCement: 412,
-    confidence: "estimated",
-    region: "asia",
+    "country": "Saudi Arabia",
+    "Mt": 29.3,
+    "share": 2.0
   },
   {
-    id: "turkey",
-    label: "Türkiye",
-    cementMt: 78,
-    clinkerRatio: 0.82,
-    processMt: 33,
-    intensityKgPerTCement: 423,
-    confidence: "estimated",
-    region: "emea",
+    "country": "Brazil",
+    "Mt": 26.3,
+    "share": 1.8
   },
   {
-    id: "brazil",
-    label: "Brazil",
-    cementMt: 62,
-    clinkerRatio: 0.72,
-    processMt: 23,
-    intensityKgPerTCement: 371,
-    confidence: "estimated",
-    region: "americas",
+    "country": "Russia",
+    "Mt": 23.9,
+    "share": 1.6
   },
   {
-    id: "iran",
-    label: "Iran",
-    cementMt: 62,
-    clinkerRatio: 0.9,
-    processMt: 29,
-    intensityKgPerTCement: 468,
-    confidence: "carried",
-    region: "emea",
-  },
-  {
-    id: "russia",
-    label: "Russia",
-    cementMt: 55,
-    clinkerRatio: 0.85,
-    processMt: 24,
-    intensityKgPerTCement: 436,
-    confidence: "carried",
-    region: "emea",
-  },
-  {
-    id: "japan",
-    label: "Japan",
-    cementMt: 48,
-    clinkerRatio: 0.8,
-    processMt: 20,
-    intensityKgPerTCement: 417,
-    confidence: "estimated",
-    region: "asia",
-  },
-  {
-    id: "egypt",
-    label: "Egypt",
-    cementMt: 52,
-    clinkerRatio: 0.86,
-    processMt: 23,
-    intensityKgPerTCement: 442,
-    confidence: "estimated",
-    region: "emea",
-  },
-  {
-    id: "korea",
-    label: "South Korea",
-    cementMt: 48,
-    clinkerRatio: 0.84,
-    processMt: 21,
-    intensityKgPerTCement: 438,
-    confidence: "estimated",
-    region: "asia",
-  },
-  {
-    id: "saudi",
-    label: "Saudi Arabia",
-    cementMt: 55,
-    clinkerRatio: 0.88,
-    processMt: 25,
-    intensityKgPerTCement: 455,
-    confidence: "estimated",
-    region: "emea",
-  },
-  {
-    id: "mexico",
-    label: "Mexico",
-    cementMt: 42,
-    clinkerRatio: 0.82,
-    processMt: 18,
-    intensityKgPerTCement: 429,
-    confidence: "estimated",
-    region: "americas",
-  },
-  {
-    id: "other",
-    label: "Rest of world",
-    cementMt: 720,
-    clinkerRatio: 0.78,
-    processMt: 287,
-    intensityKgPerTCement: 399,
-    confidence: "carried",
-    region: "other",
-  },
+    "country": "South Korea",
+    "Mt": 20.1,
+    "share": 1.4
+  }
 ];
 
-/** Cumulative share ladder for concentration panel */
-export const SHARE_LADDER = [
-  { rank: 1, label: "China only", sharePct: 48.4 },
-  { rank: 2, label: "Top 2 (+ India)", sharePct: 58.6 },
-  { rank: 3, label: "Top 3 (+ Vietnam)", sharePct: 61.4 },
-  { rank: 5, label: "Top 5", sharePct: 68.8 },
-  { rank: 10, label: "Top 10", sharePct: 80.2 },
-] as const;
-
-/** Intensity vs volume indices (1990 = 100) — GCCA intensity + USGS-order volume */
-export const INTENSITY_VS_VOLUME = [
-  { year: 1990, intensityIndex: 100, volumeIndex: 100, processMtIndex: 100 },
-  { year: 2000, intensityIndex: 94, volumeIndex: 145, processMtIndex: 136 },
-  { year: 2005, intensityIndex: 90, volumeIndex: 195, processMtIndex: 176 },
-  { year: 2010, intensityIndex: 86, volumeIndex: 255, processMtIndex: 219 },
-  { year: 2015, intensityIndex: 82, volumeIndex: 295, processMtIndex: 242 },
-  { year: 2019, intensityIndex: 79, volumeIndex: 310, processMtIndex: 245 },
-  { year: 2021, intensityIndex: 77, volumeIndex: 305, processMtIndex: 235 },
-  { year: 2023, intensityIndex: 75, volumeIndex: 285, processMtIndex: 214 },
-] as const;
-
-/** Regional process CO₂ shares (2023e) */
-export const REGION_PROCESS = [
-  { id: "asia", label: "Asia-Pacific", processMt: 981, sharePct: 66.1 },
-  { id: "emea", label: "Europe / ME / Africa", processMt: 134, sharePct: 9.0 },
-  { id: "americas", label: "Americas", processMt: 83, sharePct: 5.6 },
-  { id: "other", label: "Other / residual", processMt: 287, sharePct: 19.3 },
-] as const;
-
-/** Clinker ratio path — GCCA-style improvement framing */
-export const CLINKER_RATIO_PATH = [
-  { year: 1990, ratioPct: 83.5, note: "GNR-era reference" },
-  { year: 2000, ratioPct: 81.2, note: "Early blending gains" },
-  { year: 2010, ratioPct: 77.8, note: "SCM uptake" },
-  { year: 2015, ratioPct: 75.4, note: "China blend shift begins" },
-  { year: 2020, ratioPct: 74.1, note: "Pandemic trough volume" },
-  { year: 2023, ratioPct: 74.6, note: "~10.7% relative cut vs 1990" },
-] as const;
-
-/** Scatter: process Mt vs intensity for named producers (excl. other) */
-export type ScatterPoint = {
-  id: CountryId;
-  label: string;
-  processMt: number;
-  intensityKgPerTCement: number;
-  cementMt: number;
-};
-
-export function scatterPoints(): ScatterPoint[] {
-  return COUNTRY_PROCESS_2023.filter((r) => r.id !== "other").map((r) => ({
-    id: r.id,
-    label: r.label,
-    processMt: r.processMt,
-    intensityKgPerTCement: r.intensityKgPerTCement,
-    cementMt: r.cementMt,
-  }));
-}
-
-export type RankLens = "process" | "cement" | "intensity";
-export type RegionFilter = "all" | "asia" | "americas" | "emea";
-
-export function rankedCountries(
-  lens: RankLens,
-  region: RegionFilter,
-): CountryProcessRow[] {
-  const rows = COUNTRY_PROCESS_2023.filter((r) => {
-    if (r.id === "other") return false;
-    if (region === "all") return true;
-    return r.region === region;
-  });
-  const sorted = [...rows];
-  if (lens === "process") sorted.sort((a, b) => b.processMt - a.processMt);
-  else if (lens === "cement") sorted.sort((a, b) => b.cementMt - a.cementMt);
-  else sorted.sort((a, b) => b.intensityKgPerTCement - a.intensityKgPerTCement);
-  return sorted;
-}
-
-export function topNShare(n: number): number {
-  const named = COUNTRY_PROCESS_2023.filter((r) => r.id !== "other").sort(
-    (a, b) => b.processMt - a.processMt,
-  );
-  const sum = named.slice(0, n).reduce((s, r) => s + r.processMt, 0);
-  return Math.round((1000 * sum) / HEADLINE.globalProcessMt) / 10;
-}
-
-export function processHhi(): number {
-  const shares = COUNTRY_PROCESS_2023.map(
-    (r) => (100 * r.processMt) / HEADLINE.globalProcessMt,
-  );
-  return Math.round(shares.reduce((s, p) => s + p * p, 0));
-}
-
-export function fmtMt(n: number): string {
-  if (n >= 100) return `${Math.round(n)} Mt`;
-  if (n >= 10) return `${n.toFixed(0)} Mt`;
-  return `${n.toFixed(1)} Mt`;
-}
-
-export function fmtPct(n: number): string {
-  return `${n.toFixed(1)}%`;
-}
-
-/** Smoke / QA visible markers */
-export const VIZ_MARKERS = [
-  "Heavy materials · clinker process CO₂",
-  "Top-3 process CO₂ share",
-] as const;
-
-export const SCOREBOARD = [
+export const TREND = [
   {
-    metric: "Global process CO₂ (2023e)",
-    value: `${HEADLINE.globalProcessMt} Mt`,
-    why: "Calcination only; fuel excluded",
+    "year": "1990",
+    "China": 83,
+    "India": 22,
+    "Vietnam": 1,
+    "Everyone else": 385
   },
   {
-    metric: "Top-3 process share",
-    value: `${HEADLINE.top3SharePct}%`,
-    why: "China + India + Vietnam",
+    "year": "1991",
+    "China": 100,
+    "India": 24,
+    "Vietnam": 1,
+    "Everyone else": 378
   },
   {
-    metric: "China process CO₂",
-    value: `${HEADLINE.chinaProcessMt} Mt`,
-    why: `${HEADLINE.chinaSharePct}% of world process`,
+    "year": "1992",
+    "China": 120,
+    "India": 25,
+    "Vietnam": 2,
+    "Everyone else": 377
   },
   {
-    metric: "GCCA intensity vs 1990",
-    value: `−${HEADLINE.gccaIntensityCutPctSince1990}%`,
-    why: "GNR cementitious CO₂/t (member set)",
+    "year": "1993",
+    "China": 140,
+    "India": 27,
+    "Vietnam": 2,
+    "Everyone else": 379
   },
   {
-    metric: "Clinker ratio vs 1990",
-    value: `−${HEADLINE.gccaClinkerRatioImprovePct}% rel.`,
-    why: "Blending / SCM path in GNR",
+    "year": "1994",
+    "China": 162,
+    "India": 29,
+    "Vietnam": 2,
+    "Everyone else": 392
   },
   {
-    metric: "Process share of cement CO₂",
-    value: `~${HEADLINE.processShareOfCementCo2Pct}%`,
-    why: "Hard-to-abate chemistry residual",
+    "year": "1995",
+    "China": 182,
+    "India": 31,
+    "Vietnam": 3,
+    "Everyone else": 402
   },
-] as const;
+  {
+    "year": "1996",
+    "China": 190,
+    "India": 34,
+    "Vietnam": 3,
+    "Everyone else": 404
+  },
+  {
+    "year": "1997",
+    "China": 199,
+    "India": 37,
+    "Vietnam": 3,
+    "Everyone else": 415
+  },
+  {
+    "year": "1998",
+    "China": 208,
+    "India": 39,
+    "Vietnam": 4,
+    "Everyone else": 403
+  },
+  {
+    "year": "1999",
+    "China": 224,
+    "India": 45,
+    "Vietnam": 4,
+    "Everyone else": 412
+  },
+  {
+    "year": "2000",
+    "China": 240,
+    "India": 46,
+    "Vietnam": 6,
+    "Everyone else": 424
+  },
+  {
+    "year": "2001",
+    "China": 266,
+    "India": 47,
+    "Vietnam": 7,
+    "Everyone else": 428
+  },
+  {
+    "year": "2002",
+    "China": 278,
+    "India": 49,
+    "Vietnam": 8,
+    "Everyone else": 440
+  },
+  {
+    "year": "2003",
+    "China": 348,
+    "India": 51,
+    "Vietnam": 9,
+    "Everyone else": 446
+  },
+  {
+    "year": "2004",
+    "China": 362,
+    "India": 55,
+    "Vietnam": 10,
+    "Everyone else": 464
+  },
+  {
+    "year": "2005",
+    "China": 412,
+    "India": 60,
+    "Vietnam": 12,
+    "Everyone else": 479
+  },
+  {
+    "year": "2006",
+    "China": 462,
+    "India": 65,
+    "Vietnam": 12,
+    "Everyone else": 504
+  },
+  {
+    "year": "2007",
+    "China": 506,
+    "India": 68,
+    "Vietnam": 14,
+    "Everyone else": 533
+  },
+  {
+    "year": "2008",
+    "China": 517,
+    "India": 73,
+    "Vietnam": 15,
+    "Everyone else": 528
+  },
+  {
+    "year": "2009",
+    "China": 574,
+    "India": 81,
+    "Vietnam": 19,
+    "Everyone else": 493
+  },
+  {
+    "year": "2010",
+    "China": 629,
+    "India": 86,
+    "Vietnam": 24,
+    "Everyone else": 509
+  },
+  {
+    "year": "2011",
+    "China": 696,
+    "India": 91,
+    "Vietnam": 28,
+    "Everyone else": 525
+  },
+  {
+    "year": "2012",
+    "China": 703,
+    "India": 100,
+    "Vietnam": 28,
+    "Everyone else": 542
+  },
+  {
+    "year": "2013",
+    "China": 736,
+    "India": 108,
+    "Vietnam": 30,
+    "Everyone else": 563
+  },
+  {
+    "year": "2014",
+    "China": 757,
+    "India": 116,
+    "Vietnam": 33,
+    "Everyone else": 582
+  },
+  {
+    "year": "2015",
+    "China": 706,
+    "India": 118,
+    "Vietnam": 34,
+    "Everyone else": 577
+  },
+  {
+    "year": "2016",
+    "China": 728,
+    "India": 123,
+    "Vietnam": 37,
+    "Everyone else": 581
+  },
+  {
+    "year": "2017",
+    "China": 741,
+    "India": 121,
+    "Vietnam": 43,
+    "Everyone else": 588
+  },
+  {
+    "year": "2018",
+    "China": 753,
+    "India": 139,
+    "Vietnam": 50,
+    "Everyone else": 597
+  },
+  {
+    "year": "2019",
+    "China": 806,
+    "India": 144,
+    "Vietnam": 57,
+    "Everyone else": 602
+  },
+  {
+    "year": "2020",
+    "China": 829,
+    "India": 123,
+    "Vietnam": 60,
+    "Everyone else": 600
+  },
+  {
+    "year": "2021",
+    "China": 802,
+    "India": 149,
+    "Vietnam": 62,
+    "Everyone else": 642
+  },
+  {
+    "year": "2022",
+    "China": 735,
+    "India": 164,
+    "Vietnam": 56,
+    "Everyone else": 633
+  },
+  {
+    "year": "2023",
+    "China": 698,
+    "India": 177,
+    "Vietnam": 44,
+    "Everyone else": 630
+  },
+  {
+    "year": "2024",
+    "China": 635,
+    "India": 186,
+    "Vietnam": 49,
+    "Everyone else": 620
+  },
+  {
+    "year": "2025",
+    "China": 587,
+    "India": 204,
+    "Vietnam": 57,
+    "Everyone else": 628
+  }
+];
+
+export const WORLD = [
+  {
+    "year": "1990",
+    "Mt": 492
+  },
+  {
+    "year": "1991",
+    "Mt": 503
+  },
+  {
+    "year": "1992",
+    "Mt": 524
+  },
+  {
+    "year": "1993",
+    "Mt": 547
+  },
+  {
+    "year": "1994",
+    "Mt": 585
+  },
+  {
+    "year": "1995",
+    "Mt": 618
+  },
+  {
+    "year": "1996",
+    "Mt": 630
+  },
+  {
+    "year": "1997",
+    "Mt": 655
+  },
+  {
+    "year": "1998",
+    "Mt": 654
+  },
+  {
+    "year": "1999",
+    "Mt": 685
+  },
+  {
+    "year": "2000",
+    "Mt": 715
+  },
+  {
+    "year": "2001",
+    "Mt": 747
+  },
+  {
+    "year": "2002",
+    "Mt": 776
+  },
+  {
+    "year": "2003",
+    "Mt": 854
+  },
+  {
+    "year": "2004",
+    "Mt": 892
+  },
+  {
+    "year": "2005",
+    "Mt": 962
+  },
+  {
+    "year": "2006",
+    "Mt": 1043
+  },
+  {
+    "year": "2007",
+    "Mt": 1122
+  },
+  {
+    "year": "2008",
+    "Mt": 1134
+  },
+  {
+    "year": "2009",
+    "Mt": 1167
+  },
+  {
+    "year": "2010",
+    "Mt": 1247
+  },
+  {
+    "year": "2011",
+    "Mt": 1341
+  },
+  {
+    "year": "2012",
+    "Mt": 1373
+  },
+  {
+    "year": "2013",
+    "Mt": 1437
+  },
+  {
+    "year": "2014",
+    "Mt": 1488
+  },
+  {
+    "year": "2015",
+    "Mt": 1435
+  },
+  {
+    "year": "2016",
+    "Mt": 1470
+  },
+  {
+    "year": "2017",
+    "Mt": 1492
+  },
+  {
+    "year": "2018",
+    "Mt": 1539
+  },
+  {
+    "year": "2019",
+    "Mt": 1608
+  },
+  {
+    "year": "2020",
+    "Mt": 1611
+  },
+  {
+    "year": "2021",
+    "Mt": 1656
+  },
+  {
+    "year": "2022",
+    "Mt": 1589
+  },
+  {
+    "year": "2023",
+    "Mt": 1549
+  },
+  {
+    "year": "2024",
+    "Mt": 1490
+  },
+  {
+    "year": "2025",
+    "Mt": 1477
+  }
+];
+
+export const SOURCE_NOTE =
+  "Source: Global Carbon Project cement process emissions dataset (GCP-CEM), August 2026. Fuel and electricity emissions excluded.";
