@@ -1,6 +1,6 @@
 import { lanePosts } from "@/content/posts";
 import { samplePosts } from "@/data/posts";
-import type { Category, Post, PostSearchRecord } from "@/types/post";
+import type { Category, Post, PostCardData, PostSearchRecord } from "@/types/post";
 import { categorySlug } from "@/types/post";
 
 /**
@@ -62,6 +62,11 @@ export async function getPostsGroupedByCategory(): Promise<
   return grouped;
 }
 
+
+export function toCardData(post: Post): PostCardData {
+  const { id, slug, title, excerpt, category, publishedAt, imageUrl, imageAlt, visualization } = post;
+  return { id, slug, title, excerpt, category, publishedAt, imageUrl, imageAlt, visualization };
+}
 
 export async function getPostSearchIndex(): Promise<PostSearchRecord[]> {
   const posts = await getAllPosts();

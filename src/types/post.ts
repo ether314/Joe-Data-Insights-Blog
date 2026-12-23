@@ -385,6 +385,20 @@ export interface Post {
 }
 
 
+/** What a listing card needs. Client components get this, never whole posts with their bodies. */
+export type PostCardData = Pick<
+  Post,
+  | "id"
+  | "slug"
+  | "title"
+  | "excerpt"
+  | "category"
+  | "publishedAt"
+  | "imageUrl"
+  | "imageAlt"
+  | "visualization"
+>;
+
 /** Lightweight fields for client-side site search (no full content body). */
 export type PostSearchRecord = Pick<
   Post,

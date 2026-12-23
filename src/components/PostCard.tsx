@@ -1,5 +1,5 @@
 import Link from "next/link";
-import type { Post } from "@/types/post";
+import type { PostCardData } from "@/types/post";
 import { formatPostDate } from "@/lib/utils";
 import { PostImage } from "./PostImage";
 import { BrokerageBonusesThumbnail } from "./visualizations/BrokerageBonusesThumbnail";
@@ -17,7 +17,7 @@ import { LastMileDeliveryRoboticsThumbnail } from "./visualizations/LastMileDeli
 import { GoldmanSachsAiCapexThumbnail } from "./visualizations/GoldmanSachsAiCapexThumbnail";
 
 interface PostCardProps {
-  post: Post;
+  post: PostCardData;
   variant?: "default" | "compact" | "featured";
 }
 
@@ -27,7 +27,7 @@ function PostThumbnail({
   sizes,
   priority,
 }: {
-  post: Post;
+  post: PostCardData;
   className?: string;
   sizes?: string;
   priority?: boolean;

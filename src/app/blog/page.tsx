@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { LatestPostsSection } from "@/components/LatestPostsSection";
 import { SitePageHeader } from "@/components/SitePageHeader";
-import { getAllPosts } from "@/lib/posts";
+import { getAllPosts, toCardData } from "@/lib/posts";
 
 export const metadata: Metadata = {
   title: "Archive",
@@ -44,7 +44,7 @@ export default async function ArchivePage() {
       </div>
 
       <LatestPostsSection
-        posts={posts}
+        posts={posts.map(toCardData)}
         title="Newest first"
         description="Each card opens a full essay — figure, argument, and cited agencies — not a thumbnail-only doorway."
         pageSize={12}
