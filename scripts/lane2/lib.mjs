@@ -13,11 +13,11 @@ export const REPO_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url
 
 const HEADERS = { "User-Agent": "data-research-script/1.0" };
 
-async function request(url, attempts = 4) {
+async function request(url, headers = HEADERS, attempts = 4) {
   let lastError;
   for (let attempt = 1; attempt <= attempts; attempt++) {
     try {
-      const response = await fetch(url, { headers: HEADERS, signal: AbortSignal.timeout(180_000) });
+      const response = await fetch(url, { headers, signal: AbortSignal.timeout(180_000) });
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       return response;
     } catch (error) {
@@ -29,7 +29,7 @@ async function request(url, attempts = 4) {
 }
 
 export const fetchText = async (url) => (await request(url)).text();
-export const fetchJson = async (url) => (await request(url)).json();
+export const fetchJson = async (url) => (await request(url, { ...HEADERS, Accept: "application/json" })).json();
 
 /** Run `task` over `items` with a small concurrency limit, keeping order. */
 export async function mapLimit(items, limit, task) {

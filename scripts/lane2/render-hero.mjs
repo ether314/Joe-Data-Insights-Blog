@@ -19,6 +19,12 @@ const noise = await load("noise-complaints");
 const floods = await load("flood-days");
 const recalls = await load("vehicle-recalls");
 const planets = await load("exoplanets");
+const tornadoes = await load("tornadoes");
+const parks = await load("park-visits");
+const flights = await load("flight-delays");
+const banks = await load("bank-counts");
+const nobel = await load("nobel-ages");
+const lakes = await load("lake-levels");
 
 const BLUE = "#4f9be8";
 const ORANGE = "#f47230";
@@ -205,7 +211,56 @@ function planetHero() {
   return frame("Found One Way", "Confirmed exoplanets by discovery year", [["Transit method", BLUE], ["All other methods", ORANGE]], columns(rows, [["Transit", BLUE], ["rest", ORANGE]], [rows[0].year, rows.at(-1).year]));
 }
 
+function tornadoHero() {
+  const rows = tornadoes.ANNUAL.map((r) => ({ year: r.year, weak: r.ef0 + r.ef1, strong: r.ef2 + r.ef3 + r.ef45 }));
+  return frame("More Reports, Mostly Weak", "U.S. tornadoes a year, contiguous states", [["EF2 and stronger", ORANGE], ["EF0, EF1 and unrated", BLUE]], columns(rows, [["strong", ORANGE], ["weak", BLUE]], [rows[0].year, rows.at(-1).year]));
+}
+
+function parkHero() {
+  const { CURVE, HEADLINE } = parks;
+  const x = (sites) => LEFT + ((sites - 1) / (CURVE.length - 1)) * WIDTH;
+  const y = (pct) => BOTTOM - (pct / 100) * (BOTTOM - TOP);
+  const line = CURVE.map((c) => `${x(c.sites).toFixed(1)},${y(c.share).toFixed(1)}`).join(" ");
+  const hx = x(HEADLINE.sitesForHalf);
+  const body = `<polygon points="${LEFT},${BOTTOM} ${line} ${LEFT + WIDTH},${BOTTOM}" fill="${BLUE}" fill-opacity="0.18"/><polyline points="${line}" fill="none" stroke="${BLUE}" stroke-width="7"/><line x1="${hx}" y1="${y(50)}" x2="${hx}" y2="${BOTTOM}" stroke="${ORANGE}" stroke-width="3" stroke-dasharray="8 8"/><circle cx="${hx}" cy="${y(50)}" r="14" fill="${ORANGE}"/><text x="${hx + 30}" y="${y(50) + 12}" font-size="36" font-weight="700" fill="${INK}">${HEADLINE.sitesForHalf} sites, half of all visits</text>${text(LEFT + 40, BOTTOM + 44, "Busiest", 24, MUTED)}${text(LEFT + WIDTH - 90, BOTTOM + 44, `All ${HEADLINE.sites} sites`, 24, MUTED)}`;
+  return frame("Where the Visits Go", `National Park Service recreation visits, ${HEADLINE.year}`, [], body);
+}
+
+function flightHero() {
+  const rows = flights.HOURS.filter((h) => h.hour >= 5).map((h) => ({ hour: h.hour, late: h.latePct }));
+  return frame("Later Flights, Later Arrivals", `Share of U.S. domestic flights arriving late, by departure hour, ${flights.YEAR}`, [], columns(rows, [["late", ORANGE]], ["5 a.m.", "11 p.m."]));
+}
+
+function bankHero() {
+  const rows = banks.YEARS.filter((y) => y.year >= 1934).map((y) => ({ banks: y.banks }));
+  return frame("Where the Banks Went", `Insured U.S. commercial banks, 1934 to ${banks.LAST_YEAR}`, [], columns(rows, [["banks", BLUE]], ["1934", String(banks.LAST_YEAR)]));
+}
+
+function nobelHero() {
+  const science = ["Physics", "Chemistry", "Physiology or Medicine"];
+  const rows = Array.from({ length: 13 }, (_, i) => {
+    const d = 1900 + 10 * i;
+    const v = nobel.AWARDS.filter((a) => a.age !== null && science.includes(a.category) && Math.floor(a.year / 10) * 10 === d).map((a) => a.age).sort((a, b) => a - b);
+    return { age: v.length % 2 ? v[(v.length - 1) / 2] : (v[v.length / 2 - 1] + v[v.length / 2]) / 2 };
+  });
+  return frame("Older at the Podium", "Median age of Nobel science laureates, by decade", [], columns(rows, [["age", ORANGE]], ["1900s", "2020s"]));
+}
+
+function lakeHero() {
+  const full = lakes.LAKES.find((l) => l.id === "miHuron").years.filter((y) => y.months.every((v) => v !== null));
+  // Heights above the lowest annual mean, so the swings are visible.
+  const means = full.map((y) => y.months.reduce((a, b) => a + b, 0) / 12);
+  const base = Math.min(...means) - 0.3;
+  return frame("The Lake That Came Back", "Lake Michigan-Huron, annual level above a baseline near its lowest, 1918 to 2025", [], columns(means.map((v) => ({ level: v - base })), [["level", BLUE]], ["1918", "2025"]));
+}
+
 const HEROES = {
+  "global-systems-lake-michigan-huron-record-low-to-near-record-high": lakeHero,
+  "global-systems-nobel-science-laureates-are-older": nobelHero,
+  "economics-us-commercial-banks-fell-mostly-through-mergers": bankHero,
+  "transport-logistics-us-flight-delays-by-departure-hour-2025": flightHero,
+  "global-systems-us-tornado-reports-doubled-weak-ratings": tornadoHero,
+  "economics-national-park-visits-half-at-few-sites": parkHero,
   "global-systems-high-tide-flood-days-us-tide-gauges": floodHero,
   "transport-logistics-vehicle-recalls-one-percent-of-campaigns": recallHero,
   "technology-how-exoplanets-were-found": planetHero,

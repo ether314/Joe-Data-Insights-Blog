@@ -9,4 +9,10 @@ export const LANE2_SMOKE_POSTS = [
   { slug: "high-tide-flood-days-us-tide-gauges", marker: "The line the tide keeps crossing" },
   { slug: "vehicle-recalls-one-percent-of-campaigns", marker: "A few filings, most of the cars" },
   { slug: "how-exoplanets-were-found", marker: "Found by looking a certain way" },
+  { slug: "us-tornado-reports-doubled-weak-ratings", marker: "More reports, mostly weak ones" },
+  { slug: "national-park-visits-half-at-few-sites", marker: "Where the visits go" },
+  { slug: "us-flight-delays-by-departure-hour-2025", marker: "Later in the day, later to arrive" },
+  { slug: "us-commercial-banks-fell-mostly-through-mergers", marker: "Where the banks went" },
+  { slug: "nobel-science-laureates-are-older", marker: "Science laureates are getting older" },
+  { slug: "lake-michigan-huron-record-low-to-near-record-high", marker: "A century of Great Lakes water levels" },
 ].map((post) => ({ ...post, forbidden: "Loading interactive charts" }));
