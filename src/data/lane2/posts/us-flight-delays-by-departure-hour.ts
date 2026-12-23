@@ -117,7 +117,9 @@ They describe one year. ${YEAR} included a 43-day federal government shutdown in
 
 They also do not prove that moving a particular flight earlier would make it punctual. Routes, airports and airlines differ between morning and evening. The pattern holding at every large airport and airline makes the mix an unlikely whole explanation, but this analysis does not separate the effects.
 
-The figures cover domestic flights in the Reporting Carrier file only. International flights are absent. So are flights by some regional operators, such as Endeavor and Horizon, which appear in the Bureau's separate Marketing Carrier file. Totals there, and in the Bureau's published summaries, will differ. They measure arrival against the schedule, and do not show how much spare time each schedule builds in.
+The figures cover domestic flights in the Reporting Carrier file only. International flights are absent. So are flights by some regional operators, such as Endeavor and Horizon, which appear in the Bureau's separate Marketing Carrier file. Totals there, and in the Bureau's published summaries, will differ.
+
+Lateness here is measured against the schedule, and the figures do not show how much spare time each schedule builds in.
 
 ## How this was built
 
