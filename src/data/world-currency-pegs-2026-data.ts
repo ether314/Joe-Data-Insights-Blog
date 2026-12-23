@@ -246,8 +246,7 @@ export const SOURCES: { label: string; url: string }[] = [
 ];
 
 export const SOURCE_NOTE =
-  "IMF AREAER 2023 + 2024 country chapters + IMF Article IV country consultations (2024–2026), " +
-  "central-bank primary sources (HKMA, ECB / ECB-BNB, SNB, CBI, Banque Centrale de Djibouti, ECCB, Banque de France, Central Bank of Curacao & Sint Maarten) for the 2024–2026 changes (Bulgaria euro Jan 2026, Curacao XCG Mar 2025, Iraq correspondent-banking normalisation 2025, Nigeria / Egypt / Ethiopia / Bolivia exits). 5y vol = annualized stdev of daily log returns vs the listed anchor, Yahoo daily, Sep 2021–Sep 2026, 252-day year. vq 'c' = clean, 'n' = robust (drops |daily move| > 0.5%), 'z' = legal 1:1 / dollarization, 'x' = missing. Geometry reused from the upstream canvas; see world-currency-pegs.canvas.tsx.";
+  "Groups follow the IMF 2023 classification of exchange arrangements, with later changes added by hand; not rechecked row by row. Stressed is an editorial judgment.";
 
 export const HEADLINE = {
   totalCountries: 155,

@@ -44,7 +44,7 @@ export const BY_SOURCE = [
   },
   {
     "year": 2021,
-    "International public": 39,
+    "International public": 31,
     "Domestic public": 44,
     "Private": 2
   },

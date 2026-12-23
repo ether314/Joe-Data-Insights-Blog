@@ -38,7 +38,6 @@ export interface Post {
   visualization?:
     | "gdp-analysis"
     | "subsidies-tariffs"
-    | "ccp-nomenklatura"
     | "china-fiscal-revenue"
     | "electricity-generation-mix"
     | "refugee-hosting-burden"

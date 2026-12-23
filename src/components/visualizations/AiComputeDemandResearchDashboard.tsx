@@ -35,7 +35,7 @@ const SERIES = [
   ["Amazon", "#f59e0b"],
   ["Meta", "#6366f1"],
   ["Oracle", "#ef4444"],
-  ["Everyone else", "#94a3b8"],
+  ["All other owners", "#94a3b8"],
 ] as const;
 
 const TICK = { fontSize: 11, fill: "#64748b" };
