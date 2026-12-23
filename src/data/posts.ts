@@ -14096,99 +14096,65 @@ Every lever has incidence stories — workers vs firms, homeowners vs renters, p
     id: "migration-humanitarian-research-2026",
     slug: "migration-humanitarian-research-2026",
     title:
-      "Charted: 123M Displaced While Humanitarian Appeals Are Only 23% Funded",
+      "Charted: 117.8 Million People Were Displaced, and 2025 Aid Appeals Were About a Third Funded",
     excerpt:
-      "Forced displacement hit 123.2 million at end-2024. Low- and middle-income countries still host 73% of refugees — yet OCHA GHO appeals were 23% funded by Oct 2025 and UNHCR covered just 37% of needs. Hosts carry people; cash evaporated.",
-    content: `Border politics and asylum headlines dominate migration debates in rich democracies. The ledger that actually describes the system looks different. At the end of **2024**, **123.2 million** people were forcibly displaced worldwide — a record in UNHCR's Global Trends series — and **73%** of refugees and other people needing international protection lived in **low- and middle-income countries**. Internally displaced people, not cross-border asylum seekers, made up the majority of that stock. Meanwhile the money meant to cushion those hosts collapsed: UNHCR's needs were only **48%** funded in 2024 and **37%** in 2025; OCHA's Global Humanitarian Overview appeals were **23.4%** funded by end-October 2025.
+      "Displacement eased in 2025 to 117.8 million people, but UN humanitarian appeals for that year have received only about 35% of what they asked for.",
+    content: `**117.8 million** people were forcibly displaced at the end of 2025, according to UNHCR. That was 5.4 million fewer than a year earlier. The money to help them fell short by far more: the humanitarian appeals in the United Nations' 2025 overview have received about **35%** of what they asked for.
 
-This post is not a remake of our [refugee hosting map](/blog/global-refugee-hosting-burden-2024), which ranks *who shelters people*. It asks the twin question: **who bears the cost when displacement rises and humanitarian cash falls** — and how that diverges from the narratives that treat migration as a rich-country border emergency. Donor ledgers (see also [OECD DAC aid in 2024](/blog/oecd-dac-oda-first-drop-2024)) and host stocks tell opposite stories unless you put them on the same screen.
+## Which appeals went short
 
-## The headline mismatch
+| Appeal, 2025 | Required | Received | Share |
+| --- | ---: | ---: | ---: |
+| Syria region refugees | $4.70B | $0.59B | 13% |
+| Sudan | $4.16B | $1.66B | 40% |
+| Occupied Palestinian Territory | $4.07B | $2.74B | 67% |
+| Syria | $3.19B | $1.37B | 43% |
+| Ukraine | $2.63B | $1.66B | 63% |
+| DR Congo | $2.54B | $0.68B | 27% |
+| Yemen | $2.48B | $0.70B | 28% |
+| Afghanistan | $2.42B | $1.01B | 42% |
+| South Sudan | $1.69B | $0.79B | 46% |
+| Chad | $1.45B | $0.45B | 31% |
+| Somalia | $1.42B | $0.42B | 29% |
+| Venezuela region | $1.40B | $0.14B | 10% |
 
-| Meter | Print | Source |
-| --- | ---: | --- |
-| Forcibly displaced (end-2024) | 123.2M | UNHCR Global Trends 2024 |
-| Conflict IDPs (IDMC) | 73.5M | IDMC / Global Trends |
-| Refugees + others needing protection | 42.7M | UNHCR / UNRWA |
-| Asylum-seeker stock | 8.4M (record) | UNHCR |
-| LMIC share of refugee hosting | 73% | UNHCR |
-| LDC share of refugee hosting | 23% | UNHCR |
-| UNHCR budget vs available (2024) | $10.8B / $5.2B (48% funded) | Global Report 2024 |
-| UNHCR budget vs available (2025) | $10.6B / $3.9B (37% funded) | Global Report 2025 |
-| GHO requirements vs funding (Oct 2025) | $45.4B / $10.6B (23.4%) | OCHA GHO Oct update |
-| Total humanitarian funding YoY (Oct) | −26% ($18.6B vs $25.3B) | OCHA / FTS |
+These are the twelve largest plans. Across all of them in the overview, donors gave $16.1 billion of $45.5 billion. The totals are our sum of figures in OCHA's Financial Tracking Service on December 23, 2026, and can still change as late money is recorded. When OCHA reported on 31 October 2025, the figure stood at 23.4%.
 
-Read the table as one sentence: **people stocks are near highs; coverage rates are near lows.** Sudan alone accounts for **14.3 million** forcibly displaced people — the world's largest displacement situation — while its 2025 HNRP sat near **27%** funded at end-September and the regional Sudan refugee response plan nearer **15%**.
+For 2026, OCHA's latest overview puts funding at 45%. The appeal for 2027, launched on 7 December, asks for **$37 billion** to reach 148 million people.
 
-## IDPs are the majority — and the invisible majority
+## Where refugees are
 
-Cross-border refugees and asylum seekers dominate Western politics. The composition donut in the dashboard is the corrective. Of the end-2024 forced-displacement stock, **conflict IDPs (~73.5M)** outnumber refugees-and-others (~42.7M) and asylum-seekers (~8.4M) combined. People displaced *inside* Sudan, Myanmar, Ukraine, DRC, and Haiti never appear in EU Mediterranean landing stats or US immigration-court dockets — yet they drive food, shelter, and protection caseloads that UN appeals try (and increasingly fail) to fund.
+Refugees and other people in need of international protection, by host country at the end of 2025.
 
-That invisibility matters for cost-sharing arguments. When high-income electorates debate "migration costs," they usually mean arrivals on *their* territory. The global cost base is mostly **neighbours hosting refugees** plus **home-country IDP crises** that never become asylum claims abroad. Our US immigration court backlog post measures one rich-country processing bottleneck; it is not a proxy for global displacement burden.
+| Host country | People |
+| --- | ---: |
+| Colombia | 2.81M |
+| Germany | 2.66M |
+| Türkiye | 2.39M |
+| Uganda | 1.94M |
+| Iran | 1.65M |
+| Chad | 1.50M |
+| Pakistan | 1.30M |
+| Bangladesh | 1.18M |
+| Peru | 1.10M |
+| Ethiopia | 1.01M |
 
-## Funding fell while needs did not
+Most large host countries are not rich. At the end of 2024, 73% of refugees and others in need of protection lived in low- and middle-income countries, and 67% lived in a country next to their own.
 
-UNHCR's Global Report series makes the scissors visible. Funds available covered roughly **59%** of needs in 2020 and **48%** in 2024 — the first year below half. In **2025**, available resources dropped another **$1.25 billion** to **$3.93B** against a **$10.6B** budget (**37%** funded). Expenditure fell to **$3.83B**. UNHCR assisted fewer people with resources last seen when the forcibly displaced and stateless population was less than half today's size.
+## Counting people
 
-OCHA's system-wide picture is worse on coverage, if broader in scope. By **31 October 2025**, GHO consolidated requirements were **$45.37B** to assist **181M** of **300M** people in need across 73 countries. Reported appeal funding: **$10.61B** — **23.4%**. Total humanitarian funding tracked by FTS was **$18.64B**, down **26%** from the same point in 2024. Eastern Europe (Ukraine) still cleared about **45%** coverage; Latin America & Caribbean and regional refugee response plans languished near **14–16%**.
+Most displaced people never cross a border: they are displaced inside their own country. The displacement chart shows UNHCR's year-end figures by category since 2019. Those categories overlap in places and leave out Palestine refugees registered with UNRWA, so they do not add up to the headline total.
 
-The dashboard's dual-axis panel pairs displacement stocks with UNHCR funded share. The lines diverge after 2021: people up, coverage down. That is the operational definition of a humanitarian system at breaking point — not a metaphor.
+## Sources
 
-## Appeals: Sudan underfunded, Syria regional near collapse
+[UNHCR Global Trends](https://www.unhcr.org/global-trends) and [population data](https://api.unhcr.org/population/v1/population/); [UN News on Global Trends 2025](https://news.un.org/en/story/2026/06/1167693); [OCHA Financial Tracking Service](https://fts.unocha.org/); [OCHA on the 2027 appeal](https://www.unocha.org/news/un-and-partners-launch-37-billion-aid-appeal-2027-imploring-world-choose-solidarity).
 
-Crisis-level FTS coverage (end-September 2025, via OCHA's October GHO update) shows how "underfunded" is not uniform:
-
-- **Ukraine HNRP — 45%** funded (best among large plans in the sample)
-- **Afghanistan / OPT — ~35%**
-- **Sudan HNRP — 27%** against **30.4M** people in need
-- **Syria flash appeal — 20%**; **DRC — 17%**; **Myanmar HNRP — 14%**
-- **Regional RRPs** for Syria, Ukraine, and Afghanistan: roughly **9–10%** — the neglected outer ring of neighbouring-host support
-
-Filter the horizontal bars by region or sort by worst-funded, largest dollar need, or most people. The pattern is stubborn: **the crises that generate the most neighbours-as-hosts also sit among the worst-funded regional plans.** Cash follows attention and geopolitics; hosting follows geography.
-
-## Who hosts vs who pays UNHCR
-
-UNHCR's 2024 government/EU donor table is a concentration story. The **United States** contributed about **$2.06B** — on the order of **40%** of funds available that year — followed by **Germany ($333M)**, the **EU ($271M)**, and a Nordic/G7 tier in the **$110–170M** range. Japan, a high-income country that hosts almost no refugees under mandate, still outranks many European hosts as a cash donor.
-
-Put that beside hosting stocks and the scatter splits into quadrants:
-
-- **Host-only / host-heavy:** Iran (**3.5M**), Türkiye (**2.9M**), Colombia (**2.8M**), Uganda (**1.8M**), Pakistan, Chad, Bangladesh — large people burdens, little or no UNHCR donor rank.
-- **Donor-heavy:** United States (~**435k** hosted under the mandate series used here), Japan, Nordics, UK — large cheques, small stocks relative to LMIC hosts.
-- **Both:** Germany is the rare large host (**2.7M**) that also sits in the UNHCR top-three cash donors.
-
-High-income countries hold roughly **64%** of world GDP and hosted about **27%** of refugees and others needing protection at end-2024. Least Developed Countries — **1.4%** of global GDP — hosted **23%**. Neighbouring countries hosted **67%**. Those three UNHCR facts are the rebuttal to any framing that treats forced displacement as primarily a Northern arrival problem.
-
-OECD DAC accounting adds a further twist: **in-donor refugee costs** were about **$27.8B** in 2024 preliminary ODA (**13.1%** of DAC ODA). Rich countries can count domestic asylum spending as "aid" while underfunding the appeals that support LMIC hosts next door to conflict. Volume on the donor ledger is not the same as burden on the host ledger — a point our [DAC ODA post](/blog/oecd-dac-oda-first-drop-2024) develops on the intensity-vs-volume frontier.
-
-## Narratives vs the cost map
-
-Three narrative failures follow from the data:
-
-1. **"The West is overwhelmed by global refugees."** Absolute arrivals are politically real, and Germany's hosting is large. But LMIC hosts still carry **nearly three-quarters** of the refugee stock, and IDPs — the majority of forced displacement — never become Western asylum cases.
-2. **"Aid will scale with need."** UNHCR and GHO coverage rates moved the other way as displacement hit records. 2025 is not a modest dip; it is a step-change down in available dollars.
-3. **"Funding equals hosting."** The US is the indispensable UNHCR donor and a modest host on UNHCR stocks; Iran, Uganda, and Chad are the reverse. Conflating the two roles is how policy debates talk past the evidence.
-
-Returns rose in 2024 — including large Syrian movements after Assad's fall — but UNHCR is explicit that fragile returns without reconstruction funding can reverse. Underfunded neighbouring hosts are not a stable equilibrium; they are a transmission channel for secondary movement, informal economies, and political backlash in the places that already absorb the most people.
-
-## Caveats
-
-- **Displacement stocks mix legal categories.** Refugees under UNHCR mandate, Palestine refugees under UNRWA, "other people in need of international protection" (e.g. many Venezuelans), asylum-seekers, and IDPs are not interchangeable. The composition chart keeps them separate; totals can double-count edge cases if naively summed across sources.
-- **2020–2023 displacement levels in the dual-axis chart are approximate** decade-path estimates anchored to disclosed 2024–25 points. Treat the *direction* (up) as robust; treat intermediate year levels as illustrative.
-- **FTS funding is reported funding**, often lagging commitments and missing some bilateral/in-kind flows. Coverage percentages are lower bounds that can revise upward — but the YoY collapse in reported totals is too large to explain as reporting noise alone.
-- **Host figures for high-income states** in the scatter sometimes use mandate-only series where Global Trends does not publish a standalone OPNIIP total; they are flagged in the dataset and should not be naively stacked with OPNIIP hosts.
-- **UNHCR donor totals are government/EU contributions** for 2024; private fundraising and pooled funds are excluded from the ranked bar unless noted.
-- **GHO people-in-need (300M)** is broader than forced displacement alone — it includes food insecurity, disaster, and other humanitarian caseloads. Use it for funding-system stress, not as a synonym for "refugees."
-
-## Bottom line
-
-Forced displacement set a **123.2 million** record while the agencies and appeals that support hosts covered **less than half** of UNHCR needs and barely **a quarter** of GHO requirements. Low- and middle-income neighbours still host **73%** of refugees. Cash concentrates in a handful of Northern donors; people concentrate next to conflict. Until those two maps are read together, migration politics will keep arguing about the border while the bill — unpaid — sits somewhere else.
-
-Related reading: [Who hosts the world's refugees](/blog/global-refugee-hosting-burden-2024) and [OECD DAC aid's first drop in six years](/blog/oecd-dac-oda-first-drop-2024).`,
+**Rewritten December 23, 2026:** an earlier version of this article used a mid-2025 estimate as the 2025 total and a funding share from October 2025. Several host country figures, regional funding shares and one interpolated year were wrong, and some donor figures could not be checked. Those have been updated or removed.`,
     category: "Politics",
     themeId: "migration-humanitarian",
-    imageUrl: "/images/politics-migration-humanitarian-research-2026-hero.png",
+    imageUrl: "/images/politics-migration-humanitarian-research-2026-v2-hero.png",
     imageAlt:
-      "Dark navy data visualization of global forced displacement rising while humanitarian appeal funding coverage collapses",
+      "Bar chart of the share of 2025 humanitarian appeals funded, by crisis",
     publishedAt: "2026-07-31T18:00:00Z",
     updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
