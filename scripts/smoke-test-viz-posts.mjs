@@ -876,7 +876,7 @@ const POSTS = [
   },
   {
     slug: "ai-capex-intensity-research-2026",
-    marker: "Capex intensity trajectory",
+    marker: "Capital spending as a share of revenue",
     forbidden: "Loading interactive charts",
   },
   {
