@@ -199,8 +199,8 @@ export function FemaMajorDisasterDeclarationsVersusPublicAssistanceDollars2026Da
     >
       <div className="rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 sm:px-5">
         <p className="text-sm font-semibold text-slate-900">
-          {VIZ_MARKERS[0]} — peak {HEADLINE.peakDrCount} unique major disasters
-          in FY{HEADLINE.peakDrFy}; PA spikes to ${HEADLINE.peakPaB}B in
+          {VIZ_MARKERS[0]} — {HEADLINE.peakDrCount} unique major disasters
+          in FY{HEADLINE.peakDrFy}, the high without COVID-19; PA spikes to ${HEADLINE.peakPaB}B in
           FY{HEADLINE.peakPaFy} (mostly COVID) and ${HEADLINE.fy2017PaB}B in
           FY2017
         </p>
@@ -447,8 +447,9 @@ export function FemaMajorDisasterDeclarationsVersusPublicAssistanceDollars2026Da
             <div className="flex flex-col justify-center space-y-3 text-sm text-slate-700">
               <p>
                 Declarations and dollars do <strong>not</strong> rise together.
-                Unique major disasters roughly doubled from FY2015 ({HEADLINE.startDrCount})
-                to the FY{HEADLINE.peakDrFy} peak ({HEADLINE.peakDrCount}), but
+                Leaving out COVID-19, unique major disasters doubled from{" "}
+                {HEADLINE.startDrCount} in FY2015 to {HEADLINE.peakDrCount} in FY
+                {HEADLINE.peakDrFy}, but
                 federal PA is a fat-tailed series: two declaration years account
                 for most of the decade’s obligated dollars in this attribution.
               </p>
