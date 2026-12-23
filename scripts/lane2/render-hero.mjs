@@ -19,6 +19,8 @@ const noise = await load("noise-complaints");
 const floods = await load("flood-days");
 const recalls = await load("vehicle-recalls");
 const planets = await load("exoplanets");
+const tornadoes = await load("tornadoes");
+const parks = await load("park-visits");
 
 const BLUE = "#4f9be8";
 const ORANGE = "#f47230";
@@ -205,7 +207,24 @@ function planetHero() {
   return frame("Found One Way", "Confirmed exoplanets by discovery year", [["Transit method", BLUE], ["All other methods", ORANGE]], columns(rows, [["Transit", BLUE], ["rest", ORANGE]], [rows[0].year, rows.at(-1).year]));
 }
 
+function tornadoHero() {
+  const rows = tornadoes.ANNUAL.map((r) => ({ year: r.year, weak: r.ef0 + r.ef1, strong: r.ef2 + r.ef3 + r.ef45 }));
+  return frame("More Reports, Mostly Weak", "U.S. tornadoes a year, contiguous states", [["EF2 and stronger", ORANGE], ["EF0, EF1 and unrated", BLUE]], columns(rows, [["strong", ORANGE], ["weak", BLUE]], [rows[0].year, rows.at(-1).year]));
+}
+
+function parkHero() {
+  const { CURVE, HEADLINE } = parks;
+  const x = (sites) => LEFT + ((sites - 1) / (CURVE.length - 1)) * WIDTH;
+  const y = (pct) => BOTTOM - (pct / 100) * (BOTTOM - TOP);
+  const line = CURVE.map((c) => `${x(c.sites).toFixed(1)},${y(c.share).toFixed(1)}`).join(" ");
+  const hx = x(HEADLINE.sitesForHalf);
+  const body = `<polygon points="${LEFT},${BOTTOM} ${line} ${LEFT + WIDTH},${BOTTOM}" fill="${BLUE}" fill-opacity="0.18"/><polyline points="${line}" fill="none" stroke="${BLUE}" stroke-width="7"/><line x1="${hx}" y1="${y(50)}" x2="${hx}" y2="${BOTTOM}" stroke="${ORANGE}" stroke-width="3" stroke-dasharray="8 8"/><circle cx="${hx}" cy="${y(50)}" r="14" fill="${ORANGE}"/><text x="${hx + 30}" y="${y(50) + 12}" font-size="36" font-weight="700" fill="${INK}">${HEADLINE.sitesForHalf} sites, half of all visits</text>${text(LEFT + 40, BOTTOM + 44, "Busiest", 24, MUTED)}${text(LEFT + WIDTH - 90, BOTTOM + 44, `All ${HEADLINE.sites} sites`, 24, MUTED)}`;
+  return frame("Where the Visits Go", `National Park Service recreation visits, ${HEADLINE.year}`, [], body);
+}
+
 const HEROES = {
+  "global-systems-us-tornado-reports-doubled-weak-ratings": tornadoHero,
+  "economics-national-park-visits-half-at-few-sites": parkHero,
   "global-systems-high-tide-flood-days-us-tide-gauges": floodHero,
   "transport-logistics-vehicle-recalls-one-percent-of-campaigns": recallHero,
   "technology-how-exoplanets-were-found": planetHero,

@@ -65,4 +65,10 @@ NODE_OPTIONS="--import $PWD/scripts/lane2/use-system-chromium.mjs" node scripts/
 - NOAA flood counts are nested (`minCount` includes the moderate and major days).
   Pacific island gauges use lowered thresholds; do not rank them with the rest.
 - Exoplanet sizes: count only transiting planets with a value, not a limit.
+- 2026-12-23: batch 4, two posts (tornado ratings, park visit concentration).
+  Commit a batch only after its fact-check, so the open pull request only holds
+  checked work.
+- Tornado rating -9 is "unrated" and belongs with EF0 for recent years.
+- Before comparing years, check for sites or series that start partway through
+  (the Appalachian Trail is first counted in 2025).
 - Before each batch: merge `master` and read `docs/fact-check-log.md` (lane 3).

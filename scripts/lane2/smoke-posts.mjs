@@ -9,4 +9,6 @@ export const LANE2_SMOKE_POSTS = [
   { slug: "high-tide-flood-days-us-tide-gauges", marker: "The line the tide keeps crossing" },
   { slug: "vehicle-recalls-one-percent-of-campaigns", marker: "A few filings, most of the cars" },
   { slug: "how-exoplanets-were-found", marker: "Found by looking a certain way" },
+  { slug: "us-tornado-reports-doubled-weak-ratings", marker: "More reports, mostly weak ones" },
+  { slug: "national-park-visits-half-at-few-sites", marker: "Where the visits go" },
 ].map((post) => ({ ...post, forbidden: "Loading interactive charts" }));
