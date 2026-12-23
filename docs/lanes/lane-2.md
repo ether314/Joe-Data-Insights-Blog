@@ -59,4 +59,10 @@ NODE_OPTIONS="--import $PWD/scripts/lane2/use-system-chromium.mjs" node scripts/
   New York noise complaints) added after the owner asked for the next batch.
 - Noise data: count and group addresses, never store or publish one.
 - CDC reports New York City apart from New York state; add them together.
+- 2026-12-23: batch 3 (tide-gauge flood days, vehicle recall concentration,
+  exoplanet discovery methods). The owner asked in the manager session that lanes
+  never idle; the hourly wake-up is on again and switches off on a usage limit.
+- NOAA flood counts are nested (`minCount` includes the moderate and major days).
+  Pacific island gauges use lowered thresholds; do not rank them with the rest.
+- Exoplanet sizes: count only transiting planets with a value, not a limit.
 - Before each batch: merge `master` and read `docs/fact-check-log.md` (lane 3).

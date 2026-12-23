@@ -16,6 +16,9 @@ const migration = await load("irs-migration");
 const overdose = await load("overdose-deaths");
 const customs = await load("customs-duties");
 const noise = await load("noise-complaints");
+const floods = await load("flood-days");
+const recalls = await load("vehicle-recalls");
+const planets = await load("exoplanets");
 
 const BLUE = "#4f9be8";
 const ORANGE = "#f47230";
@@ -164,7 +167,48 @@ function noiseHero() {
   return frame("What One Address Can Do", "New York City noise complaints per year", [["All other addresses", BLUE], ["Busiest single address", ORANGE]], body);
 }
 
+function columns(rows, parts, labels) {
+  const max = Math.max(...rows.map((r) => parts.reduce((s, [key]) => s + r[key], 0)));
+  const slot = WIDTH / rows.length;
+  const bars = rows
+    .map((r, i) => {
+      let base = BOTTOM;
+      return parts
+        .map(([key, color]) => {
+          const h = (r[key] / max) * (BOTTOM - TOP - 20);
+          base -= h;
+          return `<rect x="${(LEFT + i * slot + 1.5).toFixed(1)}" y="${base.toFixed(1)}" width="${(slot - 3).toFixed(1)}" height="${h.toFixed(1)}" fill="${color}"/>`;
+        })
+        .join("");
+    })
+    .join("");
+  return `${bars}${text(LEFT + 30, BOTTOM + 44, labels[0], 24, MUTED)}${text(LEFT + WIDTH - 30, BOTTOM + 44, labels[1], 24, MUTED)}`;
+}
+
+function floodHero() {
+  const rows = floods.ANNUAL;
+  return frame("The Tide Keeps Crossing", "Average high tide flood days a year at long-record U.S. gauges", [], columns(rows, [["total", BLUE]], [rows[0].year, rows.at(-1).year]));
+}
+
+function recallHero() {
+  const { HEADLINE } = recalls;
+  const row = (y, label, share, color) => {
+    const w = share * WIDTH;
+    return `${text(800, y - 24, label, 30, MUTED)}<rect x="${LEFT}" y="${y}" width="${WIDTH}" height="96" rx="8" fill="#22304a"/><rect x="${LEFT}" y="${y}" width="${Math.max(w, 8)}" height="96" rx="8" fill="${color}"/>${text(Math.min(LEFT + w + 70, LEFT + WIDTH - 70), y + 66, `${Math.round(share * 100)}%`, 52, INK, `font-weight="700"`)}`;
+  };
+  const body = row(380, "Share of recall campaigns", 0.01, BLUE) + row(600, "Share of vehicles listed", HEADLINE.top1.affected / HEADLINE.affected, ORANGE);
+  return frame("A Few Filings, Most of the Cars", `The largest 1% of U.S. vehicle recalls, ${recalls.FROM}–${recalls.TO}`, [], body);
+}
+
+function planetHero() {
+  const rows = planets.ANNUAL.filter((r) => r.year >= 1995).map((r) => ({ ...r, rest: r.total - r.Transit }));
+  return frame("Found One Way", "Confirmed exoplanets by discovery year", [["Transit method", BLUE], ["All other methods", ORANGE]], columns(rows, [["Transit", BLUE], ["rest", ORANGE]], [rows[0].year, rows.at(-1).year]));
+}
+
 const HEROES = {
+  "global-systems-high-tide-flood-days-us-tide-gauges": floodHero,
+  "transport-logistics-vehicle-recalls-one-percent-of-campaigns": recallHero,
+  "technology-how-exoplanets-were-found": planetHero,
   "health-economics-us-overdose-deaths-below-2019": overdoseHero,
   "economics-us-tariff-collections-and-refunds-2025-2026": tariffHero,
   "real-estate-new-york-noise-complaints-one-address": noiseHero,

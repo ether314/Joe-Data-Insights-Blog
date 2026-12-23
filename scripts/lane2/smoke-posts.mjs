@@ -6,4 +6,7 @@ export const LANE2_SMOKE_POSTS = [
   { slug: "us-overdose-deaths-below-2019-not-in-every-state", marker: "Down from when?" },
   { slug: "us-tariff-collections-and-refunds-2025-2026", marker: "Collected, then returned" },
   { slug: "new-york-noise-complaints-one-address", marker: "What one address can do" },
+  { slug: "high-tide-flood-days-us-tide-gauges", marker: "The line the tide keeps crossing" },
+  { slug: "vehicle-recalls-one-percent-of-campaigns", marker: "A few filings, most of the cars" },
+  { slug: "how-exoplanets-were-found", marker: "Found by looking a certain way" },
 ].map((post) => ({ ...post, forbidden: "Loading interactive charts" }));
