@@ -34,6 +34,7 @@ const iceData = await load("sea-ice");
 const degreeData = await load("degrees");
 const householdData = await load("households");
 const movingData = await load("moving");
+const ecommerceData = await load("ecommerce");
 const homeSizeData = await load("home-size");
 const banknoteData = await load("banknotes");
 const applicationData = await load("applications");
@@ -335,7 +336,17 @@ const homeSizeHero = () => {
   return frame("New Homes Are Shrinking", "Median square feet of new U.S. single-family homes, scale from zero", [["Median floor area", BLUE]], body);
 };
 
+const ecommerceHero = () => {
+  const rows = ecommerceData.ADJUSTED;
+  const values = rows.map((r) => r.online / r.total);
+  const max = Math.max(...values);
+  const line = `<polyline fill="none" stroke="${BLUE}" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" points="${values.map((v, i) => `${(LEFT + (i * WIDTH) / (rows.length - 1)).toFixed(1)},${(BOTTOM - (v / max) * (BOTTOM - TOP - 30)).toFixed(1)}`).join(" ")}"/>`;
+  const body = `${line}${text(LEFT + 30, BOTTOM + 44, "1999", 24, MUTED)}${text(LEFT + WIDTH - 30, BOTTOM + 44, "2026", 24, MUTED)}`;
+  return frame("Shopping Moves Online", "E-commerce share of U.S. retail sales, seasonally adjusted", [["Online share", BLUE]], body);
+};
+
 const HEROES = {
+  "economics-online-share-of-us-retail-sales": ecommerceHero,
   "real-estate-new-homes-are-smaller-than-in-2015": homeSizeHero,
   "finance-more-100-dollar-bills-than-1-dollar-bills": banknoteHero,
   "economics-record-business-applications-fewer-planned-wages": applicationHero,
