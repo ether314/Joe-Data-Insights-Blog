@@ -8,6 +8,8 @@ import { categorySlug } from "@/types/post";
  * disabled; static hosting must not depend on it).
  */
 
+const published = samplePosts.filter((p) => !p.withdrawn);
+
 function sortByDate(posts: Post[]): Post[] {
   return [...posts].sort(
     (a, b) =>
@@ -16,7 +18,12 @@ function sortByDate(posts: Post[]): Post[] {
 }
 
 export async function getAllPosts(): Promise<Post[]> {
-  return sortByDate(samplePosts);
+  return sortByDate(published);
+}
+
+/** Every URL that needs a page, including withdrawn posts that now show a notice. */
+export async function getAllPostSlugs(): Promise<string[]> {
+  return samplePosts.map((p) => p.slug);
 }
 
 export async function getRecentPosts(limit = 8): Promise<Post[]> {
@@ -31,7 +38,7 @@ export async function getFeaturedPosts(limit = 3): Promise<Post[]> {
 }
 
 export async function getPostsByCategory(category: Category): Promise<Post[]> {
-  return sortByDate(samplePosts.filter((p) => p.category === category));
+  return sortByDate(published.filter((p) => p.category === category));
 }
 
 export async function getPostBySlug(slug: string): Promise<Post | undefined> {
