@@ -729,7 +729,7 @@ const POSTS = [
   },
   {
     slug: "bank-commercial-credit-research-2026",
-    marker: "Bank & commercial credit — Fed · FDIC · CMBS",
+    marker: "US bank lending · Federal Reserve",
     forbidden: "Loading interactive charts",
   },
   {

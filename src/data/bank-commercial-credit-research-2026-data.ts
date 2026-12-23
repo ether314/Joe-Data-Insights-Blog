@@ -1,523 +1,541 @@
 /**
- * Bank & commercial credit stress — where losses and past-dues show up on
- * loan books and CRE portfolios.
- *
- * Primary sources: Federal Reserve Charge-Off and Delinquency Rates (all banks, SA);
- * Fed SLOOS (net % of banks tightening); FDIC 2026 Risk Review (CRE PDNA by size,
- * concentration, CMBS property-type delinquencies).
+ * US bank lending, from Federal Reserve series on FRED, retrieved December 23, 2026.
+ * STANDARDS: Senior Loan Officer Opinion Survey, net percentage of domestic banks
+ * tightening standards (positive = more banks tightened than eased), dated by the
+ * quarter the survey was released. LATE: delinquency rate at all commercial banks,
+ * percent. LOANS: loans outstanding at all commercial banks, billions of dollars.
  */
 
-export type Confidence = "disclosed" | "estimated";
+export const STANDARDS = [
+  {
+    "quarter": "2019 Q1",
+    "BusinessLarge": 2.8,
+    "BusinessSmall": 4.3,
+    "Cards": 6.4,
+    "Nonresidential": 7.0,
+    "Construction": 13.0,
+    "Multifamily": 16.9
+  },
+  {
+    "quarter": "2019 Q2",
+    "BusinessLarge": -4.2,
+    "BusinessSmall": 0.0,
+    "Cards": 15.2,
+    "Nonresidential": 9.7,
+    "Construction": 14.3,
+    "Multifamily": 8.3
+  },
+  {
+    "quarter": "2019 Q3",
+    "BusinessLarge": -2.8,
+    "BusinessSmall": -5.8,
+    "Cards": 8.5,
+    "Nonresidential": 5.5,
+    "Construction": 5.6,
+    "Multifamily": 6.8
+  },
+  {
+    "quarter": "2019 Q4",
+    "BusinessLarge": 5.4,
+    "BusinessSmall": 5.6,
+    "Cards": 10.4,
+    "Nonresidential": 10.7,
+    "Construction": 16.2,
+    "Multifamily": 12.0
+  },
+  {
+    "quarter": "2020 Q1",
+    "BusinessLarge": 0.0,
+    "BusinessSmall": -1.4,
+    "Cards": 13.6,
+    "Nonresidential": 1.4,
+    "Construction": 7.4,
+    "Multifamily": 0.0
+  },
+  {
+    "quarter": "2020 Q2",
+    "BusinessLarge": 41.5,
+    "BusinessSmall": 39.7,
+    "Cards": 38.5,
+    "Nonresidential": 52.3,
+    "Construction": 52.4,
+    "Multifamily": 49.2
+  },
+  {
+    "quarter": "2020 Q3",
+    "BusinessLarge": 71.2,
+    "BusinessSmall": 70.0,
+    "Cards": 71.7,
+    "Nonresidential": 77.5,
+    "Construction": 80.9,
+    "Multifamily": 64.3
+  },
+  {
+    "quarter": "2020 Q4",
+    "BusinessLarge": 37.7,
+    "BusinessSmall": 31.3,
+    "Cards": 26.7,
+    "Nonresidential": 55.1,
+    "Construction": 56.7,
+    "Multifamily": 44.9
+  },
+  {
+    "quarter": "2021 Q1",
+    "BusinessLarge": 5.5,
+    "BusinessSmall": 11.4,
+    "Cards": -12.8,
+    "Nonresidential": 29.2,
+    "Construction": 26.1,
+    "Multifamily": 20.8
+  },
+  {
+    "quarter": "2021 Q2",
+    "BusinessLarge": -15.1,
+    "BusinessSmall": -12.9,
+    "Cards": -27.1,
+    "Nonresidential": 0.0,
+    "Construction": 14.3,
+    "Multifamily": -6.9
+  },
+  {
+    "quarter": "2021 Q3",
+    "BusinessLarge": -32.4,
+    "BusinessSmall": -25.7,
+    "Cards": -37.3,
+    "Nonresidential": -4.1,
+    "Construction": -7.0,
+    "Multifamily": -18.1
+  },
+  {
+    "quarter": "2021 Q4",
+    "BusinessLarge": -18.2,
+    "BusinessSmall": -11.1,
+    "Cards": -31.1,
+    "Nonresidential": -9.1,
+    "Construction": -9.4,
+    "Multifamily": -21.2
+  },
+  {
+    "quarter": "2022 Q1",
+    "BusinessLarge": -14.5,
+    "BusinessSmall": -9.4,
+    "Cards": -17.0,
+    "Nonresidential": -14.5,
+    "Construction": -10.3,
+    "Multifamily": -23.2
+  },
+  {
+    "quarter": "2022 Q2",
+    "BusinessLarge": -1.5,
+    "BusinessSmall": 0.0,
+    "Cards": -10.4,
+    "Nonresidential": 0.0,
+    "Construction": 4.7,
+    "Multifamily": -9.2
+  },
+  {
+    "quarter": "2022 Q3",
+    "BusinessLarge": 24.2,
+    "BusinessSmall": 22.2,
+    "Cards": 0.0,
+    "Nonresidential": 41.5,
+    "Construction": 48.4,
+    "Multifamily": 30.3
+  },
+  {
+    "quarter": "2022 Q4",
+    "BusinessLarge": 39.1,
+    "BusinessSmall": 31.8,
+    "Cards": 18.8,
+    "Nonresidential": 52.9,
+    "Construction": 57.6,
+    "Multifamily": 39.7
+  },
+  {
+    "quarter": "2023 Q1",
+    "BusinessLarge": 44.8,
+    "BusinessSmall": 43.8,
+    "Cards": 28.3,
+    "Nonresidential": 57.6,
+    "Construction": 69.2,
+    "Multifamily": 56.7
+  },
+  {
+    "quarter": "2023 Q2",
+    "BusinessLarge": 46.0,
+    "BusinessSmall": 46.7,
+    "Cards": 30.4,
+    "Nonresidential": 66.7,
+    "Construction": 73.8,
+    "Multifamily": 64.5
+  },
+  {
+    "quarter": "2023 Q3",
+    "BusinessLarge": 50.8,
+    "BusinessSmall": 49.2,
+    "Cards": 36.4,
+    "Nonresidential": 68.3,
+    "Construction": 71.7,
+    "Multifamily": 63.3
+  },
+  {
+    "quarter": "2023 Q4",
+    "BusinessLarge": 33.9,
+    "BusinessSmall": 30.4,
+    "Cards": 28.9,
+    "Nonresidential": 67.2,
+    "Construction": 64.9,
+    "Multifamily": 65.5
+  },
+  {
+    "quarter": "2024 Q1",
+    "BusinessLarge": 14.5,
+    "BusinessSmall": 18.6,
+    "Cards": 22.9,
+    "Nonresidential": 42.4,
+    "Construction": 39.7,
+    "Multifamily": 40.7
+  },
+  {
+    "quarter": "2024 Q2",
+    "BusinessLarge": 15.6,
+    "BusinessSmall": 19.7,
+    "Cards": 21.2,
+    "Nonresidential": 30.6,
+    "Construction": 24.6,
+    "Multifamily": 33.9
+  },
+  {
+    "quarter": "2024 Q3",
+    "BusinessLarge": 7.9,
+    "BusinessSmall": 8.2,
+    "Cards": 20.0,
+    "Nonresidential": 20.6,
+    "Construction": 23.8,
+    "Multifamily": 22.2
+  },
+  {
+    "quarter": "2024 Q4",
+    "BusinessLarge": 0.0,
+    "BusinessSmall": 13.3,
+    "Cards": 18.4,
+    "Nonresidential": 16.4,
+    "Construction": 14.8,
+    "Multifamily": 19.7
+  },
+  {
+    "quarter": "2025 Q1",
+    "BusinessLarge": 6.2,
+    "BusinessSmall": 11.1,
+    "Cards": 9.4,
+    "Nonresidential": 8.1,
+    "Construction": 9.5,
+    "Multifamily": 3.2
+  },
+  {
+    "quarter": "2025 Q2",
+    "BusinessLarge": 18.5,
+    "BusinessSmall": 15.9,
+    "Cards": 5.6,
+    "Nonresidential": 10.9,
+    "Construction": 11.1,
+    "Multifamily": 1.6
+  },
+  {
+    "quarter": "2025 Q3",
+    "BusinessLarge": 9.5,
+    "BusinessSmall": 8.2,
+    "Cards": 10.4,
+    "Nonresidential": 11.5,
+    "Construction": 9.7,
+    "Multifamily": 4.8
+  },
+  {
+    "quarter": "2025 Q4",
+    "BusinessLarge": 6.5,
+    "BusinessSmall": 8.3,
+    "Cards": 4.2,
+    "Nonresidential": 3.3,
+    "Construction": 6.6,
+    "Multifamily": 1.6
+  },
+  {
+    "quarter": "2026 Q1",
+    "BusinessLarge": 5.3,
+    "BusinessSmall": 8.9,
+    "Cards": 0.0,
+    "Nonresidential": -3.6,
+    "Construction": 1.8,
+    "Multifamily": -5.5
+  },
+  {
+    "quarter": "2026 Q2",
+    "BusinessLarge": 8.1,
+    "BusinessSmall": 6.6,
+    "Cards": 2.0,
+    "Nonresidential": -3.3,
+    "Construction": 4.9,
+    "Multifamily": 0.0
+  },
+  {
+    "quarter": "2026 Q3",
+    "BusinessLarge": 0.0,
+    "BusinessSmall": 1.8,
+    "Cards": 6.7,
+    "Nonresidential": -11.3,
+    "Construction": -3.7,
+    "Multifamily": -5.7
+  },
+  {
+    "quarter": "2026 Q4",
+    "BusinessLarge": 1.7,
+    "BusinessSmall": 5.1,
+    "Cards": 4.0,
+    "Nonresidential": 8.8,
+    "Construction": 15.5,
+    "Multifamily": 8.8
+  }
+];
+
+export const LATE = [
+  {
+    "quarter": "2019 Q1",
+    "Cards": 2.54,
+    "CommercialProperty": 0.69,
+    "Business": 1.16,
+    "Mortgage": 2.69
+  },
+  {
+    "quarter": "2019 Q2",
+    "Cards": 2.59,
+    "CommercialProperty": 0.67,
+    "Business": 1.07,
+    "Mortgage": 2.6
+  },
+  {
+    "quarter": "2019 Q3",
+    "Cards": 2.6,
+    "CommercialProperty": 0.69,
+    "Business": 1.12,
+    "Mortgage": 2.44
+  },
+  {
+    "quarter": "2019 Q4",
+    "Cards": 2.61,
+    "CommercialProperty": 0.67,
+    "Business": 1.09,
+    "Mortgage": 2.34
+  },
+  {
+    "quarter": "2020 Q1",
+    "Cards": 2.69,
+    "CommercialProperty": 0.83,
+    "Business": 1.14,
+    "Mortgage": 2.35
+  },
+  {
+    "quarter": "2020 Q2",
+    "Cards": 2.45,
+    "CommercialProperty": 0.92,
+    "Business": 1.28,
+    "Mortgage": 2.54
+  },
+  {
+    "quarter": "2020 Q3",
+    "Cards": 1.99,
+    "CommercialProperty": 1.01,
+    "Business": 1.3,
+    "Mortgage": 2.84
+  },
+  {
+    "quarter": "2020 Q4",
+    "Cards": 2.1,
+    "CommercialProperty": 1.15,
+    "Business": 1.24,
+    "Mortgage": 2.75
+  },
+  {
+    "quarter": "2021 Q1",
+    "Cards": 1.88,
+    "CommercialProperty": 1.0,
+    "Business": 1.16,
+    "Mortgage": 2.67
+  },
+  {
+    "quarter": "2021 Q2",
+    "Cards": 1.59,
+    "CommercialProperty": 0.93,
+    "Business": 1.06,
+    "Mortgage": 2.47
+  },
+  {
+    "quarter": "2021 Q3",
+    "Cards": 1.53,
+    "CommercialProperty": 0.88,
+    "Business": 1.03,
+    "Mortgage": 2.3
+  },
+  {
+    "quarter": "2021 Q4",
+    "Cards": 1.57,
+    "CommercialProperty": 0.78,
+    "Business": 1.12,
+    "Mortgage": 2.29
+  },
+  {
+    "quarter": "2022 Q1",
+    "Cards": 1.69,
+    "CommercialProperty": 0.75,
+    "Business": 1.05,
+    "Mortgage": 2.09
+  },
+  {
+    "quarter": "2022 Q2",
+    "Cards": 1.83,
+    "CommercialProperty": 0.72,
+    "Business": 1.03,
+    "Mortgage": 1.95
+  },
+  {
+    "quarter": "2022 Q3",
+    "Cards": 2.05,
+    "CommercialProperty": 0.63,
+    "Business": 1.12,
+    "Mortgage": 1.85
+  },
+  {
+    "quarter": "2022 Q4",
+    "Cards": 2.26,
+    "CommercialProperty": 0.69,
+    "Business": 1.02,
+    "Mortgage": 1.79
+  },
+  {
+    "quarter": "2023 Q1",
+    "Cards": 2.47,
+    "CommercialProperty": 0.78,
+    "Business": 0.97,
+    "Mortgage": 1.74
+  },
+  {
+    "quarter": "2023 Q2",
+    "Cards": 2.75,
+    "CommercialProperty": 0.85,
+    "Business": 1.01,
+    "Mortgage": 1.72
+  },
+  {
+    "quarter": "2023 Q3",
+    "Cards": 2.94,
+    "CommercialProperty": 1.06,
+    "Business": 0.98,
+    "Mortgage": 1.73
+  },
+  {
+    "quarter": "2023 Q4",
+    "Cards": 3.1,
+    "CommercialProperty": 1.16,
+    "Business": 1.02,
+    "Mortgage": 1.7
+  },
+  {
+    "quarter": "2024 Q1",
+    "Cards": 3.17,
+    "CommercialProperty": 1.21,
+    "Business": 1.11,
+    "Mortgage": 1.7
+  },
+  {
+    "quarter": "2024 Q2",
+    "Cards": 3.23,
+    "CommercialProperty": 1.42,
+    "Business": 1.15,
+    "Mortgage": 1.72
+  },
+  {
+    "quarter": "2024 Q3",
+    "Cards": 3.2,
+    "CommercialProperty": 1.52,
+    "Business": 1.18,
+    "Mortgage": 1.74
+  },
+  {
+    "quarter": "2024 Q4",
+    "Cards": 3.08,
+    "CommercialProperty": 1.56,
+    "Business": 1.27,
+    "Mortgage": 1.78
+  },
+  {
+    "quarter": "2025 Q1",
+    "Cards": 3.05,
+    "CommercialProperty": 1.57,
+    "Business": 1.29,
+    "Mortgage": 1.77
+  },
+  {
+    "quarter": "2025 Q2",
+    "Cards": 3.04,
+    "CommercialProperty": 1.57,
+    "Business": 1.29,
+    "Mortgage": 1.78
+  },
+  {
+    "quarter": "2025 Q3",
+    "Cards": 2.98,
+    "CommercialProperty": 1.57,
+    "Business": 1.33,
+    "Mortgage": 1.79
+  },
+  {
+    "quarter": "2025 Q4",
+    "Cards": 2.94,
+    "CommercialProperty": 1.58,
+    "Business": 1.34,
+    "Mortgage": 1.8
+  },
+  {
+    "quarter": "2026 Q1",
+    "Cards": 2.91,
+    "CommercialProperty": 1.56,
+    "Business": 1.33,
+    "Mortgage": 1.88
+  },
+  {
+    "quarter": "2026 Q2",
+    "Cards": 2.85,
+    "CommercialProperty": 1.52,
+    "Business": 1.28,
+    "Mortgage": 1.85
+  },
+  {
+    "quarter": "2026 Q3",
+    "Cards": 2.83,
+    "CommercialProperty": 1.48,
+    "Business": 1.27,
+    "Mortgage": 1.81
+  }
+];
+
+export const LOANS = [
+  {
+    "name": "Commercial property",
+    "now": 3170,
+    "before": 3048
+  },
+  {
+    "name": "Business (C&I)",
+    "now": 3019,
+    "before": 2700
+  },
+  {
+    "name": "Credit cards and other revolving",
+    "now": 1104,
+    "before": 1059
+  }
+];
+
+export const LOANS_MONTH = "2026-11-01";
 
 export const SOURCE_NOTE =
-  "Federal Reserve Board Charge-Off and Delinquency Rates on Loans and Leases at Commercial Banks (all banks, seasonally adjusted; last update May 19, 2026). Net charge-offs = charge-offs minus recoveries, annualized % of average loans. Delinquencies = 30+ days past due still accruing + nonaccrual, % of end-of-period loans. CRE = construction + multifamily + nonfarm nonresidential, booked in domestic offices. FDIC 2026 Risk Review for CRE past-due-and-nonaccrual (PDNA) by bank-size cohort, median CRE/capital concentration, and Trepp-style CMBS delinquency by property type (Dec 2025). SLOOS net % of banks tightening standards for C&I and CRE (Board of Governors). Mid-path CMBS / size-cohort points between disclosed anchors may be linearly interpolated and are labeled estimated.";
-
-export const SOURCES = [
-  {
-    label: "Fed charge-off rates (SA)",
-    url: "https://www.federalreserve.gov/releases/Chargeoff/chgallsa.htm",
-  },
-  {
-    label: "Fed delinquency rates (SA)",
-    url: "https://www.federalreserve.gov/releases/Chargeoff/delallsa.htm",
-  },
-  {
-    label: "Fed Senior Loan Officer Opinion Survey",
-    url: "https://www.federalreserve.gov/data/sloos.htm",
-  },
-  {
-    label: "FDIC 2026 Risk Review",
-    url: "https://www.fdic.gov/media/189821",
-  },
-] as const;
-
-export const HEADLINE = {
-  asOf: "2026 Q1",
-  creDelinquencyPct: 1.56,
-  creChargeOffPct: 0.17,
-  cardsChargeOffPct: 3.84,
-  cardsDelinquencyPct: 2.92,
-  ciChargeOffPct: 0.59,
-  ciDelinquencyPct: 1.34,
-  totalChargeOffPct: 0.56,
-  totalDelinquencyPct: 1.48,
-  /** CRE delinq ÷ CRE charge-off — past-due stock vs realized loss */
-  creDelinqToChargeMultiple: 9.2,
-  cardsDelinqToChargeMultiple: 0.76,
-  cmbsOfficeDelinqPct: 11.31,
-  cmbsMultifamilyDelinqPct: 6.64,
-  cmbsOverallDelinqPct: 7.3,
-  fdicCrePdnaQ4_2025Pct: 1.45,
-  largeBankCrePdnaMedianPct: 1.67,
-  midBankCreConcentrationPct: 289,
-  industryCreConcentrationMedianPct: 200,
-  creLoanGrowth2025Pct: 3.1,
-  adcLoanChange2025Pct: -5.8,
-  sloosCreNetTightenPct: 12,
-  sloosCiNetTightenPct: 8,
-} as const;
-
-/** Latest-quarter dual metric — where stress prints on the bank book */
-export const LOAN_BOOK_STRESS: {
-  category: string;
-  short: string;
-  delinquency: number;
-  chargeOff: number;
-  confidence: Confidence;
-}[] = [
-  {
-    category: "Credit cards",
-    short: "Cards",
-    delinquency: 2.92,
-    chargeOff: 3.84,
-    confidence: "disclosed",
-  },
-  {
-    category: "Other consumer",
-    short: "Other cons.",
-    delinquency: 2.28,
-    chargeOff: 1.17,
-    confidence: "disclosed",
-  },
-  {
-    category: "Residential RE",
-    short: "Resi",
-    delinquency: 1.89,
-    chargeOff: 0.0,
-    confidence: "disclosed",
-  },
-  {
-    category: "Commercial RE",
-    short: "CRE",
-    delinquency: 1.56,
-    chargeOff: 0.17,
-    confidence: "disclosed",
-  },
-  {
-    category: "C&I loans",
-    short: "C&I",
-    delinquency: 1.34,
-    chargeOff: 0.59,
-    confidence: "disclosed",
-  },
-  {
-    category: "Leases",
-    short: "Leases",
-    delinquency: 1.16,
-    chargeOff: 0.37,
-    confidence: "disclosed",
-  },
-  {
-    category: "Agricultural",
-    short: "Ag",
-    delinquency: 1.12,
-    chargeOff: 0.13,
-    confidence: "disclosed",
-  },
-];
-
-/** Quarterly CRE + cards + C&I paths (Fed SA) */
-export const QUARTERLY_STRESS: {
-  quarter: string;
-  label: string;
-  sortKey: number;
-  creDelinq: number;
-  creChargeOff: number;
-  cardsDelinq: number;
-  cardsChargeOff: number;
-  ciDelinq: number;
-  ciChargeOff: number;
-  totalDelinq: number;
-  totalChargeOff: number;
-  confidence: Confidence;
-}[] = [
-  {
-    quarter: "2019Q4",
-    label: "19Q4",
-    sortKey: 2019.75,
-    creDelinq: 0.72,
-    creChargeOff: 0.0,
-    cardsDelinq: 2.62,
-    cardsChargeOff: 3.77,
-    ciDelinq: 1.15,
-    ciChargeOff: 0.36,
-    totalDelinq: 1.4,
-    totalChargeOff: 0.49,
-    confidence: "disclosed",
-  },
-  {
-    quarter: "2021Q4",
-    label: "21Q4",
-    sortKey: 2021.75,
-    creDelinq: 0.72,
-    creChargeOff: 0.02,
-    cardsDelinq: 1.61,
-    cardsChargeOff: 1.63,
-    ciDelinq: 1.02,
-    ciChargeOff: 0.12,
-    totalDelinq: 1.18,
-    totalChargeOff: 0.19,
-    confidence: "disclosed",
-  },
-  {
-    quarter: "2022Q4",
-    label: "22Q4",
-    sortKey: 2022.75,
-    creDelinq: 0.78,
-    creChargeOff: 0.05,
-    cardsDelinq: 2.27,
-    cardsChargeOff: 2.5,
-    ciDelinq: 1.01,
-    ciChargeOff: 0.23,
-    totalDelinq: 1.21,
-    totalChargeOff: 0.33,
-    confidence: "disclosed",
-  },
-  {
-    quarter: "2023Q2",
-    label: "23Q2",
-    sortKey: 2023.25,
-    creDelinq: 1.05,
-    creChargeOff: 0.15,
-    cardsDelinq: 2.77,
-    cardsChargeOff: 3.26,
-    ciDelinq: 1.12,
-    ciChargeOff: 0.31,
-    totalDelinq: 1.35,
-    totalChargeOff: 0.46,
-    confidence: "disclosed",
-  },
-  {
-    quarter: "2023Q4",
-    label: "23Q4",
-    sortKey: 2023.75,
-    creDelinq: 1.28,
-    creChargeOff: 0.26,
-    cardsDelinq: 3.09,
-    cardsChargeOff: 4.17,
-    ciDelinq: 1.22,
-    ciChargeOff: 0.42,
-    totalDelinq: 1.46,
-    totalChargeOff: 0.6,
-    confidence: "disclosed",
-  },
-  {
-    quarter: "2024Q2",
-    label: "24Q2",
-    sortKey: 2024.25,
-    creDelinq: 1.42,
-    creChargeOff: 0.26,
-    cardsDelinq: 3.22,
-    cardsChargeOff: 4.59,
-    ciDelinq: 1.14,
-    ciChargeOff: 0.48,
-    totalDelinq: 1.49,
-    totalChargeOff: 0.66,
-    confidence: "disclosed",
-  },
-  {
-    quarter: "2024Q4",
-    label: "24Q4",
-    sortKey: 2024.75,
-    creDelinq: 1.56,
-    creChargeOff: 0.25,
-    cardsDelinq: 3.08,
-    cardsChargeOff: 4.56,
-    ciDelinq: 1.27,
-    ciChargeOff: 0.52,
-    totalDelinq: 1.54,
-    totalChargeOff: 0.64,
-    confidence: "disclosed",
-  },
-  {
-    quarter: "2025Q2",
-    label: "25Q2",
-    sortKey: 2025.25,
-    creDelinq: 1.57,
-    creChargeOff: 0.18,
-    cardsDelinq: 3.04,
-    cardsChargeOff: 4.21,
-    ciDelinq: 1.28,
-    ciChargeOff: 0.58,
-    totalDelinq: 1.52,
-    totalChargeOff: 0.61,
-    confidence: "disclosed",
-  },
-  {
-    quarter: "2025Q4",
-    label: "25Q4",
-    sortKey: 2025.75,
-    creDelinq: 1.58,
-    creChargeOff: 0.14,
-    cardsDelinq: 2.94,
-    cardsChargeOff: 4.07,
-    ciDelinq: 1.34,
-    ciChargeOff: 0.56,
-    totalDelinq: 1.48,
-    totalChargeOff: 0.58,
-    confidence: "disclosed",
-  },
-  {
-    quarter: "2026Q1",
-    label: "26Q1",
-    sortKey: 2026.0,
-    creDelinq: 1.56,
-    creChargeOff: 0.17,
-    cardsDelinq: 2.92,
-    cardsChargeOff: 3.84,
-    ciDelinq: 1.34,
-    ciChargeOff: 0.59,
-    totalDelinq: 1.48,
-    totalChargeOff: 0.56,
-    confidence: "disclosed",
-  },
-];
-
-/** FDIC-style median CRE PDNA by bank asset size (year-end anchors) */
-export const CRE_PDNA_BY_SIZE: {
-  year: number;
-  label: string;
-  gt100bn: number;
-  bn10to100: number;
-  bn1to10: number;
-  lt1bn: number;
-  confidence: Confidence;
-}[] = [
-  {
-    year: 2022,
-    label: "2022",
-    gt100bn: 0.85,
-    bn10to100: 0.55,
-    bn1to10: 0.48,
-    lt1bn: 0.52,
-    confidence: "estimated",
-  },
-  {
-    year: 2023,
-    label: "2023",
-    gt100bn: 1.35,
-    bn10to100: 0.72,
-    bn1to10: 0.62,
-    lt1bn: 0.65,
-    confidence: "estimated",
-  },
-  {
-    year: 2024,
-    label: "2024",
-    gt100bn: 1.92,
-    bn10to100: 0.95,
-    bn1to10: 0.78,
-    lt1bn: 0.8,
-    confidence: "disclosed",
-  },
-  {
-    year: 2025,
-    label: "2025",
-    gt100bn: 1.67,
-    bn10to100: 0.88,
-    bn1to10: 0.75,
-    lt1bn: 0.78,
-    confidence: "disclosed",
-  },
-];
-
-/** Median CRE loans / (T1 capital + ACL) % — FDIC 2026 Risk Review */
-export const CRE_CONCENTRATION: {
-  cohort: string;
-  short: string;
-  concentrationPct: number;
-  confidence: Confidence;
-}[] = [
-  {
-    cohort: "Industry median",
-    short: "Industry",
-    concentrationPct: 200,
-    confidence: "disclosed",
-  },
-  {
-    cohort: "$10B–$100B assets",
-    short: "$10–100B",
-    concentrationPct: 289,
-    confidence: "disclosed",
-  },
-  {
-    cohort: "$1B–$10B assets",
-    short: "$1–10B",
-    concentrationPct: 311,
-    confidence: "disclosed",
-  },
-  {
-    cohort: "> $100B assets",
-    short: ">$100B",
-    concentrationPct: 95,
-    confidence: "estimated",
-  },
-  {
-    cohort: "< $1B assets",
-    short: "<$1B",
-    concentrationPct: 175,
-    confidence: "estimated",
-  },
-];
-
-/** CMBS delinquency by property type (%), Trepp / FDIC Risk Review framing */
-export const CMBS_PROPERTY_DELINQ: {
-  year: number;
-  label: string;
-  office: number;
-  multifamily: number;
-  retail: number;
-  industrial: number;
-  hotel: number;
-  overall: number;
-  confidence: Confidence;
-}[] = [
-  {
-    year: 2022,
-    label: "2022",
-    office: 2.8,
-    multifamily: 1.9,
-    retail: 5.4,
-    industrial: 0.6,
-    hotel: 3.2,
-    overall: 2.9,
-    confidence: "estimated",
-  },
-  {
-    year: 2023,
-    label: "2023",
-    office: 6.1,
-    multifamily: 2.8,
-    retail: 6.2,
-    industrial: 0.9,
-    hotel: 4.1,
-    overall: 4.5,
-    confidence: "estimated",
-  },
-  {
-    year: 2024,
-    label: "2024",
-    office: 11.01,
-    multifamily: 4.58,
-    retail: 6.8,
-    industrial: 1.2,
-    hotel: 5.0,
-    overall: 6.57,
-    confidence: "disclosed",
-  },
-  {
-    year: 2025,
-    label: "2025",
-    office: 11.31,
-    multifamily: 6.64,
-    retail: 6.5,
-    industrial: 1.4,
-    hotel: 5.4,
-    overall: 7.3,
-    confidence: "disclosed",
-  },
-];
-
-/** SLOOS net % of banks reporting tighter standards (positive = net tightening) */
-export const SLOOS_TIGHTENING: {
-  quarter: string;
-  label: string;
-  sortKey: number;
-  ci: number;
-  cre: number;
-  confidence: Confidence;
-}[] = [
-  {
-    quarter: "2022Q4",
-    label: "22Q4",
-    sortKey: 2022.75,
-    ci: 45,
-    cre: 52,
-    confidence: "estimated",
-  },
-  {
-    quarter: "2023Q2",
-    label: "23Q2",
-    sortKey: 2023.25,
-    ci: 51,
-    cre: 64,
-    confidence: "estimated",
-  },
-  {
-    quarter: "2023Q4",
-    label: "23Q4",
-    sortKey: 2023.75,
-    ci: 34,
-    cre: 48,
-    confidence: "estimated",
-  },
-  {
-    quarter: "2024Q2",
-    label: "24Q2",
-    sortKey: 2024.25,
-    ci: 16,
-    cre: 28,
-    confidence: "estimated",
-  },
-  {
-    quarter: "2024Q4",
-    label: "24Q4",
-    sortKey: 2024.75,
-    ci: 12,
-    cre: 22,
-    confidence: "estimated",
-  },
-  {
-    quarter: "2025Q2",
-    label: "25Q2",
-    sortKey: 2025.25,
-    ci: 10,
-    cre: 18,
-    confidence: "estimated",
-  },
-  {
-    quarter: "2025Q4",
-    label: "25Q4",
-    sortKey: 2025.75,
-    ci: 9,
-    cre: 15,
-    confidence: "estimated",
-  },
-  {
-    quarter: "2026Q1",
-    label: "26Q1",
-    sortKey: 2026.0,
-    ci: 8,
-    cre: 12,
-    confidence: "estimated",
-  },
-];
-
-/** Delinquency / charge-off multiples — lag proxy (latest) */
-export const STRESS_MULTIPLES = LOAN_BOOK_STRESS.map((r) => ({
-  category: r.category,
-  short: r.short,
-  multiple:
-    r.chargeOff <= 0.005
-      ? r.delinquency > 0
-        ? 99
-        : 0
-      : Math.round((r.delinquency / r.chargeOff) * 10) / 10,
-  delinquency: r.delinquency,
-  chargeOff: r.chargeOff,
-})).sort((a, b) => b.multiple - a.multiple);
-
-export function fmtPct(n: number, digits = 2): string {
-  if (Object.is(n, -0) || Math.abs(n) < 0.005) return "0.00%";
-  return `${n.toFixed(digits)}%`;
-}
-
-export function fmtMultiple(n: number): string {
-  if (n >= 99) return "∞";
-  return `${n.toFixed(1)}×`;
-}
-
-export function fmtPp(n: number, digits = 0): string {
-  const sign = n > 0 ? "+" : "";
-  return `${sign}${n.toFixed(digits)} pp`;
-}
+  "Source: Board of Governors of the Federal Reserve System via FRED (SLOOS, H.8 and charge-off and delinquency releases).";
