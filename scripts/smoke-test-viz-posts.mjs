@@ -105,7 +105,7 @@ const POSTS = [
   },
   {
     slug: "high-hazard-potential-dams-without-emergency-action-plans-2026",
-    marker: "High-hazard dams lacking an EAP",
+    marker: "Emergency plans at high-hazard dams",
     forbidden: "Loading interactive charts",
   },
   {
@@ -125,7 +125,7 @@ const POSTS = [
   },
   {
     slug: "cdc-heat-related-deaths-versus-noaa-extreme-heat-days-2026",
-    marker: "Heat deaths vs CONUS hot-summer footprint",
+    marker: "Heat-related deaths and hot summers",
     forbidden: "Loading interactive charts",
   },
   {
@@ -336,7 +336,7 @@ const POSTS = [
   },
   {
     slug: "imls-library-visits-versus-electronic-circulation-2026",
-    marker: "Visits vs e-circ index",
+    marker: "Library visits and digital lending",
     forbidden: "Loading interactive charts",
   },
   {
@@ -446,7 +446,7 @@ const POSTS = [
   },
   {
     slug: "blast-furnace-vs-eaf-steel-by-country-2026",
-    marker: "Heavy materials · steel route mix",
+    marker: "How each country makes steel",
     forbidden: "Loading interactive charts",
   },
   {
@@ -651,7 +651,7 @@ const POSTS = [
   },
   {
     slug: "pivotal-trial-sites-by-country-2026",
-    marker: "Top-3 country site share",
+    marker: "Where late-stage trials run",
     forbidden: "Loading interactive charts",
   },
   {
