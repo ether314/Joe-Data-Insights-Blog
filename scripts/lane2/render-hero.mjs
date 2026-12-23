@@ -34,6 +34,7 @@ const iceData = await load("sea-ice");
 const degreeData = await load("degrees");
 const householdData = await load("households");
 const movingData = await load("moving");
+const banknoteData = await load("banknotes");
 const applicationData = await load("applications");
 const contractData = await load("contract-months");
 const recallData = await load("product-recalls");
@@ -317,7 +318,16 @@ const applicationHero = () => {
   return frame("Filings Up, Payroll Plans Flat", "U.S. business applications, 2005 to 2025", [["All applications", BLUE], ["With planned wages", ORANGE]], body);
 };
 
+const banknoteHero = () => {
+  const rows = banknoteData.YEARS;
+  const max = Math.max(...rows.map((r) => r.count.d100));
+  const line = (key, color) => `<polyline fill="none" stroke="${color}" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" points="${rows.map((r, i) => `${(LEFT + (i * WIDTH) / (rows.length - 1)).toFixed(1)},${(BOTTOM - (r.count[key] / max) * (BOTTOM - TOP - 30)).toFixed(1)}`).join(" ")}"/>`;
+  const body = `${line("d100", BLUE)}${line("d1", ORANGE)}${text(LEFT + 30, BOTTOM + 44, "2005", 24, MUTED)}${text(LEFT + WIDTH - 30, BOTTOM + 44, "2025", 24, MUTED)}`;
+  return frame("Hundreds Pass Ones", "Billions of U.S. notes in circulation, 2005 to 2025", [["$100 bills", BLUE], ["$1 bills", ORANGE]], body);
+};
+
 const HEROES = {
+  "finance-more-100-dollar-bills-than-1-dollar-bills": banknoteHero,
   "economics-record-business-applications-fewer-planned-wages": applicationHero,
   "economics-americans-moving-rate-record-low": movingHero,
   "economics-average-us-household-smallest-since-1940": householdHero,

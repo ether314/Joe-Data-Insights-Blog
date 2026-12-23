@@ -103,4 +103,6 @@ NODE_OPTIONS="--import $PWD/scripts/lane2/use-system-chromium.mjs" node scripts/
   Columns in its hero are survey years; the 1970s gap years are simply absent.
 - Batch 18 (hourly round): one post, business applications (Census BFS).
   Annual totals are sums of unadjusted months.
+- Batch 19 (hourly round): one post, U.S. banknotes by denomination (Federal
+  Reserve tables; needs `pdftotext` for the overseas estimate).
 - Before each batch: merge `master` and read `docs/fact-check-log.md` (lane 3).
