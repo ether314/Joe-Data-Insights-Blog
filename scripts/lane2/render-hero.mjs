@@ -1,0 +1,228 @@
+/**
+ * Renders the lane 2 hero images (1600x900 PNG) from the generated data modules.
+ * Listing thumbnails crop the sides, so text and marks stay in the middle 900px.
+ *
+ *   node --experimental-strip-types scripts/lane2/render-hero.mjs
+ */
+import fs from "node:fs";
+import path from "node:path";
+import { chromium } from "playwright";
+import { REPO_ROOT } from "./lib.mjs";
+
+const load = (name) => import(path.join(REPO_ROOT, "src/data/lane2", `${name}.data.ts`));
+const asteroids = await load("asteroid-passes");
+const quakes = await load("earthquake-counts");
+const migration = await load("irs-migration");
+const overdose = await load("overdose-deaths");
+const customs = await load("customs-duties");
+const noise = await load("noise-complaints");
+const floods = await load("flood-days");
+const recalls = await load("vehicle-recalls");
+const planets = await load("exoplanets");
+
+const BLUE = "#4f9be8";
+const ORANGE = "#f47230";
+const INK = "#f8fafc";
+const MUTED = "#a7b4c8";
+const LEFT = 350;
+const WIDTH = 900;
+const TOP = 340;
+const BOTTOM = 790;
+
+const text = (x, y, value, size, fill = INK, extra = "") => `<text x="${x}" y="${y}" font-size="${size}" fill="${fill}" text-anchor="middle" ${extra}>${value}</text>`;
+const serif = `font-family="Georgia, 'Times New Roman', serif" font-weight="700"`;
+
+function frame(title, subtitle, legend, body) {
+  const keys = legend
+    .map(([label, color], i) => {
+      const x = 800 + (i - (legend.length - 1) / 2) * 360;
+      return `<circle cx="${x - 140}" cy="278" r="9" fill="${color}"/><text x="${x - 122}" y="286" font-size="24" fill="${MUTED}">${label}</text>`;
+    })
+    .join("");
+  return `<!doctype html><meta charset="utf-8"><body style="margin:0"><svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="'Segoe UI', Inter, Arial, sans-serif">
+  <defs><radialGradient id="bg" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#16233b"/><stop offset="1" stop-color="#080e1a"/></radialGradient></defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  ${text(800, 130, title, 66, INK, serif)}
+  ${text(800, 200, subtitle, 30, MUTED)}
+  ${keys}${body}</svg></body>`;
+}
+
+function asteroidHero() {
+  const year = asteroids.HEADLINE.focusYear;
+  const day = (iso) => (Date.parse(iso) - Date.parse(`${year}-01-01`)) / 86_400_000;
+  const dots = asteroids.FOCUS_PASSES.map((p) => {
+    const x = LEFT + (day(p.date) / 365) * WIDTH;
+    const y = BOTTOM - p.ld * (BOTTOM - TOP);
+    return `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(3 + Math.sqrt(p.sizeM) * 2.3).toFixed(1)}" fill="${p.lead < 0 ? ORANGE : BLUE}" fill-opacity="0.88" stroke="#080e1a" stroke-width="1.5"/>`;
+  }).join("");
+  const axes = `<line x1="${LEFT}" x2="${LEFT + WIDTH}" y1="${TOP}" y2="${TOP}" stroke="${MUTED}" stroke-width="2" stroke-dasharray="10 8"/>
+    ${text(800, TOP - 12, "Moon's distance", 24, MUTED)}
+    <rect x="${LEFT}" y="${BOTTOM}" width="${WIDTH}" height="10" rx="5" fill="#2f7d63"/>
+    ${text(800, BOTTOM + 44, `Earth · January to December ${year}`, 24, MUTED)}`;
+  return frame(
+    "Closer Than the Moon",
+    `${asteroids.HEADLINE.passes} known asteroid passes in ${year}, through December 22`,
+    [["Seen only afterwards", ORANGE], ["Seen that day or earlier", BLUE]],
+    axes + dots,
+  );
+}
+
+function quakeHero() {
+  const { ANNUAL, HEADLINE } = quakes;
+  const max = Math.max(...ANNUAL.map((y) => y.m25 / HEADLINE.early.m25));
+  const x = (i) => LEFT + (i / (ANNUAL.length - 1)) * (WIDTH - 110);
+  const y = (v) => BOTTOM - (v / max) * (BOTTOM - TOP);
+  const line = (key, color) => `<polyline fill="none" stroke="${color}" stroke-width="7" stroke-linejoin="round" points="${ANNUAL.map((row, i) => `${x(i).toFixed(1)},${y(row[key] / HEADLINE.early[key]).toFixed(1)}`).join(" ")}"/>`;
+  const last = ANNUAL.at(-1);
+  const ratio = (key) => HEADLINE.recent[key] / HEADLINE.early[key];
+  const end = (key, color) => text(x(ANNUAL.length - 1) + 60, y(ratio(key)) + 12, `${ratio(key).toFixed(1)}×`, 36, color, `font-weight="700"`);
+  const axes = `<line x1="${LEFT}" x2="${LEFT + WIDTH}" y1="${BOTTOM}" y2="${BOTTOM}" stroke="#34435f" stroke-width="2"/>
+    <line x1="${LEFT}" x2="${LEFT + WIDTH - 110}" y1="${y(1)}" y2="${y(1)}" stroke="${MUTED}" stroke-width="2" stroke-dasharray="10 8"/>
+    ${text(LEFT + 30, BOTTOM + 44, ANNUAL[0].year, 24, MUTED)}${text(x(ANNUAL.length - 1), BOTTOM + 44, last.year, 24, MUTED)}
+    ${text(800, BOTTOM + 44, `Labels: ${HEADLINE.recentLabel} average`, 24, MUTED)}`;
+  return frame(
+    "More Quakes, or Better Ears?",
+    "Recorded earthquakes per year, relative to the 1973–1982 average",
+    [["Magnitude 2.5 and up", BLUE], ["Magnitude 6 and up", ORANGE]],
+    axes + line("m25", BLUE) + line("m6", ORANGE) + end("m25", BLUE) + end("m6", ORANGE),
+  );
+}
+
+function migrationHero() {
+  const { YEARS, STATES, HEADLINE } = migration;
+  const values = STATES.FL.map(([inR, outR]) => inR - outR);
+  const max = Math.max(...values);
+  const slot = WIDTH / values.length;
+  const bars = values
+    .map((v, i) => {
+      const height = (v / max) * (BOTTOM - TOP - 50);
+      const x = LEFT + i * slot + 7;
+      const isKey = v === max || i === values.length - 1;
+      const label = isKey ? text(x + (slot - 14) / 2, BOTTOM - height - 14, `${Math.round(v / 1000)}k`, 34, INK, `font-weight="700"`) : "";
+      return `<rect x="${x}" y="${BOTTOM - height}" width="${slot - 14}" height="${height}" rx="6" fill="${i === values.length - 1 ? ORANGE : BLUE}"/>${label}`;
+    })
+    .join("");
+  const axes = `${text(LEFT + slot / 2 + 20, BOTTOM + 44, YEARS[0], 24, MUTED)}${text(LEFT + WIDTH - slot / 2 - 20, BOTTOM + 44, HEADLINE.latestYear, 24, MUTED)}`;
+  return frame(
+    "Florida’s Surge Has Cooled",
+    "Net households gained from other states, by pair of tax-filing years",
+    [["Earlier years", BLUE], [HEADLINE.latestYear, ORANGE]],
+    bars + axes,
+  );
+}
+
+function overdoseHero() {
+  const { SERIES, HEADLINE } = overdose;
+  const max = HEADLINE.peak.predicted;
+  const x = (i) => LEFT + (i / (SERIES.length - 1)) * (WIDTH - 90);
+  const y = (v) => BOTTOM - (v / max) * (BOTTOM - TOP - 30);
+  const points = SERIES.map((row, i) => `${x(i).toFixed(1)},${y(row.predicted).toFixed(1)}`).join(" ");
+  const mark = (row, dy, color) => {
+    const i = SERIES.findIndex((s) => s.month === row.month);
+    return `<circle cx="${x(i)}" cy="${y(row.predicted)}" r="9" fill="${color}"/>${text(x(i), y(row.predicted) + dy, `${Math.round(row.predicted / 1000)}k`, 34, INK, `font-weight="700"`)}`;
+  };
+  const body = `<line x1="${LEFT}" x2="${LEFT + WIDTH}" y1="${BOTTOM}" y2="${BOTTOM}" stroke="#34435f" stroke-width="2"/>
+    <line x1="${LEFT}" x2="${LEFT + WIDTH}" y1="${y(HEADLINE.y2019.predicted)}" y2="${y(HEADLINE.y2019.predicted)}" stroke="${ORANGE}" stroke-width="3" stroke-dasharray="10 8"/>
+    ${text(LEFT + 90, y(HEADLINE.y2019.predicted) - 14, "2019 level", 24, ORANGE)}
+    <polyline fill="none" stroke="${BLUE}" stroke-width="8" stroke-linejoin="round" points="${points}"/>
+    ${mark(HEADLINE.peak, -22, INK)}${mark(HEADLINE.latest, 56, BLUE)}
+    ${text(LEFT + 30, BOTTOM + 44, SERIES[0].month.slice(0, 4), 24, MUTED)}${text(x(SERIES.length - 1), BOTTOM + 44, HEADLINE.latest.month.slice(0, 4), 24, MUTED)}`;
+  return frame("Down From When?", "U.S. drug overdose deaths in the previous 12 months", [], body);
+}
+
+function tariffHero() {
+  const rows = customs.MONTHS.filter((m) => m.month >= "2024-01");
+  const up = Math.max(...rows.map((m) => m.gross));
+  const down = Math.max(...rows.map((m) => m.refunds));
+  const scale = (BOTTOM - TOP) / (up + down);
+  const zero = TOP + up * scale;
+  const slot = WIDTH / rows.length;
+  const bars = rows
+    .map((m, i) => {
+      const x = (LEFT + i * slot + 2).toFixed(1);
+      const w = (slot - 4).toFixed(1);
+      return `<rect x="${x}" y="${zero - m.gross * scale}" width="${w}" height="${m.gross * scale}" rx="3" fill="${BLUE}"/><rect x="${x}" y="${zero + 2}" width="${w}" height="${m.refunds * scale}" rx="3" fill="${ORANGE}"/>`;
+    })
+    .join("");
+  const body = `${bars}<line x1="${LEFT}" x2="${LEFT + WIDTH}" y1="${zero}" y2="${zero}" stroke="${MUTED}" stroke-width="2"/>
+    ${text(LEFT + 36, BOTTOM + 44, "2024", 24, MUTED)}${text(LEFT + WIDTH - 40, BOTTOM + 44, "Nov 2026", 24, MUTED)}`;
+  return frame("Collected, Then Returned", "U.S. customs duties by month", [["Collected", BLUE], ["Refunded", ORANGE]], body);
+}
+
+function noiseHero() {
+  const rows = noise.ANNUAL;
+  const max = Math.max(...rows.map((r) => r.total));
+  const slot = WIDTH / rows.length;
+  const bars = rows
+    .map((r, i) => {
+      const x = (LEFT + i * slot + 4).toFixed(1);
+      const w = (slot - 8).toFixed(1);
+      const h = (v) => (v / max) * (BOTTOM - TOP - 20);
+      const rest = h(r.total - r.top1);
+      return `<rect x="${x}" y="${BOTTOM - rest}" width="${w}" height="${rest}" rx="3" fill="${BLUE}"/><rect x="${x}" y="${BOTTOM - rest - h(r.top1) - 2}" width="${w}" height="${h(r.top1)}" rx="3" fill="${ORANGE}"/>`;
+    })
+    .join("");
+  const body = `${bars}${text(LEFT + 30, BOTTOM + 44, rows[0].year, 24, MUTED)}${text(LEFT + WIDTH - 36, BOTTOM + 44, `${rows.at(-1).year}*`, 24, MUTED)}
+    ${text(800, BOTTOM + 44, "*to early December 22", 24, MUTED)}`;
+  return frame("What One Address Can Do", "New York City noise complaints per year", [["All other addresses", BLUE], ["Busiest single address", ORANGE]], body);
+}
+
+function columns(rows, parts, labels) {
+  const max = Math.max(...rows.map((r) => parts.reduce((s, [key]) => s + r[key], 0)));
+  const slot = WIDTH / rows.length;
+  const bars = rows
+    .map((r, i) => {
+      let base = BOTTOM;
+      return parts
+        .map(([key, color]) => {
+          const h = (r[key] / max) * (BOTTOM - TOP - 20);
+          base -= h;
+          return `<rect x="${(LEFT + i * slot + 1.5).toFixed(1)}" y="${base.toFixed(1)}" width="${(slot - 3).toFixed(1)}" height="${h.toFixed(1)}" fill="${color}"/>`;
+        })
+        .join("");
+    })
+    .join("");
+  return `${bars}${text(LEFT + 30, BOTTOM + 44, labels[0], 24, MUTED)}${text(LEFT + WIDTH - 30, BOTTOM + 44, labels[1], 24, MUTED)}`;
+}
+
+function floodHero() {
+  const rows = floods.ANNUAL;
+  return frame("The Tide Keeps Crossing", "Average high tide flood days a year at long-record U.S. gauges", [], columns(rows, [["total", BLUE]], [rows[0].year, rows.at(-1).year]));
+}
+
+function recallHero() {
+  const { HEADLINE } = recalls;
+  const row = (y, label, share, color) => {
+    const w = share * WIDTH;
+    return `${text(800, y - 24, label, 30, MUTED)}<rect x="${LEFT}" y="${y}" width="${WIDTH}" height="96" rx="8" fill="#22304a"/><rect x="${LEFT}" y="${y}" width="${Math.max(w, 8)}" height="96" rx="8" fill="${color}"/>${text(Math.min(LEFT + w + 70, LEFT + WIDTH - 70), y + 66, `${Math.round(share * 100)}%`, 52, INK, `font-weight="700"`)}`;
+  };
+  const body = row(380, "Share of recall campaigns", 0.01, BLUE) + row(600, "Share of vehicles listed", HEADLINE.top1.affected / HEADLINE.affected, ORANGE);
+  return frame("A Few Filings, Most of the Cars", `The largest 1% of U.S. vehicle recalls, ${recalls.FROM}–${recalls.TO}`, [], body);
+}
+
+function planetHero() {
+  const rows = planets.ANNUAL.filter((r) => r.year >= 1995).map((r) => ({ ...r, rest: r.total - r.Transit }));
+  return frame("Found One Way", "Confirmed exoplanets by discovery year", [["Transit method", BLUE], ["All other methods", ORANGE]], columns(rows, [["Transit", BLUE], ["rest", ORANGE]], [rows[0].year, rows.at(-1).year]));
+}
+
+const HEROES = {
+  "global-systems-high-tide-flood-days-us-tide-gauges": floodHero,
+  "transport-logistics-vehicle-recalls-one-percent-of-campaigns": recallHero,
+  "technology-how-exoplanets-were-found": planetHero,
+  "health-economics-us-overdose-deaths-below-2019": overdoseHero,
+  "economics-us-tariff-collections-and-refunds-2025-2026": tariffHero,
+  "real-estate-new-york-noise-complaints-one-address": noiseHero,
+  "technology-asteroids-closer-than-the-moon": asteroidHero,
+  "global-systems-are-earthquakes-getting-more-frequent": quakeHero,
+  "economics-irs-state-income-migration-2011-2024": migrationHero,
+};
+
+const browser = await chromium.launch();
+const page = await browser.newPage({ viewport: { width: 1600, height: 900 } });
+for (const [name, render] of Object.entries(HEROES)) {
+  await page.setContent(render());
+  const file = path.join(REPO_ROOT, "public/images", `${name}-hero.png`);
+  await page.screenshot({ path: file });
+  console.log(path.relative(REPO_ROOT, file), fs.statSync(file).size);
+}
+await browser.close();
