@@ -754,6 +754,17 @@ Seventeenth round (older posts):
 | construction-sand-extraction-and-trade-2026 | fixable, wrong European values and unsourced scores | rebuilt from WITS trade data and USGS |
 | office-vacancy-versus-conversion-pipelines-2026 | fabricated ratio built on estimates | rewritten from RentCafe and Cushman & Wakefield |
 
+Eighteenth round (older posts):
+
+| Post | Verdict | Action |
+| --- | --- | --- |
+| subsidy-cost-per-converted-apartment-2026 | fixable, Washington figure badly wrong | rebuilt from NYC, DC and Calgary documents |
+| veterinary-antibiotic-sales-vs-human-use-2026 | fixable, old editions and wrong series | rebuilt from EMA and FDA publications |
+| ev-electricity-cost-per-mile-versus-gasoline-cost-per-mile-2026 | fixable, estimated regional prices | rebuilt from EIA and AFDC prices |
+| institutional-share-of-single-family-rentals-2026 | fixable, unsupported ZIP chart and national share | rebuilt from GAO-24-106643 |
+| jail-adp-versus-property-crime-after-2019-2026 | fixable, wrong crime rates, headline reverses | rebuilt from BJS and FBI publications |
+| us-farmland-values-usda-nass-2026 | fixable, wrong older values | rebuilt from NASS Land Values 2026 |
+
 Also rewrote the key takeaways on seven earlier corrected posts, which still showed the old figures.
 
 132 near-duplicate sequel posts were redirected (301, firebase.json) into the 20 main articles, with the owner's approval.
