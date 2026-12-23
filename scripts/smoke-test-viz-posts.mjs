@@ -651,12 +651,12 @@ const POSTS = [
   },
   {
     slug: "demographic-cash-flows-research-2026",
-    marker: "Demographic cash flows — age, migration, and money",
+    marker: "Age, pensions and money sent home",
     forbidden: "Loading interactive charts",
   },
   {
     slug: "measurement-science-research-2026",
-    marker: "Where progress is funded and published",
+    marker: "Where research is funded and published",
     forbidden: "Loading interactive charts",
   },
   {

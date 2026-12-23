@@ -9479,94 +9479,95 @@ Related reading: [natural graphite mine concentration](/blog/natural-graphite-mi
     id: "demographic-cash-flows-research-2026",
     slug: "demographic-cash-flows-research-2026",
     title:
-      "Charted: Aging Hosts Run 16% of GDP on Pensions While Remittances Hit $685B",
+      "Charted: Japan's Old-Age Ratio Is Nine Times Nigeria's",
     excerpt:
-      "Italy’s public pensions exceed 16% of GDP; Tajikistan’s remittances equal 45% of GDP. Working-age migrants sit between those ledgers — funding host social insurance while sending $685B to younger origin economies.",
-    content: `Age structure is usually treated as a soft background variable — something demographers chart and finance ministries footnote. The money says otherwise. In **2024**, officially recorded remittances to low- and middle-income countries (LMICs) reached about **$685 billion**, up **5.8%** after a sluggish **1.2%** in 2023, per the World Bank’s Migration and Development Brief 41. Those dollars are overwhelmingly earned by **working-age migrants** in labor markets that are themselves aging. On the other side of the ledger, public cash pensions already absorb **more than 16% of GDP** in Italy and Greece and about **8.1%** on average across the OECD — while Japan’s old-age dependency ratio (people **65+** per **100** aged **15–64**) sits near **51**, versus roughly **6** in Nigeria.
+      "Japan has 51 people aged 65 and over for every 100 of working age, Nigeria 5. Migrants sent an estimated $685 billion to poorer countries in 2024.",
+    content: `In 2024 Japan had **51** people aged 65 and over for every 100 people aged 15 to 64. Nigeria had **6**. Age shapes how much a country spends on pensions. Separately, money sent home by migrants is large for some younger economies.
 
-This post asks a single systems question: **how do age and migration show up in money flows?** The interactive dashboard above maps the answer across five panels — a dependency×remittance scatter, aging cohort paths, ranked dependence metrics, bilateral corridors, and the labor-market engines that push remittance totals. It is deliberately *not* a remake of our [global remittance corridors](/blog/global-remittance-corridors-2026) piece, which ranks country-pair pipes. Here the unit of analysis is the **demographic wedge**: aging hosts with heavy pension bills, younger origins with remittance-heavy current accounts, and the working-age people who move between them.
+## Old age in 2024
 
-## The two-ledger problem
+| Country | People 65+ per 100 aged 15-64 |
+| --- | ---: |
+| Japan | 50.7 |
+| Italy | 38.8 |
+| Greece | 38.1 |
+| Germany | 36.9 |
+| France | 36.1 |
+| United Kingdom | 30.8 |
+| United States | 27.7 |
+| China | 21.2 |
+| Mexico | 12.3 |
+| India | 10.5 |
+| Philippines | 8.2 |
+| Pakistan | 7.3 |
+| Tajikistan | 6.4 |
+| Nigeria | 5.5 |
 
-Put the cross-section on one screen and the map splits cleanly:
+## Looking ahead to 2050
 
-| Economy | Old-age dependency (~2024) | Remittances / GDP | Public pensions / GDP |
-| --- | ---: | ---: | ---: |
-| Japan | 51 | ~0.1% | 9.3% |
-| Italy | 39 | ~0.5% | 16.3% |
-| Germany | 37 | ~0.5% | 10.4% |
-| United States | 29 | ~0.03% | 7.1% |
-| Mexico | 12 | 3.7% | 3.1% |
-| India | 11 | 3.4% | — |
-| Philippines | 9 | 8.5% | — |
-| Tajikistan | 7 | **45%** | — |
-| Nigeria | 6 | ~4% | — |
+| Country | 2024 | 2050, projected |
+| --- | ---: | ---: |
+| Japan | 50.7 | 73.1 |
+| Italy | 38.8 | 70.4 |
+| Germany | 36.9 | 53.5 |
+| United States | 27.7 | 37.9 |
+| Mexico | 12.3 | 25.9 |
+| India | 10.5 | 21.7 |
+| Nigeria | 5.5 | 7.0 |
 
-Aging hosts run large **public** intergenerational transfers (pensions). Remittance origins run large **private** cross-border transfers (diaspora cash). A migrant of working age in the United States, Gulf, or EU can contribute payroll taxes or consumption taxes in the host economy **and** send remittances that finance consumption, housing, and education in the origin household. Those are not the same fiscal instrument — remittances are private — but they are the same demographic fact: **prime-age labor is scarce where populations are old and abundant where populations are young**, and money follows that scarcity.
+## Pension spending
 
-For the US side of the pension ledger, our [Social Security trust-fund depletion path](/blog/us-social-security-trust-fund-depletion-path-2026) puts a clock on the on-budget story: combined OASDI reserves deplete in **2034** under intermediate assumptions, with about **81%** of scheduled benefits payable thereafter. Immigration assumptions are already baked into the Trustees’ demography; the remittance map is the *origin-country* twin of that same working-age mobility.
+| Area | Pension spending in 2024, % of GDP |
+| --- | ---: |
+| Italy | 15.8 |
+| France | 15.0 |
+| Greece | 14.1 |
+| European Union | 12.6 |
+| Germany | 11.7 |
 
-## Remittances are the largest private external flow
+These are Eurostat figures. Other bodies define pension spending differently, so do not compare them with numbers from another source.
 
-Brief 41’s scale comparison still startles people who think of remittances as a niche development topic. At **$685 billion**, LMIC remittances exceed **FDI (~$470 billion)** and more than triple **ODA (~$210 billion)** in the same narrative comparison. Over the past decade remittances rose roughly **57%** while FDI to LMICs fell about **41%**. That ordering matters for macro stability: remittances are often **counter-cyclical for families** (workers send more when home conditions worsen) while FDI retreats when risk premia rise.
+## Money sent home
 
-Recipient concentration and dependence tell different stories:
+Low- and middle-income countries received an estimated **US$685 billion** from migrants in 2024, according to a World Bank estimate made in December 2024. Over the previous decade these flows rose 57% while foreign direct investment fell 41%.
 
-- **Dollar volume:** India (**$129B**), Mexico (**$68B**), China (**$48B**), Philippines (**$40B**), Pakistan (**$33B**)
-- **GDP share:** Tajikistan (**45%**), Tonga (**38%**), Nicaragua and Lebanon (**27%** each)
+| Year | US$ billion |
+| --- | ---: |
+| 2017 | 465 |
+| 2018 | 510 |
+| 2019 | 536 |
+| 2020 | 530 |
+| 2021 | 587 |
+| 2022 | 640 |
+| 2023 | 647 |
+| 2024 (estimate) | 685 |
 
-India can absorb a Gulf oil shock better than Tajikistan can absorb a Russian labor-market shock — even if India’s absolute inflow is twenty times larger. The dashboard’s “Dependence ranks” panel lets you toggle **remit/GDP**, **inflow $**, and **pension/GDP** so those three rankings never get conflated.
+For a few economies this money is very large next to the size of the economy.
 
-## Corridors are the plumbing; age is the pressure
+| Country | Money received in 2024, % of GDP |
+| --- | ---: |
+| Tajikistan | 47.2 |
+| Tonga | 39.1 |
+| Nicaragua | 26.6 |
+| Lebanon | 22.6 |
+| Pakistan | 9.4 |
+| Nigeria | 8.8 |
+| Philippines | 8.7 |
 
-Bilateral corridors from the KNOMAD matrix still matter as the physical pipes. **United States → Mexico (~$52B)** remains the world’s largest country-pair flow, ahead of **UAE → India (~$20B)** and **US → Philippines (~$15B)**. Corridor analysis is how you see border enforcement, Gulf visa rules, and payment-rail costs move dollars faster than headline recipient totals.
+## What this does not show
 
-But corridors alone under-explain *why* the flows persist. UN World Population Prospects paths show Japan, Italy, and Germany climbing toward old-age dependency ratios of **55–75** by **2050**, while Mexico, India, and Nigeria remain far flatter. Host labor markets pull working-age migrants to fill care, construction, logistics, and services gaps; origin households receive the wage surplus. The World Bank’s People Move analysis of US employment after COVID makes the engine visible: **foreign-born employment** recovered to about **11% above** its February 2020 level while **native-born employment** merely returned to flat — a labor-composition shift that supported remittance strength into Latin America and the Caribbean.
+The data here do not trace where each payment came from, so they do not show that older countries are the main source of this money. The total also includes money received by China, which is aging quickly.
 
-## Pensions are the host-side cash flow
+## Sources
 
-OECD Pensions at a Glance puts public cash old-age and survivors’ benefits at an average **8.1% of GDP** in the latest print, up from **6.7%** in 2000. Italy and Greece exceed **16%**. Japan prints about **9.3%** despite (or because of) the world’s most advanced aging profile. Mexico sits near **3%** — a youngish age structure *and* a thinner public pension promise.
+World Bank: [remittance flows in 2024](https://blogs.worldbank.org/en/peoplemove/in-2024--remittance-flows-to-low--and-middle-income-countries-ar); [old-age ratios](https://api.worldbank.org/v2/country/JPN;ITA;DEU;FRA;USA;GBR;CHN;MEX;IND;PHL;PAK;NGA;TJK;NIC;LBN;ARE;TON;GRC/indicator/SP.POP.DPND.OL?source=2&format=json&date=2000:2024&per_page=2000); [money received as a share of GDP](https://api.worldbank.org/v2/country/JPN;ITA;DEU;FRA;USA;GBR;CHN;MEX;IND;PHL;PAK;NGA;TJK;NIC;LBN;ARE;TON;GRC/indicator/BX.TRF.PWKR.DT.GD.ZS?source=2&format=json&date=2000:2024&per_page=2000); [population projections](https://api.worldbank.org/v2/country/JPN;ITA;DEU;MEX;IND;NGA;USA/indicator/SP.POP.65UP.TO;SP.POP.1564.TO?source=40&format=json&date=2035:2050&per_page=2000). Eurostat: [pension expenditure](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/spr_exp_pens?format=JSON&lang=en&unit=PC_GDP&spdepb=TOTAL&spdepm=TOTAL&geo=IT&geo=EL&geo=DE&geo=FR&geo=EU27_2020&sinceTimePeriod=2021).
 
-Read those percentages beside remittance dependence and the asymmetry sharpens. An Italian or Japanese finance ministry worries about **replacement rates, retirement ages, and contribution bases**. A Tajik or Salvadoran finance ministry worries about **exchange rates, Gulf/US payrolls, and remittance fee corridors**. Both are demographic cash-flow problems. Only one usually appears in G7 communiqués as “aging”; the other appears as “migration and development.”
-
-US politics often splits the same coin into hostile narratives — “immigrants strain entitlements” versus “immigrants save Social Security” — without looking at the joint map. Payroll contributions from working-age immigrants can widen the contribution base even as remittance outflows leave the US current account. Those effects are not contradictory; they are **two simultaneous cash flows from one cohort**.
-
-## What the scatter plot is really saying
-
-The age×remittance scatter is the post’s thesis in one frame. Aging hosts cluster toward **high old-age dependency** and **near-zero remittance/GDP**. Remittance-dependent origins cluster toward **low old-age dependency** and **high remittance/GDP**. Bridge economies (US, China, UAE) sit in between — large absolute remittance *outflows* or mixed inflows, intermediate age structures, and (for the US) material public pension spending.
-
-Three policy mistakes follow from ignoring that geometry:
-
-1. **Treating remittances as aid substitutes.** They are private household transfers. They can finance schooling and buffer shocks, but they do not replace public health systems or pension promises — a point that also sits beside our [OECD DAC aid drop](/blog/oecd-dac-oda-first-drop-2024) and [migration–humanitarian funding gap](/blog/migration-humanitarian-research-2026) posts.
-2. **Treating migration as only a border stock.** Hosting refugees and employing labor migrants are different legal categories with different cash signatures. Forced-displacement funding is collapsing while remittance pipes remain resilient — opposite stress tests on the global system.
-3. **Treating pensions as closed national accounts.** In open labor markets, contribution bases and remittance outflows co-move with immigration policy. Closing a border changes both ledgers, not one.
-
-## Caveats
-
-- **Remittance totals are official-channel lower bounds.** Brief 41 is explicit that informal flows mean true remittances exceed the recorded **$685B**.
-- **Bilateral corridor dollars** (KNOMAD 2021 matrix) are model estimates and are not perfectly contemporaneous with 2024 recipient totals — use them for *ranking pipes*, not for precise YoY corridor growth.
-- **Old-age dependency paths** use UN WPP 2024 anchors; intermediate and projection years in the dashboard are interpolated/illustrative for trend shape.
-- **Public pension % GDP** comes from OECD latest-available prints (country years differ: often 2019–2023). Cross-country levels are comparable in spirit, not in identical fiscal years.
-- **Remittance/GDP ratios** for large economies (India, Mexico) look “small” even when absolute dollars are huge — dependence and volume must stay separate.
-- **UAE and other Gulf hosts** have extremely low measured old-age dependency partly because of temporary working-age migrant stocks — demography here is a labor-import statistic as much as a fertility statistic.
-- **US employment indices** follow the World Bank narrative (foreign-born ~11% above Feb 2020); treat the annual path as illustrative around that disclosed endpoint.
-
-## Methodology
-
-Country profiles combine UN WPP 2024 old-age dependency and median age with World Bank / Brief 41 remittance inflows and GDP shares, plus OECD Pensions at a Glance public pension expenditure where available. LMIC remittance totals and the FDI/ODA comparison follow Brief 41. Corridor rankings follow the KNOMAD bilateral remittance matrix as cited in World Bank People Move explainers. US OASDI depletion year (**2034**) is from the SSA 2025 Trustees Report intermediate assumptions. Role labels (aging-host / remittance-origin / bridge) are editorial for visualization, not official World Bank categories.
-
-## Bottom line
-
-Demographic cash flows are not a metaphor. They are the joint pattern of **pension shares of GDP in old countries** and **remittance shares of GDP in young ones**, linked by working-age migrants who earn in one place and send to another. **$685 billion** in LMIC remittances, a **US→Mexico $52B** top corridor, Italy’s **~16% of GDP** public pensions, and Japan’s **~51** old-age dependency ratio belong on the same dashboard. Until age structure and migration money are read together, policy will keep debating borders and entitlements as if they were separate planets.
-
-Related reading: [Global remittance corridors](/blog/global-remittance-corridors-2026) and [US Social Security trust-fund depletion](/blog/us-social-security-trust-fund-depletion-path-2026).
-
-**Correction, December 23, 2026:** earlier old-age dependency ratios ran high for several countries (Japan was shown as 54). They now match the World Bank's 2024 series.`,
+**Corrected December 23, 2026:** an earlier version had wrong remittance totals for 2017 to 2022, several stale country figures and wrong 2050 projections.`,
     category: "Global Systems",
     themeId: "demographic-cash-flows",
-    imageUrl: "/images/global-systems-demographic-cash-flows-research-2026-hero.png",
+    imageUrl: "/images/global-systems-demographic-cash-flows-research-2026-v2-hero.png",
     imageAlt:
-      "Dark navy data visualization of remittance arcs from aging host economies to younger origin countries with age-structure motifs",
+      "Bar chart of old-age ratios by country in 2024",
     publishedAt: "2026-08-01T10:00:00Z",
     updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
@@ -9577,108 +9578,71 @@ Related reading: [Global remittance corridors](/blog/global-remittance-corridors
     id: "measurement-science-research-2026",
     slug: "measurement-science-research-2026",
     title:
-      "Charted: US + China Fund 57% of Global R&D — Science Concentrates",
+      "Charted: The U.S. and China Do 57% of the World's Research Spending",
     excerpt:
-      "Global GERD reached about $3.1T PPP in 2022. The US (30%) and China (27%) together hold 57%; the top eight economies hold 82%. Six countries produce more than half of S&E publications — China leads volume since 2016.",
-    content: `Science is often narrated as a borderless commons — open journals, shared methods, collaborative labs. The **funding and publication ledgers** tell a tighter story. In 2022, gross domestic expenditure on R&D (GERD) across the OECD-coverage world totaled about **$3.1 trillion** in purchasing-power-parity dollars. The United States performed **30%** of that stack and China **27%**. Together, the two largest systems fund **57%** of measured global research. The top eight individual performers — adding Japan, Germany, South Korea, the UK, France, and Taiwan — account for **82%**.
+      "World R&D spending was about $3.1 trillion in 2022. China passed the United States in published articles in 2017.",
+    content: `The world spent about **US$3.1 trillion** on research and development in 2022, after adjusting for differences in prices between countries. The United States did **30%** of it and China **27%**.
 
-That is the core answer to this post's question: **where is progress funded and published, and is it concentrating?** Funding is concentrating into a **US–China duopoly sitting on a thin high-income tier**. Publication volume has concentrated even faster toward Asia: China alone produced **27%** of peer-reviewed science and engineering articles in 2022, versus **14%** for the United States, after overtaking US article counts around **2016**. Citation *impact*, however, still favors established producers — volume leadership is not the same as influence leadership.
+## The largest spenders, 2022
 
-The interactive dashboard above is the map: a **GERD share streamgraph**, a **publication-rank bump chart**, 2022 dollar volumes, an **impact-versus-volume scatter**, and R&D intensity bars. Pair the global research ledger with our [OECD DAC aid drop](/blog/oecd-dac-oda-first-drop-2024) — another concentration story about who pays for public goods — and with [who owns AI compute](/blog/ai-compute-demand-research-2026), where capital concentration in a different stack (chips and data centers) is even sharper.
+| Economy | R&D spending, US$ billion | Share of GDP, % |
+| --- | ---: | ---: |
+| United States | 923.2 | 3.59 |
+| China | 811.9 | 2.56 |
+| Japan | 200.8 | 3.41 |
+| Germany | 174.9 | 3.13 |
+| South Korea | 139.0 | 5.21 |
+| United Kingdom (2021) | 102.6 | 2.9 |
+| France | 85.2 | 2.18 |
+| Taiwan | 64.0 | 3.96 |
 
-## What GERD actually measures
+These eight accounted for 82% of world spending. The United Kingdom figure is for 2021.
 
-GERD is the Frascati-manual total of R&D performed inside an economy in a year — business, government, higher education, and private nonprofits — converted for cross-country comparison with PPP. NSF's Science & Engineering Indicators, drawing on OECD Main Science and Technology Indicators, is the framing used here. A few measurement rules matter before any chart:
+## How shares have moved
 
-1. **PPP dollars are not market-exchange dollars.** China's GERD looks closer to the US in PPP than it does at market rates; both comparisons are used in the literature, and they answer different questions.
-2. **The "world" total is OECD-coverage, not every UN member.** NSF's 2022 global figure (~$3.1T) covers OECD members plus a set of non-member reporters including China and Taiwan. Missing economies bias the denominator slightly.
-3. **US GERD in OECD tables is adjusted for international comparability** (capital treatment, depreciation, some foreign-funding adjustments) and can differ from domestic NCSES totals printed elsewhere in the same reports.
-4. **Mid-path share years between disclosed anchors (2000, 2010, 2022) are estimated** for shape. Treat the streamgraph as a concentration narrative, not a basis-point time series.
+| Share of world R&D spending, % | 2000 | 2010 | 2022 |
+| --- | ---: | ---: | ---: |
+| United States | 39.0 | 31.3 | 30.1 |
+| China | 4.8 | 16.2 | 26.5 |
+| Japan | 14.4 | 10.7 | 6.6 |
+| European Union | 23.1 | 20.7 | 17.7 |
+| Others | 18.7 | 21.1 | 19.1 |
 
-WIPO's end-of-year R&D blog puts 2023 spending near **$3 trillion** in current dollars, with the US near **$784B** and China near **$723B**. Those are useful current-dollar cross-checks; they are **not** mixed into the PPP share charts here.
+## Published papers
 
-## The concentration table
+China passed the United States in science and engineering articles in 2017. In 2024 it published 1,078,580, against 439,892 for the United States. India, at 258,469, was third.
 
-| Meter | Value | Source framing |
-| --- | ---: | --- |
-| Global GERD (2022, PPP) | **~$3.1T** | NSF / OECD coverage |
-| US GERD share (2022) | **30%** | NSF Discovery |
-| China GERD share (2022) | **27%** | NSF Discovery |
-| US + China | **57%** | Sum of shares |
-| Top-8 individual performers | **82%** | NSF Discovery |
-| EU-27 as a bloc | **18%** | NSF Discovery |
-| US share (2000 → 2022) | **39% → 30%** | NSF Discovery |
-| China share (2000 → 2022) | **~5% → 27%** | NSF / WIPO framing |
-| China S&E pubs share (2022) | **27%** | NSF publications |
-| US S&E pubs share (2022) | **14%** | NSF publications |
-| Top-6 publication producers | **>50%** | NSF State of S&E 2024 |
-| Publication volume lead flip | **~2016** | NSF |
+| Year | China | United States | India | Germany | United Kingdom | Japan |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 2002 | 74,732 | 321,704 | 23,695 | 71,377 | 74,910 | 98,814 |
+| 2010 | 306,996 | 407,442 | 58,267 | 96,173 | 93,221 | 107,207 |
+| 2017 | 463,411 | 435,539 | 115,542 | 109,828 | 100,980 | 101,829 |
+| 2024 | 1,078,580 | 439,892 | 258,469 | 109,102 | 99,582 | 97,974 |
 
-Read the table as one sentence: **research funding is a duopoly-plus-tier story; publication volume is an Asia-shift story; citation impact is still a quality-weighted story.**
+A paper with authors in several countries is split between them.
 
-## The funding stream: from US plurality to US–China parity
+## The most cited work
 
-In 2000 the United States performed roughly **two-fifths** of measured global R&D. China's share was a mid-single-digit footnote. By 2010 the US share had already fallen to about **31%** as China's climb and Korea's intensity pushed the Asian share up. By 2022 the US is still first at **30%**, but China is a near peer at **27%**. The EU-27 as a bloc is **18%** — larger than Japan (**~$201B**, roughly **6–7%**) but no longer a rival to either superpower on dollars alone.
+This index compares each country's share of the 1% most cited articles with the world average, which is 1.
 
-Absolute volumes make the duopoly visceral. NSF/OECD 2022 GERD prints put the United States at about **$923 billion** PPP and China at about **$812 billion**. Japan (**$201B**), Germany (**$175B**), and South Korea (**$139B**) are the next tier — each less than a quarter of China's stack. The UK, France, and Taiwan round out the top eight. Toggle the dashboard's **US–China duopoly** view: the two leaders' combined share rises from the mid-40s in 2000 toward the high-50s by 2022, while the "rest of world" ribbon compresses.
+| Year | United States | European Union | China | India | Japan |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 2006 | 1.87 | 1.1 | 0.42 | 0.62 | 0.65 |
+| 2014 | 1.94 | 1.24 | 0.79 | 0.69 | 0.8 |
+| 2022 | 1.72 | 1.33 | 1.29 | 1.11 | 1.06 |
 
-Concentration here is **not** "everyone stopped researching." Global GERD grew. What concentrated is **share**: a larger fraction of a larger pie sits in two systems. That matters for standards-setting, talent magnets, dual-use technology races, and the bargaining power of research universities and corporate labs inside those systems.
+China rose from 0.42 to 1.29. The United States was still ahead in 2022.
 
-For a parallel look at how **growth and trade** redistribute economic weight — the demand side that funds much business R&D — see our [macro growth, trade & prices research](/blog/macro-growth-trade-research-2026).
+## Sources
 
-## Publication volume: China leads; the pack reshuffles
+National Science Foundation: [R&D and international comparisons](https://ncses.nsf.gov/pubs/nsb20257/global-r-d-and-international-comparisons-2) and [the State of U.S. Science and Engineering 2026](https://ncses.nsf.gov/pubs/nsbsep20261/figure/6).
 
-Peer-reviewed article counts are an early output meter of the research system. NSF's publications framing (Scopus-based fractional counts) shows China at **27%** of world S&E articles in 2022 and the United States at **14%**. India is third at about **6%**. Germany, the UK, and Japan each sit near **3%**. Six countries combined clear **half** of global output.
-
-The **bump chart** is the cleanest visual of the flip. The United States led volume until roughly **2016**, after which China took first place and never looked back. Japan fell from a top-two producer in the early 2000s toward sixth by 2020 as its article counts stagnated while China's rose roughly **tenfold** from 2003–2022 and India's about **eightfold**. US output grew only about **a third** over the same window — respectable in absolute papers, catastrophic as a share.
-
-Field mix matters. In 2022, health sciences dominated US, UK, German, and Japanese portfolios; engineering dominated China's; computer and information sciences dominated India's. Counting "papers" without field weights is like counting ships without distinguishing freighters from destroyers — useful for scale, incomplete for capability.
-
-## Impact is not volume: the HCA caveat
-
-Citation impact still separates the story. NSF's highly cited article (HCA) index sets the world baseline at **1.0**. Around 2020 the United Kingdom printed the highest large-producer HCA near **2.2**; the United States and Germany were near **1.7**. China's index rose from 0.4 in 2006 to **1.3** in 2022 as volume exploded, above the world level though still short of the United States. India also moved above the world level, reaching **1.1** in 2022.
-
-The dashboard's **impact-versus-volume scatter** puts that tension on one plane: China far right on share, above baseline but below the US on HCA; the UK and US higher on HCA with smaller (UK) or mid (US) volume shares. **Caveat:** HCA is field- and database-sensitive; open-access shifts and language coverage change who looks "highly cited." Treat the scatter as a directional warning against equating article counts with scientific influence — not as a precise league table of national genius.
-
-## Intensity: small systems punch above their weight
-
-Dollar shares reward large economies. **GERD as a percent of GDP** rewards commitment. In 2022 Israel led at about **6.0%** of GDP and South Korea at **5.2%**. Taiwan printed near **4.0%**. The United States sat near **3.6%**, Japan **3.4%**, Germany **3.1%**, China **2.6%**, and the EU-27 about **2.1%**.
-
-China's intensity is still below the US even while its PPP dollar total rivals the US. That is the arithmetic of a still-poorer-per-capita but enormous economy running a sustained industrial-science strategy. Korea and Israel show the other extreme: mid-sized economies that treat R&D intensity as a national survival parameter. Intensity leaders are often the same places that show up in advanced manufacturing, semiconductors, and defense-tech ecosystems — see also our [IRENA renewable capacity record](/blog/irena-renewable-capacity-record-2024) for how capital-intensive technology buildouts concentrate geographically once learning curves and industrial policy lock in.
-
-## Who funds inside the big systems
-
-Across the top performers, **business** is the largest performer and usually the largest funder of R&D. NSF notes that for five of the top eight, businesses perform more than three-fourths of R&D. Government funding shares in the high teens to low twenties of GERD appear in Korea, the UK, the US, and China. Higher education's performing share is double-digit mainly in China, Germany, and France among the largest systems with OECD detail.
-
-Industry focus diverges. US business R&D leans hard into information and communication services and pharmaceuticals; Germany and Japan put large slices into motor vehicles; the UK and France put more into scientific R&D services; aerospace shares are notable in France and the US. Those sectoral fingerprints explain why "national R&D" debates so often collapse into chip fabs, auto platforms, or drug pipelines — the ledger is already specialized.
-
-## Is it concentrating — and what that means
-
-**Yes on funding share and publication volume; partially on impact; no on the idea that only two countries do science.** The rest of the world still performs hundreds of billions of dollars of research and millions of papers. What changed is the **center of gravity**: a late-20th-century US-and-allies plurality has become a **US–China bipolar funding core**, with Europe and Japan as large but relatively shrinking share holders, Korea and Taiwan as intensity specialists, and India as the fastest-rising publication volume story after China.
-
-Policy implications follow without a sermon:
-
-- **Talent and immigration policy** in the US and Europe is a research-capacity lever, not only a labor-market lever.
-- **Research security and collaboration rules** now operate inside a bipolar funding map; decoupling cuts collaboration bandwidth where the papers and labs actually are.
-- **Quality metrics** (citations, reproducibility, standards) matter more as volume floods; raw article counts are a poor scoreboard for national strategy.
-- **Allied intensity** (Korea, Israel, Taiwan, parts of Europe) is a force multiplier for open scientific ecosystems even when absolute GERD is smaller.
-
-## Caveats and what we are not claiming
-
-We are **not** claiming Chinese science is "better" or US science is "done." We are claiming the **budget and bibliography** have concentrated. We are not equating GERD with innovation outcomes (startups, patents, productization). We are not treating PPP and market-exchange rankings as interchangeable. Mid-path streamgraph and bump years are **estimated** between disclosed anchors. Publication databases undercount some languages and overcount some conference-heavy fields. HCA indices move with database vintages.
-
-The honest headline remains quantitative and narrow: **in 2022, two countries funded 57% of measured global R&D, eight countries funded 82%, and six countries wrote more than half the papers — with China leading volume since 2016 while citation impact still favors older scientific powers.**
-
-## Sources and further reading
-
-Primary framing: NSF NCSES / National Science Board Science & Engineering Indicators (Discovery R&D chapter; State of US S&E 2024 publications section; Publications Output reports). Cross-checks: OECD MSTI GERD tables; WIPO Global Innovation Index R&D blog for 2023 current-dollar levels. Method notes are in the dashboard source line and in the measurement section above.
-
-**Correction, December 23, 2026:** earlier versions understated citation impact for China (shown as 1.0) and India (shown as 0.8, below the world level). NSF reports 1.3 and 1.1 for 2022.`,
+**Corrected December 23, 2026:** an earlier version filled in years that were not published, mixed years in the citation chart and had the year China overtook the United States wrong.`,
     category: "Global Systems",
     themeId: "measurement-science",
-    imageUrl: "/images/global-systems-measurement-science-research-2026-hero.png",
+    imageUrl: "/images/global-systems-measurement-science-research-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic streamgraph of global R&D funding concentration with bump-chart ranking paths",
+      "Bar chart of research spending by economy in 2022",
     publishedAt: "2026-08-01",
     updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
@@ -9885,10 +9849,12 @@ Most displaced people never cross a border: they are displaced inside their own 
   {
     id: "fiscal-industrial-policy-research-2026",
     slug: "fiscal-industrial-policy-research-2026",
-    title: "Charted: Subsidy Jurisdictions Nearly Doubled as Industrial Policy Went Global",
+    title: "Charted: Subsidy Use Spread as Industrial Policy Went Global",
     excerpt:
       "IMF–Global Trade Alert NIPO data: jurisdictions using trade-distorting subsidies rose from 36% in 2009 to 59% in 2023. Over 2,500 measures in 2023 alone — and the toolkit is tilting from grants toward coercive trade tools.",
-    content: `Industrial policy never left. What changed is **who** uses it, **how often**, and **which instruments** do the work. The IMF’s collaboration with the Global Trade Alert — the New Industrial Policy Observatory (NIPO) and its Historical extension (H-NIPO) — turns that anecdote into a countable ledger: **34,248** distinct interventions from **2009 through 2023**, of which **85%** were trade-distorting. China, the European Union, and the United States alone account for roughly **53%** of the historical stock.
+    content: `*Note added December 23, 2026: we could not check the figures here against the International Monetary Fund papers they come from. Chart values for 2012, 2015 and 2018 are filled in between known points, and a few others are our own estimates.*
+
+Industrial policy never left. What changed is **who** uses it, **how often**, and **which instruments** do the work. The IMF’s collaboration with the Global Trade Alert — the New Industrial Policy Observatory (NIPO) and its Historical extension (H-NIPO) — turns that anecdote into a countable ledger: **34,248** distinct interventions from **2009 through 2023**, of which **85%** were trade-distorting. China, the European Union, and the United States alone account for roughly **53%** of the historical stock.
 
 The interactive dashboard above is built for the question this theme asks: **how do subsidies, tariffs, and industrial policy reshape economies?** The short answer in the data is that subsidies remain the workhorse, tariff-style trade tools are rising inside advanced-economy toolkits, and since **2020** the motives have shifted toward **supply-chain resilience, national security, and geopolitics** — a shift Global Trade Alert’s late-2025 briefing describes as a turn toward more coercive, externally oriented industrial policy.
 
