@@ -109,4 +109,7 @@ NODE_OPTIONS="--import $PWD/scripts/lane2/use-system-chromium.mjs" node scripts/
   Characteristics of New Housing; needs LibreOffice to read the workbooks).
 - Batch 21 (19:17 UTC round): one post, online share of retail sales (Census
   quarterly e-commerce; needs LibreOffice to read the workbooks).
+- Batch 22 (20:17 UTC round): one post, driver's licenses by age (FHWA tables
+  DL-20 and DL-220). FHWA's statistics index page refuses scripts (403); the
+  table pages load.
 - Before each batch: merge `master` and read `docs/fact-check-log.md` (lane 3).

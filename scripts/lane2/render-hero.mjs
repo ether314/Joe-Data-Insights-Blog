@@ -34,6 +34,7 @@ const iceData = await load("sea-ice");
 const degreeData = await load("degrees");
 const householdData = await load("households");
 const movingData = await load("moving");
+const driverData = await load("drivers");
 const ecommerceData = await load("ecommerce");
 const homeSizeData = await load("home-size");
 const banknoteData = await load("banknotes");
@@ -345,7 +346,20 @@ const ecommerceHero = () => {
   return frame("Shopping Moves Online", "E-commerce share of U.S. retail sales, seasonally adjusted", [["Online share", BLUE]], body);
 };
 
+const driverHero = () => {
+  const rows = driverData.RATES.filter((r) => [2000, 2008, 2014, 2019, 2024].includes(r.year)).map((r) => ({ year: r.year, v: r.total["16"] }));
+  const max = Math.max(...rows.map((r) => r.v));
+  const step = WIDTH / rows.length;
+  const body = rows.map((r, i) => {
+    const h = (r.v / max) * (BOTTOM - TOP - 70);
+    const x = LEFT + i * step + step * 0.18;
+    return `<rect x="${x}" y="${BOTTOM - h}" width="${step * 0.64}" height="${h}" rx="8" fill="${BLUE}"/>${text(x + step * 0.32, BOTTOM - h - 18, `${Math.round(r.v)}%`, 34)}${text(x + step * 0.32, BOTTOM + 44, String(r.year), 24, MUTED)}`;
+  }).join("");
+  return frame("Keys Come Later", "Share of U.S. 16-year-olds with a driver's license, selected years", [["Licensed at 16", BLUE]], body);
+};
+
 const HEROES = {
+  "transport-logistics-fewer-16-year-olds-hold-drivers-licenses": driverHero,
   "economics-online-share-of-us-retail-sales": ecommerceHero,
   "real-estate-new-homes-are-smaller-than-in-2015": homeSizeHero,
   "finance-more-100-dollar-bills-than-1-dollar-bills": banknoteHero,

@@ -24,6 +24,7 @@ export const LANE2_SMOKE_POSTS = [
   { slug: "computing-degrees-more-than-doubled", marker: "What college graduates majored in" },
   { slug: "average-us-household-smallest-since-1940", marker: "How American households have shrunk" },
   { slug: "americans-moving-rate-record-low", marker: "How often Americans move" },
+  { slug: "fewer-16-year-olds-hold-drivers-licenses", marker: "Who holds a driver's license" },
   { slug: "online-share-of-us-retail-sales", marker: "Online share of U.S. retail" },
   { slug: "new-homes-are-smaller-than-in-2015", marker: "Size of new American homes" },
   { slug: "more-100-dollar-bills-than-1-dollar-bills", marker: "U.S. paper money by denomination" },
