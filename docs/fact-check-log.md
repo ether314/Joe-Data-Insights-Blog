@@ -699,6 +699,17 @@ Twelfth round (older posts):
 | blast-furnace-vs-eaf-steel-by-country-2026 | fixable, chart shares wrong | chart rebuilt from worldsteel |
 | copper-mine-vs-refinery-geography-2026 | sound (USGS 2025) | left as is |
 
+Thirteenth round (older posts):
+
+| Post | Verdict | Action |
+|---|---|---|
+| biologically-unsustainable-stocks-share-2026 | fixable, superseded by the 2026 FAO report | rebuilt from FAO 2026 |
+| commercial-aircraft-final-assembly-geography-2026 | fabricated site counts | withdrawn (files kept) |
+| median-age-at-first-marriage-versus-never-married-share-2026 | fixable, wrong shares and state rows | rebuilt from Census data |
+| nfip-repetitive-loss-properties-versus-policies-in-force-2026 | fixable, wrong years and an invalid ratio | rebuilt from GAO testimony |
+| oecd-childcare-costs-versus-total-fertility-2026 | fixable, minor | values updated to the current OECD table |
+| orbital-launch-cadence-by-operator-2026 | fixable, wrong 2020 figures and unsourced mass shares | rebuilt from the GCAT launch list |
+
 132 near-duplicate sequel posts were redirected (301, firebase.json) into the 20 main articles, with the owner's approval.
 
 Still to do: audit the rest of the archive; pre-correction hero images of rewritten articles are no longer referenced and can be deleted from public/images.

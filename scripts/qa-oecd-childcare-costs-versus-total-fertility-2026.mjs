@@ -16,10 +16,10 @@ import {
 
 assert.equal(HEADLINE.oecdAvgNetCostPctAW, 13);
 assert.equal(HEADLINE.sampleN, 33);
-assert.equal(HEADLINE.pearsonR, 0.244);
-assert.equal(HEADLINE.pearsonRExclOutliers, 0.373);
+assert.equal(HEADLINE.pearsonR, 0.243);
+assert.equal(HEADLINE.pearsonRExclOutliers, 0.37);
 assert.equal(HEADLINE.lowCostMeanTfr, 1.388);
-assert.equal(HEADLINE.highCostMeanTfr, 1.531);
+assert.equal(HEADLINE.highCostMeanTfr, 1.551);
 assert.equal(HEADLINE.maxNetCostPctAW, 37);
 assert.equal(HEADLINE.minTfr, 0.778);
 assert.equal(COUNTRIES.length, 33);

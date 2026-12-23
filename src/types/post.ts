@@ -82,7 +82,6 @@ export interface Post {
     | "energy-systems-research-2026"
     | "consumer-finance-markets-research-2026"
     | "bank-commercial-credit-research-2026"
-    | "commercial-aircraft-final-assembly-geography-2026"
     | "fiscal-plumbing-research-2026"
     | "heavy-industrial-capacity-research-2026"
     | "us-share-of-global-source-plasma-2026"
