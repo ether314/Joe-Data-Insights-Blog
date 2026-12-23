@@ -105,7 +105,7 @@ const POSTS = [
   },
   {
     slug: "undergraduate-enrollment-versus-high-school-graduate-cohorts-2026",
-    marker: "Undergrad headcount vs HS graduate cohort",
+    marker: "Undergraduates and high school completers",
     forbidden: "Loading interactive charts",
   },
   {
@@ -175,7 +175,7 @@ const POSTS = [
   },
   {
     slug: "us-caffeine-drink-disappearance-versus-beverage-cpi-2026",
-    marker: "Gallons and pounds versus beverage CPI",
+    marker: "Coffee supply and drink prices",
     forbidden: "Loading interactive charts",
   },
   {
@@ -776,7 +776,7 @@ const POSTS = [
   },
   {
     slug: "us-billion-dollar-weather-disasters-2026",
-    marker: "Adaptation economics",
+    marker: "Billion-dollar weather disasters",
     forbidden: "Loading interactive charts",
   },
   {

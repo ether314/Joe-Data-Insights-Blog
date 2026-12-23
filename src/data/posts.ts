@@ -1350,93 +1350,81 @@ Only dams regulated by a state are counted here. That excludes federally regulat
     id: "undergraduate-enrollment-versus-high-school-graduate-cohorts-2026",
     slug: "undergraduate-enrollment-versus-high-school-graduate-cohorts-2026",
     title:
-      "−14.8% vs −5.5%: Undergrad Headcount Versus HS Graduate Cohorts",
+      "Charted: Undergraduate Enrollment Is Down 9% Since 2010",
     excerpt:
-      "NCES fall undergraduate enrollment fell from 18.1 million in 2010 to 15.4 million in 2022 while recent high-school completer cohorts stayed near 3.0–3.2 million — the enrollment gap is mostly intensity, not a vanishing graduating class.",
+      "There were 16.39 million undergraduates in fall 2024. The number of recent high school completers was about the same as in 2010.",
     category: "Economics",
     themeId: "college-enrollment-nces",
     imageUrl:
-      "/images/economics-undergraduate-enrollment-versus-high-school-graduate-cohorts-2026-hero.png",
+      "/images/economics-undergraduate-enrollment-versus-high-school-graduate-cohorts-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic dual-ribbon graphic with descending teal undergraduate enrollment curve versus a flat amber high-school graduate cohort ribbon, Visual Capitalist-style editorial thumbnail",
+      "Line chart of undergraduate enrollment against high school completers since 2010",
     publishedAt: "2026-08-30T18:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization:
       "undergraduate-enrollment-versus-high-school-graduate-cohorts-2026",
     layout: "default",
     format: "data-story",
     keyPoints: [
-      "Fall undergrad headcount: 18.08M (2010) → 15.40M (2022), −14.8% from the peak",
-      "CPS recent HS completers: 3.16M (2010) → 2.99M (2022), only −5.5%; 3.22M by 2024",
-      "Undergrads per completer: 5.72 → 5.15 — a ~10% compression of intensity",
-      "Almost all of the lost headcount sits in 2-year institutions (−39%); 4-year rose +3%",
+      "Undergraduates: 18.08 million in 2010, 16.39 million in 2024",
+      "Recent high school completers: 3.16 million in 2010, 3.22 million in 2024",
+      "Two-year institutions fell 38.9%; four-year rose 12.4%",
+      "The low was fall 2022",
     ],
-    content: `Two series, not one story. The National Center for Education Statistics publishes fall undergraduate enrollment in degree-granting postsecondary institutions through the IPEDS Fall Enrollment component (Digest table 303.70). Separately, the October Current Population Survey counts recent high-school completers ages 16 to 24 and the share enrolled in college by that October (Digest table 302.10). Pair them and the post-2010 campus story stops looking like a simple “fewer graduates.” From **2010 to 2022**, undergrad headcount fell **14.8%** while the completer cohort fell only **5.5%**. The ratio of undergrads to same-year completers compressed from **5.72** to **5.15**.
+    content: `U.S. colleges had **16.39 million** undergraduates in fall 2024, **9.4% fewer** than in fall 2010. Over the same years the number of recent high school completers was little changed: 3.16 million in 2010 and 3.22 million in 2024.
 
-The interactive dashboard above keeps that pairing open. **Dual track** indexes both series (toggle **2010 = 100** or **2019 = 100**). **Ratio** plots undergrads per completer. **2yr vs 4yr** shows where the headcount left. **Immediate rate** splits October enrollment of recent completers into 2-year and 4-year paths. **Gap** contrasts the 2010 peak, a 2022 counterfactual that holds the 2010 ratio, and the observed 2022 stock. **Scatter** places each year in completer-index × undergrad-index space.
+Enrollment was lowest in 2022, at 15.40 million, and has risen since.
 
-## Peak headcount, softer pipelines
+## Year by year
 
-Fall 2010 remains the modern high-water mark for undergraduate enrollment: **18.08 million** students. By fall 2022 — the latest actual IPEDS cut used here — the stock was **15.40 million**, a loss of **2.69 million** seats, or **14.8%**. That decline was not a one-year pandemic shock. Enrollment drifted lower through the 2010s, then stepped down again in **2020–21**. The pandemic years account for a large slice of the cumulative drop from peak, but they sit on top of a decade-long slide rather than inventing it.
+| Fall | Undergraduates, millions | Completers, millions | Enrolled by October, % |
+| --- | ---: | ---: | ---: |
+| 2010 | 18.08 | 3.16 | 68.1 |
+| 2011 | 18.08 | 3.08 | 68.2 |
+| 2012 | 17.74 | 3.2 | 66.2 |
+| 2013 | 17.48 | 2.98 | 65.9 |
+| 2014 | 17.29 | 2.87 | 68.4 |
+| 2015 | 17.05 | 2.96 | 69.2 |
+| 2016 | 16.87 | 3.14 | 69.8 |
+| 2017 | 16.77 | 2.87 | 66.7 |
+| 2018 | 16.62 | 3.21 | 69.1 |
+| 2019 | 16.56 | 3.18 | 66.2 |
+| 2020 | 15.88 | 3.12 | 62.7 |
+| 2021 | 15.45 | 2.73 | 61.8 |
+| 2022 | 15.4 | 2.99 | 62.0 |
+| 2023 | 15.83 | 3.09 | 61.4 |
+| 2024 | 16.39 | 3.22 | 62.8 |
 
-High-school completer counts tell a quieter story. CPS estimates put recent completers at **3.16 million** in 2010 and **2.99 million** in 2022 (−5.5%). Completer prints bounce with sampling noise — 2012 printed **3.20 million**, 2021 printed a soft **2.73 million**, and **2024** rebounded to **3.22 million**. The important qualitative point is stability near **three million**, not a collapse that could mechanically explain a **2.7 million** undergrad drawdown on its own.
+## Two-year and four-year colleges
 
-## The intensity meter: undergrads per completer
+| Fall | Four-year, millions | Two-year, millions |
+| --- | ---: | ---: |
+| 2010 | 10.4 | 7.68 |
+| 2011 | 10.57 | 7.51 |
+| 2012 | 10.57 | 7.17 |
+| 2013 | 10.51 | 6.97 |
+| 2014 | 10.58 | 6.71 |
+| 2015 | 10.55 | 6.5 |
+| 2016 | 10.78 | 6.09 |
+| 2017 | 10.82 | 5.95 |
+| 2018 | 10.86 | 5.75 |
+| 2019 | 10.97 | 5.59 |
+| 2020 | 10.95 | 4.93 |
+| 2021 | 10.76 | 4.68 |
+| 2022 | 10.74 | 4.66 |
+| 2023 | 11.11 | 4.72 |
+| 2024 | 11.69 | 4.7 |
 
-Dividing fall undergrad headcount by that year’s completer count is a rough **intensity** meter. It is not a yield rate for a single graduating class: undergrad stock includes continuing students, adult learners, international students, and multi-year spells. It does ask a useful desk question — how many undergrads does the system carry per recent completer?
+From 2010 to 2024, undergraduate enrollment at two-year institutions fell 38.9% and at four-year institutions rose 12.4%. Institutions are classed by the degrees they award, so a college that starts offering bachelor's degrees moves between groups.
 
-| Year | Undergrad (M) | HS completers (K) | Ratio | Immediate college % |
-| --- | ---: | ---: | ---: | ---: |
-| 2010 | 18.08 | 3,160 | 5.72 | 68.1 |
-| 2015 | 17.05 | 2,965 | 5.75 | 69.2 |
-| 2019 | 16.56 | 3,178 | 5.21 | 66.2 |
-| 2020 | 15.88 | 3,118 | 5.09 | 62.7 |
-| 2021 | 15.45 | 2,731 | 5.66 | 61.8 |
-| 2022 | 15.40 | 2,987 | 5.15 | 62.0 |
+The completer figures come from a household survey and carry sampling error of roughly 100,000. They count only people aged 16 to 24 who finished high school that year, while undergraduates are of all ages.
 
-From **2010 to 2022** the ratio fell about **10%**. Hold the **2010** ratio against the **2022** completer count and the implied undergrad stock is about **17.1 million**. Observed enrollment was **15.4 million** — a gap near **1.7 million** students relative to that simple counterfactual. Cohort shrinkage explains part of the undergrad decline; the larger remainder is weaker attachment of enrollment to each completer cohort.
+## Sources
 
-## Immediate enrollment softened — mostly at 2-year colleges
+National Center for Education Statistics, Digest of Education Statistics, [table 303.70](https://nces.ed.gov/programs/digest/d25/tables/dt25_303.70.asp) (undergraduate enrollment) and [table 302.10](https://nces.ed.gov/programs/digest/d25/tables/dt25_302.10.asp) (recent high school completers).
 
-CPS immediate college enrollment — the share of recent completers enrolled in a 2- or 4-year institution by October — peaked near **70%** in **2009** and printed **68.1%** in **2010**. By **2022** it was **62.0%**; **2024** recovered only to **62.8%**. The composition shift inside that total is sharper than the headline.
-
-In **2010**, **26.7%** of recent completers were at 2-year colleges and **41.4%** at 4-year institutions. By **2022**, the 2-year immediate rate had fallen to **16.9%** while the 4-year rate rose to **45.1%**. In **2024** the 2-year rate bounced to **20.7%** and the 4-year rate eased to **42.1%**, but the decade-scale pattern remains: **community-college immediate enrollment absorbed most of the rate loss**. That matches the IPEDS level split below.
-
-## Almost all of the lost headcount is 2-year
-
-IPEDS undergrad enrollment by institution level makes the stock story concrete. **2-year** undergrad enrollment fell from **7.68 million** in 2010 to **4.66 million** in 2022 — a **39%** decline. **4-year** undergrad enrollment rose from **10.40 million** to **10.74 million** (+**3.3%**). The national undergrad drawdown is, to a first approximation, a community-college and 2-year-sector story, not a uniform retreat from bachelor’s campuses.
-
-That matters for interpretation. A desk that reads “college enrollment is down 15%” as “selective 4-year demand collapsed” misplaces the geography of the loss. Four-year stocks held or edged up even as total headcount fell. Two-year stocks shed millions of students — the same sector where immediate enrollment rates among recent completers fell hardest.
-
-## Why cohorts alone do not close the gap
-
-Three mechanisms sit between a stable graduating class and a thinner undergrad stock.
-
-**First, participation intensity.** Lower immediate enrollment rates, especially into 2-year colleges, mean fewer completers enter the stock each autumn. Even a flat completer count produces a smaller inflow if the October take-up rate falls five to six percentage points.
-
-**Second, continuing-student dynamics.** Undergrad headcount is a stock. Retention, stop-out, and time-to-degree change how many prior cohorts remain enrolled. A weaker inflow compounds if continuing enrollment also softens.
-
-**Third, composition beyond recent high-school completers.** Adult learners, international undergraduates, and nontraditional pathways are inside IPEDS totals but outside the CPS “recent completer” frame. For-profit and 2-year private segments also reshaped during the 2010s. The ratio compression is therefore a system-wide intensity signal, not a pure high-school-to-college conversion rate.
-
-A useful arithmetic check: if completers had fallen **14.8%** like undergrad headcount, the 2022 completer print would be near **2.69 million**. Actual 2022 completers were **2.99 million**. The cohort did not shrink enough to carry the enrollment decline by itself.
-
-## Caveats and concept bridges
-
-**Completers ≠ public diploma graduates alone.** Table 302.10 counts ages 16–24 who completed high school or an equivalency credential. Public high-school diploma graduates (Digest graduation tables) are a related but narrower series. Treat CPS completers as the cohort companion NCES pairs with immediate enrollment rates.
-
-**Ratio ≠ single-cohort yield.** Dividing a multi-year undergrad stock by one year’s completers produces an intensity index, not the share of that class that eventually enrolls. Use the immediate enrollment rate for the October take-up question.
-
-**IPEDS actuals stop at fall 2022 in this cut.** Digest table 303.70 prints later years as projections. This post does not treat those projected undergrad levels as observed headcount. Completer and immediate-rate series extend through **2024** from Digest 2025 table 302.10.
-
-**Sampling error on CPS.** Completer counts and enrollment rates carry standard errors. Year-to-year jumps (for example 2021’s soft completer print) can reflect noise as well as real demography. Multi-year slopes are the more reliable read.
-
-**Degree-granting perimeter.** IPEDS figures cover degree-granting institutions participating in Title IV aid. Changes in institutional coverage and sector classification over decades can affect long comparisons; the 2010–2022 window used here is the clean post-recession peak-to-trough span.
-
-## What to watch next
-
-Three prints will decide whether the intensity gap narrows. First, whether fall undergrad headcount in subsequent IPEDS actuals climbs back toward the mid-16 millions or stalls near **15.4–16 million**. Second, whether the immediate 2-year enrollment rate sustains its **2024** bounce above **20%** or reverts toward the **2022–23** lows near **16%**. Third, whether completer cohorts stay near **3.2 million** as the smaller birth cohorts of the late 2000s move through high school — a demographic headwind that would make intensity, not cohort size, even more decisive for total enrollment.
-
-Until those prints move, the headline remains a dual meter: **undergraduate headcount down nearly 15% from the 2010 peak** against **high-school completer cohorts that barely shrank**. The graduating class did not disappear. The system’s undergrad intensity did.`,
+**Corrected December 23, 2026:** an earlier version stopped at fall 2022 although the figures for 2023 and 2024 were out.`,
   },
   {
     id: "hud-point-in-time-sheltered-versus-unsheltered-counts-2026",
@@ -2492,99 +2480,68 @@ U.S. Bureau of Labor Statistics through [DBnomics](https://api.db.nomics.world/v
     id: "us-caffeine-drink-disappearance-versus-beverage-cpi-2026",
     slug: "us-caffeine-drink-disappearance-versus-beverage-cpi-2026",
     title:
-      "Coffee Disappearance Recovered After 1995 — Soft Drinks Peaked, Then Prices Outran Both",
+      "Charted: U.S. Coffee Supply per Person Fell After 1970, Then Partly Recovered",
     excerpt:
-      "USDA coffee green-bean per capita rose ~30% from its 1995 trough to 2015, still below 1970. Soft-drink gallons peaked at 53 in 1997. Beverage CPI indexed to 1990 hit 229 by 2025.",
+      "It went from 13.6 pounds in 1970 to 7.9 in 1995 and 10.2 in 2015. Drink prices jumped after 2019.",
     category: "Food & Agriculture",
     themeId: "caffeine-beverage-cpi",
     imageUrl:
-      "/images/food-and-agriculture-us-caffeine-drink-disappearance-versus-beverage-cpi-2026-hero.png",
+      "/images/food-agriculture-us-caffeine-drink-disappearance-versus-beverage-cpi-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic hero with coffee bag and soda bottle silhouettes, amber volume recovery trail, teal declining soda line, rose CPI climb, bold 10.2 LB and CPI 229 callouts",
+      "Bar chart of U.S. coffee supply per person since 1970",
     publishedAt: "2026-08-26T22:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "us-caffeine-drink-disappearance-versus-beverage-cpi-2026",
     layout: "default",
-    content: `Did Americans keep drinking more coffee and soda while shelf prices jumped? The short answer from USDA disappearance and BLS price indexes is **no — not as a single rising volume story**. Coffee green-bean pounds per capita recovered after a mid-1990s trough but never reclaimed the early-1970s levels. Carbonated soft drinks rose hard through the 1980s–90s, peaked near **53 gallons** per person in **1997** on the USDA Statistical Abstract series, and then drifted lower on the sparse industry extension that fills the gap after ERS removed Beverage Marketing Corporation soft-drink files from the Food Availability system. Meanwhile the BLS **nonalcoholic beverages** CPI (CUUR0000SAF116), rebased to **1990 = 100**, sits near **229** in **2025** — more than double the base year — and coffee’s own item index has accelerated again in 2025–26.
+    content: `The U.S. coffee supply fell from **13.6 pounds** per person in 1970 to **7.9 pounds** in 1995, then recovered to **10.2 pounds** in 2015, the last year in the file we used. These are pounds of green beans.
 
-The interactive dashboard above races volume indexes against beverage CPI, then flips through decade bars, a price–volume scatter, era snapshots, volume−price gaps, and a selected-year table. The rest of this piece walks the sources, the split between coffee and soda, and the caveats that keep the story honest.
+Prices moved sharply later. From 2019 to 2024, carbonated drink prices rose **34.8%**, nonalcoholic drinks overall 29.0% and coffee 21.7%.
 
-## What “disappearance” actually measures
+## Coffee supply per person
 
-USDA Economic Research Service **food availability** (often called disappearance) is a balance-sheet residual: production plus imports and stock changes, minus measurable nonfood uses and exports, divided by population. It is a national **supply available for consumption** proxy, not a household diary or scanner panel. For coffee, ERS converts roasted and instant forms onto a **green-bean equivalent** and also publishes retail-weight pounds. Fluid gallons in this post follow ERS’s documented conversion of **60 six-ounce cups per retail pound** of regular roasted coffee (and the parallel instant factor in the source table), which works out to **2.8125 gallons per retail pound**.
+| Year | Pounds of green beans per person |
+| --- | ---: |
+| 1970 | 13.6 |
+| 1975 | 12.2 |
+| 1980 | 10.3 |
+| 1985 | 10.5 |
+| 1990 | 10.3 |
+| 1995 | 7.9 |
+| 2000 | 10.3 |
+| 2005 | 9.5 |
+| 2010 | 9.2 |
+| 2015 | 10.2 |
 
-That framing matters when prices enter the frame. CPI tracks what shoppers pay for a fixed market basket. Disappearance tracks how much coffee (or soda) the marketing system absorbs. The two can diverge for years: prices can spike while volume stagnates, or volume can boom while real prices ease. The question here is specifically whether **per-capita volumes kept rising** through the same decades when **beverage CPI** climbed — and especially through the post-2019 inflation spike.
+This is the supply available to the whole country divided by the population. It is not a survey of what people drank.
 
-## Coffee: a trough, then a partial climb
+## Prices since 1990
 
-On the archived ERS coffee table (series through **2015**), green-bean per capita starts the modern window high: about **13.6 lb** in **1970**. It falls through the frost-shock 1970s, drifts near **10 lb** in the 1980s, then slides to a trough near **7.9 lb** in **1995**. From that low to the last ERS print in **2015** (**10.2 lb**), coffee disappearance rises roughly **30%**. Indexed to **1990 = 100**, 2015 coffee volume sits near **99** — essentially flat versus 1990 — while nonalcoholic beverage CPI on the same base is already near **185**.
+| Year, 1990 = 100 | Coffee | Nonalcoholic drinks | Carbonated drinks |
+| --- | ---: | ---: | ---: |
+| 1990 | 100.0 | 100.0 | 100.0 |
+| 1995 | 138.9 | 116.0 | 106.6 |
+| 2000 | 131.1 | 121.3 | 110.1 |
+| 2005 | 137.2 | 127.1 | 117.7 |
+| 2010 | 158.7 | 142.3 | 138.0 |
+| 2015 | 175.0 | 147.9 | 142.4 |
+| 2019 | 164.5 | 150.5 | 151.2 |
+| 2022 | 194.0 | 177.8 | 183.4 |
+| 2024 | 200.2 | 194.1 | 203.8 |
 
-So coffee’s post-trough recovery is real, and it is **not** a continuous boom from 1970. Specialty café culture, single-serve pods, and foodservice roast demand can coexist with a per-capita green-bean series that never recovers the Vietnam-era peak. The dashboard’s dual-axis race makes that visible: the amber volume area rebounds after 1995; the rose CPI line keeps walking higher.
+## The latest year
 
-ERS has not refreshed the coffee availability workbook past 2015 in the archived FADS download. That is a hard stop for official disappearance, not a claim that Americans stopped drinking coffee. Any 2016–2026 coffee-volume story would need import, roast, or industry panel data with different definitions — outside this post’s USDA spine.
+| Prices | 12 months to November 2026, % |
+| --- | ---: |
+| Coffee | 2.5 |
+| Nonalcoholic drinks | 3.5 |
+| Carbonated drinks | 5.4 |
 
-## Soft drinks: the boom that stopped
+## Sources
 
-Carbonated soft drinks tell the opposite mid-period story. The USDA / Statistical Abstract gallons series (sourced to ERS Food Consumption, Prices, and Expenditures and related unpublished worksheets) rises from **24.3 gallons** per capita in **1970** to **46.3** in **1990** and **53.0** in **1997** — the peak year in that published government table. Diet and regular both participated; the Abstract’s diet share grew from a couple of gallons in 1970 to more than **11** by the mid-1990s while regular kept climbing.
+U.S. Department of Agriculture, Economic Research Service, [food availability data](https://www.ers.usda.gov/data-products/food-availability-per-capita-data-system). U.S. Bureau of Labor Statistics price indexes through [DBnomics](https://api.db.nomics.world/v22/series?series_ids=BLS/cu/CUUR0000SEFP01,BLS/cu/CUUR0000SAF114,BLS/cu/CUUR0000SEFN01&observations=1) and the [November 2026 CPI release](https://fedprimerate.com/docs/CPI/Fed-Prime-Rate--Inflation--Consumer-Price-Index-CPI--NOVEMBER--2026.pdf), in a copy hosted by fedprimerate.com.
 
-Then the official series ends. At Beverage Marketing Corporation’s request, ERS **removed** BMC soft-drink (and related) series from the Food Availability website, and the Census of Manufactures path that briefly replaced BMC also ages out of the Abstract’s annual refresh. For the post-1998 window this post therefore uses **sparse industry-extension markers** (openly cited Beverage Digest / IBISWorld-style levels): roughly **53** around 2000, drifting toward the low-**40s** by the early 2020s (**42.9** in a 2021 print; **41.9** in a 2025 estimate). Those points are labeled as extensions in the dashboard table — useful for direction, not for pretending ERS still publishes annual CSD disappearance.
-
-The directional punchline does not depend on the tenth of a gallon: **soda volumes peaked before the big CPI acceleration of the 2020s**, and the extension sits **below** the 1990 USDA level even as beverage CPI more than doubles.
-
-## Prices: the line that did keep rising
-
-BLS CPI-U **nonalcoholic beverages** (CUUR0000SAF116) annual averages move from **129.3** in **1990** to **252.5** in **2019**, **295.6** in **2025** (eleven published months; October missing during the appropriations lapse), and about **300.1** for the **2026** year-to-date average through July. On a **1990 = 100** scale that is roughly **195** by 2019 and **229** by 2025 — a steady march, then a sharper post-2021 step.
-
-Item indexes sharpen the caffeine lens. **Coffee CPI** (CUUR0000SEFP01) is famously jagged: the mid-1990s commodity spike, the 2011 run-up, a softer late-2010s stretch near the 2019 average of **193**, then a jump to **266** in **2025** and a **2026** YTD average near **298**. **Carbonated drinks CPI** (CUUR0000SEFW01) is smoother: **123.6** in 1990, **230.1** in 2019, **278.5** in 2025. From 2019 to 2025, coffee’s item index rises about **38%**, soda’s about **21%**, and the broader nonalcoholic beverage index about **17%**.
-
-Volumes did not mirror that price path. Coffee disappearance was already flat-to-recovering on a 1990 base when CPI was compounding. Soda disappearance was rolling over while soda CPI kept grinding higher.
-
-## Decade math: when volume and price disagreed
-
-The dashboard’s decade bars summarize the mismatch:
-
-- **1990s:** Coffee volume ends the decade still below the 1990 base after the mid-decade trough; CSD gallons (through the 1997 USDA peak) are up mid-teens percent versus 1990; beverage CPI is up about **31%** by 1999.
-- **2000s:** Coffee green-bean per capita edges lower into 2009; the CSD extension falls from the ~53 peak region toward the mid-**40s**; beverage CPI rises another **~26%**.
-- **2010s:** Coffee recovers into the 2015 ERS close; CSD extension keeps easing; beverage CPI adds another **~13%** by 2019.
-- **2020s (partial):** No ERS coffee print; CSD extension is roughly flat-to-down from 2021 to 2025; beverage CPI rises about **15%** from 2020 to 2025.
-
-That is the opposite of “volumes kept rising while prices jumped.” Prices jumped on a volume path that was **recovering selectively (coffee)** or **already in long decline (soda)**.
-
-## Price–volume scatter and the widening gap
-
-On the scatter panel, each coffee year is a point with beverage CPI index on the X axis and coffee volume index on the Y axis (both 1990 = 100). Early-1990s points cluster near the diagonal. As X marches past **150** and **180**, Y stays near **90–100**. The 45-degree reference line is the “volume kept up with prices” fiction; coffee points fall below it for most of the post-2000 window.
-
-The gap panel subtracts beverage CPI index from volume index. Coffee’s gap deepens into large negative territory by 2015. CSD’s gap turns negative once the boom ends and CPI keeps compounding — and the sparse extension years sit deeper still.
-
-## Selected years at a glance
-
-| Year | Coffee (green-bean lb) | CSD (gal) | CSD source | Bev CPI | Coffee CPI | Soda CPI |
-|------|------------------------:|----------:|:-----------|--------:|-----------:|---------:|
-| 1970 | 13.63 | 24.3 | USDA/Abstract | — | — | — |
-| 1990 | 10.33 | 46.3 | USDA/Abstract | 129.3 | 117.5 | 123.6 |
-| 1995 | 7.88 | 51.6 | USDA/Abstract | 153.9 | 163.1 | 143.9 |
-| 1997 | 9.10 | 53.0 | USDA/Abstract | 162.8 | 168.0 | 148.2 |
-| 2015 | 10.23 | 43.5 | Industry ext. | 239.5 | 205.5 | 215.0 |
-| 2019 | — | — | — | 252.5 | 193.2 | 230.1 |
-| 2025 | — | 41.9 | Industry ext. | 295.6 | 265.7 | 278.5 |
-
-Coffee gallons (ERS retail conversion) move with retail pounds: about **22 gal** per capita in 1990 and **22 gal** again in 2015 — another reminder that the green-bean recovery from 1995 did not recreate a 1970s fluid boom.
-
-## Caveats and confidence
-
-**Disappearance ≠ intake.** Plate waste, preparation waste, and foodservice vs at-home splits are not fully observed. Coffee’s green-bean series is sensitive to roast and instant conversion factors.
-
-**Soft-drink continuity is broken.** USDA’s published gallons through 1997 are the high-confidence spine. Post-1998 markers are industry composites used only to show direction after ERS removed BMC files. Do not treat 2010 or 2025 CSD cells as ERS official disappearance.
-
-**CPI basket vs volume mix.** Nonalcoholic beverages include juices, bottled water, and other non-caffeine items. Coffee and carbonated item indexes are the tighter caffeine price lenses; the headline beverage CPI is the broad shelf-price context the brief requested.
-
-**Calendar quirks.** 2025 CPI annuals omit October during the appropriations lapse. 2026 figures in the data module are January–July averages, not full-year prints.
-
-**No causal claim.** This post does not estimate demand elasticities or attribute volume decline to sugar taxes, bottled-water substitution, or energy-drink cannibalization. It answers a narrower question: whether the official volume series kept rising through the price climb. They did not — coffee recovered from a trough without reclaiming old highs; soda peaked in the late 1990s; beverage CPI kept rising into 2025–26.
-
-## Bottom line for the aisle
-
-If the mental model is “Americans drank ever more caffeine drinks while prices exploded,” the USDA–BLS tape rejects it. Coffee disappearance **partially healed** after 1995 and then **froze in the official record** after 2015. Soft-drink gallons **topped out** near the turn of the millennium on the government series and look **lower** on the industry extension. Prices, especially the broad nonalcoholic beverage CPI and the coffee item index after 2021, are the series that **kept climbing**. Gallons and pounds did not keep pace with that CPI path.`,
+**Rewritten December 23, 2026:** an earlier version used the price series for alcoholic drinks and beer in place of nonalcoholic and carbonated drinks, so its drink price figures were wrong. We removed its soft drink volume figures, which we could not source.`,
   },
   {
     id: "coffee-and-carbonated-drink-cpi-versus-typical-wages-2026",
@@ -3427,6 +3384,8 @@ Use **path buckets** for the national split (19 / 19 and smaller residual classe
 After 2010, the United States ran a large **imprisonment drawdown** that the violent-crime series did not match one-for-one. Nationally, custody fell about five times as much as violence in percentage terms. Across states, the map split: roughly equal blocs of **aligned declines** and **custody cuts with rising violence**, plus a thin set of flat or rising-prison paths. Any claim that "prison and crime moved together" after 2010 fails the state panel. Any claim that "cutting prison always raises violence" fails it too. The data support a narrower statement: **year-end custody and reported violence decoupled in a large share of states**, and the national averages hide that fracture.
 
 Sources: BJS *Prisoners in 2010* and *Prisoners in 2022 – Statistical Tables* (NPS); FBI UCR / Crime Data Explorer estimated violent crime; Census resident population denominators as used by BJS and FBI.
+
+**Corrected December 23, 2026:** we fixed Hawaii’s 2010 violent crime rate and five years of the national imprisonment rate in the charts, and now cite the revised 2010 crime table. We could not check the 2022 violent crime rates against an FBI file.
 `,
     keyPoints: [
       "National imprisonment rate fell 29% from 500 to 355 per 100,000 (2010–2022)",
@@ -3517,7 +3476,7 @@ U.S. Children's Bureau, AFCARS reports for [2019](https://acf.gov/sites/default/
     id: "stranded-spent-fuel-at-shutdown-reactor-sites-2026",
     slug: "stranded-spent-fuel-at-shutdown-reactor-sites-2026",
     title:
-      "Stranded Spent Fuel: 20 Shutdown US Sites Still Host 12,310 MTU with No Repository Path",
+      "Stranded Spent Fuel: 20 Shutdown US Sites Held 12,310 MTU at the End of 2022",
     excerpt:
       "PNNL’s end-2022 inventory puts about 12,310 metric tons of uranium at 20 all-shutdown reactor campuses. Eighteen of those sites are dry-storage-only; six EIA-flagged ISFSI-only LWR licenses still hold roughly 1,729 MTU of the oldest stranded fuel while Yucca Mountain and consolidated interim storage remain closed paths.",
     category: "Energy",
@@ -3530,9 +3489,11 @@ U.S. Children's Bureau, AFCARS reports for [2019](https://acf.gov/sites/default/
     featured: true,
     visualization: "stranded-spent-fuel-at-shutdown-reactor-sites-2026",
     layout: "default",
-    content: `When a US power reactor permanently shuts down, the electricity stops. The used fuel usually does not leave. Until the federal government opens a geologic repository — or an accepted consolidated interim storage facility that can actually take commercial canisters — that inventory stays on the former generating campus, increasingly in dry casks on an Independent Spent Fuel Storage Installation (ISFSI).
+    content: `*Note added December 23, 2026: the counts here are as of December 31, 2022. Palisades, one of the 20 sites, [returned to operational status](https://world-nuclear-news.org/articles/palisades-re-enters-operational-status) in August 2025. We also corrected one share below from 13.5% to 13.6%.*
 
-Pacific Northwest National Laboratory’s 2024 inventory report (PNNL-33938 Rev. 1.1), built from DOE’s GC-859 survey through **31 December 2022**, labels these campuses **Group A**: every reactor on the site is permanently shutdown, and spent nuclear fuel (SNF) remains on site. That census counts **25 reactors on 20 sites** holding about **12,310 metric tons of uranium (MTU)** in **39,221 assemblies**. Roughly **13.5%** of the commercial light-water inventory still sitting at nuclear power reactor sites is already stranded at places that no longer make power.
+When a US power reactor permanently shuts down, the electricity stops. The used fuel usually does not leave. Until the federal government opens a geologic repository — or an accepted consolidated interim storage facility that can actually take commercial canisters — that inventory stays on the former generating campus, increasingly in dry casks on an Independent Spent Fuel Storage Installation (ISFSI).
+
+Pacific Northwest National Laboratory’s 2024 inventory report (PNNL-33938 Rev. 1.1), built from DOE’s GC-859 survey through **31 December 2022**, labels these campuses **Group A**: every reactor on the site is permanently shutdown, and spent nuclear fuel (SNF) remains on site. That census counts **25 reactors on 20 sites** holding about **12,310 metric tons of uranium (MTU)** in **39,221 assemblies**. Roughly **13.6%** of the commercial light-water inventory still sitting at nuclear power reactor sites is already stranded at places that no longer make power.
 
 The interactive dashboard above ranks those sites by remaining MTU, maps Census regions, splits license status (classic ISFSI-only versus active decommissioning with an onsite pad), plots years-since-shutdown against mass, and walks the cumulative cohort path as early retirements stack onto the 1990s wave.
 
@@ -10608,115 +10569,18 @@ Advanced packaging joins AI processors to their memory. In June, [TrendForce rep
   {
     id: "us-billion-dollar-weather-disasters-ms94skof",
     slug: "us-billion-dollar-weather-disasters-ms94skof",
-    title:
-      "Charted: US Billion-Dollar Disasters Average $149B a Year — and Decade Increments Keep Widening",
-    excerpt:
-      "NOAA’s CPI-adjusted ledger shows 2020–24 averaging $149.3B per year in billion-dollar weather disasters — 6.8× the 1980s — while each decade’s added cost/year is larger than the last.",
-    content: `## Start with the inflation-adjusted annual total
-
-The right headline for US extreme-weather economics is not last year’s viral storm. It is the **CPI-adjusted annual total** on NOAA NCEI’s Billion-Dollar Weather and Climate Disasters ledger.
-
-In **2020–2024**, events that individually clear **$1 billion** (2024 dollars) averaged **$149.3 billion per year**. In the **1980s** the same yardstick averaged **$22.0 billion**. That is a **6.8×** rise in the inflation-adjusted annual bill — before any argument about attribution, insurance, or federal outlays.
-
-Frequency moved with cost: **23.0** billion-dollar events per year in 2020–24 versus **3.3** in the 1980s (**~7×**). Across **1980–2024**, NOAA counts **403** such disasters and roughly **$2.915 trillion** in cumulative CPI-adjusted damage.
-
-**Unlike our [global electricity generation mix](/blog/global-electricity-generation-mix-2024) post, this is not a fuel-share snapshot — it is the rising damage ledger coasts, floodplains, and grids keep paying.**
-
-## Acceleration is about first differences
-
-A high level is not the same as accelerating. The sharper test is whether **decade-to-decade increments** in annual cost keep getting larger.
-
-| Step | Change in cost / year (2024$) |
-|------|-------------------------------|
-| 1980s → 1990s | **+$11.5B** |
-| 1990s → 2000s | **+$28.7B** |
-| 2000s → 2010s | **+$37.3B** |
-| 2010s → 2020–24 | **+$49.8B** |
-
-Every step’s increment exceeds the prior one. That is the acceleration signal in the official series: not only “costs are elevated,” but “the climb itself is steepening.” The **2010s** already averaged **$99.5B/year**; the partial **2020–24** window runs **$149.3B/year**. The **2022–24** three-year average is hotter still at **$153.9B/year**.
-
-The dashboard’s waterfall panel encodes those first differences as amber rises stacked on an invisible pedestal — a visual that levels charts alone cannot give you.
-
-## CPI dollars and GDP shares tell different stories
-
-CPI adjustment strips general inflation. It does **not** strip the fact that the US capital stock and economy are far larger than in 1980. Dividing decade average disaster cost by a BEA nominal-GDP midpoint is a second, rougher normalization:
-
-| Period | Cost / year (2024$) | ≈ GDP midpoint | Cost share of GDP |
-|--------|---------------------|----------------|-------------------|
-| 1980s | $22.0B | ~$4.3T | **0.51%** |
-| 1990s | $33.5B | ~$7.6T | **0.44%** |
-| 2000s | $62.2B | ~$13.1T | **0.48%** |
-| 2010s | $99.5B | ~$18.2T | **0.55%** |
-| 2020–24 | $149.3B | ~$25.7T | **0.58%** |
-
-On CPI dollars the 2020–24 average indexes to about **679** if the 1980s equal **100**. On GDP share the rise is real but slower — from roughly half a percent of GDP to a bit under **0.6%**. Spike years still puncture the average: **2017** alone approached **~2% of that year’s GDP** when Harvey, Irma, and Maria stacked.
-
-Toggle the dashboard’s **Normalize** control between CPI dollars, index (1980s=100), and % of GDP. The dual-line panel is built for that comparison: same decades, two meters.
-
-Climate.gov’s per-capita framing is harsher than GDP share. Five-year-average disaster cost per US resident rose from about **$150** in the early 2000s to above **$400** by the late 2010s and has stayed elevated. Population growth alone does not absorb the CPI climb.
-
-## 2024: busy on counts, concentrated on dollars
-
-**2024** logged **27** billion-dollar disasters and **$182.7 billion** in CPI-adjusted damage — second only to **2023’s record 28 events**, and fourth on the cost ranking behind **2017** ($395.9B), **2005** ($268.5B), and **2022** ($183.6B). Fatalities tied to these events reached **568**.
-
-Severe storms dominate the **count** (17 of 27 in the Climate.gov grouping). Hurricanes dominate the **bill**: Helene (~$78.7B) and Milton ($34.3B) alone topped **$100B** across the Southeast in roughly two weeks. Beryl added another **$7.2B**; a May tornado outbreak added **$6.6B**.
-
-That split is the adaptation-economics problem in miniature. A year can look “busy” because localized convective storms keep clearing the $1B threshold, while the fiscal and insurance shock concentrates in a handful of tropical cyclones.
-
-The US has now posted **14 consecutive years** (2011–2024) with **10 or more** billion-dollar events. Over **2015–2024**, Climate.gov counts **190** separate billion-dollar disasters and about **$1.4 trillion** in damage.
-
-## Hazard mix: frequency engine vs severity engine
-
-Over **1980–2024**, **severe storms** lead event counts (**203**) but average only about **$2.5B** each. **Tropical cyclones** are rarer (**67**) yet average about **$23B** and account for roughly **$1.54 trillion** — more than half of cumulative cost. Drought (~$368B), inland flooding (~$203B), wildfire (~$148B), and winter storms (~$104B) fill out the ledger.
-
-So “is disaster risk rising?” depends on which series you watch:
-
-- **Frequency:** severe storms are the volume engine that pushes more years over the artificial $1B line.
-- **Severity of the bill:** hurricanes still write the largest checks.
-- **Human cost:** tropical cyclones also lead cumulative deaths in the NOAA table, with drought/heat close behind.
-
-For insurers and federal disaster budgets, the portfolio is many mid-size convective losses plus fat-tailed hurricane years — not a single smooth trend.
-
-## Where the exposure sits
-
-Climate.gov’s state narrative concentrates cumulative cost in the Gulf and Atlantic hurricane corridor: **Florida** leads at roughly **$450B** since 1980; **Texas** is close behind (~$436B) with the highest event count; **Louisiana** is third (~$314B). Inland floodplains and the Western wildland–urban interface fill the rest of the map.
-
-NOAA is explicit that rising losses mix **exposure** (more assets in harm’s way), **vulnerability** (how we build and insure), and **climate-driven extremes**. This post does **not** attribute shares among those drivers; attribution science and building-code studies sit outside the NCEI ledger.
-
-Readers tracking fiscal pressure from another angle may want our [US industrial subsidies vs tariffs](/blog/us-industrial-subsidies-vs-tariffs-30-years) piece — adaptation and disaster outlays compete in the same long-run budget with industrial policy, interest, and tax expenditures. For a power-system contrast rather than a damage ledger, see [IRENA renewable capacity](/blog/irena-renewable-capacity-record-2024).
-
-## What would change the story
-
-The interactive dashboard is built to stress-test the acceleration claim: waterfall first differences, dual-line CPI vs GDP normalization, and an annual band against the **$64.8B** 45-year average and the **$149.3B** five-year average.
-
-What would reverse the working conclusion:
-
-- A sustained multi-year stretch back toward the long-run **9.0 events / $64.8B** averages without a compensating mega-hurricane year.
-- Material downward revisions to 2020–24 costs as claims settle the other way (historically revisions more often rise).
-- A GDP boom that outruns CPI-adjusted losses enough to push cost/GDP share back toward 1990s levels even if dollar losses stay high.
-
-None of those appears in the January 2025 Climate.gov / NCEI update. The working answer to the core question — **is normalized disaster cost accelerating?** — is **yes on CPI-adjusted annual totals and decade increments**, while GDP-normalized shares are elevated and slowly rising rather than exploding.
-
-## Caveats and methodology
-
-- **Threshold artifact:** Events just under $1B (2024$) are excluded; 57 older events crossed the line only after CPI adjustment.
-- **Partial decade:** 2020–24 is five years, not ten — comparisons use per-year averages.
-- **Cost revisions:** 2024 totals (analysis through early January 2025) can still rise as claims data settle.
-- **GDP shares are estimated:** NOAA costs are disclosed; dividing by BEA nominal GDP midpoints is our normalization, not an NCEI field.
-- **No driver split:** The series does not isolate climate change vs exposure vs vulnerability.
-- **Direct damages only:** Broader macroeconomic and health costs are out of scope.
-- **State figures are approximate:** Climate.gov narrative roundings (~$450B / ~$436B / ~$314B), not a full NCEI state download.
-
-**Primary sources:** [NOAA NCEI Billion-Dollar Disasters](https://www.ncei.noaa.gov/access/billions/) and [Climate.gov’s 2024 wrap-up](https://www.climate.gov/news-features/blogs/beyond-data/2024-active-year-us-billion-dollar-weather-and-climate-disasters); GDP context from [BEA](https://www.bea.gov/data/gdp/gross-domestic-product).`,
+    title: "Merged: US billion-dollar weather disasters",
+    excerpt: "This article was merged into our billion-dollar disasters article.",
+    content: "",
     category: "Energy",
-    themeId: "adaptation-economics",
-    imageUrl: "/images/energy-us-billion-dollar-weather-disasters-ms94skof-hero.png",
-    imageAlt:
-      "Dark navy data visualization of rising US billion-dollar weather disaster costs with $149B/yr callout and storm motifs",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-07-31T16:10:00.000Z",
-    featured: true,
-    visualization: "billion-dollar-disasters",
-    layout: "fullscreen",
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "This was a second copy of our billion-dollar disasters article, which has the corrected figures.",
+    },
   },
   {
     id: "macro-growth-trade-research-2026",
@@ -11639,104 +11503,69 @@ Headline top-3 and top-4 export shares and production shares: TFI Phosphorus/pho
   {
     id: "billion-dollar-disasters",
     slug: "us-billion-dollar-weather-disasters-2026",
-    title: "Charted: US Billion-Dollar Disasters Now Cost $149B a Year — and the Increments Keep Growing",
+    title: "Charted: U.S. Billion-Dollar Disasters Averaged $149 Billion a Year in 2020 to 2024",
     excerpt:
-      "NOAA’s CPI-adjusted ledger shows annual US billion-dollar disaster costs averaging $149.3B in 2020–24 — 6.8× the 1980s — while decade-to-decade cost increments keep widening.",
-    content: `## The inflation-adjusted total is the right headline
+      "That is 6.8 times the average of the 1980s, after adjusting for inflation.",
+    content: `From 2020 through 2024, U.S. weather and climate disasters that each cost at least $1 billion averaged **$149.3 billion a year**, in 2024 dollars. In the 1980s the average was **$22.0 billion**. That is **6.8 times** as much.
 
-Everyone remembers the year a hurricane breaks the damage record. Fewer people ask whether **normalized** disaster cost is still accelerating after you strip out general inflation — and after you scale by the size of the economy.
+The yearly count of such events rose from 3.3 to 23.0.
 
-NOAA NCEI’s Billion-Dollar Weather and Climate Disasters series answers the first half cleanly. All costs are **CPI-adjusted to 2024 dollars**. On that yardstick, the **2020–2024** average is **$149.3 billion per year** in direct damages from events that individually clear **$1 billion**. In the **1980s** the average was **$22.0 billion**. That is a **6.8×** jump in the annual CPI total — not a media-cycle illusion.
+## By period
 
-Event frequency moved in parallel: **23.0** billion-dollar disasters per year in 2020–24 versus **3.3** in the 1980s (**~7×**). Over the full **1980–2024** window NOAA counts **403** such events and **$2.915 trillion** in cumulative CPI-adjusted cost.
+| Period | Events | Events a year | US$ billion a year |
+| --- | ---: | ---: | ---: |
+| 1980s | 33 | 3.3 | 22.0 |
+| 1990s | 57 | 5.7 | 33.5 |
+| 2000s | 67 | 6.7 | 62.2 |
+| 2010s | 131 | 13.1 | 99.4 |
+| 2020–24 | 115 | 23.0 | 149.3 |
 
-**Unlike our [electricity generation mix](/blog/global-electricity-generation-mix-2024) map, this post is not about how grids are fueled — it is about the rising damage ledger those grids, coasts, and floodplains keep paying.**
+## The last eleven years
 
-## Acceleration means first differences, not just levels
+| Year | Events | Cost, US$ billion |
+| --- | ---: | ---: |
+| 2014 | 10 | 25.5 |
+| 2015 | 11 | 30.9 |
+| 2016 | 15 | 61.2 |
+| 2017 | 19 | 395.9 |
+| 2018 | 16 | 116.0 |
+| 2019 | 14 | 55.5 |
+| 2020 | 22 | 120.6 |
+| 2021 | 20 | 164.3 |
+| 2022 | 18 | 183.7 |
+| 2023 | 28 | 95.2 |
+| 2024 | 27 | 182.7 |
 
-A level can be high without still accelerating. The sharper test is whether the **decade-to-decade increment** in annual cost keeps getting larger.
+## By kind of event, 1980 to 2024
 
-| Step | Change in cost / year (2024$) |
-|------|-------------------------------|
-| 1980s → 1990s | **+$11.5B** |
-| 1990s → 2000s | **+$28.7B** |
-| 2000s → 2010s | **+$37.3B** |
-| 2010s → 2020–24 | **+$49.8B** |
+| Kind | Events | US$ billion |
+| --- | ---: | ---: |
+| Tropical cyclones | 67 | 1,543 |
+| Severe storms | 203 | 514 |
+| Drought | 32 | 368 |
+| Flooding | 45 | 203 |
+| Wildfire | 23 | 148 |
+| Winter storms | 24 | 104 |
+| Freezes | 9 | 37 |
 
-Each step’s increment is larger than the last. That is the acceleration signal in the official ledger: not merely “costs are high,” but “the climb itself is steepening.” The **2010s** already averaged **$99.5B/year**; the partial **2020–24** decade is running **$149.3B/year** — and the **2022–24** three-year average is even hotter at **$153.9B/year**.
+In all there were 403 events costing about $2.92 trillion. Each is counted in the year it began, except the California flooding of December 2022 to March 2023, which we count in 2023.
 
-Frequency tells the same story at the count level. The US has now posted **14 consecutive years** (2011–2024) with **10 or more** billion-dollar events. Over the last ten years (**2015–2024**), NOAA’s Climate.gov wrap counts **190** separate billion-dollar disasters and roughly **$1.4 trillion** in damage.
+## What this does not show
 
-## 2024: second-most events, fourth-costliest year
+Costs are adjusted for general inflation, not for growth in the number and value of buildings in harm's way. A higher bill does not by itself show how much of the rise comes from the weather. Adjusting for inflation also lets more past storms cross the $1 billion line.
 
-**2024** logged **27** billion-dollar disasters and **$182.7 billion** in CPI-adjusted damage — second only to **2023’s record 28 events**, and fourth on the cost ranking behind **2017** ($395.9B), **2005** ($268.5B), and **2022** ($183.6B). Fatalities tied to these events reached **568**, among the higher years in the 45-year record.
+## Source
 
-Severe storms dominated the **count** (17 of 27 when tornado outbreaks and hail/wind events are grouped with the broader severe-weather category in Climate.gov’s narrative). Hurricanes dominated the **bill**: Helene (~$78.7B) and Milton ($34.3B) alone topped **$100B** across the Southeast in roughly two weeks. Beryl added another **$7.2B**; a May tornado outbreak added **$6.6B**.
+National Oceanic and Atmospheric Administration, National Centers for Environmental Information, [billion-dollar disaster events, 1980 to 2024](https://www.ncei.noaa.gov/access/billions/events-US-1980-2024.csv). Averages and totals are our calculations.
 
-That split matters for adaptation economics. A year can look “busy” on the event counter because localized severe storms keep clearing the $1B threshold, while the fiscal and insurance shock still concentrates in a handful of tropical cyclones.
-
-## Count vs dollars: two different hazard regimes
-
-Over **1980–2024**, **severe storms** lead event counts (**203**) but average only about **$2.5B** each. **Tropical cyclones** are rarer (**67**) yet average about **$23B** and account for roughly **$1.54 trillion** of cumulative cost — more than triple severe-storm dollar totals. Drought (~$368B cumulative), inland flooding (~$203B), wildfire (~$148B), and winter storms (~$104B) fill out the ledger.
-
-So “is disaster risk rising?” depends on which series you watch:
-
-- **Frequency:** severe storms are the volume engine pushing more years over the artificial $1B line.
-- **Severity of the bill:** hurricanes still write the largest checks.
-- **Human cost:** tropical cyclones also lead cumulative deaths in the NOAA table, with drought/heat close behind.
-
-For insurers, municipalities, and federal disaster budgets, the practical implication is portfolio-shaped: many mid-size convective losses plus fat-tailed hurricane years — not a single smooth trend line.
-
-## GDP normalization softens the story — it does not erase it
-
-CPI adjustment removes general inflation. It does **not** remove the fact that the US economy and capital stock are much larger than in 1980. Dividing decade average disaster cost by a BEA nominal-GDP midpoint is a rough second normalization:
-
-| Period | Cost / year (2024$) | ≈ GDP midpoint | Cost share of GDP |
-|--------|---------------------|----------------|-------------------|
-| 1980s | $22.0B | ~$4.3T | **0.51%** |
-| 1990s | $33.5B | ~$7.6T | **0.44%** |
-| 2000s | $62.2B | ~$13.1T | **0.48%** |
-| 2010s | $99.5B | ~$18.2T | **0.55%** |
-| 2020–24 | $149.3B | ~$25.7T | **0.58%** |
-
-On this yardstick the rise is real but slower than the raw CPI multiple: from about **half a percent of GDP** in the 1980s to a bit under **0.6%** in 2020–24. Spike years still puncture the average — **2017** alone was on the order of **2% of that year’s GDP** when Harvey, Irma, and Maria stacked.
-
-Climate.gov’s per-capita framing is harsher than the GDP share: five-year-average disaster cost per US resident rose from roughly **$150** in the early 2000s to above **$400** by the late 2010s and has stayed elevated. Population growth alone does not absorb the CPI-adjusted climb.
-
-Readers tracking fiscal pressure from another angle may want our [US industrial subsidies vs tariffs](/blog/us-industrial-subsidies-vs-tariffs-30-years) piece — adaptation and disaster outlays compete in the same long-run budget with industrial policy, interest, and tax expenditures.
-
-## Who is exposed — and what would change the story
-
-Exposure concentrates where people and property keep filling hazard zones: Gulf and Atlantic hurricane coasts (Florida’s cumulative cost leads the state map at roughly **$450B** since 1980; Texas is close behind on both cost and event count), inland floodplains, and the Western wildland–urban interface. NOAA is explicit that rising losses mix **exposure** (more assets in harm’s way), **vulnerability** (how we build and insure), and **climate-driven extremes**. This post does **not** attribute shares among those drivers; attribution science and building-code studies sit outside the NCEI ledger.
-
-The interactive dashboard above is built to stress-test the acceleration claim: toggle the rolling average between **CPI dollars**, **event counts**, and **GDP share**, and switch the window between **5** and **10** years. CPI dollars and counts rise steeply; GDP share rises more slowly — which is exactly why “normalized” needs a definition before the headline.
-
-What would change the story:
-
-- A sustained multi-year stretch back toward the long-run **9.0 events / $64.8B** averages without a compensating mega-hurricane year.
-- Material downward revisions to 2020–24 costs as claims settle the other way (historically revisions more often rise).
-- A GDP boom that outruns CPI-adjusted losses enough to push the cost/GDP share back toward 1990s levels even if dollar losses stay high.
-
-None of those is visible in the January 2025 Climate.gov update. The working conclusion: **yes — inflation-adjusted annual totals are still accelerating on a decade-difference basis**, while GDP-normalized shares are elevated and slowly rising rather than exploding.
-
-## Caveats and methodology
-
-- **Threshold artifact:** Events just under $1B (2024$) are excluded; 57 older events crossed the line only after CPI adjustment.
-- **Partial decade:** 2020–24 is five years, not ten — comparisons use per-year averages.
-- **Cost revisions:** 2024 totals (analysis through early January 2025) can still rise as claims data settle.
-- **GDP shares are estimated:** NOAA costs are disclosed; dividing by BEA nominal GDP midpoints is our normalization, not an NCEI field.
-- **No driver split:** The series does not isolate climate change vs exposure vs vulnerability.
-- **Direct damages only:** Broader macroeconomic and health costs are out of scope.
-
-**Primary sources:** [NOAA NCEI Billion-Dollar Disasters](https://www.ncei.noaa.gov/access/billions/) and [Climate.gov’s 2024 wrap-up](https://www.climate.gov/news-features/blogs/beyond-data/2024-active-year-us-billion-dollar-weather-and-climate-disasters); GDP context from [BEA](https://www.bea.gov/data/gdp/gross-domestic-product).
-
-**Unlike our [Goldman Sachs AI capex](/blog/goldman-sachs-ai-capex-chips-data-centers-2027-2028) scenario stack, this post tracks realized weather losses — not forward infrastructure spend.**`,
+**Corrected December 23, 2026:** rebuilt from the event file. We also merged a second copy of this article into this one; its yearly figures for 2014 to 2024 were wrong in most years.`,
     category: "Energy",
     themeId: "adaptation-economics",
-    imageUrl: "/images/energy-us-billion-dollar-weather-disasters-2026-hero.png",
+    imageUrl: "/images/energy-us-billion-dollar-weather-disasters-2026-v2-hero.png",
     imageAlt:
-      "Dark navy data visualization of rising US billion-dollar weather disaster bars morphing into storm systems with $149B/yr callout",
+      "Bar chart of average yearly cost of billion-dollar disasters by decade",
     publishedAt: "2026-07-31T11:20:00.000Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "billion-dollar-disasters",
     layout: "fullscreen",

@@ -863,6 +863,18 @@ Twenty-seventh round (older posts):
 | pit-homelessness-versus-rental-vacancy-in-large-cocs-2026 | fixable, incomplete panel and vacancy rates | rebuilt from HUD and Census |
 | sports-admissions-cpi-versus-median-weekly-earnings-2026 | history sound, headline quarter not traceable | rebuilt on 2019 to 2024 |
 
+Twenty-eighth round (older posts):
+
+| Post | Verdict | Action |
+| --- | --- | --- |
+| state-prison-population-versus-violent-crime-rates-2026 | sound with small errors; 2022 violent rates not checked | Hawaii rate, national path and source fixed |
+| stranded-spent-fuel-at-shutdown-reactor-sites-2026 | sound | one share fixed; note added on the Palisades restart |
+| streaming-video-cpi-versus-cable-and-satellite-tv-cpi-2026 | sound | month count in data fixed |
+| undergraduate-enrollment-versus-high-school-graduate-cohorts-2026 | stale headline | rebuilt through fall 2024 |
+| us-caffeine-drink-disappearance-versus-beverage-cpi-2026 | wrong price series | rewritten with the right series; soft drink volumes removed |
+| us-billion-dollar-weather-disasters-ms94skof | duplicate with wrong yearly figures | merged into the other copy with a 301 |
+| us-billion-dollar-weather-disasters-2026 | duplicate target | rebuilt from the NOAA event file |
+
 Also rewrote the key takeaways on seven earlier corrected posts, which still showed the old figures.
 
 132 near-duplicate sequel posts were redirected (301, firebase.json) into the 20 main articles, with the owner's approval.

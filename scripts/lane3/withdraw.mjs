@@ -96,7 +96,8 @@ for (const { slug, title, reason } of plan.posts) {
 
   // 2. registration, type member, smoke target
   const components = [];
-  if (viz) {
+  // a chart shared with another post stays registered
+  if (viz && !new RegExp(`visualization:\\s*"${escape(viz)}"`).test(read(POSTS))) {
     const dispatch = read(DISPATCH);
     const name = dispatch.match(new RegExp(`type === "${escape(viz)}"\\)\\s*\\{?\\s*return <(\\w+)`))?.[1];
     if (!name) throw new Error(`no dispatch for ${viz}`);

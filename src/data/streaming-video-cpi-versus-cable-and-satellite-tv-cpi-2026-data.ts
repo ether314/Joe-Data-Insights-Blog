@@ -2328,7 +2328,7 @@ export const ANNUAL: AnnualRow[] = [
   },
   {
     "year": 2025,
-    "n": 12,
+    "n": 11,
     "cableIdx": 124.4,
     "streamIdx": 106.3,
     "subIdx": 129.2,

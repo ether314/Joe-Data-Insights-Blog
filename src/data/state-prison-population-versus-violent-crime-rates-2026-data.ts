@@ -32,7 +32,7 @@ export type PathBucket =
   | "both_flat";
 
 export const SOURCE_NOTE =
-  "Imprisonment rates: BJS Prisoners in 2010 (Appendix Table 9) and Prisoners in 2022 – Statistical Tables (Table 7), sentenced prisoners under jurisdiction per 100,000 residents. Violent crime rates: FBI UCR Crime in the United States 2010 (state totals) and FBI Crime Data Explorer / CIUS estimates for 2018–2022 as compiled for state tables. National imprisonment path uses BJS NPS annual rates; national violent path uses FBI estimated crime rates. FL/IL/MD/PA 2022 violent rates flagged estimated under NIBRS coverage gaps.";
+  "Imprisonment rates: BJS Prisoners in 2010 (Appendix Table 9) and Prisoners in 2022 – Statistical Tables (Table 7), sentenced prisoners under jurisdiction per 100,000 residents. Violent crime rates: FBI Crime in the United States 2011, Table 4 (revised 2010 state rates) and FBI Crime Data Explorer / CIUS estimates for 2018–2022 as compiled for state tables. National imprisonment path uses BJS NPS annual rates; national violent path uses FBI estimated crime rates. FL/IL/MD/PA 2022 violent rates flagged estimated under NIBRS coverage gaps.";
 
 export const SOURCES = [
   {
@@ -44,8 +44,8 @@ export const SOURCES = [
     url: "https://bjs.ojp.gov/library/publications/prisoners-2022-statistical-tables",
   },
   {
-    label: "FBI — Crime in the United States 2010, Table 5",
-    url: "https://ucr.fbi.gov/crime-in-the-u.s/2010/crime-in-the-u.s.-2010/tables/10tbl05.xls",
+    label: "FBI — Crime in the United States 2011, Table 4",
+    url: "https://ucr.fbi.gov/crime-in-the-u.s/2011/crime-in-the-u.s.-2011/tables/table-4",
   },
   {
     label: "FBI Crime Data Explorer — estimated crime",
@@ -271,10 +271,10 @@ export const STATE_PANEL: StateRow[] = [
     "prison2010": 302,
     "prison2022": 174,
     "prisonDeltaPct": -42.4,
-    "violent2010": 262.3,
+    "violent2010": 264.3,
     "violent2022": 259.6,
-    "violentDeltaPct": -1,
-    "ratio2010": 1.15,
+    "violentDeltaPct": -1.8,
+    "ratio2010": 1.14,
     "ratio2022": 0.67,
     "path": "prison_down_crime_flat",
     "confidence": "disclosed"
@@ -894,19 +894,19 @@ export const NATIONAL_SERIES: NationalYear[] = [
   },
   {
     "year": 2013,
-    "prisonRate": 478,
+    "prisonRate": 479,
     "violentRate": 367.9,
     "note": null
   },
   {
     "year": 2014,
-    "prisonRate": 471,
+    "prisonRate": 472,
     "violentRate": 361.6,
     "note": null
   },
   {
     "year": 2015,
-    "prisonRate": 458,
+    "prisonRate": 459,
     "violentRate": 373.7,
     "note": null
   },
@@ -918,7 +918,7 @@ export const NATIONAL_SERIES: NationalYear[] = [
   },
   {
     "year": 2017,
-    "prisonRate": 440,
+    "prisonRate": 442,
     "violentRate": 394,
     "note": null
   },
@@ -936,7 +936,7 @@ export const NATIONAL_SERIES: NationalYear[] = [
   },
   {
     "year": 2020,
-    "prisonRate": 358,
+    "prisonRate": 357,
     "violentRate": 398.5,
     "note": "COVID custody drop"
   },
@@ -1018,7 +1018,7 @@ export const REGION_AGGS: RegionAgg[] = [
     "region": "west",
     "states": 13,
     "meanPrisonDeltaPct": -24.6,
-    "meanViolentDeltaPct": 17.1,
+    "meanViolentDeltaPct": 17,
     "prisonDownCrimeUp": 7
   },
   {
