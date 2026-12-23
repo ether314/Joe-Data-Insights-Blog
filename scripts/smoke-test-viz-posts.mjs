@@ -104,11 +104,6 @@ const POSTS = [
     forbidden: "Loading interactive charts",
   },
   {
-    slug: "north-america-battery-recycling-capacity-versus-ev-sales-2026",
-    marker: "Recycling tons vs pack tons",
-    forbidden: "Loading interactive charts",
-  },
-  {
     slug: "fema-major-disaster-declarations-versus-public-assistance-dollars-2026",
     marker: "Declarations vs PA dollars by fiscal year",
     forbidden: "Loading interactive charts",
@@ -280,11 +275,6 @@ const POSTS = [
     forbidden: "Loading interactive charts",
   },
   {
-    slug: "dormancy-periods-versus-escheat-inflows-2026",
-    marker: "Inflow change vs reunification",
-    forbidden: "Loading interactive charts",
-  },
-  {
     slug: "hearing-level-allowance-rates-versus-initial-denials-2026",
     marker: "Headline — cohort gap 29.7 pp → 13.3 pp trough",
     forbidden: "Loading interactive charts",
@@ -345,11 +335,6 @@ const POSTS = [
     forbidden: "Loading interactive charts",
   },
   {
-    slug: "homeschool-and-private-share-of-school-age-kids-2026",
-    marker: "Non-public share of school-age",
-    forbidden: "Loading interactive charts",
-  },
-  {
     slug: "usace-lock-unavailability-versus-barge-tonnage-2026",
     marker: "USACE LPMS · lock hours vs barge tons",
     forbidden: "Loading interactive charts",
@@ -395,11 +380,6 @@ const POSTS = [
     forbidden: "Loading interactive charts",
   },
   {
-    slug: "job-switcher-premium-across-cohorts-2026",
-    marker: "Switcher−stayer premium",
-    forbidden: "Loading interactive charts",
-  },
-  {
     slug: "cash-rents-versus-land-prices-by-state-2026",
     marker: "Headline — U.S. cropland yield",
     forbidden: "Loading interactive charts",
@@ -430,18 +410,8 @@ const POSTS = [
     forbidden: "Loading interactive charts",
   },
   {
-    slug: "state-sales-tax-base-erosion-2026",
-    marker: "Base leak to services",
-    forbidden: "Loading interactive charts",
-  },
-  {
     slug: "high-propensity-applications-vs-employer-firms-2026",
     marker: "Business formation applications",
-    forbidden: "Loading interactive charts",
-  },
-  {
-    slug: "uninsurance-by-state-after-medicaid-unwinding-2026",
-    marker: "Uninsured-rate change after unwinding",
     forbidden: "Loading interactive charts",
   },
   {
@@ -472,11 +442,6 @@ const POSTS = [
   {
     slug: "rent-burden-share-of-renter-income-2026",
     marker: "Renters above 30% of income",
-    forbidden: "Loading interactive charts",
-  },
-  {
-    slug: "rural-hospital-closures-and-drive-times-2026",
-    marker: "Added drive minutes post-closure",
     forbidden: "Loading interactive charts",
   },
   {
@@ -522,11 +487,6 @@ const POSTS = [
   {
     slug: "social-housing-stock-share-in-oecd-2026",
     marker: "Social rental % of dwellings",
-    forbidden: "Loading interactive charts",
-  },
-  {
-    slug: "contract-renewal-season-vs-spot-divergence-2026",
-    marker: "Spot–contract spread peak",
     forbidden: "Loading interactive charts",
   },
   {
@@ -640,11 +600,6 @@ const POSTS = [
     forbidden: "Loading interactive charts",
   },
   {
-    slug: "hospital-system-clout-vs-commercial-prices-2026",
-    marker: "Hospital clout · commercial prices",
-    forbidden: "Loading interactive charts",
-  },
-  {
     slug: "institutional-share-of-single-family-rentals-2026",
     marker: "Atlanta · 27.9% of SFR stock",
     forbidden: "Loading interactive charts",
@@ -727,11 +682,6 @@ const POSTS = [
   {
     slug: "us-traffic-deaths-per-vmt-vs-peer-countries-2026",
     marker: "US traffic deaths per VMT vs peer countries — road-safety lens",
-    forbidden: "Loading interactive charts",
-  },
-  {
-    slug: "endowment-payout-vs-tuition-dependence-2026",
-    marker: "Higher-ed endowments · payout vs tuition",
     forbidden: "Loading interactive charts",
   },
   {
