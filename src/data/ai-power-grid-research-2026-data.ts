@@ -6,7 +6,7 @@
 export type Confidence = "disclosed" | "estimated";
 
 export const SOURCE_NOTE =
-  "Global data-centre electricity from the IEA Energy and AI report (2025) and IEA Key Questions on Energy and AI update. Supply fuel shares are the physical generation mix serving data centres (grid + onsite), not contractual PPAs. US interconnection queue volumes from LBNL Queued Up 2026 (end-2025). Intermediate scenario years between disclosed endpoints are linear interpolations marked estimated.";
+  "Global data-centre electricity from the IEA Energy and AI report (2025) and IEA Key Questions on Energy and AI update. Supply fuel shares are the physical generation mix serving data centres (grid + onsite), not contractual PPAs. US interconnection queue volumes from LBNL Queued Up 2026 (end-2025). Scenario values are shown only for the years the IEA publishes them; nothing between is estimated.";
 
 export const IEA_ENERGY_AI_URL =
   "https://www.iea.org/reports/energy-and-ai/executive-summary";
@@ -48,59 +48,18 @@ export const HEADLINE = {
   co2PeakMt: 320,
 };
 
-/** Scenario paths — disclosed anchors + estimated interpolations */
+/** IEA published demand points. No intermediate years are estimated. */
 export type ScenarioId = "base" | "liftOff" | "highEff" | "headwinds";
 
-export type ScenarioPoint = {
-  year: number;
-  base: number;
-  liftOff: number;
-  highEff: number;
-  headwinds: number;
-  confidence: Confidence;
-};
+export type ScenarioPoint = { label: string; scenario: ScenarioId; year: number; twh: number };
 
-export const SCENARIO_PATH: ScenarioPoint[] = [
-  {
-    year: 2024,
-    base: 415,
-    liftOff: 415,
-    highEff: 415,
-    headwinds: 415,
-    confidence: "disclosed",
-  },
-  {
-    year: 2025,
-    base: 485,
-    liftOff: 510,
-    highEff: 470,
-    headwinds: 460,
-    confidence: "estimated",
-  },
-  {
-    year: 2027,
-    base: 650,
-    liftOff: 780,
-    highEff: 600,
-    headwinds: 560,
-    confidence: "estimated",
-  },
-  {
-    year: 2030,
-    base: 945,
-    liftOff: 1200,
-    highEff: 820,
-    headwinds: 680,
-    confidence: "estimated",
-  },
-  {
-    year: 2035,
-    base: 1200,
-    liftOff: 1700,
-    highEff: 970,
-    headwinds: 700,
-    confidence: "disclosed",
-  },
+export const SCENARIO_POINTS: ScenarioPoint[] = [
+  { label: "2024 actual", scenario: "base", year: 2024, twh: 415 },
+  { label: "2030 Base", scenario: "base", year: 2030, twh: 945 },
+  { label: "2035 Headwinds", scenario: "headwinds", year: 2035, twh: 700 },
+  { label: "2035 High Eff.", scenario: "highEff", year: 2035, twh: 970 },
+  { label: "2035 Base", scenario: "base", year: 2035, twh: 1200 },
+  { label: "2035 Lift-Off", scenario: "liftOff", year: 2035, twh: 1700 },
 ];
 
 /** Regional demand — 2024 shares disclosed; 2030 deltas disclosed for major regions */

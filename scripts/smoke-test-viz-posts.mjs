@@ -716,7 +716,7 @@ const POSTS = [
   },
   {
     slug: "heavy-industrial-capacity-research-2026",
-    marker: "Yards, dry docks, and the forge base",
+    marker: "Ships, steel and who owns the fleet",
     forbidden: "Loading interactive charts",
   },
   {
