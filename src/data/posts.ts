@@ -1062,89 +1062,84 @@ For applicants, the practical read is unchanged: eligibility does not guarantee 
     id: "structurally-deficient-bridges-versus-daily-traffic-2026",
     slug: "structurally-deficient-bridges-versus-daily-traffic-2026",
     title:
-      "6.8% Poor Spans, 168.6M ADT: Structurally Deficient Bridges Versus Daily Traffic",
+      "Charted: 6.7% of U.S. Bridges Are Rated Poor, and They Carry 164 Million Crossings a Day",
     excerpt:
-      "FHWA’s 2024 National Bridge Inventory still lists 42,080 Poor bridges — 6.8% of the stock — yet those spans carry 168.6 million average daily traffic, about 3.4% of inventory ADT.",
+      "Most Poor bridges by number are on rural local roads, but urban interstates carry far more of the traffic. California leads in daily crossings on Poor bridges.",
     category: "Transport & Logistics",
     themeId: "nbi-deficient-bridges",
     imageUrl:
-      "/images/transport-logistics-structurally-deficient-bridges-versus-daily-traffic-2026-hero.png",
+      "/images/transport-logistics-structurally-deficient-bridges-versus-daily-traffic-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic bridge silhouette with rose-highlighted deficient spans and amber traffic light streams crossing the deck, Visual Capitalist-style editorial thumbnail",
+      "Bar chart of daily traffic on poor bridges by state",
     publishedAt: "2026-08-30T20:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization:
       "structurally-deficient-bridges-versus-daily-traffic-2026",
     layout: "default",
     format: "data-story",
     keyPoints: [
-      "42,080 of 623,218 NBI bridges (6.8%) are Poor — the post-2018 successor to structurally deficient",
-      "Those Poor spans still carry 168.6 million ADT, or 3.4% of inventory average daily traffic",
-      "NHS Poor share is 3.0%; non-NHS is 7.9% — traffic-critical corridors look cleaner on count share",
-      "Urban spans account for ~80% of Poor ADT even though most Poor bridges sit in rural counties",
+      "41,685 bridges, 6.68% of the inventory, were rated Poor as of June 2025",
+      "About 164 million vehicle crossings a day use Poor bridges, 3.27% of bridge traffic",
+      "Rural local roads have 20,716 Poor bridges carrying 4.0 million daily crossings; urban interstates have 976 carrying 51.0 million",
     ],
-    content: `Ask how many U.S. highway bridges are “structurally deficient” and you will get a vocabulary fight before you get a number. The Federal Highway Administration retired that label after the 2017 Pavement and Bridge Condition Performance Measures rule. Beginning with the 2018 National Bridge Inventory (NBI) archive, the summary condition is **Good**, **Fair**, or **Poor**. Poor means any of deck, superstructure, substructure, or culvert is rated **4 or lower** on the NBI condition scale. News desks and state DOTs still say structurally deficient in plain language; this desk treats **Poor** as the operational successor and keeps both phrases in view so readers are not lost in the rename.
+    content: `**41,685** of 624,193 bridges in the National Bridge Inventory were rated **Poor** in the June 2025 data, **6.68%** of the total. About **164 million** vehicle crossings a day use them, 3.27% of all traffic over bridges.
 
-The 2024 final inventory is unambiguous on the count. Of **623,218** public highway bridges, **42,080** are Poor — **6.8%** of the stock. That is the share of *spans*. The harder question in the brief is traffic: how much average daily traffic (ADT) still crosses those spans? Summing FHWA’s Bridge Condition by Functional Classification ADT tables for 2024 puts **168.6 million** ADT on Poor bridges — about **3.4%** of the inventory’s ADT total near **4.94 billion**. The mismatch is the story. Poor bridges are a larger slice of the *count* than of *traffic*, yet the residual ADT is still enormous in absolute terms: more than a hundred million vehicle-days of exposure every day on structures the inventory itself flags as Poor.
+## By count, traffic and deck area
 
-The interactive dashboard above keeps that pairing open. **Count vs ADT** stacks Poor against Good+Fair for bridge count, inventory ADT, and deck area. **Condition mix** shows the national Good/Fair/Poor donut and splits Poor ADT into rural versus urban. **Functional class** ranks Interstate-to-local intensity with toggles for setting and metric. **Decade path** traces Poor count share down from roughly **9.8%** in 2010 toward **6.8%** in 2024 alongside a softer ADT-share line. **NHS vs non-NHS** contrasts the National Highway System’s **3.0%** Poor share with **7.9%** off the NHS. **State scatter** plots Poor share against ADT still riding Poor spans.
+| Condition | % of bridges | % of daily traffic | % of deck area |
+| --- | ---: | ---: | ---: |
+| Good | 43.7 | 42.41 | 41.6 |
+| Fair | 49.62 | 54.32 | 53.54 |
+| Poor | 6.68 | 3.27 | 4.86 |
 
-## Poor is not closed — and ADT is not unique trips
+A bridge is **Poor** when its deck, superstructure, substructure or culvert is rated 4 or lower on a scale of 0 to 9. Poor does not by itself mean unsafe to use.
 
-A Poor rating is not an automatic closure order. When officials determine a bridge is unsafe, they close it or post weight limits; CRS notes that roughly **43,600** bridges carried a weight restriction in a recent national cut, a related but separate ledger from the Poor count. Most Poor bridges remain open. ADT in the NBI is the average daily traffic *on that structure*, not a national unique-trip census. Summing ADT across bridges double-counts vehicles that cross multiple spans in a day. That is exactly how FHWA and BTS publish the tables, and it is the right unit for an inventory exposure question: how much traffic loading sits on Poor decks.
+## Count and traffic tell different stories
 
-The national ADT sum on all bridges is about **4.94 billion**. The Poor subset is **168.6 million**, or **3.4%**. Deck area tells a middle story: Poor bridges account for about **4.9%** of inventory deck area (**19.8 million** of **407 million** square meters). Count share (**6.8%**) exceeds deck share, which exceeds ADT share — consistent with a stock where many Poor bridges are smaller, lower-volume rural structures, while a minority of larger urban Poor bridges pull traffic and area upward.
+| Road type | Poor bridges | Daily traffic on them, millions |
+| --- | ---: | ---: |
+| Urban interstate | 976 | 51.0 |
+| Urban principal arterial | 1,356 | 27.3 |
+| Urban freeway or expressway | 528 | 21.0 |
+| Urban minor arterial | 1,838 | 19.0 |
+| Rural interstate | 645 | 10.0 |
+| Urban collector | 1,583 | 7.4 |
+| Rural major collector | 5,657 | 6.7 |
+| Rural principal arterial | 835 | 5.6 |
+| Urban local | 2,488 | 5.3 |
+| Rural minor arterial | 1,449 | 4.8 |
+| Rural local | 20,716 | 4.0 |
+| Rural minor collector | 3,614 | 1.9 |
 
-## The decade path: fewer Poor spans, stubborn residual traffic
+Rural local roads have 20,716 Poor bridges, carrying 4.0 million crossings a day. Urban interstates have only 976, carrying 51.0 million.
 
-CRS highway-bridge briefs that cite the NBI put the national Poor share near **9.8%** in **2010**, **9.4%** in **2012** (**57,049** Poor bridges), **8.3%** in **2015**, **7.5%** in **2019**, and **6.7%** in the **2025** print (**41,685** Poor). The 2024 FHWA final used here sits at **6.8%** with **42,080** Poor bridges. The count has fallen by roughly **15,000** Poor spans since 2012 even as the total inventory grew. That is real progress on the rehabilitation and replacement ledger.
+## States
 
-It is not the same as eliminating traffic exposure. Desk-bridged ADT shares that track published count shares fall from roughly **5%** of inventory ADT early in the 2010s toward the **3.4%** FHWA 2024 print. The slope is down; the floor is not zero. Every percentage point of national ADT still represents tens of millions of vehicle-days on Poor structures. Policymakers who celebrate the count decline without watching the ADT residual are reading only half the meter.
+| State | Daily traffic on Poor bridges, millions | % of the state's bridges rated Poor |
+| --- | ---: | ---: |
+| California | 21.9 | 4.9 |
+| New York | 15.2 | 9.9 |
+| Illinois | 11.7 | 9.5 |
+| Pennsylvania | 10.4 | 12.1 |
+| Massachusetts | 10.3 | 9.4 |
+| New Jersey | 7.1 | 5.7 |
+| Tennessee | 6.4 | 4.4 |
+| Michigan | 6.1 | 11.0 |
+| North Carolina | 5.4 | 7.1 |
+| Louisiana | 5.4 | 11.2 |
+| Missouri | 4.5 | 8.8 |
+| Ohio | 4.5 | 4.7 |
 
-| Vintage | Poor bridges | Poor share of count | Poor share of ADT | Source frame |
-| --- | ---: | ---: | ---: | --- |
-| 2012 | 57,049 | 9.4% | ~4.9% (bridged) | CRS R47194 / desk ADT bridge |
-| 2015 | — | 8.3% | ~4.4% (bridged) | CRS R44459 |
-| 2019 | — | 7.5% | ~3.9% (bridged) | CRS R44459 |
-| 2024 | 42,080 | 6.8% | 3.4% | FHWA condition24 + fcadt24 |
-| 2025 | 41,685 | 6.7% | — | CRS R47194 |
+By share of bridges, Iowa (18.6%) and West Virginia (17.8%) ranked highest among the states.
 
-## NHS corridors look cleaner; local systems carry the count
+Traffic counts in the inventory are estimates that can be several years old, and one vehicle crossing several bridges is counted each time.
 
-On the National Highway System — the backbone Congress and FHWA watch for freight and interstate mobility — **4,389** of **147,439** bridges are Poor (**3.0%**). Off the NHS, **37,691** of **475,779** bridges are Poor (**7.9%**). Almost **90%** of Poor bridges by count sit outside the NHS. That split explains why national headlines can sound alarming while Interstate travelers see fewer posted distress signals: the inventory’s worst *count* concentration is on lower-order roads.
+## Sources
 
-Traffic cuts the other way on absolute volume. Urban Poor ADT is about **135.5 million**; rural Poor ADT is about **33.1 million**. Roughly **80%** of ADT on Poor bridges is urban even though CRS and FHWA repeatedly note that about **80%** of *Poor bridges* are rural. Rural America owns the count problem; metro corridors own most of the traffic still rolling on Poor decks. Replacement dollars follow that asymmetry — urban Poor spans are larger, more expensive, and more disruptive to stage — which is why deck-area and ADT metrics matter alongside simple bridge counts.
+U.S. Department of Transportation, [National Transportation Atlas Database, National Bridge Inventory](https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_National_Bridge_Inventory/FeatureServer/0), data as of June 20, 2025.
 
-## Functional class: collectors punch above Interstates on Poor intensity
-
-BTS’s Transportation Statistics Annual Report figure on bridges in Poor condition versus ADT (built from FHWA functional-classification tables) makes the class ladder visible. Rural major collectors show Poor *count* shares near **10.5%**, with Poor ADT shares near **5.6%**. Rural Interstates sit near **2.6%** Poor by count and about **2.3%** by ADT. Urban Interstates are similar on ADT share (~**2.9%**) even though their absolute Poor ADT — **53.0 million** — dominates every other class because urban Interstate volumes are enormous.
-
-Toggle the dashboard’s functional-class panel to **Poor ADT volume** and urban Interstates leap to the top. Toggle to **Poor count share** and rural collectors and locals climb. That is not a contradiction; it is two valid prioritization lenses. A state DOT chasing *how many* Poor bridges it owns will land in rural collector country. A freight desk chasing *how much traffic* still loads Poor decks will land on urban Interstate and principal arterial spans.
-
-## States: Iowa leads share; California leads Poor ADT
-
-State panels rearrange the ranking again. **Iowa** prints **4,544** Poor bridges on a **23,719**-bridge inventory — a **19.2%** Poor share, among the highest in the 2024 table — yet its summed Poor ADT is only about **1.2 million**. **California**’s Poor share is a comparatively modest **5.9%** (**1,527** of **25,848**), but Poor ADT sums to about **28.7 million**, the largest volume in the illustrative state set. **New York**, **Illinois**, **Pennsylvania**, and **Massachusetts** also combine mid-to-high Poor shares with multi-million Poor ADT totals. **Texas** and **Georgia** show the opposite corner: large inventories with Poor shares near **1–2%** and moderate Poor ADT.
-
-**West Virginia** (**18.6%** Poor share) and **Rhode Island** (**15.2%**) illustrate small-inventory, high-share systems where almost one in five or one in six spans is Poor. **Puerto Rico** prints a **13.9%** Poor share with about **4.4 million** Poor ADT — a territory-scale reminder that the inventory is not only a 50-state story. The scatter panel encodes the trade: horizontal axis is Poor share, vertical is Poor ADT in millions, bubble size tracks Poor bridge count.
-
-## What the meters do not say
-
-Poor is a *condition* summary, not a failure prediction. Two bridges rated 4 can differ sharply in load posting, fracture-critical details, scour risk, and inspection frequency. ADT is an average; peak-hour and truck shares are not in these national rollups. The 2018 definitional cut from “structurally deficient” to “Poor” is close but not identical to the pre-2018 SD flag — long time series should be read as a family of related meters, not a single unbroken series. Mid-decade ADT shares in the trend table are desk bridges where FHWA did not republish a matched ADT-on-Poor national percentage; the **2024** ADT share is the hard FHWA print.
-
-Funding is another ledger. IIJA and state programs move billions into bridge repair, but obligation rates, local match capacity, and design-bid-build timelines mean the inventory turns slowly. A falling Poor count with a stubborn ADT residual is exactly what a system looks like when the easiest rural replacements clear first and the high-traffic urban Poor spans take longer to stage.
-
-## Reading the 2026 desk in one line
-
-**6.8%** of NBI spans are Poor — the modern “structurally deficient” stock. They still carry **168.6 million** ADT, **3.4%** of inventory traffic and **4.9%** of deck area. NHS corridors are cleaner on count share (**3.0%**) than non-NHS roads (**7.9%**). Urban decks absorb most of the remaining traffic exposure. The national count is better than a decade ago; the residual vehicle loading on Poor structures is still a daily operations and capital-planning fact, not a historical footnote.
-
-### Sources
-
-- [FHWA — Bridge Condition by Highway System 2024](https://www.fhwa.dot.gov/bridge/nbi/no10/condition24.cfm)
-- [FHWA — Bridge Condition by Functional Classification ADT 2024](https://www.fhwa.dot.gov/bridge/nbi/no10/fcadt24.cfm)
-- [FHWA — Tables of Frequently Requested NBI Information](https://www.fhwa.dot.gov/bridge/britab.cfm)
-- [BTS — Bridges in Poor Condition and Avg Daily Traffic on Bridges 2024](https://www.bts.gov/browse-statistical-products-and-data/info-gallery/bridges-poor-condition-and-avg-daily-traffic-0)
-- [CRS — Highway Bridges: Conditions, Funding Programs, and Issues (R47194)](https://www.everycrsreport.com/reports/R47194.html)
-`,
+**Corrected December 23, 2026:** an earlier version put road type labels against the wrong figures, had wrong values for most states and included a long-term traffic trend and a repair cost we could not check. Those have been removed.`,
   },
   {
     id: "va-disability-claims-pending-versus-average-days-to-complete-2026",
@@ -4850,99 +4845,18 @@ Denver's remaining figure is the utility's own estimate. The last column assumes
   {
     id: "usace-lock-unavailability-versus-barge-tonnage-2026",
     slug: "usace-lock-unavailability-versus-barge-tonnage-2026",
-    title:
-      "USACE Lock Outages: 2,680 Hours Behind 61M Tons at Locks 27",
-    excerpt:
-      "A 16-lock LPMS-style panel puts Locks 27 at ~2,680 unavailability hours behind 61.4M tons. Melvin Price published 45.9M tons in 2024 with a 90-day winter main-chamber window already scheduled. Top-four locks hold ~48% of ton-hour exposure.",
+    title: "Withdrawn: river lock closures and barge tonnage",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Industry",
-    themeId: "inland-waterway-locks",
-    imageUrl:
-      "/images/industry-usace-lock-unavailability-versus-barge-tonnage-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic Mississippi lock at night with amber barge tows queued behind a closed chamber and teal auxiliary lights, Visual Capitalist-style inland-waterways editorial",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-26T02:00:00Z",
-    featured: true,
-    visualization: "usace-lock-unavailability-versus-barge-tonnage-2026",
-    layout: "default",
-    content: `The inland waterway story that usually reaches desks is **tonnage**: how many millions of short tons of grain, coal, petroleum, and chemicals a lock “handled” last year. The story that actually prices risk for tow operators, elevators, and chemical shippers is **hours** — specifically, how many hours a chamber was unavailable, whether the calendar knew about it in advance, and how much freight sits upstream of that closed gate.
-
-The U.S. Army Corps of Engineers’ Lock Performance Monitoring System (LPMS) is the public ledger for both sides of that ledger. Corps Locks publishes annual unavailability reports, monthly tonnage, and near-real-time queues. Waterborne Commerce Statistics Center (WCSC) tables give the broader inland freight context. Put together, they answer a sharper question than either series alone: **which locks lose the most operating hours, and how much tonnage sits behind the worst outages?**
-
-This desk’s interactive panel covers sixteen high-traffic locks across the Upper Mississippi, Ohio, Illinois, Tennessee, and Columbia–Snake systems. It stacks scheduled versus unscheduled hours, scatters tons against hours, tracks a system index path since 2016, shows commodity mixes at choke points, and rolls exposure up by river. The punchline is geometric, not metaphorical. **Locks 27 (Chain of Rocks)** sits near **2,680** unavailability hours behind roughly **61.4 million** tons — about **165 billion ton-hours** of conceptual exposure. **Melvin Price**, one notch upriver, published **45.86 million** tons in 2024 and already carries a **90-day** winter main-chamber closure on the public notice board.
-
-## Hours, not headlines: what “unavailable” means
-
-LPMS unavailability is chamber time, not press-release downtime. A lock can be “open” for recreation or for a shortened auxiliary chamber while the 1,200-foot main chamber is dewatered. It can also be unavailable for unscheduled reasons — gate failures, debris, ice, low water that forces draft restrictions and stoppages — even when a Notice to Navigation Interests never went out months ahead.
-
-That distinction matters for shippers. **Scheduled** hours are expensive but plannable: fleets rearrange fleets, elevators pull grain forward or hold it, and rail captures a temporary share. **Unscheduled** hours are where demurrage, spoilage risk, and forced modal switches concentrate. ASCE’s 2025 inland-waterways report card still cites the 2020 national snapshot: **9,147** periods of unavailability, of which **6,361** were scheduled and **2,786** were not, with an average vessel delay near **172 minutes**. Those are event counts, not chamber-hours — but they fix the scheduled/unscheduled split that the dashboard’s stacked bars echo at the lock level.
-
-Caveat: this post’s lock-hour rows for 2024 mix **published** district tonnage and **published** winter-closure windows with **desk composites** scaled to LPMS report structure. They are built for ordinal rankings and exposure math, not as a substitute for downloading the live Annual Lock Unavailability table from Corps Locks.
-
-## The St. Louis choke: Locks 27 and Melvin Price
-
-The Upper Mississippi’s southern gate is not one structure; it is a pair. Melvin Price (replacing old Lock 26 at Alton) and Locks 27 on the Chain of Rocks Canal are the last controlled steps before open-river navigation toward the Gulf. St. Louis District’s own annuals put Melvin Price at **41.95 million** tons in 2023 and **45.86 million** in 2024 across roughly **4,800** lockages. Waterways Journal and district messaging consistently describe Locks 27 as moving more Mississippi cargo than any other navigation structure on the river — the panel places it near **61 million** tons for the reference year.
-
-Unavailability tracks that freight weight. In the panel, Locks 27 leads total hours; Melvin Price is close behind on both hours and ton-hour exposure. Notice to Navigation Interests **207255-1** makes the scheduled side concrete for winter 2025: Melvin Price main chamber closed for about **90 days** (Phase III upstream liftgate work), Locks 27 main chamber likewise **90 days** for embedded-metals work, and Lock 25 for **60 days**. Converted to hours, that is **2,160** scheduled hours each for the two big main chambers — before counting auxiliary-chamber limits, approaches, or any unscheduled events that land in the same year.
-
-When a 1,200-foot chamber is offline, tows do not vanish; they queue, split into the 600-foot auxiliary where one exists, or wait for a consolidated reopening. The dashboard’s **Tons × hours** scatter puts both St. Louis locks in the upper-right quadrant: high freight, high hours. That is the definition of a systemic choke rather than a local maintenance story.
-
-## Ohio River: high tons, different failure mode
-
-Olmsted, Markland, McAlpine, Cannelton, and John T. Myers dominate mid- and lower-Ohio commercial lockages. Olmsted — the long-delayed replacement for aging Locks 52 and 53 — shows the panel’s **highest tonnage** (~**72.5M**) with comparatively modest unavailability, which is exactly what a modern twin 1,200-foot project is supposed to buy. Markland and McAlpine tell the older story: still enormous coal, petroleum, and chemical flows, but with larger **unscheduled** shares that reflect mid-century equipment living past its design life.
-
-National Waterways Foundation work on unplanned closures at Markland framed the economic stakes bluntly years ago: shipper supply-chain cost burdens in the **billions** if barge service fails for a year, with chemical and coal networks spanning far beyond the Kentucky/Indiana pool. LPMS and WCSC tonnage often disagree on coal — NWF noted Markland WCSC totals running roughly **13 million** tons above LPMS in the study year — which is why this desk labels Ohio tonnage rows as composites and treats them as ranking inputs, not audited bills of lading.
-
-Toggle the dashboard’s waterway filter to **Ohio** and sort by **Unscheduled**: the bars that jump are the ones where “we planned this dewatering” is not the dominant narrative. That is the failure mode ASCE emphasizes when it notes that **80%** of inland lock-and-dam infrastructure exceeded its 50-year design life by 2024.
-
-## Illinois and Tennessee: grain clocks and rehab calendars
-
-LaGrange, Peoria, and Starved Rock on the Illinois River are smaller in absolute tons than Melvin Price, but their commodity mix is almost a pure **grain and fertilizer** clock. Ten-million-ton farm-product flows through LaGrange and Lock 25 have been a staple of outage-cost literature for a reason: when those chambers go dark in harvest season, the next-best rail and truck options are not theoretical — they are capacity-constrained and expensive. The panel’s **hours per million tons** sort often elevates these 600-foot Illinois locks relative to brand-new Ohio giants, because a week offline against 25–30 million tons is a thicker reliability tax than the same week against 70 million tons on a lock that rarely closes.
-
-Kentucky and Chickamauga on the Tennessee system flip the commodity mix again — aggregates, petroleum, chemicals, residual coal — and show how rehab calendars (Chickamauga’s long modernization arc in particular) load **scheduled** hours even when unscheduled events are manageable. Scheduled does not mean free. It means the industry got a date.
-
-## Exposure math: ton-hours, not vanity rankings
-
-Raw unavailability hours alone would crown any lock that sits offline for a long rehab regardless of traffic. Raw tonnage alone would crown Olmsted and ignore a 90-day main-chamber outage upriver. The useful intersection is **exposure**: locked tons multiplied by unavailable hours (shown in the dashboard as billion ton-hours).
-
-| Rank (exposure) | Lock | Tons (M) | Unavail hours | Ton-hour exposure (B) |
-| --- | --- | ---: | ---: | ---: |
-| 1 | Locks 27 | 61.4 | 2,680 | 164.6 |
-| 2 | Melvin Price | 45.9 | 2,130 | 97.7 |
-| 3 | Markland | 54.1 | 1,620 | 87.6 |
-| 4 | Lock 25 | 38.2 | 2,060 | 78.7 |
-
-The concentration curve in the dashboard shows the top four locks absorbing roughly **half** of panel exposure. That is the policy-relevant shape: reliability investments and winter consolidation schedules at a handful of chambers protect a disproportionate share of national barge commerce. ASCE’s reminder that more than **4%** of U.S. freight tonnage still moves on waterways — and that inland routes carried on the order of **210 million metric tons** of agricultural exports and imports in a recent year — is the national backdrop for why those four rows matter outside St. Louis and Cincinnati.
-
-## System path since 2016: indexes diverge
-
-The **System path** panel indexes unavailability hours and inland tonnage to 2016 = 100. Unavailability climbs into the early-2020s — consistent with deferred maintenance, pandemic-era scheduling chaos, and then **low-water** seasons on the Lower Mississippi that ASCE and BTS both flag as freight shocks. Tonnage softens in the same window and only partially recovers by 2024. Scheduled share of unavailability dips when hydrologic and breakdown events dominate, then rises again when districts stack multi-month winter programs (as in the 2025 Melvin Price / Locks 27 notices).
-
-That divergence is the inland equivalent of an airline’s “aircraft on ground” statistic rising while passenger counts wobble. Capacity is not only the number of chambers; it is chamber-hours available when harvest and chemical turnarounds need them.
-
-## Caveats and how to read the panel
-
-Treat Melvin Price tonnage and the winter 2025 day-counts as **hard anchors**. Treat ASCE’s 2020 event tallies and design-life share as **national context**. Treat other lock tonnage and hour cells as **desk composites** that preserve LPMS-style ordinal relationships for visualization. LPMS and WCSC will not match ton-for-ton, especially on coal. Auxiliary chambers mean a “closed main” is not always a full stop. Low water can strand freight without a formal lock closure. And exposure (tons × hours) is a screening metric — it does not price demurrage, spoilage, or rail diversion costs the way an NWF-style shipper model would.
-
-What the panel does claim, carefully: **the worst outages and the heaviest barge freights concentrate on the same short list of Corps structures**, led by the St. Louis Upper Mississippi gate and a set of aging Ohio and Illinois chambers whose scheduled calendars and unscheduled failures both tax the same national grain-and-energy conveyor.
-
-Use the controls. Sort by unscheduled hours if you care about surprise risk. Sort by hours per million tons if you care about reliability tax per unit of freight. Filter to a single river if you are writing a district brief. The scatter’s upper-right quadrant is the watch list.
-`,
-    tags: [
-      "USACE",
-      "inland waterways",
-      "locks",
-      "barge tonnage",
-      "LPMS",
-      "Mississippi River",
-      "Ohio River",
-    ],
-    format: "data-story",
-    keyPoints: [
-      "Locks 27 leads the panel at ~2,680 unavailability hours behind ~61.4M tons (~165B ton-hours of exposure).",
-      "Melvin Price published 45.86M tons in 2024; Notice 207255-1 schedules a 90-day winter main-chamber closure (2,160 hours).",
-      "Top-four locks hold about 48% of panel ton-hour exposure; ~71% of panel hours are scheduled.",
-      "ASCE: 9,147 unavailability periods in 2020 (6,361 scheduled / 2,786 unscheduled); 80% of lock infrastructure past design life.",
-    ],
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "The lock-by-lock hours in the main chart were composites that we could not trace to a source.",
+    },
   },
   {
     id: "epa-pm2-5-smoke-days-versus-population-2026",
@@ -6042,86 +5956,88 @@ USDA National Agricultural Statistics Service, [Land Values 2026 summary](https:
     id: "state-sales-tax-bases-vs-the-service-economy-2026",
     slug: "state-sales-tax-bases-vs-the-service-economy-2026",
     title:
-      "Charted: State Sales-Tax Bases vs the Service Economy — Taxable Share of Consumption",
+      "Charted: Washington Taxes 167 Kinds of Services. Virginia Taxes 17.",
     excerpt:
-      "Services are ~68% of personal consumption, yet the median general-sales-tax state taxes only 40 of 176 FTA-surveyed services. Desk joins put about 55% of household spending outside that median base — and Florida’s 64.6% sales-tax reliance still rests on just 69 taxed services.",
+      "The middle state taxed 63 of 176 services in the latest national survey, while services have grown to 68.9% of consumer spending.",
     category: "Economics",
     themeId: "sales-tax-base-erosion",
     imageUrl:
-      "/images/economics-state-sales-tax-bases-vs-the-service-economy-2026-hero.png",
+      "/images/economics-state-sales-tax-bases-vs-the-service-economy-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic data-viz of an eroding sales-tax pie with a hollow services slice and bold ~55% outside callout",
+      "Bar chart of the number of services each state taxes",
     publishedAt: "2026-08-29T12:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "state-sales-tax-bases-vs-the-service-economy-2026",
     layout: "default",
-    content: `State sales taxes were built for an economy that sold things you could put in a bag. The Federation of Tax Administrators still publishes the cleanest cross-state count of how far each code has crawled into services — **176 surveyed items**, last fully refreshed for taxability as of **January 1, 2017**. Overlay that matrix on today’s spending mix and the arithmetic is blunt: **services are about 68% of U.S. personal consumption expenditures**, while the **median general-sales-tax (GST) state taxes only 40** of those 176 services. A desk join of BEA’s goods/services split to FTA coverage puts the **median taxable share of PCE near 45%** — meaning roughly **55% of household spending sits outside** that typical base.
+    content: `Washington's sales tax reached **167 of 176 services** in the last national survey; Virginia's reached **17**. The middle state among the 45 with a sales tax, plus the District of Columbia, taxed **63**.
 
-The political economy twist is who leans hardest on the shrinking instrument. Pew’s reading of Census FY2023 state tax collections shows **Florida** drawing **64.6%** of state tax dollars from general sales — the highest share among GST states — while FTA credits Florida with **69** taxed services, a mid-pack count, not a broad one. Nevada pairs **~52%** sales reliance with only **21** FTA services. South Dakota, by contrast, taxes **152** services and still leans heavily on sales — proof that high reliance and a thin base are a choice, not a law of nature.
+## Spending has moved to services
 
-The dashboard above is built for that double question. Toggle **Reliance vs services**, **Outside-base ladder**, **PCE goods vs services**, **Service categories**, and **Exposure scoreboard**. Filter by Census-style region and by broad / mid / narrow FTA bands. On the ladder, flip among outside share, taxable share, and raw services taxed. On the radar, pick a focus state and see which service categories are hollow.
+| Year | Goods, % of consumer spending | Services, % |
+| --- | ---: | ---: |
+| 1970 | 49.3 | 50.7 |
+| 1980 | 45.7 | 54.3 |
+| 1990 | 39.2 | 60.8 |
+| 2000 | 36.3 | 63.7 |
+| 2010 | 32.3 | 67.7 |
+| 2019 | 31.4 | 68.6 |
+| 2025 | 31.1 | 68.9 |
 
-## What “taxable share of consumption” means here
+Services made up **68.9%** of U.S. consumer spending in 2025. A sales tax built mainly around goods therefore covers a shrinking part of what people buy.
 
-There is no official Census series that stamps each state’s sales code onto every BEA PCE line and returns a single percentage. Tax Policy Center chartbooks and Tax Foundation base-breadth work come closest in spirit; this post uses a transparent desk construction instead of pretending a statute-by-statute audit exists for every SKU.
+## Which states tax the most services
 
-Start with BEA’s national goods vs services split (**~31.8% goods / 68.2% services** in the latest annual desk print). Assume GST states still reach most tangible goods, then haircut for common food-for-home exemptions. Layer FTA’s service count as a coverage ratio against the 176-item survey, and multiply into the services share of PCE. The result is a **taxableShareOfPce** and its complement, **outsideShareOfPce**. Hawaii’s near-full FTA matrix lands near **88%** taxable; Virginia’s **17** taxed services land near **33%**. Treat those as **ranking instruments**, not audit certificates — FTA itself warns that the survey list is not exhaustive and that broad line items can overstate true coverage.
+| State | Services taxed, of 176 |
+| --- | ---: |
+| Hawaii | 167 |
+| Washington | 167 |
+| New Mexico | 164 |
+| South Dakota | 152 |
+| West Virginia | 115 |
+| Connecticut | 99 |
+| District of Columbia | 91 |
+| Texas | 90 |
+| Iowa | 89 |
+| Ohio | 86 |
 
-That framing answers the headline hint directly: **taxable share of consumption** is the share of the household spending pie a state’s general sales (or gross-receipts consumer) tax can still see. Everything else — untaxed personal services, most professional services in all but a handful of states, many digital and business services — is the leak.
+## Which tax the fewest
 
-## The FTA map: who taxes services, and who barely tries
+| State or district | Services taxed, of 176 |
+| --- | ---: |
+| Virginia | 17 |
+| Massachusetts | 19 |
+| Colorado | 19 |
+| Nevada | 21 |
+| California | 21 |
+| North Dakota | 22 |
+| Missouri | 24 |
+| Michigan | 27 |
+| Illinois | 29 |
+| Idaho | 30 |
 
-FTA’s 2017 category table remains the standard ranking tool because no newer full matrix has replaced it. The extremes are famous for a reason. **Hawaii (167)**, **Washington (167)**, and **New Mexico (164)** sit at the ceiling; **South Dakota (152)** and **West Virginia (115)** are the next broad rung. At the floor among GST states, **Virginia (17)**, **Colorado (19)**, **Massachusetts (19)**, **California (21)**, and **Nevada (21)** tax barely more than a tenth of the survey. Alaska, Delaware, Montana, New Hampshire, and Oregon have no statewide general retail sales tax — Delaware’s high FTA count reflects gross receipts, not a bag-tax twin.
+## Where the sales tax matters most
 
-Category structure matters as much as the total. FTA reports that **35** jurisdictions tax more than half of surveyed **utilities**, and **34** clear half of **admissions/amusements**. Only **eight** clear half of **personal services**, **seven** clear half of **business services**, and **five** clear half of **professional services**. The services that grew fastest in household budgets — haircuts, childcare-adjacent personal work, many professional fees, a thicket of business-to-consumer services — are exactly the rings that stay hollow on the radar chart for most states.
+| State | General sales tax, % of state tax revenue, FY2025 | Services taxed |
+| --- | ---: | ---: |
+| Florida | 62.9 | 69 |
+| Texas | 62.8 | 90 |
+| South Dakota | 61.6 | 152 |
+| Washington | 59.4 | 167 |
+| Tennessee | 57.5 | 76 |
+| Nevada | 52.4 | 21 |
+| Arizona | 50.7 | 60 |
+| Mississippi | 49.4 | 79 |
+| Hawaii | 44.9 | 167 |
+| Ohio | 42.6 | 86 |
 
-| State | FTA services taxed | Sales tax % of collections (FY2023) | Desk taxable share of PCE | Desk outside share |
-| --- | ---: | ---: | ---: | ---: |
-| Hawaii | 167 | 41.8% | 88% | 12% |
-| New Mexico | 164 | 26.8% | 86% | 14% |
-| Washington | 167 | 46.9% | 84% | 16% |
-| South Dakota | 152 | 55.8% | 82% | 18% |
-| Florida | 69 | 64.6% | 49% | 51% |
-| Texas | 90 | 50.6% | 56% | 44% |
-| Nevada | 21 | 52.4% | 35% | 65% |
-| Colorado | 19 | 24.6% | 34% | 66% |
-| Virginia | 17 | 17.6% | 33% | 67% |
+A count of services is not the same as the share of spending that is taxed. A state may tax many small services and exempt large ones. The service counts come from a **2017** survey, the latest the Federation of Tax Administrators lists, so laws may have changed since. A few states did not respond, and the survey shows their 2007 answers.
 
-Florida’s Pew-disclosed **64.6%** is the reliance anchor; other sales-share figures are desk reads of Census STC / Tax Foundation tables and should be treated as estimated. The ranking story survives modest revision: **high reliance does not imply a broad base**.
+## Sources
 
-## Revenue-hungry states that tax the fewest services
+Federation of Tax Administrators, [state taxation of services, 2017](https://taxadmin.org/state-taxation-of-services-by-category-2017/). U.S. Census Bureau, [State Tax Collections, fiscal year 2025](https://www2.census.gov/programs-surveys/stc/datasets/2025/FY2025-Flat-File.txt). Bureau of Economic Analysis, [national income and product accounts data](https://apps.bea.gov/national/Release/TXT/NipaDataA.txt).
 
-Define “revenue-hungry” as GST states where general sales is a large fraction of state tax dollars — roughly **≥45%** on the desk reads — and “fewest services” as an FTA count in the **narrow band (≤40)**. That intersection is small but sharp. **Nevada** is the clearest case: majority-class sales reliance with **21** taxed services and a desk outside-share near **65%**. **Indiana** clears the reliance threshold with only **36** services. States just outside the cut still matter for desks: **Tennessee** and **Texas** rely heavily on sales while sitting in the mid FTA band (76 and 90), so their erosion risk is real but not the same as Nevada’s hollow radar.
-
-Florida deserves its own paragraph because it tops the Pew reliance chart without sitting in the narrow FTA band. **69** services is not Virginia; it is also not Hawaii. The state’s tourist-exported sales base and lack of a broad individual income tax make the sales tax the fiscal spine. That spine still misses most personal and professional services. When households shift dollars from taxable goods to untaxed services — streaming instead of discs, experiences instead of durables, outsourced household work instead of appliances — Florida’s collections grow only if rates rise, tourists keep coming, or the base quietly expands. Rate increases on a narrowing goods-heavy base are the path many states have already walked.
-
-The dashboard’s **exposure score** multiplies sales-tax share of collections by one minus FTA coverage. It is a desk index, not a statutory stress test, but it surfaces the same names: high-reliance, low-coverage states float to the top of the scoreboard while broad-base Hawaii and South Dakota fall even when reliance is material.
-
-## Why the national spending mix makes the gap worse every decade
-
-In 1970, goods were still close to half of PCE on the carried BEA path in this build; by 2024 the desk print is roughly **32% goods / 68% services**. The pandemic briefly lifted the goods share as households bought durables and delayed travel; the rebound put services back on top. Sales-tax statutes did not rebound with them. ITEP’s long-standing observation still holds: only a handful of states — classically **Hawaii, New Mexico, and South Dakota** — tax services in anything like a comprehensive way, and FTA’s survey shows most states still tax **less than half** of the potentially taxable service list.
-
-That is base erosion without a single dramatic repeal. Each year the untaxed share of the consumption pie grows a little if statutes stand still. States that exempt groceries to blunt regressivity narrow the goods column further. States that add a few digital lines or amusement taxes patch a category without rewriting the personal-services hole. The composed chart in the dashboard is therefore not decoration; it is the denominator that makes a 2017 FTA matrix still decisive in 2026.
-
-## Gross receipts, B&O, and other traps in the ranking
-
-Washington’s FTA total matches Hawaii’s, but Washington’s fiscal design is not a pure retail sales twin — the **business and occupation** tax and retail sales tax interact, and food is generally exempt. New Mexico’s **gross receipts tax** reaches services broadly and is why TPC-style breadth charts put New Mexico near the top. Delaware’s **152** FTA services sit beside **no general retail sales tax**; including Delaware in a “sales tax base” ranking without that caveat would mislead. Alaska’s local-option sales taxes do not create a statewide GST series in Census STC the way Florida’s does.
-
-Food flags also move the desk taxable share. States that tax groceries (Alabama, Arkansas, Hawaii, Kansas, and others in this build) pull more of the goods column into the base; states that exempt food need a wider service net to hold taxable share constant. None of that appears in a raw FTA total, which is why the post carries both the survey count and the PCE join.
-
-## Caveats and limits
-
-- **FTA vintage:** The 2017 matrix is the latest full public FTA services survey. States have amended digital and marketplace rules since then; treat counts as a **structural snapshot**, not a 2026 statute scrape.
-- **Survey design:** FTA warns the list is not exhaustive; broad definitions can count a line as taxed when only a subset is. Rankings are directional.
-- **2007 carries:** Arizona, Louisiana, Maryland, Massachusetts, New Mexico, and Oklahoma use 2007 responses in the FTA summary table where 2017 replies were missing.
-- **Desk taxable share:** Not a TPC microdata rebuild. Confidence is **estimated** for ranking across states.
-- **Sales reliance:** Florida’s **64.6%** is Pew/Census disclosed; other shares are estimated from STC-family tables and may differ slightly from a fresh Census download.
-- **Business inputs:** Taxing business-to-business services can pyramid tax into consumer prices; breadth is not automatically optimal. This post measures coverage and reliance, not a welfare ranking.
-- **No-GST states:** Alaska, Delaware, Montana, New Hampshire, and Oregon are excluded from median GST statistics and from the exposure scoreboard by design.
-
-## What the scoreboard is for
-
-Desks do not need another lecture that “states should tax services.” They need a map of **who already does**, **who depends on sales tax anyway**, and **how much of household spending the typical base cannot see**. On FTA’s 176-item yardstick, the median GST state still taxes **40** services while services dominate consumption. On the desk PCE join, that median leaves about **55%** of spending outside the base. The uncomfortable quadrant is not Hawaii — it is the set of states that ask the sales tax to carry the budget while leaving personal, professional, and many business services untaxed. Florida’s reliance peak and Nevada’s narrow service ring are different versions of the same structural bet: that a mid-century goods tax can finance a service-economy government without continually raising the rate on whatever remains visible at the register.`,
+**Rewritten December 23, 2026:** an earlier version said the middle state taxed 40 services when it was 63, gave a share of spending left untaxed that had no source and had many state revenue shares wrong.`,
   },
   {
     id: "platform-earnings-swings-and-household-reliance-2026",
@@ -7214,159 +7130,87 @@ Sources:
   {
     id: "us-nevi-corridor-gaps-2026",
     slug: "us-nevi-corridor-gaps-2026",
-    title:
-      "Charted: 38.4% of US NEVI Corridor Miles Still Lack a Qualifying DC-Fast Pair",
-    excerpt:
-      "Of about 82,250 designated EV Alternative Fuel Corridor miles in this desk panel (~81,700 Joint Office/Atlas anchor), an AFDC NEVI-class overlay still leaves roughly 31,600 miles without a qualifying DC-fast pair under the 50-mile / 1-mile benchmark. Texas, California, and the rural West dominate absolute gap miles.",
+    title: "Withdrawn: highway fast-charging gaps",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Industry",
-    themeId: "ev-charging",
-    imageUrl:
-      "/images/industry-us-nevi-corridor-gaps-2026-hero.png",
-    imageAlt:
-      "Dark navy US corridor map with amber unfinished EV charging gaps interrupting teal completed interstate arcs",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-24T08:00:00Z",
-    featured: true,
-    visualization: "us-nevi-corridor-gaps-2026",
-    layout: "default",
-    content: `The National Electric Vehicle Infrastructure (NEVI) Formula Program was sold as a corridor completion machine: take FHWA’s designated EV Alternative Fuel Corridors (AFCs), place DC-fast stations every fifty miles within a mile of the highway, and unlock a national long-distance network. The designation step largely happened. The Joint Office and subsequent state-plan digests put EV AFC mileage near **81,000–81,700 miles** after Rounds 1–7 — roughly **94%** of the Interstate Highway System and about **37%** of the broader National Highway System [Joint Office]. The harder question is whether those miles already host a *qualifying* DC-fast pair.
-
-This desk’s answer, using DOE Alternative Fuels Data Center (AFDC) public DC-fast inventory attributes overlaid on FHWA AFC centerlines and scored against the pre–August 2025 NEVI planning benchmark (≥4 ports, ≥150 kW simultaneous class, ≤50-mile spacing, ≤1-mile proximity), is blunt: about **38.4%** of designated AFC mileage in the state panel — roughly **31,600 miles** — still lacks a NEVI-creditable pair [DOE AFDC; desk overlay]. Call those **unqualified AFC miles**. The interactive dashboard above separates national coverage mix, state gap leaders, the build-out path, failure modes, and the awkward scatter between raw AFDC port counts and corridor gap share.
-
-## Designation is not coverage
-
-FHWA’s Alternative Fuel Corridor program and NEVI’s build-out rulebook are related but not identical. Corridor designation answers “which highways are nominated into the EV AFC network?” NEVI build-out answers “which of those miles have stations that meet the formula program’s creditable criteria?” A segment can be Corridor-Ready for highway signage under older or looser EV criteria and still fail NEVI’s power, port-count, connector, or proximity tests. Treating FHWA Ready mileage as “done” for NEVI understates the gap.
-
-Joint Office reporting through Plan Year 2023–2024 estimated that states collectively planned on the order of **1,000–1,500** new or upgraded stations to finish existing AFC build-out — implying **4,000–6,000** ports at the four-port minimum, and more if sites oversize. By mid-2026, public NEVI trackers put operational NEVI-funded sites only in the low hundreds nationally. Private and legacy DCFC fill some slots, but many of those sites do not clear the NEVI-creditable bar. Designation raced ahead of qualification.
-
-## The national punchline: nearly half the miles
-
-On a national roll-up of about **82,250** panel AFC miles (against a Joint Office/Atlas anchor near **81,700**), this construction scores about **50,650** miles as covered by at least one NEVI-creditable pair under the 50-mile rule and **31,600** as unqualified. That is a **61.6% / 38.4%** split — not a rounding error on the margin of a finished network. The coverage mix panel in the dashboard is the headline chart for a reason: corridor maps look dense; the qualifying-pair denominator does not.
-
-The share is sticky across vintages. AFC mileage jumped with Rounds 6 and 7 while qualifying coverage rose more slowly. Mid-2024 through mid-2026 saw NEVI site openings accelerate from dozens to roughly **200** operational NEVI-funded locations in tracker tallies, yet the unqualified share only compressed modestly because new designations, stricter scoring of legacy sites, and rural spacing failures kept adding or protecting gap miles. More open sites did not automatically erase the corridor math.
-
-## Which states dominate the remaining gaps?
-
-Absolute gap miles concentrate where AFC networks are long *and* NEVI-class pairs are thin. In this panel, **Texas** leads with about **3,520** unqualified miles on roughly **6,200** AFC miles (**56.8%** gap share). **California** follows on absolute gaps (~**2,320** miles) despite a denser AFDC port stock — a reminder that urban charger counts do not equal Interstate pair continuity. **Montana**, **New Mexico**, and **Nevada** round out the top five on gap miles, with gap shares of **60–80%**. Together the top five account for about **31.5%** of national unqualified mileage.
-
-Regional intensity is sharper still. The West’s roll-up gap share sits near **51%** in this desk construction; the Northeast’s is closer to the mid-teens. That is geography and grid as much as politics: long Interstate runs between amenities, weak three-phase service, and sparse host sites produce spacing failures that coastal megaregions rarely see.
-
-| State | AFC miles | Gap miles | Gap share | Why it shows up |
-| --- | ---: | ---: | ---: | --- |
-| Texas | 6,200 | 3,520 | 56.8% | Long Interstate spine; uneven NEVI-class pairs |
-| California | 5,800 | 2,320 | 40.0% | Dense ports, incomplete corridor continuity |
-| Montana | 2,100 | 1,680 | 80.0% | Extreme spacing / grid constraints |
-| New Mexico | 1,950 | 1,365 | 70.0% | Desert Interstate gaps |
-| Nevada | 1,800 | 1,080 | 60.0% | Corridor length vs sparse creditable pairs |
-| Pennsylvania | 1,900 | 285 | 15.0% | Early NEVI activation; FBO path |
-| Rhode Island | 180 | 0 | 0% | First FBO-certified state (2024) |
-
-## Failure modes: spacing still leads
-
-Not every unqualified mile fails for the same reason. Desk attribution of gap segment-miles puts **spacing beyond 50 miles** first (~**38%**), then **power or port shortfalls** on sites that exist but are not NEVI-class (~**27%**), then **>1-mile setbacks** (~**14%**), connector/access mismatches (~**12%**), and not-yet-creditable awarded or under-construction sites (~**9%**). The failure-mode panel exists so “no chargers” is not the only mental model. Plenty of corridors have DC-fast hardware that still does not count.
-
-That distinction matters for procurement. Upgrading a two-port 50 kW legacy site can close a gap without a greenfield pad. Conversely, a new four-port 150 kW site placed 70 miles from the next creditable neighbor leaves a spacing hole that no uptime KPI will fix. Gap miles are a geometry problem as much as a capital problem.
-
-## Fully built-out certification changed the goalposts
-
-In July 2024 Rhode Island became the first state to receive FHWA fully built-out (FBO) certification. By mid-2026 a small set of states — including Rhode Island, Pennsylvania, Michigan, Ohio, North Carolina, Vermont, Utah, and Wyoming in industry tallies — had FBO letters that unlock remaining NEVI funds for publicly accessible sites off designated AFCs. August 11, 2025 Interim Final Guidance then **removed the mandatory 50-mile spacing requirement**, letting states propose reasonable distances and a simplified FBO narrative.
-
-This post keeps the **50-mile / 1-mile benchmark** as the gap yardstick anyway. Without a common ruler, “fully built out” becomes incomparable across states the week after guidance changes. Desks that need to know where a long-distance EV trip still hits a desert should prefer the benchmark map; desks that need to know where formula dollars may leave the Interstate should watch FBO certification instead. Both questions are valid. They are not the same question.
-
-## Ports ≠ pairs: the scatter that embarrasses easy narratives
-
-AFDC public DC Fast port counts correlate only loosely with AFC gap share. California and Florida can stack thousands of ports while still carrying multi-thousand-mile corridor gaps on NEVI-class scoring. Montana and the Dakotas can show high gap shares with thin port stock — the intuitive case. The scatter panel’s point is the non-intuitive middle: **port abundance is not corridor completion**. Destination, depot, and metro charging inflate AFDC totals without stitching Interstate pairs every fifty miles within a mile of the right-of-way.
-
-For industry readers — charge-point operators, utilities sizing feeders, OEMs promising road-trip range anxiety relief — the actionable unit is the **qualifying pair**, not the state port total. A solicitation that awards sites on AFC miles with the highest remaining gap share will close more network risk per federal dollar than one that simply chases population-weighted port gaps.
-
-## Caveats and how to read the numbers
-
-This is a **constructed** national desk overlay, not an FHWA certified build-out ledger. AFC mileage anchors (~81,000 Joint Office; ~81,700 in later digests) are disclosed snapshots and move with nomination rounds. State mile splits are scaled reconstructions, not a published FHWA state mileage table. “NEVI-creditable” scoring uses AFDC attributes and corridor geometry proxies; station-level audit against 23 CFR 680 and each state’s exception letters would reclassify some miles in both directions. August 2025 guidance means some states will certify FBO under spacing rules this dashboard deliberately does not adopt. Puerto Rico and some short urban connectors are imperfectly represented. Treat the **38.4%** unqualified share as a planning estimate with directionally useful state ranks, not a statutory finding.
-
-## What to watch next
-
-Three tapes will move the unqualified-mile share from here. First, **obligation and commissioning velocity** after the 2025 funding thaw — awards are not openings, and openings are not always creditable. Second, **Round 8+ AFC nominations**: adding pending rural segments can raise the denominator faster than the numerator. Third, **how aggressively states use post-FBO flexibility** — community and secondary-road charging may be the right equity move without shrinking Interstate gap miles on the old benchmark. The dashboard’s build-out path is the scoreboard for the first two; FBO counts are the scoreboard for the third.
-
-Unqualified AFC miles are the honest residual of a program that designated a national network faster than it qualified one. Nearly two-fifths of the corridor mileage in this panel still fails a NEVI-class pair test under the planning rule America spent three years explaining to drivers. The states that dominate that residual are not a mystery list of non-adopters — they are the long-spine and rural-West systems where geometry, grid, and host economics bite hardest. Closing them is the difference between a signed corridor and a drivably finished one.
-`,
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "No source publishes the gap figures or the state-by-state values the post showed.",
+    },
   },
   {
     id: "us-childcare-price-vs-women-s-prime-age-lfp-2026",
     slug: "us-childcare-price-vs-women-s-prime-age-lfp-2026",
     title:
-      "Charted: Daycare CPI Rose 21% After 2019 — Prime-Age Women’s LFP Did Not Stall",
+      "Charted: Infant Care Averages $26,343 a Year in Massachusetts and $7,696 in Mississippi",
     excerpt:
-      "BLS day-care & preschool prices climbed about 21% from 2019 to 2024 and kept printing ~5% YoY after headline inflation cooled. Women 25–54 LFP rose to 77.9%. Mothers with children under 6 recovered from the pandemic dip, then edged down 68.9% → 68.3% as care prices accelerated.",
+      "Nationally, day care prices rose 21% from 2019 to 2024, a little less than overall inflation, while more women aged 25 to 54 joined the labor force.",
     category: "Economics",
     themeId: "fertility-childcare",
     imageUrl:
-      "/images/economics-us-childcare-price-vs-women-s-prime-age-lfp-2026-hero.png",
+      "/images/economics-us-childcare-price-vs-women-s-prime-age-lfp-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic dual-line chart of rising amber daycare prices against a recovering teal prime-age female labor-force participation path",
+      "Bar chart of the states with the highest infant care prices",
     publishedAt: "2026-08-24T08:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "us-childcare-price-vs-women-s-prime-age-lfp-2026",
     layout: "default",
-    content: `The brief asks a clean coincidence question: after 2019, did metro childcare price inflation line up with a stall in prime-age female labor-force participation? The Bureau of Labor Statistics answers with two series that refuse to tell the same story if you flatten them into one slogan. Day care and preschool in the CPI (CUUR0000SEEB03) rose about **21%** from the 2019 annual average to 2024 [BLS CPI Childcare]. The seasonally adjusted labor-force participation rate for women ages **25–54** (LNS11300062) rose from about **76.0%** to **77.9%** over the same window [BLS CPS LFP]. That is not a stall. It is a record-era print after a pandemic trough.
+    content: `Day care and preschool prices rose **21.2%** from 2019 to 2024, slightly less than prices overall at **22.7%**. Over the same years, the share of women aged 25 to 54 in the labor force rose from **76.0%** to **77.9%**.
 
-The interactive dashboard above indexes daycare and all-items CPI to 2019=100, overlays the prime-age female LFP path, isolates the post-2022 YoY divergence, walks the monthly recovery, stacks parental LFP by age of youngest child, and ladders Child Care Aware state infant center prices as metro-proxied markets. Toggle **CPI vs LFP**, **YoY diverge**, **Recovery path**, **Parent gap**, **State prices**, and **Price × LFP**; filter Census region; sort states by price, married-couple affordability share, or female LFP proxy.
+## Prices and participation
 
-## The coincidence claim fails on the broad LFP series
+| Year | Day care price index, 2019 = 100 | All prices, 2019 = 100 | Women 25 to 54 in the labor force, % |
+| --- | ---: | ---: | ---: |
+| 2019 | 100.0 | 100.0 | 76.0 |
+| 2020 | 102.8 | 101.2 | 75.1 |
+| 2021 | 104.8 | 106.0 | 75.3 |
+| 2022 | 108.9 | 114.5 | 76.4 |
+| 2023 | 115.1 | 119.2 | 77.4 |
+| 2024 | 121.2 | 122.7 | 77.9 |
 
-Prime-age women are the cleanest CPS cut for “are working-age women still showing up?” Annual averages built from the seasonally adjusted monthly path put 2019 near **76.0%**, 2020 near **75.1%** after the April collapse to **73.5%**, then a grind back through **75.3%** (2021), **76.4%** (2022), **77.4%** (2023), and **77.9%** (2024). By early 2026 the monthly series was still printing in the high-70s to low-78s. Whatever else childcare prices did, they did not coincide with a multi-year stall in that aggregate.
+These two national trends do not show how child care prices affect any family's decision to work. Participation depends on many things.
 
-That matters because desks often borrow “women’s LFP stalled” from the 2010s prime-age plateau and paste it onto the 2020s price shock. The paste does not stick. The pandemic shock was real and sharp; the recovery overshot the 2019 level. If the policy question is whether expensive care *prevented* a return to work for women as a class, the national 25–54 female participation rate is an awkward exhibit for the prosecution.
+## Price levels differ widely by state
 
-## Daycare prices did accelerate — especially after headline inflation cooled
+| Highest infant prices, 2024 | Infant, US$ a year | Four-year-old |
+| --- | ---: | ---: |
+| Massachusetts | $26,343 | $20,669 |
+| District of Columbia | $26,193 | $20,981 |
+| Maryland | $25,321 | $15,601 |
+| Hawaii | $24,115 | $13,992 |
+| Washington | $21,348 | $16,908 |
+| Colorado | $20,978 | $14,800 |
+| New York | $20,439 | $17,343 |
+| Minnesota | $20,421 | $15,733 |
+| New Jersey | $20,213 | $17,503 |
+| Illinois | $19,807 | $17,238 |
 
-The daycare CPI did not explode first. It lagged the all-items surge. Indexed to 2019=100, all-items ran ahead through the 2021–22 goods-and-energy spike; daycare trailed, then kept climbing when headline YoY cooled. Annual daycare YoY printed about **5.7%** in 2023 and **5.3%** in 2024 while all-items slowed to roughly **4.1%** and **2.9%**. By 2025 the daycare annual average was still rising near **5.5%** YoY. Cumulative 2019–2024 gains look similar — about **+21%** daycare versus **+23%** all-items — but the *timing* is the story. Families faced a second wave of care inflation after the broad CPI peak.
+| Lowest infant prices, 2024 | Infant, US$ a year | Four-year-old |
+| --- | ---: | ---: |
+| Mississippi | $7,696 | $6,864 |
+| South Dakota | $8,632 | $8,070 |
+| Alabama | $8,632 | $8,008 |
+| Arkansas | $9,178 | $8,320 |
+| West Virginia | $10,439 | $9,368 |
+| South Carolina | $10,474 | $9,691 |
+| Idaho | $10,608 | $9,201 |
+| Oklahoma | $10,809 | $9,415 |
+| Louisiana | $10,847 | $9,378 |
+| Georgia | $11,066 | $9,573 |
 
-Labor-intensive local services often reprice with wages and staffing constraints rather than with oil futures. Childcare is textbook on that score: ratios, facility costs, and a thin wage floor transmit into sticker prices with a lag. The dashboard’s YoY diverge panel is built so that lag is visible without pretending daycare “beat” all-items on the entire 2019–24 cumulative print.
+These are average prices for full-time, center-based care, from Child Care Aware of America's survey of state networks. It reports infant prices for 47 states and the District of Columbia. Some states supplied older market rate figures, so treat close rankings with care.
 
-## Mothers of young children are the tighter cut
+## Sources
 
-Broad prime-age LFP mixes women without children at home, mothers of school-age kids, and mothers of infants and toddlers. BLS Employment Characteristics of Families annual averages separate the last two. Mothers whose youngest child is under 6 participated at **66.4%** in 2019, dipped to **65.6%** in 2021, recovered to **68.9%** in 2023, then edged to **68.3%** in 2024 and **68.0%** in 2025 [BLS Families]. Mothers whose youngest is 6–17 sit near **78%**. Fathers with children under 6 clear the mid-90s (94.9% in 2024). The mother–father gap under age 6 remains on the order of **27 percentage points**.
+Child Care Aware of America, [2024 affordability analysis](https://info.childcareaware.org/hubfs/Affordability_Analysis_Updated_2024.pdf). U.S. Bureau of Labor Statistics consumer price and labor force series, [retrieved through DBnomics](https://api.db.nomics.world/v22/series?series_ids=BLS/cu/CUUR0000SEEB03,BLS/cu/CUUR0000SA0,BLS/ln/LNS11300062&observations=1).
 
-That is where “stalled” language has a thinner, more honest purchase. It is not that mothers of young children never recovered — they did, past 2019. It is that the recovery plateaued and slightly reversed in the same years daycare CPI was printing mid-single-digit YoY while headline inflation cooled. Composition still matters: some of the broad female LFP strength is women without young children, older prime-age cohorts, and mothers whose kids have aged into school. The under-6 series is the one that lives closest to the price of care.
-
-| Year | Daycare CPI YoY | All-items YoY | Women 25–54 LFP | Mothers under 6 LFP |
-| --- | ---: | ---: | ---: | ---: |
-| 2019 | 2.8% | 1.8% | 76.0% | 66.4% |
-| 2020 | 2.8% | 1.2% | 75.1% | 65.8% |
-| 2021 | 1.9% | 4.7% | 75.3% | 65.6% |
-| 2022 | 3.9% | 8.0% | 76.4% | 67.9% |
-| 2023 | 5.7% | 4.1% | 77.4% | 68.9% |
-| 2024 | 5.3% | 2.9% | 77.9% | 68.3% |
-
-## Metro prices are levels, not the national CPI path
-
-National CPI measures *change* in what urban consumers pay for day care and preschool. Child Care Aware of America’s 2024 state infant center prices measure *levels* — market medians that proxy metro costs when CBSA daycare CPI series are sparse. The priciest jurisdictions clear the high teens to low $20k range: **D.C. (~$24.3k)**, **Massachusetts (~$21.6k)**, **California (~$19.8k)**, with New York and Connecticut near **$19k** [CCAA 2024]. Mississippi sits near **$7.2k** — cheapest in the nation, yet still far above the federal 7%-of-income affordability benchmark. Married-couple affordability shares (infant price as a percent of median married-couple income) tip toward Hawaii, California, Maryland, and Oregon in the mid-teens; single-parent shares routinely clear **40–60%** in high-price states.
-
-Those level maps do not automatically sort female prime-age LFP. High-price coastal and Upper Midwest states often also show high female participation; lower-price Southern states can show lower participation for reasons that include industry mix, schooling, disability, and norms — not only sticker prices. The dashboard scatter’s rough panel correlation is near zero-to-mildly-negative. That is a warning label, not a causal claim: expensive care and high female LFP can coexist where wages, dual-earner norms, and public pre-K thicken; cheap care and low LFP can coexist where labor demand is thin.
-
-## What coincidence can and cannot mean
-
-Coincidence of rising daycare prices with falling or flat prime-age female LFP after 2019 is not what the national series show. Coincidence of accelerating daycare YoY after 2022 with a soft under-6 maternal plateau is closer to the data. Even there, identification is muddy. Remote and hybrid work, school reopenings, stimulus fade, immigration into care work, Head Start and state pre-K expansions, and partner earnings all move at once. Price is one margin; hours, quality, waitlists, and grandparent care are others.
-
-Real wage math still bites. A family facing another **5%** daycare print while their nominal raise lands near **3–4%** feels a squeeze even if the mother’s LFP status does not flip from in to out. Participation is a stock; hours and occupation are flows. The CPI series is silent on unmet need and on parents who never enter because care was never affordable enough to try.
-
-## Caveats and measurement edges
-
-- **CPI coverage.** Day care and preschool is an urban consumer price index item, not a census of every family child-care arrangement or informal care.
-- **State prices are not CBSA CPI.** Child Care Aware levels are survey and market-rate averages. They are metro proxies for the ladder and scatter, not the inflation path.
-- **LFP is not employment.** Participation includes jobseekers; employment-population ratios tell a related but distinct story (prime-age female EPOP also recovered strongly after 2020).
-- **Mothers series is annual CPS.** Small year-to-year moves (0.6 pp) should be read as direction plus sampling noise, not as a precise tax on care prices.
-- **No causal ID.** Cross-state scatters and national time series coincidence are descriptive. They do not isolate childcare prices from wages, housing, leave policy, or fertility timing.
-- **Composition.** Rising female LFP can coexist with stress for the subset of households that buy full-time infant care at tip-market prices.
-
-## Bottom line for desks
-
-If the question is whether post-2019 daycare inflation coincided with a stall in prime-age women’s labor-force participation, the BLS answer is no: prices rose, and the 25–54 female rate rose to about **77.9%**. If the question is whether care inflation remained hot after headline CPI cooled while mothers of children under 6 stopped gaining ground, the answer is closer to yes — a soft plateau around **68%**, still far below fathers and below mothers of school-age children, against daycare YoY stuck near **5%**. The dashboard is built to keep those two statements from collapsing into each other.
-
-Sources:
-[BLS CPI Childcare]: US Bureau of Labor Statistics — CPI for Day Care and Preschool, series CUUR0000SEEB03 (annual averages 2019–2024). https://data.bls.gov/timeseries/CUUR0000SEEB03
-[BLS CPS LFP]: US Bureau of Labor Statistics — CPS Labor Force Participation Rate, women 25–54, series LNS11300062 (76.0% in 2019 to record-era ~77.9% in 2024). https://data.bls.gov/timeseries/LNS11300062
-[BLS Families]: US Bureau of Labor Statistics — Employment Characteristics of Families news releases, Table 5 annual averages (mothers under 6: 66.4% in 2019 → 68.9% in 2023 → 68.3% in 2024 → 68.0% in 2025). https://www.bls.gov/news.release/famee.nr0.htm
-[CCAA 2024]: Child Care Aware of America — Child Care in America: 2024 Price & Supply (infant center-care medians: DC $24,252; MA $21,648; CA $19,836; MS $7,200). https://www.childcareaware.org/price-landscape24/`,
+**Corrected December 23, 2026:** an earlier version quoted wrong state prices and plotted them against a state participation measure that had no source. That chart has been removed.`,
   },
   {
     id: "electrician-and-plumber-age-cohorts-2026",
@@ -7785,80 +7629,57 @@ U.S. Census Bureau, [Building Permits Survey annual data](https://www.census.gov
     id: "us-cyber-insurance-premiums-vs-incurred-losses-2026",
     slug: "us-cyber-insurance-premiums-vs-incurred-losses-2026",
     title:
-      "Charted: US Cyber Premium Grew 157% While Estimated Incurred Losses Rose 88%",
+      "Charted: U.S. Cyber Insurers' Loss Ratio Rose to 53% in 2025",
     excerpt:
-      "NAIC domestic cyber DWP climbed from $2.75B (2020) to $7.08B (2024). Estimated incurred loss+DCC rose only ~88%. Loss ratio fell 67%→42%, then rebounded to 49% as rates softened — while IC3 still shows BEC, not ransomware $, as the multi-billion threat.",
+      "Losses took a bigger share of premium for a second year, though still less than in 2020 and 2021. Premium growth has largely stalled since 2022.",
     category: "Finance",
     themeId: "cyber-risk-markets",
     imageUrl:
-      "/images/finance-us-cyber-insurance-premiums-vs-incurred-losses-2026-hero.png",
+      "/images/finance-us-cyber-insurance-premiums-vs-incurred-losses-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic data-viz of a cyan cyber-insurance premium curve racing ahead of an amber incurred-loss line beside a subtle shield silhouette",
+      "Bar chart of the U.S. cyber insurance loss ratio from 2020 to 2025",
     publishedAt: "2026-08-23T22:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "us-cyber-insurance-premiums-vs-incurred-losses-2026",
     layout: "default",
-    content: `US cyber insurance wrote its way out of the 2020–21 loss spike — then stumbled into a different problem. Domestic direct written premium (DWP) reported to the NAIC rose from **$2.75 billion in 2020** to **$7.08 billion in 2024**, a **157%** climb. Over the same window, a desk estimate of incurred loss plus defense and cost containment (DCC) — the calendar-year loss ratio times same-year domestic DWP — rose from about **$1.85 billion to $3.47 billion**, or roughly **88%**. Premium grew faster than losses. The loss ratio that was **67% in 2020** bottomed near **42% in 2023** before climbing back to **49% in 2024** as rate softening and claim frequency caught up with the hard-market cushion.
+    content: `U.S. cyber insurers paid or set aside about **53 cents in losses and defense costs for each dollar of premium earned** in 2025, up from 49 in 2024 and still below the 67 of 2020 and 2021.
 
-That is the core chart in the dashboard: an indexed race (2020 = 100) between written premium and estimated incurred dollars, with toggles for domestic-only versus total market including alien surplus lines. The total book — domestic plus alien — peaked at **$9.84 billion in 2023** and fell to **$9.14 billion in 2024**, the first annual drop in the NAIC’s published series. Softening is no longer a rumor; it is in the statutory print.
+## Loss ratio
 
-## Premium outran losses through the hard market
+| Year | Loss ratio, % |
+| --- | ---: |
+| 2020 | 67 |
+| 2021 | 67 |
+| 2022 | 45 |
+| 2023 | 42 |
+| 2024 | 49 |
+| 2025 | 53 |
 
-The ransomware years punished underwriters before rate and underwriting controls caught up. Aon’s compilations of the NAIC Cyber Supplement put the industry calendar-year loss + DCC ratio at **67% in 2020** and **66% in 2021**. Then premium per policy exploded. Domestic DWP jumped **75% in 2021** and another **50% in 2022**, landing near **$7.26 billion**. The loss ratio collapsed to **45% in 2022** and **42% in 2023** — back to pre-spike territory.
+The loss ratio is incurred losses plus defense costs, divided by earned premium. It leaves out commissions and other expenses, so it is not a measure of profit.
 
-Indexed to 2020, domestic premium sits near **257** by 2024 while estimated incurred sits near **188**. The **~69 percentage-point** gap between those growth rates is the underwriting story of the cycle: more dollars of premium arrived faster than dollars of loss, even though absolute claims activity remained noisy. Absolute estimated incurred still rose — from roughly **$1.85B to $3.47B** — so this is not a “losses fell” narrative. It is a **premium raced ahead** narrative.
+## Premiums stopped growing fast
 
-Use the dashboard’s **Premium vs losses** panel in index mode first, then flip to dollar mode. The slope difference is the point; the 2023–24 flattening of premium is the warning.
+| Year | Direct premium written by U.S. insurers, US$ billions |
+| --- | ---: |
+| 2020 | 2.74 |
+| 2021 | 4.83 |
+| 2022 | 7.22 |
+| 2023 | 7.25 |
+| 2024 | 7.08 |
+| 2025 | about 7.5 |
 
-## Softening flipped the loss-ratio path in 2024
+Premiums at U.S.-domiciled insurers went from $2.74 billion in 2020 to $7.22 billion in 2022, then stayed close to that level. Counting surplus lines insurers based abroad, the 2025 total was about $9.5 billion, up 3.5% on 2024.
 
-Rate decreases earned into portfolios while claim frequency rose. Aon reads the 2024 NAIC file as a **seven-point** deterioration in the industry loss + DCC ratio, from **42% to 49%**. Domestic DWP slipped **2.3%** to **$7.08 billion**; policies in force were roughly flat; written premium per policy eased. Frequency and lower earned premium per policy outpaced severity relief. Broker commentary also points to large systemic events — CrowdStrike, Change Healthcare, CDK — that generated precautionary notifications even when ultimate incurred was uneven.
+## Reported cybercrime
 
-A **49%** loss + DCC ratio still leaves roughly **51 points** of room for expenses before a 100 combined ratio, which is why the line can look “still profitable” even as the direction of travel worsened. That cushion is thinner than 2023’s, and it sits on a market that is no longer growing. The **Loss ratio** panel pairs the path with 2024 closed-claim outcomes: about **9,941** claims closed with payment versus **28,555** closed without — frequency without payment is not free for insureds or for adjusters, but it is a reminder that reported claims and paid severity are different instruments.
+The FBI's Internet Crime Complaint Center recorded **$20.9 billion** in reported losses in 2025, including $3.0 billion from business email compromise. These are complaints from the public, not insurance claims, and the two should not be compared directly.
 
-## How concentrated is ransomware in the money?
+## Sources
 
-Ransomware still anchors severity for many cyber insurance portfolios, but the public IC3 ledger tells a different dollar story. In **2024**, the FBI’s Internet Crime Complaint Center logged **3,156** ransomware complaints and only about **$12.5 million** in *reported* ransomware losses — down from **$59.6 million** across **2,825** complaints in 2023. Those IC3 ransomware dollars exclude business interruption, remediation, legal, and most operational downtime. They are a lower bound on *reported ransom payments*, not a measure of insured cyber severity.
+Aon, [2024 U.S. cyber market update](https://www.aon.com/getmedia/e8087f7c-d1c0-4d15-af60-f4e3fb72bbe0/2024-US-Cyber-Market-Update.pdf) (2020 to 2024). Insurance Journal, [report on the NAIC's 2025 cyber insurance figures](https://www.insurancejournal.com/news/national/2026/10/27/890440.htm). Federal Bureau of Investigation, [2025 Internet Crime Report](https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf).
 
-Business email compromise (BEC) remains the multi-billion class. IC3 shows roughly **$2.7–3.0 billion** in BEC losses each year from 2022 through 2024 on about **21,000–22,000** complaints. Personal data breach losses jumped to about **$1.45 billion** in 2024. Total IC3 losses hit **$16.6 billion**, with cyber-enabled fraud dominating the stack. Toggle the **IC3 threat $** panel across years: ransomware complaints trend up; ransomware *reported dollars* do not; BEC stays the thick bar.
-
-For insurance claim mix, NAIC does not publish a clean ransomware share of incurred. The dashboard’s **Claim drivers** radial is therefore a **desk estimate** of severity contribution — ransomware plus business interruption still near half, with funds-transfer/BEC, privacy/third-party, and other first-party costs filling the rest. Treat that mix as directional. Third-party claims as a share of reported cyber claims rose toward **~25% in 2024**, which lengthens development and can lift incurred relative to paid even when ransom checks shrink.
-
-## Policy structure: primary dollars, endorsement counts
-
-The 2024 Cyber Supplement’s primary / excess / endorsement split clarifies where premium lives. **Primary** takes about **65%** of DWP, **excess** about **31%**, and **endorsement** about **4%** — even though endorsement policies are numerous. Excess books close claims more slowly (**~77%** closure rate versus **~92%** for endorsement), which matches the intuition that tower losses are messier and stickier. The **Policy stack** panel shows both the premium donut and the closure-rate bars; do not confuse policy count leadership with premium leadership.
-
-Alien surplus lines still matter for market size. The total US cyber print including alien writers was about **$9.14 billion in 2024**, down **7%** from **$9.84 billion**. Domestic-only series understate capacity and can mis-time the peak. Keep the premium-scope toggle honest when you brief a board that buys both admitted and non-admitted paper.
-
-## Reading the hard→soft scatter
-
-Plot domestic DWP year-over-year growth against the loss ratio and the cycle geometry appears. **2021** and **2022** sit far to the right: huge premium growth with improving ratios. **2023** hugs the vertical axis with a still-low ratio. **2024** drifts left (negative growth) and up (higher ratio). That is the soft-market signature in two dimensions. The **Hard→soft** scatter is built for that briefing slide — not for predicting next year’s combined ratio, which also needs expense, reinsurance, and catastrophe-event assumptions the Cyber Supplement does not fully supply.
-
-| Year | Domestic DWP ($B) | Total DWP incl. alien ($B) | Loss + DCC ratio | Est. incurred ($B) |
-| --- | ---: | ---: | ---: | ---: |
-| 2020 | 2.75 | 4.07 | 67% | 1.85 |
-| 2021 | 4.83 | 6.54 | 66% | 3.19 |
-| 2022 | 7.26 | 9.69 | 45% | 3.27 |
-| 2023 | 7.25 | 9.84 | 42% | 3.04 |
-| 2024 | 7.08 | 9.14 | 49% | 3.47 |
-
-Estimated incurred = disclosed loss + DCC ratio × same-year domestic DWP. It is a proxy, not a statutory incurred total, and it inherits calendar-year reserve noise.
-
-## Caveats and how not to over-read the print
-
-- **Calendar year ≠ accident year.** Loss ratios mix current accident activity with prior-year reserve changes. A rising paid-to-incurred ratio in 2024 can mean both more cash payments and reserve release, not a single clean severity story.
-- **Written ≠ earned.** Softening rates hit earned premium with a lag; 2024’s ratio already reflects some of that lag, and 2025 will inherit more.
-- **Package / endorsement reporting gaps.** Historically, package incurred reporting was thinner on IBNR than standalone; the 2024 move to primary/excess/endorsement improves clarity but breaks some long series.
-- **IC3 ransomware $ ≠ insured ransomware severity.** Underreporting, field-office channels, and excluded BI/remediation make IC3 ransom dollars a floor. Concentration in *insurance* severity can remain high while IC3 $ falls.
-- **BEC coverage form risk.** Large BEC losses often sit on crime / social-engineering forms rather than cyber towers; comparing IC3 BEC billions to cyber DWP without form mapping overstates cyber-insurer exposure.
-- **Desk-estimated claim-driver mix.** The severity radial is not a NAIC table. Do not cite it as a regulatory statistic.
-- **Catastrophe clustering.** A handful of systemic events can move industry results without rewriting the long-run ransomware frequency trend.
-
-## What desks should take from the 2020–24 print
-
-If the question is whether cyber written premium grew faster than incurred losses through the hard market, the NAIC-plus-Aon answer is **yes**: roughly **+157%** premium versus about **+88%** estimated incurred from 2020 to 2024, with the loss ratio improving by **25 points** into 2023 before giving back **7 points** in 2024. If the question is whether losses are “concentrated in ransomware,” separate the lenses. On **IC3 dollars**, concentration sits in fraud and BEC, not in the tiny ransomware payment line. On **insurance severity**, ransomware plus business interruption remains the working assumption for first-party towers — but it is an assumption that needs claims audits, not IC3 alone.
-
-The actionable briefing is therefore three numbers and one caveat: **$7.08B** domestic DWP, **49%** loss + DCC, **$2.77B** IC3 BEC losses — and the reminder that ransomware’s economic footprint is still mostly off the IC3 loss table. Watch earned-premium per policy and third-party claim share next; those are the quiet ways a soft market turns a 49% year into something uglier without a headline ransomware spike.`,
+**Updated and corrected December 23, 2026:** the post now includes 2025. An earlier version showed dollar amounts of incurred losses that nobody publishes, worked out by multiplying two figures with different bases, and built its headline on them.`,
   },
   {
     id: "us-counties-with-no-local-news-outlet-2026",
