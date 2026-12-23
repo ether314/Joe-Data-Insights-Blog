@@ -25,6 +25,12 @@ const flights = await load("flight-delays");
 const banks = await load("bank-counts");
 const nobel = await load("nobel-ages");
 const lakes = await load("lake-levels");
+const hurricanes = await load("hurricane-season");
+const federal = await load("federal-rules");
+const mailData = await load("mail-volume");
+const lightningData = await load("lightning-deaths");
+const contractData = await load("contract-months");
+const recallData = await load("product-recalls");
 
 const BLUE = "#4f9be8";
 const ORANGE = "#f47230";
@@ -254,7 +260,42 @@ function lakeHero() {
   return frame("The Lake That Came Back", "Lake Michigan-Huron, annual level above a baseline near its lowest, 1918 to 2025", [], columns(means.map((v) => ({ level: v - base })), [["level", BLUE]], ["1918", "2025"]));
 }
 
+function hurricaneHero() {
+  const rows = [6, 7, 8, 9, 10, 11].flatMap((m) =>
+    [[1, 10], [11, 20], [21, 31]].map(([a, b]) => ({
+      count: hurricanes.STORMS.filter((s) => s.major && Number(s.major.slice(0, 2)) === m && Number(s.major.slice(3)) >= a && Number(s.major.slice(3)) <= b).length,
+    })),
+  );
+  return frame("Six Weeks of Fury", `Major Atlantic hurricanes by the date they reached that strength, ${hurricanes.FIRST_YEAR} to ${hurricanes.LAST_YEAR}`, [], columns(rows, [["count", ORANGE]], ["June", "November"]));
+}
+
+function rulesHero() {
+  return frame("Fewer Final Rules", "Final rule documents in the Federal Register, 1995 to 2025", [], columns(federal.YEARS.map((y) => ({ rules: y.rules })), [["rules", BLUE]], ["1995", "2025"]));
+}
+
+function recallsHero() {
+  return frame("Recalls Are Back Up", "U.S. consumer product recalls, 2000 to 2025", [], columns(recallData.YEARS.map((y) => ({ recalls: y.total })), [["recalls", ORANGE]], ["2000", "2025"]));
+}
+
+function contractsHero() {
+  return frame("The September Rush", "Federal contract dollars by month, fiscal 2025 (October to September)", [], columns(contractData.ALL.at(-1).months.map((v) => ({ v })), [["v", BLUE]], ["Oct", "Sep"]));
+}
+
+function mailHero() {
+  return frame("The Letter Recedes", "U.S. first-class mail, 1926 to 2025", [], columns(mailData.FIRST_CLASS.map((v) => ({ v: v.millions ?? 0 })), [["v", BLUE]], ["1926", "2025"]));
+}
+
+function lightningHero() {
+  return frame("Lightning Deaths Collapsed", "U.S. deaths from lightning per year, 1940 to 2025", [], columns(lightningData.YEARS.map((y) => ({ v: y.lightning })), [["v", ORANGE]], ["1940", "2025"]));
+}
+
 const HEROES = {
+  "global-systems-us-lightning-deaths-down-since-1940": lightningHero,
+  "transport-logistics-first-class-mail-lowest-since-1960s": mailHero,
+  "economics-federal-contract-spending-september-rush": contractsHero,
+  "industry-consumer-product-recalls-most-since-2007": recallsHero,
+  "politics-federal-final-rules-fewest-since-1995": rulesHero,
+  "global-systems-major-atlantic-hurricanes-cluster-in-six-weeks": hurricaneHero,
   "global-systems-lake-michigan-huron-record-low-to-near-record-high": lakeHero,
   "global-systems-nobel-science-laureates-are-older": nobelHero,
   "economics-us-commercial-banks-fell-mostly-through-mergers": bankHero,

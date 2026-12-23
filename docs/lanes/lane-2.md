@@ -84,4 +84,12 @@ NODE_OPTIONS="--import $PWD/scripts/lane2/use-system-chromium.mjs" node scripts/
   thrifts (tofail): subtract them.
 - 2026-12-23: batch 7, one post (Nobel laureates' age at award, Nobel Prize API).
 - 2026-12-23: batch 8, one post (Great Lakes water levels, NOAA GLERL).
+- 2026-12-23: batch 9, one post (Atlantic hurricane timing, HURDAT2). Skipped
+  sunspot data: SILSO is CC BY-NC and the blog's commercial status is unknown.
+- 2026-12-23: batch 10, one post (Federal Register final rules). PR #3 merged;
+  batches 9 and 10 are in PR #4.
+- 2026-12-23: batch 11, one post (consumer product recalls), also in PR #4.
+- 2026-12-23: batch 12, one post (September contract spending), also in PR #4.
+- 2026-12-23: batch 13, one post (U.S. mail volume), also in PR #4.
+- PR #4 (batches 9-13) merged. Batch 14: lightning deaths, in the next PR.
 - Before each batch: merge `master` and read `docs/fact-check-log.md` (lane 3).
