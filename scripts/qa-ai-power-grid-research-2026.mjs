@@ -1,6 +1,6 @@
 /**
  * QA: ai-power-grid-research-2026
- * // viz-types: composed area+multi-line scenarios, ranked horizontal bars, donut pie, waterfall growth drivers, queue bars | layout: default
+ * // viz-types: scenario bars, ranked horizontal bars, donut pie, waterfall growth drivers, queue bars | layout: default
  */
 import assert from "node:assert/strict";
 import fs from "node:fs";
@@ -11,7 +11,7 @@ import { auditVizInteractions } from "./lib/viz-interaction-qa.mjs";
 import {
   HEADLINE,
   REGION_DEMAND,
-  SCENARIO_PATH,
+  SCENARIO_POINTS,
   SUPPLY_MIX_2024,
 } from "../src/data/ai-power-grid-research-2026-data.ts";
 
@@ -20,7 +20,7 @@ assert.equal(HEADLINE.dcTwh2030Base, 945);
 assert.equal(HEADLINE.dcTwh2035LiftOff, 1700);
 assert.equal(HEADLINE.projectsAtDelayRiskPct, 20);
 assert.equal(HEADLINE.queueGenGw2025, 1312);
-assert.ok(SCENARIO_PATH.some((p) => p.year === 2030 && p.base === 945));
+assert.ok(SCENARIO_POINTS.some((p) => p.year === 2030 && p.twh === 945));
 assert.equal(
   REGION_DEMAND.find((r) => r.short === "United States")?.deltaTwh,
   240,
@@ -31,7 +31,7 @@ const root = process.cwd();
 const slug = "ai-power-grid-research-2026";
 const markers = [
   "AI power & grid — IEA global frame",
-  "Global data-centre electricity — scenario band",
+  "Global data-centre electricity — IEA scenarios",
   "What drives the Base Case increase",
 ];
 

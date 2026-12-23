@@ -585,8 +585,20 @@ Only the four most load-bearing numbers of each were checked.
 | ai-capex-spend | fixable, high severity | rewritten from SEC filings |
 | chokepoint-commodities | fixable | rewritten from the USGS MCS 2026 data release |
 
-The other 14 main articles are unchecked.
+Second round of main articles:
+
+| Post (-research-2026) | Verdict | Action |
+|---|---|---|
+| consumer-finance-markets | fabricated figures (flows into delinquency, debt total, saving rate) | rewritten from the New York Fed 2026 Q3 workbook |
+| bank-commercial-credit | fixable, lending-standards series did not match the survey | rewritten from Federal Reserve series on FRED |
+| ai-compute-demand | fixable, estimated values that are published; one mislabeled share | rewritten from the Epoch AI ownership file |
+| energy-systems | fixable, hand-rounded mix values off by a few points; trade shares unchecked | rewritten from OWID, Eurostat and World Bank; trade shares removed |
+| ai-power-grid | fixable, unsourced in-between scenario years | those points removed |
+
+The other 9 main articles are unchecked: heavy-industrial-capacity, fiscal-plumbing, adaptation-economics,
+geopolitics-institutions, migration-humanitarian, ai-financing, industrial-robotics, ai-supply-chain,
+ai-capex-intensity.
 
 132 near-duplicate sequel posts were redirected (301, firebase.json) into the 20 main articles, with the owner's approval.
 
-Still to do: audit the rest of the archive; the unused pre-correction hero images for the tax expenditure, AI capex and chokepoint commodities articles can be deleted from public/images.
+Still to do: audit the rest of the archive; pre-correction hero images of rewritten articles are no longer referenced and can be deleted from public/images.
