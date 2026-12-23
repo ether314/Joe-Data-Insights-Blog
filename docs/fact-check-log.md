@@ -932,3 +932,14 @@ Thirty-second round (the last of the non-roundup posts the first check list miss
 | china-fiscal-revenue-all-budgets-2024 | wrong units | rebuilt on official 2024 actuals |
 | ccp-nomenklatura-hierarchy-2026 | wrong about named people | taken down; old address kept as a notice |
 | ai-voice-video-music-price-vs-quality-2026 | sound snapshot | one sentence reworded |
+
+Thirty-third round (research roundups, first six):
+
+| Post | Verdict | Action |
+| --- | --- | --- |
+| demographic-cash-flows-research-2026 | fixable | rebuilt on World Bank and Eurostat |
+| measurement-science-research-2026 | fixable | rebuilt on National Science Foundation figures |
+| fiscal-industrial-policy-research-2026 | tried, unverifiable | headline softened and a note added |
+| macro-growth-trade-research-2026 | stale | rebuilt on the WTO October 2026 outlook |
+| ai-power-grid-research-2026 | tried, unverifiable | removed a caveat that contradicted the chart |
+| ai-capex-spend-research-2026 | sound | left as is |

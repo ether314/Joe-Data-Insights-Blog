@@ -796,7 +796,7 @@ const POSTS = [
   },
   {
     slug: "macro-growth-trade-research-2026",
-    marker: "Growth, trade & prices",
+    marker: "World trade outlook, October 2026",
     forbidden: "Loading interactive charts",
   },
   {
