@@ -186,8 +186,8 @@ export const HCA_CONTRAST: HcaRow[] = [
   { id: "usa", hcaIndex: 1.7, pubShare2022Pct: 14, note: "Still ~1.7× world baseline after mild decline", confidence: "disclosed" },
   { id: "deu", hcaIndex: 1.7, pubShare2022Pct: 3, note: "Similar HCA to US", confidence: "disclosed" },
   { id: "jpn", hcaIndex: 1.1, pubShare2022Pct: 3, note: "Near world average impact", confidence: "estimated" },
-  { id: "chn", hcaIndex: 1.0, pubShare2022Pct: 27, note: "Volume leader; impact near baseline and rising", confidence: "estimated" },
-  { id: "ind", hcaIndex: 0.8, pubShare2022Pct: 6, note: "Fast volume growth; impact still below baseline", confidence: "estimated" },
+  { id: "chn", hcaIndex: 1.3, pubShare2022Pct: 27, note: "Volume leader; impact above the world level and rising (2022)", confidence: "disclosed" },
+  { id: "ind", hcaIndex: 1.1, pubShare2022Pct: 6, note: "Fast volume growth; impact now above the world level (2022)", confidence: "disclosed" },
 ];
 
 /** R&D intensity leaders (GERD / GDP %). */

@@ -26233,7 +26233,7 @@ Related reading: [natural graphite mine concentration](/blog/natural-graphite-mi
       "Charted: Aging Hosts Run 16% of GDP on Pensions While Remittances Hit $685B",
     excerpt:
       "Italy’s public pensions exceed 16% of GDP; Tajikistan’s remittances equal 45% of GDP. Working-age migrants sit between those ledgers — funding host social insurance while sending $685B to younger origin economies.",
-    content: `Age structure is usually treated as a soft background variable — something demographers chart and finance ministries footnote. The money says otherwise. In **2024**, officially recorded remittances to low- and middle-income countries (LMICs) reached about **$685 billion**, up **5.8%** after a sluggish **1.2%** in 2023, per the World Bank’s Migration and Development Brief 41. Those dollars are overwhelmingly earned by **working-age migrants** in labor markets that are themselves aging. On the other side of the ledger, public cash pensions already absorb **more than 16% of GDP** in Italy and Greece and about **8.1%** on average across the OECD — while Japan’s old-age dependency ratio (people **65+** per **100** aged **15–64**) sits near **54**, versus roughly **6** in Nigeria.
+    content: `Age structure is usually treated as a soft background variable — something demographers chart and finance ministries footnote. The money says otherwise. In **2024**, officially recorded remittances to low- and middle-income countries (LMICs) reached about **$685 billion**, up **5.8%** after a sluggish **1.2%** in 2023, per the World Bank’s Migration and Development Brief 41. Those dollars are overwhelmingly earned by **working-age migrants** in labor markets that are themselves aging. On the other side of the ledger, public cash pensions already absorb **more than 16% of GDP** in Italy and Greece and about **8.1%** on average across the OECD — while Japan’s old-age dependency ratio (people **65+** per **100** aged **15–64**) sits near **51**, versus roughly **6** in Nigeria.
 
 This post asks a single systems question: **how do age and migration show up in money flows?** The interactive dashboard above maps the answer across five panels — a dependency×remittance scatter, aging cohort paths, ranked dependence metrics, bilateral corridors, and the labor-market engines that push remittance totals. It is deliberately *not* a remake of our [global remittance corridors](/blog/global-remittance-corridors-2026) piece, which ranks country-pair pipes. Here the unit of analysis is the **demographic wedge**: aging hosts with heavy pension bills, younger origins with remittance-heavy current accounts, and the working-age people who move between them.
 
@@ -26243,11 +26243,11 @@ Put the cross-section on one screen and the map splits cleanly:
 
 | Economy | Old-age dependency (~2024) | Remittances / GDP | Public pensions / GDP |
 | --- | ---: | ---: | ---: |
-| Japan | 54 | ~0.1% | 9.3% |
-| Italy | 40 | ~0.5% | 16.3% |
+| Japan | 51 | ~0.1% | 9.3% |
+| Italy | 39 | ~0.5% | 16.3% |
 | Germany | 37 | ~0.5% | 10.4% |
 | United States | 29 | ~0.03% | 7.1% |
-| Mexico | 13 | 3.7% | 3.1% |
+| Mexico | 12 | 3.7% | 3.1% |
 | India | 11 | 3.4% | — |
 | Philippines | 9 | 8.5% | — |
 | Tajikistan | 7 | **45%** | — |
@@ -26308,15 +26308,18 @@ Country profiles combine UN WPP 2024 old-age dependency and median age with Worl
 
 ## Bottom line
 
-Demographic cash flows are not a metaphor. They are the joint pattern of **pension shares of GDP in old countries** and **remittance shares of GDP in young ones**, linked by working-age migrants who earn in one place and send to another. **$685 billion** in LMIC remittances, a **US→Mexico $52B** top corridor, Italy’s **~16% of GDP** public pensions, and Japan’s **~54** old-age dependency ratio belong on the same dashboard. Until age structure and migration money are read together, policy will keep debating borders and entitlements as if they were separate planets.
+Demographic cash flows are not a metaphor. They are the joint pattern of **pension shares of GDP in old countries** and **remittance shares of GDP in young ones**, linked by working-age migrants who earn in one place and send to another. **$685 billion** in LMIC remittances, a **US→Mexico $52B** top corridor, Italy’s **~16% of GDP** public pensions, and Japan’s **~51** old-age dependency ratio belong on the same dashboard. Until age structure and migration money are read together, policy will keep debating borders and entitlements as if they were separate planets.
 
-Related reading: [Global remittance corridors](/blog/global-remittance-corridors-2026) and [US Social Security trust-fund depletion](/blog/us-social-security-trust-fund-depletion-path-2026).`,
+Related reading: [Global remittance corridors](/blog/global-remittance-corridors-2026) and [US Social Security trust-fund depletion](/blog/us-social-security-trust-fund-depletion-path-2026).
+
+**Correction, December 23, 2026:** earlier old-age dependency ratios ran high for several countries (Japan was shown as 54). They now match the World Bank's 2024 series.`,
     category: "Global Systems",
     themeId: "demographic-cash-flows",
     imageUrl: "/images/global-systems-demographic-cash-flows-research-2026-hero.png",
     imageAlt:
       "Dark navy data visualization of remittance arcs from aging host economies to younger origin countries with age-structure motifs",
     publishedAt: "2026-08-01T10:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "demographic-cash-flows-research-2026",
     layout: "default",
@@ -26384,9 +26387,9 @@ Field mix matters. In 2022, health sciences dominated US, UK, German, and Japane
 
 ## Impact is not volume: the HCA caveat
 
-Citation impact still separates the story. NSF's highly cited article (HCA) index sets the world baseline at **1.0**. Around 2020 the United Kingdom printed the highest large-producer HCA near **2.2**; the United States and Germany were near **1.7**. China's index has been climbing toward and around baseline as volume exploded — progress, but not yet US-style citation leverage per paper. India's fast volume growth still sits below baseline on impact in the same framing.
+Citation impact still separates the story. NSF's highly cited article (HCA) index sets the world baseline at **1.0**. Around 2020 the United Kingdom printed the highest large-producer HCA near **2.2**; the United States and Germany were near **1.7**. China's index rose from 0.4 in 2006 to **1.3** in 2022 as volume exploded, above the world level though still short of the United States. India also moved above the world level, reaching **1.1** in 2022.
 
-The dashboard's **impact-versus-volume scatter** puts that tension on one plane: China far right on share, mid-pack on HCA; the UK and US higher on HCA with smaller (UK) or mid (US) volume shares. **Caveat:** HCA is field- and database-sensitive; open-access shifts and language coverage change who looks "highly cited." Treat the scatter as a directional warning against equating article counts with scientific influence — not as a precise league table of national genius.
+The dashboard's **impact-versus-volume scatter** puts that tension on one plane: China far right on share, above baseline but below the US on HCA; the UK and US higher on HCA with smaller (UK) or mid (US) volume shares. **Caveat:** HCA is field- and database-sensitive; open-access shifts and language coverage change who looks "highly cited." Treat the scatter as a directional warning against equating article counts with scientific influence — not as a precise league table of national genius.
 
 ## Intensity: small systems punch above their weight
 
@@ -26419,13 +26422,16 @@ The honest headline remains quantitative and narrow: **in 2022, two countries fu
 
 ## Sources and further reading
 
-Primary framing: NSF NCSES / National Science Board Science & Engineering Indicators (Discovery R&D chapter; State of US S&E 2024 publications section; Publications Output reports). Cross-checks: OECD MSTI GERD tables; WIPO Global Innovation Index R&D blog for 2023 current-dollar levels. Method notes are in the dashboard source line and in the measurement section above.`,
+Primary framing: NSF NCSES / National Science Board Science & Engineering Indicators (Discovery R&D chapter; State of US S&E 2024 publications section; Publications Output reports). Cross-checks: OECD MSTI GERD tables; WIPO Global Innovation Index R&D blog for 2023 current-dollar levels. Method notes are in the dashboard source line and in the measurement section above.
+
+**Correction, December 23, 2026:** earlier versions understated citation impact for China (shown as 1.0) and India (shown as 0.8, below the world level). NSF reports 1.3 and 1.1 for 2022.`,
     category: "Global Systems",
     themeId: "measurement-science",
     imageUrl: "/images/global-systems-measurement-science-research-2026-hero.png",
     imageAlt:
       "Dark navy cinematic streamgraph of global R&D funding concentration with bump-chart ranking paths",
     publishedAt: "2026-08-01",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "measurement-science-research-2026",
   },
@@ -26676,14 +26682,14 @@ Unlike our [US industrial subsidies vs tariffs](/blog/us-industrial-subsidies-vs
 
 | Indicator (NIPO / H-NIPO) | 2009 | 2023 | Peak |
 | --- | ---: | ---: | ---: |
-| Jurisdictions with any trade-distorting IP | 56% | 63% | 75% (2020, 2022) |
+| Jurisdictions with any trade-distorting IP | 56% | 63% | 75% (2020) |
 | Jurisdictions using distorting subsidies | 36% | 59% | ~COVID-era highs |
 | Jurisdictions using localization rules | 6% | 12% | Rising trend |
 | Import/export measures (share of jurisdictions) | ~26–32% | ~26–32% | ~70%+ in 2020 |
 
 The headline is not that every capital suddenly discovered industrial policy. It is that **subsidy use nearly doubled at the extensive margin**: from a little over one-third of monitored jurisdictions in 2009 to nearly three-fifths in 2023. Localization policies doubled from **6% to 12%**. Trade barriers as a *jurisdiction share* look flat across endpoints — until you look at **2020**, when pandemic emergency measures pushed import/export tool use into the majority of both advanced and emerging economies.
 
-Toggle the coverage metric in the dashboard. Subsidies tell a structural story. “Any distorting IP” tells a crisis-and-persistence story: the share hit **75%** in **2020** and again in **2022**, then eased to **63%** in 2023 — still above the 2009 baseline. The post-pandemic world did not revert to the 2010s.
+Toggle the coverage metric in the dashboard. Subsidies tell a structural story. “Any distorting IP” tells a crisis-and-persistence story: the share reached up to **75%** in **2020**, then eased to **63%** in 2023 — still above the 2009 baseline. The post-pandemic world did not revert to the 2010s.
 
 ## Inside the toolkit: AE–EMDE convergence on subsidies
 
@@ -26748,13 +26754,16 @@ These figures are **not comparable outlays**. Appropriations, tax-credit scores,
 
 From **2009 to 2023**, the share of jurisdictions using trade-distorting **subsidies** rose from **36% to 59%**, while **34,248** industrial-policy interventions accumulated — **85%** of them distorting, and more than half from China, the EU, and the US. The **2023** wave alone logged **2,580** measures, and security-framed policy increasingly reaches for **export barriers** and unconventional tools. Subsidies still dominate the toolkit; tariffs and controls are how the same agenda becomes coercive.
 
-Related reading: [US industrial subsidies vs tariffs (30 years)](/blog/us-industrial-subsidies-vs-tariffs-30-years) and [China fiscal revenue breakdown](/blog/china-fiscal-revenue-all-budgets-2024).`,
+Related reading: [US industrial subsidies vs tariffs (30 years)](/blog/us-industrial-subsidies-vs-tariffs-30-years) and [China fiscal revenue breakdown](/blog/china-fiscal-revenue-all-budgets-2024).
+
+**Correction, December 23, 2026:** an earlier version said the share of jurisdictions with trade-distorting industrial policy returned to 75% in 2022. The cited paper does not report that, so the point has been removed.`,
     category: "Politics",
     themeId: "fiscal-industrial-policy",
     imageUrl: "/images/politics-fiscal-industrial-policy-research-2026-hero.png",
     imageAlt:
       "Dark navy data-visualization hero of global subsidy flows and tariff barriers reshaping industrial policy",
     publishedAt: "2026-07-31T19:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "fiscal-industrial-policy-research-2026",
     layout: "default",
