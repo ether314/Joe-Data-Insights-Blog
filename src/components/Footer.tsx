@@ -59,7 +59,7 @@ export function Footer() {
             </a>
           </div>
 
-          <FooterColumn title="Publication" links={EXPLORE_LINKS} />
+          <FooterColumn title="Publication" links={EXPLORE_LINKS} feed />
           <FooterColumn title="The desk" links={DESK_LINKS} />
           <FooterColumn title="Legal" links={LEGAL_LINKS} />
         </div>
@@ -82,9 +82,12 @@ export function Footer() {
 function FooterColumn({
   title,
   links,
+  feed = false,
 }: {
   title: string;
   links: readonly { href: string; label: string }[];
+  /** Also list the RSS feed, a plain file rather than a page. */
+  feed?: boolean;
 }) {
   return (
     <div>
@@ -100,6 +103,13 @@ function FooterColumn({
             </Link>
           </li>
         ))}
+        {feed && (
+          <li>
+            <a href="/feed.xml" className="text-sm text-slate-300 transition hover:text-cyan-300">
+              RSS feed
+            </a>
+          </li>
+        )}
       </ul>
     </div>
   );

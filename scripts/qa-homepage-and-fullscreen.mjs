@@ -116,6 +116,17 @@ async function main() {
     }
     ok(`homepage images resolve (${new Set(imageUrls).size} files)`);
 
+    // --- RSS feed: well-formed XML, newest post first ---
+    const feed = await page.request.get(`${baseUrl}/feed.xml`);
+    if (!feed.ok()) fail(`feed.xml returned ${feed.status()}`);
+    const firstLink = await page.evaluate((xml) => {
+      const doc = new DOMParser().parseFromString(xml, "application/xml");
+      return doc.querySelector("parsererror") ? null : doc.querySelector("item > link")?.textContent;
+    }, await feed.text());
+    if (!firstLink) fail("feed.xml is not well-formed RSS");
+    if (!firstLink.endsWith(`/blog/${newest[0]}`)) fail(`feed.xml does not start with ${newest[0]}`);
+    ok("RSS feed parses and starts with the newest post");
+
     // --- Page weight ---
     for (const route of ["/", "/blog"]) {
       const bytes = (await (await page.request.get(`${baseUrl}${route}`)).body()).length;

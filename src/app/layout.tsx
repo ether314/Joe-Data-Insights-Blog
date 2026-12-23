@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   creator: SITE_NAME,
   publisher: SITE_NAME,
   // "./" resolves to each page's own path; the site also answers on its firebaseapp.com twin.
-  alternates: { canonical: "./" },
+  alternates: { canonical: "./", types: { "application/rss+xml": "/feed.xml" } },
   openGraph: {
     type: "website",
     siteName: SITE_NAME,
