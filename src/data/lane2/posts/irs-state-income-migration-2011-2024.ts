@@ -16,6 +16,8 @@ const richerArrivals = codes.filter((s) => avgIn(s) > avgOut(s)).length;
 const national = (year: string) => NATIONAL.find((y) => y.year === year)!;
 const { latest, flPeak, gainersReturns, losersReturns, gainersAgi, losersAgi, latestYear } = HEADLINE;
 const dollars = (v: number) => `$${num(v)}`;
+const flFromHouseholds = (households("FL", last) * avgIn("FL")) / 1e9;
+claim(flFromHouseholds < latest.FL.netAgiBn / 2, "most of Florida's net income comes from the gap in averages");
 
 claim(YEARS.every((_, i) => rank("FL", i, income) === 1), "Florida led in net income in every year");
 claim(YEARS.slice(3, 11).every((_, k) => rank("FL", k + 3, households) === 1) && YEARS[3] === "2014–15" && YEARS[10] === "2021–22", "Florida led in households 2014–15 to 2021–22");
@@ -49,7 +51,7 @@ const flowTable = mdTable(
 );
 
 const content = `
-Florida's gain from interstate moves has shrunk fast. Comparing tax returns filed in 2020 and 2021, the state ended up ${num(flPeak.value)} households ahead of where it started. Comparing 2023 with 2024, the figure was ${num(latest.FL.netReturns)}, a drop of ${HEADLINE.flDropPct}% from the peak and the smallest gain since 2011–12.
+Florida's gain from interstate moves has shrunk fast. Comparing tax returns filed in 2020 and 2021, the state ended up ${num(flPeak.value)} households ahead of where it started. Comparing 2023 with 2024, the figure was ${num(latest.FL.netReturns)}, a drop of ${HEADLINE.flDropPct}% from the peak and the smallest gain since 2011–12. The IRS changed its matching method in between, as explained below.
 
 And yet Florida still took in more income from movers, on net, than any other state: ${billions(latest.FL.netAgiBn)}. Households and money are telling two different stories.
 
@@ -75,9 +77,9 @@ For eight straight year-pairs, from 2014–15 through 2021–22, no state gained
 
 ## Why the money and the households diverge
 
-The households moving into Florida report far more income than those moving out. In ${latestYear} the average arriving return showed ${dollars(avgIn("FL"))} of AGI, against ${dollars(avgOut("FL"))} for the average departing one. So even a modest net gain in households carries a large net gain in income.
+The households moving into Florida report far more income than those moving out. In ${latestYear} the average arriving return showed ${dollars(avgIn("FL"))} of AGI, against ${dollars(avgOut("FL"))} for the average departing one. Most of Florida's net income gain comes from that gap rather than from the extra households. At the arriving average, ${num(latest.FL.netReturns)} households would account for about ${billions(flFromHouseholds)} of the ${billions(latest.FL.netAgiBn)}. The rest reflects the difference between what arrivals and departures report.
 
-California shows the reverse. Its average arrival reported ${dollars(avgIn("CA"))} and its average departure ${dollars(avgOut("CA"))}. The state lost more households than it gained, and those leaving reported more on average than those arriving, for a net ${billions(latest.CA.netAgiBn)} moving out in a single year-pair.
+California shows the reverse. Its average arrival reported ${dollars(avgIn("CA"))} and its average departure ${dollars(avgOut("CA"))}. More households left California than arrived, and those leaving reported more on average than those arriving, for a net ${billions(latest.CA.netAgiBn)} moving out in a single year-pair.
 
 Across all 51, arrivals out-earned departures on average in ${richerArrivals} places. New York lost a net ${billions(losersAgi[1].value)} and Illinois ${billions(losersAgi[2].value)}. Behind Florida, the largest net gains in income went to ${gainersAgi[1].name}, ${gainersAgi[2].name} and ${gainersAgi[3].name}.
 

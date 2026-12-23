@@ -1,5 +1,5 @@
 import type { Post } from "@/types/post";
-import { FOCUS_PASSES, HEADLINE, PASSES_BY_YEAR, SURVEY_DATA_DATE, SURVEY_YEARS } from "../asteroid-passes.data";
+import { FOCUS_PASSES, HEADLINE, NOT_OBSERVED, PASSES_BY_YEAR, SURVEY_DATA_DATE, SURVEY_YEARS } from "../asteroid-passes.data";
 import { claim, mdTable, monthDay, num, share } from "./util";
 
 const year = (y: number) => PASSES_BY_YEAR.find((p) => p.year === y)!;
@@ -8,12 +8,11 @@ const now = year(HEADLINE.focusYear);
 const total = now.passes;
 const moreThanWeek = now.eightToThirty + now.overThirty;
 const late = now.after + now.sameDay + now.oneToTwo;
-const oneDayOrMore = (y: number) => share(year(y).passes - year(y).after - year(y).sameDay, year(y).passes);
 const afterShare = (y: number) => share(year(y).after, year(y).passes);
 const sizes = FOCUS_PASSES.map((p) => p.sizeM);
 const closest = [...FOCUS_PASSES].sort((a, b) => a.km - b.km).slice(0, 8);
 const nearest = closest[0];
-const longKnown = FOCUS_PASSES.filter((p) => p.lead > 365).sort((a, b) => b.lead - a.lead);
+const [oldOrbit, newerOrbit] = NOT_OBSERVED;
 const largest = FOCUS_PASSES.reduce((a, b) => (b.sizeM > a.sizeM ? b : a));
 const EARTH_RADIUS_KM = 6371;
 const aboveSurface = Math.round((nearest.km - EARTH_RADIUS_KM) / 100) * 100;
@@ -21,15 +20,10 @@ const latest = survey(HEADLINE.focusYear);
 
 claim(HEADLINE.passes === total && FOCUS_PASSES.length === total, "pass totals agree");
 claim(HEADLINE.lateCount === late, "late count");
-claim(longKnown.length === 2, "exactly two passes were on record more than a year ahead");
+claim(NOT_OBSERVED.length === 2 && NOT_OBSERVED.every((o) => o.highLd > 1), "two passes rest on old observations and may be beyond 1 LD");
 claim(HEADLINE.over25m === 1 && largest.sizeM > 25, "one object above 25 m");
-claim(afterShare(2015) - afterShare(HEADLINE.focusYear) > 15, "after share fell since 2015");
 claim(year(2025).passes >= total, "2026 has not passed 2025");
-claim(oneDayOrMore(HEADLINE.focusYear) > oneDayOrMore(2015), "share seen a day ahead rose since 2015");
-claim(Math.abs(oneDayOrMore(HEADLINE.focusYear) - 50) <= 3, "about half seen a day or more ahead");
 claim(closest.filter((p) => p.sizeM < HEADLINE.medianSizeM).length >= 4, "several of the closest are small");
-
-const trendYears = [2015, 2018, 2020, 2022, 2024, 2025, HEADLINE.focusYear];
 
 const warningTable = mdTable(
   ["First observation on record", "Passes in 2026", "Share"],
@@ -42,9 +36,19 @@ const warningTable = mdTable(
   ],
 );
 
+const periods = [[2004, 2014], [2015, 2019], [2020, 2023], [2024, HEADLINE.focusYear]].map(([from, to]) => {
+  const rows = PASSES_BY_YEAR.filter((p) => p.year >= from && p.year <= to);
+  const sum = (key: "passes" | "after" | "sameDay") => rows.reduce((total, row) => total + row[key], 0);
+  const all = sum("passes");
+  return { from, to, all, after: share(sum("after"), all), sameDay: share(sum("sameDay"), all), earlier: share(all - sum("after") - sum("sameDay"), all) };
+});
+const [oldest, middle, ...recentPeriods] = periods;
+claim(recentPeriods.every((p) => p.after < oldest.after && p.after < middle.after), "fewer first seen afterwards since 2020");
+claim(recentPeriods.every((p) => p.earlier <= oldest.earlier), "no gain over 2004–2014 in the share seen on an earlier date");
+
 const trendTable = mdTable(
-  ["Year", "Recorded passes", "First seen after", "Seen at least a day before"],
-  trendYears.map((y) => [y === HEADLINE.focusYear ? `${y} (to Dec 22)` : y, year(y).passes, `${afterShare(y)}%`, `${oneDayOrMore(y)}%`]),
+  ["Years", "Recorded passes", "First seen after", "Same day", "On an earlier date"],
+  periods.map((p) => [p.to === HEADLINE.focusYear ? `${p.from}–${p.to} (to Dec 22)` : `${p.from}–${p.to}`, num(p.all), `${p.after}%`, `${p.sameDay}%`, `${p.earlier}%`]),
 );
 
 const closestTable = mdTable(
@@ -59,7 +63,7 @@ const closestTable = mdTable(
 );
 
 const content = `
-Between January 1 and December 22, 2026, ${total} known asteroids came closer to Earth than the Moon is. For ${now.after} of them, the first observation on record is dated after the day of closest approach. They were found on the way out.
+NASA's close-approach records list ${total} known asteroids passing closer to Earth than the Moon between January 1 and December 22, 2026. For ${now.after} of them, the first observation on record is dated after the day of closest approach. They were found on the way out.
 
 That sounds alarming, and it deserves a careful reading. Most of these objects are small. The figures come from NASA's Jet Propulsion Laboratory, which computes close approaches for every catalogued near-Earth object, and they say more about how well we see than about how often Earth is in danger.
 
@@ -69,7 +73,7 @@ The yardstick is one lunar distance, or 1 LD: 384,400 kilometers, about 238,855 
 
 The passes are spread through that radius. ${HEADLINE.insideGeo} of the 2026 objects came inside the geostationary ring, about 42,164 kilometers from Earth's center, where many weather and communications satellites sit. The closest, ${nearest.des} on ${monthDay(nearest.date)}, passed ${num(nearest.km)} kilometers from the center, roughly ${num(aboveSurface)} kilometers above the ground. It is estimated at about ${nearest.sizeM} meters across. None of the ${total} objects in this list reached the surface.
 
-The distances themselves are well constrained. For ${HEADLINE.certainWithinLd} of the ${total} passes, even the far end of JPL's uncertainty range stays within about one lunar distance.
+Most of the distances are well constrained. For ${HEADLINE.certainWithinLd} of the ${total} passes, even the far end of JPL's uncertainty range stays within about one lunar distance. The exceptions include two computed from old observations, described below.
 
 ## Most are seen late, or only as they leave
 
@@ -79,7 +83,7 @@ ${warningTable}
 
 Add the first three rows and ${late} of the ${total}, or ${share(late, total)}%, had no record more than two days before they arrived. Only ${moreThanWeek} were on record more than a week ahead.
 
-Two of those are not short-notice finds at all. ${longKnown[0].des} had first been observed about ${Math.round(longKnown[0].lead / 365.25)} years before this pass, and ${longKnown[1].des} about ${num(longKnown[1].lead)} days before. Once an object has a good orbit, later visits can be predicted well in advance. The hard one is the first.
+Two of those are a special case. ${oldOrbit.des} and ${newerOrbit.des} were not observed on this visit. Their 2026 passes are calculated from short runs of observations that ended in ${oldOrbit.lastObserved.slice(0, 4)} and ${newerOrbit.lastObserved.slice(0, 4)}, and the uncertainty is large: ${oldOrbit.lowLd} to ${oldOrbit.highLd} lunar distances for the first, ${newerOrbit.lowLd} to ${newerOrbit.highLd} for the second. Either may in fact have gone by farther out than the Moon.
 
 Two cautions apply to the table. The "same day" group can fall on either side of closest approach, because we compare calendar dates rather than hours. And the earliest observation is not always the moment of discovery: astronomers sometimes find an object in older images after it has been reported. That can only make the warning look longer than it was, so the late share is best read as a floor.
 
@@ -99,11 +103,11 @@ Nothing in these files suggests that more asteroids are arriving. What demonstra
 
 ## Is warning improving?
 
-Slowly, and unevenly. The share of recorded passes first observed only afterwards has fallen since 2015, while the share seen at least a day ahead has risen.
+In one respect. Grouping years together, to steady the small counts of the early period, fewer passes are now first observed only after the fact.
 
 ${trendTable}
 
-The early years rest on few objects, so single percentages should not be pushed too far. The direction is clear enough: a larger share is now caught on the way in. It is also clear that a large share still is not. In 2026, ${afterShare(HEADLINE.focusYear)}% of recorded passes were first observed after the day of closest approach, and about half were seen a full day or more ahead.
+Much of that gain went into the same-day group, which can mean only hours of notice, or none. The share first observed on an earlier calendar date is no higher than it was in ${oldest.from}–${oldest.to}. In 2026, ${afterShare(HEADLINE.focusYear)}% of recorded passes were still first observed after the day of closest approach.
 
 ## The closest calls of 2026
 
@@ -113,9 +117,9 @@ Several of the closest were also the smallest, which is part of why they were se
 
 ## What this does not tell you
 
-This is a count of what was observed, not of what passed by. Small objects can cross inside the Moon's distance without anyone recording them, and ground-based telescopes cannot search the daytime sky, so anything arriving from the direction of the Sun can slip through.
+This is a count of what was observed, not of what passed by. Small objects can cross inside the Moon's distance without anyone recording them, and objects approaching from the direction of the Sun are typically lost in its glare, a gap NASA's planned NEO Surveyor mission is designed to help close.
 
-It is not a risk estimate either. A recorded pass is a measured miss. Sizes are estimates with wide ranges. And 2026 is not finished: these figures stop at December 22, and observations still being processed can change the most recent weeks.
+It is not a risk estimate either. A recorded pass is a miss, not a hit, although for a few, computed from old observations, the distance is much less certain than a single figure suggests. Sizes are estimates with wide ranges. And 2026 is not finished: these figures stop at December 22, and observations still being processed can change the most recent weeks.
 
 ## How this was built
 
@@ -128,13 +132,15 @@ Sources:
 [CNEOS-Size]: CNEOS — Asteroid size estimator and its limitations https://cneos.jpl.nasa.gov/tools/ast_size_est.html
 [NASA-Facts]: NASA Science — Asteroid fast facts https://www.nasa.gov/solar-system/asteroids/asteroid-fast-facts/
 [NASA-2013]: NASA — Five years after the Chelyabinsk meteor https://www.nasa.gov/solar-system/five-years-after-the-chelyabinsk-meteor-nasa-leads-efforts-in-planetary-defense/
+[CNEOS-2013]: CNEOS — Additional details on the Chelyabinsk fireball, including its size https://cneos.jpl.nasa.gov/news/fireball_130301.html
+[NASA-NEOS]: NASA Science — NEO Surveyor mission https://science.nasa.gov/mission/neo-surveyor/
 `.trim();
 
 export const post: Post = {
   id: "l2-asteroids-closer-than-the-moon",
   slug: "asteroids-closer-than-the-moon",
   title: "Asteroids Closer Than the Moon: 2026's Passes, and How Many We Saw Coming",
-  excerpt: `${total} known asteroids passed inside the Moon's distance in 2026 through December 22. For ${now.after} of them, the first observation on record came only after closest approach.`,
+  excerpt: `NASA lists ${total} known asteroids passing inside the Moon's distance in 2026 through December 22. For ${now.after} of them, the first observation on record came only after closest approach.`,
   content,
   category: "Technology",
   themeId: "measurement-science",

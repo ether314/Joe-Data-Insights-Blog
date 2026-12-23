@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { Bar, BarChart, CartesianGrid, ReferenceLine, Scatter, ScatterChart, XAxis, YAxis, ZAxis } from "recharts";
 import { Tooltip } from "@/components/charts/SortedTooltip";
-import { FOCUS_PASSES, HEADLINE, PASSES_BY_YEAR, RETRIEVED, SURVEY_YEARS } from "@/data/lane2/asteroid-passes.data";
+import { FOCUS_PASSES, HEADLINE, NOT_OBSERVED, PASSES_BY_YEAR, RETRIEVED, SURVEY_YEARS } from "@/data/lane2/asteroid-passes.data";
 import { AXIS, Chart, DataTable, GRID, NEUTRAL, Panel, Segmented, SERIES, Stats, TOOLTIP, VizShell } from "./kit";
 
 const WARNING = [
@@ -117,7 +117,7 @@ export default function AsteroidPassesDashboard() {
             <Scatter name="Seen that day or earlier" data={shown.filter((p) => p.lead >= 0)} fill={SERIES[0]} stroke="#fff" />
           </ScatterChart>
         </Chart>
-        <p className="mt-1 text-xs text-slate-500">Vertical axis: distance from Earth&apos;s center in lunar distances.</p>
+        <p className="mt-1 text-xs text-slate-500">Vertical axis: distance from Earth&apos;s center in lunar distances. {NOT_OBSERVED.map((o) => o.des).join(" and ")} were not observed this time, so their distances are far less certain.</p>
       </Panel>
       <div className="grid gap-5 lg:grid-cols-2">
         <Panel title="How big were they?" subtitle={`Estimated diameter, assumed albedo ${albedo}`}>

@@ -64,7 +64,7 @@ export default function EarthquakeRecordsDashboard() {
       </Panel>
       <div className="grid gap-5 lg:grid-cols-2">
         <Panel
-          title="The gap closes as quakes get bigger"
+          title="The gap is mostly in small quakes"
           subtitle="Average events per year at or above each magnitude"
           controls={<Segmented label="Scale" options={[{ value: "log", label: "Log" }, { value: "linear", label: "Linear" }]} value={scale} onChange={setScale} />}
           legend={[{ label: HEADLINE.earlyLabel, color: SERIES[0] }, { label: HEADLINE.recentLabel, color: SERIES[1] }]}

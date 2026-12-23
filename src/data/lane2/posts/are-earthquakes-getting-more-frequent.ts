@@ -14,7 +14,8 @@ const laterDecades = [decade(1983, 1992, "m6"), decade(1993, 2002, "m6"), decade
 const m7Recent = decade(2016, 2025, "m7");
 const firstStations = ANNUAL[0].year;
 
-claim(ratio("m25") > ratio("m4") && ratio("m4") > ratio("m5"), "the smaller the quake, the bigger the rise");
+const upperRatios = (["m5", "m6", "m7"] as const).map((key) => decade(2016, 2025, key) / decade(1973, 1982, key));
+claim(Math.min(ratio("m25"), ratio("m4")) > 3 && upperRatios.every((r) => r < 1.5), "the rise is concentrated in small quakes");
 const m25 = (year: number) => ANNUAL.find((y) => y.year === year)!.m25;
 claim(m25(2009) < 0.6 * m25(2008) && m25(2018) > 1.5 * m25(2017), "2009 drop and 2018 spike");
 claim(ratio("m25") > 3.5 && ratio("m25") < 4, "nearly four times as many");
@@ -46,7 +47,7 @@ const decadeTable = mdTable(
 );
 
 const content = `
-The world's main earthquake catalog lists far more earthquakes now than it did half a century ago. For magnitude 2.5 and up, the yearly average went from ${num(early.m25)} in ${HEADLINE.earlyLabel} to ${num(recent.m25)} in ${HEADLINE.recentLabel}, nearly four times as many. Read only that line and the planet looks to be shaking itself apart. The rest of the record says something much quieter.
+The U.S. Geological Survey's earthquake catalog lists far more earthquakes now than it did half a century ago. For magnitude 2.5 and up, the yearly average went from ${num(early.m25)} in ${HEADLINE.earlyLabel} to ${num(recent.m25)} in ${HEADLINE.recentLabel}, nearly four times as many. Read only that line and the planet looks to be shaking itself apart. The rest of the record says something much quieter.
 
 ## Count everything and the rise looks dramatic
 
@@ -54,7 +55,7 @@ Here are yearly averages from the U.S. Geological Survey's catalog for the first
 
 ${thresholdTable}
 
-The pattern in the last column is the clue. The smaller the earthquake, the bigger the apparent increase. A real speed-up in the forces that move tectonic plates would have no reason to favor small quakes so heavily. A network that has become much better at hearing faint signals would.
+The pattern in the last column is the clue. The increase is far larger for small earthquakes: ${times("m25")} and ${times("m4")} at magnitude 2.5 and 4 and up, against ${rise("m5")} to ${rise("m6")} above that. A real speed-up in the forces that move tectonic plates would have no reason to favor small quakes so heavily. A network that has become much better at hearing faint signals would.
 
 The small-quake series also has sharp single-year swings, such as a drop in 2009 and a spike in 2018. We have not traced their causes, and they are one more reason to compare ten-year averages rather than single years.
 
@@ -84,9 +85,9 @@ From 1983 onward, the ten-year averages for magnitude 6 and up sit between about
 
 Earthquakes arrive in clusters. A very large one is followed by aftershocks, some of them large in their own right.
 
-The busiest year for magnitude 6 and up in this series is ${CLUSTER.year}, with ${HEADLINE.busiestM6.count}. On ${monthDay(CLUSTER.date)} that year, a magnitude ${CLUSTER.magnitude} earthquake struck off Tohoku, Japan. From that moment to the end of the year, ${CLUSTER.m6Nearby} events of magnitude 6 or more, including the mainshock, occurred within ${num(CLUSTER.radiusKm)} kilometers of it. The quietest year, ${HEADLINE.quietestM6.year}, had ${HEADLINE.quietestM6.count} worldwide.
+The busiest year for magnitude 6 and up in this series is ${CLUSTER.year}, with ${HEADLINE.busiestM6.count}. On ${monthDay(CLUSTER.date)} that year, a magnitude ${CLUSTER.magnitude} earthquake struck off Tohoku, Japan. From that moment to the end of the year, ${CLUSTER.m6Nearby} events of magnitude 6 or more, including the mainshock, occurred within ${num(CLUSTER.radiusKm)} kilometers of it.
 
-A year can therefore hold well over twice as many large quakes as another without any change in the long-run rate. USGS puts it simply: "A temporary increase or decrease in seismicity is part of the normal fluctuation of earthquake rates."
+A single great earthquake and its aftershocks can add dozens of large events to one year. USGS puts it simply: "A temporary increase or decrease in seismicity is part of the normal fluctuation of earthquake rates."
 
 ## Magnitude 7 and up: the long view
 
@@ -119,7 +120,7 @@ export const post: Post = {
   id: "l2-are-earthquakes-getting-more-frequent",
   slug: "are-earthquakes-getting-more-frequent",
   title: "Are Earthquakes Getting More Frequent? What 53 Years of Records Can and Cannot Show",
-  excerpt: `The catalog lists nearly four times as many magnitude 2.5+ earthquakes as in the 1970s. The rise shrinks sharply as quakes get bigger, and the yardstick for large ones changed.`,
+  excerpt: `The catalog lists nearly four times as many magnitude 2.5+ earthquakes as in the 1970s. The rise is concentrated in small quakes, and the yardstick for large ones changed.`,
   content,
   category: "Global Systems",
   themeId: "measurement-science",
@@ -131,7 +132,7 @@ export const post: Post = {
   tags: ["earthquakes", "USGS", "seismology", "measurement"],
   keyPoints: [
     `Recorded earthquakes of magnitude 2.5 and up went from ${num(early.m25)} a year in ${HEADLINE.earlyLabel} to ${num(recent.m25)} in ${HEADLINE.recentLabel}.`,
-    `The rise shrinks as quakes get bigger: ${rise("m5")} at magnitude 5 and up.`,
+    `The rise is concentrated in small quakes: ${times("m25")} at magnitude 2.5 and up, but ${rise("m5")} at 5 and up.`,
     `Magnitude 6+ counts are not like for like: ${earlyTypes.momentPct}% of early values were moment magnitudes, against ${recentTypes.momentPct}% now.`,
     `Magnitude 7+ averaged ${m7Recent.toFixed(1)} a year in the last decade, against ${HEADLINE.historyM7Mean} since 1900.`,
   ],

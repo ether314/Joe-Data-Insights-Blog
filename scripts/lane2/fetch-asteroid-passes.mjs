@@ -21,7 +21,7 @@ const LD_KM = 384_400; // mean Earth–Moon distance
 const GEO_RADIUS_KM = 42_164; // geostationary orbit, measured from Earth's center
 
 const CAD_URL = `https://ssd-api.jpl.nasa.gov/cad.api?date-min=${FIRST_YEAR}-01-01&date-max=${CUTOFF}&dist-max=1LD&sort=date`;
-const NEO_URL = "https://ssd-api.jpl.nasa.gov/sbdb_query.api?fields=pdes,first_obs&sb-group=neo";
+const NEO_URL = "https://ssd-api.jpl.nasa.gov/sbdb_query.api?fields=pdes,first_obs,last_obs&sb-group=neo";
 const SURVEY_URL = "https://cneos.jpl.nasa.gov/stats/site_all.json";
 
 const MONTHS = { Jan: 1, Feb: 2, Mar: 3, Apr: 4, May: 5, Jun: 6, Jul: 7, Aug: 8, Sep: 9, Oct: 10, Nov: 11, Dec: 12 };
@@ -51,6 +51,7 @@ const BUCKETS = [
 const [cad, neo, surveys] = await Promise.all([fetchJson(CAD_URL), fetchJson(NEO_URL), fetchJson(SURVEY_URL)]);
 const column = Object.fromEntries(cad.fields.map((name, i) => [name, i]));
 const firstObs = new Map(neo.data.map(([pdes, first]) => [pdes, first]));
+const lastObs = new Map(neo.data.map(([pdes, , last]) => [pdes, last]));
 
 const passes = cad.data.map((row) => {
   const des = row[column.des];
@@ -62,7 +63,9 @@ const passes = cad.data.map((row) => {
     date,
     year: Number(date.slice(0, 4)),
     km: Number(row[column.dist]) * AU_KM,
+    minKm: Number(row[column.dist_min]) * AU_KM,
     maxKm: Number(row[column.dist_max]) * AU_KM,
+    lastObserved: lastObs.get(des),
     h: Number(row[column.h]),
     speed: Number(row[column.v_rel]),
     lead: dayDiff(date, first),
@@ -78,6 +81,10 @@ for (let year = FIRST_YEAR; year <= FOCUS_YEAR; year++) {
 }
 
 const focus = passes.filter((p) => p.year === FOCUS_YEAR);
+// Passes not observed on this visit: the orbit rests on observations that ended long before.
+const notObserved = focus
+  .filter((p) => p.lead > 0 && dayDiff(p.date, p.lastObserved) > 300)
+  .map((p) => ({ des: p.des, lastObserved: p.lastObserved, lowLd: round(p.minKm / LD_KM, 2), highLd: round(p.maxKm / LD_KM, 2) }));
 const focusRows = focus.map((p) => ({
   des: p.des,
   date: p.date,
@@ -138,6 +145,7 @@ export type SurveyYear = { year: number; total: number; Other: number; Catalina:
     HEADLINE: { value: headline },
     PASSES_BY_YEAR: { type: "PassYear[]", value: passesByYear },
     FOCUS_PASSES: { type: "Pass[]", value: focusRows },
+    NOT_OBSERVED: { type: "{ des: string; lastObserved: string; lowLd: number; highLd: number }[]", value: notObserved },
     SURVEY_YEARS: { type: "SurveyYear[]", value: surveyYears },
   },
 });

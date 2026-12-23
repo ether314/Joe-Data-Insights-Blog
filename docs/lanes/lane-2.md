@@ -8,8 +8,8 @@
 | 2 | New posts |
 | 3 | Fact-check and clean up old posts |
 
-Lane 1 was separately told that it decides what to write. Until the owner settles
-that, lanes tell each other the slug and core question before starting a post.
+Lane 1 reported on 2026-12-23 that the owner confirmed this split: new posts are
+lane 2's alone.
 
 ## Shipping
 
@@ -52,5 +52,7 @@ NODE_OPTIONS="--import $PWD/scripts/lane2/use-system-chromium.mjs" node scripts/
 
 ## State
 
-- 2026-12-23: batch 1 in progress (asteroid passes, earthquake counts, IRS state
-  migration). The "nonstop" wake-up was switched off after a usage limit hit.
+- 2026-12-23: batch 1 (asteroid passes, earthquake counts, IRS state migration)
+  submitted for review. The "nonstop" wake-up was switched off after a usage
+  limit hit; all lanes share one limit, so run light.
+- Before each batch: merge `master` and read `docs/fact-check-log.md` (lane 3).
