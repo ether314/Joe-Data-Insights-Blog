@@ -409,6 +409,51 @@ const AiComputeDemandResearchDashboard = dynamic(
   },
 );
 
+const IndustrialRoboticsResearchDashboard = dynamic(
+  () =>
+    import("@/components/visualizations/IndustrialRoboticsResearchDashboard").then(
+      (m) => m.IndustrialRoboticsResearchDashboard,
+    ),
+  {
+    ssr: false,
+    loading: () => (
+      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
+        <p className="text-sm text-slate-500">Loading interactive charts…</p>
+      </div>
+    ),
+  },
+);
+
+const AiSupplyChainResearchDashboard = dynamic(
+  () =>
+    import("@/components/visualizations/AiSupplyChainResearchDashboard").then(
+      (m) => m.AiSupplyChainResearchDashboard,
+    ),
+  {
+    ssr: false,
+    loading: () => (
+      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
+        <p className="text-sm text-slate-500">Loading interactive charts…</p>
+      </div>
+    ),
+  },
+);
+
+const NplSitesWithConstructionCompleteVersusRemainingConstruction2026Dashboard = dynamic(
+  () =>
+    import("@/components/visualizations/NplSitesWithConstructionCompleteVersusRemainingConstruction2026Dashboard").then(
+      (m) => m.NplSitesWithConstructionCompleteVersusRemainingConstruction2026Dashboard,
+    ),
+  {
+    ssr: false,
+    loading: () => (
+      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
+        <p className="text-sm text-slate-500">Loading interactive charts…</p>
+      </div>
+    ),
+  },
+);
+
 const AiFinancingResearchDashboard = dynamic(
   () =>
     import("@/components/visualizations/AiFinancingResearchDashboard").then(
@@ -934,21 +979,6 @@ const CornAndSoybeanExportChokepoints2026Dashboard = dynamic(
   },
 );
 
-const SingleOwnerSubseaCableRisk2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/SingleOwnerSubseaCableRisk2026Dashboard"
-    ).then((m) => m.SingleOwnerSubseaCableRisk2026Dashboard),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
 const VeterinaryAntibioticSalesVsHumanUse2026Dashboard = dynamic(
   () =>
     import(
@@ -1269,21 +1299,6 @@ const RareDiseaseTrialDesertMap2026Dashboard = dynamic(
     import(
       "@/components/visualizations/RareDiseaseTrialDesertMap2026Dashboard"
     ).then((m) => m.RareDiseaseTrialDesertMap2026Dashboard),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
-const InstantDomesticRailsVsSwiftForRetail2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/InstantDomesticRailsVsSwiftForRetail2026Dashboard"
-    ).then((m) => m.InstantDomesticRailsVsSwiftForRetail2026Dashboard),
   {
     ssr: false,
     loading: () => (
@@ -2010,23 +2025,6 @@ const SsaOdarPendingHearingsVersusAverageWaitMonths2026Dashboard = dynamic(
     import(
       "@/components/visualizations/SsaOdarPendingHearingsVersusAverageWaitMonths2026Dashboard"
     ).then((m) => m.SsaOdarPendingHearingsVersusAverageWaitMonths2026Dashboard),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
-const StateUnclaimedPropertyHoldingsVersusDollarsReturned2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/StateUnclaimedPropertyHoldingsVersusDollarsReturned2026Dashboard"
-    ).then(
-      (m) => m.StateUnclaimedPropertyHoldingsVersusDollarsReturned2026Dashboard,
-    ),
   {
     ssr: false,
     loading: () => (
@@ -2953,6 +2951,18 @@ export function PostVisualization({
     return <AiComputeDemandResearchDashboard />;
   }
 
+  if (type === "industrial-robotics-research-2026") {
+    return <IndustrialRoboticsResearchDashboard />;
+  }
+
+  if (type === "ai-supply-chain-research-2026") {
+    return <AiSupplyChainResearchDashboard />;
+  }
+
+  if (type === "npl-sites-with-construction-complete-versus-remaining-construction-2026") {
+    return <NplSitesWithConstructionCompleteVersusRemainingConstruction2026Dashboard />;
+  }
+
   if (type === "ai-financing-research-2026") {
     return <AiFinancingResearchDashboard />;
   }
@@ -3093,10 +3103,6 @@ export function PostVisualization({
     return <CornAndSoybeanExportChokepoints2026Dashboard />;
   }
 
-  if (type === "single-owner-subsea-cable-risk-2026") {
-    return <SingleOwnerSubseaCableRisk2026Dashboard />;
-  }
-
   if (type === "veterinary-antibiotic-sales-vs-human-use-2026") {
     return <VeterinaryAntibioticSalesVsHumanUse2026Dashboard />;
   }
@@ -3183,10 +3189,6 @@ export function PostVisualization({
 
   if (type === "rare-disease-trial-desert-map-2026") {
     return <RareDiseaseTrialDesertMap2026Dashboard />;
-  }
-
-  if (type === "instant-domestic-rails-vs-swift-for-retail-2026") {
-    return <InstantDomesticRailsVsSwiftForRetail2026Dashboard />;
   }
 
   if (type === "biologically-unsustainable-stocks-share-2026") {
@@ -3379,10 +3381,6 @@ export function PostVisualization({
 
   if (type === "ssa-odar-pending-hearings-versus-average-wait-months-2026") {
     return <SsaOdarPendingHearingsVersusAverageWaitMonths2026Dashboard />;
-  }
-
-  if (type === "state-unclaimed-property-holdings-versus-dollars-returned-2026") {
-    return <StateUnclaimedPropertyHoldingsVersusDollarsReturned2026Dashboard />;
   }
 
   if (type === "us-spent-fuel-in-wet-pools-versus-dry-cask-inventory-2026") {

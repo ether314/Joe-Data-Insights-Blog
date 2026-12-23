@@ -146,7 +146,7 @@ function GlanceStrip() {
       </div>
       <div className="rounded-lg border border-orange-200 bg-orange-50/60 px-4 py-3">
         <p className="text-xs font-semibold uppercase tracking-wide text-orange-900">
-          Still building
+          Not yet complete
         </p>
         <p className="mt-1 text-2xl font-bold text-orange-950">
           {fmtInt(HEADLINE.remainingConstructionEst)}

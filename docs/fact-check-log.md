@@ -611,7 +611,16 @@ Fourth round of main articles:
 | migration-humanitarian | fixable, stale totals, wrong host and regional figures, one interpolated year | rebuilt from UNHCR and OCHA data |
 | ai-financing | fixable, unsourced funding mix, understated cash flow, passed forecast shown as current | rebuilt from SEC filings and dated sources |
 
-The other 3 main articles are unchecked: industrial-robotics, ai-supply-chain, ai-capex-intensity.
+Fifth round of main articles (all main articles are now checked):
+
+| Post (-research-2026) | Verdict | Action |
+|---|---|---|
+| ai-capex-intensity | fabricated, free cash flow margins and many earlier points did not follow from filings; unsourced benchmarks | rebuilt from SEC filings (Oracle revenue from a secondary source) |
+| industrial-robotics | fixable, 2025 shown as a forecast after the actual was published; wrong chart points | rebuilt from IFR's 2026 publications; chart connected to the page |
+| ai-supply-chain | fixable, superseded forecast, unsourced series and scores | rebuilt from SEMI releases; chart connected to the page |
+
+npl-sites-with-construction-complete-versus-remaining-construction-2026 has a chart file that was never
+connected to its page. Check its figures before connecting it.
 
 132 near-duplicate sequel posts were redirected (301, firebase.json) into the 20 main articles, with the owner's approval.
 

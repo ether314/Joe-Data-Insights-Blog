@@ -19,6 +19,21 @@ const baseUrl = live
 const POSTS = [
   ...LANE2_SMOKE_POSTS,
   {
+    slug: "npl-sites-with-construction-complete-versus-remaining-construction-2026",
+    marker: "On-final CC share",
+    forbidden: "Loading interactive charts",
+  },
+  {
+    slug: "ai-supply-chain-research-2026",
+    marker: "Chipmaking equipment sales",
+    forbidden: "Loading interactive charts",
+  },
+  {
+    slug: "industrial-robotics-research-2026",
+    marker: "installed in 2025",
+    forbidden: "Loading interactive charts",
+  },
+  {
     slug: "pit-homelessness-versus-rental-vacancy-in-large-cocs-2026",
     marker: "PIT count vs home-state rental vacancy",
     forbidden: "Loading interactive charts",
@@ -265,11 +280,6 @@ const POSTS = [
     forbidden: "Loading interactive charts",
   },
   {
-    slug: "state-unclaimed-property-holdings-versus-dollars-returned-2026",
-    marker: "Holdings vs returned $",
-    forbidden: "Loading interactive charts",
-  },
-  {
     slug: "ssa-odar-pending-hearings-versus-average-wait-months-2026",
     marker: "Headline — pending hearings 1.12M → 262k",
     forbidden: "Loading interactive charts",
@@ -510,11 +520,6 @@ const POSTS = [
     forbidden: "Loading interactive charts",
   },
   {
-    slug: "instant-domestic-rails-vs-swift-for-retail-2026",
-    marker: "Headline — rail share of retail FX",
-    forbidden: "Loading interactive charts",
-  },
-  {
     slug: "rare-disease-trial-desert-map-2026",
     marker: "Rare-disease trials per million",
     forbidden: "Loading interactive charts",
@@ -622,11 +627,6 @@ const POSTS = [
   {
     slug: "veterinary-antibiotic-sales-vs-human-use-2026",
     marker: "Metric clash · mg/PCU vs DDD",
-    forbidden: "Loading interactive charts",
-  },
-  {
-    slug: "single-owner-subsea-cable-risk-2026",
-    marker: "Single-owner subsea cable risk — ownership of new km",
     forbidden: "Loading interactive charts",
   },
   {

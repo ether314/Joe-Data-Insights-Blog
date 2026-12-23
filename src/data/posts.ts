@@ -539,7 +539,7 @@ The bottom line for CY2021: **exclusive-use contracts still carried four-fifths 
     id: "npl-sites-with-construction-complete-versus-remaining-construction-2026",
     slug: "npl-sites-with-construction-complete-versus-remaining-construction-2026",
     title:
-      "58.7% of Final NPL Sites Are Construction Complete — 555 Still Building",
+      "58.7% of Final NPL Sites Are Construction Complete, and About 555 Are Not Yet",
     excerpt:
       "At end FY2025, EPA’s final National Priorities List held 1,343 sites. About 788 are estimated past sitewide construction completion; roughly 555 still have unfinished remedial construction. The on-final CC share has clung near 59% since FY2019.",
     category: "Global Systems",
@@ -555,7 +555,7 @@ The bottom line for CY2021: **exclusive-use contracts still carried four-fifths 
     layout: "default",
     content: `The question this dashboard answers is narrow and stubborn: **of the sites still on EPA’s final National Priorities List, how many have finished physical construction, and how many have not?**
 
-At the end of fiscal year 2025, EPA’s Superfund remedial accomplishments report put **1,343 final** NPL sites on the list, alongside **38 proposed** and **459 deleted**. Cumulative sitewide construction completions for NPL sites stood at **1,247** once FY2025’s single sitewide completion is layered onto the FY2024 disclosed total of **1,246**. Subtracting deleted sites from that cumulative milestone leaves an estimated **788 final sites that are construction complete** — **58.7%** of the final list — and about **555 final sites (41.3%) that still have remaining construction**.
+At the end of fiscal year 2025, EPA’s Superfund remedial accomplishments report put **1,343 final** NPL sites on the list, alongside **38 proposed** and **459 deleted**. Cumulative sitewide construction completions for NPL sites stood at **1,247** once FY2025’s single sitewide completion is layered onto the FY2024 disclosed total of **1,246**. Subtracting deleted sites from that cumulative milestone leaves an estimated **788 final sites that are construction complete** — **58.7%** of the final list — and about **555 final sites (41.3%) not yet construction complete**.
 
 That split is the headline. Everything else in the charts — RAPC throughput, new-start lead mix, Superfund Alternative Approach (SAA) status, the milestone ladder — exists to explain why finishing *projects* is not the same as finishing *sites*, and why the construction-complete share of the live list refuses to climb.
 
@@ -4650,81 +4650,18 @@ For readers scanning one headline: as of the last full GC-859 / PNNL commercial 
   {
     id: "state-unclaimed-property-holdings-versus-dollars-returned-2026",
     slug: "state-unclaimed-property-holdings-versus-dollars-returned-2026",
-    title:
-      "State Unclaimed Property: ~$70B Held, $4.49B Returned — Large Vaults Turn Over Slowest",
-    excerpt:
-      "NAUPA members returned $4.49B to owners in FY2024 against a ~$70B custodial float (≈6.4% return rate). A 20-state panel shows New York and California alone near $34B in stock while mid-size programs often reunite owners at higher percentages.",
+    title: "Withdrawn: State unclaimed property held and returned",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Finance",
-    themeId: "unclaimed-property-escheat",
-    imageUrl:
-      "/images/finance-state-unclaimed-property-holdings-versus-dollars-returned-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic vault of stacked coins beside a U.S. silhouette with an amber stream of returned funds, Visual Capitalist-style finance editorial",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-26T06:00:00Z",
-    featured: true,
-    visualization: "state-unclaimed-property-holdings-versus-dollars-returned-2026",
-    layout: "default",
-    content: `States do not own the money sitting in unclaimed-property programs. They custody it. When a bank, insurer, employer, or utility cannot find the owner of a dormant balance after a statutory dormancy period, the asset is **escheated** to the state treasurer, controller, or dedicated unclaimed-funds office. The office becomes a perpetual custodian: the owner or heir can claim the property indefinitely, usually for free. That custodial float is now one of the largest quiet balance sheets in U.S. state finance — and one of the least understood when headlines blur "billions waiting" with "billions returned."
-
-The National Association of Unclaimed Property Administrators (NAUPA) reports that member programs returned **$4.49 billion** to rightful owners in fiscal year 2024. The same ecosystem is widely estimated to hold roughly **$70 billion** in aggregate stock. Divide those figures and the national **return rate** lands near **6.4%** of the float in a single year — a payout pace that looks large in absolute dollars and small against the vault. This desk asks a sharper question: **which states hold the largest reported balances, and what share of those balances was paid to owners in the latest reporting year?**
-
-The interactive dashboard above ranks a **20-state panel**, scatters return rates against custodial stock, traces the national path from 2018–2024, shows a property-type mix, and aggregates by Census region and return-rate band. Region and sort controls let you re-order the ladder by holdings, dollars returned, return rate, or per-capita stock. The point is not that states are "keeping" money in the proprietary sense; it is that **stock size and reunification pace are different metrics**, and they tell different stories about the same programs.
-
-## Holdings concentrate in a handful of large states
-
-Custodial balances are not distributed like population. **New York** alone reports about **$19 billion** under the Office of the State Comptroller Office of Unclaimed Funds — roughly **23%** of this desk panel and a material share of any plausible national total. The Comptroller's office has also highlighted tens of millions of accounts dating back decades, which is a reminder that escheat is cumulative: property remitted in the 1980s can still sit in the ledger until someone claims it. **California** Controller statements put the Unclaimed Property Program near **$15 billion**. **Texas** Comptroller disclosures place ClaimItTexas stock above **$10 billion**, with fiscal 2024 owner payments of a record **$422.4 million**.
-
-Add **Illinois** and **Pennsylvania** (each above **$5 billion**) and **Ohio** (about **$4.8 billion**), and six programs already exceed **$59 billion**. That concentration matters for any national return-rate story: when the largest vaults turn over slowly, the dollar-weighted average stays muted even if smaller states reunite owners at higher percentages. Georgia, New Jersey, Arizona, Washington, Michigan, and Florida fill out the next tier — typically in the **$2–3 billion** range on recent treasurer and trade summaries — while Midwestern and Mountain programs populate the lower rungs of the ladder.
-
-| State | Holdings ($B) | Latest-year returned ($M) | Return rate | Confidence |
-| --- | ---: | ---: | ---: | --- |
-| New York | 19.0 | 504 | 2.7% | Disclosed |
-| California | 15.0 | 420 | 2.8% | Estimated |
-| Texas | 10.5 | 422 | 4.0% | Disclosed |
-| Illinois | 5.2 | 299 | 5.7% | Disclosed |
-| Pennsylvania | 5.1 | 255 | 5.0% | Estimated |
-| Ohio | 4.8 | 192 | 4.0% | Estimated |
-
-Panel holdings in the interactive table sum to about **$82 billion** across twenty states — higher than the popular **$70 billion** national cite. That is not a contradiction so much as a timing and definition problem: point-in-time treasurer disclosures, securities marks, and multi-year press figures do not snap to a single audited national ledger. NAUPA anonymizes much of its member detail. Treat the panel as a **disclosed-heavy ranking**, not a Census-style totals table. Census Annual Survey of State Government Finances helps frame custodial and trust-like balances in state accounts, but it does not replace program ledgers published by treasurers and controllers.
-
-## Return rates diverge from stock size
-
-**Return rate** here means latest-year owner payments divided by reported custodial stock. It is a flow-to-stock ratio, not a lifetime reunification probability and not a claim-approval rate. On that definition, the largest holders are not the fastest turners — and that gap is the analytical heart of the post.
-
-New York paid **$504 million** to owners in SFY 2023–24 against a **$19 billion** stock — about **2.7%**. (A subsequent SFY printed a higher absolute payout near **$633 million**, which still leaves the flow-to-stock ratio in the low single digits.) California desk estimates land near **2.8%**. Texas cleared closer to **4.0%** on its FY2024 record payout. Illinois returned nearly **$299 million** in calendar 2024 against a stock above **$5 billion**, a **5.7%** clip that outpaces the mega-vaults and shows what a mature outreach machine can do even on a multi-billion denominator.
-
-Smaller Western and Midwestern programs often post higher rates. **Oregon** and **Utah** sit near or above **6%** in this panel, reflecting proactive outreach and smaller denominators — Utah's Division has publicized record annual returns near **$43 million** on a comparatively modest stock. **Florida** shows a relatively high rate on a modest **~$2 billion** stock — a reminder that high-mobility, tourism-heavy states can look different on both the inflow and the claim side. The scatter view makes the pattern visual: large-X, low-Y states (NY, CA) pull the dollar-weighted panel return rate down to about **3.8%**, well below the headline national **6.4%** that mixes all members and a softer stock estimate.
-
-## The national float keeps rising even when returns set records
-
-From 2018 to 2024, desk-scaled national stock estimates climb from the low **$40 billions** toward **$70 billion**. Owner returns rose as well — peaking near **$5.4 billion** in the FY2023 NAUPA window — then eased to **$4.49 billion** in FY2024. Stock still grew. That sequence is easy to misread as failure. It is closer to open-system math.
-
-Every reporting cycle, holders remit newly dormant checks, accounts, insurance proceeds, and securities. Outreach campaigns, portal modernization, and media partnerships raise outflows — NAUPA has credited technology and awareness work, including national media collaborations, for reunification gains. But inflows arrive continuously. A record payout year can coincide with a larger vault if remittances and audit recoveries outrun claims. Unclaimed-property programs are not closed-end funds that shrink when they succeed; they are open custodial systems fed by the churn of a mobile, account-heavy economy. The finance story sits in **escheat statutes**, dormancy clocks, and holder-compliance audits that determine how fast property arrives and how easy it is to leave.
-
-## What sits inside the vault
-
-Dollar mix varies by state, but large-program compositions typically tilt toward **uncashed checks and accounts-payable items**, **dormant bank and credit-union balances**, and **securities with unpaid dividends**. Insurance proceeds, utility deposits, mineral royalties, and safe-deposit contents fill the remainder. MissingMoney.com claim statistics underscore the skew: the **average** paid claim was about **$2,080** in the FY2024 NAUPA release, while the **median** was only **$100**. Most successful claims are small; a thin tail of large securities and insurance items moves the averages.
-
-That mix shapes politics and operations. High volumes of small checks create processing load and scam-risk confusion — legitimate treasurer outreach is free, while third-party finders may charge fees. Large securities positions create valuation and sale questions when states liquidate abandoned shares under statute. Holder audits refill the vault even as claims empty it: New York has reported hundreds of millions collected through compliance work in recent SFYs, alongside voluntary remittances. The pie chart in the dashboard is a desk composition across large programs — not a NAUPA line item — but it matches the qualitative mix treasurers describe in annual reports.
-
-## Why per-capita holdings tell a different story
-
-Raw stock favors population giants. **Per-capita holdings** re-rank the panel and expose how "big program" and "deep program" are not synonyms. New York approaches **$970** per resident on a **$19 billion** stock. California is closer to **$385**. Florida, despite a large population, shows a much thinner per-capita float on a **~$2 billion** program — either because more property is claimed, remitted elsewhere under priority rules, or simply reported at a different scale and vintage.
-
-Mobility matters. People who move across state lines leave utility deposits, payroll checks, and old bank accounts behind. Priority rules in the Revised Uniform Unclaimed Property Act tradition generally send property first to the state of the owner's last-known address, then to the holder state. Multi-state lives therefore create multi-state search obligations — which is why NAUPA-endorsed MissingMoney.com exists as a cross-jurisdiction portal covering most states, D.C., and Puerto Rico. Regional aggregates in the dashboard show the Northeast stock dominated by New York's OSC balance, while the West's per-capita depth is more even across California and mid-size Mountain and Pacific programs.
-
-## Caveats, confidence, and what the ratios omit
-
-Several limits bind this cut. **First**, NAUPA FY2024 returns are a national aggregate; many state-level lines remain anonymized, so mid-panel payouts are desk-joined from treasurer press releases and annual reports rather than a single NAUPA CSV. Confidence flags in the data module mark **disclosed** versus **estimated** cells — treat estimated return dollars as directional. **Second**, fiscal calendars differ — New York SFY, Texas FY, Illinois calendar — so "latest year" is a nearest-window construct, not a synchronized fiscal close. **Third**, holdings include securities whose market value moves; a stock quote is not a cash ledger, and some states mark or sell abandoned securities on different schedules. **Fourth**, return rate ignores claim latency: dollars paid this year may relate to property remitted a decade ago, so the ratio is not a vintage-matched reunification probability. **Fifth**, the panel excludes smaller states and territories that still matter for owners searching MissingMoney.com, and it cannot see property that holders failed to report.
-
-None of those caveats erase the core pattern. A few states hold most of the reported float. Their annual reunification rates are often lower than mid-size peers. National returns in the **$4–5 billion** range are real and material for households — NAUPA still estimates that roughly **one in seven** Americans has some unclaimed property — and still leave a multi-decade stock of dormant value sitting in state custody.
-
-## What to watch next
-
-Three operational levers will shape the next print of holdings versus returns. **Proactive payment** programs — New York mailing small validated balances without a claim form; California matching Controller records to Franchise Tax Board files for targeted notice campaigns — can raise outflows without waiting for owners to search. **Holder data quality** raises reunification odds when names, addresses, and taxpayer IDs arrive complete; NAUPA has emphasized that return rates rise with better holder records. **Dormancy statute changes** can accelerate inflows if legislatures shorten the clock before escheat, expanding the vault even when claim portals improve.
-
-For owners, the practical step remains simple and free: search official state portals and MissingMoney.com under every prior name and address, and ignore anyone who demands an upfront fee to "find" money the state already holds. For state finance desks, the analytic step is to keep separating **stock size** from **reunification pace**. The first dominates headlines about billions waiting. The second is the measure of whether custodianship is working as advertised — and on that measure, the largest vaults still have the farthest to go.
-`,
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "Several state figures were wrong or estimated from assumed ratios. For Florida the article showed $110 million returned, while the state's claim payments were about $429 million in fiscal 2023-24, which reverses the comparison the article drew.",
+    },
   },
   {
     id: "ssa-odar-pending-hearings-versus-average-wait-months-2026",
@@ -9411,100 +9348,18 @@ Sources:
   {
     id: "instant-domestic-rails-vs-swift-for-retail-2026",
     slug: "instant-domestic-rails-vs-swift-for-retail-2026",
-    title:
-      "Charted: Instant Domestic Rails Still Carry Only ~9% of Retail Cross-Border Value",
-    excerpt:
-      "Desk estimate: ~74% of global retail cross-border value still clears on correspondent / SWIFT messaging. FPS interlinks (PIX/UPI/FedNow-style links) are ~9% of value even as CPMI says ~47% of fast payment systems can process a cross-border leg. Capability is not rail share.",
+    title: "Withdrawn: Instant payment rails and Swift for retail payments",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Finance",
-    themeId: "cross-border-payments",
-    imageUrl:
-      "/images/finance-instant-domestic-rails-vs-swift-for-retail-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic data-viz of thick correspondent banking flows versus thin teal instant FPS rails for retail cross-border payments",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-23T23:30:00Z",
-    featured: true,
-    visualization: "instant-domestic-rails-vs-swift-for-retail-2026",
-    layout: "default",
-    content: `Domestic instant rails feel ubiquitous. PIX clears hundreds of millions of Brazilian payments a day. UPI dominates Indian P2P. FedNow, Faster Payments, TIPS, PayNow, and PromptPay keep expanding operating hours and participant lists. The marketing line writes itself: instant at home, therefore instant abroad.
-
-The ledger does not cooperate. On a **desk estimate** of global **retail** cross-border **value** — remittances, person-to-person, and small merchant receipts, not wholesale FX or securities settlement — about **74%** still clears on **correspondent banking** chains that message over SWIFT (or equivalent) and settle through nostro/vostro accounts. **FPS interlinks** and multi-jurisdictional fast payment systems account for roughly **9%**. Closed-loop nonbanks and card-acquired retail paths take about **14%**. A residual **3%** covers crypto on/off-ramps and miscellaneous channels.
-
-That is the core gap this dashboard is built to hold: **system capability ≠ value share**. The BIS CPMI 2025 monitoring survey finds that **47%** of fast payment systems and **48%** of RTGS systems can process a cross-border leg [BIS CPMI 2025]. Among FPS that already enable cross-border payments, **43%** used interlinking arrangements in the 2024 edition (nine of twenty); by 2025 the interlinked count held at 13 of 27 capable FPS — roughly half [BIS CPMI 2024]. Those are infrastructure facts. They do not mean nearly half of retail FX value now rides PIX-to-PayNow style pipes.
-
-Toggle **Rail mix timeline**, **Corridor share**, **Regional stack**, **Speed vs cost**, **System arrangements**, and **Domestic FPS lens**. Switch **Value share / Cost / Speed** and filter by region. The stacked areas show correspondent share grinding down from the mid-80s in 2019 toward a **66%** 2027 carry — still a majority.
-
-## Scoreboard: rails vs capability
-
-| Cut | Figure | Reading |
-| --- | ---: | --- |
-| Correspondent share of retail CB **value** (2025e) | **74%** | Still the default clearing path |
-| FPS interlink / multi-jurisdiction share of value | **9%** | Growing, still single-digit |
-| Closed-loop nonbank / card share of value | **14%** | Competes on UX, not always on rail |
-| FPS systems capable of XB legs (CPMI 2025) | **47%** | Capability, not volume |
-| RTGS systems capable of XB legs (CPMI 2025) | **48%** | Majority still corr-led on legs |
-| FPS among XB-capable using interlinks (CPMI 2025) | **~48%** | Arrangement mix inside capable set |
-| Global avg cost, $200 remittance (FSB/WB KPI 2025) | **6.5%** | Above G20 **3%** target |
-| Median hours · correspondent retail path (desk) | **~28h** | Days, not seconds |
-| Median minutes · live FPS–FPS corridor (desk) | **~45m** | Often seconds–minutes end-to-end |
-
-Read the left column as a value story and the capability rows as a plumbing story. Mixing them produces the false headline that “instant rails have already replaced SWIFT for retail.”
-
-## Correspondent banking still clears most of the money
-
-Correspondent chains remain the workhorse because they are **currency-complete** and **corridor-complete**. A US dollar remittance into a thin African corridor, a euro invoice into a Balkan account, or a sterling payout into a jurisdiction without an FPS link still needs a bank that holds the foreign currency and knows the beneficiary’s bank. SWIFT messaging is the coordination layer for that network; the settlement is the nostro account, not the message.
-
-Closed-loop providers (digital remittance apps, card-funded wallets) have taken a visible bite of **customer experience** — especially US→Mexico and US→India — without always exiting correspondent banking underneath. Many “instant” consumer receipts are funded by a nonbank that still settles net through banks. That is why the dashboard separates **closed-loop** (~14% of value) from **FPS interlink** (~9%). Instant to the user is not the same as instant on a public FPS-to-FPS rail.
-
-The timeline panel’s slow decline in correspondent share — roughly **86% → 74%** from 2019 to 2025 on the desk series — is real progress and still a majority story. Even the 2027 carry at **66%** assumes continued Asia-Pacific link densification and European SCT Inst / TIPS reach. It does not assume FedNow becomes a cross-border hub.
-
-## Instant rails win corridors, not the globe
-
-Where FPS–FPS links are live, value share can flip. Desk corridor cuts put **India → Singapore** and **euro-area retail cross-border** near or above **40%** FPS share of corridor value, with correspondent compressed [BIS FPS Interlinking]. **Singapore → Thailand**, **Australia ↔ NZ**, and selected GCC→South Asia routes show double-digit FPS shares. Those corridors prove the product: seconds-to-minutes credit, lower disclosed fees, fewer intermediary layers.
-
-They do not generalize. **Sub-Saharan corridors** still print ~**72%** correspondent on the desk ladder, with high remittance costs (~**7.8%**) and multi-day medians. **US → Euro area** and **China → ASEAN** remain correspondent-heavy because the bilateral FPS fabric is thin or absent. **US → Mexico** is a closed-loop story more than an FPS-interlink story: big nonbank share, limited public FPS-to-FPS path.
-
-Asia-Pacific leads on interlinking in CPMI surveys; the Americas lag on average in planning many priority enhancements [BIS CPMI 2025]. That regional asymmetry shows up in the **Regional stack** panel: APAC FPS value share ~**18%**, Americas ~**7%**, Africa & Middle East ~**5%**, with correspondent still **55–78%** everywhere (desk cuts).
-
-## Capability surveys measure pipes, not flows
-
-CPMI’s monitoring surveys ask central banks what their payment systems **can** do and **how** cross-border legs are arranged. By 2025, nearly half of FPS and RTGS respondents can process a cross-border payment. For RTGS, **correspondent banking remains the primary method** for more than half of systems that handle inbound/outbound legs. For FPS, interlinking is rising — especially in Asia-Pacific — and a smaller slice is multi-jurisdictional by design.
-
-That arrangement pie (dashboard **System arrangements**) is essential and easy to misuse. A jurisdiction can report “FPS capable of cross-border” while **25%+** of that capable set still routes the foreign leg solely through participants’ correspondent relationships. Capability includes “we accept an outbound payment that a bank will still send via SWIFT.” It is not a census of PIX-style foreign credits.
-
-World Bank Remittance Prices Worldwide and the FSB's G20 KPI reports frame **cost and access**, not rail taxonomy. The global average cost of sending a **$200** remittance sat at **6.5%** in 2025 — above 6% every year since tracking began — against the G20 **3%** retail target [FSB Progress 2025; World Bank RPW]. Speed distributions still show a fat tail of multi-day correspondent paths even as linked FPS corridors deliver minutes. The **Speed vs cost** scatter puts live FPS paths in the lower-left (cheaper, faster) and correspondent paths up and right — but bubble sizes remind you which paths still carry the value.
-
-## Domestic giants are not automatic cross-border giants
-
-PIX, UPI, FedNow, and peers are domestic success stories first. The **Domestic FPS lens** indexes 2025 volume against a rough **outbound touch** share — the fraction of that jurisdiction’s outbound retail remittances that actually touch the FPS as a cross-border leg.
-
-UPI and PayNow show meaningful outbound touch where links exist. FedNow’s domestic index is still early and its cross-border status is effectively **domestic-only** for retail value. PIX’s international work is better read as **pilot / expanding** than as a global value shift. Faster Payments and SPEI often appear as **correspondent overlays**: domestic instant credit after a bank has already moved value across the border the old way.
-
-Treating domestic TPS (transactions per second) fame as proof of cross-border rail share is the most common error in this file. Domestic instant adoption is necessary for interlinking; it is not sufficient for global value migration.
-
-## What would actually move the 74%
-
-Three conditions have to stack before correspondent share falls much faster:
-
-1. **Dense bilateral or multilateral FPS links** on high-value remittance corridors — not demos, live with FX conversion and dispute rules.
-2. **Extended RTGS/FPS hours and nonbank access** so the last mile is not forced back into weekday correspondent windows (CPMI’s operating-hours and access workstreams).
-3. **ISO 20022 + API harmonisation** that makes data travel with the payment instead of repairing it in investigating messages.
-
-Absent those, closed-loop apps will keep winning UX share while still leasing correspondent capacity underneath, and the headline rail share will move in single digits per year — exactly the slope on the timeline panel.
-
-## Caveats (read before you trade the 74%)
-
-- **Value shares are desk estimates.** CPMI discloses system capability and arrangement type; it does not publish a unified global retail-FX value ledger by rail. The 74 / 9 / 14 / 3 split is an order-of-magnitude synthesis consistent with survey direction, public remittance volumes, and corridor case studies — not a SWIFT or CPMI extract.
-- **Retail ≠ wholesale.** This post excludes large-value RTGS wholesale, securities settlement, and bank-to-bank funding. Correspondent dominance is even stickier in wholesale.
-- **Closed-loop vs FPS.** Consumer “instant” often means a nonbank credit promise. We allocate those flows to closed-loop unless a public FPS–FPS or multi-jurisdiction FPS path is the clearing rail.
-- **Survey sample drift.** CPMI 2024 (68 jurisdictions) and 2025 (82) samples differ; percentages are not a perfect panel.
-- **2026–2027 points are carried.** They assume continued APAC link growth and European instant reach, not a US FPS cross-border breakthrough.
-
-Sources:
-[BIS CPMI 2025]: BIS Committee on Payments and Market Infrastructures — Enhancing cross-border payments step by step: insights from the 2025 monitoring survey, CPMI Brief No 13 (82 jurisdictions; FPS 47% / RTGS 48% cross-border capable). https://www.bis.org/cpmi/publ/brief13.htm
-[BIS CPMI 2024]: BIS CPMI — Moving on up: results of the 2024 cross-border payments monitoring survey, CPMI Brief No 10 (68 central banks; 9 of 20 XB-capable FPS on interlinks = 43%). https://www.bis.org/cpmi/publ/brief10.htm
-[BIS FPS Interlinking]: BIS CPMI — Acta non verba: interlinking fast payment systems to enhance cross-border payments, CPMI Brief No 7. https://www.bis.org/cpmi/publ/brief7.htm
-[FSB Progress 2025]: Financial Stability Board — G20 Roadmap for Enhancing Cross-border Payments: Consolidated progress report for 2025 ($200 remittance global average cost 6.5%; $500 at 4.3%). https://www.fsb.org/uploads/P091025-1.pdf
-[World Bank RPW]: World Bank — Remittance Prices Worldwide quarterly / Global Payment Systems Survey (corridor cost and speed distributions). https://remittanceprices.worldbank.org/`,
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "The article's headline split of retail payment value by rail, and the chart series behind it, were estimates presented as data. The cited central bank brief contains no such shares.",
+    },
   },
   {
     id: "rare-disease-trial-desert-map-2026",
@@ -11315,77 +11170,18 @@ The usable synthesis for desks is narrower and stronger than a viral chart. **Ab
   {
     id: "single-owner-subsea-cable-risk-2026",
     slug: "single-owner-subsea-cable-risk-2026",
-    title:
-      "Charted: Sole-Owner Hyperscalers Control 31% of New Subsea Cable-Km",
-    excerpt:
-      "TeleGeography puts 27% of 2024–29 cable investment in private content-provider systems. Reconstructed route-km shows sole-owner hyperscaler builds at 31% of the newest cohorts — up from 4% in 2015–18 — while carrier consortia still hold about 42%.",
+    title: "Withdrawn: Single-owner risk in subsea cables",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Technology",
-    themeId: "subsea-cables",
-    imageUrl:
-      "/images/technology-single-owner-subsea-cable-risk-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic ocean map with a thick cyan single-owner submarine cable contrasted against thinner slate consortium routes",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-23T14:00:00Z",
-    featured: true,
-    visualization: "single-owner-subsea-cable-risk-2026",
-    layout: "default",
-    content: `For two decades the default wet-plant contract was a **consortium**: a dozen carriers, a shared RFS date, and a board that negotiated landings one ministry at a time. That model still lays a large share of new glass. It no longer sets the pace. Google, Meta, Microsoft, and Amazon now buy or build the systems that move most international bits — and an rising slice of those systems has a **single corporate owner** on the title.
-
-The interactive dashboard above tracks **ownership of new cable-kilometers**, not marketing slogans about “private clouds.” Toggle **Vintage mix**, **By route**, **Owner ladder**, and **Capex vs km**; switch vintage units between share and thousand-km; filter corridors on the route view. The headline stack is deliberate: sole-owner hyperscaler systems take **31%** of new route-km in the 2024–28e cohort, versus **4%** in 2015–18. TeleGeography’s investment ledger puts **27%** of 2024–29 cable dollars into private content-provider builds and another **26%** into hybrids where at least one content provider sits at the table.
-
-## Scoreboard: who owns the new wet plant
-
-| Cohort / metric | Sole-owner CP | Hybrid (CP + carriers) | Carrier consortium | Specialist / other |
-| --- | ---: | ---: | ---: | ---: |
-| New km share, 2015–18 | **4%** | ~18% | ~72% | ~6% |
-| New km share, 2024–28e | **31%** | ~27% | **42%** | ~5% |
-| Capex share, 2024–29 (TeleGeography $) | **27%** private | **26%** hybrid | ~40% | ~7% |
-| Used intl. bandwidth, 2024 (content/cloud) | — | — | — | **74%** demand |
-| Top-4 sole + majority control of new km | **38%** | — | — | — |
-
-Read the table as a **control ledger**, not a traffic ledger. Demand concentration arrived first: content and cloud networks already account for roughly three-quarters of used international capacity. Ownership of the physical plant is catching up unevenly — fastest on Trans-Pacific and US–Latin America corridors, slowest where landing rights still favor multi-carrier clubs.
-
-## Why sole ownership became rational
-
-Hyperscalers did not invent undersea fiber. They inherited a wholesale market that could not provision fiber pairs on the cadence of data-center openings. Buying IRUs on carrier systems worked until growth rates diverged: TeleGeography’s State of the Network series shows content/cloud demand compounding far ahead of backbone demand on every major route group, with Trans-Atlantic, Trans-Pacific, and intra-Asia routes often above **80%** content-provider share of used capacity.
-
-Sole ownership buys three things consortia price poorly. First, **design control** — fiber-pair count, branching units, and landing sequences tuned to a company’s DC mesh rather than the lowest-common-denominator carrier map. Second, **schedule control** — fewer parties to align before a marine campaign sails. Third, **optionality** — the owner can retain most pairs for internal traffic while selling or swapping the rest. Google’s private systems (Equiano, Grace Hopper, Firmina, Dunant, Curie, and the expanding Pacific slate) and Meta’s Anjana / ORCA / Waterworth program are the clearest public expressions of that bargain.
-
-Amazon’s disclosed Fastnet Atlantic build and Microsoft’s mix of part-owner stakes show the same logic arriving at different stages of the curve: not every hyperscaler needs a sixteen-cable private mesh on day one, but each wants the right to commission one when wholesale inventories tighten.
-
-## Capex shares are not kilometer shares
-
-TeleGeography’s **27% / 26%** private-versus-hybrid investment split is the cleanest published dollar mix for 2024–29. It is not a km census. Dollars overweight short, dense, high-fiber builds; kilometers overweight long Pacific and multi-segment global meshes. Meta’s Project Waterworth alone — disclosed at roughly **50,000 km** — can move the sole-owner kilometer needle without matching that share of global cable *spend* in a single year.
-
-The dashboard’s **Capex vs km** scatter makes the gap explicit. Sole-owner systems sit above the 45-degree line in our reconstruction: about **31%** of new km against **27%** of dollars. Carrier consortia sit the other way — still ~**42%** of kilometers while closer to **40%** of remaining investment after private and hybrid slices are booked. Treat both numbers as directional. Planned RFS dates slip; supplier geopolitics reshuffle membership (SeaMeWe-6 is the textbook case); and “sole owner” on a permit filing can still mean a lively secondary market in fiber pairs.
-
-## Route geography: where the consortium still wins
-
-Sole-owner intensity is highest on the Trans-Pacific (~**41%** of new km in our corridor cut) and US–Latin America (~**38%**), where hyperscaler DC-to-DC demand is thickest and political appetite for US-linked private builds is relatively clear. Trans-Atlantic sits in the middle: enough Google/Meta/Amazon private systems to matter, enough classic carrier systems to keep consortia relevant.
-
-Europe–Africa and secondary long-haul corridors still lean consortium or hybrid. Landing rights, coastal permits, and the need for many mid-span branches favor clubs of operators who already hold licenses. Meta’s stake in 2Africa illustrates the hybrid pattern at continental scale: a content provider as a major investor inside a multi-party system, not a sole titleholder of the entire ring. That structure shares risk and expands coverage; it does not give one firm veto power over every fiber pair.
-
-Intra-Asia is the contested middle. Hybrid CP+carrier builds are common because no single hyperscaler can land everywhere it wants without local partners — yet content demand shares keep climbing. Expect more sole segments feeding into hybrid backbones rather than a clean flip to private-only maps.
-
-## Owner ladder: Google leads sole km; Meta extends the horizon
-
-On attributable new kilometers for the 2024–28e window, **Google** still leads the sole-owned ledger, reflecting a decade of private Atlantic, Pacific, African, and Latin American systems. **Meta** is the second sole-owner story and the largest *planned* extension via Waterworth’s multi-ocean span. **Microsoft** remains heavier on part-owner and consortium stakes than on sole title. **Amazon** is earlier on the private curve, with Fastnet as the disclosed Atlantic beachhead.
-
-Carrier consortia remain the largest single *category* when part-owner kilometers are pooled — because many hybrid and classic systems still list ten or more telcos. The risk question is not whether carriers disappear. It is whether the **marginal** kilometer — the next marine campaign that sets wholesale pricing and repair priority — is commissioned by a board of fifteen or a vice president of network infrastructure at one of four companies.
-
-## Fiber pairs: ownership risk is not capacity monopoly
-
-A recurring category error treats “Google-owned cable” as “Google-only traffic.” TeleGeography and company disclosures are clearer: private owners routinely **sell or swap** whole and partial fiber pairs. Our fiber-economy panel puts illustrative retained-pair shares in the **55–75%** range on sole systems — majority control, not exclusivity. Third-party carriers and even rival clouds can ride private wet plant under IRU terms.
-
-That matters for systemic risk. Single-owner title concentrates **repair priority, branching decisions, and landing diplomacy** in one P&L. It does not automatically concentrate *all* international capacity into four private backbones. Wholesale markets still clear on consortia and on leased pairs. The fragility to watch is correlated outage exposure when several private systems share landing stations, marine routes, or supplier queues — not a cartoon in which only four firms can move packets across oceans.
-
-## Caveats and what would falsify the story
-
-Several limits apply. Route-km figures here are **reconstructions** from public system lengths and ownership tags, not a TeleGeography spreadsheet of “km by owner model.” Capex shares are the firm published dollars; treat km shares as best-effort geometry. Planned systems (ORCA, Waterworth, Fastnet) can slip years. Ownership tags change when investors join or exit mid-build. Bandwidth demand shares measure *used capacity*, which can rise on leased pairs without any change in who holds the wet-plant deed.
-
-The thesis weakens if consortium RFS volumes rebound on Pacific routes, if regulators block sole landings in key jurisdictions, or if hyperscalers decide fiber-pair markets are deep enough that owning the cable is optional again. It strengthens if AI training and inference traffic keep forcing private DC-to-DC meshes faster than wholesale inventories refill — and if Waterworth-scale sole builds actually marine as disclosed.
-
-For desks pricing international capacity, the practical takeaway is narrower than geopolitics rhetoric: **price the ownership model of the next kilometer**, not the mythology of the last consortium. When 31% of new km already carries a single hyperscaler on the title — and another quarter sits in hybrids with at least one of those firms in the room — the old “many carriers, one cable” assumption is no longer the base case for new plant.`,
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "The headline share and the route length series had no source, and the article's own data did not add up to the figures in its text.",
+    },
   },
   {
     id: "corn-and-soybean-export-chokepoints-2026",
@@ -14505,111 +14301,67 @@ By computing power at the end of 2025: Nvidia 67.4%, Google 18.2%, AMD 5.9%, Ama
     id: "industrial-robotics-research-2026",
     slug: "industrial-robotics-research-2026",
     title:
-      "Charted: Asia Installs 74% of Factory Robots — Electronics Reclaims #1 at 542,000 Units",
+      "Charted: A Record 603,000 Industrial Robots Were Installed in 2025, 59% of Them in China",
     excerpt:
-      "IFR World Robotics 2025: global installations held at 542,076 in 2024 while Asia took three-quarters of new deployments. China alone is 54% of demand; electronics edged past auto; the path points to 575k in 2025 and 700k+ by 2028.",
-    content: `Factory automation headlines bounce between “robot apocalypse” labor stories and shiny cobot demos. The IFR’s **World Robotics 2025** ledger is quieter and sharper: **where new industrial robots actually land**, which customer industries pull them, and whether the post-2021 plateau is a pause or a peak.
+      "Global robot installations rose 11% in 2025 as Asia and the Americas grew and Europe fell 14%. South Korea still has by far the most robots per factory worker.",
+    content: `Factories installed **603,307 industrial robots** in 2025, according to the International Federation of Robotics (IFR). That is 11% more than in 2024 and 9% above the previous record, set in 2022. China alone took **354,226**, or 59% of the total.
 
-In **2024**, factories installed **542,076** industrial robots — virtually flat versus 2023’s 541,302 and only **2%** below the 2022 record of 552,946. That is the **fourth consecutive year above 500,000** units, and more than **double** the mid-2010s pace. The interactive dashboard above maps the **flow** (annual installations), the **regional stack**, the **industry duel** between electronics and automotive, and the **flow × stock** scatter that shows why China is not just another large market.
+## Where the robots went
 
-This is not a density ranking (robots per 10,000 manufacturing workers) and not a sidewalk-delivery fleet race. Those stories live elsewhere — including our [last-mile delivery robotics](/blog/global-last-mile-delivery-robotics-2026) chart and the heavy-industry geography of [commercial aircraft final assembly](/blog/commercial-aircraft-final-assembly-2025). Here the question is industrial: **where is physical factory automation still scaling?**
-
-## The plateau is real — and still historically high
-
-| Year | Global installations | Note |
-| --- | ---: | --- |
-| 2018 | 422,271 | First year above 400k |
-| 2020 | 383,545 | Pandemic trough (still strong vs 2010s) |
-| 2021 | 517,385 | +31% rebound |
-| 2022 | 552,946 | All-time high |
-| 2023 | 541,302 | −2% |
-| 2024 | 542,076 | Sideways; 2nd-highest year |
-| 2025f | 575,000 | IFR +6% outlook |
-| 2028f | ~710,000 | Path past 700k (IFR narrative) |
-
-The narrative trap is to read “flat” as “done.” Relative to the decade, the industry is operating on a **new floor**. Annual installations doubled over ten years. Operational stock reached **4.66 million** units worldwide in 2024 (+9%). China alone crossed **2.03 million** robots in factories — roughly **43.5%** of world stock — after doubling its stock in about three years from the 2021 million-unit milestone.
-
-What flattened in 2023–24 was **Western and Japanese automotive capex cadence**, not the long automation curve. Electronics demand ticked up just enough to offset auto’s decline. Metal and machinery raised its share to **16%**. IFR’s forward path still climbs: **575,000** in 2025, then a trajectory that **surpasses 700,000 by 2028** if the ~10% average growth narrative holds.
-
-## Asia’s 74% — concentration, not “globalization”
-
-Regional shares for **2024** installations:
-
-- **Asia: 401,665 units (74%)**
-- **Europe: 85,006 (−8%)**
-- **Americas: 50,077 (−10%)**
-
-Europe’s print is still the **second-best** European year on record even after the drop — a reminder that absolute levels and growth rates tell different stories. The Americas stayed above **50,000** for a fourth straight year while contracting from the 2023 peak. North America, in IFR’s near-term color, looks **broadly stable** into 2025 even as tariff politics may reshuffle *which* North American plants pull robots.
-
-The five-country club — **China, Japan, United States, Korea, Germany** — absorbed **80%** of world installations (**431,240** units). That concentration has *risen* versus the late 2010s, when the same five were closer to the mid-70s. Automation scaling is not evenly sprinkled across the manufacturing world; it is a **narrow set of industrial systems** absorbing the fleet.
-
-## China is the demand center — and now the supplier story
-
-China installed a record **295,000** robots in 2024 (**+7%**), **54%** of global demand. That is not a one-year spike: China has been the largest market since 2013, and the stock milestone (2M+) locks in a multi-year replacement-and-expansion cycle.
-
-The supplier twist matters for strategy decks. For the first time, **Chinese manufacturers sold more than foreign brands inside China** — domestic share **57%**, up from roughly **28%** a decade earlier and **47%** in 2023. Foreign OEMs still matter enormously in automotive and high-end applications, but the home market is no longer a default export destination for Japanese and European makers.
-
-China’s industry mix inside that 295k:
-
-- **Electronics: 83,000 (+7%)** — about **64%** of *global* electronics robot installations
-- **Automotive: 57,200 (−12%)** — still ~**45%** of global auto robot installs
-- **Metal products:** ~**40,000** at a record level
-
-So China’s slowdown in auto robotics is a *global* auto story as much as a China story. Its electronics pull is the stabilizer for world totals.
-
-## Electronics reclaims #1 from automotive
-
-Globally in 2024:
-
-| Customer industry | Installations | Share | YoY |
+| Year | Asia | Europe | Americas |
 | --- | ---: | ---: | ---: |
-| Electrical / electronics | 128,899 | 24% | +2.5% |
-| Automotive | 126,088 | 23% | −6.9% |
-| Metal & machinery | ~87,000 | 16% | — |
-| Plastic & chemicals | ~27,000 | 5% | — |
-| Food & beverage | ~22,000 | 4% | — |
-| Unspecified / other | ~76,000 | 14% | — |
+| 2015 | 160k | 50k | 38k |
+| 2016 | 199k | 56k | 41k |
+| 2017 | 280k | 67k | 46k |
+| 2018 | 284k | 76k | 55k |
+| 2019 | 254k | 74k | 47k |
+| 2020 | 273k | 66k | 39k |
+| 2021 | 384k | 82k | 52k |
+| 2022 | 404k | 85k | 56k |
+| 2023 | 381k | 92k | 55k |
+| 2024 | 401k | 85k | 50k |
+| 2025 | 457k | 73k | 57k |
 
-Automotive no longer sets the global investment metronome the way it did for decades. In China, Japan, and Korea, **electronics is often already the largest customer**. Globally the two sectors have swapped leadership several times since 2020; 2024’s print puts electronics back on top by a thin **2,800-unit** margin.
+Asia received 76% of new robots in 2025. Europe went the other way, falling 14% to 73,054, which the IFR links partly to weak demand from carmakers. The Americas rose 14% to a record 57,044, of which the United States took 38,428.
 
-That thinness is the caveat: a single strong EV platform year in Europe or a semiconductor capex pause in East Asia can flip the ranking again. The durable point is **bimodality** — two giant customer industries, each ~¼ of the market, with metal/machinery as the rising third rail of “general industry” automation.
+Chinese suppliers held around 30% of their home market from 2019 to 2021. Their share then climbed quickly, and they have supplied more than half of China's installations since 2024.
 
-## Flow versus stock: why density charts alone mislead
+## Who buys them
 
-Annual installations are **flow**. Operational stock is **fleet**. Korea can lead the world in **robot density** (1,220 robots per 10,000 manufacturing employees) while installing “only” **~30,600** units in 2024 — a sideways market near 31k since 2019. Japan installs **~44,500** into a **450k** stock. The United States installs **~34,200 (−9%)** into a stock near **390k**, importing most robots from Japan and Europe while relying on domestic **integrators**.
+Electrical and electronics makers bought **142,235** robots in 2025, just ahead of carmakers at **138,429**. Metal and machinery firms were third at **108,571**, after growing 22% in a year.
 
-China is the outlier on both axes: **largest flow and largest stock**, with density figures that depend on which labor denominator you trust (IFR manufacturing-based density around **567** in one WR 2025 framing; NBS-based updates can push China much further down international density rankings even as absolute fleets soar). Policy debates that cite density without flow miss the investment impulse; debates that cite flow without stock miss the installed base that still needs maintenance, software, and replacement cycles.
+## Robots per worker
 
-India’s **9,100** installations (**+7%**, sixth worldwide, auto ~45% of its mix) is the clearest “next large market” signal in the IFR tables — still an order of magnitude below China, but compounding from a low base while Europe’s large markets cool.
+Robot density counts the robots in use for every 10,000 people employed in manufacturing. It measures something different from annual sales: China buys the most robots but is far down this ranking.
 
-## What would rewrite the 2025–28 path
+| Country, 2025 | Robots per 10,000 workers |
+| --- | ---: |
+| South Korea | 1,066 |
+| Singapore | 873 |
+| Germany | 469 |
+| Japan | 452 |
+| United States | 323 |
+| Canada | 242 |
+| China | 193 |
+| World average | 152 |
+| Mexico | 64 |
 
-IFR’s central optimism — **575k in 2025**, **700k+ by 2028** — is not a guarantee. Observables that would force a rewrite:
+China ranks 19th. The IFR's China figure now uses employment data from that country's National Economic Census, so it should not be compared with the much higher figure published a year earlier.
 
-1. **European auto restructuring** deepens beyond 2024’s −8% regional print, cutting metal and plastic follow-through.
-2. **US general-industry weakness** persists (IFR flagged soft non-auto demand behind the −9% US print) even if reshoring rhetoric stays loud.
-3. **China’s electronics cycle** rolls over — given China’s 64% share of global electronics robot installs, a China electronics pause *is* a global pause.
-4. **Trade and tariff regimes** scramble North American deployment timing without raising the aggregate Americas total.
-5. **Service robots / AMRs** cannibalize some “industrial” budgets in warehouses — a related but distinct IFR ledger that should not be double-counted into factory articulated-arm totals.
+## What comes next
 
-Until those break, the shareable framing is narrow: **factory robot demand has plateaued at a historically elevated level, Asia absorbs three-quarters of new units, China is both the demand sink and an ascending supplier base, and electronics has retaken a slim lead over automotive while the IFR still sees a climb toward 700k annual installations by 2028.**
+There were about **5.08 million** industrial robots in operation in 2025. The IFR forecasts 655,000 installations in 2026 and 806,000 in 2029. These are forecasts, not orders. The IFR also says most humanoid robots are still prototypes or pilots.
 
-## Caveats and methodology
+## Sources
 
-- **Industrial robots only.** IFR’s industrial series excludes most professional service robots and consumer robots; warehouse AMR growth can be large without appearing fully in these factory counts.
-- **Unspecified industries (~14%).** Customer-industry shares understate true sector totals where reporters cannot classify the end user.
-- **Forecast cells after 2025** in the dashboard interpolate IFR’s published 2025 outlook and the “surpass 700k by 2028” narrative; they are **not** official year-by-year IFR point forecasts for 2026–27.
-- **Mexico 2024 units** are marked **estimated** from regional residual math; top-five and named IFR country prints are **disclosed**.
-- **Density** uses IFR manufacturing employment denominators where cited; alternative labor-force bases (e.g., broader Chinese NBS employment) change ranks without changing absolute stocks.
-- **Domestic supplier share** for China counts Chinese manufacturers’ share of installations *in China*; foreign brands produced in China typically remain classified as foreign supply in IFR’s framing.
-- Year-to-year revisions happen when national associations restatement; always prefer the latest WR edition over secondary roundings.
+[World Robotics 2026 executive summary](https://ifr.org/img/worldrobotics/Executive_Summary_WR_2026_-_Industrial_Robots.pdf); [IFR robot density release](https://ifr.org/ifr-press-releases/news/robot-density-highest-in-south-korea-singapore-and-germany).
 
-Sources: [IFR World Robotics 2025 global release](https://ifr.org/ifr-press-releases/news/global-robot-demand-in-factories-doubles-over-10-years), [WR 2025 Executive Summary](https://ifr.org/img/worldrobotics/Executive_Summary_WR_2025_Industrial_Robots.pdf), [IFR China release](https://ifr.org/downloads/press_docs/2025-09-25-IFR_press_release_China_in_English.pdf).`,
+**Rewritten December 23, 2026:** an earlier version of this article treated 2025 as a forecast of 575,000 after the actual figure had been published. It also had wrong industry shares for 2022, gave Mexico another economy's installation figure and reversed the forecast direction for Europe. It has been rebuilt from the IFR's 2026 publications.`,
     category: "Industry",
     themeId: "industrial-robotics",
-    imageUrl: "/images/industry-industrial-robotics-research-2026-hero.png",
+    imageUrl: "/images/industry-industrial-robotics-research-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic visualization of factory robot arms and Asia-weighted installation bars for industrial automation scaling",
+      "Bar chart of industrial robot installations in Asia by year",
     publishedAt: "2026-07-31T21:00:00Z",
     updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
@@ -14620,94 +14372,54 @@ Sources: [IFR World Robotics 2025 global release](https://ifr.org/ifr-press-rele
     id: "ai-supply-chain-research-2026",
     slug: "ai-supply-chain-research-2026",
     title:
-      "Charted: Semiconductor Equipment Hits $166B in 2026 — While CoWoS Still Gates AI GPUs",
+      "Charted: Chipmaking Equipment Sales Are Forecast to Hit $182 Billion in 2026",
     excerpt:
-      "SEMI puts total equipment at $165.9B in 2026 (+23%) after Taiwan’s +90% 2025 surge. DRAM tools jump 39%, but the binding AI constraint remains packaging and HBM — not another front-end wafer line.",
+      "The industry group SEMI expects equipment sales to rise 35% this year and reach $279 billion in 2028, with memory and chip testing growing fastest.",
     themeId: "ai-supply-chain",
-    content: `## The chip stack has two clocks
+    content: `Sales of chipmaking equipment are forecast to reach **$182 billion** in 2026, up 35.1% from 2025, according to the industry group SEMI. Its December forecast has sales rising to $240 billion in 2027 and $279 billion in 2028.
 
-Semiconductor **equipment dollars** and **AI GPU shipments** are both booming — but they are not the same clock. SEMI’s Mid-Year OEM Forecast (July 2026) puts **total manufacturing equipment sales at $165.9 billion in 2026**, up **23.2%** from the record **$135.1 billion** billed in 2025. Wafer fab equipment (WFE) alone is projected at **$143.9 billion**. By **2028**, SEMI sees the total equipment market near **$229.5 billion**.
+## The forecast
 
-That is the **upstream investment** clock: etch, deposition, lithography, test, and assembly tools ordered years before wafers leave the fab. The **downstream shipping** clock is still paced by **HBM allocations** and **CoWoS** slots. Our earlier [HBM & CoWoS bottleneck map](/blog/ai-gpu-packaging-memory-bottleneck-2025) showed packaging sold out into 2026; this research post zooms out to the **full equipment cycle and regional concentration** that fund — and still fail to fully relieve — those bottlenecks.
+| Year | Wafer fab equipment | Test | Assembly and packaging |
+| --- | ---: | ---: | ---: |
+| 2025 | $116.9B | $11.7B | $6.1B |
+| 2026 forecast | $156.7B | $17.7B | $7.7B |
+| 2027 forecast | $206.8B | $23.5B | $9.6B |
+| 2028 forecast | $239.6B | $27.9B | $11.2B |
 
-The dashboard above toggles five panels: the equipment cycle, regional billings, segment growth, a multi-layer bottleneck scatter, and CoWoS capacity vs demand.
+Wafer fab equipment, the machines that build circuits on silicon, is most of the money. The back end, where chips are tested and packaged, is smaller, and testing in particular is growing fast: SEMI expects a 50.8% rise in 2026.
 
-## $135B became $166B — five years of growth, not a one-year spike
+Memory is the fastest-growing part. SEMI forecasts DRAM equipment sales up 65% to $46.1 billion in 2026, supported by high-bandwidth memory for AI chips. These are forecasts, and SEMI has revised them sharply: in July it expected $165.9 billion for 2026.
 
-SEMI’s April 2026 billings print confirmed **$135.1 billion** of global equipment sales in **2025**, up **15%** from **$117.1 billion** in 2024. That was already a record. The July mid-year forecast then lifted the **2026** outlook to **$165.9 billion** — a further **+23.2%** — and extended the runway through **2028 at $229.5 billion**, implying **five consecutive growth years** as AI demand reshapes capital plans.
+## Where the machines went
 
-| Year | Total equipment (SEMI) | WFE | Status |
-|------|------------------------|-----|--------|
-| **2024** | **$117.1B** | ~$95B (est.) | Actual |
-| **2025** | **$135.1B** | **$116.9B** | Actual |
-| **2026** | **$165.9B** | **$143.9B** | Forecast |
-| **2027** | ~$197B | ~$175B | Forecast path |
-| **2028** | **$229.5B** | **~$200B** | Forecast |
+Billings for 2025, the latest full year, were $135.1 billion.
 
-WFE growth is not evenly distributed across process modules. SEMI explicitly ties the upward revision to **advanced memory — especially HBM-related DRAM** — and **leading-edge logic**. DRAM equipment sales are projected to rise **39% to $38.8 billion in 2026**, then keep climbing toward **$56.9 billion by 2028**. NAND tools grow **30.7% to $13.9 billion** in 2026 on 3D layer migration. Front-end tools fund the wafers; they do not automatically create CoWoS interposers or HBM stacks.
+| Region | 2024 | 2025 |
+| --- | ---: | ---: |
+| China | $49.5B | $49.3B |
+| Taiwan | $16.6B | $31.5B |
+| Korea | $20.5B | $25.8B |
+| North America | $13.7B | $10.9B |
+| Japan | $7.8B | $9.5B |
+| Rest of world | $4.2B | $5.2B |
+| Europe | $4.9B | $2.9B |
 
-## Taiwan’s +90% is the AI signature in the regional ledger
+China, Taiwan and Korea took 79% of the 2025 total, up from 74% in 2024. Taiwan's spending rose 90%. Europe's fell 41% and North America's 20%.
 
-The 2025 regional billings table is the cleanest public fingerprint of where AI capacity is being installed:
+## Packaging is still tight
 
-| Region | 2025 billings | YoY |
-|--------|---------------|-----|
-| **China** | **$49.3B** | **−0.5%** |
-| **Taiwan** | **$31.5B** | **+90%** |
-| **Korea** | **$25.8B** | **+26%** |
-| **N. America** | **$10.9B** | **−20%** |
-| **Japan** | **$9.5B** | **+22%** |
-| **Europe** | **$2.9B** | **−41%** |
-| **Rest of World** | **$5.2B** | **+25%** |
+Advanced packaging joins AI processors to their memory. In June, [TrendForce reported](https://www.trendforce.com/news/2026/06/15/news-tsmc-cowos-supply-demand-gap-reportedly-seen-narrowing-from-20-to-10-by-end-2026-as-capacity-expands/) an estimate from institutional investors that demand for TSMC's version, known as CoWoS, exceeded supply by about 20%, with the gap expected to narrow to about 10% by the end of 2026. TSMC has not published those figures.
 
-**China remains the largest single market** near its prior record, but growth has stalled. **Taiwan nearly doubled** as TSMC ramped **2nm** and **CoWoS**. **Korea** advanced on **HBM/DRAM** programs at Samsung and SK hynix. North America and Europe cooled after earlier CHIPS-era and automotive cycles. East Asia (China + Taiwan + Korea + Japan) still accounts for roughly **four-fifths** of 2025 equipment dollars — the geographic concentration that makes export controls, earthquake risk, and single-island packaging capacity macro variables rather than supply-chain footnotes.
+## Sources
 
-Toggle the dashboard’s **Regions** panel between 2024, 2025, and a directional 2026 share view scaled to SEMI’s **$165.9B** total. Treat 2026 regional bars as **illustrative**, not an official SEMI regional release.
+[SEMI year-end forecast, December 2026](https://aapnews.aap.com.au/aapreleases/cision20261208AE14413); [SEMI 2025 billings release](https://aap.com.au/aapreleases/cision20260407ae27726/); [SEMI mid-year forecast, July 2026](https://www.semiconductor-digest.com/global-semiconductor-equipment-sales-forecast-to-reach-a-record-229-billion-in-2028-semi-reports/). The first two are syndicated copies of SEMI's releases.
 
-## Back-end intensity: test +55%, assembly +21%
-
-SEMI’s 2025 billings detail matters for the AI thesis. **Test equipment surged 55%** as AI devices and HBM raised performance and burn-in intensity. **Assembly and packaging equipment rose 21%** as advanced packaging adoption accelerated. Those are the tool categories closest to the shipping constraint: more EUV scanners help logic density; more handlers, probe cards, and bonding tools help when every Blackwell-class accelerator needs a package that actually exists.
-
-This is why equipment-cycle bullishness and packaging tightness can coexist. Tool billings are **orders and installations**. GPU revenue is **finished modules**. Between them sit substrates, HBM stacks, CoWoS interposers, and final test capacity — layers that are smaller in dollar terms than WFE but higher in **tightness**.
-
-## Where the stack still binds
-
-The bottleneck panel scores seven layers on **tightness (1–10)**, **lead time (weeks)**, and **supplier concentration**:
-
-1. **CoWoS packaging** — tightness 10; ~52-week lead times; TSMC still the production-proven gate for most AI GPUs.
-2. **HBM / advanced DRAM** — tightness 9; SK hynix near **52%** share; sold-out narratives into 2026.
-3. **EUV lithography** — tightness 8; ASML remains the sole HVM EUV supplier as High-NA ramps.
-4. **Final test / burn-in** — tightness 8; consistent with SEMI’s **+55%** test billings print.
-5. **OSAT advanced package** and **ABF/substrates** — tightness ~7; overflow and materials buffers, not full substitutes for CoWoS.
-6. **Leading-edge logic fab** — tightness ~6; still concentrated, but less binding than packaging for 2025–26 AI shipments.
-
-CoWoS capacity trackers (aligned with our packaging research) show roughly **37.5k → 75k → 125k wafers per month** from end-2024 through the 2026 target, while annualized demand estimates still run ahead of installed capacity. Dollars authorized for front-end tools do not erase that gap on the same schedule — a theme that also shows up when hyperscaler [AI capex guidance](/blog/ai-capex-spend-research-2026) races ahead of energized megawatts.
-
-## How to read equipment headlines without mixing scopes
-
-Use this checklist when a slide claims “the chip shortage is over” or “semicap is the AI trade”:
-
-1. **Equipment vs accelerators.** $166B is OEM tool sales — not NVIDIA revenue, not CoWoS slots.
-2. **WFE vs back-end.** WFE is ~87% of the 2026 total in SEMI’s split; the binding AI constraint often sits in the other ~13% plus memory specialty tools.
-3. **Region vs company.** Taiwan’s +90% is a TSMC-centric AI build signature; China’s flat $49B is a different industrial policy story.
-4. **Forecast vs billings.** 2025 figures are WWSEMS billings; 2026–28 are OEM forecast perspectives and can revise.
-5. **Tightness vs spend.** Rising DRAM equipment (+39%) is the industry’s attempt to relieve HBM; it is not proof the bottleneck has cleared.
-
-## Caveats and methodology
-
-- **SEMI totals** are OEM semiconductor manufacturing equipment sales (billings / forecasts). They exclude used tools and many materials.
-- **2024 WFE (~$95B)** in the cycle chart is an estimate consistent with the 2025 WFE print; treat it as softer than SEMI’s disclosed 2025–28 WFE path.
-- **2026 regional bars** are editorial shares scaled to the $165.9B total for interaction — not a SEMI regional forecast table.
-- **Test / assembly index series** use SEMI’s 2025 growth rates as anchors; forward years are illustrative continuations for the dashboard.
-- **Bottleneck scores** are editorial composites for visualization, informed by public lead-time and concentration reporting — not SEMI statistics.
-- CoWoS capacity/demand figures are industry-tracker midpoints (TrendForce / TSMC disclosure synthesis) and may revise.
-- This post is explanatory data journalism, **not investment advice**.
-
-**Primary sources:** SEMI, [Mid-Year Total Semiconductor Equipment Forecast – OEM Perspective](https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-sales-forecast-to-reach-a-record-229-billion-dollars-in-2028-semi-reports) (July 14, 2026); SEMI, [2025 Equipment Billings $135.1B](https://www.semi.org/en/SEMI-Reports-Global-Semiconductor-Equipment-Billings-Reached-135-Billion-in-2025) (April 7, 2026); TrendForce / TSMC packaging disclosures for CoWoS & HBM context.`,
+**Rewritten December 23, 2026:** an earlier version of this article used a forecast that SEMI had replaced, charted test and packaging series and 2026 regional values that no source had published, and scored supply bottlenecks without a method. Its chart also did not appear on the page. All of this has been corrected or removed.`,
     category: "Industry",
-    imageUrl: "/images/industry-ai-supply-chain-research-2026-hero.png",
+    imageUrl: "/images/industry-ai-supply-chain-research-2026-v2-hero.png",
     imageAlt:
-      "Dark navy data-viz hero of a layered semiconductor stack with amber packaging bottleneck glow and rising equipment-spend bars",
+      "Bar chart of chipmaking equipment sales, 2025 to 2028",
     publishedAt: "2026-07-31T18:00:00Z",
     updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
