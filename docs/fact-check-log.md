@@ -677,6 +677,28 @@ Tenth round (older posts):
 | plasma-center-density-vs-poverty-2026 | fabricated | withdrawn (files kept) |
 | ssa-odar-pending-hearings-versus-average-wait-months-2026 | unverified, unsupported charts | withdrawn (files kept) |
 
+Eleventh round (older posts):
+
+| Post | Verdict | Action |
+|---|---|---|
+| ucmr5-systems-over-epa-pfas-mcls-2026 | fixable, superseded EPA figures | updated to the July 2026 summary |
+| us-counties-with-no-local-news-outlet-2026 | fixable, invented state and year figures | rebuilt from the Medill report |
+| us-housing-permits-vs-household-formation-2026 | fabricated metro and regional figures | rebuilt from Census data |
+| women-and-men-in-apprentice-trades-2026 | fixable, unsupported changes and trade shares | rebuilt from the IWPR tables |
+| us-cattle-herd-at-seventy-year-lows-2026 | fixable, wholesale prices wrong | rebuilt from USDA data |
+| average-school-bus-age-versus-epa-clean-school-bus-awards-2026 | fabricated, trend backwards | rebuilt from the survey and EPA report |
+
+Twelfth round (older posts):
+
+| Post | Verdict | Action |
+|---|---|---|
+| cdc-heat-related-deaths-versus-noaa-extreme-heat-days-2026 | fixable, most annual death totals unsupported | rebuilt from the JAMA study and EPA indicator |
+| high-hazard-potential-dams-without-emergency-action-plans-2026 | fixable, invented regional and condition figures | rebuilt from the National Inventory of Dams |
+| imls-library-visits-versus-electronic-circulation-2026 | fabricated state panel | rebuilt from the IMLS survey files |
+| pivotal-trial-sites-by-country-2026 | fixable, unsupported headline and wrong burden shares | rebuilt from a preprint, IQVIA and ABPI |
+| blast-furnace-vs-eaf-steel-by-country-2026 | fixable, chart shares wrong | chart rebuilt from worldsteel |
+| copper-mine-vs-refinery-geography-2026 | sound (USGS 2025) | left as is |
+
 132 near-duplicate sequel posts were redirected (301, firebase.json) into the 20 main articles, with the owner's approval.
 
 Still to do: audit the rest of the archive; pre-correction hero images of rewritten articles are no longer referenced and can be deleted from public/images.

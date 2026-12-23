@@ -1465,87 +1465,71 @@ The stream-versus-cable CPI gap is a briefing tool for media, broadband, and hou
     id: "high-hazard-potential-dams-without-emergency-action-plans-2026",
     slug: "high-hazard-potential-dams-without-emergency-action-plans-2026",
     title:
-      "18% of State-Regulated High-Hazard Dams Still Lack an Emergency Action Plan",
+      "Charted: About 1 in 7 State-Regulated High-Hazard Dams Has No Emergency Plan",
     excerpt:
-      "ASCE’s 2025 Dams card, citing ASDSO and NID program metrics, puts EAP coverage at about 82% for state-regulated high-hazard potential dams — leaving roughly 2,400 structures without a filed emergency action plan even as the high-hazard inventory grows.",
+      "The national inventory records no emergency action plan for 1,977 of 13,688 such dams. Among those rated poor or unsatisfactory, the share is 22.7%.",
     category: "Global Systems",
     themeId: "nid-high-hazard-dams",
     imageUrl:
-      "/images/global-systems-high-hazard-potential-dams-without-emergency-action-plans-2026-hero.png",
+      "/images/global-systems-high-hazard-potential-dams-without-emergency-action-plans-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic dam at night with amber downstream valley glow and cyan inundation-map accents, bold 18% and NO EAP callouts, Visual Capitalist-style editorial",
+      "Bar chart of states with the most high-hazard dams lacking an emergency plan",
     publishedAt: "2026-08-30T19:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization:
       "high-hazard-potential-dams-without-emergency-action-plans-2026",
     layout: "default",
     format: "explainer",
-    content: `A high-hazard potential dam is not a prediction that the structure will fail. In the National Inventory of Dams (NID) vocabulary maintained by the U.S. Army Corps of Engineers, **hazard potential** is a consequence classification: if the dam fails, loss of life is expected. As of August 2024, ASCE’s Dams infrastructure card counts **more than 16,700** such dams in the United States. That inventory has grown about **20% since 2012**, mostly because downstream development reclassified structures that once sat above emptier valleys.
+    content: `The National Inventory of Dams lists **13,688** state-regulated dams as having high hazard potential. **1,977** of them, or 14.4%, are recorded as having no emergency action plan.
 
-The preparedness question is narrower and more actionable. An **emergency action plan (EAP)** is the document that names who calls whom, how inundation maps are used, and which preplanned steps reduce damage and fatalities if an uncontrolled release begins. ASCE’s 2025 Dams card, drawing on Association of State Dam Safety Officials (ASDSO) and NID program metrics, reports that **more than 11,000** state-regulated high-hazard potential dams — **nearly 82%** of that state-regulated high-hazard set — have an EAP on file. The residual is the headline: **about 18% still do not**.
+"High hazard potential" describes what would happen if a dam failed: loss of life is likely. It does not mean the dam is in bad condition.
 
-Implied against that 82% / 11,000 frame, roughly **2,400** state-regulated high-hazard dams remain without a filed EAP. The interactive dashboard above walks the national status split, the long climb-and-plateau of coverage, census-division gap composites, federal-versus-state ownership comparisons, a condition-by-preparedness overlay, and an illustrative state scatter. The point is not that EAP filing has failed. Coverage more than doubled since the late 1990s. The point is that **the residual is stuck**, even while the high-hazard map keeps expanding.
+## Plan status
 
-## What “high hazard” and “EAP” actually mean
+| Status | Dams | Share |
+| --- | ---: | ---: |
+| Has a plan | 11,492 | 84.0% |
+| No plan | 1,977 | 14.4% |
+| Plan not required | 205 | 1.5% |
+| Not recorded | 14 | 0.1% |
 
-Hazard potential is a **failure-consequence label**, not a condition grade. A well-maintained dam above a densely settled floodplain can be high hazard. A deteriorated embankment above remote pasture can be low or significant hazard. ASCE emphasizes that about **15%** — more than **2,500** — of the nation’s high-hazard dams are assessed **poor or unsatisfactory**. Those two ledgers travel together in risk conversations and diverge in practice: an EAP does not repair a deficient spillway, and a satisfactory inspection does not evacuate a valley.
+## By condition rating
 
-FEMA and ASDSO describe an EAP as identifying emergency conditions, specifying preplanned actions to limit property damage and loss of life, and triggering when failure or uncontrolled release is imminent. Useful EAPs include notification trees, inundation mapping, and exercise history. The 2020 Edenville Dam failure in Michigan is repeatedly cited because an EAP exercise informed orderly downstream evacuations and no casualties were reported — a reminder that **paper plans only matter when they have been practiced**.
+| Condition | High-hazard dams | Share with no plan |
+| --- | ---: | ---: |
+| Satisfactory | 4,786 | 4.6% |
+| Fair | 4,998 | 16.2% |
+| Poor | 2,171 | 22.0% |
+| Unsatisfactory | 437 | 25.9% |
+| Not Rated | 777 | 36.7% |
 
-State dam safety programs regulate the large majority of NID dams (about **69%** of the inventory in long-running ASDSO framing). Federal agencies own a minority of structures but often operate under their own EAP regimes. That ownership split is why national sentences carefully say **state-regulated** high-hazard dams when quoting the 82% figure.
+Among dams rated poor or unsatisfactory, 591 of 2,608, or 22.7%, have no plan. These are dams where a plan may matter most.
 
-## The national residual: ~18% without an EAP
+## States with the most dams lacking a plan
 
-| Metric (2024 ASCE / ASDSO frame) | Value |
-| --- | ---: |
-| NID high-hazard potential dams | >16,700 |
-| State-regulated HHP with EAP | >11,000 (~82%) |
-| Implied state-regulated HHP without EAP | ~2,400 (~18%) |
-| HHP in poor / unsatisfactory condition | >2,500 (~15%) |
-| HHP inventory growth since 2012 | ~20% |
-| Non-federal HHP rehab need (ASDSO) | $37.4B |
+| State | Without a plan | High-hazard dams | Share |
+| --- | ---: | ---: | ---: |
+| North Carolina | 469 | 1,435 | 32.7% |
+| Texas | 328 | 1,598 | 20.5% |
+| South Carolina | 168 | 625 | 26.9% |
+| Indiana | 108 | 244 | 44.3% |
+| New Mexico | 105 | 205 | 51.2% |
+| West Virginia | 94 | 369 | 25.5% |
+| Ohio | 81 | 363 | 22.3% |
+| Maryland | 61 | 97 | 62.9% |
+| Georgia | 56 | 502 | 11.2% |
+| Florida | 53 | 104 | 51.0% |
 
-The arithmetic is deliberately framed as **implied**. ASCE publishes “more than 11,000” and “nearly 82%,” not a single audited NID extract reprinted here. Desk math that treats 11,000 as the with-EAP floor at 82% yields about **13,415** state-regulated high-hazard dams and about **2,415** without an EAP. Those are order-of-magnitude companions to the published percentages, not a substitute for querying the live NID \`EAP\` field state by state.
+## What is left out
 
-Even so, the policy reading is stable. Roughly **one in six** state-regulated high-hazard dams still lacks the minimum preparedness document that federal and state dam-safety orthodoxy has pushed for a generation. Against a national high-hazard inventory north of 16,700, the residual is large enough to matter for emergency managers, insurers, and downstream land-use boards — and small enough, relative to the 1999 baseline, that complacency is the greater risk than panic.
+Only dams regulated by a state are counted here. That excludes federally regulated dams that no state regulates, and all of Alabama's, since the inventory lists none of them as state-regulated. A plan on file also says nothing about how current it is or whether it has been practiced.
 
-## A quarter-century climb that flattened
+## Sources
 
-Congressional Research Service reporting (R45981) tracks the long arc: state-regulated high-hazard EAP coverage rose from **35% in 1999** to **80% in 2018**. FEMA’s mid-2000s Emergency Action Planning guide for state-regulated high-hazard dams put the share near **49%** in that era’s NID update. ASDSO annuals placed coverage around **75% by 2014**. ASCE’s 2021 card described **81%** with EAPs as of 2018 (with a 77% prior-year print). The 2025 card’s **~82%** for 2024 is essentially flat versus the early-2020s.
+[U.S. Army Corps of Engineers, National Inventory of Dams](https://nid.sec.usace.army.mil/api/nation/csv), download dated December 17, 2026. The counts and shares are ours.
 
-That is the uncomfortable shape of the series: steep gains for fifteen-plus years, then a **plateau**. Coverage did not reverse. It stopped closing the last fifth of the gap. Meanwhile the high-hazard inventory itself expanded — ASCE’s **+20% since 2012** — as suburbs, industrial parks, and critical facilities filled floodplains that older classifications treated as empty. Holding an 82% rate while the denominator grows means **absolute EAP counts can rise without shrinking the unprotected share**.
-
-The dashboard’s trend and inventory-index panels make that tension visible. An EAP share line that stalls near 82% beside a high-hazard inventory index that keeps climbing is not a story of finished work. It is a story of **running to stand still** on the residual.
-
-## Federal owners, state programs, and the 2018 gap
-
-CRS’s 2018 cut is still the cleanest published ownership comparison: **74%** of federally owned high-hazard potential dams had EAPs, versus **80%** of state-regulated ones. Federal fleets are smaller and professionally staffed, which makes the lower federal share in that year noteworthy — a reminder that ownership labels do not automatically buy preparedness. By 2024, the state-regulated print had edged to **~82%**, narrowing but not eliminating the residual.
-
-State capacity remains uneven. ASCE notes that a typical state dam inspector may oversee on the order of **190** dams when construction oversight is included, and ASDSO staffing ratios for high-hazard dams per full-time equivalent have historically ranged from single digits to well over 100. Alabama’s recent move toward an opt-in dam safety program after years without a full program is a reminder that **regulatory architecture itself** still varies. EAP mandates, exercise requirements, and inundation-map standards are not uniform across fifty state codes.
-
-Census-division composites in the dashboard — labeled as desk composites scaled to the national residual — put higher without-EAP shares in parts of the East South Central and other mid-coverage belts, and lower gaps in New England and Pacific panels. Treat those as **ordinal exposure sketches**, not official ASDSO state report cards. The interactive state scatter uses the same honesty rule: illustrative points for visualization, not a claim that any one state’s filed percentage was scraped from the NID this morning.
-
-## Condition is not preparedness — and both still lag
-
-Crossing ASCE’s poor/unsatisfactory share (~15% of high-hazard dams) with EAP status produces an uncomfortable four-cell story. Some deficient dams have plans; some apparently sound dams do not. The highest-consequence cell is the overlap: structures that are both **structurally concerning** and **unprepared for notification**. The dashboard’s stacked condition panel is an illustrative overlay — it does not come from a published ASCE crosstab — but it forces the right question: closing the EAP gap and funding rehabilitation are **complements**, not substitutes.
-
-Rehab money underscores the asymmetry. ASDSO’s non-federal rehabilitation need estimate sits at **$165.2 billion**, of which **$37.4 billion** is attributed to non-federal high-hazard potential dams. The High Hazard Potential Dam Rehabilitation Grant Program has been authorized far above what recent appropriations delivered; ASCE notes zero HHPD funding in FY2023 and FY2024 in its funding critique. EAPs are cheap relative to spillway rebuilds. That is exactly why an **18% residual** is hard to defend: the missing plans are not the billion-dollar projects.
-
-## How to read the dashboard without over-claiming
-
-Six panels answer different questions. The donut isolates the 82/18 national split for state-regulated high-hazard dams. The coverage trend shows the climb from 35% toward the plateau. Division gap bars and the gap-metric toggle switch between without-EAP **counts** and **shares** so a small division with a high rate does not hide behind a large division with more absolute dams. Ownership compare restates the CRS federal-versus-state cut beside the 2024 state print. Condition × EAP stacks the illustrative overlay. The state scatter plots inventory size against gap rate with bubble size for dams lacking plans.
-
-Two controls matter for interpretation. **Gap metric** changes whether rankings emphasize percentage or headcount. **Division** filters the division bars and state scatter so regional desks can isolate a belt without rewriting the national headline. Source notes under the charts mark which rows are published ASCE/CRS/FEMA figures and which are composites.
-
-## Caveats and what would move the 18%
-
-Several caveats should travel with every share of this piece. First, **hazard potential is not failure probability**; quoting high-hazard counts without that disclaimer invites scare headlines. Second, the **82% / 18%** figures are ASCE’s state-regulated framing citing ASDSO/NID program metrics — they are not an independent recount of every NID row in this article. Third, **division and state panels are desk composites** calibrated to the national residual; they preserve ordinal structure for charts and must not be cited as audited state dashboards. Fourth, **EAP “on file” is not the same as “exercised this year”**; stale plans and missing inundation maps can inflate apparent preparedness. Fifth, **federal and state EAP definitions and reporting clocks differ**, which is why ownership comparisons need year labels. Sixth, **condition assessments and EAP fields update on different cycles**, so any crosstab is a conceptual overlay unless built from a single NID extract dated the same day.
-
-What would move the headline? A NID public summary that publishes a current national with/without EAP count for all high-hazard dams (not only the state-regulated share); state program reports that retire the last low-coverage cohorts; restored HHPD and National Dam Safety Program appropriations that couple plan completion with rehabilitation; and exercise requirements that convert filed PDFs into practiced notification trees. Until then, the durable national fact pattern is this: **high-hazard dams number more than 16,700, state-regulated EAP coverage sits near 82%, and roughly one in six of those state-regulated high-hazard structures still lacks an emergency action plan.**
-
-## Sources and method notes
-
-Primary anchors are ASCE’s 2025 Dams infrastructure report card (inventory, EAP coverage, condition share, rehab needs, funding critique); the USACE National Inventory of Dams and FEMA’s NID overview pages; ASDSO state dam safety program framing; CRS Report R45981 on dam safety and the federal role (1999–2018 EAP trajectory; 2018 federal vs state shares); and FEMA P-608 on emergency action planning for state-regulated high-hazard potential dams (mid-2000s coverage context). Implied without-EAP headcounts follow from the published “more than 11,000” / “nearly 82%” pairing. Division and illustrative state rows are labeled composite in the data module and exist to visualize residual geography, not to replace live NID queries.`,
+**Rewritten December 23, 2026:** an earlier version showed regional gaps, state figures and a breakdown by condition that did not come from the inventory. They have been replaced with counts from it.`,
   },
   {
     id: "undergraduate-enrollment-versus-high-school-graduate-cohorts-2026",
@@ -1841,85 +1825,54 @@ Over FY2015–FY2025, FEMA **major disaster declaration counts** and **Public As
     id: "cdc-heat-related-deaths-versus-noaa-extreme-heat-days-2026",
     slug: "cdc-heat-related-deaths-versus-noaa-extreme-heat-days-2026",
     title:
-      "2,325 Heat Deaths in 2023: CDC Mortality Versus Contiguous U.S. Extreme-Heat Footprint",
+      "Charted: US Deaths Classed as Heat-Related Reached 2,325 in 2023",
     excerpt:
-      "CDC-coded heat deaths more than doubled from 1,069 in 1999 to 2,325 in 2023 as the share of Contiguous U.S. land with unusually hot summers widened. Post-2016 mean deaths (1,242) nearly double the earlier era (681).",
+      "The yearly count averaged 652 from 1999 to 2015 and 1,305 from 2016 to 2023, according to a 2024 study in JAMA.",
     category: "Global Systems",
     themeId: "heat-related-deaths-cdc",
     imageUrl:
-      "/images/global-systems-cdc-heat-related-deaths-versus-noaa-extreme-heat-days-2026-hero.png",
+      "/images/global-systems-cdc-heat-related-deaths-versus-noaa-extreme-heat-days-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic thumbnail with Contiguous U.S. heat silhouette and bold 2,325 heat-deaths callout in amber and rose, Visual Capitalist-style editorial art",
+      "Bar chart of US heat-related deaths rising to 2,325 in 2023",
     publishedAt: "2026-08-30T21:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "cdc-heat-related-deaths-versus-noaa-extreme-heat-days-2026",
     layout: "default",
-    content: `Death certificates and climate grids do not speak the same dialect, but they now point in the same direction. On the vital-statistics side, Howard and colleagues, writing in *JAMA* in August 2024, counted **2,325** U.S. deaths in **2023** with heat coded as an underlying or contributing cause — more than double the **1,069** recorded in **1999**. On the climate side, EPA’s Climate Indicators series (built from NOAA’s U.S. Climate Extremes Index) shows that a larger share of Contiguous U.S. land has been spending summer inside the historical upper tail of the temperature distribution, especially after the mid-2010s.
+    content: `In 2023, **2,325 deaths** in the United States were classed as heat-related, the most in a series that starts in 1999, according to a study published in JAMA in 2024. Over the 25 years it counts 21,518.
 
-The core question for this piece is deliberately narrow: **did U.S. heat-related mortality rise as Contiguous U.S. extreme summer heat became more geographically widespread?** The interactive dashboard above puts CDC-coded deaths beside the NOAA/EPA extreme-heat footprint, NWS Storm Data fatalities, five-year trailing means, and a pre-/post-2016 era comparison. The prose below walks the definitions, the dual trend, the joinpoint break, the agency gap, and the caveats that keep this from being a causal heat-wave epidemiology paper.
+## Year by year
 
-## What “heat death” and “extreme heat” mean here
+| Year | Heat-related deaths | Land with unusually hot summer highs | Land with unusually hot summer lows |
+| --- | ---: | ---: | ---: |
+| 1999 | 1,069 | 4.8% | 3.4% |
+| 2006 | 1,009 | 27.4% | 28.3% |
+| 2011 | 1,009 | 35.6% | 53.8% |
+| 2012 | 840 | 46.3% | 25.2% |
+| 2016 | 824 | 24.2% | 49.4% |
+| 2019 | 913 | 9.0% | 15.4% |
+| 2020 | 1,159 | 32.1% | 46.2% |
+| 2021 | 1,602 | 41.4% | 69.3% |
+| 2022 | 1,722 | 28.0% | 65.7% |
+| 2023 | 2,325 | 21.4% | 33.0% |
 
-CDC WONDER’s Multiple Cause of Death file is the mortality spine. Following Howard et al. and CDC MMWR QuickStats practice, a death counts when ICD-10 codes **P81 / P81.0** (environmental hyperthermia of newborn), **T67** (effects of heat and light), or **X30** (exposure to excessive natural heat) appear as underlying *or* contributing causes. Man-made heat (W92) is excluded. That definition is stricter than statistical “excess deaths during hot weeks” models — which often imply thousands of attributable deaths per year — and looser than counting only X30 as the single underlying cause.
+## Two periods
 
-Extreme heat, for the national footprint series, is not a single station’s day count. EPA Figure 1 / NOAA CEI Steps **1b** and **2b** measure the **percent of Contiguous U.S. land area** that experienced unusually hot summer **daily highs** and **daily lows** — “unusual” meaning the historical top decile for that location’s summer months. That is adjacent to, not identical with, a literal nationwide average of “days above the 95th percentile.” It is the public, annually updated national series that answers “how much of the Lower 48 sat in the extreme upper tail this summer?” We pair it with NOAA Climate at a Glance Contiguous U.S. **June–August maximum-temperature anomalies** (°F versus 1901–2000) as an intensity companion.
+The average was **652** deaths a year from 1999 to 2015 and **1,305** from 2016 to 2023. The study found no significant trend from 1999 to 2016, followed by increases of 16.8% a year from 2016 to 2023.
 
-| Year | CDC heat deaths | NWS heat fatalities | Hot summer highs (% CONUS) | Hot summer nights (% CONUS) | JJA Tmax anomaly (°F) |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| 1999 | 1,069 | 502 | 4.8 | 3.4 | +0.01 |
-| 2004 | 311 | 6 | 1.4 | 4.9 | −1.65 |
-| 2012 | 1,136* | 156 | 46.3 | 25.2 | +2.79 |
-| 2016 | 714* | 94 | 24.2 | 49.4 | +1.83 |
-| 2020 | 1,153 | 350 | 32.1 | 46.2 | +2.06 |
-| 2021 | 1,600 | 375 | 41.4 | 69.3 | +2.14 |
-| 2022 | 1,714 | 383 | 28.0 | 65.7 | +2.27 |
-| 2023 | 2,325 | 555 | 21.4 | 33.0 | +1.39 |
+## Deaths and hot summers
 
-\\*Estimated year in our annual module (rescaled to the JAMA 1999–2023 total of **21,518**); other table rows are disclosed anchors from JAMA, MMWR QuickStats, or USAFacts CDC citations. Full-year confidence flags live in the data file.
+The land figures come from an Environmental Protection Agency indicator covering the 48 contiguous states. Across the 25 years, deaths tend to be higher when more land had unusually hot highs (correlation 0.45) or lows (0.57). The link is loose: 2023 had the most deaths, but less of the country was unusually hot than in 2021 or 2022. A correlation between two series that both change over time does not show that one explains the other.
 
-## Two curves, one joinpoint
+## What this is not
 
-From **1999 through 2015**, mean annual CDC-coded heat deaths in our assembled series sat near **681**, while the mean share of Contiguous U.S. land with unusually hot summer highs averaged about **16%**. From **2016 through 2023** — the joinpoint Howard et al. identified in age-adjusted rates — mean deaths rose to about **1,242**, and the mean hot-highs footprint to about **26%**. Hot summer **nights** jumped even harder: era means move from roughly **22%** of CONUS to about **46%**.
+These are deaths classed as heat-related. They are not an estimate of all the additional deaths that hot weather causes.
 
-That night-time widening matters clinically. Days that never cool below the historical upper tail leave less recovery time for cardiovascular and renal stress, especially for older adults, outdoor workers, and people without reliable air conditioning. The dashboard’s dual-axis view and five-year trailing means show mortality and night-time extremes rising together even in years when daytime hot-highs footprint alone is not at a record (2023 is the clearest recent example: **2,325** deaths on a **21%** hot-highs footprint but still elevated nights and a warm summer anomaly).
+## Sources
 
-Correlation across the full 1999–2023 window is positive but imperfect — Pearson **r ≈ 0.60** between hot-highs footprint and CDC deaths in our module. Heat mortality is also a function of who is exposed, where, for how long, and with what housing and occupational buffers. A national footprint percentage cannot see a Phoenix mobile-home park or a Midwest harvest crew.
+[Howard and colleagues, "Heat-Related Deaths in the US," JAMA, 2024](https://jamanetwork.com/journals/jama/fullarticle/2822854); [EPA, high and low temperatures indicator data](https://www.epa.gov/system/files/other-files/2024-06/high-low-temps_fig-1.csv).
 
-## Why 2023 is not just “another hot summer”
-
-**2023** is the disclosed peak: **2,325** CDC-coded heat deaths, a **117%** rise versus 1999’s **1,069**, with age-adjusted rates climbing from **0.38** to **0.62** per 100,000 person-years in the JAMA letter. NWS Storm Data logged **555** heat fatalities the same year — also a modern high on that operational ledger, but still only about **24%** of the CDC tally.
-
-The gap is structural, not a rounding error. Storm Data captures deaths that local Weather Forecast Offices attribute to heat in hazard reports. NVSS captures what certifiers write on death certificates, including contributing-cause heat codes that never appear in a storm narrative. When desks quote “heat deaths,” they need to say which ledger they mean. The dashboard’s CDC-versus-NWS panel makes that agency gap visible on selected high-impact years.
-
-## Footprint terciles and the scatter story
-
-Grouping years into terciles by hot-highs footprint produces a clean gradient: cooler-footprint years average lower CDC deaths; hottest-footprint years average higher. The scatter panel (hot-highs % versus deaths, bubble size scaled to hot-night footprint, rose markers for post-2016) shows the same pattern without forcing a single regression through every heat-wave spike.
-
-**2011–2012** and **2006** sit as classic dual-stress years — wide hot footprints and elevated deaths. **2004** sits at the opposite corner: disclosed **311** deaths, a **1.4%** hot-highs footprint, and a **−1.65°F** summer Tmax anomaly. **2021–2022** cluster in the high-death, high-footprint quadrant with especially large night-time extremes (**69%** and **66%** of CONUS with unusually hot summer lows).
-
-## What NWS warnings do — and do not — add
-
-National Weather Service Excessive Heat Warnings and Heat Advisories are the public’s operational alarm system. A 2022 *Bulletin of the American Meteorological Society* analysis found roughly **112,000** unique heat-alert zone-days across 2010–2019, with median locations seeing about **2.3** alert days per year and hotspots approaching **25**. Those products are not yet published as a single, stable, annual national count comparable to CEI or NVSS, and issuance criteria vary by Weather Forecast Office. For that reason this post uses CEI footprint + Climate at a Glance anomalies as the climate exposure spine and NWS **fatality** statistics as the operational mortality companion — not a warning-count time series that would imply false precision.
-
-## Caveats that should travel with every chart
-
-**Undercount.** Multiple-cause ICD coding still misses deaths where heat was a precipitating stressor but never written on the certificate. Excess-mortality studies typically imply a larger burden than the coded tally.
-
-**Mixed confidence on annual CDC levels.** Anchors for **1999, 2004, 2018, 2020–2023** are disclosed from JAMA, MMWR, or USAFacts CDC citations. Other years in our module are estimated from NWS fatalities and CEI hot-highs share, then rescaled so the 1999–2023 sum equals the JAMA total of **21,518**. Trend direction is robust; exact non-anchor year levels are not litigable digit-by-digit.
-
-**Definition drift.** MMWR QuickStats (through 2020) uses P81.0; Howard et al. cite P81. Totals differ slightly by code choice. We flag sources rather than pretending one query string rules them all.
-
-**CEI is area, not person-days.** A percent-of-land metric weights empty high plains the same as dense metros unless you overlay population. Hot nights have expanded faster than hot days in several recent summers — a population-weighted exposure series would likely look worse, not better.
-
-**Adaptation cuts both ways.** Air-conditioning penetration, cooling centers, occupational rules, and heat-health warning systems should *reduce* deaths per unit of heat. Rising coded deaths alongside a wider extreme footprint therefore suggests exposure and vulnerability are outrunning adaptation on the national ledger — not that adaptation is absent.
-
-**2024–2025 provisional.** Final NVSS multiple-cause files lag. Do not treat 2023 as a permanent ceiling.
-
-## Bottom line for desks
-
-Yes — on the national series that matter for a dual chart, **heat-related mortality and Contiguous U.S. extreme-heat footprint both stepped up after the mid-2010s**, with **2023** setting the coded-death high at **2,325**. The rise is clearer in age-adjusted rates and in era means than in any single year’s scatter point. NWS Storm Data confirms directionally higher operational heat fatalities but captures only a fraction of certificate-coded burden. Use CEI / Climate at a Glance for the climate axis, CDC WONDER for the mortality axis, and keep the agency gap in the footnote.
-
-**Primary sources:** [CDC WONDER Multiple Cause of Death](https://wonder.cdc.gov/mcd.html); [Howard et al., JAMA 2024](https://jamanetwork.com/journals/jama/fullarticle/2822854); [CDC MMWR QuickStats](https://www.cdc.gov/mmwr/volumes/71/wr/mm7134a5.htm); [EPA High and Low Temperatures indicator](https://www.epa.gov/climate-indicators/climate-change-indicators-high-and-low-temperatures); [NOAA CEI](https://www.ncei.noaa.gov/access/monitoring/cei/); [NOAA Climate at a Glance](https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/); [NWS hazard statistics](https://www.weather.gov/hazstat/).`,
+**Rewritten December 23, 2026:** an earlier version showed annual death totals that, for most years, did not match any source. They have been replaced with the published figures.`,
     tags: [
       "heat mortality",
       "CDC WONDER",
@@ -3463,79 +3416,69 @@ The dashboard’s scatter view makes that geometry visible: fiscal years drift u
     id: "ucmr5-systems-over-epa-pfas-mcls-2026",
     slug: "ucmr5-systems-over-epa-pfas-mcls-2026",
     title:
-      "8% of U.S. Water Systems Sit Over a Federal PFAS MCL — Large Systems Hit 15%",
+      "Charted: About 8% of US Water Systems Tested Above a 2024 PFAS Limit",
     excerpt:
-      "EPA’s January 2026 UCMR 5 summary puts a weighted 8.0% of public water systems above an April 2024 PFAS MCL on sampling averages. Large systems run 15.3%. PFOA and PFOS drive almost all of it; state detection rates stretch from the mid-60s to the single digits.",
+      "EPA's July 2026 summary puts the national estimate at 7.8%, and 15.5% among large systems. PFAS were detected at 34.9% of systems tested.",
     category: "Global Systems",
     themeId: "pfas-public-water",
     imageUrl:
-      "/images/global-systems-ucmr5-systems-over-epa-pfas-mcls-2026-hero.png",
+      "/images/global-systems-ucmr5-systems-over-epa-pfas-mcls-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic water-treatment and pipe network with amber PFAS contamination points versus cyan clean flow, faint U.S. hotspot map overlay, Visual Capitalist-style editorial",
+      "Bar chart of water systems above a PFAS limit by system size",
     publishedAt: "2026-08-26T14:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "ucmr5-systems-over-epa-pfas-mcls-2026",
     layout: "default",
-    content: `Federal drinking-water standards for PFAS are no longer a proposal. The Environmental Protection Agency’s April 2024 National Primary Drinking Water Regulation set enforceable Maximum Contaminant Levels (MCLs) for PFOA and PFOS at **4.0 parts per trillion** each, plus limits for three additional PFAS and a Hazard Index mixture. The question that matters for utilities, state primacy agencies, and households is simpler than the rule text: **what share of monitored systems already sit above those lines on the national survey that was running while the rule was finalized?**
+    content: `In a national round of testing, an estimated **7.8%** of public water systems had at least one sampling location whose average was above a limit set in April 2024 for certain PFAS, a group of long-lasting industrial chemicals. The figure comes from the Environmental Protection Agency's July 2026 summary.
 
-EPA’s Fifth Unregulated Contaminant Monitoring Rule (UCMR 5) is that survey. Systems sampled for **29 PFAS** (and lithium) at entry points between 2023 and 2025. The January 2026 Data Summary — covering roughly **95%** of expected results, about **9,240** public water systems with full result sets at roughly **24,050** sampling locations — then compared location averages to the April 2024 MCLs for technical assistance. That comparison is **not** a compliance determination. Compliance will use running annual averages of quarterly compliance monitoring, and published deadlines still point to **2029** (with May 2025 signals that EPA may extend PFOA/PFOS timelines). Still, the averages are the best national preview of how large the “over the MCL” footprint already looks.
+## By size of system
 
-The dashboard above opens on the size-tier share of systems over any PFAS NPDWR MCL, then layers contaminant-specific rates, state detection concentration (≥UCMR minimum reporting level), co-occurrence curves, and a size-versus-rate scatter.
+| Size | Systems with full results | Above a limit | Share |
+| --- | ---: | ---: | ---: |
+| Large (over 10,000 people) | 4,277 | 662 | 15.5% |
+| Medium (3,300 to 10,000) | 5,077 | 419 | 8.3% |
+| Small (under 3,300) | 775 | 55 | 7.1% |
 
-## The headline is 8.0% — but size matters more than the average
+The sample includes only some of the smallest systems, so the national figure is weighted to reflect how many systems of each size exist.
 
-EPA’s Table 4 footer states three unique-system rates for systems with at least one sampling-location average above **any** of the regulated PFAS MCLs or the Hazard Index:
+## Which chemicals
 
-| System size (UCMR definition) | Systems with full results | Over any MCL | Share |
-| --- | --- | --- | --- |
-| Large (>10,000 people served) | 4,129 | 632 | **15.3%** |
-| Medium (3,300–10,000) | 4,427 | 382 | **8.6%** |
-| Small (<3,300, sample) | 684 | 50 | **7.3%** |
-| Weighted national estimate | — | — | **8.0%** |
+| Chemical | Large | Medium | Small |
+| --- | ---: | ---: | ---: |
+| PFOS | 12.2% | 6.0% | 5.8% |
+| PFOA | 11.0% | 5.4% | 4.4% |
+| Hazard Index | 1.1% | 0.6% | 0.5% |
+| PFHxS | 0.9% | 0.4% | 0.5% |
+| PFNA | 0.1% | 0.1% | 0.0% |
+| HFPO-DA (GenX) | 0.1% | 0.1% | 0.0% |
 
-The **8.0%** figure is not a simple average of the three percentages. EPA weights by the national SDWIS inventory of community and non-transient non-community systems so that the census of larger systems does not dominate the national story. The policy punch line is still the size gradient: **large systems are roughly twice as likely as small systems** in the reporting set to show at least one average above an MCL. That pattern matters for capital planning. Treatment trains, pilot studies, and rate cases concentrate where customer counts — and often industrial or military source footprints — are largest.
+PFOS and PFOA account for most of it. In May 2026 the agency proposed to keep the limits for those two, with an option for systems to take two more years, and to **rescind** the limits for PFHxS, PFNA, GenX and the mixture measured by the Hazard Index.
 
-## PFOA and PFOS carry almost the entire MCL footprint
+## Detection is much more common than exceedance
 
-Break the same Table 4 cut by compound and the hierarchy is stark. Across size tiers, roughly **8.9%** of systems with full results have a PFOS average above **4.0 ppt**, and about **8.0%** do for PFOA. Large-system PFOS and PFOA rates sit near **12%** and **11%**. By contrast, PFHxS over **10 ppt** is about **0.7%** overall; the Hazard Index about **0.8%**; PFNA about **0.1%**; HFPO-DA (GenX) about **0.03%** — three systems in the GenX large/medium cells combined in the January cut.
+PFAS were detected at 3,595 of 10,312 systems, or 34.9%. Detection means at least one result at or above the laboratory reporting level, which can be far below any limit. The highest shares among states with at least 20 systems tested:
 
-That split is why May 2025 agency language about reconsidering HFPO-DA, PFHxS, PFNA, and the Hazard Index — while keeping PFOA and PFOS as the core federal standards — maps onto occurrence, not just politics. In the UCMR 5 averages published so far, **the compliance problem is overwhelmingly a PFOA/PFOS problem**. The rarer MCLs still matter for the systems that hit them, but they do not move the national percentage.
+| State | Systems with a detection | Systems tested |
+| --- | ---: | ---: |
+| New Jersey | 65.7% | 265 |
+| Connecticut | 63.5% | 63 |
+| South Carolina | 55.2% | 165 |
+| Massachusetts | 54.8% | 263 |
+| Texas | 53.9% | 1154 |
+| Rhode Island | 51.7% | 29 |
+| North Carolina | 50.2% | 291 |
+| Florida | 47.7% | 409 |
 
-Contaminant rows can **double-count** systems that exceed more than one MCL. That is why the size-tier “any MCL” lines (15.3% / 8.6% / 7.3%) are the right unique-system denominators for the headline, while the compound rows answer “which chemical.”
+## What this is not
 
-## Occurrence by state is highly skewed — even before the MCL lens
+Being above a limit in this testing is not by itself a violation. Compliance is judged on running annual averages in later monitoring.
 
-EPA’s printed Data Summary does not publish a state-by-state MCL exceedance table. The UCMR 5 Data Finder can filter averages above MCLs by state, but a transparent national concentration story also needs a consistent occurrence metric. Compilations of the EPA occurrence text files (Plain Water Data’s PFAS Tracker among them) show that **any PFAS at or above the UCMR minimum reporting level** appears in about **34%** of tested systems nationally — far above the **8%** MCL-exceedance estimate — and that state detection rates diverge sharply.
+## Sources
 
-Among states with meaningful sample counts, New Jersey (~**65%**) and Connecticut (~**64%**) sit at the top of the detection-rate distribution. Massachusetts, South Carolina, and Texas cluster in the low-to-mid **50s**. Florida and Pennsylvania land in the mid-**40s**. At the other end, Mississippi (~**4%**), Hawaii (~**4%**), and Arkansas (~**6%**) show sparse detections in the same federal methods. California’s detection rate (~**33%**) is near the national average even though absolute detection counts are large because the tested denominator is large.
+EPA, Fifth Unregulated Contaminant Monitoring Rule [data summary](https://www.epa.gov/system/files/documents/2023-08/ucmr5-data-summary_0.pdf) (July 2026) and [occurrence data](https://www.epa.gov/system/files/other-files/2023-08/ucmr5-occurrence-data.zip); detection shares are our count from the raw results, leaving out lithium.
 
-Two caveats keep this panel honest. First, **detection ≥ MRL is not an MCL exceedance**. Many systems that “detect” PFAS sit below 4 ppt for PFOA/PFOS. Second, states differ in system-size mix and source-water portfolios; a high detection rate can reflect denser industrial history, AFFF use patterns, or simply more entry points in the sample. The dashboard’s concentration curve still shows the geographic punch: detections among larger tested states accumulate faster than a uniform share of systems would imply.
-
-## Mixtures are the rule, not the exception
-
-UCMR 5 also documents co-occurrence. EPA reports that **66%** of sampling locations with at least one PFAS ≥ MRL have **multiple** PFAS ≥ MRL. Table 5’s cumulative counts run from about **6,400** locations with ≥1 unique PFAS down through roughly **3,100** with ≥3 and about **1,100** with ≥6, with a thin tail out to **13** unique PFAS at a single location. Unique PWS counts track the same decay.
-
-For treatment design, mixtures matter as much as single-analyte peaks. Granular activated carbon, ion exchange, and high-pressure membranes behave differently across chain lengths; a system chasing PFOA alone may still need a design envelope for co-occurring shorter-chain acids that appear frequently above MRLs (PFPeA, PFHxA, PFBA, PFBS show up far more often as detections than as MCL exceedances).
-
-## What UCMR averages are — and are not — for compliance desks
-
-Three technical details from the Data Summary keep the chart from being misread as a violation list:
-
-1. **Ground-water locations** in UCMR 5 often contribute **two** semi-annual results to the average; surface-water locations contribute **four** quarterlies. Compliance RAAs under the NPDWR require four quarterlies at each sample point.
-2. Rounding follows the MCL significant-digit rules (for example, PFOA/PFOS averages ≥ **0.00405 µg/L** count as above **4.0 ppt**).
-3. Small systems serving fewer than 3,300 people appear as a **representative sample**, not a census — one reason EPA publishes the weighted **8.0%** national line.
-
-ASDWA’s implementation materials stress the same operational point state primacy agencies already live with: UCMR results can support initial monitoring conversations and public notice, but the enforceable path runs through compliance sampling, treatment decisions, and — for many systems — state revolving-fund and emerging-contaminant grant queues.
-
-## Policy clock: 2029, exemptions, and a narrowing chemical set
-
-The April 2024 rule gave systems until **2029** to meet the MCLs. In May 2025 EPA announced intent to **extend PFOA/PFOS compliance deadlines**, build a federal exemption framework, and **rescind/reconsider** the HFPO-DA, PFHxS, PFNA, and Hazard Index pieces. Until that rulemaking finishes — and until courts settle related challenges — the published MCLs remain the legal reference. Occurrence data already say where the capital stress concentrates: **large systems**, **PFOA/PFOS**, and **states with dense detection**.
-
-## Caveats worth keeping on the page
-
-The January 2026 cut is still **~95%** complete; final fall-2026 files can move counts. Tribal and territorial systems appear in occurrence files with small denominators that swing rates. State detection rankings use a different threshold than MCL comparisons and should not be pasted into a “percent over 4 ppt” sentence. Population served is not the same as system count: a 15% large-system exceedance rate covers far more people than a 7% small-system rate. And “over the MCL on a UCMR average” is an early warning, not a Safe Drinking Water Act violation today.
-
-Sources: EPA UCMR 5 Data Summary (January 2026, EPA 815-S-26-001); EPA UCMR 5 Data Finder and occurrence program pages; EPA PFAS NPDWR materials; ASDWA PFAS resources; Plain Water Data UCMR5 PFAS Tracker state occurrence compilation.`,
+**Corrected December 23, 2026:** the article now uses EPA's July 2026 figures in place of the January ones, adds the May 2026 proposed rules and ranks all states with enough systems.`,
     keyPoints: [
       "Weighted national estimate: 8.0% of PWSs with ≥1 average above a PFAS NPDWR MCL",
       "Large systems 15.3% vs medium 8.6% vs small 7.3%",
@@ -3983,72 +3926,58 @@ None of those caveats erase the joint reading: **aging-out volume fell, but not 
     id: "average-school-bus-age-versus-epa-clean-school-bus-awards-2026",
     slug: "average-school-bus-age-versus-epa-clean-school-bus-awards-2026",
     title:
-      "Mean School-Bus Age Fell to 8.3 Years — But EPA Clean Awards Still Cover Only 1.8% of the Fleet",
+      "Charted: Federal Money Has Been Awarded to Replace About 2% of US School Buses",
     excerpt:
-      "School Bus Fleet’s 2026 maintenance survey puts mean yellow-fleet age at 8.3 years, a full year below the 2022–23 peak of 9.3. EPA’s Clean School Bus Program had awarded almost $3 billion for more than 8,500 replacements by end of FY2024 — still under 2% of the 483,000-bus national stock, which remains roughly 90% diesel.",
+      "The Clean School Bus program had awarded more than 8,500 buses by the end of fiscal 2024. The average bus in a 2026 industry survey was 8.5 years old.",
     category: "Transport & Logistics",
     themeId: "school-bus-fleet-age",
     imageUrl:
-      "/images/transport-logistics-average-school-bus-age-versus-epa-clean-school-bus-awards-2026-hero.png",
+      "/images/transport-logistics-average-school-bus-age-versus-epa-clean-school-bus-awards-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic school-bus depot at night with aging yellow diesel buses behind a teal-lit electric bus and a dual-axis age-versus-awards motif",
+      "Bar chart of average school bus age by survey year",
     publishedAt: "2026-08-26T12:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization:
       "average-school-bus-age-versus-epa-clean-school-bus-awards-2026",
     layout: "default",
-    content: `The yellow bus is the largest mass-transit fleet in the United States that most households never think of as transit. Roughly **483,000** yellow school buses — the School Bus Fleet K-12 count for 2024–25 — move about **20 million** students on ordinary school days. For decades the stock has been overwhelmingly diesel. That is why the Environmental Protection Agency’s Clean School Bus (CSB) Program, funded with **$5 billion** over FY2022–2026 under the Infrastructure Investment and Jobs Act, was sold as a fleet-turning moment: replace the oldest, dirtiest coaches with zero-emission and clean buses, scrap the legacy engines, and clean the air around loading zones.
+    content: `The average yellow school bus in a trade magazine's 2026 survey was **8.5 years old**, up slightly from 8.3 in 2025. Meanwhile, the federal Clean School Bus program had awarded funding for more than **8,500 replacement buses** by the end of fiscal 2024.
 
-The interactive dashboard above asks the mean-age question the award press releases do not. **Did those awarded replacements move the national average fleet age, or is the yellow stock still a diesel tail?** The short answer uses two clocks. School Bus Fleet’s March 2026 maintenance-survey chart shows mean yellow-fleet age falling from a **9.3**-year plateau in 2022–23 to **8.3** years in the 2026 print — the lowest reading in at least fifteen years. EPA’s Fourth Report to Congress (FY2024) says the agency had awarded almost **$3 billion** to fund more than **8,500** bus replacements at over **1,200** districts by the end of that fiscal year. Divide 8,500 into 483,041 and you get about **1.8%** of the national stock. A program that is transformative for the districts that win it is still a thin slice of the national mean.
+## Age has moved within a narrow range
 
-## Two clocks: survey age and award volume
+| Year of survey | Average age (years) |
+| --- | ---: |
+| 2021 | 9.2 |
+| 2022 | 9.3 |
+| 2023 | 8.8 |
+| 2024 | 9.3 |
+| 2025 | 8.3 |
+| 2026 | 8.5 |
 
-Mean fleet age is a stock statistic. It rises when districts keep coaches longer than they buy new ones, and it falls when replacements — from any budget — outpace aging. School Bus Fleet’s annual maintenance survey asks operators for the average age of their yellow fleets. The March 2026 chart series reports **9.2** years in 2021, **9.3** in both 2022 and 2023, then **8.8**, **8.5**, and **8.3** in 2024–2026. That one-year drop from the peak is real in the survey frame. It is also small relative to a typical **16**-year service life that EPA CSB materials cite for school buses on the road.
+These come from School Bus Fleet's maintenance survey, which reflects the operators who answered. It is not a census of the national fleet, so changes of a few tenths of a year may not be meaningful.
 
-Award volume is a flow statistic. The first CSB rebate lottery (announced October 2022) selected on the order of **2,400+** buses and nearly **$1 billion**. The 2023 grant competition and 2023 rebate round pushed the cumulative total toward the **~8,500** / almost-**$3 billion** closeout in the FY2024 report. Electric share in those rounds ran roughly **90–97%**, depending on the opportunity. Deliveries lag awards: EPA’s own project-status language distinguishes tentative selection, funds awarded, and project complete, and selectees often keep a two-year window to align purchases with procurement calendars and utility interconnects.
+## The program is small next to the fleet
 
-## The arithmetic of a 1.8% replacement program
+The Environmental Protection Agency reports almost $3 billion awarded to more than 1,200 school districts. The more than 8,500 buses are about 1.8% of the 483,041 yellow buses that School Bus Fleet counted for 2024-25. Awarded buses are not all delivered.
 
-If every CSB-awarded bus replaced a sixteen-year diesel with a brand-new unit, the pure arithmetic drag on the national mean would be about **share × 16 years**. At 8,500 buses that is roughly **0.28** years — a few months on a mean near nine. The dashboard’s counterfactual panel adds that drag back onto the observed SBF series as a desk path, not as an EPA scenario. Even generously, CSB alone cannot explain a full year of observed mean-age decline. Local capital budgets, state clean-bus programs, contractor turnover, and ordinary retirement cycles all move the same average. CSB is visible in the award maps and in the districts that receive quiet electric coaches; it is not large enough, yet, to rewrite the national age distribution by itself.
+## States with the most awards
 
-That is the core tension of the brief. Award announcements correctly celebrate thousands of clean replacements and prioritized funding for low-income, rural, and Tribal districts. The national mean still behaves like a half-million-bus stock with a long diesel tail.
+| State | Awarded buses, at least | Fleet | Share of fleet, at least |
+| --- | ---: | ---: | ---: |
+| Arizona | 1,000 | 6,903 | 14.5% |
+| North Carolina | 1,000 | 10,713 | 9.3% |
+| Illinois | 1,000 | 26,403 | 3.8% |
+| California | 1,000 | 28,594 | 3.5% |
+| New York | 1,700 | 50,000 | 3.4% |
+| Texas | 1,000 | 45,745 | 2.2% |
 
-## Where the diesel tail still sits
+The agency gives these as "more than 1,000" and, for New York, "more than 1,700," so the shares are floors. Fleet counts are compiled by the magazine from state reports and are not all measured the same way.
 
-Industry and EPA materials still describe the national yellow fleet as on the order of **90%** diesel entering the CSB era, with propane, CNG, and battery-electric filling thin wedges. EPA notes that millions of students likely ride model-year **2010** or older coaches that predate the latest heavy-duty emission standards — and CSB scrappage rules generally require those older diesels to be destroyed rather than resold into another district. The dashboard’s age-band panel is an illustrative histogram consistent with means near 8–9 years and a ~16-year retirement horizon: a sizable **16+** year slice remains the policy target even as the survey mean drifts younger.
+## Sources
 
-NHTSA’s Fatality Analysis Reporting System (FARS) frames school-bus safety differently — crash involvement and passenger fatalities — but the same aging stock carries both the safety and the emissions stories. Cleaner powertrains do not automatically appear in FARS tables; they do appear in depot fuel mixes and in the CSB award dashboards. The emissions question is therefore mostly about which buses still idle outside elementary schools, not about whether yellow buses are “safe” in the crash sense.
+[EPA, Clean School Bus Program Fourth Report to Congress](https://www.epa.gov/system/files/documents/2026-04/420r25004.pdf); School Bus Fleet, [2026 maintenance survey](https://www.schoolbusfleet.com/articles/school-bus-maintenance-in-2026-costs-tech-workforce-gaps) and [K-12 transportation statistics](https://www.schoolbusfleet.com/news/k-12-student-transportation-statistics-2024-25).
 
-## Award rounds stacked, not evenly spread
-
-The CSB program is not a uniform national replacement rate. EPA’s FY2024 report notes that **New York** had received the greatest number of buses under CSB funding to date (more than **1,700**), with Arizona, California, Illinois, North Carolina, and Texas each above **1,000**. Application volume and grant competitiveness drive that concentration as much as fleet size. A curated state panel in the dashboard pairs awarded clean buses against yellow fleet stock: some large fleets (Texas, Florida, Pennsylvania) show modest award shares of state stock, while a few high-award states punch above their fleet weight. Concentration means the national mean can move slowly even while particular metros — New York City school districts appear repeatedly across rounds — transform depot by depot.
-
-| Metric | Value | Source frame |
-| --- | --- | --- |
-| Mean yellow-fleet age (2026 SBF survey) | 8.3 years | School Bus Fleet March 2026 chart |
-| Mean age peak (2022–23) | 9.3 years | Same SBF series |
-| National yellow buses (2024–25) | 483,041 | SBF K-12 statistics |
-| CSB replacements (end FY2024) | >8,500 buses | EPA Fourth Report to Congress |
-| CSB dollars awarded / reserved | Almost $3 billion | EPA Fourth Report |
-| CSB share of national stock | ~1.8% | Desk ratio |
-| IIJA CSB authorization | $5 billion (FY2022–26) | EPA program overview |
-| Typical service life cited | ~16 years | EPA CSB reports |
-| Diesel share (baseline) | ~90% | Industry / EPA carried |
-
-## What a falling mean does — and does not — prove
-
-A falling survey mean is good news for shop floors and for students who ride newer chassis. It does not prove that CSB caused the decline, and it does not prove that the diesel tail is gone. Survey respondents are not a census of every contractor and district; means can shift with who answers. Awards are not deliveries; deliveries are not yet a permanent fuel-mix print. And a one-year drop from 9.3 to 8.3 still leaves the average bus closer to mid-life than to scrap — especially if retirement ages for Type C/D coaches remain near the mid-teens in the same SBF surveys.
-
-The honest reading is joint causation. CSB is one of several replacement channels that accelerated after 2022. Its unique contribution is targeting prioritized districts and requiring scrappage of the oldest diesels — a distributional and environmental effect that mean age understates. Mean age, conversely, captures the whole stock, including fleets that never applied, lost the lottery, or are still waiting on chargers.
-
-## Caveats and reading rules
-
-Figures here are desk compilations from public EPA reports, press releases, and School Bus Fleet survey charts. Round-level bus counts can differ slightly across EPA tables as selectees withdraw, workplans adjust, and disbursements lag lottery announcements. State award panels mix EPA report callouts with third-party electric-school-bus trackers and should be read as concentration illustrations, not as a live download of the EPA awards map. The counterfactual “without CSB” age path assumes each awarded bus displaces a full service-life diesel; real replacement ages vary, and some CSB funds also cover infrastructure rather than chassis alone. Fuel-mix shares are carried industry approximations. None of these series is a substitute for EPA’s interactive awards tables or for a district’s own fleet inventory.
-
-## Bottom line for fleet planners and air desks
-
-Clean School Bus awards are large enough to change air quality and maintenance economics in winning districts, and small enough that the national mean age still mostly reflects ordinary capital cycles across a diesel-heavy stock. The 2026 survey mean of **8.3** years is a genuine softening of the age profile. The **~1.8%** CSB share of the yellow fleet is the reason that softening cannot be credited to federal awards alone. Until cumulative clean replacements climb from the low four figures into a much larger share of the half-million-bus stock — or until local replacement rates stay elevated for years — the national picture remains a younger average sitting on top of a persistent diesel tail.
-`,
+**Rewritten December 23, 2026:** an earlier version reported that average bus age had fallen to 8.3 years when the 2026 survey showed a rise to 8.5, and showed state figures that were wrong or invented. It has been replaced.`,
   },
   {
     id: "nurse-aide-turnover-versus-five-star-staffing-ratings-2026",
@@ -5736,77 +5665,68 @@ Still, the directional result is stable across EPA’s dashboard, EPIC’s natio
     id: "imls-library-visits-versus-electronic-circulation-2026",
     slug: "imls-library-visits-versus-electronic-circulation-2026",
     title:
-      "IMLS Library Visits vs E-Circulation: Visits Index 67, E-Circ 153 — and 7 States Where Both Fell",
+      "Charted: US Library Visits Fell in Every State as Digital Lending Rose in Most",
     excerpt:
-      "IMLS Public Libraries Survey data show national visits still near index 67 versus FY 2019 while electronic circulation sits at 153. In a 51-state desk panel, 38 states pair lower visits with higher e-circ; seven dual-decline states lost ground on both channels.",
+      "Visits per resident were 38% lower in fiscal 2023 than in 2019, while electronic circulation was 53% higher. Only Alaska and Arizona fell on both.",
     category: "Economics",
     themeId: "public-library-use",
     imageUrl:
-      "/images/economics-imls-library-visits-versus-electronic-circulation-2026-hero.png",
+      "/images/economics-imls-library-visits-versus-electronic-circulation-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic library doorway with warm interior light opposite a rising teal ebook glow and dual index curves, Visual Capitalist-style data editorial",
+      "Bar chart of library visits and electronic circulation by year",
     publishedAt: "2026-08-26T02:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "imls-library-visits-versus-electronic-circulation-2026",
     layout: "default",
-    content: `Public libraries are often narrated as either empty buildings or digital triumphs. The Institute of Museum and Library Services (IMLS) Public Libraries Survey (PLS) lets us test a sharper claim: **did physical visits fall while electronic circulation rose**, and **where did both channels drop together**?
+    content: `Visits per resident to U.S. public libraries were **38% lower** in fiscal 2023 than in fiscal 2019. Electronic circulation per resident, which counts loans of e-books, downloadable audio and other digital items, was **53% higher**.
 
-Indexed to FY 2019 (=100), the national desk reading for FY 2023 is stark. **Visits sit near index 67** — a recovery from pandemic troughs, but still far below the pre-COVID baseline of about **1.2 billion** annual visits. **Electronic circulation sits near index 153**, with benchmarking means around **1.68 items per person** versus **1.1** in FY 2019. Median e-circ per person in the IMLS FY 2023 research brief rose **84%** from FY 2018 (0.49 → 0.90). The dual-track chart in the dashboard above is the national story in one frame: a deep visit collapse and partial rebound on one axis; a steady digital climb on the other.
+Visits fell in all 50 states and the District of Columbia. Electronic circulation rose in 49 of those 51. Only **Alaska** and **Arizona** fell on both.
 
-A 51-jurisdiction desk panel (50 states + D.C.) classifies each place by those two indexes. **Thirty-eight** land on the substitution path — visits still below FY 2019, e-circ above it. **Seven** are dual-decline: both indexes below 100. Only a handful have restored visits at or above the 2019 baseline. That geography is the policy-relevant half of the question. National averages hide places where digital growth never offset the walk-in loss — and places where neither channel has come back.
+## The national path
 
-## What the PLS actually measures
+| Fiscal year | Visits per resident (2019 = 100) | Electronic circulation per resident (2019 = 100) |
+| --- | ---: | ---: |
+| 2018 | 103.5 | 85.6 |
+| 2019 | 100.0 | 100.0 |
+| 2020 | 58.1 | 122.3 |
+| 2021 | 33.0 | 132.1 |
+| 2022 | 52.5 | 138.2 |
+| 2023 | 62.5 | 153.0 |
 
-The PLS is a near-census of U.S. public library systems, collected with state library agencies. Core service fields include **library visits**, **physical item circulation**, and **electronic materials circulation** (e-books, downloadable audio, and related e-video), plus hours, programs, and staffing. Per-person rates use the population of the legal service area so large and small systems can be compared.
+In plain numbers, visits went from 3.95 to 2.47 per resident and electronic circulation from 1.1 to 1.68. Visits have been recovering since the 2021 low but remain well short of 2019.
 
-Two measurement notes matter for this post. First, **medians and means diverge**. The FY 2023 research brief emphasizes **medians** (overall median visits per person **2.8** in FY 2023, up from **0.4** in FY 2021; median e-circ **0.90**). Benchmarking tables and older findings reports often quote **national means** and totals — e.g., FY 2019’s **1.2 billion** visits and **1.1** electronic items circulated per person. Our indexes blend those disclosed anchors into a FY 2019 = 100 frame; they are desk composites, not a single IMLS published index series. Second, **fiscal years are not calendar years**. Libraries report on state-defined fiscal calendars; pandemic effects land in different PLS years depending on when a system’s year closed. FY 2020–FY 2021 are the trough for visits; FY 2022–FY 2023 are the rebound years.
+## The largest falls in visits
 
-Caveat: visit counts can include gate and door counter methods that differ across systems; electronic circulation depends on vendor reporting and how consortia attribute downloads. Cross-year comparisons are best read as directional, especially for small states.
+| State | Visits (2019 = 100) | Electronic circulation (2019 = 100) |
+| --- | ---: | ---: |
+| Hawaii | 38.3 | 153.7 |
+| California | 52.5 | 175.2 |
+| Delaware | 57.5 | 151.8 |
+| New Mexico | 57.7 | 142.9 |
+| Arizona | 58.3 | 87.6 |
+| Oregon | 58.9 | 158.1 |
+| Michigan | 59.4 | 149.7 |
+| Illinois | 59.8 | 151.3 |
+| Washington | 59.8 | 146.7 |
+| West Virginia | 60.4 | 141.9 |
 
-## The national dual track: collapse, rebound, and a permanent gap
+## The two that fell on both
 
-From FY 2018 through FY 2019, visits were high and e-circ was already rising from a low base. Then buildings closed. IMLS reports that **90%** of libraries temporarily closed buildings due to COVID-19 in FY 2020; that share fell to **15%** by FY 2022. Median visits per person cratered to **0.4** in FY 2021 before climbing to **2.5** (FY 2022) and **2.8** (FY 2023). Hours open largely returned toward pre-pandemic levels by FY 2023, especially in cities.
+| State | Visits (2019 = 100) | Electronic circulation (2019 = 100) |
+| --- | ---: | ---: |
+| Arizona | 58.3 | 87.6 |
+| Alaska | 72.0 | 92.2 |
 
-Physical circulation followed a related path: down in the trough, then back toward roughly **3.91** median items per person in FY 2023. Electronic circulation did not wait for reopenings. It rose every year in the brief’s window — suburban medians from **0.63** to **1.26**, city medians from **0.69** to **1.31**, with town and rural systems growing more slowly but still up.
+## Reading the figures
 
-The economic reading is not “libraries are dying” or “libraries went fully digital.” It is **path dependence with a gap**. Door traffic remains structurally below 2019 even after a strong two-year recovery. Digital borrowing is structurally above 2019 and still climbing. The **86-point gap** between visits index (~67) and e-circ index (~153) is the headline tension boards and state librarians are managing: buildings, staffing, and programs sized for in-person demand, plus license and platform costs sized for digital demand that did not reverse when doors reopened.
+The two measures are not interchangeable: a digital loan does not replace a visit for programs, computers or a place to sit. Fiscal years differ among states, and 2020 and 2021 include pandemic closures. The survey's public files include some estimated values where libraries did not report.
 
-## State quadrants: substitution, dual decline, and rare full recovery
+## Sources
 
-Classify each state by whether its FY 2023 visits index and e-circ index clear 100. Four cells appear:
+Institute of Museum and Library Services, [Public Libraries Survey](https://www.imls.gov/research-evaluation/surveys/public-libraries-survey-pls), with data files for [fiscal 2019](https://www.imls.gov/sites/default/files/2021-05/pls_fy2019_csv.zip) and [fiscal 2023](https://www.imls.gov/sites/default/files/2025-08/pls_fy2023_csv.zip). State and national ratios are ours, leaving out territories.
 
-| Quadrant | Rule (FY19=100) | States in panel | Story |
-| --- | --- | ---: | --- |
-| Substitution path | Visits &lt;100, e-circ ≥100 | 38 | Digital growth without full visit recovery |
-| Dual decline | Both &lt;100 | 7 | Neither channel back |
-| Full recovery+ | Both ≥100 | 4 | Visits restored and e-circ still up |
-| In-person only | Visits ≥100, e-circ &lt;100 | 2 | Walk-ins back; digital lag |
-
-The **substitution path** dominates — as the national indexes predict. Large coastal and Sun Belt systems (California, New York, Florida, Texas, Massachusetts, Washington, Oregon) combine soft visit indexes with strong e-circ indexes. That is consistent with dense broadband markets, OverDrive/Libby-style platforms, and patrons who learned remote borrowing in 2020 and kept the habit.
-
-The **dual-decline** cell is smaller but more alarming. In the desk panel it includes **Mississippi, West Virginia, Louisiana, New Mexico, Alabama, Arkansas, and Kentucky**. These are not identical library systems — some are rural-heavy, some face thin operating revenue per capita historically — but they share a pattern: visits remain deep below 2019 **and** electronic circulation never cleared the pre-pandemic bar on the index. Digital did not automatically substitute for closed buildings or reduced hours. Where connectivity, device access, or e-collection budgets are weak, the pandemic shock can leave **both** channels damaged.
-
-**Full recovery** is rare and concentrated in smaller Western and Plains states in this panel (Utah, Wyoming, North Dakota, South Dakota) — places where visit culture was already intense per capita and where the absolute digital market is smaller. **In-person-only** outliers (Alaska, Montana in the desk cut) restored visits while e-circ indexes still lag — a reminder that broadband and platform uptake are uneven even when buildings fill again.
-
-## Locale: cities and suburbs lead the digital climb
-
-IMLS locale codes (city, suburb, town, rural) show the digital gradient clearly. City and suburban systems posted the largest relative e-circ gains from FY 2018 to FY 2023. Rural e-circ in FY 2023 remained roughly **half** the city median rate in the brief’s framing. Visits recovered across all locales from the FY 2021 floor, but rural and town medians remain lower than city/suburb medians on both visits and e-materials.
-
-For public finance, that matters. State aid formulas and local millages often treat “library service” as a single good. The PLS says it is at least **two goods** with different geographies: in-building civic space and licensed digital content. Suburban systems can look “healthy” on e-circ while still fighting for visit-driven program attendance; rural systems can look “quiet” on apps while remaining essential physical infrastructure for homework, printers, and cooling centers.
-
-## Dual decline is not the same as low use
-
-A dual-decline label is about **change versus FY 2019**, not about whether a state has “good” libraries. Some dual-decline states still circulate materials and welcome visitors at meaningful absolute rates; they simply have not regained the 2019 combination of door counts and downloads. Conversely, a substitution-path state with visits index 60 and e-circ index 170 may be pouring money into e-content licenses while branch hours stay constrained.
-
-The dashboard’s dual-decline bars and regional stacks make the fiscal geography visible: the South carries most dual-decline counts in this panel; the Northeast and West are heavily substitution-path; the Midwest mixes strong Plains recoveries with industrial-state substitution. Policy that only celebrates national e-circ growth will miss the dual-decline cluster. Policy that only mourns visit losses will miss how thoroughly digital demand has rebased upward in high-connectivity markets.
-
-## Caveats, confidence, and what this desk does not claim
-
-State indexes are **desk composites** from PLS state ranking and services tables across overlapping years, not an official IMLS “visits vs e-circ index” product. Small states are noisier; D.C. is an outlier jurisdiction; imputation and nonresponse in the PLS, while historically low, still exist. Electronic circulation definitions have matured since IMLS began reporting the series more systematically around FY 2018, so early-year levels are less comparable than 2019→2023 changes.
-
-This post does not estimate welfare — whether a download substitutes for a visit one-for-one, or whether program attendance and Wi-Fi sessions should count as “use” alongside checkouts. It does not price OverDrive contracts or staff FTE against circulation mixes. It asks a narrower empirical question and answers it with disclosed IMLS levels plus an explicit analytical join: **nationally, visits fell and only partly recovered while e-circ rose; in most states those paths diverge; in seven, both indexes remain below the FY 2019 baseline.**
-
-For state librarians, mayors, and budget officers, the actionable cut is the quadrant — not a single national cheer or dirge. Where the substitution path holds, the capital question is how to fund buildings **and** digital licenses without pretending one replaced the other. Where dual decline holds, the question is harder: how to rebuild both the walk-in franchise and the digital one in places where neither bounced.`,
+**Rewritten December 23, 2026:** an earlier version said visits and electronic lending both fell in seven states. In all seven, electronic lending rose. The state figures had no source; this version is built from the survey files.`,
     tags: [
       "IMLS",
       "public libraries",
@@ -7825,84 +7745,58 @@ Sources:
     id: "blast-furnace-vs-eaf-steel-by-country-2026",
     slug: "blast-furnace-vs-eaf-steel-by-country-2026",
     title:
-      "Charted: China Still Makes ~90% of Its Steel via Blast Furnace — the US Is ~70% EAF",
+      "Charted: China Makes Most of Its Steel With Oxygen Converters, the US With Electric Furnaces",
     excerpt:
-      "Global crude steel remains about 71% blast-furnace / BOF. China’s BF share sits near 90% and India’s near 44%, while the US runs ~70% electric-arc and the EU-27 about 45% EAF — a route split that locks in residual process emissions far more than scrap slogans do.",
+      "Oxygen converters made 90.1% of China's steel in 2023, against 31.7% in the United States and 71.1% worldwide.",
     category: "Industry",
     themeId: "heavy-materials-carbon",
     imageUrl:
-      "/images/industry-blast-furnace-vs-eaf-steel-by-country-2026-hero.png",
+      "/images/industry-blast-furnace-vs-eaf-steel-by-country-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic split of amber blast-furnace glow versus teal electric-arc steel motifs over a faint world map",
+      "Bar chart of the oxygen converter share of steelmaking by country",
     publishedAt: "2026-08-23T12:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "blast-furnace-vs-eaf-steel-by-country-2026",
     layout: "default",
-    content: `Crude steel is not one process. It is two dominant industrial families — blast-furnace ironmaking paired with basic oxygen furnaces (BF/BOF), and electric-arc furnaces (EAF) melting scrap or direct-reduced iron — plus a long tail of national quirks such as India’s induction furnaces. worldsteel’s process tables still put the **BF/BOF family near 71%** of global crude output in the 2023–2024e window this desk uses [worldsteel WSIF 2024]. That share is sticky: China alone pours on the order of **one billion tonnes** of crude a year at roughly **89–90%** oxygen-converter route, while the United States has spent decades rebuilding capacity as **~70% EAF** [worldsteel WSIF 2024]. The emissions residual follows the route mix, not the press release.
+    content: `China made **90.1%** of its steel in oxygen converters in 2023. The United States made **68.3%** of its steel in electric furnaces. Worldwide, oxygen converters accounted for 71.1% and electric furnaces for 28.6%, out of 1,892 million tonnes.
 
-The interactive dashboard above separates a tonnage stack of BF versus EAF, a BF-share ladder, peer bars for China/India versus US/EU-27, a global route donut, an intensity path, and a scatter of BF share against residual process intensity. Treat the country figures as desk reconstructions aligned to worldsteel process magnitudes and IEA-style route intensities — planning geometry, not plant inventories.
+Oxygen converters are fed mainly with iron from blast furnaces, so the oxygen share is a close stand-in for the blast furnace route. It is not a direct measurement of it. Electric furnaces melt scrap, directly reduced iron or both.
 
-## Why route share is the emissions question
+## The largest producers
 
-IEA Iron and Steel Tracking puts typical **BF-BOF** near **2.0–2.3 tonnes of CO₂ per tonne of crude** when ore, coke, and converter steps are counted together [IEA Steel Tracking]. **Scrap-based EAF** on a mid-carbon grid often lands near **0.4–0.7 t/t**. Direct-reduced iron into an arc furnace sits between those poles and depends on whether the reductant is natural gas or hydrogen. Multiply those intensities by national route shares and the residual process ledger stops looking like a uniform “steel is dirty” smear. A tonne of US mini-mill product and a tonne of Chinese integrated flat product are not the same carbon object.
+| Country | Crude steel, million tonnes | Oxygen converter | Electric furnace |
+| --- | ---: | ---: | ---: |
+| China | 1,019.1 | 90.1% | 9.9% |
+| India | 140.8 | 43.6% | 56.4% |
+| Japan | 87.0 | 73.8% | 26.2% |
+| United States | 81.4 | 31.7% | 68.3% |
+| Russia | 76.0 | 65.1% | 32.0% |
+| South Korea | 66.7 | 70.5% | 29.5% |
+| Germany | 35.4 | 72.3% | 27.7% |
+| Türkiye | 33.7 | 28.4% | 71.6% |
+| Brazil | 31.8 | 76.2% | 22.5% |
+| Iran | 31.0 | 7.9% | 92.1% |
+| Italy | 21.1 | 14.2% | 85.8% |
+| Taiwan | 19.1 | 59.2% | 40.8% |
+| Mexico | 16.2 | 6.6% | 93.4% |
+| France | 10.0 | 59.2% | 40.8% |
 
-That is why this post leads with **BF share of crude**, not with absolute emissions inventories. Inventories mix scope choices, electricity factors, and captive power. Route share answers a simpler question: how much of each country’s steel still requires a blast furnace to exist at all? Until that share falls, residual process CO₂ has a floor.
+Russia and Brazil also report small amounts from other processes, so their two columns add to less than 100%. For the 27 countries of the European Union together, the split was 55.2% oxygen and 44.8% electric.
 
-## China and India still carry the blast-furnace mass
+## Why the route matters
 
-China’s crude output in this panel is about **1,019 Mt**, with BF/BOF share near **90.1%** [worldsteel WSIF 2024]. That is roughly **910 Mt** of blast-furnace-route steel in a single country — more than the entire crude output of the next several producers combined. India’s **140.8 Mt** at about **43.6%** BF adds another **~61 Mt** of BF-route crude; the majority of Indian crude (56.4%) already melts in electric and induction furnaces on worldsteel’s tables [worldsteel WSIF 2024]. Together, China and India account for roughly **three-quarters** of the BF tonnage in this country panel.
+The blast furnace route uses coal to turn ore into iron and generally emits much more carbon dioxide per tonne than melting scrap. A country's average also depends on what goes into its electric furnaces and how its power is generated, which these shares do not show.
 
-India’s mix is more complicated than China’s. A large induction-furnace sector melts scrap and sponge iron outside classic EAF statistics; worldsteel folds that secondary melt into its electric column. This desk keeps that fold-in for route comparison so the BF share remains comparable to oxygen-converter tables elsewhere. Even so, India is not an EAF economy in the US sense of scrap mini-mills: much of the electric share is coal-based DRI and sponge-iron feed rather than recycled scrap, and capacity additions still lean on blast furnaces as construction and auto demand grow.
+## The global mix does change
 
-Japan (**~74% BF**), South Korea (**~70%**), Brazil (**~76%**), and Germany (**~72%**) show that high BF shares are not only a China story [worldsteel WSIF 2024]. They are the signature of integrated flat-product complexes built around ore, coke, and continuous casting for automotive and appliance grades. Scrap-rich EAF systems struggle to match some of those metallurgical specs without expensive DRI or virgin iron units — which is why route transition is capital- and product-mix constrained, not just a scrap collection problem.
+The oxygen converter share was 74.3% in 2015, according to the same association's statistical yearbook, compared with 71.1% in 2023.
 
-## The US and EU sit on a different side of the furnace
+## Sources
 
-The United States produces about **81 Mt** of crude in this panel with **~68.3% EAF** [worldsteel WSIF 2024]. That is the opposite of China’s stack: most US tons already avoid the blast furnace. The residual BF share (~**32%**) concentrates in a handful of integrated works that still matter for certain sheet and plate markets. Türkiye (**71.6% EAF**) and Italy (**85.8% EAF**) look even more arc-heavy; Iran’s published mix is also EAF-dominant on worldsteel tables (92.1% electric) [worldsteel WSIF 2024].
+World Steel Association, [World Steel in Figures 2024](https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2024.pdf) and [Steel Statistical Yearbook 2017](https://worldsteel.org/wp-content/uploads/Steel-Statistical-Yearbook-2017.pdf).
 
-The **EU-27** aggregate sits mid-pack: roughly **126 Mt** crude, **44.8% EAF / 55.2% BF** [worldsteel WSIF 2024]. Germany and France pull the union toward BF; Italy and Spain pull toward EAF. Policy narratives that treat “European steel” as a single decarbonization object miss that internal split. A German blast furnace facing CBAM-era carbon costs is not the same asset as an Italian scrap mill on a cleaner power mix.
-
-| Economy | Crude (Mt) | BF / BOF share | EAF-family share | Desk intensity (t CO₂/t) |
-| --- | ---: | ---: | ---: | ---: |
-| China | 1,019 | 90.1% | 9.9% | 1.98 |
-| India | 141 | 43.6% | 56.4% | 1.26 |
-| Japan | 87 | 73.8% | 26.2% | 1.75 |
-| United States | 81 | 31.7% | 68.3% | 1.03 |
-| EU-27 | 126 | 55.2% | 44.8% | 1.46 |
-| Türkiye | 34 | 28.4% | 71.6% | 1.01 |
-| Germany | 35 | 72.3% | 27.7% | 1.67 |
-| Italy | 21 | 14.2% | 85.8% | 0.81 |
-
-Route shares are worldsteel process-table values for 2023 [worldsteel WSIF 2024]. The intensity column is a **route-weighted desk construct** (BF at 2.15 t/t, scrap-EAF at 0.55 t/t). It is not a national inventory. It exists to show order-of-magnitude: China’s residual intensity sits near **2 t/t**; the US near **1 t/t**; Italy below **0.9**. Route share does most of the work.
-
-## Global BF share barely budged this decade
-
-The intensity-path panel sketches a stubborn global picture. From 2010 through 2023e, **global BF share** in this construction stays in a band around **70–72%**. Average intensity drifts only modestly downward. Efficiency gains inside BF plants — better burden, PCI, waste-heat recovery — matter at the margin. They do not rewrite the arithmetic when China and peers keep adding or sustaining BF tons while EAF growth elsewhere is smaller in absolute mass.
-
-That stickiness is the residual-emissions punchline. Even if every scrap-EAF mill in the OECD ran on near-zero-carbon power tomorrow, **most of the world’s steel would still be BF-route**. Process emissions from reduction chemistry would remain. Hydrogen DRI, CCUS on blast furnaces, and ore-grade shifts are the levers that move the BF residual; recycling slogans alone do not.
-
-## What residual process emissions mean for buyers and policymakers
-
-For auto OEMs, appliance makers, and construction buyers writing embodied-carbon specs, **country of melt plus route** beats generic “green steel” labels. A coil melted in an Italian EAF on a relatively clean grid is not interchangeable with a BF coil from a high-coke integrated works, even if both meet mechanical specs. Procurement that ignores route share will mis-rank suppliers.
-
-For policymakers, the peer contrast is the policy map. Jurisdictions with **EAF-majority** fleets (US, Türkiye, Italy) can chase grid decarbonization, scrap quality, and DRI bridging for grades that need virgin iron. Jurisdictions with **BF-majority** fleets (China, Japan, Korea, Germany, Brazil) face furnace replacement cycles measured in decades and ore/coke logistics that do not vanish because a carbon border exists. India’s mixed stack needs both: secondary melt growth *and* a plan for the BF and coal-DRI base that still supplies half-plus of crude.
-
-Carbon border adjustments and product standards that treat all steel identically will hit the BF economies hardest in trade terms — which may be intended — but will not by themselves retire Chinese or Indian blast furnaces serving domestic construction. Domestic demand, scrap availability, and capital cost of greenfield EAF or DRI-EAF do that.
-
-## Caveats and how to read the numbers
-
-**Crude tonnages** follow worldsteel-order magnitudes for ~2023–2024e and will revise with later yearbooks. **Process shares** map oxygen-converter output to BF/BOF and EAF (+ induction where noted) to the EAF family; open-hearth remnants are negligible in modern tables. India’s IF share is an analytical fold-in, not a claim that induction equals scrap-EAF metallurgy. **Process Mt** and **intensity** use fixed IEA-style factors (2.15 / 0.55 t/t) and ignore country-specific grid factors, captive power, and DRI reductant mixes — so absolute Mt are directional. Russia and Iran rows are marked carried where disclosure quality is thinner. EU-27 is an aggregate for peer comparison and is not double-counted in the country table. This is **not** a UNFCCC inventory submission.
-
-## What to watch next
-
-Three signals will move BF share of crude from here. First, **China’s EAF share**: even a few percentage points on a billion-tonne base rearrange global BF mass more than large EAF gains in mid-size producers. Second, **India’s capacity mix** — whether new blast furnaces or scrap/DRI-EAF absorb the next hundred megatonnes of demand. Third, **European BF relining and closures** under carbon costs: Germany’s integrated fleet is the EU’s swing factor. Scrap prices, ore grades, and hydrogen DRI project FIDs are the market tapes underneath those three.
-
-The blast furnace is not a historical footnote. It still makes roughly **seven of every ten tonnes** of global crude (71.1% in 2023), and closer to **nine of ten** in China [worldsteel WSIF 2024]. The United States and parts of Europe prove that EAF-majority systems are possible where scrap, power, and product mix allow it. Until Asia’s BF share falls in absolute tonnes — not just in speeches — residual process emissions in steel will remain a geography of furnaces, not a uniform industry average.
-
-Sources:
-[worldsteel WSIF 2024]: worldsteel — World Steel in Figures 2024, Crude steel production by process 2023 (world 71.1% oxygen / 28.6% electric; China 90.1%; India 43.6%; Japan 73.8%; South Korea 70.5%; Brazil 76.2%; Germany 72.3%; US 68.3% EAF; EU-27 44.8% EAF; Türkiye 71.6%; Italy 85.8%; Iran 92.1%). https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2024.pdf
-[IEA Steel Tracking]: IEA — Iron and Steel Technology Roadmap / Tracking report, route intensities. https://www.iea.org/reports/iron-and-steel
-`,
+**Corrected December 23, 2026:** the chart in an earlier version showed wrong shares for India, Mexico and Iran, included Vietnam, for which the source gives no split, and showed an emissions series with no source. The article also said the global share had held at 70 to 72% since 2010, which was wrong. These have been corrected or removed.`,
   },
   {
     id: "egg-price-shocks-and-pass-through-2026",
@@ -8760,99 +8654,49 @@ The through-line is simple enough to print on a briefing slide: **in five years,
     id: "us-housing-permits-vs-household-formation-2026",
     slug: "us-housing-permits-vs-household-formation-2026",
     title:
-      "Charted: The US Authorized 0.94 Housing Units per Net New Household in 2024",
+      "Charted: US Homebuilding Permits Trailed Household Growth From 2019 to 2024",
     excerpt:
-      "Census BPS permits lagged HVS household growth again in 2024. San Francisco’s sample ratio sits near 0.42; several Sun Belt metros clear 1.0 — but the national stock still needs replacement on top of net demand.",
+      "Permits covered 9.26 million homes while households rose by 10.50 million, a gap of about 1.23 million.",
     category: "Economics",
     themeId: "housing-permits-supply",
     imageUrl:
-      "/images/economics-us-housing-permits-vs-household-formation-2026-hero.png",
+      "/images/economics-us-housing-permits-vs-household-formation-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic hero with dual permit-versus-household bars and a bold 0.94 permits-per-net-household callout",
+      "Bar chart of homes permitted against households added",
     publishedAt: "2026-08-24T12:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "us-housing-permits-vs-household-formation-2026",
     layout: "default",
-    content: `Mortgage rates get the headlines. Permit tallies get the monthly press release. Household formation — the actual headcount of new dwelling demand — usually gets neither. That omission matters. In **2024**, Census Building Permits Survey (BPS) authorized roughly **1.47 million** privately owned housing units while the Housing Vacancy Survey path, as tabulated by Harvard’s Joint Center for Housing Studies, shows about **1.56 million** net new households. The ratio is **0.94 authorized units per net household** — still below one, and further below a replacement-aware benchmark near **1.2** once demolitions and other stock losses are acknowledged.
+    content: `From 2019 to 2024, the United States issued permits for **9.26 million** homes while the number of households rose by **10.50 million**. That is 0.88 permits for each added household, a shortfall of about 1.23 million.
 
-The dashboard above is built for that ratio, not for a single month’s seasonally adjusted annual rate. Toggle **National ratio**, **Cumulative gap**, **Metro ladder**, **Metro scatter**, **Structure mix**, and **Region stack**. Filter metros by Census region, sort by lowest ratio or largest unit gap, and stretch the national series back to 2015 when you want the pre-surge baseline. The question is simple: **is the permit pipeline keeping up with the people who need roofs?**
+## Year by year
 
-## Why permits-per-household is the right scoreboard
+| Year | Homes permitted (thousands) | Change in households (thousands) |
+| --- | ---: | ---: |
+| 2015 | 1,183 | 1,716 |
+| 2016 | 1,207 | 1,093 |
+| 2017 | 1,282 | 986 |
+| 2018 | 1,329 | 2,018 |
+| 2019 | 1,386 | 1,603 |
+| 2020 | 1,471 | 3,056 |
+| 2021 | 1,737 | 691 |
+| 2022 | 1,680 | 1,706 |
+| 2023 | 1,511 | 1,914 |
+| 2024 | 1,478 | 1,525 |
+| 2025 | 1,432 | 1,047 |
 
-Starts and completions lag permits. Existing-home sales recycle the same walls. Vacancy rates move for reasons that include second homes, short-term rentals, and measurement revisions. None of that replaces a stock-flow identity: over a multi-year window, **net new households need net new housing units**, plus replacement for units lost to demolition, disaster, and conversion out of residential use.
+Single years swing widely because the household figures come from a sample survey. The change was 3,056 thousand in 2020 and 691 thousand in 2021. Totals over several years are more dependable than any one of them.
 
-BPS counts **authorized** units in permit-issuing places — a forward signal, not a certificate of occupancy. HVS household totals are survey-based and revised when independent housing-unit controls update. ACS 1-year household estimates at the metro scale carry sampling error that can swamp a single year’s change in smaller markets. Treat the national ratio as a **directional scoreboard** and the metro ladder as a **rank-order diagnostic**, not as audited deed counts.
+## Reading the gap
 
-Still, directionally the scoreboard has been unkind. From **2019 through 2022**, JCHS puts average annual household growth near **1.93 million**. Permits rose too — peaking near **1.74 million** authorized units in **2021** — but not enough to erase the gap. By **2023–2024**, household growth cooled to **1.61 million** and **1.56 million**, while permits settled near **1.47–1.48 million**. The ratio improved from the deep-surge lows near **0.7**, yet never reclaimed a durable surplus.
+A permit is not a finished home, and some homes replace ones that were demolished, so new supply available to added households is smaller than the permit count in some ways and later in others. Household formation also depends on housing costs: people who cannot afford a home may not form a separate household, so the count is not a pure measure of need. This comparison is national and says nothing about particular cities.
 
-## The national path since the surge
+## Sources
 
-Open the **National ratio** panel. Twin bars show authorized units and net household growth in thousands; the teal line is the ratio. Before the pandemic, the United States was already skating near or under 1.0 in several years. The surge years punched the denominator. **2020** and **2021** combined hot headship with strong immigration and remote-work reshuffling; permits recovered from the April 2020 trough but could not fully match the household pulse.
+U.S. Census Bureau, [Building Permits Survey annual data](https://www.census.gov/construction/nrc/xls/permits_cust.xlsx) and [Housing Vacancy Survey monthly household estimates](https://www.census.gov/housing/hvs/data/histtab13.xlsx). Household change is the difference between annual averages of the monthly estimates.
 
-The **Cumulative gap** panel sums annual permit-minus-household residuals from the selected start year. On the **2019–2024** window used in the headline stack, the running gap sits near **−920 thousand** units — almost a million authorized units “short” of net household growth before any replacement add-on. That is not the same as a realtor.com-style cumulative shortage since 2012; it is a narrower statement about **this** six-year vintage of flow imbalance.
-
-A replacement-adjusted reading is harsher. Housing analysts often budget **250–300 thousand** units per year nationally for demolitions and other losses — roughly **0.2%** of a ~145 million unit stock. Adding that to net household growth implies a permit (or completion) need closer to **1.8–1.9 million** in a 1.56-million-household year. Against that **~1.2** benchmark, 2024’s **0.94** ratio is not a near miss; it is a structural shortfall that rents and prices eventually price in.
-
-## Which metros sit furthest below replacement?
-
-National averages hide local extremes. The **Metro ladder** ranks a sixteen-metro sample by authorized units per net household over a recent multi-year window that pairs BPS CBSA annuals with ACS household change. **San Francisco–Oakland–Berkeley** prints near **0.42** — fewer than half a permitted unit per net new household. **Boston**, **Los Angeles**, **New York**, and **San Diego** cluster in the **0.49–0.59** band. These are not slow places in absolute permit volume; New York still authorizes tens of thousands of units. They are slow **relative to the household flow they actually experience**, once migration, headship, and international arrivals are netted.
-
-Sun Belt metros tell a different story. **Dallas**, **Houston**, **Austin**, **Charlotte**, and **Raleigh** clear **1.0** on the sample ladder, with Raleigh near **1.18**. That does not mean those markets feel “oversupplied” to renters — vacancy and absorption still matter — but it does mean the **permit response** is closer to measured household growth than the coastal constraint markets.
-
-The **Metro scatter** makes the geometry explicit: household growth on the x-axis, permits on the y-axis, bubble size scaled to rental vacancy. Points below the 1:1 diagonal under-permit relative to net demand. Coastal metros hug the lower-right or mid-right with subdued y-values; Texas and Carolinas sit closer to or above the diagonal with larger absolute volumes.
-
-| Metro (short) | Permits / net HH | Region | Rental vacancy (proxy %) |
-| --- | ---: | --- | ---: |
-| San Francisco | 0.42 | West | 5.8 |
-| Boston | 0.49 | Northeast | 4.1 |
-| Los Angeles | 0.55 | West | 4.6 |
-| New York | 0.58 | Northeast | 3.9 |
-| Seattle | 0.66 | West | 6.2 |
-| Chicago | 0.77 | Midwest | 6.0 |
-| Phoenix | 0.92 | West | 8.4 |
-| Dallas | 1.03 | South | 9.2 |
-| Austin | 1.09 | South | 10.5 |
-| Raleigh | 1.18 | South | 7.6 |
-
-Vacancy is not a perfect inverse of the ratio — Phoenix and Austin can clear higher vacancies while still permitting near household growth because prior boom years overshot and because single-family greenfield pipelines behave differently from urban infill. But the coastal cluster’s combination of **sub-0.7 ratios and mid-single-digit rental vacancies** is the textbook underbuilding signature.
-
-## Structure mix: apartments helped, then cooled
-
-The **Structure mix** panel tracks the share of authorized units in 1-unit, 2–4, and 5+ buildings. Multifamily’s share climbed into the mid-30%s around **2022–2023** as apartment developers raced to meet pandemic-era demand and cheap pre-rate-hike financing. By **2024**, the mix eased as multifamily starts rolled over — JCHS notes multifamily starts down sharply even while rents remained elevated. Single-family regained share, but not enough volume to close the national household gap.
-
-That composition shift matters for the metro ladder. Coastal underbuilders often rely on **5+** product because land and entitlement favor vertical delivery; when multifamily capital stalls, their ratios worsen first. Sun Belt metros can substitute **1-unit** subdivisions on the fringe. The national pie for **2024** still shows roughly **three-fifths** single-family and about **one-third** 5+ — a reminder that “housing supply” is not one industrial process.
-
-## The South still writes most of the permits
-
-Open **Region stack**. The South’s share of authorized units sits near **55%** of the 2024 national total in this dataset — a continuation of a long geographic reallocation of construction. Northeast and Midwest volumes are smaller in absolute terms and often serve slower household growth; West permits are larger than the Northeast but still insufficient for several Pacific metros’ household tallies.
-
-Geography therefore splits into two policy problems that look alike in national media and diverge in data:
-
-1. **Constraint metros** (coastal CA, Boston, parts of NY) — ratios far below 1.0, limited lots, long entitlement clocks, and political resistance to density where jobs already are.
-2. **Throughput metros** (Texas triangle, Carolinas, parts of Arizona) — ratios near or above 1.0, but infrastructure, insurance, and water constraints can still bind, and cumulative national shortages do not vanish just because Dallas clears parity.
-
-Sorting the ladder by **largest unit gap** rather than lowest ratio elevates the biggest absolute shortfalls — New York and Los Angeles can outrank a smaller metro with a worse ratio simply because tens of thousands of households are involved.
-
-## Caveats, measurement traps, and what the ratio cannot say
-
-Several traps deserve equal billing with the headline.
-
-**Permits are not homes.** Cancellation, multi-year build times, and manufactured housing outside the BPS frame all wedge authorization from occupancy. Completions series and Master Address File-based unit counts (where available) are better for stock accounting; permits remain the best high-frequency **intent** signal.
-
-**Household surveys disagree.** ACS, HVS, and AHS can differ by hundreds of thousands of households in a given year. JCHS emphasizes trailing averages for good reason. This post leans on the HVS/JCHS national path for the headline and ACS for metro change; swapping survey vintage would move point estimates without erasing the coastal-vs-Sun-Belt rank order in most published comparisons.
-
-**Metro definitions drift.** CBSA boundary updates and ACS margins of error mean a 0.42 vs 0.49 gap between San Francisco and Boston should be read as **both badly under 1.0**, not as a precise horse race.
-
-**Replacement is local.** Fire, flood, and teardown intensity vary. A national 1.2 benchmark overstates need in slow-teardown metros and understates it after disasters.
-
-**Demand is not destiny.** Some household growth is itself a function of rents and vacancies — people double up when units are scarce. Underbuilding can suppress measured household formation, which **improves** the apparent ratio while worsening welfare. The 2019–2022 surge showed the opposite: when incomes and preferences allowed, headship jumped and the ratio collapsed.
-
-## What to watch next
-
-Three prints will tell whether 2024’s 0.94 was a floor or a plateau. First, **BPS annual 2025** — whether authorized units hold near 1.45–1.50 million or slip as multifamily financing stays expensive. Second, **HVS household change** — JCHS already flags a further slowdown toward a **~1.26 million** annual pace into early 2025 as immigration and demographics cool; a softer denominator can lift the ratio even without a construction boom. Third, **metro ACS releases** — watch whether coastal ratios stay pinned below 0.6 while Sun Belt vacancies normalize from their post-boom highs.
-
-For desks that usually frame housing as a mortgage-credit story, the permits-per-household scoreboard is a useful discipline. Credit conditions explain who can buy the marginal unit. **Authorization versus household formation** explains whether the unit exists at all — and which metros remain furthest below replacement when the national average looks almost fine.
-`,
+**Rewritten December 23, 2026:** an earlier version showed city and regional figures that did not match Census data. They have been removed and the national series rebuilt.`,
   },
   {
     id: "us-cyber-insurance-premiums-vs-incurred-losses-2026",
@@ -8937,85 +8781,52 @@ The actionable briefing is therefore three numbers and one caveat: **$7.08B** do
     id: "us-counties-with-no-local-news-outlet-2026",
     slug: "us-counties-with-no-local-news-outlet-2026",
     title:
-      "Charted: 1,737 U.S. Counties Have Zero or One Local News Outlet",
+      "Charted: 212 US Counties Have No Local News Outlet",
     excerpt:
-      "Medill’s 2025 State of Local News census finds 212 counties with no locally based news source and 1,525 with only one — about 50 million people with limited or no local news. Zero-outlet deserts are up from ~150 in 2005; newspaper-only thin counties now hold 88 million residents.",
+      "Another 1,525 counties have only one, according to Medill's 2025 count. Almost 50 million people live in places with little or no local news.",
     category: "Politics",
     themeId: "local-information",
     imageUrl:
-      "/images/politics-us-counties-with-no-local-news-outlet-2026-hero.png",
+      "/images/politics-us-counties-with-no-local-news-outlet-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic map of U.S. counties with amber empty-masthead motifs marking news deserts and sparse local outlets",
+      "Bar chart of people in counties with little local news in four states",
     publishedAt: "2026-08-23T22:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "us-counties-with-no-local-news-outlet-2026",
     layout: "default",
-    content: `Local news is not evenly thin. It is **missing in some counties and hanging by a single masthead in many more**. Northwestern Medill’s State of Local News 2025 county-by-county census counts **212** U.S. counties with **zero** locally based news outlets and **1,525** with **only one** — typically a weekly newspaper [Medill 2025]. Together that is **1,737** limited-access counties and roughly **50 million** people living with limited or no local news under Medill’s all-outlet definition.
+    content: `In 2025, **212 U.S. counties** had no local news outlet and another **1,525** had only one, according to the Medill School's State of Local News report. Almost 50 million people live in those counties.
 
-Twenty years earlier, Medill puts the zero-outlet count near **150**. On a separate newspaper-only lens, people living in counties with zero or one newspaper rose from about **37 million in 2005** to more than **88 million in 2025** [Medill 2025]. The dashboard above toggles those frames, filters states by region, and walks the risk funnel from one-outlet counties into Medill’s watch list.
+## More counties with nothing
 
-## Scoreboard: deserts, single-source counties, and people
+| Year | Counties with no local news outlet |
+| --- | ---: |
+| 2005 | about 150 |
+| 2024 | 206 |
+| 2025 | 212 |
 
-| Cut | Year | Metric | Value |
-| --- | ---: | --- | ---: |
-| All outlets | 2025 | Zero-outlet counties | **212** |
-| All outlets | 2024 | Zero-outlet counties | **206** |
-| All outlets | 2005 | Zero-outlet counties | **~150** |
-| All outlets | 2025 | One-outlet counties | **1,525** |
-| All outlets | 2025 | Limited-access counties (0+1) | **1,737** |
-| All outlets | 2025 | People with limited/no local news | **~50M** |
-| Newspapers only | 2005 | People in 0–1 newspaper counties | **~37M** |
-| Newspapers only | 2025 | People in 0–1 newspaper counties | **~88M** |
-| Watch list | 2025 | Counties >40% desert risk / 10y | **250** |
-| Rural share | 2025 | Deserts in USDA rural counties | **~80%** |
+Since 2005, close to 3,500 newspapers have vanished, a net loss of 3,400 after new ones are counted. Almost 80% of the counties without news are predominantly rural.
 
-The headline is not that every American lost a paper. It is that **access collapsed into a two-tier map**: metro and college towns still host stacks of outlets, while large stretches of the county map run on one weekly — or none.
+## Where the most people are affected
 
-## Zero-outlet deserts keep rising
+| State | People in counties with zero or one outlet |
+| --- | ---: |
+| Georgia | 5.0 million |
+| Texas | 4.0 million |
+| North Carolina | 2.9 million |
+| Kentucky | 2.38 million |
 
-Medill’s desert count moved from **206 in 2024** to **212 in 2025**. That is not a mass chain wipeout of the 2010s style. Recent desert creation often traces to **small independents and thin chains** closing the last paper in a county — Medill cites examples such as Mississippi weeklies shut by a small owner group, Indiana’s Chesterton Tribune going dark again, and New Hampshire’s Eagle Times leaving Sullivan County without a local source.
+These are the four states the report names. In Mississippi, 72% of people live in a county with limited access to local news.
 
-UNC Hussman’s Expanding News Deserts work framed the same geography through the 2000s and 2010s: newspaper exits clustered where advertising bases were already thin. Medill’s 2025 print shows the **endpoint of that path** under a wider outlet definition that still cannot fill the holes digital startups leave in rural counties.
+## What may come next
 
-## One-outlet counties are the larger political map
+Medill's watch list identifies 249 counties with more than a 40% likelihood of losing their only news source within ten years. That is a model estimate, not a count of closures.
 
-Deserts get the metaphor. **One-outlet counties are the bigger population story.** At **1,525** counties, they outnumber deserts roughly **seven to one**. Medill notes the remaining source is usually a **weekly**, not a seven-day metro. That means a single ownership change, print-frequency cut, or retirement without succession can tip a county into desert status.
+## Sources
 
-The watch list makes that explicit: **250** one-outlet counties carry a modeled **>40%** chance of becoming deserts within a decade (Medill / Spiegel Research Center) [Medill 2025]. The funnel in the dashboard is the policy-relevant stack — not just “how many are empty now,” but “how many are one failure away.”
+[Medill Local News Initiative, The State of Local News](https://localnewsinitiative.northwestern.edu/projects/state-of-local-news/2025/report/), 2025 edition.
 
-## Where the people are: Georgia, Texas, North Carolina, Mississippi
-
-County counts and people counts diverge. Medill reports that the most residents in zero- or one-source counties live in **Georgia (~5 million)**, **Texas (~4 million)**, and **North Carolina (~2.9 million)**. **Mississippi** stands out on **share**: about **72%** of residents live in limited-access counties.
-
-That geography matters for politics because **statehouses, school boards, and sheriffs** in those counties often face thinner routine scrutiny. It is not an argument that voters are uninformed about national cable news. It is an argument that **local accountability journalism** — court calendars, zoning, hospital consolidations, water boards — is scarcer where the masthead count hits zero or one.
-
-## Rural deserts, urban newspaper losses
-
-Almost **80%** of news deserts sit in counties USDA classifies as predominantly rural [Medill 2025]. Digital startups do not mirror that map: Medill finds standalone and network digital sites concentrated in **more affluent, higher-education counties**, the demographic opposite of deserts. Broadband gaps compound the problem — in desert counties, Medill cites FCC data showing **less than half** of residents, on average, can reach the fastest terrestrial speeds, and in **20%** of deserts fewer than **10%** can.
-
-Yet the **raw newspaper death count** since 2005 is still heavily urban and suburban. Medill’s twenty-year newspaper path puts nearly **70%** of vanished papers in predominantly urban counties, with a quarter of losses in just ten metro areas. Rural America loses the last outlet; metros lose depth and frequency. Both show up as thinner local information — different mechanisms, same accountability gap.
-
-## Newspapers, owners, and the density collapse
-
-Medill’s structural path is brutal even before deserts: newspapers per 100,000 residents fell from about **3.0 in 2005** to **1.6 in 2025**; unique owners from roughly **4,000** to under **1,900**; combined circulation from around **120 million** toward **38 million**. Roughly **3,200+** papers disappeared net over two decades; **136** vanished in the latest year alone — more than two per week [Medill 2025].
-
-Public broadcasting is the incomplete backstop. Primary public stations reach about **46%** of deserts and **53%** of one-source counties; with repeaters those shares jump to about **82%** and **90%** [Medill 2025]. That reach is why CPB funding fights are local-information fights, not only cultural ones — especially where public radio is the **only** remaining professional source in a handful of counties.
-
-## Caveats and method
-
-Medill’s outlet census includes newspapers, standalone digital sites with original local reporting, network digital sites that clear that bar, ethnic/foreign-language outlets, and public broadcasters. Counties can still receive **out-of-county** metro coverage, statewide public radio, or social feeds that are not “local outlets” in the census sense. The **50 million** limited-access figure uses the all-outlet definition; the **37→88 million** path is **newspaper-only** and should not be mixed without a label. Mid-path desert years between Medill annual prints are estimated or carried and are marked in the data module. State limited-access population bars beyond GA/TX/NC (and MS’s share) are estimated for regional controls, not a second Medill table. Watch-list probabilities are model outputs, not deterministic forecasts.
-
-UNC Hussman’s earlier Expanding News Deserts maps remain useful historical context for the newspaper-era thinning that Medill’s wider 2025 census inherits — they are not a second contemporaneous county file for 2025.
-
-## What to watch next
-
-Three dials matter more than another national “news is dying” headline: (1) whether the **212** desert count keeps ticking up as one-outlet weeklies close, (2) whether **watch-list** counties convert faster after public-media funding shocks, and (3) whether digital and nonprofit startups ever **seed rural counties** at scale instead of clustering where advertising and philanthropy already concentrate [Medill 2025]. Until those dials move, the United States will keep running a two-speed local information system — dense where markets work, and **0–1 outlets** where they do not.
-
-The democracy cost is concrete: fewer local reporters means fewer people watching school budgets, hospital closures, and election administration in the places least served by national desks. Philanthropy and policy can slow the slide, but only if they target the **county map** Medill keeps updating — not only the metros where startups already cluster.
-
-Sources:
-[Medill 2025]: Northwestern Medill Local News Initiative — The State of Local News 2025 Report. https://localnewsinitiative.northwestern.edu/projects/state-of-local-news/2025/report/
-[Medill PR 2025]: Northwestern Medill — News deserts hit new high and 50 million have limited access to local news, study finds. https://www.medill.northwestern.edu/news/2025/news-deserts-hit-new-high-and-50-million-have-limited-access-to-local-news-study-finds.html`,
+**Corrected December 23, 2026:** an earlier version showed state population figures and a year-by-year path that the report does not publish, and understated Kentucky's figure. Those have been removed or corrected.`,
   },
   {
     id: "alliance-capacity-share-on-transpacific-2026",
@@ -9177,81 +8988,61 @@ Sources:
     id: "women-and-men-in-apprentice-trades-2026",
     slug: "women-and-men-in-apprentice-trades-2026",
     title:
-      "Charted: Women Are 14.8% of Apprentices Overall — But Only 4.5% in Construction Trades",
+      "Charted: Women Are 15% of US Apprentices and Enter Very Different Jobs",
     excerpt:
-      "Foreman’s log, FY 2023: women are 14.8% of apprentices with sex reported (up from 9.2% in 2014) — but the construction crew sheet reads 4.5% women while health and social assistance sits at 84.7%. The fastest shift is inside women’s own pipeline: health’s share rose from 5.6% to 16.0% (2016–2023) as construction’s slice fell.",
+      "Their share rose from 9.2% in 2014 to 14.8% in 2023. Nursing and child care are mostly women; the construction trades remain mostly men.",
     category: "Labor & Skills",
     themeId: "apprenticeship-pipelines",
     imageUrl:
-      "/images/labor-skills-women-and-men-in-apprentice-trades-2026-hero.png",
+      "/images/labor-skills-women-and-men-in-apprentice-trades-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic data-viz hero with amber construction trade bars beside magenta health-apprenticeship bars and geometric hard-hat and wrench motifs",
+      "Bar chart of women's share of apprentices by occupation",
     publishedAt: "2026-08-23T20:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "women-and-men-in-apprentice-trades-2026",
     layout: "default",
-    content: `5:45 a.m. The apprenticeship intake desk opens, and the RAPIDS ledger tells you what kind of year it has been before the first coffee pour: **intakes still heavily segregated by occupation**, even as women’s headcount has more than tripled since the mid-2010s. In FY 2023, women were **14.8%** of apprentices with sex reported — up from **9.2%** in 2014 — yet only **4.5%** of construction apprentices while making up **84.7%** of those in health care and social assistance. Registered apprenticeship keeps getting sold as a sex-blind earn-and-learn ladder into middle-class trades. The ledger disagrees.
+    content: `Women made up **14.8%** of U.S. registered apprentices in fiscal 2023, up from **9.2%** in 2014. Their number rose from 32,766 to 108,140, while the number of men rose from 323,750 to 621,153. The counts include active apprentices and those who completed that year.
 
-The interactive dashboard above uses **IWPR’s analysis of DOL RAPIDS** (active apprentices plus same-year completers), **DOL ETA Trendlines** for the FY 2024 active count, and **CPWR** construction new-registration shares. Toggle **Trade ladder**, **Wage scatter**, **Portfolio shift**, **System trend**, and **Program mix**; filter by trade family; sort the ladder by lowest share, highest share, or most women.
+## Different jobs
 
-## Scoreboard: segregation in one glance
+| Occupation | Women | Men | Women's share |
+| --- | ---: | ---: | ---: |
+| Early childhood education | 3,620 | 97 | 97.4% |
+| Medical assistant | 2,132 | 177 | 92.3% |
+| Registered nurse | 5,559 | 797 | 87.5% |
+| K-12 teacher | 1,487 | 244 | 85.9% |
+| Nurse assistant | 7,733 | 1,772 | 81.4% |
+| Correction officer | 1,325 | 3,670 | 26.5% |
+| Heavy truck driver | 1,371 | 11,234 | 10.9% |
+| Laborer | 1,687 | 24,681 | 6.4% |
+| Carpenter | 2,004 | 36,205 | 5.2% |
+| Electrician | 4,051 | 92,312 | 4.2% |
+| Pipefitter | 743 | 20,727 | 3.5% |
+| Plumber | 724 | 28,105 | 2.5% |
 
-| Cut | Year | Metric | Value |
-| --- | ---: | --- | ---: |
-| RAPIDS (sex reported) | FY 2023 | Women share of apprentices | **14.8%** |
-| RAPIDS | FY 2014 | Women share of apprentices | **9.2%** |
-| Construction industry | FY 2023 | Women share of apprentices | **4.5%** |
-| Health & social assistance | FY 2023 | Women share of apprentices | **84.7%** |
-| Electrician occupation | FY 2023 | Women share | **4.2%** |
-| Plumber occupation | FY 2023 | Women share | **2.5%** |
-| Nurse assistant | FY 2023 | Women share | **81.4%** |
-| Active women (DOL) | FY 2024 | Approx. active women apprentices | **~100,000 (~14%)** |
-| Completers | FY 2023 | Women/men median exit-wage ratio | **64.3%** |
+## Different industries
 
-The headline is not “women are absent from apprenticeships.” It is that **growth and integration are not the same thing**. Women’s numbers rose **230%** from 2014 to 2023 while men’s rose **97%**, and women absorbed about **one-fifth** of net new apprenticeships — yet the largest male trades barely moved their female shares, and women’s own portfolio tilted toward lower-paid care fields.
+| Industry | Share of women apprentices | Share of men apprentices |
+| --- | ---: | ---: |
+| Public administration and military | 38.2% | 24.1% |
+| Health and social care | 19.2% | 0.6% |
+| Education | 11.1% | 15.4% |
+| Construction | 11.0% | 42.6% |
+| Other services | 6.1% | 4.1% |
+| Manufacturing | 4.1% | 5.7% |
 
-## Female share by trade is the real map
+Construction took 42.6% of men and 11.0% of women, and women were 4.4% of construction apprentices. Health and social care was the reverse: 84.7% of its apprentices were women.
 
-System averages hide the occupation cliff. Among large construction titles in FY 2023, **painters** and **operating engineers** approach **10%** women. **Laborers** sit near **6.4%**, **carpenters** near **5.2%**, **electricians** near **4.2%**, **pipefitters** near **3.5%**, **plumbers** near **2.5%**, and **elevator constructors** near **1.7%**. On the other side of the ledger, **early childhood** apprentices are **97.4%** women, **medical assistants** **92.3%**, and **registered nurse** residencies **87.5%**.
+## Pay on completion
 
-That is not a gentle gradient. It is a **bimodal intake regime**: care and health titles that are already female-dominated in the wider labor market, and building trades that remain male-dominated even relative to women’s already-low share of construction employment. The dashboard’s trade ladder sorts that cliff; the wage scatter shows why it matters for earnings — high exit wages cluster where female shares are lowest.
+Across all occupations, the median woman completing an apprenticeship reported an exit wage of $22.00 an hour and the median man $34.00. Much of that reflects which occupations each enters. Within a single occupation the gap runs both ways: women carpenters reported $35.61 against $42.28 for men, and women plumbers $38.75 against $32.00.
 
-Within-occupation exit wages often show women matching or beating men at the median (electricians and plumbers are examples in IWPR’s tables). The **system-wide** completer gap — women at **$22.00**/hour versus men at **$34.20** — is therefore mostly a **composition** story: women are overrepresented in low-wage apprenticeship titles and underrepresented in the high-wage trades that still dominate the men’s top twenty.
+## Sources
 
-## Where the mix is changing fastest
+[Institute for Women's Policy Research](https://iwpr.org/wp-content/uploads/2024/03/IWPR-Apprenticeship-Report-March-2024.pdf), analysis of federal apprenticeship records for fiscal 2023 (Tables 1, 3a, 3b and 4). Occupations shown are among those with the most women apprentices.
 
-Speed of change is uneven. On the construction side of this build, **painters** show among the larger multi-year share gains (about **+2.4** percentage points on an IWPR-aligned 2016–2023 reading), with **operating engineers** and **truck drivers** also moving faster than electricians or plumbers. **Elevator** and **drywall** titles barely budge from near-zero female shares.
-
-The more consequential “fast change,” though, is inside **women’s own pipeline**. Between 2016 and 2023, the share of women apprentices sitting in **health and social assistance** rose from **5.6%** to **16.0%**, while the share sitting in **construction** fell from **14.3%** to **10.3%**. Expansion succeeded at pulling women into registered programs — and, at the margin, **intensified occupational segregation** by packing new women seats into care titles rather than into the trades that pay construction exit wages near **$34**/hour for both sexes.
-
-That portfolio shift is the dashboard’s stacked area panel. It answers the brief’s second question directly: the mix is changing fastest not inside electrician cohorts, but in **which industries absorb women’s apprenticeship growth**.
-
-## Union programs integrate; most sites still do not
-
-Program structure matters as much as occupation title — walk enough jobsites and you can tell which sponsors actually ran the pipeline. Across more than 6,700 registered construction apprenticeship programs, IWPR finds **78.5%** had **no** female apprentices. Only **7.1%** reported at least **10%** women — yet those more integrated programs accounted for about **30%** of women construction apprentices. A small slice of sponsors carries a disproportionate share of integration.
-
-**Union-sponsored** construction programs look different from non-union ones: **25.3%** of union sponsors had zero women, versus **88.6%** of non-union sponsors. Programs with at least 10% women were roughly twice as common in the union channel (**13.1%** vs **5.9%**). For women electricians, completion rates were nearly **three times** as high in union programs (**58.3%**) as in non-union ones (**20.2%**) [IWPR RAPIDS FY2023]. Intake segregation and retention failure compound: sparse female cohorts and higher cancellation risk shrink the completer pipeline even when registrations tick up.
-
-CPWR’s construction new-registration cut (2015–2021) puts women’s share of new construction apprentices near **4.1%** overall, with painters again near the top of the trade ranking and elevator/HVAC near the bottom — a registration-side echo of the stock shares in RAPIDS.
-
-## Geography still swings hard
-
-State averages remind readers that “national 14.8%” is a blended fiction. IWPR reports statewide women shares as high as **36.5%** in West Virginia and **35.4%** in South Carolina, and as low as **3.1%** in Delaware and **3.5%** in Oklahoma [IWPR RAPIDS FY2023]. Among 44 states with construction industry cuts, women’s construction share ranged from **1.6%** in South Dakota to **10.7%** in Massachusetts. Military and public-administration apprenticeships also pull the national average up: women were **22.2%** of that block and **38.2%** of all women apprentices, with military electrician female shares more than **triple** the civilian electrician rate (**12.4%** vs **4.2%**).
-
-Desks that only watch the national women-share line will miss both the **construction desert** and the **military/health** anchors that pad the average.
-
-## Caveats and measurement edges
-
-RAPIDS is powerful and incomplete. IWPR’s FY 2023 tables exclude apprentices with missing sex and note that Minnesota, Wisconsin, and the District of Columbia remain imperfectly covered in some years; earlier growth partly reflects **more states entering the database**, not only organic expansion. Occupation titles are program labels grouped to analogous trades — “electrician” spans interior, maintenance, and substation variants. Exit wages are medians for completers who report earnings, not career earnings ten years out. CPWR’s construction registration shares use a different window (2015–2021) and state set than IWPR’s FY 2023 stock tables; treat them as directional cross-checks, not identical vintages. FY 2024’s “nearly 100,000 active women / about 14%” figure from DOL Trendlines is an active-apprentice cut, not the active-plus-completer perimeter used in IWPR’s 14.8% headline.
-
-For policy readers, the practical implication is narrow: tracking “women in apprenticeship” as a single KPI will celebrate headcount growth while missing whether women are entering **electrician and plumber** seats or **nurse aide and childcare** seats. The segregation map — not the national share alone — is what predicts exit wages and retirement replacement in the trades.
-
-For policy readers, the practical implication is narrow: tracking “women in apprenticeship” as a single KPI will celebrate headcount growth while missing whether women are entering **electrician and plumber** seats or **nurse aide and childcare** seats. The segregation map — not the national share alone — is what predicts exit wages and retirement replacement in the trades. End of shift. Log it straight: **apprentice intakes remain starkly sex-segregated by trade**, construction integration is slow and sponsor-concentrated, and the fastest recent change in women’s apprenticeship mix has been toward health and care titles rather than toward the highest-paying building trades.
-
-Sources:
-[IWPR RAPIDS FY2023]: Institute for Women’s Policy Research — As Apprenticeships Expand, Breaking Down Occupational Segregation Is Key to Women’s Economic Success (analysis of DOL RAPIDS, March 2024). https://iwpr.org/wp-content/uploads/2024/03/IWPR-Apprenticeship-Report-March-2024.pdf
-[DOL Trendlines FY2024]: US Department of Labor ETA — Trendlines: Registered Apprenticeship active counts, FY 2024. https://www.apprenticeship.gov/data-and-statistics
-[CPWR 2015-2021]: CPWR — The Center for Construction Research and Training, women’s share of new construction apprenticeship registrations, 2015–2021. https://www.cpwr.com`,
+**Corrected December 23, 2026:** an earlier version presented per-occupation changes over time that the source does not contain, and trade shares and industry figures that were wrong. Those have been removed or corrected.`,
   },
   {
     id: "office-vacancy-versus-conversion-pipelines-2026",
@@ -9660,78 +9451,73 @@ Sources:
     id: "us-cattle-herd-at-seventy-year-lows-2026",
     slug: "us-cattle-herd-at-seventy-year-lows-2026",
     title:
-      "Charted: US Cattle Herd at a 75-Year Low — How Liquidation Maps Onto Beef Prices",
+      "Charted: The US Beef Cow Herd Is the Smallest Since 1961 and Beef Prices Are Up Sharply",
     excerpt:
-      "NASS puts Jan 1, 2026 all-cattle inventory at 86.2 million head — the lowest since 1951. Beef cows sit at 27.6 million. Drought-driven liquidation still shows up in retail beef values near record territory while replacement heifers print a fragile +1% rebuild cue.",
+      "There were 27.6 million beef cows at the start of 2026. Retail beef averaged $8.84 a pound in 2025, 52% more than in 2019.",
     category: "Food & Agriculture",
     themeId: "cattle-beef-squeeze",
     imageUrl:
-      "/images/food-agriculture-us-cattle-herd-at-seventy-year-lows-2026-hero.png",
+      "/images/food-agriculture-us-cattle-herd-at-seventy-year-lows-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic data-viz of a sparse amber cattle herd on cracked prairie beside a rising cutout price line and falling teal herd-size area",
+      "Bar chart of retail beef prices rising from 2019 to 2025",
     publishedAt: "2026-08-23T16:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "us-cattle-herd-at-seventy-year-lows-2026",
     layout: "default",
-    content: `86.2 million. That’s how many cattle and calves were left standing on January 1, 2026 — a number last this small when Harry Truman was still in office, as any ranch hand old enough to remember a full set of teeth will tell you over the fence. USDA’s National Agricultural Statistics Service (NASS) Cattle report puts **all cattle and calves at 86.2 million head**, a hair below the **86.5 million** print a year earlier and the lowest Jan-1 total since **1951**. The breeding engine is even tighter: **beef cows that have calved totaled 27.6 million**, down **1%** year over year and the smallest beef-cow herd since **1961** [USDA NASS Jan 2026]. That is not a one-year weather story. It is the visible tip of a multi-year liquidation that began after the 2019 cycle peak near **94.8 million** head and accelerated as drought priced pasture and hay out of reach across the Southern Plains and Mountain West.
+    content: `On January 1, 2026, the United States had **27.6 million beef cows**, the fewest since 1961. The count of all cattle and calves was 86.2 million, according to the Agriculture Department. Beef cows are the breeding herd, so their number limits how many calves can follow.
 
-The interactive dashboard above is built for the desk question that follows from those prints: **how does drought-driven herd liquidation map onto retail beef prices, and when does rebuilding begin?** Toggle **Herd vs price**, **Drought**, **Rebuild signals**, and **Price ladder**. Flip the herd series between **All cattle** and **Beef cows**; on the overlay view, switch the right axis between **Choice cutout** and **all-fresh retail**. The headline stack is deliberate. The herd is at a seventy-five-year low. Wholesale Choice cutout values, carried as an annual desk average near **$355/cwt** into 2026, sit in record territory relative to the last expansion. ERS all-fresh retail beef cleared **$8.01/lb** in 2024 and is carried near **$8.55–$8.85/lb** for 2025–26. Those are not the same object as a daily LM_XB403 print — they are the level story the inventory path implies.
+## A smaller breeding herd
 
-## Scoreboard: herd size vs cutout
+| January 1 | Beef cows (million) |
+| --- | ---: |
+| 1975 | 45.7 |
+| 1990 | 32.5 |
+| 2000 | 33.6 |
+| 2015 | 29.3 |
+| 2019 | 31.6 |
+| 2021 | 30.9 |
+| 2023 | 28.9 |
+| 2025 | 27.9 |
+| 2026 | 27.6 |
 
-| Metric | Value | Why it matters |
-| --- | ---: | --- |
-| All cattle & calves (Jan 1, 2026) | **86.2M head** | Lowest since 1951 |
-| Beef cows (Jan 1, 2026) | **27.6M head** | Lowest since 1961 |
-| Peak all-cattle inventory (1975) | **132M head** | Modern ceiling for context |
-| Last year above 100M head | **1997** | Structural downshift, not a blip |
-| Beef replacement heifers YoY | **+1%** | First expansion cue |
-| Calf crop (2025) | **32.9M (−2%)** | Pipeline stays tight |
-| Cattle on feed (Jan 1, 2026) | **13.8M (−3%)** | Near-term fed supply thinner |
-| Cattle inventory in drought (est.) | **~34%** | Still a large weather tax |
-| Choice cutout (2026 carried avg) | **~$355/cwt** | Wholesale scarcity signal |
-| All-fresh retail (2024 ERS / 2025e) | **$8.01 → ~$8.55/lb** | Grocery pass-through |
+## Prices rose sharply
 
-Read the table as two clocks. The inventory rows are **biological time** — cows, heifers, and calves that cannot be minted on a futures roll. The price rows are **market time** — cutout and retail values that reprice every session but still track the multi-year squeeze. When both clocks run hot in the same direction (herd down, prices up), the story is scarcity. When they diverge, the story is demand, trade, or packing margins.
+| Year | Wholesale cutout ($ per 100 lb) | Retail beef ($ per lb) |
+| --- | ---: | ---: |
+| 2014 | 239.21 | 5.60 |
+| 2015 | 237.47 | 6.04 |
+| 2016 | 206.68 | 5.74 |
+| 2017 | 209.74 | 5.65 |
+| 2018 | 214.06 | 5.69 |
+| 2019 | 222.86 | 5.82 |
+| 2020 | 236.36 | 6.38 |
+| 2021 | 280.20 | 6.95 |
+| 2022 | 263.94 | 7.30 |
+| 2023 | 299.02 | 7.60 |
+| 2024 | 307.99 | 8.01 |
+| 2025 | 359.15 | 8.84 |
 
-## From peak to trough: what seventy-five years of drawdown looks like
+From 2019 to 2025 the wholesale value of Choice beef rose 61% and the all-fresh retail price 52%. Tight supply is one reason. Demand, costs and inflation also affect prices, and these figures do not separate them.
 
-NASS’s long Jan-1 series makes the structural break obvious. The modern peak in **1975** sat near **132 million** head. Inventories spent the 1980s and 1990s stair-stepping lower as dairy shrank, productivity per animal rose, and competing meats claimed share. The last year the herd cleared **100 million** was **1997**. The cattle cycle that restarted around **2014** rebuilt into a soft peak near **94.8 million** in **2019**, then spent seven years contracting. That contraction is now in its **eighth** year on most cycle clocks and stretches a thirteen-year arc from the prior trough — longer than the textbook eight-to-twelve-year cattle cycle.
+## Where the cows are
 
-Productivity muddies a naive “fewer cattle, less beef” reading. Heavier carcasses, a higher share of grain-finished cattle, and dairy-beef crossbreeding have kept beef disappearance from falling one-for-one with inventory. ERS cattle-and-beef statistics still show total beef disappearance in the high-**20s of billions of pounds** even as the breeding herd thins. The scarcity that shows up in **cutout and retail** is therefore a *margin of tightness*, not a grocery-shelf empty claim. Desks that only watch weekly slaughter can miss the breeding-stock hole that will govern 2027–29 calf crops.
+| State | Share of US beef cows |
+| --- | ---: |
+| Texas | 14.7% |
+| Oklahoma | 7.1% |
+| Missouri | 6.5% |
+| Nebraska | 5.7% |
+| South Dakota | 5.3% |
+| Montana | 4.5% |
+| Kansas | 4.1% |
+| North Dakota | 3.2% |
 
-## Drought as the liquidation accelerator
+## Sources
 
-Drought did not invent the cattle cycle, but it compressed this contraction — and any hand who lived through 2022 will tell you the sky just quit. Extension and Drought Monitor summaries used here put roughly **34%** of the national cattle inventory inside drought-rated areas as of early 2026 — down from the **~50–55%** peaks of 2022–23, still far from a clean pasture year. When range and pasture rate “very poor” to “fair,” producers buy hay at elevated prices or sell cows. NASS hay-price spikes in 2022–23 were the cash-cost twin of that weather map. Beef-cow slaughter ran hot for multiple years; even after cow slaughter cooled — carried here as roughly an **18%** drop in the prior year — the Jan-1 **2026** beef-cow print still fell another **1%**. Selling slowed. Net inventory did not yet turn.
+[USDA National Agricultural Statistics Service, Cattle report](https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt), January 2026; [USDA Foreign Agricultural Service database](https://apps.fas.usda.gov/psdonline/downloads/psd_livestock_csv.zip) for the herd since 1960; USDA Economic Research Service [retail price history](https://www.ers.usda.gov/media/5028/historical-monthly-price-spread-data-for-beef-pork-broilers.csv?v=42616) and [wholesale prices](https://www.ers.usda.gov/media/5538/wholesale-prices.xlsx?v=43346); annual retail prices are averages of the monthly figures.
 
-The dashboard’s drought view pairs an estimated **drought-share path** with year-over-year **beef-cow changes**. The geometry is ugly in the obvious years: drought share climbs, cow numbers fall. Texas alone still accounts for on the order of **13%** of national beef cows in the analytical state panel; Oklahoma, Kansas, and the Dakotas thicken the Plains stress belt. A national “34% in drought” average hides county-level pasture failure. That is why liquidation looked national even when rainfall returned unevenly: cows sold in 2022 cannot calve in 2026.
-
-## How the squeeze reaches the cutout — and the grocery case
-
-Wholesale Choice boxed-beef cutout is the carcass-value bridge between fed cattle and retail packages. AMS publishes it daily; this post carries **annual averages** so the inventory path and the price path share a calendar. From the mid-**$200s/cwt** in the late 2010s expansion, cutout marched into the **$300s** as inventories fell. The 2025–26 carried averages near **$328–$355/cwt** sit far above the 2016–18 troughs that accompanied herd rebuilding last cycle.
-
-Retail is stickier and more composite. USDA ERS’s **all-fresh beef retail value** — a weighted mix of steaks, roasts, and ground product — rose from **$5.82/lb** in 2019 to **$8.01/lb** in 2024. That is roughly a **38%** lift in five years. BLS average-price series for ground beef and Choice sirloin tell the same directional story at the item level (ground beef into the high-**$6/lb** band by late 2025 in public CPI prints). Farm-to-retail spreads matter: packing margins, labor, and retail markups can widen even when fed-steer prices pause. The ladder view in the dashboard keeps **fed steer ($/cwt)**, **Choice cutout ($/cwt)**, and **all-fresh retail ($/lb)** on one timeline so the pass-through is visible without pretending the units are identical.
-
-The scatter panel makes the cycle geometry blunt: years with **smaller herds** cluster with **higher retail values**. Correlation is not a trading system. Demand shocks (pandemic protein runs, export bans, competing-meat prices) move the same points. Still, the 2019–26 path is the cleanest recent illustration of liquidation mapping into consumer beef inflation.
-
-## Rebuild signals: heifers first, cows later
-
-Herd expansion is a multi-year relay. Producers retain **heifers** instead of placing them on feed; those heifers calve; the calf crop rises; fed supplies thicken two to three years later. The Jan 1, 2026 report finally printed a positive cue on the first leg: **beef replacement heifers rose 1%** to **4.71 million**, and heifers expected to calve also rose **1%** [Farm Bureau Jan 2026]. That is necessary for expansion. It is not expansion. Beef cows still fell. The **2025 calf crop** fell **2%** to **32.9 million**. Cattle on feed fell **3%** to **13.8 million**. Milk cows rose **2%** to **9.57 million** — a dairy story that adds some beef via cull and crossbred calves but does not refill the beef-cow base.
-
-Most analysts now treat **2026** as a candidate cycle low, with confirmation only if the **January 2027** inventory rises. Even a clean turn in 2027 would leave retail beef tight through much of **2027–28** because biology does not clear on a fiscal-year close. Interest rates and pasture still gate heifer retention: high financing costs and residual drought keep some producers from converting strong calf prices into herd growth. Imports can soften the domestic hole at the margin; they do not recreate a Southern Plains cow herd overnight.
-
-## Caveats and what would falsify the story
-
-Several limits apply. Historical herd figures before the latest NASS revision window are **rounded** for charting; treat them as path geometry, not audit-grade cell values. Choice cutout annual averages for recent years are **desk-carried** from AMS boxed-beef markets and ERS Livestock Outlook framing — refresh against LM_XB403 before any trade. All-fresh retail for 2025–26 is **estimated** pending full ERS annual close. Drought shares of inventory are **estimated** from Drought Monitor / extension summaries, not a NASS line item. State pasture-stress scores are analytical. Rebuild timing language is a scenario, not a USDA forecast.
-
-The thesis weakens if **January 2027** inventory rises while cutout and retail roll over on demand destruction or a surge in competing meats; if drought share collapses and heifer retention accelerates faster than the biological lag implies; or if trade policy floods the domestic market with imported beef at a scale that caps cutout despite a small cow herd. The thesis strengthens if beef-cow inventories fall again in 2027, if calf crops stay below **33 million**, or if drought re-intensifies across Texas–Oklahoma–Kansas while replacement heifers stall.
-
-For desks and grocery buyers, the practical takeaway is narrower than cycle folklore: **price the breeding herd and the heifer cue**, not last week’s slaughter alone. An **86.2 million** head national herd with a **27.6 million** beef-cow base and only a **+1%** replacement uptick is still a scarcity regime — one that maps cleanly onto elevated cutout and retail until the biology of rebuilding shows up in calves, not just in optimism. The ranch-hand summary costs nothing: you can’t calve your way out of a hole in one spring, no matter what the futures board says.
-
-Sources:
-[USDA NASS Jan 2026]: USDA NASS — Cattle report, January 30, 2026 (Jan 1, 2026 inventory). https://www.nass.usda.gov/Newsroom/2026/01-30-2026.php
-[Farm Bureau Jan 2026]: American Farm Bureau Federation — Market Intel: Smaller cattle herd creates market volatility. https://www.fb.org/intel/markets/smaller-cattle-herd-creates-market-volatility
-[USDA ERS Livestock Outlook]: USDA ERS / AMS — Livestock, Dairy, and Poultry Outlook & all-fresh retail beef series. https://www.ers.usda.gov/topics/animal-products/cattle-beef`,
+**Corrected December 23, 2026:** an earlier version had the wholesale price wrong in most years, by about $31 per 100 pounds in 2025, understated recent retail prices and state shares, and showed drought figures with no source. Those have been corrected or removed.`,
   },
   {
     id: "us-generic-sterile-injectable-shortages-2026",
@@ -11256,102 +11042,84 @@ None of those caveats erase the regional regime split. The world average crossed
     id: "pivotal-trial-sites-by-country-2026",
     slug: "pivotal-trial-sites-by-country-2026",
     title:
-      "Charted: Top-3 Countries Hold 34% of Late-Stage Trial Country-Uses — 52% of Phase III Oncology Facilities",
+      "Charted: Two in Five Sites Recruiting for Phase III Cancer Trials Are in the US",
     excerpt:
-      "Industry Phase III geography still concentrates in the US, China, and a thin European tier. IQVIA-style country-uses put the Top-3 near 34%; oncology facility counts push past 52% — while Sub-Saharan Africa carries ~25% of DALYs on under 2% of sites.",
+      "A preprint mapping 6,634 research facilities puts the US at 39.6%, China at 7.0% and Germany at 5.8%. Across all diseases, China's share of trial activity is rising.",
     category: "Global Systems",
     themeId: "clinical-development",
     imageUrl:
-      "/images/global-systems-pivotal-trial-sites-by-country-2026-hero.png",
+      "/images/global-systems-pivotal-trial-sites-by-country-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic world map with amber trial-site clusters over the US, China, and Western Europe against sparse African and South Asian dots",
+      "Bar chart of Phase III cancer trial facilities by country",
     publishedAt: "2026-08-23T06:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "pivotal-trial-sites-by-country-2026",
     layout: "default",
-    content: `Pivotal trials are where evidence becomes a label claim. The geography of those sites is therefore not a logistics footnote — it is a claim about whose patients, whose clinics, and whose regulators shape the evidence base the rest of the world inherits. This desk restates industry late-stage site geography from IQVIA country-prioritization shares, ClinicalTrials.gov / WHO ICTRP site listings, and a 2026 Phase III oncology facility census, then places those shares against WHO-style disease-burden (DALY) anchors.
+    content: `The United States has **39.6%** of the research facilities that were recruiting for Phase III cancer trials, according to a 2026 preprint that mapped 6,634 of them in 84 countries. China had 7.0% and Germany 5.8%. Together the three hold 52.4%.
 
-The interactive dashboard above is built as a **mismatch lens**, not a simple league table. Toggle **country-use vs oncology facility** metrics, filter by region, switch therapy geography, and flip Phase III initiation year. The punchline is deliberately double-booked. On *pipeline country-uses* (2021–23), the **United States holds about 16%**, **China about 13%**, and **Spain about 5%** — a **Top-3 near 34%**, with the **Top-10 near 58%**. On *unique Phase III oncology research facilities*, the United States alone is about **40%**, and **US + China + Germany clear roughly 52%**. Same question, two meters: initiation geography is spreading toward China; facility stock still looks American.
+A preprint has not been peer reviewed.
 
-## Top-3 country site share is the wrong comfort number
+## Cancer trial facilities
 
-Desks like Top-3 because it fits a slide. The useful version of the number is which Top-3 — and which perimeter.
+| Country | Facilities | Share |
+| --- | ---: | ---: |
+| United States | 2,626 | 39.6% |
+| China | 464 | 7.0% |
+| Germany | 383 | 5.8% |
+| France | 273 | 4.1% |
+| Japan | 263 | 4.0% |
+| United Kingdom | 230 | 3.5% |
+| Italy | 190 | 2.9% |
+| Brazil | 157 | 2.4% |
+| Australia | 152 | 2.3% |
+| Spain | 134 | 2.0% |
 
-On IQVIA's country-use framing, utilization consolidated toward the United States and China even as Western Europe remained the largest *regional* bloc. Western Europe's share of global country-uses fell from about **32% in 2019 to 25% in 2023** (a **21% relative decline**). Eastern Europe fell harder — about **17% to 11%**. North America rose from roughly **19% to 23%**. China rose from about **10% to 15%** (**+57% relative**). That is not "Europe left the building." It is Europe still first as a bloc, while the *country* leaderboard and the *facility* leaderboard disagree about who sits second and third.
+By World Bank region:
 
-Spain's outsized role in European Phase III *initiations* (often third globally on Citeline/ABPI ranks) is a reminder that country-use, initiation counts, and unique facilities are not interchangeable. Germany can lead Europe on facility stock while Spain leads on trial starts. Treating "Europe" as one row hides that internal rotation.
+| Region | Share of facilities |
+| --- | ---: |
+| North America | 41.1% |
+| Europe and Central Asia | 33.0% |
+| East Asia and Pacific | 16.5% |
+| Latin America and Caribbean | 6.5% |
+| South Asia | 1.4% |
+| Middle East, North Africa and nearby | 0.9% |
+| Sub-Saharan Africa | 0.5% |
 
-| Perimeter | Top-1 | Top-3 share | What it measures |
-| --- | --- | --- | --- |
-| Country-uses (IQVIA 2021–23) | United States ~16% | ~34% (US + China + Spain) | How often countries appear in industry pipelines |
-| Oncology Phase III facilities | United States ~40% | ~52% (US + China + Germany) | Unique research facilities listed on trials |
-| Phase III initiations 2024 | China (overtook US) | China + US + Spain | New late-stage starts, not site stock |
-| Western Europe bloc 2023 | — | ~25% of country-uses | Regional utilization, still #1 bloc |
+The authors worked from ClinicalTrials.gov, a U.S. registry, so trials listed only elsewhere are not counted.
 
-The table's lesson is procedural: **do not splice initiation ranks into facility shares**. China overtaking the United States on Phase III *starts* in 2024 is a real signal about where protocols are opening. It does not erase a facility census in which US institutions still dominate unique site identity — especially in oncology.
+## Across all diseases
 
-## US, China, and Europe versus the burden they claim to treat
+Industry analysts at IQVIA count "country-uses," meaning each time a country takes part in a trial. For trials started from 2021 to 2023, the United States had 16% of them and China 13%. The ten most used countries had 58%.
 
-The core question is not "who has the most sites?" It is whether site geography tracks the disease burden those trials claim to address.
+| Region | Share of country-uses, 2019 | 2023 |
+| --- | ---: | ---: |
+| Western Europe | 32% | 25% |
+| North America | 19% | 23% |
+| Eastern Europe | 17% | 11% |
+| China | 10% | 15% |
 
-Approximate DALY shares (WHO GBD / Global Health Estimates style anchors, carried for gap math) put the **United States near 7%** of global burden and **China near 18%**. Sub-Saharan Africa is on the order of **one-quarter** of DALYs. South Asia is not far behind. Against those anchors, US country-use share (~16%) implies a gap ratio around **2.2×** (sites over burden). Western Europe's ~25% country-use share against roughly **8–9%** of DALYs is closer to **3×**. China's ~13% country-use against ~18% DALYs is a mild *under*-index (~0.7×) — surprising to readers who only watch initiation headlines. Sub-Saharan Africa's ~**1.8%** site share against ~**25%** DALYs is a gap ratio near **0.07×**: the largest mismatch in the set.
+## Trials started in 2024
 
-That mismatch is not proof of bad faith. Industry site selection optimizes for enrollment speed, investigator density, data quality, IP enforcement, and regulatory predictability. Those criteria correlate with high-income clinic infrastructure. The analytical claim is narrower: **if pivotal evidence is generated where patients are easiest to instrument, external validity for high-burden regions is a residual, not a design target.**
+| Country | Industry Phase III trials started |
+| --- | ---: |
+| China | 494 |
+| United States | 489 |
+| Spain | 312 |
+| Germany | 272 |
+| Italy | 268 |
+| United Kingdom | 262 |
+| France | 261 |
+| Canada | 254 |
 
-Cardiometabolic and infectious-disease programs show slightly more Rest-of-World share than rare-disease and CNS programs in the therapy lens. Rare/orphan and many oncology regimens still lean US–Europe. The dashboard's therapy control is a stylized roll-up of disclosed patterns — use it as a directional scanner, not a protocol census.
+The three sources count different things, facilities, country participation and trial starts, so their figures should not be added or compared directly.
 
-## China's rise is real — and still not a burden match
+## Sources
 
-Two narratives collide. Narrative A: China is taking over late-stage research. Narrative B: trials still ignore Asia's disease burden. Both can be locally true.
+[Preprint on the global distribution of cancer trial research facilities](https://www.medrxiv.org/content/10.64898/2026.02.08.26345855v1.full.pdf) (medRxiv, February 2026); [IQVIA Institute on clinical trial country use](https://www.iqvia.com/insights/the-iqvia-institute/reports-and-publications/reports/rethinking-clinical-trial-country-prioritization); [ABPI report on industry clinical trials, 2025](https://www.abpi.org.uk/media/qdbioymy/abpi_clinical_trials_report_2025.pdf).
 
-On *starts*, China more than doubled Phase III initiations into 2024 and overtook the United States on ABPI/Citeline ranks. On *country-uses*, China's share rose from ~10% to ~15% in five years. On *oncology facilities*, China is about **7%** of unique research facilities — meaningful, not hegemonic. Domestic China-only programs (especially from China-headquartered sponsors, which IQVIA puts near **30% of global trial starts** in 2024, many single-country) inflate start counts without exporting site diversity.
-
-For global multi-regional trials aimed at FDA/EMA labels, China is increasingly a must-have region for enrollment math and for China NMPA strategy — not a substitute for US and EU evidence packages. The burden gap remains: China is under-weighted on country-uses relative to DALYs even while it leads some initiation tables. That is what a fast-growing base from a low share looks like.
-
-## Europe's share compression is a concentration story, not an exit
-
-Western Europe's relative decline gets read as "Europe is dead for trials." The levels still say otherwise. At **25%** of country-uses, Western Europe remains the largest regional bloc — larger than North America or China alone. What changed is the *dispersion inside Europe* and the *opportunity cost* against US/China growth.
-
-Central and Eastern Europe's drop from ~17% to ~11% is the sharper operational story for CROs: geopolitics, slower start-up in some markets, and competition from Spain, Germany, UK, and France for the protocols that still want European diversity. Spain's Phase III initiation strength is the clearest European counter-example to decline fatalism — a country that punches far above its DALY weight (gap ratio >7× on our carried anchors).
-
-For evidence policy, Europe's compression matters because EMA-relevant populations still need representation, while global protocols reallocate slots to US mega-sites and China. The risk is not zero European sites; it is **thinner, more repetitive European site lists** that look multinational on paper and monocultural in practice.
-
-## Facility stock versus initiation flow
-
-Facility censuses and initiation ranks answer different desk questions.
-
-- **Initiations** ask: where are new Phase III protocols opening *this year*?
-- **Country-uses** ask: how often does a country appear across the active/starting pipeline?
-- **Unique facilities** ask: how concentrated is the physical institutional base that can run those protocols?
-
-The 2026 oncology facility mapping (roughly **6,600** unique facilities across **84** countries) finds the United States at ~**40%** of facilities and a strong correlation between facility counts and trial participation. Outside high-income settings and China, capacity remains thin and skewed toward industry-sponsored, multiregional, systemic-therapy work. Latin America, South Asia, and Sub-Saharan Africa show high shares of facilities that *only* appear on multiregional industry protocols — a dependency signature, not an indigenous Phase III engine.
-
-That is why Top-3 facility share (~52%) is a harsher concentration meter than Top-3 country-uses (~34%). Starts can rotate; buildings and trained networks move slowly.
-
-## What the burden gap implies for regulators and sponsors
-
-If US and Western European patients are systematically over-represented in pivotal packages, two failures follow.
-
-First, **effect sizes and adverse-event profiles** may not travel. Pharmacogenomics, comorbidity mixes, concomitant medicines, and care pathways differ. Second, **access narratives** diverge from evidence narratives: high-burden countries are asked to trust — and eventually pay for — medicines validated elsewhere.
-
-None of this requires a conspiracy. It requires noticing that "global trial" often means "global enough for the agencies that matter commercially." WHO ICTRP and ClinicalTrials.gov make the geography auditable. The audit is rarely done against DALYs.
-
-Practical responses that show up in protocol design already: stratified regional enrollment floors, Africa and South Asia hub investments, decentralized elements that reduce site dependence, and indication-specific burden matching (infectious disease and some cardiometabolic programs lead; rare disease lags). The dashboard's Africa and South Asia gap ratios are the accountability metric those efforts have to move.
-
-## Caveats and how to read the meters
-
-This print is a **desk synthesis**, not a primary registry scrape shipped as a paper. Country-use percentages follow IQVIA Institute regional and top-country restatements; facility percentages follow a published Phase III oncology facility census; initiation ranks follow ABPI/Citeline reporting; DALY shares are WHO-style regional anchors carried for gap ratios. Gap ratio = site share ÷ DALY share. Values near 1.0 are matched; values >>1 are over-trialed relative to burden; values <<1 are under-trialed.
-
-Do not treat therapy-mix bars as audit-grade. They are directional composites. Do not compare 2024 initiation ranks to 2021–23 country-use shares as if they were the same vintage. Do not read China-only domestic starts as multi-regional diversity. Oncology facility geography is not identical to cardiometabolic or vaccine geography.
-
-HHI figures in the dashboard are analytical on stated country buckets (0–10,000 scale). They are concentration meters for the disclosed table, not filings.
-
-## Reading the dashboard
-
-Start with the **country ladder** on country-use, then flip to **oncology facilities** — watch the US bar jump and the Top-3 pie thicken. Use the **regional path** to see Europe's compression and China's rise on the same axis. The **scatter** puts site share against DALY share: points far above a 1:1 mental diagonal (high burden, low sites) are the equity problem; points far below (high sites, low burden) are the validity problem for exporting evidence. The **bloc mismatch** bars make the same point without requiring scatter literacy. Therapy and initiation-year controls are for stress-testing whether the story is oncology-only or initiation-year-only. It is not.
-
-**Bottom line:** Top-3 country site share is real — about **one-third** of country-uses and **half-plus** of oncology facilities — but the ethically and scientifically sharper headline is the gap ratio. The US and Western Europe remain heavily over-indexed to burden; Sub-Saharan Africa and South Asia remain nearly absent from the pivotal map that decides what counts as evidence.
-`,
+**Rewritten December 23, 2026:** an earlier version led with a top-three share and showed therapy, trial-start and disease-burden figures that were unsupported or wrong. They have been removed.`,
   },
   {
     id: "us-share-of-global-source-plasma-2026",
