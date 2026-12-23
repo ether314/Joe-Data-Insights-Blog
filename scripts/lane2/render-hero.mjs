@@ -29,6 +29,9 @@ const hurricanes = await load("hurricane-season");
 const federal = await load("federal-rules");
 const mailData = await load("mail-volume");
 const lightningData = await load("lightning-deaths");
+const laserData = await load("laser-strikes");
+const iceData = await load("sea-ice");
+const degreeData = await load("degrees");
 const contractData = await load("contract-months");
 const recallData = await load("product-recalls");
 
@@ -289,7 +292,20 @@ function lightningHero() {
   return frame("Lightning Deaths Collapsed", "U.S. deaths from lightning per year, 1940 to 2025", [], columns(lightningData.YEARS.map((y) => ({ v: y.lightning })), [["v", ORANGE]], ["1940", "2025"]));
 }
 
+const laserHero = () => frame("Laser Strikes Ease", "Reports of lasers aimed at aircraft, 2010 to 2025", [], columns(laserData.YEARS.filter((y) => y.year <= 2025).map((y) => ({ v: y.reports })), [["v", BLUE]], ["2010", "2025"]));
+const iceHero = () => frame("Winter Ice at a Low", "Arctic sea ice winter peak above a 13 million sq km baseline, 1979 to 2026", [], columns(iceData.YEARS.map((y) => ({ v: y.max - 13 })), [["v", BLUE]], ["1979", "2026"]));
+const degreeHero = () => {
+  const rows = degreeData.RECENT;
+  const max = Math.max(...rows.map((r) => r.computing));
+  const line = (key, color) => `<polyline fill="none" stroke="${color}" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" points="${rows.map((r, i) => `${(LEFT + (i * WIDTH) / (rows.length - 1)).toFixed(1)},${(BOTTOM - (r[key] / max) * (BOTTOM - TOP - 30)).toFixed(1)}`).join(" ")}"/>`;
+  const body = `${line("computing", BLUE)}${line("english", ORANGE)}${text(LEFT + 30, BOTTOM + 44, "2012", 24, MUTED)}${text(LEFT + WIDTH - 30, BOTTOM + 44, "2024", 24, MUTED)}`;
+  return frame("Code Over Prose", "Bachelor\'s degrees in computing and English, 2012 to 2024", [["Computing", BLUE], ["English", ORANGE]], body);
+};
+
 const HEROES = {
+  "transport-logistics-laser-strikes-on-aircraft-fall-from-peak": laserHero,
+  "global-systems-arctic-winter-sea-ice-ties-record-low": iceHero,
+  "labor-skills-computing-degrees-more-than-doubled": degreeHero,
   "global-systems-us-lightning-deaths-down-since-1940": lightningHero,
   "transport-logistics-first-class-mail-lowest-since-1960s": mailHero,
   "economics-federal-contract-spending-september-rush": contractsHero,

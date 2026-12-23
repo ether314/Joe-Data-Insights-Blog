@@ -19,6 +19,9 @@ export const LANE2_SMOKE_POSTS = [
   { slug: "federal-final-rules-fewest-since-1995", marker: "What the Federal Register publishes" },
   { slug: "first-class-mail-lowest-since-1960s", marker: "A century of American mail" },
   { slug: "us-lightning-deaths-down-since-1940", marker: "Eight decades of lightning deaths" },
+  { slug: "laser-strikes-on-aircraft-fall-from-peak", marker: "Lasers aimed at aircraft" },
+  { slug: "arctic-winter-sea-ice-ties-record-low", marker: "Arctic sea ice since 1979" },
+  { slug: "computing-degrees-more-than-doubled", marker: "What college graduates majored in" },
   { slug: "federal-contract-spending-september-rush", marker: "The September contract rush" },
   { slug: "consumer-product-recalls-most-since-2007", marker: "How product recalls have changed" },
 ].map((post) => ({ ...post, forbidden: "Loading interactive charts" }));

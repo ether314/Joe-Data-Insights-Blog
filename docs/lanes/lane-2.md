@@ -91,5 +91,10 @@ NODE_OPTIONS="--import $PWD/scripts/lane2/use-system-chromium.mjs" node scripts/
 - 2026-12-23: batch 11, one post (consumer product recalls), also in PR #4.
 - 2026-12-23: batch 12, one post (September contract spending), also in PR #4.
 - 2026-12-23: batch 13, one post (U.S. mail volume), also in PR #4.
-- PR #4 (batches 9-13) merged. Batch 14: lightning deaths, in the next PR.
+- PR #4 (batches 9-13) merged. Batch 14: lightning deaths, PR #5.
+- PR #5 (lightning) merged. Batch 15 (user asked): laser strikes, Arctic sea ice,
+  degrees by field, in the next PR.
+  travel.state.gov, usmint.gov and ssa.gov refuse automated fetches.
+  Launch cadence was dropped: master already has orbital-launch-cadence-by-operator-2026.
+  Screen new topics against every slug AND title on master plus lane 2.
 - Before each batch: merge `master` and read `docs/fact-check-log.md` (lane 3).
