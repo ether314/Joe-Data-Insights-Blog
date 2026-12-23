@@ -681,7 +681,7 @@ const POSTS = [
   },
   {
     slug: "correspondent-banking-corridor-retreat-2026",
-    marker: "Active correspondent corridors",
+    marker: "Active correspondent links",
     forbidden: "Loading interactive charts",
   },
   {

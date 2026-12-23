@@ -12015,89 +12015,68 @@ Sources:
     id: "correspondent-banking-corridor-retreat-2026",
     slug: "correspondent-banking-corridor-retreat-2026",
     title:
-      "Active Correspondent Corridors: Where SWIFT Connectivity Thinned — and Who Still Stands",
+      "Charted: Cross-Border Correspondent Banking Links Fell 29% From 2011 to 2022",
     excerpt:
-      "CPMI–SWIFT and FSB series show active correspondents down ~22% since 2011 while corridors fell ~12% and message volume rose. Latin America and Pacific SIDS lost the most links; thin corridors now lean on a handful of banks.",
+      "The correspondent relationships that carry international payments fell by 29% while payment traffic grew. Latin America and Caribbean lost the most.",
     category: "Finance",
     themeId: "cross-border-payments",
     imageUrl:
-      "/images/finance-correspondent-banking-corridor-retreat-2026-hero.png",
+      "/images/finance-correspondent-banking-corridor-retreat-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic map of glowing payment corridors thinning across the globe, with sparse arcs over island and emerging-market routes",
+      "Bar chart of the fall in correspondent banking relationships by region",
     publishedAt: "2026-08-23T07:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "correspondent-banking-corridor-retreat-2026",
     layout: "default",
-    content: `Why can money move between two banks in an afternoon, but a remittance to some island economies takes a week and three intermediaries? And when one of those intermediaries quits, who is left holding the corridor? A remittance leaves one jurisdiction and settles in another because one bank holds an account for another bank — a nineteenth-century arrangement carried on twenty-first-century rails. That mesh, correspondent banking, has been quietly thinning for over a decade. CPMI–SWIFT IBOS series and FSB Correspondent Banking Coordination Group prints show **active correspondents down about 22% since 2011** and **active corridors down about 12%**, even as **message volume climbed**: fewer banks now handle more traffic. The dashboard maps the retreat through a network timeline, regional decline ladders, thin-corridor scatters, active-correspondent (AC) buckets, a concentration curve, and a currency lens.
+    content: `A bank that cannot reach another country directly pays through a correspondent: a bank that holds its account and passes payments on. Between January 2011 and December 2022, the number of active correspondent relationships fell from **127,254** to **90,272**, a drop of **29%**.
 
-Two questions organize everything that follows: **where has SWIFT/correspondent connectivity thinned the most, and which corridors now depend on a handful of banks?** The first question is about geography; the second is about dependency — and the answers are not the same map. Latin America and the Caribbean, Oceania's Pacific small-island corridor set, and parts of Africa show the deepest relationship attrition, while Northern America sits at the shallow end of the decline band. In the thin end of the distribution, desk-estimated corridor samples put **median top-3 bank share near 71%** of remaining active correspondents — a dependency map, not a marketing slogan.
+The number of active corridors, meaning pairs of countries with at least one payment, fell from 10,818 to 8,969, or 17%. These are three-month averages from data on SWIFT messages, published by the central banks' payments committee, the CPMI.
 
-## The global ledger: fewer banks, more messages
+## Fewer links, more payments
 
-Start with the disclosed window. From 2011 through the late-2010s IBOS chartpacks, the number of banks that sent or received cross-border payment messages in a corridor fell roughly one-fifth. Corridors — country pairs with at least some active messaging — fell less, from about **10,800 toward 9,800** by 2018 [BIS Quarterly Review]. Volume and, in many series, value did not fall with them. That combination is the definition of concentration: the same (or larger) payment load resting on a smaller set of relationships.
+Payments did not dry up. They ran through fewer relationships. The table shows both as an index where January 2011 equals 100.
 
-FSB progress reporting examined the inequality inside corridors with a **Gini coefficient on active correspondents per corridor** (holding the corridor population constant), reporting that this measure of concentration **has been rising** since its 2015 baseline. Our desk extension nudges the proxy toward **~0.78 by 2025** — not because a new public Gini was published at that grain, but because the mechanical story (volume up, ACs down) has not reversed in subsequent FSB/CPMI framing of cross-border payment friction. Treat the level and the 2025 figure both as **estimated** extensions, labeled as such in the viz.
+| Year | Correspondent relationships | Payment messages |
+| --- | ---: | ---: |
+| 2011 | 100 | 108 |
+| 2012 | 100 | 117 |
+| 2013 | 98 | 122 |
+| 2014 | 96 | 122 |
+| 2015 | 93 | 125 |
+| 2016 | 89 | 128 |
+| 2017 | 86 | 133 |
+| 2018 | 83 | 139 |
+| 2019 | 80 | 144 |
+| 2020 | 77 | 143 |
+| 2021 | 74 | 155 |
+| 2022 | 72 | 161 |
 
-The timeline panel in the dashboard indexes everything to 2011 = 100. Active correspondents drift toward the low seventies; corridors settle in the high eighties; volume climbs into the mid-to-high 160s on the desk extension. The wedge between the volume line and the AC line is the entire story in one chart.
+## Where the retreat was deepest
 
-## Regional retreat is uneven — and that is the point
+Every region lost correspondents. Latin America and Caribbean lost the most, at 47%, and North America the least, at 19%. The last column counts only relationships handling US dollar payments.
 
-BIS Quarterly Review work on the global retreat of correspondent banks already showed that cumulative AC declines clustered differently by region: **Northern America near the low teens**, **Latin America toward the low thirties**, with Oceania and small-island dependent territories among the hardest hit [BIS Quarterly Review]. CPMI commentaries echoed the same geography: emerging-market and SIDS corridors lost relationships faster than advanced-economy hubs.
+| Region | All currencies | US dollar |
+| --- | ---: | ---: |
+| Latin America and Caribbean | 47% | 50% |
+| Oceania | 38% | 55% |
+| Africa | 34% | 41% |
+| Rest of Europe | 34% | 41% |
+| Eastern Europe | 34% | 46% |
+| Asia | 30% | 39% |
+| North America | 19% | 19% |
 
-Our regional ladder restates that hierarchy with corridor-decline companions:
+The dollar still carried the largest share of the money sent through these messages, about 51%, followed by the euro at 27%.
 
-| Region | AC decline since 2011 | Corridor decline | Confidence |
-| --- | ---: | ---: | --- |
-| Latin America & Caribbean | 34% | 18% | disclosed / carried |
-| Oceania (incl. Pacific SIDS) | 32% | 16% | disclosed |
-| Africa | 28% | 14% | carried |
-| Eastern Europe | 24% | 11% | carried |
-| Asia | 20% | 9% | carried |
-| Western Europe | 18% | 8% | estimated |
-| Northern America | 13% | 5% | disclosed |
+## What the data cannot say
 
-Toggle the regional panel between **AC decline** and **corridor decline**. Corridors fall more slowly than relationships almost everywhere — which means the surviving corridors are the ones that matter for access, and the relationships *inside* those corridors are where single-bank risk concentrates.
+The public figures do not name banks or show how much of any single corridor depends on one of them. They count messages on one network, so payments that travel other ways are missing. The series ends with 2022, so it says nothing about the years since.
 
-CPMI's 2018 snapshot also flagged jurisdictions with **fewer than twenty active relationships** — Micronesia's island group sat in single digits, and the smallest Pacific and Caribbean territories clustered nearby. The absolute count is small, but the policy implication is not: once a jurisdiction falls into the teens of relationships, every subsequent exit is a larger percentage of remaining access.
+## Sources
 
-## Thin corridors: when three banks are the market
+[CPMI correspondent banking chartpack data](https://www.bis.org/pages/statistics/data-2305.xlsx) and [chartpack](https://www.bis.org/pages/statistics/chartpack-2305.pdf). Data relating to SWIFT messaging flows is published with permission of S.W.I.F.T. SCRL.
 
-Corridor-level AC counts are not published as a tidy public league table for every country pair. The thin-corridor panel is therefore an **illustrative desk sample** — Haiti→US, Samoa→NZ, Solomon Islands→Australia, Jamaica→US, Nigeria→UK, Kenya→UAE, Bangladesh→UAE, Ukraine→Germany — chosen to span the regions where cumulative retreat has been steepest and where remittance or trade corridors are economically meaningful.
-
-In that sample, several Pacific and Caribbean corridors sit at **three to four active correspondents**, with **top-3 shares of 78–100%**. Remittance-heavy Africa–Gulf and South Asia–Gulf corridors look slightly deeper (seven to nine ACs) but still post top-3 shares in the **sixties to low seventies**. The scatter’s x-axis is remaining AC depth; the y-axis toggles among top-3 share, top-1 share, and cumulative AC decline. Bubbles scale with estimated volume share. The upper-left quadrant — few banks, high concentration — is where a single compliance decision can interrupt a national payment artery.
-
-Desk estimate: corridors with **five or fewer** active correspondents account for roughly **40% of corridor counts** in our bucket mix but only about **18% of message volume**. Thinness is widespread in the network graph and smaller in the traffic graph — until you live in one of the thin nodes.
-
-## AC buckets and the concentration curve
-
-The bucket panel splits corridors into **1–3**, **4–5**, **6–10**, and **11+** active correspondents. Switch the pie between **corridor share** and **volume share**. The story flips: deep corridors (11+) hold about a third of corridor counts but nearly three-fifths of volume; the shallow 1–3 bucket is about a fifth of corridors and a sliver of global traffic. That is why global averages can look “fine” while island and small-state treasurers experience a crisis of options.
-
-The concentration curve makes the same point continuously. Rank corridors and accumulate shares of ACs versus messages. Message share pulls far above the diagonal early: a minority of corridors carry a majority of traffic. AC share stays closer to the diagonal longer, then steepens — consistent with a world where many corridors still have *some* banks, but the busy corridors have *many* and the quiet ones have almost none. The FSB's rising Gini is the single-number compression of that shape.
-
-## Currency lens: dollar relationships thinned fastest
-
-FSB’s 2018 currency split remains the cleanest public print of relationship attrition by settlement currency: **USD relationships −5.9%**, **EUR −4.6%**, **GBP −3.0%** in that year alone [FSB Correspondent Banking]. The dollar’s role as the dominant correspondent currency means dollar-corridor exits punch harder into emerging-market access — especially where local banks need a USD nostro to clear trade and remittances. The currency panel ranks those declines; message-share context in the data module reminds readers that USD still dominates traffic even as its relationship count shrinks.
-
-De-risking is not a single motive. AML/CFT compliance costs, tax-transparency expectations, sanctions perimeter management, and low expected revenue on small corridors all show up in FSB and IMF narratives. About **22% of correspondent banks** that terminated relationships in FSB survey work cited compliance and reputation as the primary reason [FSB Correspondent Banking]. The rest mixed economics and strategy. For a small respondent bank, the label on the exit letter matters less than the fact that the letter arrived.
-
-## What the retreat does — and does not — prove
-
-Caveats worth naming up front:
-
-1. **Public IBOS country-pair AC ladders are sparse.** Corridor samples and 2020–2025 index extensions are desk estimates consistent with published regional bands, not a live SWIFT extract.
-2. **Message volume ≠ economic welfare.** Rising volume with fewer banks can mean efficiency *or* fragile dependency. The data alone do not separate those readings.
-3. **Sanctions and conflict corridors** can lose relationships for policy reasons that are not “de-risking of the innocent.” Treat thinness as a fact pattern; infer motive with jurisdiction-level context.
-4. **Non-correspondent rails** (closed-loop remittance networks, regional payment systems, card schemes, emerging multilateral platforms) can substitute for some retail flows without restoring wholesale correspondent depth. A thinner SWIFT mesh is not always a thinner payment system — but it usually is a thinner *bank-to-bank* system.
-5. **G20 cross-border payments roadmap** work (CPMI/FSB) targets speed, cost, transparency, and access. Progress on ISO 20022 and interoperability can improve the corridors that remain without automatically reversing relationship counts.
-
-What the evidence *does* support is directional and actionable. Connectivity has thinned most where relationships were already economically thin: Caribbean and Pacific corridors, parts of Africa, and other emerging-market pairs far from the North Atlantic hubs. Inside those corridors, surviving traffic increasingly leans on a short list of global and regional correspondents. For supervisors, that is a concentration and contingency-planning problem. For banks still offering the service, it is pricing power with reputational tail risk. For households and firms on the spoke end, it is fewer doors, higher friction, and a larger blast radius when one door closes.
-
-Use the dashboard to move from the global wedge (volume up, ACs down) to the regional ladder, then into the thin-corridor scatter. The headline is not that correspondent banking is disappearing. It is that **active correspondent corridors** are consolidating — and the map of who still stands is becoming the map of who can still clear.
-
-Sources:
-[BIS Quarterly Review]: Bank for International Settlements — Quarterly Review, March 2020: "The retreat of correspondent banking relationships" (CPMI/SWIFT IBOS data). https://www.bis.org/publ/qtrpdf/r_qt2003.htm
-[FSB Correspondent Banking]: Financial Stability Board — Correspondent Banking Data Report / progress reports on de-risking (2017–2019). https://www.fsb.org/work-of-the-fsb/market-and-institutional-resilience/correspondent-banking/
-[CPMI]: CPMI (BIS) — Cross-border payments statistics and correspondent-banking commentary. https://www.bis.org/cpmi/`,
+**Rewritten December 23, 2026:** an earlier version of this article showed bank concentration figures for individual corridors that no source publishes, gave wrong regional declines and filled in values for years after the data ended. Those have been removed.`,
   },
   {
     id: "us-atc-delay-minutes-by-cause-2026",

@@ -619,8 +619,19 @@ Fifth round of main articles (all main articles are now checked):
 | industrial-robotics | fixable, 2025 shown as a forecast after the actual was published; wrong chart points | rebuilt from IFR's 2026 publications; chart connected to the page |
 | ai-supply-chain | fixable, superseded forecast, unsourced series and scores | rebuilt from SEMI releases; chart connected to the page |
 
-npl-sites-with-construction-complete-versus-remaining-construction-2026 has a chart file that was never
-connected to its page. Check its figures before connecting it.
+Sixth round (older posts):
+
+| Post | Verdict | Action |
+|---|---|---|
+| npl-sites-with-construction-complete-versus-remaining-construction-2026 | sound | title corrected; chart connected to the page |
+| medicare-part-d-glp-1-diabetes-spending-2026 | fabricated, totals, drug figures and share wrong | rebuilt from CMS files |
+| correspondent-banking-corridor-retreat-2026 | fabricated, concentration figures and post-2022 values invented | rebuilt from CPMI data |
+| instant-domestic-rails-vs-swift-for-retail-2026 | fabricated | withdrawn |
+| state-unclaimed-property-holdings-versus-dollars-returned-2026 | fabricated | withdrawn |
+| single-owner-subsea-cable-risk-2026 | fabricated | withdrawn |
+
+The data, chart, check script and hero files of the three posts withdrawn in this round are unused but
+still in the repository, to be deleted by the owner.
 
 132 near-duplicate sequel posts were redirected (301, firebase.json) into the 20 main articles, with the owner's approval.
 
