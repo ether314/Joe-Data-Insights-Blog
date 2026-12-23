@@ -23,8 +23,8 @@ type Panel = "need" | "sources" | "insurance";
 
 const PANELS: Record<Panel, { label: string; title: string }> = {
   need: { label: "Need vs flows", title: "Developing countries: adaptation finance, $ billions a year" },
-  sources: { label: "Who provides it", title: "Tracked adaptation finance by source, $ billions" },
-  insurance: { label: "Insurance cover", title: "Share of catastrophe protection need covered, 2025" },
+  sources: { label: "Who provides it", title: "Adaptation finance by source, $ billions (2021 international public read from the bar)" },
+  insurance: { label: "Insurance cover", title: "Share of catastrophe protection need covered, 2025 (North America: range since 2015)" },
 };
 
 const TICK = { fontSize: 11, fill: "#64748b" };

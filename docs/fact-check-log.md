@@ -943,3 +943,38 @@ Thirty-third round (research roundups, first six):
 | macro-growth-trade-research-2026 | stale | rebuilt on the WTO October 2026 outlook |
 | ai-power-grid-research-2026 | tried, unverifiable | removed a caveat that contradicted the chart |
 | ai-capex-spend-research-2026 | sound | left as is |
+
+Thirty-fourth round (research roundups, next three):
+
+| Post | Verdict | Action |
+| --- | --- | --- |
+| consumer-finance-markets-research-2026 | sound | left as is |
+| chokepoint-commodities-research-2026 | fixable | corrected the import reliance column and noted which totals leave out US output |
+| ai-compute-demand-research-2026 | sound | renamed one chart series so the two meanings of Everyone else differ |
+
+Thirty-fifth round (research roundups, next three):
+
+| Post | Verdict | Action |
+| --- | --- | --- |
+| industrial-robotics-research-2026 | fixable | replaced a wrong sentence about an earlier China robot density figure |
+| bank-commercial-credit-research-2026 | sound | corrected how one table is introduced |
+| energy-systems-research-2026 | fixable | corrected one cell |
+| bank-loan-chargeoffs-2026 | stale links | removed references to a bank-size split the linked post no longer has |
+
+Thirty-sixth round (research roundups, next four):
+
+| Post | Verdict | Action |
+| --- | --- | --- |
+| fiscal-plumbing-research-2026 | sound | clarified one sentence |
+| geopolitics-institutions-research-2026 | tried, IMF figures unverifiable | added today's veto, linked the UN Library list and added a note |
+| migration-humanitarian-research-2026 | partly unverifiable | removed an untraced 2026 funding share and added a note |
+| ai-financing-research-2026 | fixable | corrected a bond description and two totals |
+
+Thirty-seventh round (research roundups, last four):
+
+| Post | Verdict | Action |
+| --- | --- | --- |
+| heavy-industrial-capacity-research-2026 | sound | left as is |
+| ai-supply-chain-research-2026 | tried, unverifiable | left as is; the SEMI publisher refuses our requests |
+| ai-capex-intensity-research-2026 | sound; a few older cells unchecked | left as is |
+| adaptation-economics-research-2026 | fixable | corrected a figure mislabeled in the source, a range shown as one year and a broken link |

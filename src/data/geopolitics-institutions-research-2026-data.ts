@@ -3,7 +3,7 @@
  * imf: IMF voting share (percent), from a reproduction of the IMF members' table.
  * ibrd: World Bank (IBRD) voting power at June 30, 2026 (percent).
  * gdp: share of world GDP at purchasing power parity, 2025, IMF DataMapper PPPSH (percent).
- * VETOES: UN Security Council vetoes by year, UN DPPA list, through 2026-10-30.
+ * VETOES: UN Security Council vetoes by year, UN DPPA list, through 2026-12-23.
  */
 
 export const MEMBERS = [
@@ -175,10 +175,10 @@ export const VETOES = [
   {
     "year": 2026,
     "United States": 0,
-    "Russia": 3,
+    "Russia": 4,
     "China": 2
   }
 ];
 
 export const SOURCE_NOTE =
-  "Sources: IMF voting shares (member table as reproduced on Wikipedia); World Bank IBRD voting table, June 30, 2026; IMF DataMapper (GDP at PPP, 2025); UN Department of Political and Peacebuilding Affairs veto list (through October 30, 2026).";
+  "Sources: IMF voting shares (member table as reproduced on Wikipedia); World Bank IBRD voting table, June 30, 2026; IMF DataMapper (GDP at PPP, 2025); UN Department of Political and Peacebuilding Affairs veto list (through December 23, 2026).";

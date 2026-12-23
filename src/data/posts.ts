@@ -8868,7 +8868,7 @@ Total outlays were about $7.4 trillion. Net interest passed $1 trillion and was 
 | Both combined | 2034 | $2.44 trillion |
 | Medicare hospital insurance (Part A) | 2033 | |
 
-Running out of reserves does not mean payments stop. Income keeps arriving: the trustees estimate it would cover 78% of retirement and survivor benefits at the OASI date, or 83% of scheduled benefits if the two Social Security funds were combined.
+Running out of reserves does not mean payments stop. Income keeps arriving: the trustees estimate it would cover 78% of retirement and survivor benefits at the OASI date, or 83% of scheduled benefits from 2034 if the two Social Security funds were combined.
 
 ## Loans and guarantees
 
@@ -8937,7 +8937,7 @@ Construction and land loans saw the clearest change, from -3.7 to +15.5. Standar
 
 ## Late payments
 
-These are delinquency rates at all US commercial banks, as of the third quarter of each year.
+These are seasonally adjusted delinquency rates at all US commercial banks for the fourth quarter of 2019 and the third quarters of 2025 and 2026.
 
 | Loan type | 2019 Q4 | 2025 Q3 | 2026 Q3 |
 | --- | ---: | ---: | ---: |
@@ -9077,7 +9077,7 @@ A negative figure means a country exports more energy than it imports. Australia
 | System | Oil | Gas | Coal | Nuclear | Renewables |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | World | 32% | 24% | 26% | 4% | 15% |
-| China | 18% | 9% | 53% | 2% | 18% |
+| China | 18% | 9% | 53% | 2% | 17% |
 | United States | 38% | 34% | 8% | 8% | 12% |
 | EU-27 | 39% | 21% | 8% | 10% | 22% |
 | India | 27% | 6% | 57% | 1% | 9% |
@@ -9140,10 +9140,12 @@ The Climate Policy Initiative tracks a wider total, including domestic spending 
 | --- | ---: | ---: | ---: |
 | 2019 | $26B | $19B | $3B |
 | 2020 | $36B | $18B | $2B |
-| 2021 | $39B | $44B | $2B |
+| 2021 | About $31B* | $44B | $2B |
 | 2022 | $39B | $35B | $7B |
 | 2023 | $40B | $14B | $9B |
 | 2024 | $41B | $19B | $4B |
+
+*The report prints 39 on this bar, but the bar's length and the report's own total for 2021 point to about 31.
 
 Figures are rounded and leave out money with no identified source. Domestic public spending swings from year to year, and the initiative notes that much of the national development bank share comes from a single lender, the China Development Bank. Private adaptation finance is small and poorly tracked.
 
@@ -9153,10 +9155,10 @@ These numbers are not comparable with UNEP's: they cover different countries and
 
 Adaptation lowers damage; insurance spreads what is left. Swiss Re's resilience index estimates how much of the needed natural catastrophe protection private insurance provides. In 2025 it was **27.3%** worldwide, up from 25.3% in 2015.
 
-| Region | Protection covered, 2025 |
+| Region | Protection covered |
 | --- | ---: |
 | Advanced Europe, Middle East and Africa | 41.3% |
-| North America | 40-42% |
+| North America | 40-42% (range since 2015) |
 | Advanced Asia-Pacific | 29.1% |
 | World | 27.3% |
 | Latin America and emerging EMEA | 8-9% |
@@ -9170,7 +9172,7 @@ For a set of US projects approved between 2010 and 2022 that published a benefit
 
 ## Sources
 
-[UNEP Adaptation Gap Report 2026](https://www.unep.org/en/news-and-stories/press-release/world-heads-overshoot-15degc-adaptation-too-slow); [Climate Policy Initiative, Global Landscape of Climate Finance 2026](https://www.climatepolicyinitiative.org/wp-content/uploads/2026/06/Global-Landscape-of-Climate-Finance-2026.pdf); [Swiss Re Institute on the protection gap](https://www.swissre.com/institute/research/topics-and-risk-dialogues/climate-and-natural-catastrophe-risk/growing-exposure/Natcat-protection); [Swiss Re sigma 1/2026](https://www.swissre.com/dam/jcr%3A4b5669a3-b7e2-4682-bf96-a597085958a6/sigma-1-2026-natural-catastrophes-report.pdf).
+[UNEP Adaptation Gap Report 2026](https://www.unep.org/en/news-and-stories/press-release/world-heads-overshoot-15degc-adaptation-too-slow); [Climate Policy Initiative, Global Landscape of Climate Finance 2026](https://www.climatepolicyinitiative.org/wp-content/uploads/2026/06/Global-Landscape-of-Climate-Finance-2026.pdf); [Swiss Re Institute on the protection gap](https://www.swissre.com/institute/research/topics-and-risk-dialogues/climate-and-natural-catastrophe-risk/growing-exposure/Natcat-protection-gap.html); [Swiss Re sigma 1/2026](https://www.swissre.com/dam/jcr%3A4b5669a3-b7e2-4682-bf96-a597085958a6/sigma-1-2026-natural-catastrophes-report.pdf).
 
 **Rewritten December 23, 2026:** an earlier version of this article attributed chart figures to these organizations that they had not published, including regional insurance figures and a split of who bears the costs. It also misdescribed the protection gap. Those have been removed or corrected.`,
     category: "Energy",
@@ -9193,7 +9195,7 @@ For a set of US projects approved between 2010 and 2022 that published a benefit
       "USGS estimates for 2025 put China first in 16 of 29 mineral and metal stages, with at least half of world output in 11. The full table shows each leader and how much the US relies on imports.",
     content: `China is the largest producer in **16 of 29** mineral and metal stages that we ranked from the US Geological Survey's 2026 data. In **11** of them it makes at least half of the world's supply.
 
-The shares below are for 2025, which USGS still labels as estimates. Each one is a country's output divided by world output at that stage. Mining and refining are counted separately where USGS reports both.
+The shares below are for 2025, which USGS still labels as estimates. Each one is a country's output divided by the USGS world total for that stage. Mining and refining are counted separately where USGS reports both.
 
 ## Where China dominates
 
@@ -9207,7 +9209,7 @@ Other countries hold at least half of world output in several stages: Brazil in 
 
 ## The full table
 
-"US reliance" is the USGS net import reliance: the share of American consumption met by net imports. "E" means the US is a net exporter, and "NA" means no figure is published.
+"US reliance" is the USGS net import reliance: the share of American consumption met by net imports. "E" means the US is a net exporter, and "NA" means no figure is published. An asterisk marks a figure for the refined metal, not the ore. For mined zinc and rare earths the United States is a net exporter of the ore or concentrate, but relies on imports for 73% of its refined zinc and 67% of its rare-earth compounds and metals.
 
 | Stage | Largest producer | Its share | Top three | US reliance (%) |
 | --- | --- | ---: | ---: | ---: |
@@ -9223,7 +9225,7 @@ Other countries hold at least half of world output in several stages: Brazil in 
 | Platinum | South Africa | 71% | 93% | 89 |
 | Titanium sponge | China | 70% | 91% | 100 |
 | Indium (refined) | China | 69% | 91% | 100 |
-| Rare earths (mined) | China | 69% | 90% | 67 |
+| Rare earths (mined) | China | 69% | 90% | E |
 | Nickel (mined) | Indonesia | 67% | 79% | 41 |
 | Fluorspar | China | 60% | 90% | 100 |
 | Tantalum | DR Congo | 52% | 84% | 100 |
@@ -9236,10 +9238,10 @@ Other countries hold at least half of world output in several stages: Brazil in 
 | Antimony | China | 36% | 85% | 91 |
 | Bauxite | Guinea | 34% | 76% | >75 |
 | Lithium (mined) | Australia | 32% | 72% | >50 |
-| Zinc (mined) | China | 32% | 52% | 73 |
+| Zinc (mined) | China | 32% | 52% | E |
 | Potash | Canada | 31% | 64% | 92 |
-| Tin (mined) | China | 24% | 57% | 77 |
-| Copper (mined) | Chile | 23% | 49% | 57 |
+| Tin (mined) | China | 24% | 57% | 77* |
+| Copper (mined) | Chile | 23% | 49% | 57* |
 
 The US relies on net imports for all of its consumption of gallium (primary), niobium, graphite (natural), titanium sponge, indium (refined), fluorspar, tantalum, manganese.
 
@@ -9247,7 +9249,7 @@ The US relies on net imports for all of its consumption of gallium (primary), ni
 
 - **Reserves and capacity.** These are production shares, not what could be mined or built.
 - **Later processing.** Battery anodes, rare-earth separation, magnets and chemicals are not in this table because USGS does not publish comparable country totals for them here.
-- **Withheld data.** USGS withholds some US output to protect individual companies, including lithium and antimony, so the US cannot be ranked for those.
+- **Withheld data.** USGS withholds some US output to protect individual companies. For antimony, bauxite, lithium and silicon metal the world totals leave it out, so those shares are of output outside the US.
 - **Where imports come from.** A country can depend heavily on imports and still buy them from several suppliers.
 - **Rounding.** World totals are rounded. For gallium the rounded total equals China's own figure, so we summed the country figures instead.
 
@@ -9325,15 +9327,15 @@ Five permanent members can each veto a substantive resolution. France and the Un
 | 2023 | 3 | 3 | 1 |
 | 2024 | 3 | 4 | 1 |
 | 2025 | 2 | 2 | 0 |
-| 2026 (to 30 Oct) | 0 | 3 | 2 |
+| 2026 (to 23 Dec) | 0 | 4 | 2 |
 
-From 2011 through 30 October 2026, Russia cast 38 vetoes, China 16 and the United States 12. A draft vetoed by two members counts once for each.
+From 2011 through 23 December 2026, Russia cast 39 vetoes, China 16 and the United States 12. A draft vetoed by two members counts once for each.
 
 ## Sources
 
-[IMF members' quotas and voting power](https://www.imf.org/en/about/executive-board/members-quotas), read through [a reproduction on Wikipedia](https://en.wikipedia.org/wiki/International_Monetary_Fund) because the IMF page refused automated access; [World Bank IBRD voting table](https://thedocs.worldbank.org/en/doc/a16374a6cee037e274c5e932bf9f88c6-0330032021/original/IBRDCountryVotingTable.pdf); [IMF DataMapper](https://www.imf.org/external/datamapper/PPPSH@WEO); [UN veto data](https://data.humdata.org/dataset/f67cf146-1cda-44e3-b468-2b086d85cb5a); [IMF paper on the consent extension](https://www.imf.org/en/publications/policy-papers/issues/2026/05/13/extension-of-the-period-for-consent-to-increase-quotas-under-the-sixteenth-general-review-576053).
+[IMF members' quotas and voting power](https://www.imf.org/en/about/executive-board/members-quotas), read through [a reproduction on Wikipedia](https://en.wikipedia.org/wiki/International_Monetary_Fund) because the IMF page refused automated access; [World Bank IBRD voting table](https://thedocs.worldbank.org/en/doc/a16374a6cee037e274c5e932bf9f88c6-0330032021/original/IBRDCountryVotingTable.pdf); [IMF DataMapper](https://www.imf.org/external/datamapper/PPPSH@WEO); [UN Library list of vetoes](https://research.un.org/en/docs/sc/quick/veto); [IMF paper on the consent extension](https://www.imf.org/en/publications/policy-papers/issues/2026/05/13/extension-of-the-period-for-consent-to-increase-quotas-under-the-sixteenth-general-review-576053).
 
-**Rewritten December 23, 2026:** an earlier version of this article had wrong veto counts for most years and GDP shares that did not match the IMF's data. It also described the quota increase as already done, and charted a reform path and seat groupings that no source had published. Those have been corrected or removed.`,
+**Rewritten December 23, 2026:** an earlier version of this article had wrong veto counts for most years and GDP shares that did not match the IMF's data. It also described the quota increase as already done, and charted a reform path and seat groupings that no source had published. Those have been corrected or removed. We have not been able to check the IMF figures against the IMF itself, which refuses our requests.`,
     category: "Politics",
     themeId: "geopolitics-institutions",
     imageUrl:
@@ -9805,7 +9807,7 @@ Every lever has incidence stories — workers vs firms, homeowners vs renters, p
 
 These are the twelve largest plans. Across all of them in the overview, donors gave $16.1 billion of $45.5 billion. The totals are our sum of figures in OCHA's Financial Tracking Service on December 23, 2026, and can still change as late money is recorded. When OCHA reported on 31 October 2025, the figure stood at 23.4%.
 
-For 2026, OCHA's latest overview puts funding at 45%. The appeal for 2027, launched on 7 December, asks for **$37 billion** to reach 148 million people.
+The appeal for 2027, launched on 7 December, asks for **$37 billion** to reach 148 million people.
 
 ## Where refugees are
 
@@ -9832,9 +9834,9 @@ Most displaced people never cross a border: they are displaced inside their own 
 
 ## Sources
 
-[UNHCR Global Trends](https://www.unhcr.org/global-trends) and [population data](https://api.unhcr.org/population/v1/population/); [UN News on Global Trends 2025](https://news.un.org/en/story/2026/06/1167693); [OCHA Financial Tracking Service](https://fts.unocha.org/); [OCHA on the 2027 appeal](https://www.unocha.org/news/un-and-partners-launch-37-billion-aid-appeal-2027-imploring-world-choose-solidarity).
+[UNHCR Global Trends](https://www.unhcr.org/global-trends) and [population data](https://api.unhcr.org/population/v1/population/); [UN News on Global Trends 2025](https://news.un.org/en/story/2026/06/1167693); [the Associated Press report of the displacement total](https://www.ctvnews.ca/world/article/nearly-118-million-people-were-displaced-by-conflict-and-persecution-last-year-un-says/); [OCHA Financial Tracking Service](https://fts.unocha.org/); [OCHA on the 2027 appeal](https://www.unocha.org/news/un-and-partners-launch-37-billion-aid-appeal-2027-imploring-world-choose-solidarity).
 
-**Rewritten December 23, 2026:** an earlier version of this article used a mid-2025 estimate as the 2025 total and a funding share from October 2025. Several host country figures, regional funding shares and one interpolated year were wrong, and some donor figures could not be checked. Those have been updated or removed.`,
+**Rewritten December 23, 2026:** an earlier version of this article used a mid-2025 estimate as the 2025 total and a funding share from October 2025. Several host country figures, regional funding shares and one interpolated year were wrong, and some donor figures could not be checked. Those have been updated or removed. We have not been able to recheck the host-country table, the history chart or the 73% and 67% shares against the UN Refugee Agency's data.`,
     category: "Politics",
     themeId: "migration-humanitarian",
     imageUrl: "/images/politics-migration-humanitarian-research-2026-v2-hero.png",
@@ -10086,7 +10088,7 @@ Microsoft still covered its spending with room to spare. Amazon and Oracle were 
 
 ## The bond market fills part of the gap
 
-The five sold **$288.5 billion** of SEC-registered bonds in 2026 up to 15 December, against $108.5 billion in all of 2025, according to Yield Theory's count. The total leaves out private deals, such as Amazon's $13 billion convertible notes, and bank loans.
+The five sold **$288.6 billion** of SEC-registered bonds in 2026 up to 15 December, against $108.4 billion in all of 2025, according to Yield Theory's count. Company rows below are rounded, so they may not add exactly to these totals. The total leaves out private deals, such as Amazon's $13 billion convertible notes, and bank loans.
 
 | Company | Bonds, 2025 | Bonds, 2026 to 15 Dec |
 | --- | ---: | ---: |
@@ -10100,7 +10102,7 @@ In July, Goldman Sachs had [forecast about $250 billion](https://finance.yahoo.c
 
 ## What it costs
 
-Borrowing was getting dearer by mid-year. A [Reuters analysis published in late July](https://www.channelnewsasia.com/business/hyperscaler-debt-binge-pushes-yields-up-investor-demand-cools-6286196) found that 78 of 91 comparable bonds issued by these companies in 2026 were trading at wider spreads than at issue. In July, S&P cut Oracle's rating to BBB-, one step above junk.
+Borrowing was getting dearer by mid-year. A [Reuters analysis published in late July](https://www.channelnewsasia.com/business/hyperscaler-debt-binge-pushes-yields-up-investor-demand-cools-6286196) found that 78 of 91 comparable bonds issued by these companies in 2026 were trading at higher yields than at issue. In July, S&P cut Oracle's rating to BBB-, one step above junk.
 
 Debt is not the only source. [FactSet reported](https://insight.factset.com/hyperscalers-tap-external-financing-as-ai-capex-outruns-cash-flow) that Alphabet priced an $84.75 billion share sale in June, of which $40 billion is a gradual market program mainly covering employee tax bills. It also found that new debt had risen from 9% of the five companies' capital spending in fiscal 2024 to 32% in the year to mid-2026, a balance-sheet shift from paying almost entirely out of cash flow.
 
@@ -10237,7 +10239,7 @@ Robot density counts the robots in use for every 10,000 people employed in manuf
 | World average | 152 |
 | Mexico | 64 |
 
-China ranks 19th. The IFR's China figure now uses employment data from that country's National Economic Census, so it should not be compared with the much higher figure published a year earlier.
+China ranks 19th. The IFR's China figure now uses employment data from that country's National Economic Census. [An IFR release in April 2026](https://ifr.org/ifr-press-releases/news/robot-density-surges-in-europe-asia-and-americas), using updated data from China's National Bureau of Statistics, put China at 166 robots per 10,000 workers in 2024, ranked 22nd.
 
 ## What comes next
 
@@ -10451,7 +10453,7 @@ U.S. Geological Survey, [Mineral Commodity Summaries 2026, graphite](https://pub
     excerpt: "Fed SA data for 2026 Q1: net charge-offs hit 3.84% on credit cards versus 0.17% on CRE. Delinquency headlines about office loans miss the loss ledger — cards still dominate realized bank credit costs.",
     content: `Banking commentary still orbits **commercial real estate**. Office vacancies, regional-bank CRE shares, and “extend and pretend” dominate the narrative. The Federal Reserve’s own charge-off table tells a different loss story. In **2026 Q1**, seasonally adjusted **net charge-offs** on credit cards were **3.84%** of average card loans. On commercial real estate loans booked in domestic offices, the same meter printed **0.17%**. Cards write off roughly **23×** what CRE does.
 
-Unlike our [CRE delinquency by bank size](/blog/bank-commercial-credit-research-2026) piece — which charts *past-due* rates and the top-100 vs smaller-bank split — this post focuses on **realized losses**: net charge-offs (charge-offs minus recoveries, annualized). Unlike our [household debt delinquency split](/blog/consumer-finance-markets-research-2026) — NY Fed borrower-side transitions — this is the **bank Call Report** loss ledger that hits provision expense and capital.
+Unlike our [bank lending roundup](/blog/bank-commercial-credit-research-2026), which charts *past-due* rates, this post focuses on **realized losses**: net charge-offs (charge-offs minus recoveries, annualized). Unlike our [household debt delinquency split](/blog/consumer-finance-markets-research-2026) — NY Fed borrower-side transitions — this is the **bank Call Report** loss ledger that hits provision expense and capital.
 
 ## The loss ledger, not the past-due headline
 
@@ -10492,7 +10494,7 @@ Plot each category’s **delinquency** against its **charge-off** and the CRE/re
 
 That scatter is the analytical heart of the post. **Delinquency rankings ≠ loss rankings.** CRE ranks near the middle of delinquency and near the bottom of charge-offs. Cards rank #1 on losses and near the top on delinquency. Commentators who treat “rising CRE delinquency” as synonymous with “banks are eating CRE losses at scale” are conflating two Fed tables that disagree on magnitude by an order of magnitude.
 
-Our [CRE size-split](/blog/bank-commercial-credit-research-2026) analysis showed the **100 largest banks** printing **higher** CRE delinquency than smaller banks — already a counter-narrative to the regional-bank-only story. Charge-offs add a second counter-narrative: even where CRE is past due, **realized industry losses remain small** relative to consumer credit.
+Charge-offs add a point that delinquency rates alone miss: even where CRE is past due, **realized industry losses remain small** relative to consumer credit.
 
 ## Who wins, who is exposed
 
@@ -10518,7 +10520,7 @@ Several developments would rewrite the interpretation. A **CRE charge-off breako
 
 In **2026 Q1**, US banks charged off credit cards at **3.84%** and CRE at **0.17%** — about a **23×** gap — while CRE delinquency (**1.56%**) still looks more alarming than CRE losses. Cards never leave the top of the charge-off ranking. The banking stress story that fits the Fed’s **loss** table is still **consumer revolving credit**, not office towers. Watch both meters; do not let the louder headline overwrite the quieter P&L.
 
-Related reading: [CRE delinquency by bank size](/blog/bank-commercial-credit-research-2026) and [household debt’s two-speed delinquency](/blog/consumer-finance-markets-research-2026).`,
+Related reading: [bank lending and late payments](/blog/bank-commercial-credit-research-2026) and [household debt’s two-speed delinquency](/blog/consumer-finance-markets-research-2026).`,
     category: "Finance",
     themeId: "bank-commercial-credit",
     imageUrl: "/images/finance-bank-loan-chargeoffs-2026-hero.png",
