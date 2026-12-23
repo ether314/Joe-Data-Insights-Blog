@@ -8,10 +8,11 @@ import { post as noise } from "./posts/new-york-noise-complaints";
 import { post as parks } from "./posts/national-park-visits-concentration";
 import { post as banks } from "./posts/us-commercial-banks-since-1984";
 import { post as flights } from "./posts/us-flight-delays-by-departure-hour";
+import { post as nobel } from "./posts/nobel-laureates-age-at-award";
 import { post as overdose } from "./posts/us-overdose-deaths-below-2019";
 import { post as tariffs } from "./posts/us-tariff-collections-and-refunds";
 import { post as tornadoes } from "./posts/us-tornado-reports-doubled";
 import { post as recalls } from "./posts/vehicle-recall-concentration";
 
 /** Lane 2 posts. Spread into `samplePosts` in src/data/posts.ts. */
-export const lane2Posts: Post[] = [asteroids, earthquakes, irsMigration, overdose, tariffs, noise, floods, recalls, exoplanets, tornadoes, parks, flights, banks];
+export const lane2Posts: Post[] = [asteroids, earthquakes, irsMigration, overdose, tariffs, noise, floods, recalls, exoplanets, tornadoes, parks, flights, banks, nobel];

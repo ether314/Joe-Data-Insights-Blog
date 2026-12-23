@@ -23,6 +23,7 @@ const tornadoes = await load("tornadoes");
 const parks = await load("park-visits");
 const flights = await load("flight-delays");
 const banks = await load("bank-counts");
+const nobel = await load("nobel-ages");
 
 const BLUE = "#4f9be8";
 const ORANGE = "#f47230";
@@ -234,7 +235,18 @@ function bankHero() {
   return frame("Where the Banks Went", `Insured U.S. commercial banks, 1934 to ${banks.LAST_YEAR}`, [], columns(rows, [["banks", BLUE]], ["1934", String(banks.LAST_YEAR)]));
 }
 
+function nobelHero() {
+  const science = ["Physics", "Chemistry", "Physiology or Medicine"];
+  const rows = Array.from({ length: 13 }, (_, i) => {
+    const d = 1900 + 10 * i;
+    const v = nobel.AWARDS.filter((a) => a.age !== null && science.includes(a.category) && Math.floor(a.year / 10) * 10 === d).map((a) => a.age).sort((a, b) => a - b);
+    return { age: v.length % 2 ? v[(v.length - 1) / 2] : (v[v.length / 2 - 1] + v[v.length / 2]) / 2 };
+  });
+  return frame("Older at the Podium", "Median age of Nobel science laureates, by decade", [], columns(rows, [["age", ORANGE]], ["1900s", "2020s"]));
+}
+
 const HEROES = {
+  "global-systems-nobel-science-laureates-are-older": nobelHero,
   "economics-us-commercial-banks-fell-mostly-through-mergers": bankHero,
   "transport-logistics-us-flight-delays-by-departure-hour-2025": flightHero,
   "global-systems-us-tornado-reports-doubled-weak-ratings": tornadoHero,
