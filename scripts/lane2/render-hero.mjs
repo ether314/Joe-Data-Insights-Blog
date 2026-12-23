@@ -22,6 +22,7 @@ const planets = await load("exoplanets");
 const tornadoes = await load("tornadoes");
 const parks = await load("park-visits");
 const flights = await load("flight-delays");
+const banks = await load("bank-counts");
 
 const BLUE = "#4f9be8";
 const ORANGE = "#f47230";
@@ -228,7 +229,13 @@ function flightHero() {
   return frame("Later Flights, Later Arrivals", `Share of U.S. domestic flights arriving late, by departure hour, ${flights.YEAR}`, [], columns(rows, [["late", ORANGE]], ["5 a.m.", "11 p.m."]));
 }
 
+function bankHero() {
+  const rows = banks.YEARS.filter((y) => y.year >= 1934).map((y) => ({ banks: y.banks }));
+  return frame("Where the Banks Went", `Insured U.S. commercial banks, 1934 to ${banks.LAST_YEAR}`, [], columns(rows, [["banks", BLUE]], ["1934", String(banks.LAST_YEAR)]));
+}
+
 const HEROES = {
+  "economics-us-commercial-banks-fell-mostly-through-mergers": bankHero,
   "transport-logistics-us-flight-delays-by-departure-hour-2025": flightHero,
   "global-systems-us-tornado-reports-doubled-weak-ratings": tornadoHero,
   "economics-national-park-visits-half-at-few-sites": parkHero,

@@ -77,4 +77,9 @@ NODE_OPTIONS="--import $PWD/scripts/lane2/use-system-chromium.mjs" node scripts/
   transtats.bts.gov works.
 - The BTS Reporting Carrier file omits some regional operators (Endeavor,
   Horizon and others); the Marketing Carrier file includes them. Say which.
+- 2026-12-23: batch 6, one post (commercial bank counts, FDIC). The FDIC summary
+  data counts savings institutions as banks only from 2019, and their office
+  counts omit head offices before then: compare branches, not offices (savings
+  counts are in the SAVINGS field). MERGERS on commercial rows includes failed
+  thrifts (tofail): subtract them.
 - Before each batch: merge `master` and read `docs/fact-check-log.md` (lane 3).

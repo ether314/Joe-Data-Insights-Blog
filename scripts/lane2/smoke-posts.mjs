@@ -12,4 +12,5 @@ export const LANE2_SMOKE_POSTS = [
   { slug: "us-tornado-reports-doubled-weak-ratings", marker: "More reports, mostly weak ones" },
   { slug: "national-park-visits-half-at-few-sites", marker: "Where the visits go" },
   { slug: "us-flight-delays-by-departure-hour-2025", marker: "Later in the day, later to arrive" },
+  { slug: "us-commercial-banks-fell-mostly-through-mergers", marker: "Where the banks went" },
 ].map((post) => ({ ...post, forbidden: "Loading interactive charts" }));
