@@ -114,4 +114,7 @@ NODE_OPTIONS="--import $PWD/scripts/lane2/use-system-chromium.mjs" node scripts/
   table pages load.
 - Batch 23 (21:17 UTC round): one post, U.S. pilot certificates (FAA Civil
   Airmen Statistics; needs LibreOffice to read the workbook).
+- Batch 24 (22:17 UTC round): one post, spirits against beer (NIAAA per
+  capita report and data file, TTB beer statistics; needs pdftotext and
+  LibreOffice).
 - Before each batch: merge `master` and read `docs/fact-check-log.md` (lane 3).

@@ -21,6 +21,7 @@ import { post as homeSize } from "./posts/new-homes-smaller-than-2015";
 import { post as ecommerce } from "./posts/online-share-of-retail";
 import { post as drivers } from "./posts/fewer-16-year-olds-drive";
 import { post as pilots } from "./posts/student-certificates-drive-pilot-growth";
+import { post as beer } from "./posts/spirits-passed-beer-depends-on-strength";
 import { post as moving } from "./posts/americans-move-less";
 import { post as households } from "./posts/average-household-smallest";
 import { post as degrees } from "./posts/computer-science-degrees-doubled";
@@ -33,4 +34,4 @@ import { post as tornadoes } from "./posts/us-tornado-reports-doubled";
 import { post as recalls } from "./posts/vehicle-recall-concentration";
 
 /** Lane 2 posts. Spread into `samplePosts` in src/data/posts.ts. */
-export const lane2Posts: Post[] = [asteroids, earthquakes, irsMigration, overdose, tariffs, noise, floods, recalls, exoplanets, tornadoes, parks, flights, banks, nobel, lakes, hurricanes, rules, cpsc, contracts, mail, lightning, lasers, seaIce, degrees, households, moving, applications, banknotes, homeSize, ecommerce, drivers, pilots];
+export const lane2Posts: Post[] = [asteroids, earthquakes, irsMigration, overdose, tariffs, noise, floods, recalls, exoplanets, tornadoes, parks, flights, banks, nobel, lakes, hurricanes, rules, cpsc, contracts, mail, lightning, lasers, seaIce, degrees, households, moving, applications, banknotes, homeSize, ecommerce, drivers, pilots, beer];

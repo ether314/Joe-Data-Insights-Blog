@@ -35,6 +35,7 @@ const degreeData = await load("degrees");
 const householdData = await load("households");
 const movingData = await load("moving");
 const pilotData = await load("pilots");
+const beerData = await load("beer");
 const driverData = await load("drivers");
 const ecommerceData = await load("ecommerce");
 const homeSizeData = await load("home-size");
@@ -371,7 +372,17 @@ const pilotHero = () => {
   return frame("Students Lift the Count", "U.S. pilot certificate holders, 2016 to 2025", [["All other pilots", BLUE], ["Student pilots", ORANGE]], body);
 };
 
+const beerHero = () => {
+  const rows = beerData.PER_PERSON.filter((r) => r.year >= 1977);
+  const x = (i) => LEFT + (i / (rows.length - 1)) * WIDTH;
+  const y = (v) => BOTTOM - (v / 1.5) * (BOTTOM - TOP - 20);
+  const line = (key, color) => `<polyline points="${rows.map((r, i) => `${x(i)},${y(r[key])}`).join(" ")}" fill="none" stroke="${color}" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>`;
+  const body = line("beer", BLUE) + line("spirits", ORANGE) + text(LEFT + 36, BOTTOM + 44, String(rows[0].year), 24, MUTED) + text(LEFT + WIDTH - 36, BOTTOM + 44, String(rows.at(-1).year), 24, MUTED);
+  return frame("Beer or Spirits?", "Pure alcohol per person, fixed drink strengths", [["Beer", BLUE], ["Spirits", ORANGE]], body);
+};
+
 const HEROES = {
+  "food-agriculture-did-spirits-pass-beer-depends-on-assumed-strength": beerHero,
   "transport-logistics-student-certificates-drive-us-pilot-growth": pilotHero,
   "transport-logistics-fewer-16-year-olds-hold-drivers-licenses": driverHero,
   "economics-online-share-of-us-retail-sales": ecommerceHero,

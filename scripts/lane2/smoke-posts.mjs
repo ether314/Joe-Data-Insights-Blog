@@ -25,6 +25,7 @@ export const LANE2_SMOKE_POSTS = [
   { slug: "average-us-household-smallest-since-1940", marker: "How American households have shrunk" },
   { slug: "americans-moving-rate-record-low", marker: "How often Americans move" },
   { slug: "student-certificates-drive-us-pilot-growth", marker: "Who holds a U.S. pilot certificate" },
+  { slug: "did-spirits-pass-beer-depends-on-assumed-strength", marker: "Beer, spirits and how strong they are" },
   { slug: "fewer-16-year-olds-hold-drivers-licenses", marker: "Who holds a driver's license" },
   { slug: "online-share-of-us-retail-sales", marker: "Online share of U.S. retail" },
   { slug: "new-homes-are-smaller-than-in-2015", marker: "Size of new American homes" },
