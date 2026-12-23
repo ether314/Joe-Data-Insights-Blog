@@ -226,7 +226,13 @@ export function renderInlineMarkdown(text: string): ReactNode {
 
 /** Splits "title — detail" list items into a stacked title + muted detail. */
 function renderListItemContent(text: string): ReactNode {
-  const dashIndex = text.indexOf(" — ");
+  let dashIndex = text.indexOf(" — ");
+  // A dash inside a link's text belongs to the link; splitting there breaks it.
+  while (dashIndex !== -1) {
+    const lead = text.slice(0, dashIndex);
+    if (lead.lastIndexOf("[") <= lead.lastIndexOf("]")) break;
+    dashIndex = text.indexOf(" — ", dashIndex + 1);
+  }
   if (dashIndex === -1) {
     return renderInlineMarkdown(text);
   }
@@ -275,10 +281,8 @@ function isTableSeparatorLine(line: string): boolean {
     .slice(1, -1)
     .split("|")
     .map((cell) => cell.trim());
-  return (
-    cells.length > 0 &&
-    cells.every((cell) => /^:?-{3,}:?$/.test(cell) || /^-{3,}$/.test(cell))
-  );
+  // Markdown allows a single dash, and posts use short ones such as "--:".
+  return cells.length > 0 && cells.every((cell) => /^:?-+:?$/.test(cell));
 }
 
 function parseTableRow(line: string): string[] {
