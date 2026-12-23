@@ -26,6 +26,7 @@ const banks = await load("bank-counts");
 const nobel = await load("nobel-ages");
 const lakes = await load("lake-levels");
 const hurricanes = await load("hurricane-season");
+const federal = await load("federal-rules");
 
 const BLUE = "#4f9be8";
 const ORANGE = "#f47230";
@@ -264,7 +265,12 @@ function hurricaneHero() {
   return frame("Six Weeks of Fury", `Major Atlantic hurricanes by the date they reached that strength, ${hurricanes.FIRST_YEAR} to ${hurricanes.LAST_YEAR}`, [], columns(rows, [["count", ORANGE]], ["June", "November"]));
 }
 
+function rulesHero() {
+  return frame("Fewer Final Rules", "Final rule documents in the Federal Register, 1995 to 2025", [], columns(federal.YEARS.map((y) => ({ rules: y.rules })), [["rules", BLUE]], ["1995", "2025"]));
+}
+
 const HEROES = {
+  "politics-federal-final-rules-fewest-since-1995": rulesHero,
   "global-systems-major-atlantic-hurricanes-cluster-in-six-weeks": hurricaneHero,
   "global-systems-lake-michigan-huron-record-low-to-near-record-high": lakeHero,
   "global-systems-nobel-science-laureates-are-older": nobelHero,
