@@ -38,6 +38,626 @@
         "source": "/economics/deflationary-growth-economies-2025",
         "destination": "/blog/deflationary-growth-economies-2025",
         "type": 301
+      },
+      {
+        "source": "/blog/heavy-industrial-capacity-update-2026q3",
+        "destination": "/blog/heavy-industrial-capacity-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/heavy-industrial-capacity-update-2026",
+        "destination": "/blog/heavy-industrial-capacity-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/fiscal-plumbing-concentration-202608",
+        "destination": "/blog/fiscal-plumbing-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/fiscal-plumbing-concentration-2026q3",
+        "destination": "/blog/fiscal-plumbing-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/fiscal-plumbing-concentration-2026",
+        "destination": "/blog/fiscal-plumbing-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/fiscal-plumbing-update-202608",
+        "destination": "/blog/fiscal-plumbing-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/fiscal-plumbing-update-2026q3",
+        "destination": "/blog/fiscal-plumbing-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/fiscal-plumbing-update-2026",
+        "destination": "/blog/fiscal-plumbing-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/bank-commercial-credit-concentration-2026q3",
+        "destination": "/blog/bank-commercial-credit-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/bank-commercial-credit-concentration-2026",
+        "destination": "/blog/bank-commercial-credit-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/bank-commercial-credit-update-202608",
+        "destination": "/blog/bank-commercial-credit-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/bank-commercial-credit-update-2026q3",
+        "destination": "/blog/bank-commercial-credit-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/bank-commercial-credit-update-2026",
+        "destination": "/blog/bank-commercial-credit-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/consumer-finance-markets-geography-2026",
+        "destination": "/blog/consumer-finance-markets-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/consumer-finance-markets-concentration-202608",
+        "destination": "/blog/consumer-finance-markets-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/consumer-finance-markets-concentration-2026q3",
+        "destination": "/blog/consumer-finance-markets-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/consumer-finance-markets-concentration-2026",
+        "destination": "/blog/consumer-finance-markets-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/consumer-finance-markets-update-202608",
+        "destination": "/blog/consumer-finance-markets-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/consumer-finance-markets-update-2026q3",
+        "destination": "/blog/consumer-finance-markets-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/consumer-finance-markets-update-2026",
+        "destination": "/blog/consumer-finance-markets-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/energy-systems-concentration-202608",
+        "destination": "/blog/energy-systems-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/energy-systems-concentration-2026q3",
+        "destination": "/blog/energy-systems-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/energy-systems-concentration-2026",
+        "destination": "/blog/energy-systems-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/energy-systems-update-202608",
+        "destination": "/blog/energy-systems-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/energy-systems-update-2026q3",
+        "destination": "/blog/energy-systems-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/energy-systems-update-2026",
+        "destination": "/blog/energy-systems-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/adaptation-economics-geography-2026",
+        "destination": "/blog/adaptation-economics-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/adaptation-economics-concentration-202608",
+        "destination": "/blog/adaptation-economics-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/adaptation-economics-concentration-2026q3",
+        "destination": "/blog/adaptation-economics-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/adaptation-economics-concentration-2026",
+        "destination": "/blog/adaptation-economics-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/adaptation-economics-update-202608",
+        "destination": "/blog/adaptation-economics-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/adaptation-economics-update-2026q3",
+        "destination": "/blog/adaptation-economics-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/adaptation-economics-update-2026",
+        "destination": "/blog/adaptation-economics-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/chokepoint-commodities-geography-2026q3",
+        "destination": "/blog/chokepoint-commodities-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/chokepoint-commodities-geography-2026",
+        "destination": "/blog/chokepoint-commodities-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/chokepoint-commodities-concentration-202608",
+        "destination": "/blog/chokepoint-commodities-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/chokepoint-commodities-concentration-2026q3",
+        "destination": "/blog/chokepoint-commodities-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/chokepoint-commodities-concentration-2026",
+        "destination": "/blog/chokepoint-commodities-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/chokepoint-commodities-update-202608",
+        "destination": "/blog/chokepoint-commodities-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/chokepoint-commodities-update-2026q3",
+        "destination": "/blog/chokepoint-commodities-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/chokepoint-commodities-update-2026",
+        "destination": "/blog/chokepoint-commodities-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/geopolitics-institutions-geography-2026",
+        "destination": "/blog/geopolitics-institutions-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/geopolitics-institutions-concentration-202608",
+        "destination": "/blog/geopolitics-institutions-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/geopolitics-institutions-concentration-2026q3",
+        "destination": "/blog/geopolitics-institutions-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/geopolitics-institutions-concentration-2026",
+        "destination": "/blog/geopolitics-institutions-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/geopolitics-institutions-update-202608",
+        "destination": "/blog/geopolitics-institutions-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/geopolitics-institutions-update-2026q3",
+        "destination": "/blog/geopolitics-institutions-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/geopolitics-institutions-update-2026",
+        "destination": "/blog/geopolitics-institutions-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/demographic-cash-flows-geography-2026q3",
+        "destination": "/blog/demographic-cash-flows-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/demographic-cash-flows-geography-2026",
+        "destination": "/blog/demographic-cash-flows-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/demographic-cash-flows-concentration-202608",
+        "destination": "/blog/demographic-cash-flows-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/demographic-cash-flows-concentration-2026q3",
+        "destination": "/blog/demographic-cash-flows-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/demographic-cash-flows-concentration-2026",
+        "destination": "/blog/demographic-cash-flows-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/demographic-cash-flows-update-202608",
+        "destination": "/blog/demographic-cash-flows-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/demographic-cash-flows-update-2026q3",
+        "destination": "/blog/demographic-cash-flows-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/demographic-cash-flows-update-2026",
+        "destination": "/blog/demographic-cash-flows-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/measurement-science-geography-2026",
+        "destination": "/blog/measurement-science-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/measurement-science-concentration-202608",
+        "destination": "/blog/measurement-science-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/measurement-science-concentration-2026q3",
+        "destination": "/blog/measurement-science-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/measurement-science-concentration-2026",
+        "destination": "/blog/measurement-science-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/measurement-science-update-202608",
+        "destination": "/blog/measurement-science-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/measurement-science-update-2026q3",
+        "destination": "/blog/measurement-science-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/measurement-science-update-2026",
+        "destination": "/blog/measurement-science-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/migration-humanitarian-concentration-2026q3",
+        "destination": "/blog/migration-humanitarian-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/migration-humanitarian-concentration-2026",
+        "destination": "/blog/migration-humanitarian-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/migration-humanitarian-update-202608",
+        "destination": "/blog/migration-humanitarian-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/migration-humanitarian-update-2026q3",
+        "destination": "/blog/migration-humanitarian-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/migration-humanitarian-update-2026",
+        "destination": "/blog/migration-humanitarian-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/fiscal-industrial-policy-geography-202608",
+        "destination": "/blog/fiscal-industrial-policy-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/fiscal-industrial-policy-geography-2026q3",
+        "destination": "/blog/fiscal-industrial-policy-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/fiscal-industrial-policy-geography-2026",
+        "destination": "/blog/fiscal-industrial-policy-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/fiscal-industrial-policy-concentration-202608",
+        "destination": "/blog/fiscal-industrial-policy-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/fiscal-industrial-policy-concentration-2026q3",
+        "destination": "/blog/fiscal-industrial-policy-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/fiscal-industrial-policy-concentration-2026",
+        "destination": "/blog/fiscal-industrial-policy-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/fiscal-industrial-policy-update-202608",
+        "destination": "/blog/fiscal-industrial-policy-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/fiscal-industrial-policy-update-2026q3",
+        "destination": "/blog/fiscal-industrial-policy-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/fiscal-industrial-policy-update-2026",
+        "destination": "/blog/fiscal-industrial-policy-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/ai-power-grid-concentration-202608",
+        "destination": "/blog/ai-power-grid-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/ai-power-grid-concentration-2026q3",
+        "destination": "/blog/ai-power-grid-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/ai-power-grid-update-202608",
+        "destination": "/blog/ai-power-grid-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/ai-power-grid-update-2026q3",
+        "destination": "/blog/ai-power-grid-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/ai-power-grid-update-2026",
+        "destination": "/blog/ai-power-grid-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/ai-power-grid-concentration-2026",
+        "destination": "/blog/ai-power-grid-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/ai-financing-geography-2026",
+        "destination": "/blog/ai-financing-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/ai-financing-concentration-202608",
+        "destination": "/blog/ai-financing-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/ai-financing-concentration-2026q3",
+        "destination": "/blog/ai-financing-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/ai-financing-concentration-2026",
+        "destination": "/blog/ai-financing-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/ai-financing-update-202608",
+        "destination": "/blog/ai-financing-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/ai-financing-update-2026q3",
+        "destination": "/blog/ai-financing-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/ai-financing-update-2026",
+        "destination": "/blog/ai-financing-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/ai-compute-demand-geography-2026",
+        "destination": "/blog/ai-compute-demand-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/ai-compute-demand-concentration-202608",
+        "destination": "/blog/ai-compute-demand-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/ai-compute-demand-concentration-2026q3",
+        "destination": "/blog/ai-compute-demand-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/ai-compute-demand-concentration-2026",
+        "destination": "/blog/ai-compute-demand-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/ai-compute-demand-update-202608",
+        "destination": "/blog/ai-compute-demand-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/ai-compute-demand-update-2026q3",
+        "destination": "/blog/ai-compute-demand-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/ai-compute-demand-update-2026",
+        "destination": "/blog/ai-compute-demand-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/industrial-robotics-concentration-202608",
+        "destination": "/blog/industrial-robotics-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/industrial-robotics-concentration-2026q3",
+        "destination": "/blog/industrial-robotics-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/industrial-robotics-concentration-2026",
+        "destination": "/blog/industrial-robotics-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/industrial-robotics-update-202608",
+        "destination": "/blog/industrial-robotics-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/industrial-robotics-update-2026q3",
+        "destination": "/blog/industrial-robotics-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/industrial-robotics-update-2026",
+        "destination": "/blog/industrial-robotics-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/ai-supply-chain-geography-2026",
+        "destination": "/blog/ai-supply-chain-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/ai-supply-chain-concentration-202608",
+        "destination": "/blog/ai-supply-chain-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/ai-supply-chain-concentration-2026q3",
+        "destination": "/blog/ai-supply-chain-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/ai-supply-chain-concentration-2026",
+        "destination": "/blog/ai-supply-chain-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/ai-supply-chain-update-202608",
+        "destination": "/blog/ai-supply-chain-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/ai-supply-chain-update-2026q3",
+        "destination": "/blog/ai-supply-chain-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/ai-supply-chain-update-2026",
+        "destination": "/blog/ai-supply-chain-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/macro-growth-trade-geography-2026q3",
+        "destination": "/blog/macro-growth-trade-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/macro-growth-trade-geography-2026",
+        "destination": "/blog/macro-growth-trade-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/macro-growth-trade-concentration-202608",
+        "destination": "/blog/macro-growth-trade-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/macro-growth-trade-concentration-2026q3",
+        "destination": "/blog/macro-growth-trade-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/macro-growth-trade-concentration-2026",
+        "destination": "/blog/macro-growth-trade-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/macro-growth-trade-update-202608",
+        "destination": "/blog/macro-growth-trade-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/macro-growth-trade-update-2026q3",
+        "destination": "/blog/macro-growth-trade-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/macro-growth-trade-update-2026",
+        "destination": "/blog/macro-growth-trade-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/ai-capex-intensity-concentration-202608",
+        "destination": "/blog/ai-capex-intensity-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/ai-capex-intensity-concentration-2026q3",
+        "destination": "/blog/ai-capex-intensity-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/ai-capex-intensity-concentration-2026",
+        "destination": "/blog/ai-capex-intensity-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/ai-capex-intensity-update-202608",
+        "destination": "/blog/ai-capex-intensity-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/ai-capex-intensity-update-2026q3",
+        "destination": "/blog/ai-capex-intensity-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/ai-capex-intensity-update-2026",
+        "destination": "/blog/ai-capex-intensity-research-2026",
+        "type": 301
       }
     ]
   },

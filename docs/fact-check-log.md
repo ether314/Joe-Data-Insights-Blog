@@ -23,8 +23,8 @@ checked again (against the cited source or the post's own data); the notice on e
 | emma-defaulted-municipal-par-by-sector-2026 | fabricated | withdrawn | no |
 | homeschool-and-private-share-of-school-age-kids-2026 | fabricated | withdrawn | no |
 | north-america-battery-recycling-capacity-versus-ev-sales-2026 | fabricated | withdrawn | no |
-| us-tax-expenditure-catalog-2026 | fixable | needs correction | no |
-| cso-communities-versus-remaining-overflow-volume-2026 | fixable | needs correction | no |
+| us-tax-expenditure-catalog-2026 | fixable | corrected | no |
+| cso-communities-versus-remaining-overflow-volume-2026 | fixable | corrected | no |
 | state-sales-tax-base-erosion-2026 | fabricated | withdrawn | yes |
 | job-switcher-premium-across-cohorts-2026 | fabricated | withdrawn | yes |
 

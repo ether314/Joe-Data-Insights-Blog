@@ -1,0 +1,224 @@
+{
+ "updatedAt": "2026-12-23T00:00:00Z",
+ "merges": [
+  {
+   "canonical": "heavy-industrial-capacity-research-2026",
+   "retire": [
+    "heavy-industrial-capacity-update-2026q3",
+    "heavy-industrial-capacity-update-2026"
+   ]
+  },
+  {
+   "canonical": "fiscal-plumbing-research-2026",
+   "retire": [
+    "fiscal-plumbing-concentration-202608",
+    "fiscal-plumbing-concentration-2026q3",
+    "fiscal-plumbing-concentration-2026",
+    "fiscal-plumbing-update-202608",
+    "fiscal-plumbing-update-2026q3",
+    "fiscal-plumbing-update-2026"
+   ]
+  },
+  {
+   "canonical": "bank-commercial-credit-research-2026",
+   "retire": [
+    "bank-commercial-credit-concentration-2026q3",
+    "bank-commercial-credit-concentration-2026",
+    "bank-commercial-credit-update-202608",
+    "bank-commercial-credit-update-2026q3",
+    "bank-commercial-credit-update-2026"
+   ]
+  },
+  {
+   "canonical": "consumer-finance-markets-research-2026",
+   "retire": [
+    "consumer-finance-markets-geography-2026",
+    "consumer-finance-markets-concentration-202608",
+    "consumer-finance-markets-concentration-2026q3",
+    "consumer-finance-markets-concentration-2026",
+    "consumer-finance-markets-update-202608",
+    "consumer-finance-markets-update-2026q3",
+    "consumer-finance-markets-update-2026"
+   ]
+  },
+  {
+   "canonical": "energy-systems-research-2026",
+   "retire": [
+    "energy-systems-concentration-202608",
+    "energy-systems-concentration-2026q3",
+    "energy-systems-concentration-2026",
+    "energy-systems-update-202608",
+    "energy-systems-update-2026q3",
+    "energy-systems-update-2026"
+   ]
+  },
+  {
+   "canonical": "adaptation-economics-research-2026",
+   "retire": [
+    "adaptation-economics-geography-2026",
+    "adaptation-economics-concentration-202608",
+    "adaptation-economics-concentration-2026q3",
+    "adaptation-economics-concentration-2026",
+    "adaptation-economics-update-202608",
+    "adaptation-economics-update-2026q3",
+    "adaptation-economics-update-2026"
+   ]
+  },
+  {
+   "canonical": "chokepoint-commodities-research-2026",
+   "retire": [
+    "chokepoint-commodities-geography-2026q3",
+    "chokepoint-commodities-geography-2026",
+    "chokepoint-commodities-concentration-202608",
+    "chokepoint-commodities-concentration-2026q3",
+    "chokepoint-commodities-concentration-2026",
+    "chokepoint-commodities-update-202608",
+    "chokepoint-commodities-update-2026q3",
+    "chokepoint-commodities-update-2026"
+   ]
+  },
+  {
+   "canonical": "geopolitics-institutions-research-2026",
+   "retire": [
+    "geopolitics-institutions-geography-2026",
+    "geopolitics-institutions-concentration-202608",
+    "geopolitics-institutions-concentration-2026q3",
+    "geopolitics-institutions-concentration-2026",
+    "geopolitics-institutions-update-202608",
+    "geopolitics-institutions-update-2026q3",
+    "geopolitics-institutions-update-2026"
+   ]
+  },
+  {
+   "canonical": "demographic-cash-flows-research-2026",
+   "retire": [
+    "demographic-cash-flows-geography-2026q3",
+    "demographic-cash-flows-geography-2026",
+    "demographic-cash-flows-concentration-202608",
+    "demographic-cash-flows-concentration-2026q3",
+    "demographic-cash-flows-concentration-2026",
+    "demographic-cash-flows-update-202608",
+    "demographic-cash-flows-update-2026q3",
+    "demographic-cash-flows-update-2026"
+   ]
+  },
+  {
+   "canonical": "measurement-science-research-2026",
+   "retire": [
+    "measurement-science-geography-2026",
+    "measurement-science-concentration-202608",
+    "measurement-science-concentration-2026q3",
+    "measurement-science-concentration-2026",
+    "measurement-science-update-202608",
+    "measurement-science-update-2026q3",
+    "measurement-science-update-2026"
+   ]
+  },
+  {
+   "canonical": "migration-humanitarian-research-2026",
+   "retire": [
+    "migration-humanitarian-concentration-2026q3",
+    "migration-humanitarian-concentration-2026",
+    "migration-humanitarian-update-202608",
+    "migration-humanitarian-update-2026q3",
+    "migration-humanitarian-update-2026"
+   ]
+  },
+  {
+   "canonical": "fiscal-industrial-policy-research-2026",
+   "retire": [
+    "fiscal-industrial-policy-geography-202608",
+    "fiscal-industrial-policy-geography-2026q3",
+    "fiscal-industrial-policy-geography-2026",
+    "fiscal-industrial-policy-concentration-202608",
+    "fiscal-industrial-policy-concentration-2026q3",
+    "fiscal-industrial-policy-concentration-2026",
+    "fiscal-industrial-policy-update-202608",
+    "fiscal-industrial-policy-update-2026q3",
+    "fiscal-industrial-policy-update-2026"
+   ]
+  },
+  {
+   "canonical": "ai-power-grid-research-2026",
+   "retire": [
+    "ai-power-grid-concentration-202608",
+    "ai-power-grid-concentration-2026q3",
+    "ai-power-grid-update-202608",
+    "ai-power-grid-update-2026q3",
+    "ai-power-grid-update-2026",
+    "ai-power-grid-concentration-2026"
+   ]
+  },
+  {
+   "canonical": "ai-financing-research-2026",
+   "retire": [
+    "ai-financing-geography-2026",
+    "ai-financing-concentration-202608",
+    "ai-financing-concentration-2026q3",
+    "ai-financing-concentration-2026",
+    "ai-financing-update-202608",
+    "ai-financing-update-2026q3",
+    "ai-financing-update-2026"
+   ]
+  },
+  {
+   "canonical": "ai-compute-demand-research-2026",
+   "retire": [
+    "ai-compute-demand-geography-2026",
+    "ai-compute-demand-concentration-202608",
+    "ai-compute-demand-concentration-2026q3",
+    "ai-compute-demand-concentration-2026",
+    "ai-compute-demand-update-202608",
+    "ai-compute-demand-update-2026q3",
+    "ai-compute-demand-update-2026"
+   ]
+  },
+  {
+   "canonical": "industrial-robotics-research-2026",
+   "retire": [
+    "industrial-robotics-concentration-202608",
+    "industrial-robotics-concentration-2026q3",
+    "industrial-robotics-concentration-2026",
+    "industrial-robotics-update-202608",
+    "industrial-robotics-update-2026q3",
+    "industrial-robotics-update-2026"
+   ]
+  },
+  {
+   "canonical": "ai-supply-chain-research-2026",
+   "retire": [
+    "ai-supply-chain-geography-2026",
+    "ai-supply-chain-concentration-202608",
+    "ai-supply-chain-concentration-2026q3",
+    "ai-supply-chain-concentration-2026",
+    "ai-supply-chain-update-202608",
+    "ai-supply-chain-update-2026q3",
+    "ai-supply-chain-update-2026"
+   ]
+  },
+  {
+   "canonical": "macro-growth-trade-research-2026",
+   "retire": [
+    "macro-growth-trade-geography-2026q3",
+    "macro-growth-trade-geography-2026",
+    "macro-growth-trade-concentration-202608",
+    "macro-growth-trade-concentration-2026q3",
+    "macro-growth-trade-concentration-2026",
+    "macro-growth-trade-update-202608",
+    "macro-growth-trade-update-2026q3",
+    "macro-growth-trade-update-2026"
+   ]
+  },
+  {
+   "canonical": "ai-capex-intensity-research-2026",
+   "retire": [
+    "ai-capex-intensity-concentration-202608",
+    "ai-capex-intensity-concentration-2026q3",
+    "ai-capex-intensity-concentration-2026",
+    "ai-capex-intensity-update-202608",
+    "ai-capex-intensity-update-2026q3",
+    "ai-capex-intensity-update-2026"
+   ]
+  }
+ ]
+}

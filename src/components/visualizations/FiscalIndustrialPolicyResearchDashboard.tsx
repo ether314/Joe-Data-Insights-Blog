@@ -244,7 +244,7 @@ export function FiscalIndustrialPolicyResearchDashboard() {
           <p className="mb-3 text-sm text-slate-600" data-viz-marker="Jurisdiction coverage trend">
             {coverageMeta.label}: {fmtPct(HEADLINE.subsidyJurisdictions2009Pct)} of jurisdictions in
             2009 → {fmtPct(HEADLINE.subsidyJurisdictions2023Pct)} in 2023 for subsidies; distorting-IP
-            use peaked at {fmtPct(HEADLINE.distortingPeakPct)} in 2020 and 2022.
+            use peaked at {fmtPct(HEADLINE.distortingPeakPct)} in 2020.
           </p>
           <div className="h-72 w-full min-w-0">
             <ResponsiveContainer width="100%" height="100%">

@@ -63,8 +63,8 @@ export const JCT_AGGREGATE = {
  * Used only to convert disclosed $ aggregates into share-of-GDP charts.
  */
 export const GDP_YARDSTICK = {
-  fy2025Tn: 29.0,
-  fy2026Tn: 30.1,
+  fy2025Tn: 30.3,
+  fy2026Tn: 31.8,
   fy2029Tn: 33.5,
 };
 
@@ -91,7 +91,7 @@ export const PCT_GDP_SERIES: GdpSharePoint[] = [
   { year: 2016, pctGdp: 8.1, totalTn: null, confidence: "estimated" },
   { year: 2017, pctGdp: 8.5, totalTn: null, confidence: "disclosed", note: "Urban Institute peak" },
   { year: 2018, pctGdp: 7.4, totalTn: null, confidence: "estimated", note: "TCJA phase-in" },
-  { year: 2019, pctGdp: 6.8, totalTn: null, confidence: "estimated" },
+  { year: 2019, pctGdp: 6.6, totalTn: null, confidence: "disclosed" },
   { year: 2020, pctGdp: 7.2, totalTn: null, confidence: "estimated", note: "COVID relief credits" },
   { year: 2021, pctGdp: 7.5, totalTn: null, confidence: "estimated" },
   { year: 2022, pctGdp: 6.6, totalTn: null, confidence: "estimated" },
@@ -101,14 +101,14 @@ export const PCT_GDP_SERIES: GdpSharePoint[] = [
     year: 2025,
     pctGdp: HEADLINE.jctFy2025PctGdp,
     totalTn: JCT_AGGREGATE.fy2025Tn,
-    confidence: "disclosed",
+    confidence: "estimated",
     note: "JCT $2.2T / GDP yardstick",
   },
   {
     year: 2026,
     pctGdp: HEADLINE.jctFy2026PctGdp,
     totalTn: JCT_AGGREGATE.fy2026Tn,
-    confidence: "disclosed",
+    confidence: "estimated",
     note: "JCT $2.3T / GDP yardstick",
   },
   { year: 2027, pctGdp: 7.3, totalTn: null, confidence: "estimated" },
@@ -118,7 +118,7 @@ export const PCT_GDP_SERIES: GdpSharePoint[] = [
     pctGdp: HEADLINE.urbanReboundPct2029,
     totalTn: null,
     confidence: "disclosed",
-    note: "Urban rebound if TCJA individual provisions expire under then-current law framing",
+    note: "Urban projection made before the 2025 law extended the TCJA individual provisions",
   },
 ];
 
@@ -330,7 +330,7 @@ export const TREASURY_CATALOG: CatalogItem[] = [
 /** Rough FY2026 scale comparisons (CRFB / CBO framing). */
 export const BUDGET_YARDSTICKS: BudgetYardstick[] = [
   { id: "tax-exp", label: "JCT tax expenditures", fy2026Bn: 2300, kind: "tax-code" },
-  { id: "discretionary", label: "All discretionary (approx)", fy2026Bn: 1700, kind: "outlay" },
+  { id: "discretionary", label: "All discretionary (approx)", fy2026Bn: 1900, kind: "outlay" },
   { id: "health", label: "Medicare + Medicaid (approx)", fy2026Bn: 1600, kind: "outlay" },
   { id: "ss", label: "Social Security (approx)", fy2026Bn: 1500, kind: "outlay" },
   { id: "defense", label: "National defense (approx)", fy2026Bn: 900, kind: "outlay" },

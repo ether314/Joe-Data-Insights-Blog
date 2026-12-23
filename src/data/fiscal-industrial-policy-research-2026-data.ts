@@ -107,15 +107,6 @@ export const JURISDICTION_COVERAGE: JurisdictionCoverageRow[] = [
     note: "Peak year: distorting share 75%; AE subsidies 100%, AE trade restrictions 74%, EMDE trade 77% (IMF WP/25/222). Blended trade/subsidy shares estimated from AE/EMDE peaks.",
   },
   {
-    year: 2022,
-    distortingPct: 75,
-    subsidiesPct: 65,
-    tradePct: 40,
-    localizationPct: 11,
-    confidence: "disclosed",
-    note: "Distorting share again at 75% peak; other series interpolated toward 2023",
-  },
-  {
     year: 2023,
     distortingPct: 63,
     subsidiesPct: 59,
