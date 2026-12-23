@@ -3209,7 +3209,7 @@ None of those caveats erase the headline. A thin slice of the NFIP book still si
     title:
       "700 CSO Communities Still Stand — The Last National Overflow Estimate Is 850 Billion Gallons",
     excerpt:
-      "EPA still counts about 700 combined-sewer communities, mostly in the Northeast and Great Lakes. The agency’s last national overflow volume — 850 billion gallons in a typical year — dates to 2004. CWNS 2022 still books $36.5 billion for Category V CSO correction.",
+      "EPA still counts about 700 combined-sewer communities, mostly in the Northeast and Great Lakes. The agency’s last national overflow volume — 850 billion gallons in a typical year — dates to 2004. CWNS 2022 books $36.5 billion for Category V CSO correction, 39% less than in 2012.",
     category: "Global Systems",
     themeId: "epa-combined-sewer-overflows",
     imageUrl:
@@ -3217,6 +3217,7 @@ None of those caveats erase the headline. A thin slice of the NFIP book still si
     imageAlt:
       "Dark navy cinematic riverside city at night with amber combined-sewer overflow plumes entering a river, cyan community dots clustered northeast and Great Lakes, bold 700 and 850 BG callouts, Visual Capitalist-style editorial",
     publishedAt: "2026-08-26T18:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "cso-communities-versus-remaining-overflow-volume-2026",
     layout: "default",
@@ -3224,7 +3225,7 @@ None of those caveats erase the headline. A thin slice of the NFIP book still si
 
 Two numbers still define the national story. The Environmental Protection Agency’s public program pages continue to say there are **approximately 700 communities** with combined sewer systems that experience CSO discharges. Separately, EPA’s **last national estimate of annual overflow volume** — **850 billion gallons** in a typical year — was published in **2004**. The Government Accountability Office’s 2023 review (GAO-23-105285) confirmed that more recent national volume data are unavailable, even as municipalities have spent decades on long-term control plans (LTCPs), tunnels, storage, and partial separation. The Clean Watersheds Needs Survey (CWNS) 2022 Report to Congress still books **$36.5 billion** in Category V **CSO correction** needs inside a **$630.1 billion** clean-water capital stack.
 
-The dashboard above puts those frames side by side: regional community geography versus residual volume attribution, a sparse program timeline, CWNS category context, illustrative volume scenarios, and disclosed state and basin benches. The point is not that nothing has improved since 2004. It is that **community count and overflow volume no longer move on the same public clock**.
+The dashboard above puts the sourced figures side by side: CSO correction needs across three federal surveys, the 2022 needs stack by category, and published state and basin benchmarks. The point is not that nothing has improved since 2004. It is that **community count and overflow volume are not updated on the same public clock**.
 
 ## What a CSO community is — and why ~700 still matter
 
@@ -3258,7 +3259,7 @@ CWNS 2022 is the congressional capital needs survey for clean water. Needs are u
 | Water reuse | $7.7B |
 | **Total reported needs** | **$630.1B** |
 
-Category V is not the largest line — conveyance and stormwater dwarf it — but it is the dedicated CSO correction bucket. Many wet-weather practices that CSO cities use also appear under stormwater categories, so **$36.5 billion is a floor on named CSO work, not a ceiling on all wet-weather capital touching combined systems**. EPA’s CSO cost-estimation tools now lean on documented LTCP project costs rather than the older population-based curves states once criticized as inflated. The survey still shows a multi-decade unpaid invoice for control structures that have not yet been built.
+Category V is not the largest line, but it is the dedicated CSO correction bucket, and it has been falling. In January 2022 dollars, the survey put it at **$84.5 billion in 2008, $59.5 billion in 2012, and $36.5 billion in 2022**, a 39% drop over the last decade. EPA notes that many combined sewer communities invested heavily in reducing discharges during those years. Some wet-weather work also appears under stormwater categories, so $36.5 billion does not cover all capital touching combined systems.
 
 ## State benches prove volume can fall without erasing communities
 
@@ -3266,23 +3267,19 @@ Where states publish consistent annual volume series, the trend is often steeply
 
 New York’s frame is more about structure than a single statewide gallon total: **42** communities, **799** outfalls, heavy concentration in a handful of metros, and a long roster of LTCP milestones, outfall eliminations, and capture improvements that do not yet roll into a new EPA national volume. The Great Lakes Basin pages give a **community and permit census** (158 / 166) without replacing the 2004 national gallon figure.
 
-These benches support a careful inference: **if national volume tracked the best state-style unit reductions, the residual would be far below 850 billion gallons**. They do not authorize claiming that national figure has already moved. The dashboard’s scenario fan — modest cut, deep cut, Maine-pace extrapolation — is labeled estimated for exactly that reason.
-
-## Reading communities and volume on the same chart
-
-The interactive panels deliberately avoid a single KPI strip. A dual-axis view pairs regional community counts with shares of the 850 BG benchmark (editorial attribution for visualization, not a new EPA allocation table). A scatter plots communities against volume proxies with bubble size tied to illustrative Category V needs. A timeline shows community milestones with volume points only where EPA disclosed them. A horizontal CWNS bar chart highlights Category V inside the wider needs stack. Scenario and state-bench panels separate **disclosed** figures from **illustrative** what-ifs.
-
-Two controls matter for interpretation. Region filters let you isolate Northeast, Great Lakes Basin, Midwest-outside-basin, Mid-Atlantic, South, and West — with Great Lakes communities **disclosed** at 158 and other regional community shares **estimated** to sum to 700. A secondary metric toggle swaps residual volume for illustrative needs dollars on the dual-axis and scatter views. Use those toggles to test whether a region looks “large” because of community count, attributed volume, or capital still on the books.
+These benches support a careful inference: **if national volume tracked the best state-style unit reductions, the residual would be far below 850 billion gallons**. They do not authorize claiming that national figure has already moved. 
 
 ## Caveats and what would change the headline
 
-Several caveats should travel with every share of this piece. First, **~700 is an EPA approximate community count**, not a frozen registry ID list; weekly ICIS updates and state corrections move outfall inventories even when the round number holds. Second, **850 billion gallons is a 2004 national estimate**; treating it as 2026 measured discharge would overstate confidence. Third, **regional volume shares and needs allocations in the charts are estimated** where EPA does not publish a matching table — they exist to make the dual-metric story visible, not to litigate one city’s residual gallons. Fourth, **CWNS needs are not spent dollars**; they are documented unfunded capital. Fifth, **state annual volumes are not nationally comparable** without harmonizing rainfall normalization, metering coverage, and modeling assumptions. Sixth, some closed outfalls live outside ICIS and enter the national inventory through periodic EPA–state verification rather than continuous electronic reporting.
+Several caveats should travel with every share of this piece. First, **~700 is an EPA approximate community count**, not a frozen registry ID list; weekly ICIS updates and state corrections move outfall inventories even when the round number holds. Second, **850 billion gallons is a 2004 national estimate**; treating it as 2026 measured discharge would overstate confidence. Third, **CWNS needs are not spent dollars**; they are documented unfunded capital. Fourth, **state annual volumes are not nationally comparable** without harmonizing rainfall normalization, metering coverage, and modeling assumptions. Fifth, some closed outfalls live outside ICIS and enter the national inventory through periodic EPA–state verification rather than continuous electronic reporting.
 
-What would change the headline? A completed Phase 2 e-reporting build that publishes a defensible national annual volume; a new EPA Report to Congress that retires the 2004 gallon figure; or a CWNS cycle that shows Category V collapsing as tunnels and storage come online. Until then, the durable national fact pattern remains: **hundreds of CSO communities are still on the map, the last official national overflow volume is still 850 billion gallons, and tens of billions of Category V capital needs remain on the books.**
+What would change the headline? A completed Phase 2 e-reporting build that publishes a defensible national annual volume; a new EPA Report to Congress that retires the 2004 gallon figure; or a later CWNS cycle that shows whether Category V keeps falling. Until then, the durable national fact pattern remains: **hundreds of CSO communities are still on the map, the last official national overflow volume is still 850 billion gallons, and tens of billions of Category V capital needs remain on the books.**
 
 ## Sources and method notes
 
-Primary sources are EPA’s Combined Sewer Overflows program pages and National CSO Inventory (ECHO / ICIS-NPDES); GAO-23-105285 on national tracking gaps; the CWNS 2022 Report to Congress category totals; EPA’s Great Lakes Basin CSO community and permit counts; the NYSDEC Combined Sewer Overflows 2024 Annual Report; and Maine DEP’s CSO 2024 Status Report. Historical permit and outfall counts lean on EPA’s Report to Congress on Implementation and Enforcement of the CSO Control Policy. Editorial regional shares that fill gaps between disclosed basin counts and the national ~700 are labeled estimated in the data module. Volume scenarios other than the 2004 benchmark are illustrative only.`,
+Primary sources are EPA’s Combined Sewer Overflows program pages and National CSO Inventory (ECHO / ICIS-NPDES); GAO-23-105285 on national tracking gaps; the CWNS 2022 Report to Congress category totals; EPA’s Great Lakes Basin CSO community and permit counts; the NYSDEC Combined Sewer Overflows 2024 Annual Report; and Maine DEP’s CSO 2024 Status Report. Historical permit and outfall counts lean on EPA’s Report to Congress on Implementation and Enforcement of the CSO Control Policy.
+
+**Correction, December 23, 2026:** an earlier version charted regional shares of overflow volume, volume scenarios, and community counts for some years that no source supports. Those charts have been removed. It also left out that reported CSO correction needs fell 39% between 2012 and 2022.`,
   },
   {
     id: "small-system-pfas-detections-versus-large-utilities-2026",
@@ -26438,10 +26435,10 @@ Primary framing: NSF NCSES / National Science Board Science & Engineering Indica
     id: "us-tax-expenditure-catalog-2026",
     slug: "us-tax-expenditure-catalog-2026",
     title:
-      "Charted: US Tax Expenditures Hit 7.6% of GDP — Hidden Spending via Credits",
+      "Charted: US Tax Expenditures Run About 7.2% of GDP — Hidden Spending via Credits",
     excerpt:
-      "JCT projects $2.3 trillion in federal tax expenditures for FY2026 — about 7.6% of GDP. Credits in the top-10 catalog alone (CTC, ACA, EITC) total $300B. The off-budget ledger is larger than Social Security.",
-    content: `Congress argues endlessly about discretionary appropriations and the debt ceiling. A parallel ledger rarely gets a floor vote: **tax expenditures** — revenue the federal government deliberately does not collect because the tax code carves out exclusions, deductions, preferential rates, deferrals, and credits. The Joint Committee on Taxation (JCT) projects those provisions will cost about **$2.3 trillion in FY2026**, up from **$2.2 trillion in FY2025**, or **$11.7 trillion over 2025–2029**. Against a roughly **$30.1 trillion** GDP yardstick, that is about **7.6% of GDP**.
+      "JCT projects $2.3 trillion in federal tax expenditures for FY2026 — about 7.2% of GDP. Credits in the top-10 catalog alone (CTC, ACA, EITC) total $300B. The off-budget ledger is larger than Social Security.",
+    content: `Congress argues endlessly about discretionary appropriations and the debt ceiling. A parallel ledger rarely gets a floor vote: **tax expenditures** — revenue the federal government deliberately does not collect because the tax code carves out exclusions, deductions, preferential rates, deferrals, and credits. The Joint Committee on Taxation (JCT) projects those provisions will cost about **$2.3 trillion in FY2026**, up from **$2.2 trillion in FY2025**, or **$11.7 trillion over 2025–2029**. Against FY2026 GDP of about **$31.8 trillion**, as implied by CBO's February 2026 baseline, that is about **7.2% of GDP**.
 
 That share is the core answer to the question this post asks: **how large is hidden spending via the tax code — especially credits?** The interactive catalog above maps the JCT top-10 ranking, Treasury’s published FY2026 headline items, an Urban Institute–anchored path of tax expenditures as a percent of GDP, and a radar that puts the tax-code ledger next to Social Security, discretionary spending, and corporate tax receipts.
 
@@ -26462,15 +26459,15 @@ Three measurement rules matter before any chart:
 | Meter | FY2026 print | Source |
 | --- | ---: | --- |
 | JCT tax expenditures (aggregate) | **$2.3T** | JCT via CRFB |
-| Share of GDP (yardstick) | **~7.6%** | $2.3T / ~$30.1T |
-| JCT FY2025 aggregate | $2.2T (~7.6% of GDP) | JCT via CRFB |
+| Share of GDP (yardstick) | **~7.2%** | $2.3T / ~$31.8T |
+| JCT FY2025 aggregate | $2.2T (~7.3% of GDP) | JCT via CRFB |
 | Five-year total (2025–2029) | $11.7T | JCT via CRFB |
 | Top-10 items combined | >$1.4T (~⅔ of total) | JCT via CRFB |
 | CTC + ACA + EITC (credits in top-10) | **$300B** | JCT top-10 |
 | Treasury ESI exclusion | $296B | Treasury OTA FAQ |
 | Urban peak share of GDP (2017) | ~8.5% | Urban Institute |
 | Urban trough (2024–25 framing) | ~6% | Urban Institute |
-| Urban rebound (2029 framing) | ~7.6% | Urban Institute |
+| Urban projection for 2029 (made before the 2025 tax law) | ~7.6% | Urban Institute |
 
 Read the table as one sentence: **the off-budget tax ledger is a mid-single-digit share of the entire economy**, dominated by a handful of exclusions and preferential rates, with **credits now large enough to rival major spending programs** even before you leave the top-10 list.
 
@@ -26478,9 +26475,9 @@ Read the table as one sentence: **the off-budget tax ledger is a mid-single-digi
 
 Dollar totals rise with the economy and with legislative expansions. **Percent of GDP** strips out scale and shows whether the tax code is becoming a larger or smaller shadow budget.
 
-Urban Institute’s update on tax-expenditure trends puts the sum of estimated costs near **8.5% of GDP in FY2017**, down toward about **6% in FY2024–2025** as Tax Cuts and Jobs Act (TCJA) design compressed several itemized-deduction and rate-related preferences, then **rebounding toward ~7.6% by 2029** under the then-current-law framing in which many individual TCJA provisions expire. Our dashboard stitches those Urban anchors to **JCT’s disclosed dollar aggregates for 2025–26**, converted with round CBO/BEA GDP yardsticks. Mid-path years between anchors are labeled **estimated** — useful for shape, not for basis points of precision.
+Urban Institute’s update on tax-expenditure trends puts the sum of estimated costs near **8.5% of GDP in FY2017**, down toward about **6% in FY2024–2025** as Tax Cuts and Jobs Act (TCJA) design compressed several itemized-deduction and rate-related preferences, then **rebounding toward ~7.6% by 2029** under the then-current-law framing in which many individual TCJA provisions expire. The 2025 tax law extended those provisions, so treat that rebound as a superseded forecast. Our dashboard stitches those Urban anchors to **JCT’s disclosed dollar aggregates for 2025–26**, converted with round CBO/BEA GDP yardsticks. Values for years between those anchors are Theta Scribe interpolations, not published figures. They are labeled **estimated** and show shape only.
 
-The 2025–26 JCT prints sit near **7.6% of GDP** even while Urban’s trough language still described the mid-2020s near 6%. That gap is mostly **methodology and packaging** (which provisions are in the sum, how interactions are handled, which GDP denominator), not a claim that one office “got the arithmetic wrong.” Always read share-of-GDP charts as **order-of-magnitude fiscal weight**, not as a CBO baseline line item.
+The 2025–26 JCT prints sit near **7.2–7.3% of GDP** even while Urban’s trough language still described the mid-2020s near 6%. That gap is mostly **methodology and packaging** (which provisions are in the sum, how interactions are handled, which GDP denominator), not a claim that one office “got the arithmetic wrong.” Always read share-of-GDP charts as **order-of-magnitude fiscal weight**, not as a CBO baseline line item.
 
 ## The catalog: ten provisions that dominate
 
@@ -26547,15 +26544,18 @@ Every lever has incidence stories — workers vs firms, homeowners vs renters, p
 
 ## Methodology
 
-**JCT aggregates and top-10 FY2026 ranking** follow the Committee for a Responsible Federal Budget summary of JCT estimates (February 2026): $2.2T in FY2025, $2.3T in FY2026, $11.7T over 2025–2029, with the ten largest items as listed in the catalog data file. **Treasury largest items** are from the Office of Tax Analysis Tax Expenditures FAQ using FY2026 estimates (employer medical exclusion, imputed rent, DC plans, capital gains). **Percent-of-GDP path** uses Urban Institute disclosed anchors for 2017 (~8.5%), mid-2020s trough (~6%), and 2029 rebound (~7.6%), with 2025–26 shares computed as JCT aggregates divided by round GDP yardsticks (~$29.0T / ~$30.1T). Instrument-mix and radar panels are derived visualizations for exploration.
+**JCT aggregates and top-10 FY2026 ranking** follow the Committee for a Responsible Federal Budget summary of JCT estimates (February 2026): $2.2T in FY2025, $2.3T in FY2026, $11.7T over 2025–2029, with the ten largest items as listed in the catalog data file. **Treasury largest items** are from the Office of Tax Analysis Tax Expenditures FAQ using FY2026 estimates (employer medical exclusion, imputed rent, DC plans, capital gains). **Percent-of-GDP path** uses Urban Institute disclosed anchors for 2017 (~8.5%), mid-2020s trough (~6%), and 2029 rebound (~7.6%), with 2025–26 shares computed as JCT aggregates divided by round GDP yardsticks (~$30.3T / ~$31.8T). Instrument-mix and radar panels are derived visualizations for exploration.
+
+**Correction, December 23, 2026:** an earlier version put tax expenditures at 7.6% of GDP, using GDP figures that were too low. The corrected figure is about 7.2% for FY2026. The discretionary spending comparison was also raised from $1.7 trillion to $1.9 trillion.
 
 **Unlike our Social Security trust-fund post, this piece measures off-budget revenue preferences and credit-delivered spending — not OASDI reserve depletion.**`,
     category: "Global Systems",
     themeId: "fiscal-plumbing",
-    imageUrl: "/images/global-systems-us-tax-expenditure-catalog-2026-hero.png",
+    imageUrl: "/images/global-systems-us-tax-expenditure-catalog-2026-v2-hero.png",
     imageAlt:
-      "Dark navy data visualization of US tax expenditures as hidden budget spending with 7.6% of GDP callout",
+      "Dark navy data visualization of US tax expenditures as hidden budget spending with 7.2% of GDP callout",
     publishedAt: "2026-08-01T08:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "us-tax-expenditure-catalog-2026",
     layout: "default",
