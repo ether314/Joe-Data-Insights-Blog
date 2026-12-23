@@ -88,4 +88,5 @@ NODE_OPTIONS="--import $PWD/scripts/lane2/use-system-chromium.mjs" node scripts/
   sunspot data: SILSO is CC BY-NC and the blog's commercial status is unknown.
 - 2026-12-23: batch 10, one post (Federal Register final rules). PR #3 merged;
   batches 9 and 10 are in PR #4.
+- 2026-12-23: batch 11, one post (consumer product recalls), also in PR #4.
 - Before each batch: merge `master` and read `docs/fact-check-log.md` (lane 3).

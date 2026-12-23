@@ -27,6 +27,7 @@ const nobel = await load("nobel-ages");
 const lakes = await load("lake-levels");
 const hurricanes = await load("hurricane-season");
 const federal = await load("federal-rules");
+const recallData = await load("product-recalls");
 
 const BLUE = "#4f9be8";
 const ORANGE = "#f47230";
@@ -269,7 +270,12 @@ function rulesHero() {
   return frame("Fewer Final Rules", "Final rule documents in the Federal Register, 1995 to 2025", [], columns(federal.YEARS.map((y) => ({ rules: y.rules })), [["rules", BLUE]], ["1995", "2025"]));
 }
 
+function recallsHero() {
+  return frame("Recalls Are Back Up", "U.S. consumer product recalls, 2000 to 2025", [], columns(recallData.YEARS.map((y) => ({ recalls: y.total })), [["recalls", ORANGE]], ["2000", "2025"]));
+}
+
 const HEROES = {
+  "industry-consumer-product-recalls-most-since-2007": recallsHero,
   "politics-federal-final-rules-fewest-since-1995": rulesHero,
   "global-systems-major-atlantic-hurricanes-cluster-in-six-weeks": hurricaneHero,
   "global-systems-lake-michigan-huron-record-low-to-near-record-high": lakeHero,
