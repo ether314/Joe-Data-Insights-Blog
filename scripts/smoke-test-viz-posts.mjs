@@ -786,7 +786,7 @@ const POSTS = [
   },
   {
     slug: "migration-humanitarian-research-2026",
-    marker: "Record displacement, collapsing coverage",
+    marker: "Displacement and the aid funding gap",
     forbidden: "Loading interactive charts",
   },
   {
