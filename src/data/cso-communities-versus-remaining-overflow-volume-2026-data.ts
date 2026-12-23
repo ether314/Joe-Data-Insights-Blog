@@ -78,132 +78,11 @@ export type RegionId =
   | "south"
   | "west";
 
-export type RegionCommunityRow = {
-  id: RegionId;
-  label: string;
-  communities: number;
-  sharePct: number;
-  /** Illustrative residual volume share of the 850 BG benchmark (estimated) */
-  volumeSharePct: number;
-  confidence: Confidence;
-};
-
-/**
- * Regional community distribution aligned to EPA geography (Northeast + Great
- * Lakes dominate). Counts sum to 700; shares are editorial estimates informed
- * by EPA map language, Great Lakes Basin disclosed 158 communities, and
- * historical Report-to-Congress concentration — not a new EPA census table.
- */
-export const REGION_COMMUNITIES: RegionCommunityRow[] = [
-  {
-    id: "northeast",
-    label: "Northeast",
-    communities: 210,
-    sharePct: 30,
-    volumeSharePct: 34,
-    confidence: "estimated",
-  },
-  {
-    id: "great-lakes",
-    label: "Great Lakes Basin",
-    communities: 158,
-    sharePct: 22.6,
-    volumeSharePct: 28,
-    confidence: "disclosed",
-  },
-  {
-    id: "midwest-other",
-    label: "Midwest (ex-GL)",
-    communities: 145,
-    sharePct: 20.7,
-    volumeSharePct: 18,
-    confidence: "estimated",
-  },
-  {
-    id: "mid-atlantic",
-    label: "Mid-Atlantic",
-    communities: 110,
-    sharePct: 15.7,
-    volumeSharePct: 14,
-    confidence: "estimated",
-  },
-  {
-    id: "south",
-    label: "South",
-    communities: 52,
-    sharePct: 7.4,
-    volumeSharePct: 4,
-    confidence: "estimated",
-  },
-  {
-    id: "west",
-    label: "West",
-    communities: 25,
-    sharePct: 3.6,
-    volumeSharePct: 2,
-    confidence: "estimated",
-  },
-];
-
-export type TimelineRow = {
-  year: number;
-  label: string;
-  communities: number | null;
-  volumeBgY: number | null;
-  note: string;
-  confidence: Confidence;
-};
-
-/** Sparse national milestones — volume after 2004 is intentionally null (no EPA update). */
-export const NATIONAL_TIMELINE: TimelineRow[] = [
-  {
-    year: 1994,
-    label: "1994 CSO Control Policy",
-    communities: 1100,
-    volumeBgY: null,
-    note: "EPA CSO Control Policy issued; community counts were higher before LTCPs matured",
-    confidence: "estimated",
-  },
-  {
-    year: 2001,
-    label: "Early-2000s file review",
-    communities: 772,
-    volumeBgY: null,
-    note: "~859 permits / ~9,471 outfalls covering ~772 communities",
-    confidence: "carried",
-  },
-  {
-    year: 2004,
-    label: "National volume estimate",
-    communities: 750,
-    volumeBgY: 850,
-    note: "EPA last national CSO volume estimate: 850 billion gallons/year",
-    confidence: "disclosed",
-  },
-  {
-    year: 2016,
-    label: "Great Lakes Report to Congress",
-    communities: 720,
-    volumeBgY: null,
-    note: "Basin-focused LTCP status; national volume still un-updated",
-    confidence: "estimated",
-  },
-  {
-    year: 2023,
-    label: "National CSO Inventory (ECHO)",
-    communities: 700,
-    volumeBgY: null,
-    note: "Inventory published May 2023; weekly ICIS-NPDES refresh; ~90% outfalls verified",
-    confidence: "disclosed",
-  },
-  {
-    year: 2026,
-    label: "Current program frame",
-    communities: 700,
-    volumeBgY: 850,
-    note: "Communities ~700 (EPA); volume still cited via 2004 benchmark pending Phase 2 e-reporting",
-    confidence: "carried",
-  },
+/** CWNS Table 3, Category V, January 2022 dollars. */
+export const CSO_NEEDS_BY_SURVEY = [
+  { survey: "2008", needsBb: 84.5 },
+  { survey: "2012", needsBb: 59.5 },
+  { survey: "2022", needsBb: 36.5 },
 ];
 
 export type CwnsCategoryRow = {
@@ -237,7 +116,7 @@ export type StateBenchmarkRow = {
   confidence: Confidence;
 };
 
-/** Disclosed state / basin benchmarks — volume units vary; used in dual-scale panels. */
+/** Disclosed state and basin benchmarks. */
 export const STATE_BENCHMARKS: StateBenchmarkRow[] = [
   {
     id: "gl-communities",
@@ -287,111 +166,6 @@ export const STATE_BENCHMARKS: StateBenchmarkRow[] = [
     unit: "permits",
     note: "EPA Great Lakes Basin–Indiana tabulation",
     confidence: "disclosed",
-  },
-];
-
-export type DualAxisRow = {
-  region: string;
-  communities: number;
-  /** Billion gallons — share of 850 BG benchmark × region volumeSharePct */
-  residualVolumeBg: number;
-  needsIllustrativeBb: number;
-  confidence: Confidence;
-};
-
-/** Dual-axis: communities vs residual volume attribution vs illustrative needs share. */
-export const DUAL_AXIS: DualAxisRow[] = REGION_COMMUNITIES.map((r) => ({
-  region: r.label,
-  communities: r.communities,
-  residualVolumeBg: Math.round(850 * (r.volumeSharePct / 100) * 10) / 10,
-  needsIllustrativeBb:
-    Math.round(36.5 * (r.communities / 700) * 10) / 10,
-  confidence: r.confidence,
-}));
-
-export type VolumeScenarioId = "2004-benchmark" | "modest-cut" | "deep-cut" | "maine-pace";
-
-export type VolumeScenario = {
-  id: VolumeScenarioId;
-  label: string;
-  volumeBgY: number;
-  communities: number;
-  note: string;
-  confidence: Confidence;
-};
-
-/**
- * Scenario fan for "what if national volume tracked state-style cuts" —
- * only the 2004 row is an EPA disclosure; others are illustrative.
- */
-export const VOLUME_SCENARIOS: VolumeScenario[] = [
-  {
-    id: "2004-benchmark",
-    label: "2004 EPA benchmark",
-    volumeBgY: 850,
-    communities: 700,
-    note: "Last official national annual volume; still cited by GAO/EPA as the reference",
-    confidence: "disclosed",
-  },
-  {
-    id: "modest-cut",
-    label: "Modest national cut (−25%)",
-    volumeBgY: 638,
-    communities: 700,
-    note: "Illustrative if LTCPs cut a quarter of volume while community count holds",
-    confidence: "estimated",
-  },
-  {
-    id: "deep-cut",
-    label: "Deep national cut (−50%)",
-    volumeBgY: 425,
-    communities: 650,
-    note: "Illustrative mid-point between Maine-style unit reductions and incomplete separation",
-    confidence: "estimated",
-  },
-  {
-    id: "maine-pace",
-    label: "If nation matched Maine unit cut (−91%)",
-    volumeBgY: 77,
-    communities: 500,
-    note: "Maine cut ~91% of volume since 1989; national extrapolation is not a forecast",
-    confidence: "estimated",
-  },
-];
-
-export type ScatterPoint = {
-  id: string;
-  label: string;
-  communities: number;
-  volumeOrProxyBg: number;
-  needsBb: number;
-  kind: "region" | "scenario" | "state";
-};
-
-export const SCATTER_POINTS: ScatterPoint[] = [
-  ...DUAL_AXIS.map((d, i) => ({
-    id: REGION_COMMUNITIES[i].id,
-    label: d.region,
-    communities: d.communities,
-    volumeOrProxyBg: d.residualVolumeBg,
-    needsBb: d.needsIllustrativeBb,
-    kind: "region" as const,
-  })),
-  {
-    id: "national",
-    label: "U.S. (2004 vol.)",
-    communities: 700,
-    volumeOrProxyBg: 850,
-    needsBb: 36.5,
-    kind: "scenario",
-  },
-  {
-    id: "maine",
-    label: "Maine 2024",
-    communities: 35,
-    volumeOrProxyBg: 0.53,
-    needsBb: 0.4,
-    kind: "state",
   },
 ];
 
