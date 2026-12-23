@@ -431,9 +431,9 @@ These are FBI estimates of offenses known to police. The FBI estimates for agenc
     category: "Global Systems",
     themeId: "wildfire-suppression-budget",
     imageUrl:
-      "/images/global-systems-federal-firefighting-contract-aviation-hours-2026-hero.png",
+      "/images/global-systems-federal-firefighting-contract-aviation-hours-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic split between exclusive-use and call-when-needed airtanker contract channels over a wildfire ridgeline, indigo and amber hour-share overlay, Visual Capitalist editorial style",
+      "Bar chart of large airtanker flight hours by contract type in 2021",
     publishedAt: "2026-09-01T12:00:00Z",
     featured: true,
     visualization: "federal-firefighting-contract-aviation-hours-2026",
@@ -1512,20 +1512,20 @@ Composition is a briefing tool for budgets, bed inventory, and street outreach �
     title:
       "88 Declarations, Not 88 Equal Bills: FEMA Major Disasters vs Public Assistance Dollars",
     excerpt:
-      "Unique FEMA major disaster declarations roughly doubled from FY2015 to a FY2024 peak of 88 — but federal Public Assistance dollars did not climb with them. Two declaration years (FY2017 hurricanes at $66B and FY2020 COVID PA at $105B) dominate the decade’s obligations.",
+      "Leaving out COVID-19, FEMA major disaster declarations doubled from 44 in FY2015 to 88 in FY2024, but federal Public Assistance dollars did not climb with them. Two declaration years (FY2017 hurricanes at $66B and FY2020 COVID PA at $105B) dominate the decade’s obligations.",
     category: "Politics",
     themeId: "fema-disaster-declarations",
     imageUrl:
-      "/images/politics-fema-major-disaster-declarations-versus-public-assistance-dollars-2026-hero.png",
+      "/images/politics-fema-major-disaster-declarations-versus-public-assistance-dollars-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic dual-series graphic with teal stepped declaration bars and amber spike line for Public Assistance dollars, Visual Capitalist-style editorial thumbnail",
+      "Bar chart of federal disaster Public Assistance dollars by declaration year",
     publishedAt: "2026-08-30T20:00:00Z",
     featured: true,
     visualization: "fema-major-disaster-declarations-versus-public-assistance-dollars-2026",
     layout: "default",
     content: `Every Stafford Act major disaster declaration is a binary political and administrative event: the President signs, FEMA opens the programs authorized in the declaration, and counties appear on a map. Dollars are not binary. Federal Public Assistance (PA) obligations arrive through project worksheets that can take months or years to estimate, approve, and fund — and a handful of mega-disasters can outweigh dozens of routine severe-storm declarations.
 
-That is the core finding from an OpenFEMA pull on **2026-08-30**. Counting **unique** disasterNumber values with declarationType = DR by federal fiscal year, major disaster declarations rose from **44** in FY2015 to a window peak of **88** in FY2024. Summing federalObligatedAmount from Public Assistance Funded Projects Summaries by the **declaration** fiscal year of each disaster, PA dollars do **not** follow that climb. They spike: about **$66 billion** for FY2017 declarations (Harvey, Irma, Maria and peers) and about **$105 billion** for FY2020 declarations — of which roughly **$98 billion** is Biological (COVID-19) Public Assistance. Strip those two years and the rest of the decade mostly sits in the low-to-mid single-digit billions.
+That is the core finding from an OpenFEMA pull on **2026-08-30**. Counting **unique** disasterNumber values with declarationType = DR by federal fiscal year, major disaster declarations rose from **44** in FY2015 to **88** in FY2024. The one higher total is FY2020, with **100**, but **57** of those were COVID-19 (Biological) declarations; without them, FY2024 is the high point. Summing federalObligatedAmount from Public Assistance Funded Projects Summaries by the **declaration** fiscal year of each disaster, PA dollars do **not** follow that climb. They spike: about **$66 billion** for FY2017 declarations (Harvey, Irma, Maria and peers) and about **$105 billion** for FY2020 declarations — of which roughly **$98 billion** is Biological (COVID-19) Public Assistance. Strip those two years and the rest of the decade mostly sits in the low-to-mid single-digit billions.
 
 The interactive dashboard above pairs unique DR counts with PA dollars, lets you exclude Biological events, stacks incident types, maps where the decade's PA concentrated, and shows how two fiscal years capture most of the obligated total.
 
@@ -1563,7 +1563,7 @@ No. The dual-axis panel makes the divergence obvious.
 | 2024 | 88 | 88 | 7.82 | 7.82 | 89 |
 | 2025 | 61 | 61 | 3.93 | 3.93 | 64 |
 
-Declaration counts trend upward unevenly and peak in **FY2024** at **88**. PA dollars peak in **FY2020** and **FY2017**. FY2023 posted **68** unique major disasters — more than FY2017's **60** — yet carried only about **$3.4B** in attributed PA versus FY2017's **$66B**. Frequency and fiscal severity are different objects.
+Declaration counts trend upward unevenly. Without the 2020 COVID-19 declarations, they peak in **FY2024** at **88**. PA dollars peak in **FY2020** and **FY2017**. FY2023 posted **68** unique major disasters — more than FY2017's **60** — yet carried only about **$3.4B** in attributed PA versus FY2017's **$66B**. Frequency and fiscal severity are different objects.
 
 The scatter view of the same years shows a tight cluster of ordinary years and two extreme outliers. Bubble size scales with dollars per declaration; the outliers are not "busy" years in the sense of many medium bills — they are years where a few events, or one program class, rewrote the total.
 
@@ -1577,7 +1577,7 @@ Mixing COVID PA into a "climate disaster cost" narrative therefore manufactures 
 
 ## Incident mix: many storms, few dollar drivers
 
-Stacked unique-DR counts by OpenFEMA incidentType show that **severe storms** and **floods** supply most of the declaration volume in ordinary years. Hurricanes are fewer in count but dominate dollars when they arrive. FY2024's declaration peak is mostly severe storms (**39**) and floods (**21**), with tropical storms and hurricanes adding a smaller count share — yet hurricane and tropical-storm PA still lead that year's dollar mix (**$3.3B** and **$3.0B** respectively in the summary cut).
+Stacked unique-DR counts by OpenFEMA incidentType show that **severe storms** and **floods** supply most of the declaration volume in ordinary years. Hurricanes are fewer in count but dominate dollars when they arrive. FY2024's high count is mostly severe storms (**39**) and floods (**21**), with tropical storms and hurricanes adding a smaller count share — yet hurricane and tropical-storm PA still lead that year's dollar mix (**$3.3B** and **$3.0B** respectively in the summary cut).
 
 NOAA's calendar-year billion-dollar disaster series (CPI-adjusted) reinforces the same fat-tail intuition from the insurance and loss side: **2017** remains an extreme cost year (~**$396B** in NOAA's all-disaster cost column), while event counts climb later (28 in 2023, 27 in 2024) without automatically matching 2017's damage print. FEMA PA is not NOAA's loss estimate — PA is a federal cost-share program for eligible public and certain nonprofit work — but both series warn against equating "more named events" with "proportionally more money."
 
@@ -1603,7 +1603,9 @@ That geography is a reminder that Stafford Act PA is not a uniform national insu
 
 ## Bottom line for readers and desks
 
-Over FY2015–FY2025, FEMA **major disaster declaration counts** and **Public Assistance dollars** did not rise together. Counts climbed toward a FY2024 peak of **88** unique DRs. Dollars were dominated by **FY2017** hurricane recovery (~**$66B**) and **FY2020** COVID PA (~**$105B**, mostly Biological). In ordinary years, more declarations often mean more paperwork — not a proportional jump in federal PA. For policy debates that start from "disasters are happening more often, therefore the bill must be rising in lockstep," the OpenFEMA record says: check the tails before you trust the trend.`,
+Over FY2015–FY2025, FEMA **major disaster declaration counts** and **Public Assistance dollars** did not rise together. Leaving out COVID-19, counts climbed to a FY2024 high of **88** unique DRs. Dollars were dominated by **FY2017** hurricane recovery (~**$66B**) and **FY2020** COVID PA (~**$105B**, mostly Biological). In ordinary years, more declarations often mean more paperwork — not a proportional jump in federal PA. For policy debates that start from "disasters are happening more often, therefore the bill must be rising in lockstep," the OpenFEMA record says: check the tails before you trust the trend.
+
+*Updated December 23, 2026: an earlier version called 88 the highest yearly count. FY2020 had 100 declarations; 88 is the highest once its 57 COVID-19 declarations are left out.*`,
   },
   {
     id: "cdc-heat-related-deaths-versus-noaa-extreme-heat-days-2026",
@@ -2280,9 +2282,9 @@ U.S. Bureau of Labor Statistics through [DBnomics](https://api.db.nomics.world/v
     category: "Transport & Logistics",
     themeId: "airline-fares-jet-fuel",
     imageUrl:
-      "/images/transport-logistics-airline-fares-cpi-versus-jet-fuel-prices-2026-hero.png",
+      "/images/transport-logistics-airline-fares-cpi-versus-jet-fuel-prices-2026-v2-hero.png",
     imageAlt:
-      "Dark navy editorial graphic with sky-blue airfare and amber jet-fuel trend lines beside a jet wing silhouette",
+      "Bar chart comparing airfare and jet fuel price indexes in July 2026",
     publishedAt: "2026-08-30T16:00:00Z",
     featured: true,
     visualization: "airline-fares-cpi-versus-jet-fuel-prices-2026",
@@ -3257,9 +3259,9 @@ The agency gives these as "more than 1,000" and, for New York, "more than 1,700,
     category: "Politics",
     themeId: "incarceration-crime-gap",
     imageUrl:
-      "/images/politics-state-prison-population-versus-violent-crime-rates-2026-hero.png",
+      "/images/politics-state-prison-population-versus-violent-crime-rates-2026-v2-hero.png",
     imageAlt:
-      "Dark navy editorial chart with diverging teal prison-rate and amber violent-crime trend lines over faint US state silhouettes",
+      "Bar chart of state imprisonment and violent crime rates in 2010 and 2022",
     publishedAt: "2026-08-26T09:00:00Z",
     featured: true,
     visualization: "state-prison-population-versus-violent-crime-rates-2026",
@@ -10044,9 +10046,9 @@ Related reading: [record renewable capacity additions in 2024](/blog/irena-renew
 **Updated December 23, 2026:** the scenario chart used to draw in-between years that the IEA had not published. It now shows only published points.`,
     category: "Energy",
     themeId: "ai-power-grid",
-    imageUrl: "/images/energy-ai-power-grid-research-2026-hero.png",
+    imageUrl: "/images/energy-ai-power-grid-research-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic visualization of AI data-center load racing ahead of transmission grid build-out",
+      "Bar chart of global data center electricity demand in 2024, 2025 and 2030",
     publishedAt: "2026-07-31T18:00:00Z",
     updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
@@ -10806,7 +10808,7 @@ Amazon is the largest, at 31% of the 2026 total. Oracle grew fastest, up 171% on
 - **Calendar quarters.** Microsoft's fiscal year ends in June; its quarters line up with the calendar and are regrouped here. Oracle's quarters end a month early (February, May, August, November) and are placed in the calendar quarter that holds their middle.
 - **Differenced quarters.** Companies report year-to-date totals, so each quarter is one filing's total minus the previous one.
 
-Spending money is not the same as switching on capacity. Our [global AI data center build tracker](/blog/global-ai-data-center-build-tracker) looks at that gap. This article is not investment advice.
+Spending money is not the same as switching on capacity. This article is not investment advice.
 
 ## Sources
 
@@ -11618,9 +11620,9 @@ Several forces reshaped the map:
 
 **Regional groupings** are editorial assignments for dashboard filters, not UNHCR geographic regions. Palestine refugees under UNRWA mandate (5.9M) are excluded from country hosting totals in this dataset; Jordan and Lebanon per-capita figures in UNHCR's public materials include UNRWA populations separately.`,
     category: "Politics",
-    imageUrl: "/images/politics-refugee-hosting-burden-hero.png",
+    imageUrl: "/images/politics-global-refugee-hosting-burden-2024-v2-hero.png",
     imageAlt:
-      "Bar chart of global refugee hosting burden by country — Iran, Türkiye, and Colombia outrank the United States; Lebanon and Jordan show highest per-capita strain",
+      "Bar chart of the five largest refugee hosts at the end of 2024",
     publishedAt: "2026-07-10T23:00:00Z",
     featured: true,
     visualization: "refugee-hosting-burden",

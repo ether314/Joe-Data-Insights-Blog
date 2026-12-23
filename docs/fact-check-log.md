@@ -978,3 +978,11 @@ Thirty-seventh round (research roundups, last four):
 | ai-supply-chain-research-2026 | tried, unverifiable | left as is; the SEMI publisher refuses our requests |
 | ai-capex-intensity-research-2026 | sound; a few older cells unchecked | left as is |
 | adaptation-economics-research-2026 | fixable | corrected a figure mislabeled in the source, a range shown as one year and a broken link |
+
+## Thirty-eighth round (pictures and links)
+
+- Six article images replaced with charts drawn from the articles own figures. Five showed numbers or trends the article does not support (refugee hosting, power grid, state prisons, FEMA, aviation hours); the airline fares image file was unreadable, on the live site too.
+- FEMA article: 88 declarations in FY2024 is the high only without COVID-19 (FY2020 had 100). Text and dashboard corrected.
+- AI capex spend article: removed a link to a withdrawn post.
+- Not replaced: older images that are decorative and state no conflicting figure.
+- Noticed, not changed: scripts/qa-investor-home-purchases-vs-first-time-buyers-2026.mjs (for a withdrawn post) and public/images/food-agriculture-us-farmland-values-usda-nass-2026-hero.png (unused) are unreadable files.
