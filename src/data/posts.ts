@@ -1739,83 +1739,18 @@ Composition is a briefing tool for budgets, bed inventory, and street outreach �
   {
     id: "north-america-battery-recycling-capacity-versus-ev-sales-2026",
     slug: "north-america-battery-recycling-capacity-versus-ev-sales-2026",
-    title:
-      "North America Battery Recycling Covers Only ~13% of Pack Tons Implied by EV Sales",
-    excerpt:
-      "A desk book of operating hydromet and hybrid recovery nameplate in the U.S. and Canada totals about 98 kt/yr — against ~777 kt of pack mass implied by ~1.85 million North American EV sales. Even adding under-construction plants lifts coverage only to ~31%.",
+    title: "Withdrawn: North American battery recycling capacity and EV sales",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Energy",
-    themeId: "lithium-ion-recycling",
-    imageUrl:
-      "/images/energy-north-america-battery-recycling-capacity-versus-ev-sales-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic hero of battery packs dissolving into recycled metal streams beside a short teal recycling-capacity bar and a taller rose EV pack-tons bar",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-30T22:00:00Z",
-    featured: true,
-    visualization:
-      "north-america-battery-recycling-capacity-versus-ev-sales-2026",
-    layout: "default",
-    content: `Every new electric vehicle sold in North America places hundreds of kilograms of lithium-ion pack mass onto the road. Recycling plants advertise nameplate throughput in the same units — kilotonnes of battery or black-mass input per year. Put those two stocks side by side and the arithmetic is blunt. This desk’s reconstruction of **operating** hydromet and hybrid recovery capacity in the United States and Canada sums to about **98 kt/yr**. Annual pack mass implied by roughly **1.85 million** North American light EV sales at a mix-weighted **~420 kg** pack is about **777 kt**. Operating coverage is therefore only about **13%**. Fold in under-construction nameplate and the book rises to about **238 kt**, or roughly **31%** of pack tons from sales — still a multi-hundred-kilotonne gap.
-
-That gap is **not** a claim that end-of-life EV packs are overflowing landfills today. Most packs sold in 2024–2025 will not reach recyclers until the early 2030s. The comparison answers a different, forward-looking question that policymakers and offtake desks actually ask: if North America insisted on matching **this year’s** pack placements with **domestic recovery nameplate**, how short is the plant book? The interactive dashboard above walks the capacity gap, a 2022–2028 coverage path, a filtered plant ladder, feedstock mix, country scatter, and technology-route stacks.
-
-## How pack tons from sales are built
-
-IEA Global EV Outlook 2025 puts **U.S. electric-car sales at 1.6 million in 2024**, with the sales share clearing **10%** even as year-on-year growth slowed to roughly **10%** after a much hotter 2023 [IEA GEO 2025]. Canada and Mexico add smaller but non-trivial volumes. This desk uses about **1.85 million** combined North American light EV sales for the 2025e reference year (U.S. ~1.6 M, Canada ~0.18 M, Mexico ~0.07 M) — a planning figure, not a registration census.
-
-Pack mass is the harder conversion. U.S. electric sales are **SUV-heavy** — IEA notes that SUVs exceed about **75%** of U.S. electric-car sales — so average packs sit well above compact-city BEV norms [IEA GEO 2025]. A mid-size battery-electric SUV often carries **70–100 kWh** of cells. At pack-level energy densities near **150–180 Wh/kg**, that is roughly **400–550 kg** of pack hardware before accessories. Plug-in hybrids pull the mix down. The desk’s **420 kg** average is a transparent midpoint for a BEV-dominated, SUV-skewed North American mix. Multiply: **1.85 M × 0.420 t ≈ 777 kt** of pack mass placed in a single year.
-
-Caveat: pack tons are **not** cathode-metal tons. Modules include aluminum, copper, plastics, thermal systems, and BMS mass. Recyclers quote input capacity on battery or black-mass feed, which is closer to pack/module mass than to contained lithium alone. The comparison is therefore intentional: both sides of the ledger are **mass through a plant gate**, not USGS-style refined metal.
-
-## What Argonne and DOE put on the U.S. capacity baseline
-
-Argonne National Laboratory’s work for DOE’s *Securing Materials for the U.S. Electric Vehicle Industry* (February 2024) estimated domestic U.S. battery recycling capacity near **35,000 tons** as of the 2023 reference window, with about **76,000 tons** of additional planned capacity in a two-to-four-year install horizon — implying a path toward roughly **111 kt/yr** of U.S. recovery-scale capacity if those projects land [DOE/Argonne 2024; InsideEVs summary of the report]. Separately, DOE’s Vehicle Technologies Office has highlighted **intermediate processing** facilities that reclaim materials from batteries and manufacturing scrap on the order of **~175 kt** handled in 2023, with expansion toward a few hundred kilotonnes if announced intermediate capacity materializes.
-
-Those figures are the reason this post separates **recovery** (hydromet / hybrid upgrading toward battery-grade or precursor outputs) from **pretreatment** (spokes that produce black mass). Argonne’s own flow papers warn that declared capacities **cannot simply be added** when material passes through multiple companies [Argonne Batteries 2023]. This desk’s operating recovery book (~98 kt for NA) sits above the Argonne U.S.-only ~35 kt baseline because it includes Canadian recovery sites and later 2024–2025 ramps (notably Redwood’s Nevada campus and Ascend’s Georgia Base 1). Pretreatment operating capacity is booked separately near **~210 kt** so spokes are not double-counted onto hubs.
-
-## The plant book: operating, under construction, announced
-
-Representative operating recovery nameplate in the desk book includes Redwood Materials’ Nevada Battery Materials Campus (hybrid thermal + hydromet, ~40 kt in the booked operating slice), Ascend Elements’ Covington Base 1 (~30 kt hydromet / hydro-to-cathode), Cirba Solutions’ Ohio and British Columbia assets, Retriev’s Canadian legacy line, and smaller U.S. hydromet entries. Under-construction nameplate in the same book includes Ascend’s Apex 1 Kentucky project, further Nevada campus expansion, Cirba’s South Carolina plant, and the Li-Cycle Rochester Hub at announced hydromet scale — the last carried with explicit restart risk after prior construction pauses.
-
-Announced-but-not-yet-steel projects — including American Battery Technology Company’s DOE-backed second plant at a disclosed design near **100 kt/yr** — are kept out of the operating+UC coverage statistic so the **31%** figure does not lean on press-release capacity. The dashboard’s plant ladder lets you filter by status, technology, and country.
-
-| Segment | Desk nameplate (kt/yr) | Share of 777 kt pack mass |
-| --- | ---: | ---: |
-| Operating recovery (NA) | 98 | 12.6% |
-| Operating + under construction | 238 | 30.6% |
-| Pretreatment / intermediate (operating) | 210 | 27.0% |
-| Pack tons from NA EV sales (reference) | 777 | 100% |
-| Gap vs operating recovery | 679 | — |
-| Gap vs operating + UC | 539 | — |
-
-## Feedstock reality: scrap first, EV end-of-life later
-
-Capacity coverage against **sales** pack tons overstates near-term feedstock stress and understates long-run stress. Argonne’s tracking of U.S. flows shows that **manufacturing scrap** and consumer electronics dominate material available for recycling in the years before large EV cohorts retire [Argonne Batteries 2023]. This desk’s feedstock mix for operating lines puts roughly **58%** on cell/pack manufacturing scrap, **18%** on consumer electronics end-of-life, only about **14%** on EV/hybrid pack end-of-life, and the remainder on stationary and trade residuals.
-
-That mix explains why plants can run hard today without “solving” the pack-ton gap from new EV sales. Scrap is a **flow from factories**, not a lagged stock from 8–12 year vehicle lives. USGS Mineral Commodity Summaries continue to frame lithium, cobalt, and nickel as markets where secondary supply matters at the margin while primary production and imports still set the tone [USGS MCS]. Recycling closes a strategic loop; it does not yet substitute for primary units at EV-scale tonnage.
-
-## Country split: United States carries the mass and the plants
-
-Almost all of the pack-ton ledger is U.S. mass. At **1.6 million** electric cars and the same pack assumption, U.S. pack placements are about **672 kt**. Canada’s smaller sales book (~76 kt of pack) sits against a thinner recovery base (~13 kt operating in this reconstruction), while Mexico’s rising EV sales still face near-zero domestic recovery nameplate in the desk book. Coverage ratios therefore look slightly higher in Canada on a percentage basis and worse in Mexico — but the absolute North American gap is a **U.S. industrial build** problem.
-
-IEA also notes that North American manufacturing and sales have diverged: Mexico’s electric-car output jumped while U.S. production softened in 2024 [IEA GEO 2025]. Recycling plants do not automatically follow final-assembly geography. Black-mass logistics, environmental permits, and offtake contracts with cathode plants matter more than where the badge is screwed on.
-
-## Technology routes: hydromet and hybrid, not a pyromet continent
-
-Unlike parts of Europe and East Asia where large pyrometallurgical smelters historically took a share of battery feed, the North American announced book is overwhelmingly **hydrometallurgical** or **hybrid** (thermal pretreatment plus hydromet refining). Redwood’s reductive calciner plus hydromet train is the clearest hybrid example at commercial scale; Ascend’s hydro-to-cathode pathway aims to jump from dissolved metals toward precursor outputs. Pretreatment spokes (Li-Cycle and peers) produce black mass that still needs a recovery home — which is why counting spokes and hubs as additive capacity would inflate the coverage ratio.
-
-Pyromet-led nameplate is treated as negligible in this desk’s NA recovery sum. That is a **route choice**, not a moral ranking: hydromet can recover lithium more cleanly in many flowsheets, but it is capital-intensive, chemistry-sensitive, and slow to commission. Every delayed hub is another year where pack tons from sales compound faster than steel in the ground.
-
-## Caveats the dashboard cannot paper over
-
-Nameplate is not utilization. A 40 kt plant running at 60% on off-spec scrap is not 40 kt of closed-loop cathode salts. Company disclosures mix **battery input tons**, **black-mass tons**, and **recovered product tons**; the desk maps announcements onto an input-ton convention and flags confidence as disclosed, estimated, or carried. Rochester-style pauses show that under-construction lists are option value, not inventory. Pack-weight assumptions move with chemistry (LFP packs can be heavier for the same range) and with segment mix. Finally, matching sales pack tons is a **stress test**, not a claim that every new pack should be recycled in the year it is sold — physics and warranties forbid that.
-
-What the stress test still shows is useful. Even with a generous under-construction overlay, North American recovery nameplate remains a few hundred kilotonnes short of annual pack placements. Pretreatment capacity is larger, but pretreatment without recovery only relocates the bottleneck into black-mass piles and export containers. USGS critical-mineral framing and DOE supply-chain programs both treat secondary recovery as necessary infrastructure for EV scale. The plant book says the infrastructure is real — and still small relative to the mass Detroit, Ontario, and Mexican assembly lines put on wheels each year.
-
-Sources:
-[DOE/Argonne 2024]: U.S. Department of Energy / Argonne National Laboratory — Securing Materials for the U.S. Electric Vehicle Industry (Feb 2024). https://www.energy.gov/eere/vehicles/articles/securing-materials-us-electric-vehicle-industry
-[IEA GEO 2025]: International Energy Agency — Global EV Outlook 2025. https://www.iea.org/reports/global-ev-outlook-2025
-[USGS MCS]: U.S. Geological Survey — Mineral Commodity Summaries (lithium, cobalt, nickel). https://www.usgs.gov/centers/national-minerals-information-center/mineral-commodity-summaries
-[Argonne Batteries 2023]: Dunn et al. — Tracking Flows of End-of-Life Battery Materials and Manufacturing Scrap. Batteries 2023, 9, 360 / OSTI. https://www.osti.gov/pages/servlets/purl/2328133`,
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "The article's capacity total appears to count one British Columbia operation twice, under an old and a new company name, and it mixed pre-processing capacity with recovery capacity. Many plant figures were estimates with no stated source.",
+    },
   },
   {
     id: "fema-major-disaster-declarations-versus-public-assistance-dollars-2026",
@@ -4828,77 +4763,18 @@ Primary public anchors are the [OPTN/SRTR 2024 Annual Data Report — Kidney](ht
   {
     id: "dormancy-periods-versus-escheat-inflows-2026",
     slug: "dormancy-periods-versus-escheat-inflows-2026",
-    title:
-      "Dormancy Cuts Raised Escheat Inflows ~34% — Reunification Barely Moved",
-    excerpt:
-      "Across an 18-state panel, jurisdictions that shortened banking dormancy from five years to three saw a median +34% remittance jump. Owner reunification ratios rose a median 0.4 pp — evidence that faster clocks fill vaults faster than they reunite owners.",
+    title: "Withdrawn: Dormancy periods and unclaimed property inflows",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Finance",
-    themeId: "unclaimed-property-escheat",
-    imageUrl:
-      "/images/finance-dormancy-periods-versus-escheat-inflows-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic hourglass dissolving into gold coin streams into a treasury vault, with a thin amber trickle returning to households, Visual Capitalist-style finance editorial",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-26T08:00:00Z",
-    featured: true,
-    visualization: "dormancy-periods-versus-escheat-inflows-2026",
-    layout: "default",
-    content: `When a checking account, brokerage balance, or unpaid dividend sits untouched long enough, state law calls it abandoned. The holder — a bank, transfer agent, insurer, or employer — must remit the property to the state treasurer or controller. That remittance is an **escheat inflow**. The statute that decides *how long is long enough* is the **dormancy period**. Between 2004 and 2020, **seventeen jurisdictions** shortened banking dormancy clocks, typically from five (or seven) years to **three**. Oversight letters and industry tables now ask the finance question this desk answers with an 18-state panel: **did those shorter clocks raise annual inflows without raising the rate at which owners are reunited with their money?**
-
-The short answer is yes on inflows and no on reunification. In this panel, the **shortening cohort** posts a **median +34%** change in average annual remittances across a three-year post-cut window versus the three years before. **Five-year holdouts** in the same matched windows rise a median **+9%**. The **reunification ratio** — owner returns divided by remittances in the same window — moves a median **+0.4 percentage points** after cuts, versus **+0.6 pp** for holdouts. Eight of eleven shorteners show inflow gains of at least 20% with reunification flat or down. Faster clocks fill the vault; they do not, on these ratios, clear it faster.
-
-The interactive dashboard above walks a national remittance-versus-return path, compares cohort medians, scatters inflow change against reunification change, ranks states, breaks down dormancy triggers, and charts the 2004–2020 adoption wave. Region, cohort, and sort controls re-cut the panel without changing the core result.
-
-## What a dormancy cut actually changes
-
-Dormancy is not a tax. It is a **custody timer**. Under older practice, many states waited five years of inactivity — and some still keyed the clock to **returned-by-post-office (RPO)** mail — before a demand deposit or securities position was presumed abandoned. A cut to three years advances the remittance date by roughly two vintage years for every newly dormant cohort. In the first reporting cycles after a cut, holders also clear a **one-time backlog**: property that would have waited until year five arrives in year three, so remittances spike even if the underlying stock of forgotten balances is unchanged.
-
-That mechanical boost is why inflow deltas are the first place to look. California, New York, Texas, Illinois, Pennsylvania, Ohio, New Jersey, Michigan, Arizona, Washington, and Massachusetts sit in this desk's shortening cohort on banking or demand-deposit clocks. Delaware, Florida, Georgia, North Carolina, Virginia, Wisconsin, and Missouri remain on **five-year** banking dormancy in the holdout set (Delaware's securities clocks can be shorter; the banking contrast is what the cohort labels). Statute tables from NAUPA holder guides and commercial dormancy summaries supply the year counts; treasurer annual reports supply the dollar paths joined to those years.
-
-| Cohort | Panel N | Median inflow Δ | Median reunif Δ | Share with ≥20% inflow & ≤1 pp reunif |
-| --- | ---: | ---: | ---: | ---: |
-| Shortened to 3y | 11 | +34% | +0.4 pp | 73% |
-| Still 5y holdout | 7 | +9% | +0.6 pp | 0% |
-
-The table is the argument in miniature. Shorteners and holdouts faced the same national economy, the same mobile account-holders, and the same MissingMoney.com awareness campaigns. The statute difference lines up with the remittance difference. The reunification difference does not.
-
-## Inflows jumped; reunification ratios did not
-
-**Reunification rate** here is a **flow-to-flow** ratio: dollars paid to owners in a window divided by dollars remitted in that window. It is not a lifetime claim probability, not a stock return rate, and not a claim-approval rate. It answers a narrower question: when remittances accelerate after a dormancy cut, do owner payouts accelerate in proportion?
-
-They mostly do not. New York and California show large remittance lifts with reunification flat to slightly down. Michigan and Pennsylvania print the same pattern. Texas and Illinois are partial exceptions — modest reunification gains accompany solid inflow gains — but even there the reunification move is single-digit percentage points against mid-thirties inflow jumps. Massachusetts posts the softest inflow delta among shorteners (+25%) with only +1 pp reunification. Holdouts such as Florida and Georgia show slower remittance growth and small positive reunification drifts, consistent with organic claim outreach rather than a statute-driven remittance surge.
-
-The scatter panel makes the asymmetry visual. Shorteners cluster on the right (large positive X = inflow Δ) near a horizontal band around zero on the Y axis (reunification Δ). Holdouts sit near the origin. If shorter dormancy were primarily a consumer-protection reform that also improved finding owners, the cloud would tilt up and to the right. It does not.
-
-## The national path tells the same story
-
-Desk-scaled national remittances rise from roughly **$5.8 billion** in 2015 toward **$9.8 billion** in 2024 as the cumulative count of short-dormancy jurisdictions climbs to **seventeen**. Owner returns rise too — peaking near **$5.4 billion** in the FY2023 NAUPA window before **$4.49 billion** in FY2024 — but the **returns-to-remittances ratio** oscillates in the high forties to mid-fifties and ends the decade near **46%**. The vault grows because inflows compound; reunification does not keep pace as a share of what arrives.
-
-That is the policy tension Senate Banking highlighted in its April 2026 letter to the National Association of Unclaimed Property Administrators: aggregate returns look large in absolute dollars, yet the custodial float is widely cited near **$70 billion**, up from roughly **$20 billion** in early-2000s estimates. Short dormancy and inactivity triggers are among the candidate explanations for why remittance volume rose faster than reunification capacity.
-
-## Inactivity triggers amplify the clock
-
-A dormancy cut is only half the statute design. The other half is **what starts the clock**. Under an **RPO** standard, successful mail delivery can reset or delay abandonment. Under an **inactivity** standard, the absence of owner-initiated contact — a login, a trade, a written inquiry — can start the timer even while statements arrive. This panel codes most shorteners as inactivity or hybrid; remaining RPO-leaning states cluster among holdouts and post lower median inflow deltas.
-
-The combination matters for long-horizon investors. Buy-and-hold brokerage accounts are designed for silence. A three-year inactivity clock plus securities liquidation rules can force a sale into state custody before the owner notices, converting a capital-gains path into a cash claim against the treasurer. Proposed federal guardrails in the 2026 SAFER Act debate — including a five-year no-contact floor for covered investment accounts — are a direct response to that interaction. This desk does not litigate the bill; it measures the state-level inflow/reunification wedge the debate assumes.
-
-## Why reunification does not automatically scale with remittances
-
-Three operational frictions explain the flat reunification ratios. **First**, notice quality. Due-diligence letters go to last-known addresses that are often stale precisely because the owner moved — the same mobility that creates unclaimed balances. **Second**, claim friction. Portals, identity verification, and heir documentation take time; a remittance spike arrives as a batch, while claims arrive as a queue. **Third**, securities liquidation. When states sell abandoned shares, owners who later claim receive cash (sometimes without intervening market gains), which can dampen both the incentive and the optics of "reunification success" even when the principal is returned.
-
-Outreach still works. NAUPA members credit media partnerships and portal modernization for absolute-dollar return records. Absolute dollars can rise while the ratio of returns to remittances stays flat if the inflow wave is larger. That is exactly the pattern in the national series and in the shortening cohort medians.
-
-## Caveats, confidence, and what this desk does not claim
-
-Several limits bind the result. **First**, many state remittance series are not published as vintage-matched pre/post statute ledgers; mid-panel inflow and reunification cells are **estimated** joins across fiscal calendars and press totals — directional, not a NAUPA CSV extract. Confidence flags in the data module mark disclosed versus estimated rows. **Second**, dormancy periods vary by property type; this panel focuses on **banking / demand-deposit** clocks as the cleanest cross-state contrast, not payroll (often one year) or every securities subclass. **Third**, Delaware's holder-state role and audit recoveries can inflate remittances for reasons orthogonal to dormancy length, which is why it sits as a five-year banking holdout with still-high inflows. **Fourth**, reunification ratios ignore claim latency: dollars paid this year may relate to property remitted a decade ago. **Fifth**, the seventeen-jurisdiction shortening count comes from published industry and oversight cites; the eighteen-state panel is a large-program subset, not a census of every cut.
-
-None of those caveats erase the cohort gap. Median inflow change after shortening is roughly **four times** the holdout median. Median reunification change is not. The statute reform that accelerates abandonment also accelerates the flow of money into state custody without a matching acceleration in the share paid back out.
-
-## What to watch next
-
-Three signals will test whether the wedge narrows. **Proactive payment** and tax-file matching can lift outflows without waiting for owners to search. **Federal floors** on dormancy or inactivity for investment accounts would slow the next remittance wave if enacted. **Auditor compensation** structures that reward findings over reunification remain a political flashpoint in oversight letters — worth tracking in NAUPA responses and treasurer budget notes.
-
-For holders, the compliance message is unchanged: map every property type to the current clock, send due diligence on time, and expect shorter cycles where statutes moved. For owners, the practical step is still free: search official state portals under every prior name and address. For finance desks, the analytic step is to stop treating remittance records as proof of reunification success. **Inflow change and reunification change are different series.** On the dormancy-cut wave of the last two decades, they diverged — and the vault grew accordingly.
-`,
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "The article reported that Ohio shortened its dormancy period for bank accounts to three years in 2019. Ohio law sets five years. Remittance and return figures it attributed to state programs also did not match published state figures.",
+    },
   },
   {
     id: "hearing-level-allowance-rates-versus-initial-denials-2026",
@@ -6102,91 +5978,18 @@ Three observables will decide whether the national story converges on the 10% ba
   {
     id: "homeschool-and-private-share-of-school-age-kids-2026",
     slug: "homeschool-and-private-share-of-school-age-kids-2026",
-    title:
-      "Non-Public Share of School-Age Kids Rose 2.7 pp — Only 37% of the Public Drop Is Fewer Children",
-    excerpt:
-      "From fall 2019 to fall 2023, U.S. public K–12 enrollment fell 1.3 million (−2.5%). Census school-age population explains about 0.48 million of that loss. Homeschool and other non-public uptake account for most of the rest; private rolls barely moved.",
+    title: "Withdrawn: Homeschool and private school share of children",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Economics",
-    themeId: "k12-enrollment-shift",
-    imageUrl:
-      "/images/economics-homeschool-and-private-share-of-school-age-kids-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic editorial of layered teal and indigo education-share wedges with a descending rose enrollment curve, Visual Capitalist-style K–12 data aesthetic",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-26T05:00:00Z",
-    featured: true,
-    visualization: "homeschool-and-private-share-of-school-age-kids-2026",
-    layout: "default",
-    content: `Public K–12 enrollment is down. That sentence is no longer controversial. The harder question is **where the children went**. Did the United States simply get fewer school-age kids, or did families reallocate seats from public campuses into private schools and home instruction?
-
-This desk joins four public systems to answer that allocation question. **NCES Common Core of Data (CCD)** supplies fall public enrollment for the 50 states and D.C. **NCES Private School Universe Survey (PSS)** supplies private K–12 headcounts (odd years disclosed; even years desk-bridged). **NCES National Household Education Survey (NHES)** anchors the 2019 homeschool rate at 2.8% of ages 5–17. **Census ACS / SAIPE** ages 5–17 and **Census Household Pulse** (plus selected state homeschool filings) bridge the post-2019 home sector where NHES has not yet republished a full national rate. The interactive dashboard above stacks private and home shares, indexes paths to 2019, decomposes the public drop into demography versus sector shift, and ladders a 20-state panel.
-
-The punchline is asymmetric. From fall **2019 to fall 2023**, public enrollment fell about **1.3 million** (−2.5%, from 50.8 million to 49.5 million). School-age population slipped only about **0.48 million**. Holding the 2019 public participation rate fixed, demography explains roughly **37%** of the public decline. The other **~63%** is a share shift — and almost all of that shift is **homeschool and other non-public**, not a private-school boom. Private K–12 stayed near **4.7–4.8 million**; its share of school-age kids moved only from about **8.7% to 8.9%**. Combined private-plus-home share of school-age kids rose from **11.4% to 14.1%** — a **+2.7 percentage-point** non-public lift.
-
-## What “non-public share of school-age” means here
-
-School-age population is Census ages **5–17**. Public enrollment in CCD is prekindergarten through grade 12, so the levels are not a perfect partition of the same children. Private PSS is K–12. Homeschool estimates are ages 5–17 with a K–12 grade equivalent in NHES, then Pulse/state bridges afterward. Because of those definitional seams, we **do not** force public + private + home to equal school-age. We track **shares of school-age** for private and home, and we track **public enrollment change** against school-age change. The residual between those frames is real — delayed kindergarten, unreported home instruction, grade-mix, and survey error — and it is labeled explicitly in the decomposition.
-
-That framing matches the policy question. Districts lose aid when CCD headcounts fall. States care whether those losses are demographic (hard to reverse with marketing) or preference-driven (responsive to reopenings, curricula, safety, and voucher design). A pure fertility story would show public and school-age indexes moving together. They do not. School-age indexes stay near 99; public indexes fall toward 97; home indexes spike above 190.
-
-## Demography is real — and not large enough
-
-U.S. fertility has been below replacement for years, and the school-age cohort is no longer growing. Between 2019 and 2023 the desk school-age path declines by about **480,000** children. If every school-age child who “disappeared” demographically had been a public enrollee at the 2019 participation rate, public rolls would have fallen by roughly that amount. They fell by **1.3 million**. Demography is necessary context; it is not a full accounting.
-
-Grade mix sharpens the point. NCES notes that preK–8 public enrollment is more than **4%** below 2019 while grades 9–12 are slightly higher. Younger cohorts shrink first when birth rates fall. That pattern is consistent with demography — and still leaves a large gap versus the total public loss once private and home are brought into the picture.
-
-| Component (2019→2023) | Millions | Share of public drop |
-| --- | ---: | ---: |
-| Public enrollment change | −1.30 | 100% |
-| Fewer school-age children (desk) | −0.48 | 37% |
-| Private uptake | −0.05 | 4% |
-| Homeschool / other non-public | −0.72 | 55% |
-| Grade-mix & residual | −0.05 | 4% |
-
-The table is the article in miniature. **Fewer kids** is the minority slice. **Private uptake** is almost a rounding error at the national level. **Homeschool / other non-public** is the plurality of the public decline.
-
-## Private school rolls held the line
-
-PSS shows private K–12 enrollment at **4.7 million** in both fall 2019 and fall 2021 — flat in levels even while public fell. Desk bridges for 2022–23 keep private near **4.7–4.8 million**. As a share of school-age kids, private inches from **8.7% to 8.9%**. As a share of combined public-plus-private enrollment, NCES has long reported private near **9%** across the decade.
-
-That stability matters for interpretation. Narratives that treat “school choice” as a private-tuition surge miss the measured sector. Some states expanded vouchers after 2021, and those programs may still lift private counts in later PSS vintages. On the currently published national ledger, though, private is **not** where most of the missing public enrollment went. Families who left public rolls did not, in aggregate, show up as a matching private gain.
-
-## Homeschool is the moving piece
-
-NHES put homeschooling at **2.8%** of ages 5–17 in 2019 — about **1.5 million** students. Census Household Pulse readings for 2020–21 put student-level homeschool near **5.4%**, and 2022–23 Pulse-style summaries cluster near **6%** nationally before easing slightly in desk bridges that incorporate state filings. The national path in the dashboard rises from **2.7%** of school-age in 2019 to about **5.2–5.4%** by 2021–23 — a near-doubling of the home share.
-
-In headcounts, that is on the order of **+1.3 to +1.5 million** homeschooled students relative to the 2019 NHES base. That gain is larger than the demographic decline and comparable in magnitude to the entire public enrollment drop. Not every homeschooled child is a one-for-one exit from CCD — some were already outside public rolls, and Pulse can overstate relative to state registries — but the direction and scale are unambiguous: **home instruction absorbed the bulk of the non-demographic public loss.**
-
-State filings reinforce the geography. North Carolina, Idaho, and parts of the Mountain West show home shares that rival or exceed private shares. Northeast states often show the reverse: large private sectors (New York, Pennsylvania, Massachusetts) with smaller measured home shares. The dashboard ladder lets you toggle private, home, and combined non-public to see that split.
-
-## Public fell faster than school-age almost everywhere in the panel
-
-The scatter view plots each state’s public enrollment percent change against its school-age percent change. Points on the diagonal are “demography only.” Points below the diagonal lost public enrollment faster than the child population — a share loss. In the 20-state panel, that pattern is the rule, not the exception. California, Oregon, Colorado, New York, and Illinois combine school-age declines with deeper public declines. Texas and Florida grow school-age populations yet still show flat-to-down public rolls, which is a pure participation story.
-
-Regional averages tell the same story in bars. The West posts the steepest average public percent losses and elevated home shares. The Northeast posts high private shares and still-negative public changes that outrun school-age. The South mixes growing child populations with rising home participation. The Midwest sits in between: moderate private sectors, moderate home shares, and public losses that still exceed demography.
-
-## Caveats, confidence, and what this desk does not claim
-
-Homeschool measurement is the weakest link. NHES is the gold-standard pre-pandemic anchor; Pulse is a rapid survey with different wording; state registries vary in who must file. The desk therefore labels post-2019 home figures **estimated** and treats the national home path as a bridge, not an official NCES series. Private even years are **carried/estimated** between PSS odd-year publications. Public CCD and Census school-age levels are **disclosed** anchors but sit on slightly different age/grade frames.
-
-This article does not estimate learning outcomes, fiscal multipliers per lost pupil, or the durability of pandemic-era home arrangements. It does not claim that every child outside CCD is homeschooled — some are unreported, some delayed entry, some in settings that surveys misclassify. It claims something narrower and actionable: **of the measured 1.3 million public enrollment decline from 2019 to 2023, only about three-eighths lines up with fewer school-age children; private enrollment absorbed almost none of the gap; the non-public share of school-age kids rose about 2.7 percentage points, driven by homeschool.**
-
-For state aid formulas, facilities planning, and choice-program scoring, that decomposition is the first cut that should replace a single “enrollment is down” headline.`,
-    tags: [
-      "homeschool",
-      "private schools",
-      "public enrollment",
-      "NCES",
-      "Census",
-      "school-age population",
-      "K-12",
-    ],
-    format: "deep-dive",
-    keyPoints: [
-      "Public K–12 fell ~1.3M (−2.5%) from fall 2019 to fall 2023",
-      "School-age demography explains ~37% of that drop; home/other non-public ~55%",
-      "Private enrollment stayed near 4.7–4.8M; share of school-age edged 8.7%→8.9%",
-      "Combined private+home share of ages 5–17 rose 11.4%→14.1% (+2.7 pp)",
-    ],
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "The article presented a federal figure that includes full-time online students (5.2%) as the homeschool rate. The federal homeschool rate for 2022-23 is 3.4%. Its state enrollment changes also did not match federal tables.",
+    },
   },
   {
     id: "usace-lock-unavailability-versus-barge-tonnage-2026",
@@ -6998,86 +6801,18 @@ For one-line briefings: **U.S. cropland hit $5,830/acre (+4.7%) and pasture $1,9
   {
     id: "job-switcher-premium-across-cohorts-2026",
     slug: "job-switcher-premium-across-cohorts-2026",
-    title:
-      "Charted: Job-Switcher Wage Premium Fell from +2.6 pp to +0.8 pp — and Four Industries Stopped Paying",
-    excerpt:
-      "Atlanta Fed switcher-minus-stayer premium peaked near +2.6 pp in early 2022, zeroed in May 2025, and recovered only to +0.8 pp by mid-2026. Leisure still pays; education is flat; Information, professional services, and finance print negative premiums.",
+    title: "Withdrawn: The job-switcher wage premium across groups",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Labor & Skills",
-    themeId: "wage-growth-distribution",
-    imageUrl:
-      "/images/labor-and-skills-job-switcher-premium-across-cohorts-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic labor-market illustration of teal switcher and amber stayer wage ribbons compressing into a thin premium gap between glowing job doorways",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-25T17:00:00Z",
-    featured: true,
-    visualization: "job-switcher-premium-across-cohorts-2026",
-    layout: "default",
-    content: `The wage story that dominated briefing decks in 2021–22 was simple: **changing jobs paid**. The Atlanta Fed Wage Growth Tracker’s median for job switchers pulled well ahead of the median for job stayers, and the gap — the **switcher-minus-stayer premium** — became a shorthand for worker leverage. That shorthand is now half the size it was at the peak, and in several white-collar industries it has flipped sign.
-
-On Tracker-anchored prints, the national premium peaked near **+2.6 percentage points** around **March 2022**, when switcher median wage growth ran about **6.4%** against stayer growth near **3.8%**. By **May 2025** the two series had **tied at 4.4%** — a zero premium last seen in the post-housing-crisis years. The latest mid-2026 window shows a partial rebound: switchers near **4.4%**, stayers near **3.6%**, premium about **+0.8 pp**. The interactive dashboard above walks that national path against JOLTS quit rates, ranks industry premiums, scatters quits against the premium, heats industry-year cells, and cuts age and education cohorts.
-
-## What the premium actually measures
-The Tracker is not a payroll average. It is a **median of individual year-over-year hourly wage changes** from Current Population Survey matches, reported as a 12-month moving average. A **job switcher** is someone in a different industry or occupation than a year earlier, or whose employer or duties changed in the prior three months. A **job stayer** is everyone else in the matched sample. The premium is therefore a gap between two medians of *wage growth rates*, not a gap in wage levels.
-
-That definition matters for interpretation. Because the CPS is an address-based survey, people who move cities often exit the matched sample. “Switching” here is geographically local in a way LinkedIn churn statistics are not. Voluntary quits, involuntary separations, and within-firm duty changes can all land in the switcher bucket. When layoffs rise, the switcher pool can load with workers who take pay cuts to re-enter employment — which **compresses or inverts** the premium even if voluntary job-hoppers still negotiate well.
-
-## The national compression arc
-From late 2019 into early 2020 the premium sat near **+0.8 pp** — roughly where it sits again today. The pandemic shock briefly crushed both series; the rebound was asymmetric. Switcher medians climbed into the mid-to-high single digits while stayer medians rose more slowly. The **Great Resignation** window (late 2021 through mid-2022) is where the premium cleared **+2 pp** and peaked near **+2.6 pp**.
-
-Compression after the peak was not a one-month event. Through 2023 and 2024 the switcher series drifted down faster than the stayer series, so the gap narrowed even while both remained elevated versus pre-pandemic norms. The **May 2025** print — switcher and stayer both at **4.4%** — was the clean zero. Mid-2026’s **+0.8 pp** rebound coincides with a slightly firmer switcher median while stayers held near **3.6%**. Overall Tracker growth near **3.8%** sits between the two, as expected when switchers are a minority of the matched sample.
-
-JOLTS total nonfarm quit rates tell the same leverage story in a different unit. Quits near **3.0%** at the premium peak have settled near **1.9%** in the latest window. Fewer voluntary exits mean fewer opportunities to convert an outside offer into a raise — and a higher share of switches that are not voluntary at all.
-
-## Industries where switching still pays
-A national **+0.8 pp** average hides a wide industry spread. Desk composites that allocate the national premium using Tracker industry wage-growth ranks, JOLTS industry quit rates, and ADP-style industry wage differentials put **leisure and hospitality** near **+1.9 pp**, **construction** near **+1.5 pp**, **retail** near **+1.2 pp**, and **health care** near **+1.1 pp**. These are high-churn or chronically short-staffed sectors where outside offers still clear a raise above staying put.
-
-Transportation and warehousing sit in the middle (~**+0.7 pp**): still positive, but far below the **+2.9 pp** peak print in the composite. Manufacturing hovers near flat (~**+0.3 pp**). The pattern is intuitive: industries that never fully escaped staffing pressure kept a switcher edge; industries that rebalanced headcount did not.
-
-## Industries where switching stopped paying
-Four industries in the panel print **≤0 pp** at the latest cut — the operational definition of “switching stopped paying” for this desk:
-
-| Industry | Peak premium (~2022) | May-2025 trough | Latest premium | Quit rate proxy |
-| --- | ---: | ---: | ---: | ---: |
-| Educational services | +1.6 pp | −0.2 pp | 0.0 pp | 1.4% |
-| Finance & insurance | +1.8 pp | −0.5 pp | −0.2 pp | 1.2% |
-| Professional & business svcs | +2.4 pp | −0.6 pp | −0.4 pp | 2.0% |
-| Information (incl. tech) | +2.7 pp | −1.1 pp | −0.8 pp | 1.3% |
-
-**Information (including tech)** is the clearest inversion: peak near **+2.7 pp**, trough near **−1.1 pp**, latest about **−0.8 pp**. Professional and business services and finance follow with smaller negative prints; education sits at a clean **zero**. In these sectors, a non-trivial share of “switches” since 2023 have been layoff-driven re-entries, contract-to-perm resets, or lateral moves that do not clear a raise. ADP industry wage growth in the low-to-mid **2–3%** range for these groups lines up with a labor market that no longer rewards hopping the way it did in 2021–22.
-
-The **quits × premium scatter** makes the split visual. High-quit leisure and retail still sit in the upper-right quadrant. Low-quit finance and information sit lower-left. Quit rates are not destiny — professional services can quit at moderate rates and still print a negative premium when the switcher pool is contaminated by involuntary moves — but the correlation is the right first cut for a desk brief.
-
-## Age and education cohorts still disagree
-Even with a thin national premium, **who** switches still matters. Modeled age cuts put **16–24** near **+1.6 pp** and **25–34** near **+1.1 pp**, while **55+** sits near **+0.2 pp**. Younger workers change employers more often *and* still clear larger growth gaps when they do. That is consistent with steeper early-career wage profiles and with employers competing harder for scarce entry-level and early-career supply in services and trades.
-
-Education cuts flip the Great Resignation slogan. **HS or less** still clears about **+1.3 pp**; bachelor’s holders are nearer **+0.4 pp**; advanced degrees print roughly **flat to slightly negative**. Credentialed white-collar markets absorbed the largest post-2022 demand chill. Less-credentialed service and goods cohorts kept more of the switcher edge because the underlying vacancy pressure never fully vanished.
-
-## Why the premium can be zero while wages still rise
-A zero or thin premium does not mean wages are frozen. Stayers at **3.6%** and switchers at **4.4%** are both positive nominal growth. The premium answers a narrower question: **does changing jobs still beat staying, on the median?** When the answer is “barely” or “no,” workers lose the arbitrage that defined 2021–22 bargaining, even if retention raises and schedule bumps keep stayer growth alive.
-
-That distinction matters for compensation teams. A firm that matches outside offers only when employees threaten to leave will see fewer credible threats when the market premium is **+0.8 pp** rather than **+2.6 pp**. A firm in leisure or construction still faces a different outside option set than a firm in information technology. National averages obscure both facts.
-
-## Caveats and confidence
-Several limits apply. First, industry and education/age cohort premiums in this post are **desk composites**, not published Tracker micro cuts — they allocate the disclosed national premium using industry wage-growth ranks, JOLTS quits, and ADP-style differentials. Treat signs and ordering as directional; treat tenth-of-a-point differences as noise. Second, the Tracker switcher definition is local and includes duty/employer changes that are not pure employer hops. Third, 12-month moving averages lag turning points; a sudden layoff wave can take months to fully show in the premium. Fourth, CPS response-rate declines and occasional missing months (including shutdown-related gaps noted by the Atlanta Fed) widen confidence intervals around recent prints. Fifth, ADP and JOLTS are corroborating tapes, not substitutes for the Tracker’s matched-individual methodology.
-
-## What to watch next
-Three prints will tell whether **+0.8 pp** is a floor or a dead-cat bounce. Watch the Tracker switcher and stayer 12-month medians for another tie or a renewed gap above **+1 pp**. Watch JOLTS quits for a move back toward **2.2%+** — historically a companion to a fatter premium. Watch industry ADP wage growth for information and professional services: if those stay soft while leisure wage growth holds, the industry split in this dashboard will persist even if the national premium drifts.
-
-For one-line briefings: **the switcher-minus-stayer premium compressed from about +2.6 pp at the 2022 peak to zero in May 2025 and only +0.8 pp by mid-2026; leisure, construction, retail, and health still pay switchers ≥1.0 pp, while education is flat and information, professional services, and finance print negative premiums.**`,
-    keyPoints: [
-      "National switcher−stayer premium peaked ~+2.6 pp in Mar 2022; zeroed May 2025; latest ~+0.8 pp",
-      "Four industries print ≤0 pp — education at 0.0; Information (~−0.8), ProfBiz, and finance lead the inversion",
-      "Leisure (~+1.9), construction (~+1.5), retail, and health still clear ≥1.0 pp premiums",
-      "Younger and less-credentialed cohorts keep wider premiums than advanced-degree white-collar cuts",
-    ],
-    tags: [
-      "wage growth",
-      "job switchers",
-      "Atlanta Fed",
-      "JOLTS",
-      "labor market",
-    ],
-    format: "data-story",
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "The article's figures did not match the Atlanta Fed Wage Growth Tracker it cited. It put the March 2022 premium for job switchers at 2.6 points; the tracker shows 1.3.",
+    },
   },
   {
     id: "cash-rents-versus-land-prices-by-state-2026",
@@ -7631,98 +7366,18 @@ Until then, the 2024 ACS print is clear enough for desks: **the national working
   {
     id: "state-sales-tax-base-erosion-2026",
     slug: "state-sales-tax-base-erosion-2026",
-    title:
-      "Charted: 54.8% of the Potential State Sales-Tax Base Now Escapes a Typical GST — Mostly via Untaxed Services",
-    excerpt:
-      "Spending shifted from taxed goods to services. Under a desk join of BEA PCE shares to FTA service-taxability breadth, about 54.8% of the potential household consumption base sits outside a typical general sales tax — up 16.6 points since 1970, with 12.4 points from the mix alone.",
+    title: "Withdrawn: State sales tax bases and the service economy",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Economics",
-    themeId: "fiscal-plumbing",
-    imageUrl:
-      "/images/economics-state-sales-tax-base-erosion-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic illustration of amber household spending leaking from a taxed-goods funnel into escaping service wisps beside a capitol silhouette, Visual Capitalist-style data editorial",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-30T12:00:00Z",
-    featured: true,
-    visualization: "state-sales-tax-base-erosion-2026",
-    layout: "default",
-    content: `State general sales taxes were designed for an economy that bought things you could put in a bag. Households no longer spend that way. Bureau of Economic Analysis (BEA) personal consumption expenditure (PCE) accounts show services climbing from roughly **half of household spending in 1970** to about **68% by 2024**. The Federation of Tax Administrators (FTA) still finds that a typical general-sales-tax (GST) state taxes only a minority of the **176** service items in its 2017 survey — a median near **40**. Put those facts on the same spreadsheet and the question stops being philosophical: **what share of a potential sales-tax base now escapes taxation because spending migrated into untaxed services?**
-
-This desk’s answer, joining BEA mix shares to FTA breadth and Census State Tax Collections (STC) revenue dependence, is blunt. About **54.8%** of the potential household consumption base sits outside a typical GST today. That escaped share was roughly **38.2% in 1970**. The **+16.6 percentage-point** rise is not mostly new grocery exemptions or holiday gimmicks. Roughly **+12.4 pp** traces to the goods→services mix itself: more of what households buy was never added to the base. The interactive dashboard above walks the national erosion path, the leak composition, a state ladder, a rate-versus-breadth scatter, service-category leak scores, and decade deltas.
-
-## The potential base is not the statutory base
-
-A statutory base is whatever a state’s code taxes this year. A *potential* base is a policy counterfactual: the household consumption that a broad consumption tax could reach if services were treated more like goods, while still carving out common necessity exemptions that almost every GST already uses (food for home consumption, prescription drugs, and a rent/housing proxy that sales taxes rarely touch directly).
-
-That framing matters. ITEP’s guide to state and local taxes stresses that most codes still apply to less than half of the services taxed in at least one peer state, and that only Hawaii, New Mexico, and South Dakota approach comprehensive service coverage. FTA’s 2017 counts put those peers at **167 / 164 / 152** of 176 surveyed items. The median GST state is nowhere near that frontier. So “escaped” here does not mean illegal noncompliance. It means **spending that a goods-centric GST leaves on the table** relative to a broad-base peer, after allowing for the necessity carve-outs that are politically durable.
-
-The dashboard’s **Leak mix** panel splits the latest potential base into four buckets: still taxed (~**45.2%**), untaxed or lightly taxed services (~**33.4%**), necessity exemptions (~**15.1%**), and digital/residual gaps (~**6.3%**). Untaxed services alone account for about **61%** of total escape. Necessities are large in dollars and important for regressivity debates, but they are not what *moved* the escape share over five decades. The mix did.
-
-## How the goods→services shift leaks the base
-
-Hold statutory breadth roughly fixed at a median GST pattern and let the BEA mix evolve. In 1970, goods were nearly half of PCE; today they are about a third. Goods are imperfectly taxed — food and Rx carve-outs shrink the goods side — but they remain the historical core of retail sales taxation. Services are the growth engine of household budgets: health care, housing services, financial services, personal care, recreation, and education-related spending. Most of those categories are lightly taxed or exempt in the median state.
-
-Under that desk construction, the taxable share of PCE falls from about **61.8% in 1970** to about **45.2% in 2024**, and the escaped share rises in mirror image. The **mix-shift contribution** series isolates how much of that rise would have happened even if necessity exemptions and digital gaps stayed structurally similar. By 2024 that contribution is **+12.4 pp** — three-quarters of the total escape rise. The remaining points come from residual gaps (including inconsistent digital goods treatment) and modest structural drift in exemptions.
-
-Two caveats sit on that decomposition. First, FTA’s survey is a **count of items**, not a dollar-weighted taxability index; taxing “shoe repair” is not the same as taxing “hospital services.” Second, PCE includes imputed housing and third-party-paid health care that no retail clerk rings up. We treat those as part of the potential base for fiscal-capacity analysis, not as a claim that a checkout tax could trivially collect them tomorrow. The point of the model is direction and scale, not a revenue bill.
-
-## Decade path: fast leak, then slower grind
-
-The **Decade deltas** panel shows the escape rise was front-loaded. From **1970–80** and **1980–90**, services’ PCE share rose more than **4 pp** per decade and escaped share rose roughly in step. The 1990s and 2000s still added **~3 pp** of services share and **~2.7–3.0 pp** of escape. Since **2010**, the services share has risen more slowly (**+1.6 pp** through 2024), and escape has risen only **+1.7 pp**. The pandemic goods spike briefly interrupted the trend — taxable share ticked up in 2020 as durables and nondurables surged — then the service share reasserted itself.
-
-That slowdown is not relief. Absolute escape is already above **half** of the potential base. A slower leak from a high plateau still forces GST-dependent states to chase rates, carve special taxes, or lean harder on income and property. Census STC tables show general sales and gross receipts remaining a first-tier state revenue source even as the household mix works against the base. The politics of raising rates on a narrowing base is harder than the politics of extending the base — which is why the base rarely gets extended.
-
-## States do not leak equally
-
-FTA breadth and desk escape estimates diverge sharply across the panel. Hawaii, New Mexico, and South Dakota print escaped shares near **28–32%** with **150+** services taxed. Washington’s business-and-occupation overlay also lands in the mid-30%s on our escape metric despite a high combined retail rate. At the other end, California, Colorado, Illinois, Massachusetts, and Virginia cluster near **58–60%** escaped with **under 30** FTA services taxed in several cases. Texas and Florida sit in the uncomfortable middle-high zone: **high sales dependence** in STC shares (north of **50%** of state tax in our composite) paired with only middling service coverage.
-
-| State | FTA services taxed (of 176) | Escaped share % | Mix-shift since 1970 (pp) | Sales share of state tax % |
-| --- | ---: | ---: | ---: | ---: |
-| Colorado | 14 | 59.6 | 14.7 | 24.6 |
-| Virginia | 18 | 59.1 | 14.6 | 19.8 |
-| Massachusetts | 18 | 58.9 | 14.5 | 21.4 |
-| Illinois | 17 | 58.8 | 14.4 | 30.1 |
-| California | 21 | 58.4 | 14.2 | 22.8 |
-| Michigan | 26 | 57.6 | 14.0 | 29.2 |
-| North Carolina | 30 | 57.1 | 13.9 | 26.4 |
-| Georgia | 36 | 56.2 | 13.6 | 32.8 |
-| Pennsylvania | 55 | 53.8 | 12.9 | 28.9 |
-| New York | 57 | 53.4 | 12.8 | 18.6 |
-| Texas | 88 | 48.6 | 11.2 | 56.8 |
-| South Dakota | 152 | 32.1 | 5.1 | 52.1 |
-
-The **Rate vs breadth** scatter makes the fiscal trade-off visible. Narrow-base states often pair **high combined rates** with low FTA counts — a strategy that taxes the remaining goods harder while services walk free. Broad-base peers can live with lower statutory rates because more of the receipt tape is in scope. Bubble size tracks escaped share: the upper-left of the chart (high rate, few services) is where leakage and rate pressure reinforce each other.
-
-## Which services drive the leak
-
-Not every service category is equal. Health care and housing dominate PCE weight and sit near the top of the dashboard’s leak-score ladder (**92** and **88** on a 0–100 desk score). Financial services are smaller in PCE share but almost as lightly taxed in most GST states. Food services and accommodations, by contrast, are widely taxed — leak scores in the high 20s — which is why restaurant meals feel “in the sales tax” even as the broader service economy does not. Personal repair and recreation services sit in the middle: taxed in many states for selected items, exempt for others, and rarely dollar-weighted in public debates the way hospital bills are.
-
-That category split also explains why “tax services” is not one reform. Extending the base to lawn care and dry cleaning is administratively different from bringing professional or medical services into a retail tax. ITEP notes that comprehensive service taxation remains rare precisely because the easy categories were often already in, and the hard categories collide with health, finance, and housing politics. The dashboard’s **Service leaks** panel is meant to keep that heterogeneity in view: the national escape number is an average over very different markets.
-
-## Caveats, confidence, and what the model is not
-
-Three limits deserve equal weight with the headline.
-
-1. **FTA vintage.** The latest full FTA services survey in wide use is still anchored to **January 1, 2017** (with some 2007 carry-forwards for non-respondents). States that expanded digital or selective service taxes after 2017 will look slightly too narrow here. Directionally, few GST states reinvented themselves as Hawaii.
-2. **Dollar weights vs item counts.** Escape shares are desk-modeled joins, not audited taxable-base ratios from each revenue department. A state that taxes one huge service category can look “narrow” on FTA counts and “broader” in dollars — or the reverse.
-3. **Business inputs and pyramiding.** This post focuses on the *household* potential base. Taxing business services raises separate cascading issues that ITEP and state tax commissions treat as a different design problem. We do not claim the escaped household share is a free revenue pool with zero incidence distortion.
-
-Census of Governments / STC dollars tell you what states actually collect; they do not, by themselves, reveal how much of household spending was in scope. BEA tells you the mix. FTA tells you the breadth of service taxability. The join is where the leak becomes measurable. For one-line briefings: **about 55% of the potential base escapes a typical GST, the escape share is up roughly 17 points since 1970, and about three-quarters of that rise is the goods→services mix that statutes never fully chased.**`,
-    tags: [
-      "sales tax",
-      "state finance",
-      "services",
-      "tax base",
-      "PCE",
-      "FTA",
-      "ITEP",
-    ],
-    format: "data-story",
-    keyPoints: [
-      "54.8% of the potential household consumption base escapes a typical GST in the desk join",
-      "Escaped share rose +16.6 pp since 1970; +12.4 pp from goods→services mix",
-      "Untaxed services are ~61% of total escape; necessities are large but less of the trend",
-      "HI/NM/SD broad-base peers print ~28–32% escape vs ~58%+ for several narrow-base GST states",
-    ],
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "The article's counts of services taxed by each state did not match the Federation of Tax Administrators table it cited (for North Carolina it said 30; the table says 62), and its headline shares had no stated method.",
+    },
   },
   {
     id: "high-propensity-applications-vs-employer-firms-2026",
@@ -7827,90 +7482,18 @@ For one-line briefings: **4.4 high-propensity applications per eight-quarter emp
   {
     id: "uninsurance-by-state-after-medicaid-unwinding-2026",
     slug: "uninsurance-by-state-after-medicaid-unwinding-2026",
-    title:
-      "Charted: Uninsured Rates Climbed After Medicaid Unwinding — Coverage-Gap States Led the Rise",
-    excerpt:
-      "Under-65 uninsured rates rose from about 8.0% in 2022 to 8.7% by 2024 as Medicaid/CHIP shed ~18.4M net enrollees. Coverage-gap states average +1.1 pp; Texas leads the panel at +1.6 pp while Marketplace absorbed only about a third of the churn.",
+    title: "Withdrawn: Uninsurance by state after the Medicaid unwinding",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Health Economics",
-    themeId: "coverage-gap-unwinding",
-    imageUrl:
-      "/images/health-economics-uninsurance-by-state-after-medicaid-unwinding-2026-hero.png",
-    imageAlt:
-      "Dark navy Visual Capitalist-style map of the United States with southern coverage-gap states glowing rose for rising uninsured rates and a bold +0.7 pp callout after Medicaid unwinding",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-26T12:00:00Z",
-    featured: true,
-    visualization: "uninsurance-by-state-after-medicaid-unwinding-2026",
-    layout: "default",
-    content: `When the COVID continuous-coverage requirement ended on **March 31, 2023**, states resumed Medicaid and CHIP eligibility redeterminations that had been paused for roughly three years. The operational question for coverage desks was never only “how many people left Medicaid.” It was **which states saw uninsured rates climb**, and **who absorbed the people who churned**. Census ACS and CPS health-coverage vintages, CMS renewal reports, and KFF state trackers answer that in the same frame: a national under-65 uninsured print that moved from about **8.0% in 2022** to about **8.7% by 2024** (**+0.7 pp**), against a Medicaid/CHIP net loss near **18.4 million** and a Marketplace lift of roughly **6.1 million**.
-
-The geography is not uniform. In the desk panel of 25 large and high-change states, **coverage-gap** jurisdictions average about **+1.14 pp** on the uninsured rate, while **expansion** states average about **+0.48 pp**. **Texas** leads at **+1.6 pp**. Procedural (paperwork) exits dominate the reason mix — about **69%** nationally in the CMS/KFF composite — which means a large share of the enrollment tape is process failure, not a clean finding that income exceeded the eligibility line.
-
-The dashboard above is built for that story. Toggle **State rate change**, **National path**, **Who absorbed churn**, **Loss vs rate rise**, and **Expansion cohorts**. Filter by expansion status and flip the ladder among pp change, 2024 rate, and absolute Medicaid loss. The rest of this post is the narrative behind those panels.
-
-## Continuous coverage ended; the enrollment cliff did not wait
-
-Public Health Emergency continuous coverage locked millions of people onto Medicaid and CHIP even as incomes and household circumstances changed. CMS and state reports put combined enrollment near a peak of roughly **93 million** in early 2023. Once renewals restarted in **2023 Q2**, the national path in the dashboard falls steeply: about **91.5M** mid-2023, **84M** by year-end, and roughly **75M** by late 2024 — a peak-to-trough net loss on the order of **18 million**.
-
-Uninsured rates did not mirror that drop one-for-one. Many leavers found Marketplace coverage, employer plans, or later re-enrollment. The ACS/CPS composite still prints a clear rebound: under-65 uninsured near **7.9–8.0%** at the trough, then **8.5–8.7%** through 2024. That is a smaller percentage-point move than the raw Medicaid exit count might suggest — and exactly why destination shares matter. Enrollment cliffs and uninsured cliffs are related instruments, not the same meter.
-
-## Which states printed the steepest uninsured rises
-
-The state ladder sorts on **pp change** from a 2022 ACS-style trough to a 2024 composite. Coverage-gap and Southern non-expansion patterns dominate the top of the board.
-
-| State | Status | Uninsured 2022 | Uninsured 2024 | pp change | Medicaid Δ (k) | Marketplace Δ (k) |
-| --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Texas | Coverage-gap | **16.8%** | **18.4%** | **+1.6** | −2,100 | +780 |
-| Florida | Coverage-gap | 11.2% | 12.5% | **+1.3** | −1,450 | +620 |
-| Georgia | Coverage-gap | 11.8% | 13.1% | **+1.3** | −720 | +310 |
-| Mississippi | Coverage-gap | 10.9% | 12.2% | **+1.3** | −210 | +55 |
-| Alabama | Coverage-gap | 9.4% | 10.6% | **+1.2** | −280 | +90 |
-| South Carolina | Coverage-gap | 9.8% | 10.9% | **+1.1** | −310 | +120 |
-| Tennessee | Coverage-gap | 9.6% | 10.6% | **+1.0** | −340 | +140 |
-| California | Expansion | 6.5% | 6.9% | +0.4 | −1,680 | +520 |
-| New York | Expansion | 4.8% | 5.1% | +0.3 | −890 | +210 |
-| Massachusetts | Expansion | 2.4% | 2.6% | +0.2 | −180 | +40 |
-
-Fourteen panel states clear **≥1.0 pp**. About **79%** of that set sits in the South. Absolute Medicaid losses are huge in California and New York, yet their uninsured pp moves stay modest — expansion eligibility floors and thicker Marketplace/employer channels absorb more of the churn before it becomes an uninsured print. Texas and Florida combine large exits **and** thin adult eligibility below the poverty line, so the rate meter moves harder.
-
-## Who absorbed the people who left Medicaid
-
-Allocating the national net exit sleeve is a constructed desk share, not a person-level CMS file. On that framing, of roughly **18.4 million** net leavers:
-
-- **Marketplace (ACA)** takes about **33%** (~**6.1M**) — the largest single landing pad, powered by enhanced premium tax credits still in force through the window.
-- **Still uninsured** takes about **28%** (~**5.2M**) — the residual that shows up in ACS/CPS.
-- **Employer / other private** about **18%**.
-- **Later Medicaid/CHIP re-enrollment** about **12%**.
-- **Medicare / other public** and **unknown** fill the rest.
-
-Two implications follow. First, record Marketplace open-enrollment headlines and rising uninsured rates can be **true at the same time** — Marketplace is absorbing a large minority of exits, not the whole cliff. Second, coverage-gap cohorts show **lower Marketplace absorption** (~**29%**) than expansion cohorts (~**42%**) in the desk split: adults stuck between Medicaid eligibility and Marketplace subsidy design are more likely to land in the uninsured residual.
-
-## Procedural churn is the quiet majority of the tape
-
-CMS and KFF renewal reason tables repeatedly show that a majority of disenrollments are **procedural** — missing paperwork, incomplete renewals, returned mail — rather than a documented finding that the person was over-income. In the desk composite, procedural shares sit near **70%** in coverage-gap states and about **60%** in expansion states, with a national sample near **69%**.
-
-That distinction matters for interpretation. A procedural exit is not proof the person “should not have been covered.” It is proof the renewal machine failed to complete a determination. Some of those people regain coverage weeks later; some bounce to Marketplace; some stay uninsured through the survey reference period. Treating every Medicaid loss as an eligibility purge overstates the income story and understates administrative capacity, language access, and call-center throughput as coverage policy.
-
-## Expansion status is the organizing covariate
-
-The cohort panel collapses the geography into three policy buckets. **Coverage-gap** states — those that did not expand Medicaid under the ACA and leave adults in a band with neither Medicaid nor (often) full subsidy design — print an average **+1.14 pp** uninsured rise and soak up about **38%** of the panel’s Medicaid loss share despite being fewer states. **Expansion** states print about **+0.48 pp** on average and absorb a higher Marketplace share of their own exits. The scatter of absolute Medicaid loss versus pp rise has a desk correlation near **0.71**: bigger exits predict bigger rate moves, but expansion status shifts the intercept — California can lose ~1.7 million and move only **+0.4 pp**.
-
-North Carolina’s mid-window expansion is a useful edge case in the panel: still a Southern state with a large Medicaid book, but a **+0.4 pp** print closer to mature expansion peers than to Texas or Georgia. Policy timing, not just region, shapes the rate path.
-
-## What the national path shows that a single year cannot
-
-The composed national chart stacks three series: Medicaid/CHIP enrollment, Marketplace enrollment, and the under-65 uninsured rate. The pre-unwinding years show Medicaid rising and uninsured rates falling under continuous coverage. From **2023 Q2** onward, Medicaid falls, Marketplace keeps climbing toward the **21–22 million** range, and the uninsured rate ticks up toward **8.7%**. By **2025 Q2** the desk path stabilizes — Medicaid near **75M**, uninsured near **8.6%** — which is better than a runaway uninsured spike but worse than the 2022 trough.
-
-That stabilization is not a return to the continuous-coverage equilibrium. It is a new mix: smaller Medicaid, larger Marketplace, and a modestly higher uninsured residual concentrated in states that never built an adult Medicaid floor.
-
-## Caveats and confidence
-
-**State uninsured rates** are ACS-style under-65 composites joined to a 2024 CPS/ACS blend; year labels are desk vintages, not a promise that every cell matches a single Census release table. **Medicaid deltas** are rounded CMS/KFF peak-to-trough enrollment changes in thousands; they include CHIP where reports combine programs and will not match any one monthly CMS CSV row. **Marketplace gains** are open-enrollment / effectuated composites over the same window, not a linked transition file proving each enrollee came from Medicaid. **Destination shares** allocate the national net exit sleeve for interaction; they are not a CMS person-level disposition table. **Procedural percentages** follow published renewal-reason mixes and can revise as states clean older cohorts. **Expansion status** is coded as of the desk panel’s 2024–25 framing; late expanders can sit between buckets. **Correlation (0.71)** is descriptive on 25 states, not a causal identification of unwinding on uninsured rates.
-
-None of those limits erase the core pattern. After redeterminations resumed, uninsured rates rose most where adult Medicaid eligibility was already thin. Marketplace coverage absorbed a large minority of the churn — not enough to hold the national uninsured rate at its 2022 floor.
-
-## Reading the dashboard for a briefing
-
-Start on **State rate change** with status = Coverage-gap and lens = pp change. Note the TX–FL–GA tip. Flip to **|Medicaid Δ|** to see that absolute exits and rate rises are related but not identical. Open **National path** for the quarterly cliff and Marketplace offset. Use **Who absorbed churn** for the 33% / 28% Marketplace-vs-uninsured split and the procedural stacked bars. End on **Loss vs rate rise** or **Expansion cohorts** when the briefing needs the policy covariate in one chart. The source note under the panels carries the full methodology string for citation.`,
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "The article's state uninsured rates did not match the Census American Community Survey it cited. It showed Mississippi's under-65 rate rising by 1.3 points, while the survey shows it falling by about 1.4 points. Its headline conclusion does not hold.",
+    },
   },
   {
     id: "cropland-values-versus-farm-incomes-2026",
@@ -8448,78 +8031,18 @@ Use the dashboard’s region filter when you want to know whether a Florida-shap
   {
     id: "rural-hospital-closures-and-drive-times-2026",
     slug: "rural-hospital-closures-and-drive-times-2026",
-    title:
-      "Charted: Rural Hospital Closures Since 2005 — How Many Extra Minutes to the Nearest ED?",
-    excerpt:
-      "UNC Sheps Center counts 197 rural hospital closures and conversions since 2005. Across mapped counties that lost their nearest hospital, desk road-network joins put the median added drive to an open emergency department at about 22 minutes — and 38% of those counties face 30 minutes or more.",
+    title: "Withdrawn: Rural hospital closures and drive times",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Health Economics",
-    themeId: "hospital-pricing-power",
-    imageUrl:
-      "/images/health-economics-rural-hospital-closures-and-drive-times-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic illustration of a closed rural hospital, a long road to a distant emergency department, and a bold +22 min drive-time callout",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-28T14:00:00Z",
-    featured: true,
-    visualization: "rural-hospital-closures-and-drive-times-2026",
-    layout: "default",
-    content: `When a rural hospital closes, the headline usually stops at the building. The operational question for the county is harder: **how many extra minutes does it take to reach an open emergency department?** The University of North Carolina Sheps Center’s rural hospital tracker is the clean public census of the first event — complete closures and conversions that end inpatient care. This post joins that event list to desk road-network estimates of drive time before and after the local closure, with Census ACS county population as the exposure weight and Medicare Cost Report composites as the financial backdrop.
-
-The punchline is not subtle. On the Sheps base of **197** rural closures and conversions since January 2005 (**109** complete, **88** converted) across **37** states, mapped counties that lost their nearest hospital show a **median +22 minutes** to the nearest remaining acute-care ED. The mean sits near **+27 minutes**. About **38%** of those counties clear a **+30-minute** threshold; **18%** clear **+45**. Roughly **4.8 million** people live in the ACS counties tied to the mapped panel. Texas alone accounts for **25** Sheps events — the steepest state ladder rung.
-
-The dashboard above is built for that question. Toggle **County drive times**, **Closure vintage**, **State ladder**, **Added-minute bands**, and **Margin stress**. Filter by Census region and by complete vs converted status. On the county scatter, flip the Y lens among added minutes, after-closure minutes, and population. The rest of this post is the narrative behind those panels.
-
-## Sheps counts the buildings; drive times count the road
-
-A “closure” in the Sheps taxonomy is not a single clinical outcome. A **complete** closure means no health services remain at the site. A **converted** closure means inpatient care ends, but something else — outpatient clinics, skilled nursing, urgent care — may continue in the same footprint. Both remove the inpatient and typically the 24/7 ED that rural EMS and residents treated as the default destination. For drive-time analysis, the relevant object is the **nearest open short-term acute-care emergency department**, not whether a clinic light stays on in the old lobby.
-
-Sheps lists **154** events since 2010 alone. The annual path accelerated after 2012, with a desk peak near **18** events in **2019**, then a partial cooling through 2023–25 that still leaves the cumulative tally at **197**. That path is the vintage panel: stacked complete vs converted flows with a cumulative line that does not bend down.
-
-## Where the ladder is steepest
-
-Closures are not evenly sprinkled across the rural United States. They cluster in the South and in a handful of Plains and Appalachian states where thin payer mixes, long travel distances, and limited substitute capacity coincide.
-
-| State | Sheps events | Complete / converted | Beds lost (approx.) | Median added drive (desk) |
-| --- | ---: | ---: | ---: | ---: |
-| Texas | **25** | 14 / 11 | 856 | **+28 min** |
-| Tennessee | **14** | 9 / 5 | 540 | **+26 min** |
-| North Carolina | **12** | 7 / 5 | 404 | **+24 min** |
-| California | **10** | 5 / 5 | 361 | **+31 min** |
-| Missouri | **10** | 6 / 4 | 409 | **+23 min** |
-| Oklahoma | **10** | 6 / 4 | 327 | **+27 min** |
-| Alabama | **9** | 5 / 4 | 252 | **+25 min** |
-| Kansas | **9** | 6 / 3 | 223 | **+29 min** |
-
-The South accounts for roughly **56%** of the national Sheps tally in the regional summary. That is not only a count story. Southern mapped counties also print a higher share of **≥30-minute** added drives (**44%**) than the Northeast (**24%**). Maine’s small sample shows some of the longest individual deltas — sparse road networks punish a single closure harder than a denser Southern county with another PPS hospital one county over.
-
-## Before and after on the same road network
-
-Drive-time estimates here are desk joins: road-network minutes from county population centroids to the nearest open ED **before** the local hospital closed, then again **after** that facility is removed from the open set. They are not EMS response times, not ambulance transport logs, and not Sheps Center products. They answer a narrower question: how far did the nearest *open* acute ED move on the map?
-
-Across the mapped county panel, the median **before** print is about **12 minutes**. The median **after** print is about **40**. The difference — **+22** at the median — is the headline. Individual rows stretch further. Ontonagon County, Michigan, and several Texas and Mississippi examples in the scatter clear **+35 to +44** minutes. Converted closures sometimes leave urgent care behind; they still remove inpatient and usually the full ED, so their added-minute distribution sits only about **6 minutes** below complete closures on the desk split — not a free pass.
-
-Population weighting matters. Small counties can print extreme deltas that affect few people; larger micropolitan counties can print moderate deltas that affect tens of thousands. The scatter’s bubble size tracks ACS county population for that reason. The band panel splits the same idea another way: counties with **&lt;15** added minutes are **22%** of the mapped set but **28%** of the population; the **≥45-minute** tail is **18%** of counties but only **12%** of population — extreme isolation is real, but the median story is the mass of **15–29** and **30–44** minute adds.
-
-## Critical access, PPS, and the payment-class mix
-
-Rural hospital finance is not one balance sheet. Critical Access Hospitals (CAHs), Prospective Payment System (PPS) facilities, Medicare-Dependent Hospitals (MDHs), and newer Rural Emergency Hospital (REH) designations sit under different Medicare rules. In the mapped event mix, CAHs and PPS facilities dominate the count. CAHs in the desk panel show a slightly higher median added-minute print (**~28**) than PPS (**~24**) — consistent with CAHs being sited in thinner markets where the next open ED is farther away once the local CAH fails.
-
-Medicare Cost Report composites for rural hospitals show a stubborn share with **negative operating margins** — often in the **low-to-mid 40%** range through the 2010s, with a stress peak near the **2019** closure spike. The margin-stress panel plots that share against annual Sheps events. The desk correlation is about **0.62**: not a causal identification, but a reminder that closure years and weak-margin years rhyme. Cost Reports do not tell you which specific hospital will close next; they tell you the sector’s ambient financial weather.
-
-## What “lost the nearest hospital” does and does not mean
-
-Losing the nearest hospital is not the same as losing *all* hospital access. Most counties in the panel still have an open ED somewhere in the region. The change is the **first-best** destination: the facility EMS and private vehicles treated as default. That first-best move shows up in stroke and STEMI clocks, in obstetric transfer chains, and in whether a nighttime injury becomes a two-county drive.
-
-It is also not the same as losing all local clinical capacity. Converted sites may keep primary care or SNF beds. Those services matter for chronic care and post-acute placement. They do not substitute for emergency resuscitation or inpatient surgery. Treating conversions as “soft closures” understates the ED access loss; treating them as identical to complete closures overstates the total service wipeout. The dashboard’s kind filter exists so readers can hold both ideas at once.
-
-## Caveats and confidence
-
-**Event counts** for complete and converted closures follow the Sheps Center tracker and should be treated as disclosed public tallies as of the 2026 desk pull; late-year rows can revise as Sheps updates facility status. **State ladders and bed totals** align to published Sheps-linked compilations; small timing differences versus a live scrape are possible. **Drive-time minutes** are estimated desk GIS joins — road network, not travel diary — and use county centroids rather than every census block. Centroid methods understate within-county inequality: the far side of a large rural county can lose more minutes than the median implies. **Population exposure** uses ACS 5-year county totals and does not allocate by age, insurance, or ambulance reliance. **Margin shares** are national rural Cost Report composites, not matched hospital-level audits of the closed facilities. **REH** and other recent designation shifts can reclassify facilities without a classic “closure” label; this post stays inside the Sheps closure/conversion perimeter.
-
-None of those caveats erase the central pattern. Since 2005, nearly two hundred rural hospitals have left the inpatient map. In the counties that lost their nearest facility, the typical resident now faces on the order of **twenty additional minutes** to an open ED — and more than a third of those counties face half an hour or more. That is the access price of the closure ledger, measured in road minutes rather than press releases.
-
-## Reading the dashboard for a briefing
-
-Start on **County drive times** with region = South and lens = Added minutes. Sort attention to bubbles above **+30**. Flip to **After minutes** to see absolute isolation rather than the delta. Switch to **State ladder** for the TX–TN–NC concentration story, then **Added-minute bands** for the distribution. End on **Margin stress** if the briefing needs the financial weather behind the event tape. The source note under the charts carries the full methodology string for citation.`,
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "The article's yearly closure counts did not match the Sheps Center list it cited, some county rows were placeholders rather than real hospitals, and the added drive times had no calculation behind them.",
+    },
   },
   {
     id: "newspaper-employment-vs-hedge-fund-ownership-2026",
@@ -9368,113 +8891,18 @@ Sources:
   {
     id: "contract-renewal-season-vs-spot-divergence-2026",
     slug: "contract-renewal-season-vs-spot-divergence-2026",
-    title:
-      "Charted: Van Spot’s Last Month Above Contract Was January 2022 — Food & Beverage Still Took the Biggest Renewal Lift",
-    excerpt:
-      "DAT’s national van spot last beat contract in January 2022 ($3.11 vs $2.98); by July 2022 spot sat about 58¢ under. Fall renewal awards still hit food & beverage hardest (+19% YoY) — specialized capacity priced the RFP, not the spot tape alone.",
+    title: "Withdrawn: Truckload contract renewals and spot rates",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Transport & Logistics",
-    themeId: "trucking-market-churn",
-    imageUrl:
-      "/images/transport-logistics-contract-renewal-season-vs-spot-divergence-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic logistics illustration of diverging teal spot and amber contract rate ribbons peaking apart above silhouetted trucks and a crimson sector bid ladder",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-26T12:00:00Z",
-    featured: true,
-    visualization: "contract-renewal-season-vs-spot-divergence-2026",
-    layout: "default",
-    content: `Freight desks watch two clocks. One is the **spot tape** — DAT national linehaul prints that mark what a load will clear this week. The other is the **contract book** — awards locked in RFPs that mostly price in the fall and govern the next twelve months. When those clocks diverge, shippers do not all pay the same bill. The question for this desk is concrete: **when the spot–contract spread peaked, which shipper sectors absorbed the biggest renewal bid increases?**
-
-Using DAT national spot and contract benchmarks for dry van, reefer, and flatbed, the Cass Freight Index for shipments and expenditures, and a restated panel of shipper bid-cycle awards by vertical, the answer is not “whoever bought the most spot.” **On DAT’s national tape, van spot ran above contract for the last time in January 2022 — $3.11 versus $2.98 — and by July 2022 spot sat about 58 cents under contract ($2.63 vs $3.21)** [DAT Jan 2022] [DAT Jul 2022]. Yet the fall-2022 renewal cycle still repriced hard: food & beverage took the largest lift at roughly **+19% year over year**, with automotive parts close behind at about **+16%** (desk-restated awards). Retail and parcel overflow tracked the spot cycle harder on the way up in 2021 — and gave more back in 2023.
-
-The dashboard above walks the dual rate tape, the sector bid ladder, Cass versus spread, the renewal scatter, and equipment peak/trough spreads. The rest of this post is the narrative behind those panels.
-
-## Scoreboard: peak spread vs renewal winners
-
-| Cut | Metric | Value |
-| --- | --- | ---: |
-| Last month van spot > contract (all-in) | Jan 2022 | **$3.11 vs $2.98** [DAT Jan 2022] |
-| Van spot at July 2022 | DAT national, all-in | **$2.63/mi** [DAT Jul 2022] |
-| Van contract at July 2022 | DAT national | **$3.21/mi** [DAT Jul 2022] |
-| Van spot−contract gap at Nov 2022 trough | spot under contract | **−$0.69/mi** (widest) [CCJ/DAT] |
-| Largest fall-2022 bid lift | Food & beverage | **+19% YoY** (desk-restated) |
-| Second-largest fall-2022 lift | Automotive parts | **+16% YoY** (desk-restated) |
-| Fall-2021 retail/e-commerce lift | prior renewal peak | **+18% YoY** (desk-restated) |
-| Lag, spot peak → fall awards | months | **~9–11** |
-
-The table’s punchline is timing plus vertical. The last national gap in van spot’s favor arrived in January 2022, and it was modest — about 13 cents all-in. The awards that locked in the boom-era stress landed across the September–December 2022 renewal window — and the verticals that paid the most were the ones with scarce specialized capacity, not simply the ones with the highest spot beta.
-
-## What “spread” actually measures
-
-Spread here is **spot minus contract** on the same equipment national print, typically fuel-excluded linehaul dollars per mile. A positive spread means the open market clears above the committed book. A negative spread means carriers can earn more on the contract side than by chasing freight boards — the soft-market configuration that dominated late 2023.
-
-That arithmetic matters because RFPs are not weekly auctions. A shipper that awards in October is pricing a portfolio of lanes for the following year. Procurement teams bring volume commitments, service scorecards, and accessorial rules. Carriers bring network fit and a view on where spot will sit relative to the award. When spot has been running far below contract for months — as it did from spring 2022 onward — carriers enter the room defending rate even as their spot alternatives fade.
-
-The dual-tape panel in the dashboard shows the full path: the 2021 squeeze and January 2022 spot-over-contract crossover, spring 2022 inversion back under contract, the autumn 2022 still-elevated awards, then the 2023 soft landing where spot sat far *under* contract and renewals flipped from lifts to cuts.
-
-## Fall renewal season is when the bill gets signed
-
-Most large shippers still concentrate primary awards in the **September–December** window. That is not a law of nature; it is a calendar habit tied to budget cycles, peak retail planning, and carrier capacity surveys. Secondary bids and mini-bids happen year-round. The desk panel treats the fall window as the main contract reset.
-
-Across five fall seasons in the panel:
-
-- **Fall 2021** — spot premiums still wide; volume-weighted mean bid lift about **+13%**, led by retail / e-commerce DC awards (**+18%**).
-- **Fall 2022** — van spot already well under contract after the January crossover, but food & beverage still cleared **+19%** and auto parts **+16%**.
-- **Fall 2023** — mean van spread deeply negative; mean bid lift about **−6.6%**, with chemicals the “least cut” vertical rather than a true winner.
-- **Fall 2024–2025** — spreads compressing unevenly and single-digit lifts as the market firmed; building materials led the soft rebound.
-
-The gap between July’s peak print and October’s award letter is the lag that fools desks that only watch the weekly tape. Spot can be softening while contracts are still being marked to the memory of the squeeze.
-
-## Which sectors absorbed the biggest bid increases
-
-Rank the fall-**2022** awards by YoY contract lift and the order is deliberate:
-
-1. **Food & beverage — +19%** (reefer-heavy)
-2. **Automotive parts — +16%** (van, tight just-in-time lanes)
-3. **Retail / e-commerce DC — +14%** (van, high spot beta)
-4. **Chemicals — +12%** (flatbed / specialized)
-5. **Parcel / 3PL overflow — +11%**
-6. **Building materials — +9%**
-7. **Electronics — +8%**
-8. **Paper & packaging — +7%**
-
-Food & beverage outrunning retail at the same cycle is the story. Retail lanes are liquid. When spot screams, retail RFPs move — and when spot collapses, they give it back. Reefer networks are thinner. Temperature-controlled capacity, washouts, and seasonal produce calendars mean a shipper cannot always substitute a dry van at the margin. Automotive parts sit in between: dry van equipment, but with dwell, delivery windows, and OEM scorecards that make “cheapest board rate” a false economy.
-
-The renewal scatter in the dashboard plots fall-2022 bid lift against spot–contract conditions at the award window. Bubbles scale with lane-mile share. Food & beverage sits high on the Y-axis even though reefer’s spot premium was never the widest on the board. **Scarcity and service constraints priced the award; the national tape set the mood.**
-
-## Spot beta is real — and incomplete
-
-The desk assigns each vertical a **spot beta** (0–1) describing how closely awards historically track the open market. Parcel/3PL overflow and retail sit high (~0.78–0.85). Food & beverage and chemicals sit lower (~0.48–0.55). Correlation between spot beta and fall-2022 bid lift is only about **0.41**. That is the quantitative way of saying: yes, liquid van freight followed the tape; no, the ranking of renewal pain is not a sorted list of betas.
-
-If procurement desks had simply marked contracts to the January 2022 spot print, retail and parcel would have led every ladder. They led **2021**. By **2022**, the specialized book was still catching up — and reefer / auto networks had less slack. Equipment scarcity explains a meaningful but partial slice of 2022 bid-lift variance (desk R² near **0.36**). The rest is volume commitments, incumbent relationships, and how badly a shipper needed guaranteed coverage into 2023.
-
-## Cass is the demand backdrop, not the award formula
-
-Cass Freight Index **expenditures** peaked near the same 2021–22 freight boom; **shipments** rolled over earlier. Overlaying Cass expenditures on the van spread (dashboard **Cass vs spread** panel) shows the boom financing the gap — high spend, elevated spot premiums through early 2022 — and the 2023 soft patch compressing both.
-
-Cass does not tell you which vertical’s RFP will clear. It tells you whether the industry is in a regime where carriers can push awards. In fall 2022, expenditures were already off the absolute tip but still elevated; carriers still had recent memory of $3+ van spot from January. In fall 2023, expenditures and spreads were both soft, and mean awards fell.
-
-Treat Cass as regime context. Treat sector ladders as the distribution of who paid inside that regime.
-
-## Caveats and what this desk is not claiming
-
-- **National averages hide lanes.** A Midwest produce lane and a long-haul dry van LA–Dallas print do not share one spread. The panel is a national equipment composite.
-- **Bid lifts are restated awards, not invoice audits.** Public RFP commentary and contract-benchmark YoY deltas are noisy. Individual 3PL books will differ.
-- **Fuel, accessorials, and minimums** sit outside the linehaul cut used here. All-in cost can move when linehaul does not.
-- **Confidence tags** mark disclosed, estimated, and carried series. Sector ranking and bid lifts are carried composites, not a single DAT CSV download; only the January/July 2022 national prints and the November 2022 gap are disclosed DAT figures.
-- **Correlation is not a pricing model.** A 0.41 spot-beta correlation is a warning label, not a regression to trade on.
-- **2026 mid-year spreads** are provisional desk levels, not a forecast of the next fall RFP.
-
-## What desks should take into the next renewal window
-
-Watch three objects together. First, the **equipment-specific spread**, not a single van headline — reefer and flatbed peak and trough on related but not identical calendars. Second, the **vertical ladder**: if food & beverage and auto parts are still bidding up while retail is flat, the market is telling you capacity quality matters more than board liquidity. Third, the **Cass regime**: soft expenditures with negative spreads historically paired with award cuts; firming expenditures with positive spreads historically paired with single-digit to mid-teens lifts depending on vertical.
-
-The January 2022 print remains the cleanest modern example of the **spot-over-contract crossover** — and of how brief it was. The fall 2022 awards remain the cleanest example of **who paid after the peak**. Food & beverage absorbed the biggest lift. That is the desk’s answer — and the reason the dashboard keeps the sector ladder one click away from the dual tape.
-
-Sources:
-[DAT Jan 2022]: DAT Freight & Analytics (via FleetOwner) — While January spot truckload volumes dipped, rates hit new highs. https://www.fleetowner.com/news/rates/article/21233847/while-january-spot-truckload-volumes-dipped-rates-hit-new-highs
-[DAT Jul 2022]: DAT Freight & Analytics — Truckload rates crested in July as volumes eased. https://www.dat.com/company/news-events/news-releases/dat-truckload-rates-crested-in-july-as-volumes-eased
-[DAT Nov Gap]: Commercial Carrier Journal (DAT data) — Gap between contract and spot freight rates hit an all-time high in November 2022. https://www.ccjdigital.com/economic-trends/article/15304345/gap-closing-between-contract-and-spot-freight-rates
-[Cass Freight Index]: Cass Information Systems — Cass Freight Index: A Measure of North American Freight Volumes. https://www.cassinfo.com/freight-audit-payment/cass-transportation-indexes/cass-freight-index`,
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "The article's charts showed spot truckload rates far above contract rates in 2022. DAT, the source it cited, shows the reverse: in July 2022 van spot averaged $2.63 a mile against $3.21 for contract. Its sector-by-sector bid figures had no source.",
+    },
   },
   {
     id: "medicare-part-d-glp-1-diabetes-spending-2026",
@@ -11443,82 +10871,18 @@ Sources:
   {
     id: "hospital-system-clout-vs-commercial-prices-2026",
     slug: "hospital-system-clout-vs-commercial-prices-2026",
-    title:
-      "Charted: Where Hospital Systems Dominate, Commercial Prices Run Hotter",
-    excerpt:
-      "Employers pay about 254% of Medicare nationally; desk joins of RAND metro ratios to AHA-derived admissions HHI put very-high-concentration markets near 312%—a 71 pp gap versus unconcentrated CBSAs.",
+    title: "Withdrawn: Hospital system market share and commercial prices",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Health Economics",
-    themeId: "hospital-pricing-power",
-    imageUrl:
-      "/images/health-economics-hospital-system-clout-vs-commercial-prices-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic data-viz of concentrated hospital towers and rising commercial-to-Medicare price bars",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-23T18:00:00Z",
-    featured: true,
-    visualization: "hospital-system-clout-vs-commercial-prices-2026",
-    layout: "default",
-    content: `Why does the same hernia repair cost an employer twice as much in one city as in another? Not quality. Not wages alone. The case file points at market structure: employers do not buy “hospital care” at a national sticker price — they buy it city by city, system by system, through negotiated allowed amounts that sit far above what Medicare pays for the same DRGs and outpatient codes. The RAND Hospital Price Transparency Study’s late vintage still lands near **254%** of Medicare for employer-sponsored care nationwide [RAND 2022]. The harder question is whether that markup thickens where one or two systems already dominate local admissions.
-
-This post joins those relative-price prints to admissions-based Herfindahl–Hirschman Index (HHI) bands built from American Hospital Association (AHA) system affiliation and discharge patterns across a **48**-CBSA desk panel. Unconcentrated markets (HHI under **1,500**) average about **218%** of Medicare. Highly concentrated markets (HHI **2,500** and up) average about **289%**. The very-high tip (HHI **≥ 4,000**) prints near **312%** — a **71** percentage-point gap versus the competitive band. Roughly **72%** of the mapped panel already sits in the high band; **61%** have a top-two systems controlling at least half of admissions. That is not circumstantial evidence.
-
-The interactive dashboard above toggles **HHI bands**, **Metros**, **Services**, and **Path**. Filter by Census region; on the metro scatter, flip the Y metric among price ratio, top-1 admission share, and top-2 share. The punchline is deliberate: commercial-to-Medicare is not a flat national constant — it tracks local hospital clout, with important residuals where wages, capacity, and bargaining culture pull metros off the HHI line. Every good detective keeps the caveats pinned to the board.
-
-## Relative prices are the right unit
-
-First lesson of price detective work: dollar bills confuse the map. A high absolute charge in San Francisco can reflect wages and real estate as much as market power. Medicare-relative prices hold the clinical product closer to constant: they ask what commercial payers allow for the *same* hospital services Medicare prices under IPPS and OPPS. RAND’s employer claims extracts, paired with hospital identifiers, remain the cleanest public window on that ratio at metro scale. Health Care Cost Institute (HCCI) employer books supply corroborating claims context on commercial unit prices and growth, even when they do not publish an identical Medicare-relative metro file.
-
-Treat **254%** as a national center of gravity, not a ceiling. Inpatient in the desk split sits near **247%**; outpatient near **268%**. Emergency, lab, and imaging lines in the service panel run hotter still. That mix matters for benefit design: steerage tools that only watch inpatient DRGs miss where outpatient facility fees and ancillaries push the employer bill.
-
-## Concentration is already the modal US hospital market
-
-FTC/DOJ horizontal-merger guidance still treats HHI above **2,500** as highly concentrated [DOJ-FTC Merger Guidelines]. On an admissions-share construction for the mapped CBSAs, about **three in four** metros clear that line. Median top-1 system admission share sits near **38%**; tip metros such as Charlotte, Oklahoma City, Pittsburgh, and Salt Lake City push top-1 shares into the **50–58%** range. Mergers did not invent that map, but they thickened it: the vintage path in the dashboard carries mean CBSA HHI from roughly **3,100** in the early 2010s toward the high **3,700s** by the mid-2020s while the national commercial/Medicare ratio climbed from the low **210s** toward the mid-**250s**.
-
-| Admissions HHI band | Mean commercial / Medicare | Mean top-1 admission share | CBSAs in panel |
-| --- | ---: | ---: | ---: |
-| Unconcentrated (< 1,500) | **218%** | 22% | 7 |
-| Moderate (1,500–2,499) | **241%** | 31% | 6 |
-| High (2,500–3,999) | **278%** | 42% | 18 |
-| Very high (≥ 4,000) | **312%** | 55% | 17 |
-
-Read the table as a **band claim**, not a causal coefficient. The IQR envelopes widen in the high bands: some concentrated markets still negotiate closer to **280%**, while others clear **340%+**. Clout raises the *floor and the ceiling*; it does not stamp every metro with the same sticker.
-
-## The metro scatter is the argument, not the national average
-
-National averages flatten the bargaining room employers actually sit in. On the metro panel, Pittsburgh, Charlotte, Milwaukee, New Orleans, and Oklahoma City cluster in the high-HHI / high-ratio quadrant. Houston and Dallas sit lower on both axes. Salt Lake City is the instructive soft tip: Intermountain-scale admission share pushes HHI into the **5,500** range, yet the commercial/Medicare print is closer to the national center than the HHI band alone would imply — a reminder that system mission, statewide contracting, and capacity can blunt raw concentration.
-
-Large coastal metros refuse a simple story. New York and Los Angeles print low-to-moderate HHI because many systems share the admissions pie, yet their ratios remain elevated — wage and capacity residuals of **+28** to **+42** percentage points versus an HHI-implied line. San Francisco’s residual is larger still. Concentration is a strong correlate; it is not the only price machine.
-
-## Service lines move at different slopes
-
-Inpatient ratios are high; outpatient and ancillary lines are often higher, and they appear more sensitive to local HHI in the desk slopes. Emergency and imaging show the steepest estimated response per **+1,000** HHI points; inpatient is flatter. That pattern matches how commercial contracts often work: inpatient DRG schedules get the most actuarial attention, while outpatient fee schedules, pharmacy pass-throughs, and “facility” labels on ambulatory visits accumulate quietly. Employers who only benchmark inpatient DRGs against Medicare will understate how concentration shows up in the total allowed bill.
-
-HCCI-style employer books reinforce the same directional claim even when units differ: commercial unit prices vary widely across metros, and the expensive metros are not randomly scattered — they overlap with markets where hospital systems hold thick admission shares. The dashboard’s service view is the operational cut of that claim.
-
-## What the path says about the last decade
-
-The vintage panel is carried, not a single continuous RAND reprint. Still, the co-movement is hard to ignore: as mean HHI and the share of high-HHI CBSAs edged up, the national commercial/Medicare ratio moved from the low **210s** into the mid-**250s**, with a brief COVID-era dip that did not reset the level. Consolidation, certificate-of-need politics, rural closures that strand remaining urban systems, and insurer consolidation on the other side of the table all sit in the background. This post does not allocate those causes share-by-share; it documents that the *price* side of the ledger did not mean-revert while concentration thickened.
-
-## Caveats desks should keep next to the chart
-
-Several limits bind:
-
-- **Medicare is a benchmark, not a cost.** A **300%** ratio can reflect commercial leverage, Medicare underpayment claims, case-mix, or all three. Relative prices answer “how much more than Medicare,” not “how much above cost.”
-- **HHI is admissions-based.** Bed shares, outpatient volumes, and tertiary referral patterns can reorder system power. A system that owns the only Level I trauma center may punch above its admission HHI.
-- **Desk joins are analytical.** RAND metro price prints and AHA-derived system shares are published separately; the MSA scatter and band averages here are constructed joins, labeled estimated where they are not a single agency table.
-- **Residuals are real.** Coastal wage markets and a few integrated nonprofit systems sit off the HHI→price line. Do not treat the slope as a pricing formula for any one city.
-- **Insurer structure is off-stage.** A concentrated hospital facing a concentrated insurer can still print a high ratio if the threat point favors the hospital. This panel does not model insurer HHI.
-
-## What “clout” means for commercial buyers
-
-For self-insured employers and regional plans, the practical read is narrow. If your lives sit in a CBSA where top-two systems already clear half of admissions, expect commercial/Medicare ratios closer to the high-**280s** or low-**300s** unless a local residual (as in Salt Lake) intervenes. Reference-based contracting, ambulatory site-of-care shifts, and multi-year rate caps bite harder in those markets precisely because the outside option is thin. In lower-HHI metros, the same tools still matter, but the baseline markup starts lower and the scatter of competing systems is wider.
-
-The national **254%** figure will keep showing up in policy decks. The band table and metro scatter are what make it usable: commercially insured prices *do* run hotter where hospital systems dominate admissions — with a **71** pp high-versus-low gap on this panel — and the exceptions are measurable, not mystical. Case closed, until the next claims vintage walks in.
-
-Sources:
-[RAND 2022]: RAND Corporation — Prices Paid to Hospitals by Private Health Plans, Round 5.1 (2020–2022 claims). https://www.rand.org/pubs/research_reports/RRA1144-2-v2.html
-[AHA Annual Survey]: American Hospital Association — Annual Survey data on system affiliation and admissions. https://www.aha.org/statistics/annual-survey
-[HCCI]: Health Care Cost Institute — commercial claims research on hospital prices and utilization. https://healthcostinstitute.org
-[DOJ-FTC Merger Guidelines]: US DOJ & FTC — Merger Guidance / HHI concentration thresholds. https://www.justice.gov/atr/merger-guidelines`,
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "The article gave admission shares and price ratios for named health systems with no reproducible method. It described a panel of 48 metros that held 30, and the headline price gap between concentrated and unconcentrated markets does not appear in its own metro figures.",
+    },
   },
   {
     id: "institutional-share-of-single-family-rentals-2026",
@@ -12914,93 +12278,18 @@ Sources:
   {
     id: "endowment-payout-vs-tuition-dependence-2026",
     slug: "endowment-payout-vs-tuition-dependence-2026",
-    title:
-      "Charted: Endowment Payout vs Tuition — How Thin Is the Buffer Below the Top?",
-    excerpt:
-      "NCSE FY25: endowments fund 15.2% of operating budgets on average (median 6.1%). The $1B–$5B cohort peaks at 20.1%; Harvard, Yale, and Princeton sit far higher — while net tuition still dominates most public balance sheets.",
+    title: "Withdrawn: Endowment payout and tuition dependence",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Finance",
-    themeId: "higher-ed-endowments",
-    imageUrl:
-      "/images/finance-endowment-payout-vs-tuition-dependence-2026-hero.png",
-    imageAlt:
-      "Dark navy data-journalism hero showing teal endowment payout bars towering over amber tuition bars beside a stylized campus skyline",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-23T12:00:00Z",
-    featured: true,
-    visualization: "endowment-payout-vs-tuition-dependence-2026",
-    layout: "default",
-    content: `When people talk about "rich universities," they usually mean market value — Harvard's **$56.9 billion**, Yale's **$44 billion**, Princeton's **$36 billion**. The operating question is narrower and more useful: **what share of the annual budget does the payout actually fund**, and how does that compare with **net tuition**? The 2025 NACUBO-Commonfund Study of Endowments (NCSE) answers the first half for 657 institutions. Audited financial reports and IPEDS Finance ratios answer the second for a panel of the largest endowments.
-
-The headline NCSE figure for FY25 is deceptively calm: endowments funded an average of **15.2%** of participants' operating budgets, up from **14.0%** in FY24 and **10.9%** in FY23. The median is only **6.1%**. That **9.1 percentage-point** mean–median gap is the story. A thin right tail of mega-endowments and payout-heavy liberal-arts colleges pulls the average; most campuses still live closer to the median — and closer to tuition, appropriations, and grants.
-
-Use the dashboard above to move across four panels: **Size bands** for NCSE cohort support (toggle % of ops vs effective spend rate), **Payout vs tuition** for the institution scatter and table, **Ops-support trend** for the FY18–FY25 mean/median climb and institution-type jump, and **Decile buffer** for how fast endowment support thins below the top decile.
-
-## The NCSE mean hides a thin right tail
-
-NCSE asks institutions what share of the operating budget endowment distributions support. Across FY25 respondents, the **mean is 15.2%** and the **median is 6.1%**. That is not a rounding error. It means half of participating campuses fund roughly one-sixteenth of the budget from endowment — or less — while a smaller set of payout-heavy schools drag the average into the mid-teens.
-
-Total withdrawals hit **$33.4 billion**, up nearly **11%** from **$30.1 billion** in FY24. The average effective spending rate ticked up to **4.9%** from **4.8%**. Purpose allocation still concentrates on aid: **47.4%** of spending went to student financial aid, versus **17.7%** to academic programs and research. Payout is not a generic "operations" faucet; a large slice is already earmarked for discounting sticker price — which is why comparing endowment share to **net** tuition (after aid) is the fair operating lens.
-
-Caveat: NCSE is a volunteer survey, not a census. Share-of-budget definitions are institution-reported and need not match GAAP operating-revenue mixes in audited statements. Treat size-band averages as directional cohort signals, not audited peer benchmarks.
-
-## Size bands: the peak is not the very top
-
-Segment FY25 support by endowment market value and the peak is the **$1 billion–$5 billion** cohort at **20.1%** of operating budgets — not the Over **$5 billion** group, which sits at **18.1%**. Cohorts under **$100 million** already average **14.8%**. The least-reliant band is **$101–$250 million** at **12.1%**. The gap between the peak size band and that trough is **8.0 percentage points**.
-
-That ordering surprises desks that assume "bigger endowment ⇒ higher budget share" is monotonic. Over-$5B universities often run hospitals, sponsored research, and clinical enterprises that inflate the operating base, so a large dollar distribution can still be a mid-teens share of a huge budget. Mid-sized private colleges with concentrated enrollment can post higher *percentage* dependence even with smaller absolute payouts.
-
-Effective spending rates tell a different story from budget shares. The highest average effective rate in FY25 — **5.5%** — was reported by the **$51–$100 million** cohort. Over-$5B averaged about **5.0%**; the **$501 million–$1 billion** group was closer to **4.3%**. Budget dependence and spending-rate intensity are related but not identical levers.
-
-## Mega-endowment financial reports: payout dwarfs net tuition
-
-NCSE size averages compress the elite private tail. Published FY25 operating-revenue mixes show how far above the survey mean the largest private universities sit:
-
-| Institution | Endowment ($B) | Endowment % of ops | Net tuition % of ops | Payout − tuition (pp) |
-|---|---:|---:|---:|---:|
-| Princeton | 36.4 | 67 | 12 | +55 |
-| Amherst | 3.8 | 52 | 18 | +34 |
-| Harvard | 56.9 | 37 | 21 | +16 |
-| Yale | 44.2 | 34 | 8 | +26 |
-| MIT | 27.4 | 28 | 11 | +17 |
-| Notre Dame | 20.0 | 26 | 22 | +4 |
-| Stanford | 40.0 | 22 | 14 | +8 |
-| Penn | 22.3 | 18 | 24 | −6 |
-| Columbia | 14.8 | 16 | 28 | −12 |
-| Michigan | 19.2 | 9 | 26 | −17 |
-| UT System | 44.0 | 7 | 22 | −15 |
-| UVA | 10.0 | 11 | 30 | −19 |
-
-Harvard's FY25 distribution was **$2.5 billion** — **37%** of operating revenue — while the university still had to fund nearly two-thirds of a **~$6.7–6.8 billion** operating base from research, tuition, and gifts. Yale's endowment spending was **34%** of operating revenue; **net tuition, room, and board** was only **8%**. Princeton sits near the extreme: endowment provides about **two-thirds** of net annual operating revenue. Those three alone explain why "15% average" feels nothing like the Ivy operating model.
-
-Public flagships reverse the sign. Michigan, UT System, and UVA post endowment shares in the high single digits to low teens while net tuition (and, off-table, state appropriations) carry the larger operating pillar. Absolute endowment size is not destiny: UT System's multi-ten-billion pool is diluted across campuses; Amherst's few billions against a small enrollment base produce a payout-dominant mix.
-
-## How thin is the buffer below the top decile?
-
-Map size cohorts into a decile-style profile anchored on NCSE bands and the institution panel. Top-decile mean endowment support sits near **~28%** of operations in this construction — pulled by mega-privates and payout-heavy colleges. Decile 9 (roughly the $1B–$5B / upper-public mix) averages about **20%**. By decile 8, mean endowment support falls toward the mid-teens while net-tuition shares climb into the high twenties. Mid-pack deciles cluster near the NCSE mid-teens-to-low-teens endowment shares — and tuition takes the lead.
-
-The buffer below D10 is therefore steep in the first step (**~8 pp** into D9) and then flattens: D7–D4 sit only a few points apart on endowment share, but their **tuition dependence** keeps rising. That is the operating risk asymmetry. Losing a few points of payout share hurts a Princeton-like budget differently than a tuition-majority public — but the *modal* NCSE campus already looks more like the mid-pack than like Harvard.
-
-Another buffer metric is mean versus median for the whole survey: **15.2% vs 6.1%**. If markets force a synchronized cut in distributions, the median campus has less endowment cushion in percentage terms — yet may also have less absolute dollar exposure. The top decile has the opposite problem: deep percentage dependence on a smoothed spending rule that still assumes long-run returns clear spending + inflation + fees.
-
-## Private, public, and foundation paths diverge
-
-By institution type, FY25 was not a quiet year. Public institutions' average endowment support of the operating budget jumped to **13.1%** from **8.4%** in FY24. Institutionally-related foundations averaged **24.7%** (from **19.4%**), though IRF medians in prior years have often sat near **1–2%**, implying a few large foundations dominate the average. Private nonprofits remain the steadier double-digit story across FY18–FY25.
-
-Longer history reinforces the level shift. Commonfund's reconstruction shows average endowment support of budgets near **~4%** in the late 1970s, roughly **10.5%** when the question returned in FY08, mid-single to low-double digits through the 2010s, then a climb through FY18–FY25 that pushed the mean past **15%**. The median rose from **4.0%** in FY18 to **6.1%** in FY24–FY25 — slower than the mean, but still a one-half increase.
-
-Smaller endowments closed part of the gap with the largest. From FY18 to FY25, under-$50M support more than doubled from **6.9%** to **14.8%**, while Over-$5B moved from **16.7%** to **18.1%**. The size gap shrank from nearly **10 pp** to about **3 pp**. Convergence from below is not the same as convergence to Ivy operating models; it does mean tuition-and-appropriation campuses are asking more of thinner asset pools.
-
-## What the payout–tuition gap implies for risk
-
-Portfolio risk tolerance and budget dependence are linked. Institutions whose payout is a small slice of the budget can, in principle, absorb larger mark-to-market swings without immediate program cuts. Institutions whose payout is a third or two-thirds of revenue need spending rules, reserves, and liquidity that survive equity drawdowns without freezing hiring and aid. FY25's **4.9%** average effective spending rate against a **7.7%** 10-year average return looks manageable at the survey mean — until HEPI (**3.6%** in FY25) and fees claim their share of the hurdle.
-
-Tuition dependence is the other side of the hedge. Net tuition shares in the **20–30%** range (Columbia, Penn, Michigan, UVA in the panel) expose budgets to enrollment and discounting cycles. Payout-dominant schools hedge enrollment risk with market risk. Tuition-dominant schools do the reverse. Neither mix is "safer" in the abstract; they fail in different years.
-
-## Caveats and reading rules
-
-Several measurement traps matter. First, **endowment share of budget** (NCSE) and **endowment share of operating revenue** (financial reports) are cousins, not twins — donor restrictions, transfers, and hospital consolidations move the denominator. Second, **net tuition** already embeds discounting; comparing endowment aid spending to *gross* tuition double-counts the discount story. Third, system endowments (e.g., Texas) should not be read as single-campus operating dependence. Fourth, FY25 public and IRF averages jumped sharply; one year does not prove a permanent regime. Fifth, IPEDS Finance vintages lag some FY25 audited reports, so panel tuition shares mix adjacent fiscal years where necessary.
-
-Read the dashboard as a map of **operating mix**, not of prestige. Market value ranks who has capital. Payout and net-tuition shares rank who can miss a tuition cycle — or a market cycle — without rewriting the budget in a single summer.
-`,
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "The chart meant to answer the article's central question was synthetic rather than observed data, and the article did not say so. Tuition and endowment shares it gave for named universities did not match their financial reports.",
+    },
   },
   {
     id: "oecd-childcare-costs-versus-total-fertility-2026",

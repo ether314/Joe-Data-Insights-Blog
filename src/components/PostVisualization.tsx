@@ -2837,21 +2837,6 @@ const OecdChildcareCostsVersusTotalFertility2026Dashboard = dynamic(
   },
 );
 
-const EndowmentPayoutVsTuitionDependence2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/EndowmentPayoutVsTuitionDependence2026Dashboard"
-    ).then((m) => m.EndowmentPayoutVsTuitionDependence2026Dashboard),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
 const UsTrafficDeathsPerVmtVsPeerCountries2026Dashboard = dynamic(
   () =>
     import(
@@ -3097,21 +3082,6 @@ const InstitutionalShareOfSingleFamilyRentals2026Dashboard = dynamic(
     import(
       "@/components/visualizations/InstitutionalShareOfSingleFamilyRentals2026Dashboard"
     ).then((m) => m.InstitutionalShareOfSingleFamilyRentals2026Dashboard),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
-const HospitalSystemCloutVsCommercialPrices2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/HospitalSystemCloutVsCommercialPrices2026Dashboard"
-    ).then((m) => m.HospitalSystemCloutVsCommercialPrices2026Dashboard),
   {
     ssr: false,
     loading: () => (
@@ -3452,21 +3422,6 @@ const MedicarePartDGlp1DiabetesSpending2026Dashboard = dynamic(
   },
 );
 
-const ContractRenewalSeasonVsSpotDivergence2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/ContractRenewalSeasonVsSpotDivergence2026Dashboard"
-    ).then((m) => m.ContractRenewalSeasonVsSpotDivergence2026Dashboard),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
 const SocialHousingStockShareInOecd2026Dashboard = dynamic(
   () =>
     import(
@@ -3602,21 +3557,6 @@ const NewspaperEmploymentVsHedgeFundOwnership2026Dashboard = dynamic(
   },
 );
 
-const RuralHospitalClosuresAndDriveTimes2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/RuralHospitalClosuresAndDriveTimes2026Dashboard"
-    ).then((m) => m.RuralHospitalClosuresAndDriveTimes2026Dashboard),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
 const RentBurdenShareOfRenterIncome2026Dashboard = dynamic(
   () =>
     import(
@@ -3707,41 +3647,11 @@ const CroplandValuesVersusFarmIncomes2026Dashboard = dynamic(
   },
 );
 
-const UninsuranceByStateAfterMedicaidUnwinding2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/UninsuranceByStateAfterMedicaidUnwinding2026Dashboard"
-    ).then((m) => m.UninsuranceByStateAfterMedicaidUnwinding2026Dashboard),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
 const HighPropensityApplicationsVsEmployerFirms2026Dashboard = dynamic(
   () =>
     import(
       "@/components/visualizations/HighPropensityApplicationsVsEmployerFirms2026Dashboard"
     ).then((m) => m.HighPropensityApplicationsVsEmployerFirms2026Dashboard),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
-const StateSalesTaxBaseErosion2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/StateSalesTaxBaseErosion2026Dashboard"
-    ).then((m) => m.StateSalesTaxBaseErosion2026Dashboard),
   {
     ssr: false,
     loading: () => (
@@ -3832,21 +3742,6 @@ const CashRentsVersusLandPricesByState2026Dashboard = dynamic(
     import(
       "@/components/visualizations/CashRentsVersusLandPricesByState2026Dashboard"
     ).then((m) => m.CashRentsVersusLandPricesByState2026Dashboard),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
-const JobSwitcherPremiumAcrossCohorts2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/JobSwitcherPremiumAcrossCohorts2026Dashboard"
-    ).then((m) => m.JobSwitcherPremiumAcrossCohorts2026Dashboard),
   {
     ssr: false,
     loading: () => (
@@ -3986,21 +3881,6 @@ const UsaceLockUnavailabilityVersusBargeTonnage2026Dashboard = dynamic(
     import(
       "@/components/visualizations/UsaceLockUnavailabilityVersusBargeTonnage2026Dashboard"
     ).then((m) => m.UsaceLockUnavailabilityVersusBargeTonnage2026Dashboard),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
-const HomeschoolAndPrivateShareOfSchoolAgeKids2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/HomeschoolAndPrivateShareOfSchoolAgeKids2026Dashboard"
-    ).then((m) => m.HomeschoolAndPrivateShareOfSchoolAgeKids2026Dashboard),
   {
     ssr: false,
     loading: () => (
@@ -4185,21 +4065,6 @@ const HearingLevelAllowanceRatesVersusInitialDenials2026Dashboard = dynamic(
     import(
       "@/components/visualizations/HearingLevelAllowanceRatesVersusInitialDenials2026Dashboard"
     ).then((m) => m.HearingLevelAllowanceRatesVersusInitialDenials2026Dashboard),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
-const DormancyPeriodsVersusEscheatInflows2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/DormancyPeriodsVersusEscheatInflows2026Dashboard"
-    ).then((m) => m.DormancyPeriodsVersusEscheatInflows2026Dashboard),
   {
     ssr: false,
     loading: () => (
@@ -4736,23 +4601,6 @@ const FemaMajorDisasterDeclarationsVersusPublicAssistanceDollars2026Dashboard = 
     ).then(
       (m) =>
         m.FemaMajorDisasterDeclarationsVersusPublicAssistanceDollars2026Dashboard,
-    ),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
-const NorthAmericaBatteryRecyclingCapacityVersusEvSales2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/NorthAmericaBatteryRecyclingCapacityVersusEvSales2026Dashboard"
-    ).then(
-      (m) => m.NorthAmericaBatteryRecyclingCapacityVersusEvSales2026Dashboard,
     ),
   {
     ssr: false,
@@ -5816,10 +5664,6 @@ export function PostVisualization({
     return <OecdChildcareCostsVersusTotalFertility2026Dashboard />;
   }
 
-  if (type === "endowment-payout-vs-tuition-dependence-2026") {
-    return <EndowmentPayoutVsTuitionDependence2026Dashboard />;
-  }
-
   if (type === "us-traffic-deaths-per-vmt-vs-peer-countries-2026") {
     return <UsTrafficDeathsPerVmtVsPeerCountries2026Dashboard />;
   }
@@ -5886,10 +5730,6 @@ export function PostVisualization({
 
   if (type === "institutional-share-of-single-family-rentals-2026") {
     return <InstitutionalShareOfSingleFamilyRentals2026Dashboard />;
-  }
-
-  if (type === "hospital-system-clout-vs-commercial-prices-2026") {
-    return <HospitalSystemCloutVsCommercialPrices2026Dashboard />;
   }
 
   if (type === "office-vacancy-versus-conversion-pipelines-2026") {
@@ -5980,10 +5820,6 @@ export function PostVisualization({
     return <MedicarePartDGlp1DiabetesSpending2026Dashboard />;
   }
 
-  if (type === "contract-renewal-season-vs-spot-divergence-2026") {
-    return <ContractRenewalSeasonVsSpotDivergence2026Dashboard />;
-  }
-
   if (type === "social-housing-stock-share-in-oecd-2026") {
     return <SocialHousingStockShareInOecd2026Dashboard />;
   }
@@ -6020,10 +5856,6 @@ export function PostVisualization({
     return <NewspaperEmploymentVsHedgeFundOwnership2026Dashboard />;
   }
 
-  if (type === "rural-hospital-closures-and-drive-times-2026") {
-    return <RuralHospitalClosuresAndDriveTimes2026Dashboard />;
-  }
-
   if (type === "rent-burden-share-of-renter-income-2026") {
     return <RentBurdenShareOfRenterIncome2026Dashboard />;
   }
@@ -6048,16 +5880,8 @@ export function PostVisualization({
     return <CroplandValuesVersusFarmIncomes2026Dashboard />;
   }
 
-  if (type === "uninsurance-by-state-after-medicaid-unwinding-2026") {
-    return <UninsuranceByStateAfterMedicaidUnwinding2026Dashboard />;
-  }
-
   if (type === "high-propensity-applications-vs-employer-firms-2026") {
     return <HighPropensityApplicationsVsEmployerFirms2026Dashboard />;
-  }
-
-  if (type === "state-sales-tax-base-erosion-2026") {
-    return <StateSalesTaxBaseErosion2026Dashboard />;
   }
 
   if (type === "health-insurance-coverage-gaps-census-2026") {
@@ -6082,10 +5906,6 @@ export function PostVisualization({
 
   if (type === "cash-rents-versus-land-prices-by-state-2026") {
     return <CashRentsVersusLandPricesByState2026Dashboard />;
-  }
-
-  if (type === "job-switcher-premium-across-cohorts-2026") {
-    return <JobSwitcherPremiumAcrossCohorts2026Dashboard />;
   }
 
   if (type === "us-farmland-values-usda-nass-2026") {
@@ -6122,10 +5942,6 @@ export function PostVisualization({
 
   if (type === "usace-lock-unavailability-versus-barge-tonnage-2026") {
     return <UsaceLockUnavailabilityVersusBargeTonnage2026Dashboard />;
-  }
-
-  if (type === "homeschool-and-private-share-of-school-age-kids-2026") {
-    return <HomeschoolAndPrivateShareOfSchoolAgeKids2026Dashboard />;
   }
 
   if (type === "lead-pipe-replacement-pace-versus-inventory-2026") {
@@ -6174,10 +5990,6 @@ export function PostVisualization({
 
   if (type === "hearing-level-allowance-rates-versus-initial-denials-2026") {
     return <HearingLevelAllowanceRatesVersusInitialDenials2026Dashboard />;
-  }
-
-  if (type === "dormancy-periods-versus-escheat-inflows-2026") {
-    return <DormancyPeriodsVersusEscheatInflows2026Dashboard />;
   }
 
   if (type === "kidney-wait-time-versus-dsa-transplant-rates-2026") {
@@ -6314,10 +6126,6 @@ export function PostVisualization({
 
   if (type === "fema-major-disaster-declarations-versus-public-assistance-dollars-2026") {
     return <FemaMajorDisasterDeclarationsVersusPublicAssistanceDollars2026Dashboard />;
-  }
-
-  if (type === "north-america-battery-recycling-capacity-versus-ev-sales-2026") {
-    return <NorthAmericaBatteryRecyclingCapacityVersusEvSales2026Dashboard />;
   }
 
   if (type === "hud-point-in-time-sheltered-versus-unsheltered-counts-2026") {
