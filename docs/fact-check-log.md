@@ -732,6 +732,17 @@ Fifteenth round (older posts):
 | small-system-pfas-detections-versus-large-utilities-2026 | fixable, superseded edition and unsupported series | rebuilt from EPA July 2026 summary |
 | admitted-homeowners-insurers-exiting-coastal-states-2026 | fixable, overstated shares | rebuilt from Citizens and California reports |
 
+Sixteenth round (older posts):
+
+| Post | Verdict | Action |
+| --- | --- | --- |
+| summer-heat-deaths-in-sun-belt-metros-versus-national-trend-2026 | fabricated metro counts | withdrawn (files kept) |
+| trade-wages-versus-college-majors-2026 | fabricated wage paths, ranking reversed | rewritten from Census ACS microdata and New York Fed |
+| diesel-share-of-new-school-bus-deliveries-2026 | fixable, one unsourced year and invented split | rebuilt from School Transportation News surveys |
+| us-generic-sterile-injectable-shortages-2026 | fixable, invented series | rebuilt from coverage of the USP report |
+| us-share-of-global-source-plasma-2026 | fixable, wrong volumes and shares | rebuilt from Marketing Research Bureau slides |
+| homeownership-rate-under-thirty-five-versus-older-cohorts-2026 | fixable, mislabeled year and wrong survey rates | rebuilt from Census tables, through Q3 2026 |
+
 Also rewrote the key takeaways on seven earlier corrected posts, which still showed the old figures.
 
 132 near-duplicate sequel posts were redirected (301, firebase.json) into the 20 main articles, with the owner's approval.

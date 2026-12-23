@@ -205,7 +205,6 @@ export interface Post {
     | "motor-vehicle-theft-rates-versus-violent-crime-rates-2026"
     | "first-time-buyer-share-versus-30-year-mortgage-rates-2026"
     | "pit-homelessness-versus-rental-vacancy-in-large-cocs-2026"
-    | "summer-heat-deaths-in-sun-belt-metros-versus-national-trend-2026"
     | "world-currency-pegs"
     | "us-foreign-aid-obligations-fy1946-fy2025"
     // Lane 2 charts are registered in components/visualizations/lane2/registry.tsx
