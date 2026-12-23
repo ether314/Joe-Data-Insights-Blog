@@ -41,7 +41,7 @@ const civilianTable = mdTable(
 );
 const exceptions = civilian.filter((y) => y.months[SEPTEMBER] <= secondBiggest(y));
 claim(exceptions.length === 1 && exceptions[0].year === 2010, "outside Defense, September trails only in 2010");
-claim(exceptions[0].months.indexOf(secondBiggest(exceptions[0])) === 10, "August led that year");
+const leader = MONTHS[exceptions[0].months.indexOf(secondBiggest(exceptions[0]))];
 
 const energyMonths = BY_AGENCY.find((a) => a.name === "Department of Energy")!.years.slice(-5);
 const energyAverage = MONTHS.map((name, m) => ({ name, m, share: sum(energyMonths.map((y) => share(y, m))) / energyMonths.length }));
@@ -99,7 +99,7 @@ The period covers several changes of president and party control of Congress, th
 
 ## Outside the Pentagon
 
-The Department of Defense is so large that it could be driving the whole pattern. It is not. Taking its contracts out leaves September as the biggest month for the remaining buyers in ${civilian.length - exceptions.length} of ${civilian.length} years. The exception is ${exceptions[0].year}, when August was slightly ahead.
+The Department of Defense is so large that it could be driving the whole pattern. It is not. Taking its contracts out leaves September as the biggest month for the remaining buyers in ${civilian.length - exceptions.length} of ${civilian.length} years. The exception is ${exceptions[0].year}, when ${leader} was slightly ahead.
 
 ${civilianTable}
 
