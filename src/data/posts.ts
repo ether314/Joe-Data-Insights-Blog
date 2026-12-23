@@ -1,6 +1,8 @@
 import type { Post } from "@/types/post";
+import { lane2Posts } from "./lane2/posts";
 
 export const samplePosts: Post[] = [
+  ...lane2Posts,
   {
     id: "ai-voice-video-music-price-vs-quality-2026",
     slug: "ai-voice-video-music-price-vs-quality-2026",

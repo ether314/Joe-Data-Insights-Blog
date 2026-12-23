@@ -103,6 +103,25 @@ const headline = {
   historyM7Busiest: historyM7.reduce((a, b) => (b.m7 > a.m7 ? b : a)),
 };
 
+// The busiest M6+ year: how much of it sits around that year's largest event?
+const clusterYear = [...annual].sort((a, b) => b.m6 - a.m6)[0].year;
+const QUERY = "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&eventtype=earthquake";
+const mainshock = JSON.parse(
+  await fetchText(`${QUERY}&starttime=${clusterYear}-01-01&endtime=${clusterYear}-12-31T23:59:59.999&orderby=magnitude&limit=1`),
+).features[0];
+const [longitude, latitude] = mainshock.geometry.coordinates;
+const after = new Date(mainshock.properties.time).toISOString();
+const cluster = {
+  year: clusterYear,
+  magnitude: mainshock.properties.mag,
+  place: mainshock.properties.place,
+  date: after.slice(0, 10),
+  radiusKm: 1000,
+  m6Nearby: Number(
+    await fetchText(`${COUNT}&starttime=${after}&endtime=${clusterYear}-12-31T23:59:59.999&minmagnitude=6&latitude=${latitude}&longitude=${longitude}&maxradiuskm=1000`),
+  ),
+};
+
 writeDataModule("src/data/lane2/earthquake-counts.data.ts", {
   script: "scripts/lane2/fetch-earthquake-counts.mjs",
   types: `export type QuakeYear = { year: number; m25: number; m4: number; m5: number; m6: number; m7: number };
@@ -111,6 +130,7 @@ export type CurvePoint = { magnitude: number; early: number; recent: number };
   exports: {
     RETRIEVED: { value: today() },
     HEADLINE: { value: headline },
+    CLUSTER: { value: cluster },
     ANNUAL: { type: "QuakeYear[]", value: annual },
     HISTORY_M7: { type: "{ year: number; m7: number }[]", value: historyM7 },
     CURVE: { type: "CurvePoint[]", value: curve },

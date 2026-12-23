@@ -373,7 +373,9 @@ export interface Post {
     | "pit-homelessness-versus-rental-vacancy-in-large-cocs-2026"
     | "summer-heat-deaths-in-sun-belt-metros-versus-national-trend-2026"
     | "world-currency-pegs"
-    | "us-foreign-aid-obligations-fy1946-fy2025";
+    | "us-foreign-aid-obligations-fy1946-fy2025"
+    // Lane 2 charts are registered in components/visualizations/lane2/registry.tsx
+    | `l2-${string}`;
   /** Canvas-style posts: viz is the page body, minimal prose */
   layout?: "default" | "canvas" | "fullscreen";
   tags?: string[];
