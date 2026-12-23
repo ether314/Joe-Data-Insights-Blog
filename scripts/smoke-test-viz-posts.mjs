@@ -19,6 +19,11 @@ const baseUrl = live
 const POSTS = [
   ...LANE2_SMOKE_POSTS,
   {
+    slug: "industrial-robotics-research-2026",
+    marker: "installed in 2025",
+    forbidden: "Loading interactive charts",
+  },
+  {
     slug: "pit-homelessness-versus-rental-vacancy-in-large-cocs-2026",
     marker: "PIT count vs home-state rental vacancy",
     forbidden: "Loading interactive charts",
