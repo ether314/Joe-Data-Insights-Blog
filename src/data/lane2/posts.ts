@@ -15,6 +15,7 @@ import { post as cpsc } from "./posts/consumer-product-recalls-2025";
 import { post as contracts } from "./posts/federal-contract-september-rush";
 import { post as lasers } from "./posts/laser-strikes-on-aircraft";
 import { post as seaIce } from "./posts/arctic-winter-sea-ice";
+import { post as households } from "./posts/average-household-smallest";
 import { post as degrees } from "./posts/computer-science-degrees-doubled";
 import { post as lightning } from "./posts/us-lightning-deaths-since-1940";
 import { post as mail } from "./posts/us-mail-volume-since-1926";
@@ -25,4 +26,4 @@ import { post as tornadoes } from "./posts/us-tornado-reports-doubled";
 import { post as recalls } from "./posts/vehicle-recall-concentration";
 
 /** Lane 2 posts. Spread into `samplePosts` in src/data/posts.ts. */
-export const lane2Posts: Post[] = [asteroids, earthquakes, irsMigration, overdose, tariffs, noise, floods, recalls, exoplanets, tornadoes, parks, flights, banks, nobel, lakes, hurricanes, rules, cpsc, contracts, mail, lightning, lasers, seaIce, degrees];
+export const lane2Posts: Post[] = [asteroids, earthquakes, irsMigration, overdose, tariffs, noise, floods, recalls, exoplanets, tornadoes, parks, flights, banks, nobel, lakes, hurricanes, rules, cpsc, contracts, mail, lightning, lasers, seaIce, degrees, households];

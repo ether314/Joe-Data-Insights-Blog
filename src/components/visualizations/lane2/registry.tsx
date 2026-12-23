@@ -29,6 +29,7 @@ export const LANE2_VISUALIZATIONS: Record<string, ComponentType> = {
   "l2-contract-months": dynamic(() => import("./ContractMonthsDashboard"), { ssr: false, loading }),
   "l2-laser-strikes": dynamic(() => import("./LaserStrikesDashboard"), { ssr: false, loading }),
   "l2-sea-ice": dynamic(() => import("./SeaIceDashboard"), { ssr: false, loading }),
+  "l2-households": dynamic(() => import("./HouseholdsDashboard"), { ssr: false, loading }),
   "l2-degrees": dynamic(() => import("./DegreesDashboard"), { ssr: false, loading }),
   "l2-lightning": dynamic(() => import("./LightningDashboard"), { ssr: false, loading }),
   "l2-mail-volume": dynamic(() => import("./MailVolumeDashboard"), { ssr: false, loading }),

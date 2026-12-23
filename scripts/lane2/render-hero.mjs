@@ -32,6 +32,7 @@ const lightningData = await load("lightning-deaths");
 const laserData = await load("laser-strikes");
 const iceData = await load("sea-ice");
 const degreeData = await load("degrees");
+const householdData = await load("households");
 const contractData = await load("contract-months");
 const recallData = await load("product-recalls");
 
@@ -302,7 +303,10 @@ const degreeHero = () => {
   return frame("Code Over Prose", "Bachelor\'s degrees in computing and English, 2012 to 2024", [["Computing", BLUE], ["English", ORANGE]], body);
 };
 
+const householdHero = () => frame("Smaller at Home", "Average people per U.S. household, 1940 to 2026", [], columns(householdData.AVERAGE.map((r) => ({ v: r.people })), [["v", BLUE]], ["1940", "2026"]));
+
 const HEROES = {
+  "economics-average-us-household-smallest-since-1940": householdHero,
   "transport-logistics-laser-strikes-on-aircraft-fall-from-peak": laserHero,
   "global-systems-arctic-winter-sea-ice-ties-record-low": iceHero,
   "labor-skills-computing-degrees-more-than-doubled": degreeHero,

@@ -97,4 +97,6 @@ NODE_OPTIONS="--import $PWD/scripts/lane2/use-system-chromium.mjs" node scripts/
   travel.state.gov, usmint.gov and ssa.gov refuse automated fetches.
   Launch cadence was dropped: master already has orbital-launch-cadence-by-operator-2026.
   Screen new topics against every slug AND title on master plus lane 2.
+- Batch 16 (hourly round): one post, household size (Census), added to the same PR
+  as batch 15 while it waits.
 - Before each batch: merge `master` and read `docs/fact-check-log.md` (lane 3).
