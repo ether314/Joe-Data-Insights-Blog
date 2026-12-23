@@ -14381,7 +14381,7 @@ Related reading: [US industrial subsidies vs tariffs (30 years)](/blog/us-indust
       "IEA Energy and AI: global data-centre electricity doubles to ~945 TWh by 2030 in the Base Case. Renewables meet ~half the incremental load; ~20% of planned projects sit at grid-delay risk. The constraint is local queues and clusters, not global averages.",
     content: `The AI buildout is often framed as a race for chips. It is equally a race for **electrons that arrive on time**. The International Energy Agency’s *Energy and AI* assessment puts a hard global meter on the load: data centres consumed about **415 TWh** in **2024** — roughly **1.5%** of world electricity — and the Base Case roughly **doubles** that to about **945 TWh** by **2030** (just under **3%** of global demand). An IEA follow-up (*Key Questions on Energy and AI*) already sees **485 TWh** in **2025**, with AI-focused sites growing faster than the sector average.
 
-That is the wrong number to panic over if you stop at the global share. Three percent of world electricity is still smaller than the stories about “AI eating the grid” imply. The right number is **where** those terawatt-hours land, **how fast** generation and wires can follow, and **which fuels** fill the gap while transmission queues crawl. This post is the global IEA frame for that question. For the US-only LBNL demand path versus transmission miles, see our companion [US data-center power vs grid capacity](/blog/ai-power-grid-research-2026) piece. For who is installing renewable gigawatts while local grids choke, pair this with [IRENA’s 2024 renewable capacity record](/blog/irena-renewable-capacity-record-2024).
+That is the wrong number to panic over if you stop at the global share. Three percent of world electricity is still smaller than the stories about “AI eating the grid” imply. The right number is **where** those terawatt-hours land, **how fast** generation and wires can follow, and **which fuels** fill the gap while transmission queues crawl. This post is the global IEA frame for that question. For who is installing renewable gigawatts while local grids choke, pair this with [IRENA’s 2024 renewable capacity record](/blog/irena-renewable-capacity-record-2024).
 
 ## The headline ledger
 
@@ -14459,7 +14459,9 @@ Several developments would rewrite the interpretation. A sustained **collapse in
 
 Data centres used **415 TWh** in 2024 and are on track, in the IEA Base Case, for about **945 TWh** by 2030 — a doubling that still leaves them near **3%** of global electricity. The binding constraint is not that global percentage. It is that **US and China drive ~80% of the growth**, **~half of US capacity sits in five clusters**, **renewables cover only about half of incremental supply** while gas and coal cover most of the rest, and **~20% of planned projects** sit at grid-delay risk while US interconnection medians stretch past **five years**. Electricity *can* be built for AI. The open question is whether wires, transformers, and interconnection processes will let it show up where the GPUs actually plug in.
 
-Related reading: [US data-center power vs grid capacity](/blog/ai-power-grid-research-2026) and [record renewable capacity additions in 2024](/blog/irena-renewable-capacity-record-2024).`,
+Related reading: [US data-center power vs grid capacity](/blog/ai-power-grid-research-2026) and [record renewable capacity additions in 2024](/blog/irena-renewable-capacity-record-2024).
+
+**Updated December 23, 2026:** the scenario chart used to draw in-between years that the IEA had not published. It now shows only published points.`,
     category: "Energy",
     themeId: "ai-power-grid",
     imageUrl: "/images/energy-ai-power-grid-research-2026-hero.png",

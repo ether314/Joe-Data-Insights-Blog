@@ -2,13 +2,10 @@
 
 import { useMemo, useState } from "react";
 import {
-  Area,
   Bar,
   BarChart,
   CartesianGrid,
   Cell,
-  ComposedChart,
-  Line,
   Pie,
   PieChart,
   ResponsiveContainer,
@@ -23,7 +20,7 @@ import {
   INCREMENTAL_SUPPLY,
   QUEUE_STACK,
   REGION_DEMAND,
-  SCENARIO_PATH,
+  SCENARIO_POINTS,
   SOURCE_NOTE,
   SOURCES,
   SUPPLY_MIX_2024,
@@ -33,7 +30,7 @@ import {
   type ScenarioId,
 } from "@/data/ai-power-grid-research-2026-data";
 
-// viz-types: composed area+multi-line scenarios, ranked horizontal bars, donut pie, waterfall growth drivers, queue stacked bars | layout: default
+// viz-types: scenario bars, ranked horizontal bars, donut pie, waterfall growth drivers, queue stacked bars | layout: default
 
 type ViewId = "path" | "regions" | "supply" | "bottlenecks";
 type RegionMetric = "twh2024" | "twh2030" | "deltaTwh";
@@ -48,12 +45,12 @@ const SLATE = "#64748b";
 
 const SCENARIO_META: Record<
   ScenarioId,
-  { label: string; stroke: string; key: keyof (typeof SCENARIO_PATH)[0] }
+  { label: string; stroke: string }
 > = {
-  base: { label: "Base Case", stroke: SKY, key: "base" },
-  liftOff: { label: "Lift-Off", stroke: ROSE, key: "liftOff" },
-  highEff: { label: "High Efficiency", stroke: TEAL, key: "highEff" },
-  headwinds: { label: "Headwinds", stroke: SLATE, key: "headwinds" },
+  base: { label: "Base Case", stroke: SKY },
+  liftOff: { label: "Lift-Off", stroke: ROSE },
+  highEff: { label: "High Efficiency", stroke: TEAL },
+  headwinds: { label: "Headwinds", stroke: SLATE },
 };
 
 function ChartCard({
@@ -183,18 +180,6 @@ export function AiPowerGridResearchDashboard() {
   const [regionMetric, setRegionMetric] = useState<RegionMetric>("deltaTwh");
   const [supplyMode, setSupplyMode] = useState<SupplyMode>("stock2024");
 
-  const pathData = useMemo(
-    () =>
-      SCENARIO_PATH.map((r) => ({
-        year: String(r.year),
-        base: r.base,
-        liftOff: r.liftOff,
-        highEff: r.highEff,
-        headwinds: r.headwinds,
-      })),
-    [],
-  );
-
   const regionBars = useMemo(() => {
     const key = regionMetric;
     return [...REGION_DEMAND]
@@ -213,8 +198,7 @@ export function AiPowerGridResearchDashboard() {
   }, [supplyMode]);
 
   const focusMeta = SCENARIO_META[focusScenario];
-  const focus2030 = SCENARIO_PATH.find((p) => p.year === 2030)![focusMeta.key] as number;
-  const focus2035 = SCENARIO_PATH.find((p) => p.year === 2035)![focusMeta.key] as number;
+  const focus2035 = SCENARIO_POINTS.find((p) => p.year === 2035 && p.scenario === focusScenario)!.twh;
   const baseIncrease = HEADLINE.dcTwh2030Base - HEADLINE.dcTwh2024;
 
   return (
@@ -304,66 +288,26 @@ export function AiPowerGridResearchDashboard() {
       {view === "path" && (
         <div className="grid gap-6 lg:grid-cols-2">
           <ChartCard
-            title="Global data-centre electricity — scenario band"
-            subtitle={`${focusMeta.label} hits ${fmtTwh(focus2030)} in 2030 and ${fmtTwh(focus2035)} in 2035. Band spans Headwinds → Lift-Off.`}
+            title="Global data-centre electricity — IEA scenarios"
+            subtitle={`${focusMeta.label} reaches ${fmtTwh(focus2035)} in 2035. Only years the IEA publishes are shown.`}
           >
             <div className="h-80 min-h-[280px] w-full">
               <ResponsiveContainer width="100%" height="100%" minHeight={280}>
-                <ComposedChart
-                  data={pathData}
-                  margin={{ top: 8, right: 16, left: 0, bottom: 0 }}
-                >
+                <BarChart data={SCENARIO_POINTS} layout="vertical" margin={{ top: 8, right: 24, left: 8, bottom: 0 }}>
                   <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />
-                  <XAxis dataKey="year" tick={{ fontSize: 12 }} />
-                  <YAxis
-                    tick={{ fontSize: 12 }}
-                    tickFormatter={(v) => `${v}`}
-                    label={{
-                      value: "TWh",
-                      angle: -90,
-                      position: "insideLeft",
-                      fontSize: 11,
-                    }}
-                  />
-                  <Tooltip
-                    formatter={(v, name) => [
-                      v != null ? fmtTwh(Number(v)) : "—",
-                      String(name),
-                    ]}
-                  />
-                  <Area
-                    type="monotone"
-                    dataKey="liftOff"
-                    stroke="none"
-                    fill={ROSE}
-                    fillOpacity={0.08}
-                    name="Lift-Off envelope"
-                  />
-                  <Area
-                    type="monotone"
-                    dataKey="headwinds"
-                    stroke="none"
-                    fill="#fff"
-                    fillOpacity={1}
-                    name="Headwinds floor"
-                  />
-                  {(Object.keys(SCENARIO_META) as ScenarioId[]).map((id) => {
-                    const m = SCENARIO_META[id];
-                    const active = id === focusScenario;
-                    return (
-                      <Line
-                        key={id}
-                        type="monotone"
-                        dataKey={m.key}
-                        name={m.label}
-                        stroke={m.stroke}
-                        strokeWidth={active ? 3.5 : 1.5}
-                        strokeOpacity={active ? 1 : 0.45}
-                        dot={active ? { r: 4 } : false}
+                  <XAxis type="number" tick={{ fontSize: 11 }} unit=" TWh" />
+                  <YAxis type="category" dataKey="label" width={110} interval={0} tick={{ fontSize: 11 }} />
+                  <Tooltip formatter={(v) => [fmtTwh(Number(v)), "Demand"]} />
+                  <Bar dataKey="twh" radius={[0, 4, 4, 0]}>
+                    {SCENARIO_POINTS.map((p) => (
+                      <Cell
+                        key={p.label}
+                        fill={SCENARIO_META[p.scenario].stroke}
+                        fillOpacity={p.scenario === focusScenario ? 1 : 0.4}
                       />
-                    );
-                  })}
-                </ComposedChart>
+                    ))}
+                  </Bar>
+                </BarChart>
               </ResponsiveContainer>
             </div>
           </ChartCard>
