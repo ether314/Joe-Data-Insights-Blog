@@ -1465,87 +1465,71 @@ The stream-versus-cable CPI gap is a briefing tool for media, broadband, and hou
     id: "high-hazard-potential-dams-without-emergency-action-plans-2026",
     slug: "high-hazard-potential-dams-without-emergency-action-plans-2026",
     title:
-      "18% of State-Regulated High-Hazard Dams Still Lack an Emergency Action Plan",
+      "Charted: About 1 in 7 State-Regulated High-Hazard Dams Has No Emergency Plan",
     excerpt:
-      "ASCE’s 2025 Dams card, citing ASDSO and NID program metrics, puts EAP coverage at about 82% for state-regulated high-hazard potential dams — leaving roughly 2,400 structures without a filed emergency action plan even as the high-hazard inventory grows.",
+      "The national inventory records no emergency action plan for 1,977 of 13,688 such dams. Among those rated poor or unsatisfactory, the share is 22.7%.",
     category: "Global Systems",
     themeId: "nid-high-hazard-dams",
     imageUrl:
-      "/images/global-systems-high-hazard-potential-dams-without-emergency-action-plans-2026-hero.png",
+      "/images/global-systems-high-hazard-potential-dams-without-emergency-action-plans-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic dam at night with amber downstream valley glow and cyan inundation-map accents, bold 18% and NO EAP callouts, Visual Capitalist-style editorial",
+      "Bar chart of states with the most high-hazard dams lacking an emergency plan",
     publishedAt: "2026-08-30T19:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization:
       "high-hazard-potential-dams-without-emergency-action-plans-2026",
     layout: "default",
     format: "explainer",
-    content: `A high-hazard potential dam is not a prediction that the structure will fail. In the National Inventory of Dams (NID) vocabulary maintained by the U.S. Army Corps of Engineers, **hazard potential** is a consequence classification: if the dam fails, loss of life is expected. As of August 2024, ASCE’s Dams infrastructure card counts **more than 16,700** such dams in the United States. That inventory has grown about **20% since 2012**, mostly because downstream development reclassified structures that once sat above emptier valleys.
+    content: `The National Inventory of Dams lists **13,688** state-regulated dams as having high hazard potential. **1,977** of them, or 14.4%, are recorded as having no emergency action plan.
 
-The preparedness question is narrower and more actionable. An **emergency action plan (EAP)** is the document that names who calls whom, how inundation maps are used, and which preplanned steps reduce damage and fatalities if an uncontrolled release begins. ASCE’s 2025 Dams card, drawing on Association of State Dam Safety Officials (ASDSO) and NID program metrics, reports that **more than 11,000** state-regulated high-hazard potential dams — **nearly 82%** of that state-regulated high-hazard set — have an EAP on file. The residual is the headline: **about 18% still do not**.
+"High hazard potential" describes what would happen if a dam failed: loss of life is likely. It does not mean the dam is in bad condition.
 
-Implied against that 82% / 11,000 frame, roughly **2,400** state-regulated high-hazard dams remain without a filed EAP. The interactive dashboard above walks the national status split, the long climb-and-plateau of coverage, census-division gap composites, federal-versus-state ownership comparisons, a condition-by-preparedness overlay, and an illustrative state scatter. The point is not that EAP filing has failed. Coverage more than doubled since the late 1990s. The point is that **the residual is stuck**, even while the high-hazard map keeps expanding.
+## Plan status
 
-## What “high hazard” and “EAP” actually mean
+| Status | Dams | Share |
+| --- | ---: | ---: |
+| Has a plan | 11,492 | 84.0% |
+| No plan | 1,977 | 14.4% |
+| Plan not required | 205 | 1.5% |
+| Not recorded | 14 | 0.1% |
 
-Hazard potential is a **failure-consequence label**, not a condition grade. A well-maintained dam above a densely settled floodplain can be high hazard. A deteriorated embankment above remote pasture can be low or significant hazard. ASCE emphasizes that about **15%** — more than **2,500** — of the nation’s high-hazard dams are assessed **poor or unsatisfactory**. Those two ledgers travel together in risk conversations and diverge in practice: an EAP does not repair a deficient spillway, and a satisfactory inspection does not evacuate a valley.
+## By condition rating
 
-FEMA and ASDSO describe an EAP as identifying emergency conditions, specifying preplanned actions to limit property damage and loss of life, and triggering when failure or uncontrolled release is imminent. Useful EAPs include notification trees, inundation mapping, and exercise history. The 2020 Edenville Dam failure in Michigan is repeatedly cited because an EAP exercise informed orderly downstream evacuations and no casualties were reported — a reminder that **paper plans only matter when they have been practiced**.
+| Condition | High-hazard dams | Share with no plan |
+| --- | ---: | ---: |
+| Satisfactory | 4,786 | 4.6% |
+| Fair | 4,998 | 16.2% |
+| Poor | 2,171 | 22.0% |
+| Unsatisfactory | 437 | 25.9% |
+| Not Rated | 777 | 36.7% |
 
-State dam safety programs regulate the large majority of NID dams (about **69%** of the inventory in long-running ASDSO framing). Federal agencies own a minority of structures but often operate under their own EAP regimes. That ownership split is why national sentences carefully say **state-regulated** high-hazard dams when quoting the 82% figure.
+Among dams rated poor or unsatisfactory, 591 of 2,608, or 22.7%, have no plan. These are dams where a plan may matter most.
 
-## The national residual: ~18% without an EAP
+## States with the most dams lacking a plan
 
-| Metric (2024 ASCE / ASDSO frame) | Value |
-| --- | ---: |
-| NID high-hazard potential dams | >16,700 |
-| State-regulated HHP with EAP | >11,000 (~82%) |
-| Implied state-regulated HHP without EAP | ~2,400 (~18%) |
-| HHP in poor / unsatisfactory condition | >2,500 (~15%) |
-| HHP inventory growth since 2012 | ~20% |
-| Non-federal HHP rehab need (ASDSO) | $37.4B |
+| State | Without a plan | High-hazard dams | Share |
+| --- | ---: | ---: | ---: |
+| North Carolina | 469 | 1,435 | 32.7% |
+| Texas | 328 | 1,598 | 20.5% |
+| South Carolina | 168 | 625 | 26.9% |
+| Indiana | 108 | 244 | 44.3% |
+| New Mexico | 105 | 205 | 51.2% |
+| West Virginia | 94 | 369 | 25.5% |
+| Ohio | 81 | 363 | 22.3% |
+| Maryland | 61 | 97 | 62.9% |
+| Georgia | 56 | 502 | 11.2% |
+| Florida | 53 | 104 | 51.0% |
 
-The arithmetic is deliberately framed as **implied**. ASCE publishes “more than 11,000” and “nearly 82%,” not a single audited NID extract reprinted here. Desk math that treats 11,000 as the with-EAP floor at 82% yields about **13,415** state-regulated high-hazard dams and about **2,415** without an EAP. Those are order-of-magnitude companions to the published percentages, not a substitute for querying the live NID \`EAP\` field state by state.
+## What is left out
 
-Even so, the policy reading is stable. Roughly **one in six** state-regulated high-hazard dams still lacks the minimum preparedness document that federal and state dam-safety orthodoxy has pushed for a generation. Against a national high-hazard inventory north of 16,700, the residual is large enough to matter for emergency managers, insurers, and downstream land-use boards — and small enough, relative to the 1999 baseline, that complacency is the greater risk than panic.
+Only dams regulated by a state are counted here. That excludes federally regulated dams that no state regulates, and all of Alabama's, since the inventory lists none of them as state-regulated. A plan on file also says nothing about how current it is or whether it has been practiced.
 
-## A quarter-century climb that flattened
+## Sources
 
-Congressional Research Service reporting (R45981) tracks the long arc: state-regulated high-hazard EAP coverage rose from **35% in 1999** to **80% in 2018**. FEMA’s mid-2000s Emergency Action Planning guide for state-regulated high-hazard dams put the share near **49%** in that era’s NID update. ASDSO annuals placed coverage around **75% by 2014**. ASCE’s 2021 card described **81%** with EAPs as of 2018 (with a 77% prior-year print). The 2025 card’s **~82%** for 2024 is essentially flat versus the early-2020s.
+[U.S. Army Corps of Engineers, National Inventory of Dams](https://nid.sec.usace.army.mil/api/nation/csv), download dated December 17, 2026. The counts and shares are ours.
 
-That is the uncomfortable shape of the series: steep gains for fifteen-plus years, then a **plateau**. Coverage did not reverse. It stopped closing the last fifth of the gap. Meanwhile the high-hazard inventory itself expanded — ASCE’s **+20% since 2012** — as suburbs, industrial parks, and critical facilities filled floodplains that older classifications treated as empty. Holding an 82% rate while the denominator grows means **absolute EAP counts can rise without shrinking the unprotected share**.
-
-The dashboard’s trend and inventory-index panels make that tension visible. An EAP share line that stalls near 82% beside a high-hazard inventory index that keeps climbing is not a story of finished work. It is a story of **running to stand still** on the residual.
-
-## Federal owners, state programs, and the 2018 gap
-
-CRS’s 2018 cut is still the cleanest published ownership comparison: **74%** of federally owned high-hazard potential dams had EAPs, versus **80%** of state-regulated ones. Federal fleets are smaller and professionally staffed, which makes the lower federal share in that year noteworthy — a reminder that ownership labels do not automatically buy preparedness. By 2024, the state-regulated print had edged to **~82%**, narrowing but not eliminating the residual.
-
-State capacity remains uneven. ASCE notes that a typical state dam inspector may oversee on the order of **190** dams when construction oversight is included, and ASDSO staffing ratios for high-hazard dams per full-time equivalent have historically ranged from single digits to well over 100. Alabama’s recent move toward an opt-in dam safety program after years without a full program is a reminder that **regulatory architecture itself** still varies. EAP mandates, exercise requirements, and inundation-map standards are not uniform across fifty state codes.
-
-Census-division composites in the dashboard — labeled as desk composites scaled to the national residual — put higher without-EAP shares in parts of the East South Central and other mid-coverage belts, and lower gaps in New England and Pacific panels. Treat those as **ordinal exposure sketches**, not official ASDSO state report cards. The interactive state scatter uses the same honesty rule: illustrative points for visualization, not a claim that any one state’s filed percentage was scraped from the NID this morning.
-
-## Condition is not preparedness — and both still lag
-
-Crossing ASCE’s poor/unsatisfactory share (~15% of high-hazard dams) with EAP status produces an uncomfortable four-cell story. Some deficient dams have plans; some apparently sound dams do not. The highest-consequence cell is the overlap: structures that are both **structurally concerning** and **unprepared for notification**. The dashboard’s stacked condition panel is an illustrative overlay — it does not come from a published ASCE crosstab — but it forces the right question: closing the EAP gap and funding rehabilitation are **complements**, not substitutes.
-
-Rehab money underscores the asymmetry. ASDSO’s non-federal rehabilitation need estimate sits at **$165.2 billion**, of which **$37.4 billion** is attributed to non-federal high-hazard potential dams. The High Hazard Potential Dam Rehabilitation Grant Program has been authorized far above what recent appropriations delivered; ASCE notes zero HHPD funding in FY2023 and FY2024 in its funding critique. EAPs are cheap relative to spillway rebuilds. That is exactly why an **18% residual** is hard to defend: the missing plans are not the billion-dollar projects.
-
-## How to read the dashboard without over-claiming
-
-Six panels answer different questions. The donut isolates the 82/18 national split for state-regulated high-hazard dams. The coverage trend shows the climb from 35% toward the plateau. Division gap bars and the gap-metric toggle switch between without-EAP **counts** and **shares** so a small division with a high rate does not hide behind a large division with more absolute dams. Ownership compare restates the CRS federal-versus-state cut beside the 2024 state print. Condition × EAP stacks the illustrative overlay. The state scatter plots inventory size against gap rate with bubble size for dams lacking plans.
-
-Two controls matter for interpretation. **Gap metric** changes whether rankings emphasize percentage or headcount. **Division** filters the division bars and state scatter so regional desks can isolate a belt without rewriting the national headline. Source notes under the charts mark which rows are published ASCE/CRS/FEMA figures and which are composites.
-
-## Caveats and what would move the 18%
-
-Several caveats should travel with every share of this piece. First, **hazard potential is not failure probability**; quoting high-hazard counts without that disclaimer invites scare headlines. Second, the **82% / 18%** figures are ASCE’s state-regulated framing citing ASDSO/NID program metrics — they are not an independent recount of every NID row in this article. Third, **division and state panels are desk composites** calibrated to the national residual; they preserve ordinal structure for charts and must not be cited as audited state dashboards. Fourth, **EAP “on file” is not the same as “exercised this year”**; stale plans and missing inundation maps can inflate apparent preparedness. Fifth, **federal and state EAP definitions and reporting clocks differ**, which is why ownership comparisons need year labels. Sixth, **condition assessments and EAP fields update on different cycles**, so any crosstab is a conceptual overlay unless built from a single NID extract dated the same day.
-
-What would move the headline? A NID public summary that publishes a current national with/without EAP count for all high-hazard dams (not only the state-regulated share); state program reports that retire the last low-coverage cohorts; restored HHPD and National Dam Safety Program appropriations that couple plan completion with rehabilitation; and exercise requirements that convert filed PDFs into practiced notification trees. Until then, the durable national fact pattern is this: **high-hazard dams number more than 16,700, state-regulated EAP coverage sits near 82%, and roughly one in six of those state-regulated high-hazard structures still lacks an emergency action plan.**
-
-## Sources and method notes
-
-Primary anchors are ASCE’s 2025 Dams infrastructure report card (inventory, EAP coverage, condition share, rehab needs, funding critique); the USACE National Inventory of Dams and FEMA’s NID overview pages; ASDSO state dam safety program framing; CRS Report R45981 on dam safety and the federal role (1999–2018 EAP trajectory; 2018 federal vs state shares); and FEMA P-608 on emergency action planning for state-regulated high-hazard potential dams (mid-2000s coverage context). Implied without-EAP headcounts follow from the published “more than 11,000” / “nearly 82%” pairing. Division and illustrative state rows are labeled composite in the data module and exist to visualize residual geography, not to replace live NID queries.`,
+**Rewritten December 23, 2026:** an earlier version showed regional gaps, state figures and a breakdown by condition that did not come from the inventory. They have been replaced with counts from it.`,
   },
   {
     id: "undergraduate-enrollment-versus-high-school-graduate-cohorts-2026",
@@ -1841,85 +1825,54 @@ Over FY2015–FY2025, FEMA **major disaster declaration counts** and **Public As
     id: "cdc-heat-related-deaths-versus-noaa-extreme-heat-days-2026",
     slug: "cdc-heat-related-deaths-versus-noaa-extreme-heat-days-2026",
     title:
-      "2,325 Heat Deaths in 2023: CDC Mortality Versus Contiguous U.S. Extreme-Heat Footprint",
+      "Charted: US Deaths Classed as Heat-Related Reached 2,325 in 2023",
     excerpt:
-      "CDC-coded heat deaths more than doubled from 1,069 in 1999 to 2,325 in 2023 as the share of Contiguous U.S. land with unusually hot summers widened. Post-2016 mean deaths (1,242) nearly double the earlier era (681).",
+      "The yearly count averaged 652 from 1999 to 2015 and 1,305 from 2016 to 2023, according to a 2024 study in JAMA.",
     category: "Global Systems",
     themeId: "heat-related-deaths-cdc",
     imageUrl:
-      "/images/global-systems-cdc-heat-related-deaths-versus-noaa-extreme-heat-days-2026-hero.png",
+      "/images/global-systems-cdc-heat-related-deaths-versus-noaa-extreme-heat-days-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic thumbnail with Contiguous U.S. heat silhouette and bold 2,325 heat-deaths callout in amber and rose, Visual Capitalist-style editorial art",
+      "Bar chart of US heat-related deaths rising to 2,325 in 2023",
     publishedAt: "2026-08-30T21:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "cdc-heat-related-deaths-versus-noaa-extreme-heat-days-2026",
     layout: "default",
-    content: `Death certificates and climate grids do not speak the same dialect, but they now point in the same direction. On the vital-statistics side, Howard and colleagues, writing in *JAMA* in August 2024, counted **2,325** U.S. deaths in **2023** with heat coded as an underlying or contributing cause — more than double the **1,069** recorded in **1999**. On the climate side, EPA’s Climate Indicators series (built from NOAA’s U.S. Climate Extremes Index) shows that a larger share of Contiguous U.S. land has been spending summer inside the historical upper tail of the temperature distribution, especially after the mid-2010s.
+    content: `In 2023, **2,325 deaths** in the United States were classed as heat-related, the most in a series that starts in 1999, according to a study published in JAMA in 2024. Over the 25 years it counts 21,518.
 
-The core question for this piece is deliberately narrow: **did U.S. heat-related mortality rise as Contiguous U.S. extreme summer heat became more geographically widespread?** The interactive dashboard above puts CDC-coded deaths beside the NOAA/EPA extreme-heat footprint, NWS Storm Data fatalities, five-year trailing means, and a pre-/post-2016 era comparison. The prose below walks the definitions, the dual trend, the joinpoint break, the agency gap, and the caveats that keep this from being a causal heat-wave epidemiology paper.
+## Year by year
 
-## What “heat death” and “extreme heat” mean here
+| Year | Heat-related deaths | Land with unusually hot summer highs | Land with unusually hot summer lows |
+| --- | ---: | ---: | ---: |
+| 1999 | 1,069 | 4.8% | 3.4% |
+| 2006 | 1,009 | 27.4% | 28.3% |
+| 2011 | 1,009 | 35.6% | 53.8% |
+| 2012 | 840 | 46.3% | 25.2% |
+| 2016 | 824 | 24.2% | 49.4% |
+| 2019 | 913 | 9.0% | 15.4% |
+| 2020 | 1,159 | 32.1% | 46.2% |
+| 2021 | 1,602 | 41.4% | 69.3% |
+| 2022 | 1,722 | 28.0% | 65.7% |
+| 2023 | 2,325 | 21.4% | 33.0% |
 
-CDC WONDER’s Multiple Cause of Death file is the mortality spine. Following Howard et al. and CDC MMWR QuickStats practice, a death counts when ICD-10 codes **P81 / P81.0** (environmental hyperthermia of newborn), **T67** (effects of heat and light), or **X30** (exposure to excessive natural heat) appear as underlying *or* contributing causes. Man-made heat (W92) is excluded. That definition is stricter than statistical “excess deaths during hot weeks” models — which often imply thousands of attributable deaths per year — and looser than counting only X30 as the single underlying cause.
+## Two periods
 
-Extreme heat, for the national footprint series, is not a single station’s day count. EPA Figure 1 / NOAA CEI Steps **1b** and **2b** measure the **percent of Contiguous U.S. land area** that experienced unusually hot summer **daily highs** and **daily lows** — “unusual” meaning the historical top decile for that location’s summer months. That is adjacent to, not identical with, a literal nationwide average of “days above the 95th percentile.” It is the public, annually updated national series that answers “how much of the Lower 48 sat in the extreme upper tail this summer?” We pair it with NOAA Climate at a Glance Contiguous U.S. **June–August maximum-temperature anomalies** (°F versus 1901–2000) as an intensity companion.
+The average was **652** deaths a year from 1999 to 2015 and **1,305** from 2016 to 2023. The study found no significant trend from 1999 to 2016, followed by increases of 16.8% a year from 2016 to 2023.
 
-| Year | CDC heat deaths | NWS heat fatalities | Hot summer highs (% CONUS) | Hot summer nights (% CONUS) | JJA Tmax anomaly (°F) |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| 1999 | 1,069 | 502 | 4.8 | 3.4 | +0.01 |
-| 2004 | 311 | 6 | 1.4 | 4.9 | −1.65 |
-| 2012 | 1,136* | 156 | 46.3 | 25.2 | +2.79 |
-| 2016 | 714* | 94 | 24.2 | 49.4 | +1.83 |
-| 2020 | 1,153 | 350 | 32.1 | 46.2 | +2.06 |
-| 2021 | 1,600 | 375 | 41.4 | 69.3 | +2.14 |
-| 2022 | 1,714 | 383 | 28.0 | 65.7 | +2.27 |
-| 2023 | 2,325 | 555 | 21.4 | 33.0 | +1.39 |
+## Deaths and hot summers
 
-\\*Estimated year in our annual module (rescaled to the JAMA 1999–2023 total of **21,518**); other table rows are disclosed anchors from JAMA, MMWR QuickStats, or USAFacts CDC citations. Full-year confidence flags live in the data file.
+The land figures come from an Environmental Protection Agency indicator covering the 48 contiguous states. Across the 25 years, deaths tend to be higher when more land had unusually hot highs (correlation 0.45) or lows (0.57). The link is loose: 2023 had the most deaths, but less of the country was unusually hot than in 2021 or 2022. A correlation between two series that both change over time does not show that one explains the other.
 
-## Two curves, one joinpoint
+## What this is not
 
-From **1999 through 2015**, mean annual CDC-coded heat deaths in our assembled series sat near **681**, while the mean share of Contiguous U.S. land with unusually hot summer highs averaged about **16%**. From **2016 through 2023** — the joinpoint Howard et al. identified in age-adjusted rates — mean deaths rose to about **1,242**, and the mean hot-highs footprint to about **26%**. Hot summer **nights** jumped even harder: era means move from roughly **22%** of CONUS to about **46%**.
+These are deaths classed as heat-related. They are not an estimate of all the additional deaths that hot weather causes.
 
-That night-time widening matters clinically. Days that never cool below the historical upper tail leave less recovery time for cardiovascular and renal stress, especially for older adults, outdoor workers, and people without reliable air conditioning. The dashboard’s dual-axis view and five-year trailing means show mortality and night-time extremes rising together even in years when daytime hot-highs footprint alone is not at a record (2023 is the clearest recent example: **2,325** deaths on a **21%** hot-highs footprint but still elevated nights and a warm summer anomaly).
+## Sources
 
-Correlation across the full 1999–2023 window is positive but imperfect — Pearson **r ≈ 0.60** between hot-highs footprint and CDC deaths in our module. Heat mortality is also a function of who is exposed, where, for how long, and with what housing and occupational buffers. A national footprint percentage cannot see a Phoenix mobile-home park or a Midwest harvest crew.
+[Howard and colleagues, "Heat-Related Deaths in the US," JAMA, 2024](https://jamanetwork.com/journals/jama/fullarticle/2822854); [EPA, high and low temperatures indicator data](https://www.epa.gov/system/files/other-files/2024-06/high-low-temps_fig-1.csv).
 
-## Why 2023 is not just “another hot summer”
-
-**2023** is the disclosed peak: **2,325** CDC-coded heat deaths, a **117%** rise versus 1999’s **1,069**, with age-adjusted rates climbing from **0.38** to **0.62** per 100,000 person-years in the JAMA letter. NWS Storm Data logged **555** heat fatalities the same year — also a modern high on that operational ledger, but still only about **24%** of the CDC tally.
-
-The gap is structural, not a rounding error. Storm Data captures deaths that local Weather Forecast Offices attribute to heat in hazard reports. NVSS captures what certifiers write on death certificates, including contributing-cause heat codes that never appear in a storm narrative. When desks quote “heat deaths,” they need to say which ledger they mean. The dashboard’s CDC-versus-NWS panel makes that agency gap visible on selected high-impact years.
-
-## Footprint terciles and the scatter story
-
-Grouping years into terciles by hot-highs footprint produces a clean gradient: cooler-footprint years average lower CDC deaths; hottest-footprint years average higher. The scatter panel (hot-highs % versus deaths, bubble size scaled to hot-night footprint, rose markers for post-2016) shows the same pattern without forcing a single regression through every heat-wave spike.
-
-**2011–2012** and **2006** sit as classic dual-stress years — wide hot footprints and elevated deaths. **2004** sits at the opposite corner: disclosed **311** deaths, a **1.4%** hot-highs footprint, and a **−1.65°F** summer Tmax anomaly. **2021–2022** cluster in the high-death, high-footprint quadrant with especially large night-time extremes (**69%** and **66%** of CONUS with unusually hot summer lows).
-
-## What NWS warnings do — and do not — add
-
-National Weather Service Excessive Heat Warnings and Heat Advisories are the public’s operational alarm system. A 2022 *Bulletin of the American Meteorological Society* analysis found roughly **112,000** unique heat-alert zone-days across 2010–2019, with median locations seeing about **2.3** alert days per year and hotspots approaching **25**. Those products are not yet published as a single, stable, annual national count comparable to CEI or NVSS, and issuance criteria vary by Weather Forecast Office. For that reason this post uses CEI footprint + Climate at a Glance anomalies as the climate exposure spine and NWS **fatality** statistics as the operational mortality companion — not a warning-count time series that would imply false precision.
-
-## Caveats that should travel with every chart
-
-**Undercount.** Multiple-cause ICD coding still misses deaths where heat was a precipitating stressor but never written on the certificate. Excess-mortality studies typically imply a larger burden than the coded tally.
-
-**Mixed confidence on annual CDC levels.** Anchors for **1999, 2004, 2018, 2020–2023** are disclosed from JAMA, MMWR, or USAFacts CDC citations. Other years in our module are estimated from NWS fatalities and CEI hot-highs share, then rescaled so the 1999–2023 sum equals the JAMA total of **21,518**. Trend direction is robust; exact non-anchor year levels are not litigable digit-by-digit.
-
-**Definition drift.** MMWR QuickStats (through 2020) uses P81.0; Howard et al. cite P81. Totals differ slightly by code choice. We flag sources rather than pretending one query string rules them all.
-
-**CEI is area, not person-days.** A percent-of-land metric weights empty high plains the same as dense metros unless you overlay population. Hot nights have expanded faster than hot days in several recent summers — a population-weighted exposure series would likely look worse, not better.
-
-**Adaptation cuts both ways.** Air-conditioning penetration, cooling centers, occupational rules, and heat-health warning systems should *reduce* deaths per unit of heat. Rising coded deaths alongside a wider extreme footprint therefore suggests exposure and vulnerability are outrunning adaptation on the national ledger — not that adaptation is absent.
-
-**2024–2025 provisional.** Final NVSS multiple-cause files lag. Do not treat 2023 as a permanent ceiling.
-
-## Bottom line for desks
-
-Yes — on the national series that matter for a dual chart, **heat-related mortality and Contiguous U.S. extreme-heat footprint both stepped up after the mid-2010s**, with **2023** setting the coded-death high at **2,325**. The rise is clearer in age-adjusted rates and in era means than in any single year’s scatter point. NWS Storm Data confirms directionally higher operational heat fatalities but captures only a fraction of certificate-coded burden. Use CEI / Climate at a Glance for the climate axis, CDC WONDER for the mortality axis, and keep the agency gap in the footnote.
-
-**Primary sources:** [CDC WONDER Multiple Cause of Death](https://wonder.cdc.gov/mcd.html); [Howard et al., JAMA 2024](https://jamanetwork.com/journals/jama/fullarticle/2822854); [CDC MMWR QuickStats](https://www.cdc.gov/mmwr/volumes/71/wr/mm7134a5.htm); [EPA High and Low Temperatures indicator](https://www.epa.gov/climate-indicators/climate-change-indicators-high-and-low-temperatures); [NOAA CEI](https://www.ncei.noaa.gov/access/monitoring/cei/); [NOAA Climate at a Glance](https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/); [NWS hazard statistics](https://www.weather.gov/hazstat/).`,
+**Rewritten December 23, 2026:** an earlier version showed annual death totals that, for most years, did not match any source. They have been replaced with the published figures.`,
     tags: [
       "heat mortality",
       "CDC WONDER",
@@ -5712,77 +5665,68 @@ Still, the directional result is stable across EPA’s dashboard, EPIC’s natio
     id: "imls-library-visits-versus-electronic-circulation-2026",
     slug: "imls-library-visits-versus-electronic-circulation-2026",
     title:
-      "IMLS Library Visits vs E-Circulation: Visits Index 67, E-Circ 153 — and 7 States Where Both Fell",
+      "Charted: US Library Visits Fell in Every State as Digital Lending Rose in Most",
     excerpt:
-      "IMLS Public Libraries Survey data show national visits still near index 67 versus FY 2019 while electronic circulation sits at 153. In a 51-state desk panel, 38 states pair lower visits with higher e-circ; seven dual-decline states lost ground on both channels.",
+      "Visits per resident were 38% lower in fiscal 2023 than in 2019, while electronic circulation was 53% higher. Only Alaska and Arizona fell on both.",
     category: "Economics",
     themeId: "public-library-use",
     imageUrl:
-      "/images/economics-imls-library-visits-versus-electronic-circulation-2026-hero.png",
+      "/images/economics-imls-library-visits-versus-electronic-circulation-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic library doorway with warm interior light opposite a rising teal ebook glow and dual index curves, Visual Capitalist-style data editorial",
+      "Bar chart of library visits and electronic circulation by year",
     publishedAt: "2026-08-26T02:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "imls-library-visits-versus-electronic-circulation-2026",
     layout: "default",
-    content: `Public libraries are often narrated as either empty buildings or digital triumphs. The Institute of Museum and Library Services (IMLS) Public Libraries Survey (PLS) lets us test a sharper claim: **did physical visits fall while electronic circulation rose**, and **where did both channels drop together**?
+    content: `Visits per resident to U.S. public libraries were **38% lower** in fiscal 2023 than in fiscal 2019. Electronic circulation per resident, which counts loans of e-books, downloadable audio and other digital items, was **53% higher**.
 
-Indexed to FY 2019 (=100), the national desk reading for FY 2023 is stark. **Visits sit near index 67** — a recovery from pandemic troughs, but still far below the pre-COVID baseline of about **1.2 billion** annual visits. **Electronic circulation sits near index 153**, with benchmarking means around **1.68 items per person** versus **1.1** in FY 2019. Median e-circ per person in the IMLS FY 2023 research brief rose **84%** from FY 2018 (0.49 → 0.90). The dual-track chart in the dashboard above is the national story in one frame: a deep visit collapse and partial rebound on one axis; a steady digital climb on the other.
+Visits fell in all 50 states and the District of Columbia. Electronic circulation rose in 49 of those 51. Only **Alaska** and **Arizona** fell on both.
 
-A 51-jurisdiction desk panel (50 states + D.C.) classifies each place by those two indexes. **Thirty-eight** land on the substitution path — visits still below FY 2019, e-circ above it. **Seven** are dual-decline: both indexes below 100. Only a handful have restored visits at or above the 2019 baseline. That geography is the policy-relevant half of the question. National averages hide places where digital growth never offset the walk-in loss — and places where neither channel has come back.
+## The national path
 
-## What the PLS actually measures
+| Fiscal year | Visits per resident (2019 = 100) | Electronic circulation per resident (2019 = 100) |
+| --- | ---: | ---: |
+| 2018 | 103.5 | 85.6 |
+| 2019 | 100.0 | 100.0 |
+| 2020 | 58.1 | 122.3 |
+| 2021 | 33.0 | 132.1 |
+| 2022 | 52.5 | 138.2 |
+| 2023 | 62.5 | 153.0 |
 
-The PLS is a near-census of U.S. public library systems, collected with state library agencies. Core service fields include **library visits**, **physical item circulation**, and **electronic materials circulation** (e-books, downloadable audio, and related e-video), plus hours, programs, and staffing. Per-person rates use the population of the legal service area so large and small systems can be compared.
+In plain numbers, visits went from 3.95 to 2.47 per resident and electronic circulation from 1.1 to 1.68. Visits have been recovering since the 2021 low but remain well short of 2019.
 
-Two measurement notes matter for this post. First, **medians and means diverge**. The FY 2023 research brief emphasizes **medians** (overall median visits per person **2.8** in FY 2023, up from **0.4** in FY 2021; median e-circ **0.90**). Benchmarking tables and older findings reports often quote **national means** and totals — e.g., FY 2019’s **1.2 billion** visits and **1.1** electronic items circulated per person. Our indexes blend those disclosed anchors into a FY 2019 = 100 frame; they are desk composites, not a single IMLS published index series. Second, **fiscal years are not calendar years**. Libraries report on state-defined fiscal calendars; pandemic effects land in different PLS years depending on when a system’s year closed. FY 2020–FY 2021 are the trough for visits; FY 2022–FY 2023 are the rebound years.
+## The largest falls in visits
 
-Caveat: visit counts can include gate and door counter methods that differ across systems; electronic circulation depends on vendor reporting and how consortia attribute downloads. Cross-year comparisons are best read as directional, especially for small states.
+| State | Visits (2019 = 100) | Electronic circulation (2019 = 100) |
+| --- | ---: | ---: |
+| Hawaii | 38.3 | 153.7 |
+| California | 52.5 | 175.2 |
+| Delaware | 57.5 | 151.8 |
+| New Mexico | 57.7 | 142.9 |
+| Arizona | 58.3 | 87.6 |
+| Oregon | 58.9 | 158.1 |
+| Michigan | 59.4 | 149.7 |
+| Illinois | 59.8 | 151.3 |
+| Washington | 59.8 | 146.7 |
+| West Virginia | 60.4 | 141.9 |
 
-## The national dual track: collapse, rebound, and a permanent gap
+## The two that fell on both
 
-From FY 2018 through FY 2019, visits were high and e-circ was already rising from a low base. Then buildings closed. IMLS reports that **90%** of libraries temporarily closed buildings due to COVID-19 in FY 2020; that share fell to **15%** by FY 2022. Median visits per person cratered to **0.4** in FY 2021 before climbing to **2.5** (FY 2022) and **2.8** (FY 2023). Hours open largely returned toward pre-pandemic levels by FY 2023, especially in cities.
+| State | Visits (2019 = 100) | Electronic circulation (2019 = 100) |
+| --- | ---: | ---: |
+| Arizona | 58.3 | 87.6 |
+| Alaska | 72.0 | 92.2 |
 
-Physical circulation followed a related path: down in the trough, then back toward roughly **3.91** median items per person in FY 2023. Electronic circulation did not wait for reopenings. It rose every year in the brief’s window — suburban medians from **0.63** to **1.26**, city medians from **0.69** to **1.31**, with town and rural systems growing more slowly but still up.
+## Reading the figures
 
-The economic reading is not “libraries are dying” or “libraries went fully digital.” It is **path dependence with a gap**. Door traffic remains structurally below 2019 even after a strong two-year recovery. Digital borrowing is structurally above 2019 and still climbing. The **86-point gap** between visits index (~67) and e-circ index (~153) is the headline tension boards and state librarians are managing: buildings, staffing, and programs sized for in-person demand, plus license and platform costs sized for digital demand that did not reverse when doors reopened.
+The two measures are not interchangeable: a digital loan does not replace a visit for programs, computers or a place to sit. Fiscal years differ among states, and 2020 and 2021 include pandemic closures. The survey's public files include some estimated values where libraries did not report.
 
-## State quadrants: substitution, dual decline, and rare full recovery
+## Sources
 
-Classify each state by whether its FY 2023 visits index and e-circ index clear 100. Four cells appear:
+Institute of Museum and Library Services, [Public Libraries Survey](https://www.imls.gov/research-evaluation/surveys/public-libraries-survey-pls), with data files for [fiscal 2019](https://www.imls.gov/sites/default/files/2021-05/pls_fy2019_csv.zip) and [fiscal 2023](https://www.imls.gov/sites/default/files/2025-08/pls_fy2023_csv.zip). State and national ratios are ours, leaving out territories.
 
-| Quadrant | Rule (FY19=100) | States in panel | Story |
-| --- | --- | ---: | --- |
-| Substitution path | Visits &lt;100, e-circ ≥100 | 38 | Digital growth without full visit recovery |
-| Dual decline | Both &lt;100 | 7 | Neither channel back |
-| Full recovery+ | Both ≥100 | 4 | Visits restored and e-circ still up |
-| In-person only | Visits ≥100, e-circ &lt;100 | 2 | Walk-ins back; digital lag |
-
-The **substitution path** dominates — as the national indexes predict. Large coastal and Sun Belt systems (California, New York, Florida, Texas, Massachusetts, Washington, Oregon) combine soft visit indexes with strong e-circ indexes. That is consistent with dense broadband markets, OverDrive/Libby-style platforms, and patrons who learned remote borrowing in 2020 and kept the habit.
-
-The **dual-decline** cell is smaller but more alarming. In the desk panel it includes **Mississippi, West Virginia, Louisiana, New Mexico, Alabama, Arkansas, and Kentucky**. These are not identical library systems — some are rural-heavy, some face thin operating revenue per capita historically — but they share a pattern: visits remain deep below 2019 **and** electronic circulation never cleared the pre-pandemic bar on the index. Digital did not automatically substitute for closed buildings or reduced hours. Where connectivity, device access, or e-collection budgets are weak, the pandemic shock can leave **both** channels damaged.
-
-**Full recovery** is rare and concentrated in smaller Western and Plains states in this panel (Utah, Wyoming, North Dakota, South Dakota) — places where visit culture was already intense per capita and where the absolute digital market is smaller. **In-person-only** outliers (Alaska, Montana in the desk cut) restored visits while e-circ indexes still lag — a reminder that broadband and platform uptake are uneven even when buildings fill again.
-
-## Locale: cities and suburbs lead the digital climb
-
-IMLS locale codes (city, suburb, town, rural) show the digital gradient clearly. City and suburban systems posted the largest relative e-circ gains from FY 2018 to FY 2023. Rural e-circ in FY 2023 remained roughly **half** the city median rate in the brief’s framing. Visits recovered across all locales from the FY 2021 floor, but rural and town medians remain lower than city/suburb medians on both visits and e-materials.
-
-For public finance, that matters. State aid formulas and local millages often treat “library service” as a single good. The PLS says it is at least **two goods** with different geographies: in-building civic space and licensed digital content. Suburban systems can look “healthy” on e-circ while still fighting for visit-driven program attendance; rural systems can look “quiet” on apps while remaining essential physical infrastructure for homework, printers, and cooling centers.
-
-## Dual decline is not the same as low use
-
-A dual-decline label is about **change versus FY 2019**, not about whether a state has “good” libraries. Some dual-decline states still circulate materials and welcome visitors at meaningful absolute rates; they simply have not regained the 2019 combination of door counts and downloads. Conversely, a substitution-path state with visits index 60 and e-circ index 170 may be pouring money into e-content licenses while branch hours stay constrained.
-
-The dashboard’s dual-decline bars and regional stacks make the fiscal geography visible: the South carries most dual-decline counts in this panel; the Northeast and West are heavily substitution-path; the Midwest mixes strong Plains recoveries with industrial-state substitution. Policy that only celebrates national e-circ growth will miss the dual-decline cluster. Policy that only mourns visit losses will miss how thoroughly digital demand has rebased upward in high-connectivity markets.
-
-## Caveats, confidence, and what this desk does not claim
-
-State indexes are **desk composites** from PLS state ranking and services tables across overlapping years, not an official IMLS “visits vs e-circ index” product. Small states are noisier; D.C. is an outlier jurisdiction; imputation and nonresponse in the PLS, while historically low, still exist. Electronic circulation definitions have matured since IMLS began reporting the series more systematically around FY 2018, so early-year levels are less comparable than 2019→2023 changes.
-
-This post does not estimate welfare — whether a download substitutes for a visit one-for-one, or whether program attendance and Wi-Fi sessions should count as “use” alongside checkouts. It does not price OverDrive contracts or staff FTE against circulation mixes. It asks a narrower empirical question and answers it with disclosed IMLS levels plus an explicit analytical join: **nationally, visits fell and only partly recovered while e-circ rose; in most states those paths diverge; in seven, both indexes remain below the FY 2019 baseline.**
-
-For state librarians, mayors, and budget officers, the actionable cut is the quadrant — not a single national cheer or dirge. Where the substitution path holds, the capital question is how to fund buildings **and** digital licenses without pretending one replaced the other. Where dual decline holds, the question is harder: how to rebuild both the walk-in franchise and the digital one in places where neither bounced.`,
+**Rewritten December 23, 2026:** an earlier version said visits and electronic lending both fell in seven states. In all seven, electronic lending rose. The state figures had no source; this version is built from the survey files.`,
     tags: [
       "IMLS",
       "public libraries",
@@ -7801,84 +7745,58 @@ Sources:
     id: "blast-furnace-vs-eaf-steel-by-country-2026",
     slug: "blast-furnace-vs-eaf-steel-by-country-2026",
     title:
-      "Charted: China Still Makes ~90% of Its Steel via Blast Furnace — the US Is ~70% EAF",
+      "Charted: China Makes Most of Its Steel With Oxygen Converters, the US With Electric Furnaces",
     excerpt:
-      "Global crude steel remains about 71% blast-furnace / BOF. China’s BF share sits near 90% and India’s near 44%, while the US runs ~70% electric-arc and the EU-27 about 45% EAF — a route split that locks in residual process emissions far more than scrap slogans do.",
+      "Oxygen converters made 90.1% of China's steel in 2023, against 31.7% in the United States and 71.1% worldwide.",
     category: "Industry",
     themeId: "heavy-materials-carbon",
     imageUrl:
-      "/images/industry-blast-furnace-vs-eaf-steel-by-country-2026-hero.png",
+      "/images/industry-blast-furnace-vs-eaf-steel-by-country-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic split of amber blast-furnace glow versus teal electric-arc steel motifs over a faint world map",
+      "Bar chart of the oxygen converter share of steelmaking by country",
     publishedAt: "2026-08-23T12:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "blast-furnace-vs-eaf-steel-by-country-2026",
     layout: "default",
-    content: `Crude steel is not one process. It is two dominant industrial families — blast-furnace ironmaking paired with basic oxygen furnaces (BF/BOF), and electric-arc furnaces (EAF) melting scrap or direct-reduced iron — plus a long tail of national quirks such as India’s induction furnaces. worldsteel’s process tables still put the **BF/BOF family near 71%** of global crude output in the 2023–2024e window this desk uses [worldsteel WSIF 2024]. That share is sticky: China alone pours on the order of **one billion tonnes** of crude a year at roughly **89–90%** oxygen-converter route, while the United States has spent decades rebuilding capacity as **~70% EAF** [worldsteel WSIF 2024]. The emissions residual follows the route mix, not the press release.
+    content: `China made **90.1%** of its steel in oxygen converters in 2023. The United States made **68.3%** of its steel in electric furnaces. Worldwide, oxygen converters accounted for 71.1% and electric furnaces for 28.6%, out of 1,892 million tonnes.
 
-The interactive dashboard above separates a tonnage stack of BF versus EAF, a BF-share ladder, peer bars for China/India versus US/EU-27, a global route donut, an intensity path, and a scatter of BF share against residual process intensity. Treat the country figures as desk reconstructions aligned to worldsteel process magnitudes and IEA-style route intensities — planning geometry, not plant inventories.
+Oxygen converters are fed mainly with iron from blast furnaces, so the oxygen share is a close stand-in for the blast furnace route. It is not a direct measurement of it. Electric furnaces melt scrap, directly reduced iron or both.
 
-## Why route share is the emissions question
+## The largest producers
 
-IEA Iron and Steel Tracking puts typical **BF-BOF** near **2.0–2.3 tonnes of CO₂ per tonne of crude** when ore, coke, and converter steps are counted together [IEA Steel Tracking]. **Scrap-based EAF** on a mid-carbon grid often lands near **0.4–0.7 t/t**. Direct-reduced iron into an arc furnace sits between those poles and depends on whether the reductant is natural gas or hydrogen. Multiply those intensities by national route shares and the residual process ledger stops looking like a uniform “steel is dirty” smear. A tonne of US mini-mill product and a tonne of Chinese integrated flat product are not the same carbon object.
+| Country | Crude steel, million tonnes | Oxygen converter | Electric furnace |
+| --- | ---: | ---: | ---: |
+| China | 1,019.1 | 90.1% | 9.9% |
+| India | 140.8 | 43.6% | 56.4% |
+| Japan | 87.0 | 73.8% | 26.2% |
+| United States | 81.4 | 31.7% | 68.3% |
+| Russia | 76.0 | 65.1% | 32.0% |
+| South Korea | 66.7 | 70.5% | 29.5% |
+| Germany | 35.4 | 72.3% | 27.7% |
+| Türkiye | 33.7 | 28.4% | 71.6% |
+| Brazil | 31.8 | 76.2% | 22.5% |
+| Iran | 31.0 | 7.9% | 92.1% |
+| Italy | 21.1 | 14.2% | 85.8% |
+| Taiwan | 19.1 | 59.2% | 40.8% |
+| Mexico | 16.2 | 6.6% | 93.4% |
+| France | 10.0 | 59.2% | 40.8% |
 
-That is why this post leads with **BF share of crude**, not with absolute emissions inventories. Inventories mix scope choices, electricity factors, and captive power. Route share answers a simpler question: how much of each country’s steel still requires a blast furnace to exist at all? Until that share falls, residual process CO₂ has a floor.
+Russia and Brazil also report small amounts from other processes, so their two columns add to less than 100%. For the 27 countries of the European Union together, the split was 55.2% oxygen and 44.8% electric.
 
-## China and India still carry the blast-furnace mass
+## Why the route matters
 
-China’s crude output in this panel is about **1,019 Mt**, with BF/BOF share near **90.1%** [worldsteel WSIF 2024]. That is roughly **910 Mt** of blast-furnace-route steel in a single country — more than the entire crude output of the next several producers combined. India’s **140.8 Mt** at about **43.6%** BF adds another **~61 Mt** of BF-route crude; the majority of Indian crude (56.4%) already melts in electric and induction furnaces on worldsteel’s tables [worldsteel WSIF 2024]. Together, China and India account for roughly **three-quarters** of the BF tonnage in this country panel.
+The blast furnace route uses coal to turn ore into iron and generally emits much more carbon dioxide per tonne than melting scrap. A country's average also depends on what goes into its electric furnaces and how its power is generated, which these shares do not show.
 
-India’s mix is more complicated than China’s. A large induction-furnace sector melts scrap and sponge iron outside classic EAF statistics; worldsteel folds that secondary melt into its electric column. This desk keeps that fold-in for route comparison so the BF share remains comparable to oxygen-converter tables elsewhere. Even so, India is not an EAF economy in the US sense of scrap mini-mills: much of the electric share is coal-based DRI and sponge-iron feed rather than recycled scrap, and capacity additions still lean on blast furnaces as construction and auto demand grow.
+## The global mix does change
 
-Japan (**~74% BF**), South Korea (**~70%**), Brazil (**~76%**), and Germany (**~72%**) show that high BF shares are not only a China story [worldsteel WSIF 2024]. They are the signature of integrated flat-product complexes built around ore, coke, and continuous casting for automotive and appliance grades. Scrap-rich EAF systems struggle to match some of those metallurgical specs without expensive DRI or virgin iron units — which is why route transition is capital- and product-mix constrained, not just a scrap collection problem.
+The oxygen converter share was 74.3% in 2015, according to the same association's statistical yearbook, compared with 71.1% in 2023.
 
-## The US and EU sit on a different side of the furnace
+## Sources
 
-The United States produces about **81 Mt** of crude in this panel with **~68.3% EAF** [worldsteel WSIF 2024]. That is the opposite of China’s stack: most US tons already avoid the blast furnace. The residual BF share (~**32%**) concentrates in a handful of integrated works that still matter for certain sheet and plate markets. Türkiye (**71.6% EAF**) and Italy (**85.8% EAF**) look even more arc-heavy; Iran’s published mix is also EAF-dominant on worldsteel tables (92.1% electric) [worldsteel WSIF 2024].
+World Steel Association, [World Steel in Figures 2024](https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2024.pdf) and [Steel Statistical Yearbook 2017](https://worldsteel.org/wp-content/uploads/Steel-Statistical-Yearbook-2017.pdf).
 
-The **EU-27** aggregate sits mid-pack: roughly **126 Mt** crude, **44.8% EAF / 55.2% BF** [worldsteel WSIF 2024]. Germany and France pull the union toward BF; Italy and Spain pull toward EAF. Policy narratives that treat “European steel” as a single decarbonization object miss that internal split. A German blast furnace facing CBAM-era carbon costs is not the same asset as an Italian scrap mill on a cleaner power mix.
-
-| Economy | Crude (Mt) | BF / BOF share | EAF-family share | Desk intensity (t CO₂/t) |
-| --- | ---: | ---: | ---: | ---: |
-| China | 1,019 | 90.1% | 9.9% | 1.98 |
-| India | 141 | 43.6% | 56.4% | 1.26 |
-| Japan | 87 | 73.8% | 26.2% | 1.75 |
-| United States | 81 | 31.7% | 68.3% | 1.03 |
-| EU-27 | 126 | 55.2% | 44.8% | 1.46 |
-| Türkiye | 34 | 28.4% | 71.6% | 1.01 |
-| Germany | 35 | 72.3% | 27.7% | 1.67 |
-| Italy | 21 | 14.2% | 85.8% | 0.81 |
-
-Route shares are worldsteel process-table values for 2023 [worldsteel WSIF 2024]. The intensity column is a **route-weighted desk construct** (BF at 2.15 t/t, scrap-EAF at 0.55 t/t). It is not a national inventory. It exists to show order-of-magnitude: China’s residual intensity sits near **2 t/t**; the US near **1 t/t**; Italy below **0.9**. Route share does most of the work.
-
-## Global BF share barely budged this decade
-
-The intensity-path panel sketches a stubborn global picture. From 2010 through 2023e, **global BF share** in this construction stays in a band around **70–72%**. Average intensity drifts only modestly downward. Efficiency gains inside BF plants — better burden, PCI, waste-heat recovery — matter at the margin. They do not rewrite the arithmetic when China and peers keep adding or sustaining BF tons while EAF growth elsewhere is smaller in absolute mass.
-
-That stickiness is the residual-emissions punchline. Even if every scrap-EAF mill in the OECD ran on near-zero-carbon power tomorrow, **most of the world’s steel would still be BF-route**. Process emissions from reduction chemistry would remain. Hydrogen DRI, CCUS on blast furnaces, and ore-grade shifts are the levers that move the BF residual; recycling slogans alone do not.
-
-## What residual process emissions mean for buyers and policymakers
-
-For auto OEMs, appliance makers, and construction buyers writing embodied-carbon specs, **country of melt plus route** beats generic “green steel” labels. A coil melted in an Italian EAF on a relatively clean grid is not interchangeable with a BF coil from a high-coke integrated works, even if both meet mechanical specs. Procurement that ignores route share will mis-rank suppliers.
-
-For policymakers, the peer contrast is the policy map. Jurisdictions with **EAF-majority** fleets (US, Türkiye, Italy) can chase grid decarbonization, scrap quality, and DRI bridging for grades that need virgin iron. Jurisdictions with **BF-majority** fleets (China, Japan, Korea, Germany, Brazil) face furnace replacement cycles measured in decades and ore/coke logistics that do not vanish because a carbon border exists. India’s mixed stack needs both: secondary melt growth *and* a plan for the BF and coal-DRI base that still supplies half-plus of crude.
-
-Carbon border adjustments and product standards that treat all steel identically will hit the BF economies hardest in trade terms — which may be intended — but will not by themselves retire Chinese or Indian blast furnaces serving domestic construction. Domestic demand, scrap availability, and capital cost of greenfield EAF or DRI-EAF do that.
-
-## Caveats and how to read the numbers
-
-**Crude tonnages** follow worldsteel-order magnitudes for ~2023–2024e and will revise with later yearbooks. **Process shares** map oxygen-converter output to BF/BOF and EAF (+ induction where noted) to the EAF family; open-hearth remnants are negligible in modern tables. India’s IF share is an analytical fold-in, not a claim that induction equals scrap-EAF metallurgy. **Process Mt** and **intensity** use fixed IEA-style factors (2.15 / 0.55 t/t) and ignore country-specific grid factors, captive power, and DRI reductant mixes — so absolute Mt are directional. Russia and Iran rows are marked carried where disclosure quality is thinner. EU-27 is an aggregate for peer comparison and is not double-counted in the country table. This is **not** a UNFCCC inventory submission.
-
-## What to watch next
-
-Three signals will move BF share of crude from here. First, **China’s EAF share**: even a few percentage points on a billion-tonne base rearrange global BF mass more than large EAF gains in mid-size producers. Second, **India’s capacity mix** — whether new blast furnaces or scrap/DRI-EAF absorb the next hundred megatonnes of demand. Third, **European BF relining and closures** under carbon costs: Germany’s integrated fleet is the EU’s swing factor. Scrap prices, ore grades, and hydrogen DRI project FIDs are the market tapes underneath those three.
-
-The blast furnace is not a historical footnote. It still makes roughly **seven of every ten tonnes** of global crude (71.1% in 2023), and closer to **nine of ten** in China [worldsteel WSIF 2024]. The United States and parts of Europe prove that EAF-majority systems are possible where scrap, power, and product mix allow it. Until Asia’s BF share falls in absolute tonnes — not just in speeches — residual process emissions in steel will remain a geography of furnaces, not a uniform industry average.
-
-Sources:
-[worldsteel WSIF 2024]: worldsteel — World Steel in Figures 2024, Crude steel production by process 2023 (world 71.1% oxygen / 28.6% electric; China 90.1%; India 43.6%; Japan 73.8%; South Korea 70.5%; Brazil 76.2%; Germany 72.3%; US 68.3% EAF; EU-27 44.8% EAF; Türkiye 71.6%; Italy 85.8%; Iran 92.1%). https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2024.pdf
-[IEA Steel Tracking]: IEA — Iron and Steel Technology Roadmap / Tracking report, route intensities. https://www.iea.org/reports/iron-and-steel
-`,
+**Corrected December 23, 2026:** the chart in an earlier version showed wrong shares for India, Mexico and Iran, included Vietnam, for which the source gives no split, and showed an emissions series with no source. The article also said the global share had held at 70 to 72% since 2010, which was wrong. These have been corrected or removed.`,
   },
   {
     id: "egg-price-shocks-and-pass-through-2026",
@@ -11124,102 +11042,84 @@ None of those caveats erase the regional regime split. The world average crossed
     id: "pivotal-trial-sites-by-country-2026",
     slug: "pivotal-trial-sites-by-country-2026",
     title:
-      "Charted: Top-3 Countries Hold 34% of Late-Stage Trial Country-Uses — 52% of Phase III Oncology Facilities",
+      "Charted: Two in Five Sites Recruiting for Phase III Cancer Trials Are in the US",
     excerpt:
-      "Industry Phase III geography still concentrates in the US, China, and a thin European tier. IQVIA-style country-uses put the Top-3 near 34%; oncology facility counts push past 52% — while Sub-Saharan Africa carries ~25% of DALYs on under 2% of sites.",
+      "A preprint mapping 6,634 research facilities puts the US at 39.6%, China at 7.0% and Germany at 5.8%. Across all diseases, China's share of trial activity is rising.",
     category: "Global Systems",
     themeId: "clinical-development",
     imageUrl:
-      "/images/global-systems-pivotal-trial-sites-by-country-2026-hero.png",
+      "/images/global-systems-pivotal-trial-sites-by-country-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic world map with amber trial-site clusters over the US, China, and Western Europe against sparse African and South Asian dots",
+      "Bar chart of Phase III cancer trial facilities by country",
     publishedAt: "2026-08-23T06:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "pivotal-trial-sites-by-country-2026",
     layout: "default",
-    content: `Pivotal trials are where evidence becomes a label claim. The geography of those sites is therefore not a logistics footnote — it is a claim about whose patients, whose clinics, and whose regulators shape the evidence base the rest of the world inherits. This desk restates industry late-stage site geography from IQVIA country-prioritization shares, ClinicalTrials.gov / WHO ICTRP site listings, and a 2026 Phase III oncology facility census, then places those shares against WHO-style disease-burden (DALY) anchors.
+    content: `The United States has **39.6%** of the research facilities that were recruiting for Phase III cancer trials, according to a 2026 preprint that mapped 6,634 of them in 84 countries. China had 7.0% and Germany 5.8%. Together the three hold 52.4%.
 
-The interactive dashboard above is built as a **mismatch lens**, not a simple league table. Toggle **country-use vs oncology facility** metrics, filter by region, switch therapy geography, and flip Phase III initiation year. The punchline is deliberately double-booked. On *pipeline country-uses* (2021–23), the **United States holds about 16%**, **China about 13%**, and **Spain about 5%** — a **Top-3 near 34%**, with the **Top-10 near 58%**. On *unique Phase III oncology research facilities*, the United States alone is about **40%**, and **US + China + Germany clear roughly 52%**. Same question, two meters: initiation geography is spreading toward China; facility stock still looks American.
+A preprint has not been peer reviewed.
 
-## Top-3 country site share is the wrong comfort number
+## Cancer trial facilities
 
-Desks like Top-3 because it fits a slide. The useful version of the number is which Top-3 — and which perimeter.
+| Country | Facilities | Share |
+| --- | ---: | ---: |
+| United States | 2,626 | 39.6% |
+| China | 464 | 7.0% |
+| Germany | 383 | 5.8% |
+| France | 273 | 4.1% |
+| Japan | 263 | 4.0% |
+| United Kingdom | 230 | 3.5% |
+| Italy | 190 | 2.9% |
+| Brazil | 157 | 2.4% |
+| Australia | 152 | 2.3% |
+| Spain | 134 | 2.0% |
 
-On IQVIA's country-use framing, utilization consolidated toward the United States and China even as Western Europe remained the largest *regional* bloc. Western Europe's share of global country-uses fell from about **32% in 2019 to 25% in 2023** (a **21% relative decline**). Eastern Europe fell harder — about **17% to 11%**. North America rose from roughly **19% to 23%**. China rose from about **10% to 15%** (**+57% relative**). That is not "Europe left the building." It is Europe still first as a bloc, while the *country* leaderboard and the *facility* leaderboard disagree about who sits second and third.
+By World Bank region:
 
-Spain's outsized role in European Phase III *initiations* (often third globally on Citeline/ABPI ranks) is a reminder that country-use, initiation counts, and unique facilities are not interchangeable. Germany can lead Europe on facility stock while Spain leads on trial starts. Treating "Europe" as one row hides that internal rotation.
+| Region | Share of facilities |
+| --- | ---: |
+| North America | 41.1% |
+| Europe and Central Asia | 33.0% |
+| East Asia and Pacific | 16.5% |
+| Latin America and Caribbean | 6.5% |
+| South Asia | 1.4% |
+| Middle East, North Africa and nearby | 0.9% |
+| Sub-Saharan Africa | 0.5% |
 
-| Perimeter | Top-1 | Top-3 share | What it measures |
-| --- | --- | --- | --- |
-| Country-uses (IQVIA 2021–23) | United States ~16% | ~34% (US + China + Spain) | How often countries appear in industry pipelines |
-| Oncology Phase III facilities | United States ~40% | ~52% (US + China + Germany) | Unique research facilities listed on trials |
-| Phase III initiations 2024 | China (overtook US) | China + US + Spain | New late-stage starts, not site stock |
-| Western Europe bloc 2023 | — | ~25% of country-uses | Regional utilization, still #1 bloc |
+The authors worked from ClinicalTrials.gov, a U.S. registry, so trials listed only elsewhere are not counted.
 
-The table's lesson is procedural: **do not splice initiation ranks into facility shares**. China overtaking the United States on Phase III *starts* in 2024 is a real signal about where protocols are opening. It does not erase a facility census in which US institutions still dominate unique site identity — especially in oncology.
+## Across all diseases
 
-## US, China, and Europe versus the burden they claim to treat
+Industry analysts at IQVIA count "country-uses," meaning each time a country takes part in a trial. For trials started from 2021 to 2023, the United States had 16% of them and China 13%. The ten most used countries had 58%.
 
-The core question is not "who has the most sites?" It is whether site geography tracks the disease burden those trials claim to address.
+| Region | Share of country-uses, 2019 | 2023 |
+| --- | ---: | ---: |
+| Western Europe | 32% | 25% |
+| North America | 19% | 23% |
+| Eastern Europe | 17% | 11% |
+| China | 10% | 15% |
 
-Approximate DALY shares (WHO GBD / Global Health Estimates style anchors, carried for gap math) put the **United States near 7%** of global burden and **China near 18%**. Sub-Saharan Africa is on the order of **one-quarter** of DALYs. South Asia is not far behind. Against those anchors, US country-use share (~16%) implies a gap ratio around **2.2×** (sites over burden). Western Europe's ~25% country-use share against roughly **8–9%** of DALYs is closer to **3×**. China's ~13% country-use against ~18% DALYs is a mild *under*-index (~0.7×) — surprising to readers who only watch initiation headlines. Sub-Saharan Africa's ~**1.8%** site share against ~**25%** DALYs is a gap ratio near **0.07×**: the largest mismatch in the set.
+## Trials started in 2024
 
-That mismatch is not proof of bad faith. Industry site selection optimizes for enrollment speed, investigator density, data quality, IP enforcement, and regulatory predictability. Those criteria correlate with high-income clinic infrastructure. The analytical claim is narrower: **if pivotal evidence is generated where patients are easiest to instrument, external validity for high-burden regions is a residual, not a design target.**
+| Country | Industry Phase III trials started |
+| --- | ---: |
+| China | 494 |
+| United States | 489 |
+| Spain | 312 |
+| Germany | 272 |
+| Italy | 268 |
+| United Kingdom | 262 |
+| France | 261 |
+| Canada | 254 |
 
-Cardiometabolic and infectious-disease programs show slightly more Rest-of-World share than rare-disease and CNS programs in the therapy lens. Rare/orphan and many oncology regimens still lean US–Europe. The dashboard's therapy control is a stylized roll-up of disclosed patterns — use it as a directional scanner, not a protocol census.
+The three sources count different things, facilities, country participation and trial starts, so their figures should not be added or compared directly.
 
-## China's rise is real — and still not a burden match
+## Sources
 
-Two narratives collide. Narrative A: China is taking over late-stage research. Narrative B: trials still ignore Asia's disease burden. Both can be locally true.
+[Preprint on the global distribution of cancer trial research facilities](https://www.medrxiv.org/content/10.64898/2026.02.08.26345855v1.full.pdf) (medRxiv, February 2026); [IQVIA Institute on clinical trial country use](https://www.iqvia.com/insights/the-iqvia-institute/reports-and-publications/reports/rethinking-clinical-trial-country-prioritization); [ABPI report on industry clinical trials, 2025](https://www.abpi.org.uk/media/qdbioymy/abpi_clinical_trials_report_2025.pdf).
 
-On *starts*, China more than doubled Phase III initiations into 2024 and overtook the United States on ABPI/Citeline ranks. On *country-uses*, China's share rose from ~10% to ~15% in five years. On *oncology facilities*, China is about **7%** of unique research facilities — meaningful, not hegemonic. Domestic China-only programs (especially from China-headquartered sponsors, which IQVIA puts near **30% of global trial starts** in 2024, many single-country) inflate start counts without exporting site diversity.
-
-For global multi-regional trials aimed at FDA/EMA labels, China is increasingly a must-have region for enrollment math and for China NMPA strategy — not a substitute for US and EU evidence packages. The burden gap remains: China is under-weighted on country-uses relative to DALYs even while it leads some initiation tables. That is what a fast-growing base from a low share looks like.
-
-## Europe's share compression is a concentration story, not an exit
-
-Western Europe's relative decline gets read as "Europe is dead for trials." The levels still say otherwise. At **25%** of country-uses, Western Europe remains the largest regional bloc — larger than North America or China alone. What changed is the *dispersion inside Europe* and the *opportunity cost* against US/China growth.
-
-Central and Eastern Europe's drop from ~17% to ~11% is the sharper operational story for CROs: geopolitics, slower start-up in some markets, and competition from Spain, Germany, UK, and France for the protocols that still want European diversity. Spain's Phase III initiation strength is the clearest European counter-example to decline fatalism — a country that punches far above its DALY weight (gap ratio >7× on our carried anchors).
-
-For evidence policy, Europe's compression matters because EMA-relevant populations still need representation, while global protocols reallocate slots to US mega-sites and China. The risk is not zero European sites; it is **thinner, more repetitive European site lists** that look multinational on paper and monocultural in practice.
-
-## Facility stock versus initiation flow
-
-Facility censuses and initiation ranks answer different desk questions.
-
-- **Initiations** ask: where are new Phase III protocols opening *this year*?
-- **Country-uses** ask: how often does a country appear across the active/starting pipeline?
-- **Unique facilities** ask: how concentrated is the physical institutional base that can run those protocols?
-
-The 2026 oncology facility mapping (roughly **6,600** unique facilities across **84** countries) finds the United States at ~**40%** of facilities and a strong correlation between facility counts and trial participation. Outside high-income settings and China, capacity remains thin and skewed toward industry-sponsored, multiregional, systemic-therapy work. Latin America, South Asia, and Sub-Saharan Africa show high shares of facilities that *only* appear on multiregional industry protocols — a dependency signature, not an indigenous Phase III engine.
-
-That is why Top-3 facility share (~52%) is a harsher concentration meter than Top-3 country-uses (~34%). Starts can rotate; buildings and trained networks move slowly.
-
-## What the burden gap implies for regulators and sponsors
-
-If US and Western European patients are systematically over-represented in pivotal packages, two failures follow.
-
-First, **effect sizes and adverse-event profiles** may not travel. Pharmacogenomics, comorbidity mixes, concomitant medicines, and care pathways differ. Second, **access narratives** diverge from evidence narratives: high-burden countries are asked to trust — and eventually pay for — medicines validated elsewhere.
-
-None of this requires a conspiracy. It requires noticing that "global trial" often means "global enough for the agencies that matter commercially." WHO ICTRP and ClinicalTrials.gov make the geography auditable. The audit is rarely done against DALYs.
-
-Practical responses that show up in protocol design already: stratified regional enrollment floors, Africa and South Asia hub investments, decentralized elements that reduce site dependence, and indication-specific burden matching (infectious disease and some cardiometabolic programs lead; rare disease lags). The dashboard's Africa and South Asia gap ratios are the accountability metric those efforts have to move.
-
-## Caveats and how to read the meters
-
-This print is a **desk synthesis**, not a primary registry scrape shipped as a paper. Country-use percentages follow IQVIA Institute regional and top-country restatements; facility percentages follow a published Phase III oncology facility census; initiation ranks follow ABPI/Citeline reporting; DALY shares are WHO-style regional anchors carried for gap ratios. Gap ratio = site share ÷ DALY share. Values near 1.0 are matched; values >>1 are over-trialed relative to burden; values <<1 are under-trialed.
-
-Do not treat therapy-mix bars as audit-grade. They are directional composites. Do not compare 2024 initiation ranks to 2021–23 country-use shares as if they were the same vintage. Do not read China-only domestic starts as multi-regional diversity. Oncology facility geography is not identical to cardiometabolic or vaccine geography.
-
-HHI figures in the dashboard are analytical on stated country buckets (0–10,000 scale). They are concentration meters for the disclosed table, not filings.
-
-## Reading the dashboard
-
-Start with the **country ladder** on country-use, then flip to **oncology facilities** — watch the US bar jump and the Top-3 pie thicken. Use the **regional path** to see Europe's compression and China's rise on the same axis. The **scatter** puts site share against DALY share: points far above a 1:1 mental diagonal (high burden, low sites) are the equity problem; points far below (high sites, low burden) are the validity problem for exporting evidence. The **bloc mismatch** bars make the same point without requiring scatter literacy. Therapy and initiation-year controls are for stress-testing whether the story is oncology-only or initiation-year-only. It is not.
-
-**Bottom line:** Top-3 country site share is real — about **one-third** of country-uses and **half-plus** of oncology facilities — but the ethically and scientifically sharper headline is the gap ratio. The US and Western Europe remain heavily over-indexed to burden; Sub-Saharan Africa and South Asia remain nearly absent from the pivotal map that decides what counts as evidence.
-`,
+**Rewritten December 23, 2026:** an earlier version led with a top-three share and showed therapy, trial-start and disease-burden figures that were unsupported or wrong. They have been removed.`,
   },
   {
     id: "us-share-of-global-source-plasma-2026",

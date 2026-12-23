@@ -688,6 +688,17 @@ Eleventh round (older posts):
 | us-cattle-herd-at-seventy-year-lows-2026 | fixable, wholesale prices wrong | rebuilt from USDA data |
 | average-school-bus-age-versus-epa-clean-school-bus-awards-2026 | fabricated, trend backwards | rebuilt from the survey and EPA report |
 
+Twelfth round (older posts):
+
+| Post | Verdict | Action |
+|---|---|---|
+| cdc-heat-related-deaths-versus-noaa-extreme-heat-days-2026 | fixable, most annual death totals unsupported | rebuilt from the JAMA study and EPA indicator |
+| high-hazard-potential-dams-without-emergency-action-plans-2026 | fixable, invented regional and condition figures | rebuilt from the National Inventory of Dams |
+| imls-library-visits-versus-electronic-circulation-2026 | fabricated state panel | rebuilt from the IMLS survey files |
+| pivotal-trial-sites-by-country-2026 | fixable, unsupported headline and wrong burden shares | rebuilt from a preprint, IQVIA and ABPI |
+| blast-furnace-vs-eaf-steel-by-country-2026 | fixable, chart shares wrong | chart rebuilt from worldsteel |
+| copper-mine-vs-refinery-geography-2026 | sound (USGS 2025) | left as is |
+
 132 near-duplicate sequel posts were redirected (301, firebase.json) into the 20 main articles, with the owner's approval.
 
 Still to do: audit the rest of the archive; pre-correction hero images of rewritten articles are no longer referenced and can be deleted from public/images.
