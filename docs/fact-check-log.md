@@ -853,6 +853,16 @@ Twenty-sixth round (older posts):
 | library-operating-revenue-per-capita-by-state-2026 | fixable, outdated | rebuilt from IMLS fiscal 2024 |
 | motor-vehicle-insurance-cpi-versus-median-weekly-earnings-2026 | numbers sound, duplicate subject | merged into the car insurance post with a 301 |
 
+Twenty-seventh round (older posts):
+
+| Post | Verdict | Action |
+| --- | --- | --- |
+| nces-public-enrollment-change-by-state-2026 | fixable, mixed population bases | rebuilt from NCES and Census |
+| ntd-unlinked-trips-versus-2019-by-agency-size-2026 | fabricated size bands and agency figures | rewritten from FTA monthly data |
+| pet-food-and-pet-care-inflation-versus-all-items-cpi-2026 | fabricated, wrong price series | rewritten with the pet series |
+| pit-homelessness-versus-rental-vacancy-in-large-cocs-2026 | fixable, incomplete panel and vacancy rates | rebuilt from HUD and Census |
+| sports-admissions-cpi-versus-median-weekly-earnings-2026 | history sound, headline quarter not traceable | rebuilt on 2019 to 2024 |
+
 Also rewrote the key takeaways on seven earlier corrected posts, which still showed the old figures.
 
 132 near-duplicate sequel posts were redirected (301, firebase.json) into the 20 main articles, with the owner's approval.
