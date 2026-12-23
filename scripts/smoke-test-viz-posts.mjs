@@ -215,7 +215,7 @@ const POSTS = [
   },
   {
     slug: "ucmr5-systems-over-epa-pfas-mcls-2026",
-    marker: "Share of systems over MCL",
+    marker: "PFAS in public water systems",
     forbidden: "Loading interactive charts",
   },
   {
@@ -246,7 +246,7 @@ const POSTS = [
   },
   {
     slug: "average-school-bus-age-versus-epa-clean-school-bus-awards-2026",
-    marker: "Mean age vs CSB units dual axis",
+    marker: "School bus age and federal replacement awards",
     forbidden: "Loading interactive charts",
   },
   {
@@ -501,7 +501,7 @@ const POSTS = [
   },
   {
     slug: "us-housing-permits-vs-household-formation-2026",
-    marker: "units authorized per net new household",
+    marker: "Homes permitted and households added",
     forbidden: "Loading interactive charts",
   },
   {
@@ -511,7 +511,7 @@ const POSTS = [
   },
   {
     slug: "us-counties-with-no-local-news-outlet-2026",
-    marker: "Counties with 0–1 local news outlets",
+    marker: "Counties with little or no local news",
     forbidden: "Loading interactive charts",
   },
   {
@@ -526,7 +526,7 @@ const POSTS = [
   },
   {
     slug: "women-and-men-in-apprentice-trades-2026",
-    marker: "Female share by trade",
+    marker: "Women and men in registered apprenticeships",
     forbidden: "Loading interactive charts",
   },
   {
@@ -556,7 +556,7 @@ const POSTS = [
   },
   {
     slug: "us-cattle-herd-at-seventy-year-lows-2026",
-    marker: "Food & agriculture · cattle–beef squeeze",
+    marker: "The beef cow herd and beef prices",
     forbidden: "Loading interactive charts",
   },
   {

@@ -1,318 +1,319 @@
 /**
- * UCMR5 systems over EPA PFAS MCLs (2026).
- *
- * Core question: What share of monitored community water systems exceed
- * PFOA/PFOS (and related NPDWR) MCLs in UCMR5, and how concentrated is
- * occurrence by state?
- *
- * Headline: EPA’s January 2026 UCMR 5 Data Summary puts a weighted national
- * estimate of 8.0% of PWSs with one or more sampling-location averages above
- * a PFAS NPDWR MCL — with large systems (~15.3%) roughly double the small-system
- * rate (~7.3%). PFOA and PFOS drive almost all of that footprint.
+ * PFAS monitoring. Built December 23, 2026 from EPA UCMR 5.
  */
 
-export type Confidence = "disclosed" | "estimated" | "carried";
+export const SIZES = [
+  {
+    "size": "Large (over 10,000 people)",
+    "systems": 4277,
+    "over": 662,
+    "share": 15.5
+  },
+  {
+    "size": "Medium (3,300 to 10,000)",
+    "systems": 5077,
+    "over": 419,
+    "share": 8.3
+  },
+  {
+    "size": "Small (under 3,300)",
+    "systems": 775,
+    "over": 55,
+    "share": 7.1
+  }
+];
+
+export const CHEMICALS = [
+  {
+    "chemical": "PFOS",
+    "Large": 12.2,
+    "Medium": 6.0,
+    "Small": 5.8
+  },
+  {
+    "chemical": "PFOA",
+    "Large": 11.0,
+    "Medium": 5.4,
+    "Small": 4.4
+  },
+  {
+    "chemical": "Hazard Index",
+    "Large": 1.1,
+    "Medium": 0.6,
+    "Small": 0.5
+  },
+  {
+    "chemical": "PFHxS",
+    "Large": 0.9,
+    "Medium": 0.4,
+    "Small": 0.5
+  },
+  {
+    "chemical": "PFNA",
+    "Large": 0.1,
+    "Medium": 0.1,
+    "Small": 0.0
+  },
+  {
+    "chemical": "HFPO-DA (GenX)",
+    "Large": 0.1,
+    "Medium": 0.1,
+    "Small": 0.0
+  }
+];
+
+export const STATES = [
+  {
+    "state": "New Jersey",
+    "share": 65.7,
+    "systems": 265
+  },
+  {
+    "state": "Connecticut",
+    "share": 63.5,
+    "systems": 63
+  },
+  {
+    "state": "South Carolina",
+    "share": 55.2,
+    "systems": 165
+  },
+  {
+    "state": "Massachusetts",
+    "share": 54.8,
+    "systems": 263
+  },
+  {
+    "state": "Texas",
+    "share": 53.9,
+    "systems": 1154
+  },
+  {
+    "state": "Rhode Island",
+    "share": 51.7,
+    "systems": 29
+  },
+  {
+    "state": "North Carolina",
+    "share": 50.2,
+    "systems": 291
+  },
+  {
+    "state": "Florida",
+    "share": 47.7,
+    "systems": 409
+  },
+  {
+    "state": "Delaware",
+    "share": 47.2,
+    "systems": 36
+  },
+  {
+    "state": "Pennsylvania",
+    "share": 45.1,
+    "systems": 390
+  },
+  {
+    "state": "Minnesota",
+    "share": 44.9,
+    "systems": 196
+  },
+  {
+    "state": "Oklahoma",
+    "share": 41.0,
+    "systems": 166
+  },
+  {
+    "state": "Ohio",
+    "share": 40.9,
+    "systems": 347
+  },
+  {
+    "state": "Alabama",
+    "share": 38.1,
+    "systems": 307
+  },
+  {
+    "state": "Kentucky",
+    "share": 37.7,
+    "systems": 231
+  },
+  {
+    "state": "Arizona",
+    "share": 37.5,
+    "systems": 152
+  },
+  {
+    "state": "Maryland",
+    "share": 36.1,
+    "systems": 83
+  },
+  {
+    "state": "New Hampshire",
+    "share": 35.3,
+    "systems": 51
+  },
+  {
+    "state": "Kansas",
+    "share": 34.0,
+    "systems": 103
+  },
+  {
+    "state": "California",
+    "share": 33.8,
+    "systems": 707
+  },
+  {
+    "state": "West Virginia",
+    "share": 33.0,
+    "systems": 103
+  },
+  {
+    "state": "Georgia",
+    "share": 31.6,
+    "systems": 256
+  },
+  {
+    "state": "Virginia",
+    "share": 31.6,
+    "systems": 171
+  },
+  {
+    "state": "Missouri",
+    "share": 31.5,
+    "systems": 232
+  },
+  {
+    "state": "Tennessee",
+    "share": 31.4,
+    "systems": 277
+  },
+  {
+    "state": "Alaska",
+    "share": 30.0,
+    "systems": 30
+  },
+  {
+    "state": "New York",
+    "share": 29.9,
+    "systems": 334
+  },
+  {
+    "state": "Washington",
+    "share": 27.4,
+    "systems": 248
+  },
+  {
+    "state": "Illinois",
+    "share": 26.3,
+    "systems": 487
+  },
+  {
+    "state": "Wisconsin",
+    "share": 25.7,
+    "systems": 202
+  },
+  {
+    "state": "Maine",
+    "share": 24.4,
+    "systems": 41
+  },
+  {
+    "state": "Indiana",
+    "share": 23.9,
+    "systems": 230
+  },
+  {
+    "state": "Colorado",
+    "share": 23.6,
+    "systems": 165
+  },
+  {
+    "state": "Iowa",
+    "share": 21.1,
+    "systems": 152
+  },
+  {
+    "state": "North Dakota",
+    "share": 18.4,
+    "systems": 38
+  },
+  {
+    "state": "Louisiana",
+    "share": 17.9,
+    "systems": 268
+  },
+  {
+    "state": "Nevada",
+    "share": 16.9,
+    "systems": 59
+  },
+  {
+    "state": "New Mexico",
+    "share": 15.1,
+    "systems": 73
+  },
+  {
+    "state": "Idaho",
+    "share": 14.8,
+    "systems": 61
+  },
+  {
+    "state": "South Dakota",
+    "share": 14.3,
+    "systems": 49
+  },
+  {
+    "state": "Oregon",
+    "share": 14.2,
+    "systems": 127
+  },
+  {
+    "state": "Michigan",
+    "share": 13.8,
+    "systems": 319
+  },
+  {
+    "state": "Nebraska",
+    "share": 13.2,
+    "systems": 53
+  },
+  {
+    "state": "Utah",
+    "share": 12.4,
+    "systems": 129
+  },
+  {
+    "state": "Montana",
+    "share": 11.1,
+    "systems": 45
+  },
+  {
+    "state": "Wyoming",
+    "share": 9.1,
+    "systems": 33
+  },
+  {
+    "state": "Vermont",
+    "share": 7.9,
+    "systems": 38
+  },
+  {
+    "state": "Arkansas",
+    "share": 5.8,
+    "systems": 172
+  },
+  {
+    "state": "Hawaii",
+    "share": 4.4,
+    "systems": 45
+  },
+  {
+    "state": "Mississippi",
+    "share": 3.8,
+    "systems": 239
+  }
+];
 
 export const SOURCE_NOTE =
-  "National MCL comparisons: EPA Office of Water, The Fifth Unregulated Contaminant Monitoring Rule (UCMR 5) Data Summary: January 2026 (EPA 815-S-26-001), Table 4 — sampling-location averages vs April 2024 PFAS NPDWR MCLs. Figures cover ~9,240 PWSs with full result sets (~95% of expected UCMR 5 reporting). UCMR averages are technical assistance only and do not determine MCL compliance (compliance uses running annual averages of quarterly compliance monitoring; systems have until at least 2029 under the published rule). Contaminant rows can double-count systems that exceed multiple MCLs; unique any-MCL rates are the size-tier and weighted national lines. State occurrence (≥UCMR MRL for any of 29 PFAS): Plain Water Data PFAS Tracker compilation of EPA UCMR 5 occurrence text files (systems tested / systems with ≥1 detection). Detection ≠ MCL exceedance — state panel measures geographic concentration of measurable PFAS presence. Regulatory context: EPA PFAS NPDWR (April 2024); ASDWA PFAS implementation resources; May 2025 EPA announcement of intent to extend PFOA/PFOS compliance timelines and reconsider HFPO-DA, PFHxS, PFNA, and Hazard Index MCLs.";
-
-export const SOURCES = [
-  {
-    label: "EPA — UCMR 5 Data Summary (January 2026)",
-    url: "https://www.epa.gov/system/files/documents/2023-08/ucmr5-data-summary_0.pdf",
-  },
-  {
-    label: "EPA — Fifth Unregulated Contaminant Monitoring Rule",
-    url: "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule",
-  },
-  {
-    label: "EPA — UCMR 5 Data Finder",
-    url: "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
-  },
-  {
-    label: "EPA — PFAS National Primary Drinking Water Regulation",
-    url: "https://www.epa.gov/sdwa/and-polyfluoroalkyl-substances-pfas",
-  },
-  {
-    label: "ASDWA — PFAS drinking-water resources",
-    url: "https://www.asdwa.org/pfas/",
-  },
-  {
-    label: "Plain Water Data — UCMR5 PFAS Tracker (state occurrence)",
-    url: "https://plainwaterdata.com/pfas",
-  },
-] as const;
-
-export const HEADLINE = {
-  /** EPA weighted estimate of PWSs nationwide with ≥1 average > any PFAS NPDWR MCL */
-  weightedNationalOverMclPct: 8.0,
-  largeOverMclPct: 15.3,
-  mediumOverMclPct: 8.6,
-  smallOverMclPct: 7.3,
-  largeOverMclCount: 632,
-  largeWithFullResults: 4129,
-  mediumOverMclCount: 382,
-  mediumWithFullResults: 4427,
-  smallOverMclCount: 50,
-  smallWithFullResults: 684,
-  pwsWithFullResults: 9240,
-  samplingLocationsApprox: 24050,
-  dataShareOfExpectedPct: 95,
-  /** Aggregate PFOS/PFOA rates across size tiers (sum of over-MCL / sum of full sets) */
-  pfosOverallOverMclPct: 8.9,
-  pfoaOverallOverMclPct: 8.0,
-  /** Plain Water / UCMR5: share of tested systems with any PFAS ≥ MRL */
-  nationalAnyPfasDetectionPct: 34,
-  systemsTestedApprox: 10252,
-  systemsWithDetectionApprox: 3528,
-  confidence: "disclosed" as Confidence,
-};
-
-export type SizeTierRow = {
-  size: "Large (>10k)" | "Medium (3.3–10k)" | "Small (<3.3k)" | "Weighted national";
-  shortLabel: string;
-  overMclPct: number;
-  overMclCount: number | null;
-  withFullResults: number | null;
-  note: string;
-  confidence: Confidence;
-};
-
-/** Unique PWSs with ≥1 location average above any NPDWR PFAS MCL (Table 4 footer). */
-export const SIZE_TIER_OVER_MCL: SizeTierRow[] = [
-  {
-    size: "Large (>10k)",
-    shortLabel: "Large",
-    overMclPct: 15.3,
-    overMclCount: 632,
-    withFullResults: 4129,
-    note: "Census of systems serving >10,000",
-    confidence: "disclosed",
-  },
-  {
-    size: "Medium (3.3–10k)",
-    shortLabel: "Medium",
-    overMclPct: 8.6,
-    overMclCount: 382,
-    withFullResults: 4427,
-    note: "All systems serving 3,300–10,000 (UCMR medium)",
-    confidence: "disclosed",
-  },
-  {
-    size: "Small (<3.3k)",
-    shortLabel: "Small",
-    overMclPct: 7.3,
-    overMclCount: 50,
-    withFullResults: 684,
-    note: "Representative sample of systems <3,300",
-    confidence: "disclosed",
-  },
-  {
-    size: "Weighted national",
-    shortLabel: "National",
-    overMclPct: 8.0,
-    overMclCount: null,
-    withFullResults: null,
-    note: "SDWIS-weighted estimate across size classes",
-    confidence: "disclosed",
-  },
-];
-
-export type ContaminantMclRow = {
-  contaminant: string;
-  mclLabel: string;
-  mclUgL: number | null;
-  largePct: number;
-  mediumPct: number;
-  smallPct: number;
-  largeCount: number;
-  mediumCount: number;
-  smallCount: number;
-  overallPct: number;
-  confidence: Confidence;
-};
-
-export const CONTAMINANT_OVER_MCL: ContaminantMclRow[] = [
-  {
-    contaminant: "PFOS",
-    mclLabel: "4.0 ppt",
-    mclUgL: 0.004,
-    largePct: 12.0,
-    mediumPct: 6.4,
-    smallPct: 6.0,
-    largeCount: 497,
-    mediumCount: 282,
-    smallCount: 41,
-    overallPct: 8.9,
-    confidence: "disclosed",
-  },
-  {
-    contaminant: "PFOA",
-    mclLabel: "4.0 ppt",
-    mclUgL: 0.004,
-    largePct: 10.9,
-    mediumPct: 5.7,
-    smallPct: 4.4,
-    largeCount: 452,
-    mediumCount: 253,
-    smallCount: 30,
-    overallPct: 8.0,
-    confidence: "disclosed",
-  },
-  {
-    contaminant: "PFHxS",
-    mclLabel: "10 ppt",
-    mclUgL: 0.01,
-    largePct: 1.0,
-    mediumPct: 0.5,
-    smallPct: 0.6,
-    largeCount: 40,
-    mediumCount: 20,
-    smallCount: 4,
-    overallPct: 0.7,
-    confidence: "disclosed",
-  },
-  {
-    contaminant: "Hazard Index",
-    mclLabel: "HI = 1",
-    mclUgL: null,
-    largePct: 1.1,
-    mediumPct: 0.6,
-    smallPct: 0.6,
-    largeCount: 44,
-    mediumCount: 25,
-    smallCount: 4,
-    overallPct: 0.8,
-    confidence: "disclosed",
-  },
-  {
-    contaminant: "PFNA",
-    mclLabel: "10 ppt",
-    mclUgL: 0.01,
-    largePct: 0.1,
-    mediumPct: 0.1,
-    smallPct: 0.0,
-    largeCount: 3,
-    mediumCount: 6,
-    smallCount: 0,
-    overallPct: 0.1,
-    confidence: "disclosed",
-  },
-  {
-    contaminant: "HFPO-DA (GenX)",
-    mclLabel: "10 ppt",
-    mclUgL: 0.01,
-    largePct: 0.05,
-    mediumPct: 0.02,
-    smallPct: 0.0,
-    largeCount: 2,
-    mediumCount: 1,
-    smallCount: 0,
-    overallPct: 0.03,
-    confidence: "disclosed",
-  },
-];
-
-export type CoOccurrenceRow = {
-  minUniquePfas: number;
-  samplingLocations: number;
-  uniquePws: number;
-};
-
-/** Table 5 — locations / PWSs with N or more unique PFAS ≥ MRL (Jan 2026). */
-export const CO_OCCURRENCE: CoOccurrenceRow[] = [
-  { minUniquePfas: 1, samplingLocations: 6408, uniquePws: 3539 },
-  { minUniquePfas: 2, samplingLocations: 4225, uniquePws: 2376 },
-  { minUniquePfas: 3, samplingLocations: 3137, uniquePws: 1842 },
-  { minUniquePfas: 4, samplingLocations: 2289, uniquePws: 1405 },
-  { minUniquePfas: 5, samplingLocations: 1597, uniquePws: 992 },
-  { minUniquePfas: 6, samplingLocations: 1083, uniquePws: 687 },
-  { minUniquePfas: 7, samplingLocations: 671, uniquePws: 427 },
-  { minUniquePfas: 8, samplingLocations: 336, uniquePws: 222 },
-  { minUniquePfas: 9, samplingLocations: 89, uniquePws: 68 },
-  { minUniquePfas: 10, samplingLocations: 21, uniquePws: 18 },
-];
-
-/** Share of locations with ≥1 PFAS ≥ MRL that also have ≥2 (EPA narrative: 66%). */
-export const CO_OCCURRENCE_MIXTURE_SHARE_PCT = 66;
-
-export type StateOccurrenceRow = {
-  state: string;
-  abbr: string;
-  tested: number;
-  detected: number;
-  detectionRatePct: number;
-  confidence: Confidence;
-};
-
-/**
- * State systems with ≥1 PFAS ≥ UCMR MRL (Plain Water Data / EPA UCMR5 files).
- * Top and bottom tails for concentration storytelling; full top-20 by rate among
- * states with ≥50 systems tested.
- */
-export const STATE_OCCURRENCE: StateOccurrenceRow[] = [
-  { state: "New Jersey", abbr: "NJ", tested: 264, detected: 172, detectionRatePct: 65.2, confidence: "estimated" },
-  { state: "Connecticut", abbr: "CT", tested: 63, detected: 40, detectionRatePct: 63.5, confidence: "estimated" },
-  { state: "Massachusetts", abbr: "MA", tested: 263, detected: 143, detectionRatePct: 54.4, confidence: "estimated" },
-  { state: "South Carolina", abbr: "SC", tested: 164, detected: 90, detectionRatePct: 54.9, confidence: "estimated" },
-  { state: "Texas", abbr: "TX", tested: 1147, detected: 610, detectionRatePct: 53.2, confidence: "estimated" },
-  { state: "Rhode Island", abbr: "RI", tested: 29, detected: 15, detectionRatePct: 51.7, confidence: "estimated" },
-  { state: "North Carolina", abbr: "NC", tested: 287, detected: 143, detectionRatePct: 49.8, confidence: "estimated" },
-  { state: "Delaware", abbr: "DE", tested: 35, detected: 17, detectionRatePct: 48.6, confidence: "estimated" },
-  { state: "Florida", abbr: "FL", tested: 402, detected: 190, detectionRatePct: 47.3, confidence: "estimated" },
-  { state: "Pennsylvania", abbr: "PA", tested: 389, detected: 173, detectionRatePct: 44.5, confidence: "estimated" },
-  { state: "Minnesota", abbr: "MN", tested: 196, detected: 87, detectionRatePct: 44.4, confidence: "estimated" },
-  { state: "Ohio", abbr: "OH", tested: 346, detected: 141, detectionRatePct: 40.8, confidence: "estimated" },
-  { state: "Alabama", abbr: "AL", tested: 306, detected: 117, detectionRatePct: 38.2, confidence: "estimated" },
-  { state: "California", abbr: "CA", tested: 694, detected: 231, detectionRatePct: 33.3, confidence: "estimated" },
-  { state: "New York", abbr: "NY", tested: 332, detected: 98, detectionRatePct: 29.5, confidence: "estimated" },
-  { state: "Illinois", abbr: "IL", tested: 487, detected: 123, detectionRatePct: 25.3, confidence: "estimated" },
-  { state: "Michigan", abbr: "MI", tested: 318, detected: 44, detectionRatePct: 13.8, confidence: "estimated" },
-  { state: "Utah", abbr: "UT", tested: 129, detected: 16, detectionRatePct: 12.4, confidence: "estimated" },
-  { state: "Arkansas", abbr: "AR", tested: 172, detected: 10, detectionRatePct: 5.8, confidence: "estimated" },
-  { state: "Mississippi", abbr: "MS", tested: 238, detected: 9, detectionRatePct: 3.8, confidence: "estimated" },
-  { state: "Hawaii", abbr: "HI", tested: 45, detected: 2, detectionRatePct: 4.4, confidence: "estimated" },
-];
-
-/** Concentration of detections: cumulative share among listed high-volume states. */
-export type ConcentrationPoint = {
-  rank: number;
-  label: string;
-  cumulativeDetectedSharePct: number;
-  cumulativeTestedSharePct: number;
-};
-
-export const DETECTION_CONCENTRATION: ConcentrationPoint[] = (() => {
-  const ranked = [...STATE_OCCURRENCE]
-    .filter((s) => s.tested >= 100)
-    .sort((a, b) => b.detected - a.detected);
-  const totalDetected = ranked.reduce((s, r) => s + r.detected, 0);
-  const totalTested = ranked.reduce((s, r) => s + r.tested, 0);
-  let cumDet = 0;
-  let cumTest = 0;
-  return ranked.slice(0, 12).map((r, i) => {
-    cumDet += r.detected;
-    cumTest += r.tested;
-    return {
-      rank: i + 1,
-      label: r.abbr,
-      cumulativeDetectedSharePct: Math.round((1000 * cumDet) / totalDetected) / 10,
-      cumulativeTestedSharePct: Math.round((1000 * cumTest) / totalTested) / 10,
-    };
-  });
-})();
-
-export type MclThresholdRow = {
-  compound: string;
-  mclPpt: number;
-  role: string;
-};
-
-export const MCL_THRESHOLDS: MclThresholdRow[] = [
-  { compound: "PFOA", mclPpt: 4.0, role: "Individual MCL (April 2024 NPDWR)" },
-  { compound: "PFOS", mclPpt: 4.0, role: "Individual MCL (April 2024 NPDWR)" },
-  { compound: "PFHxS", mclPpt: 10, role: "Individual MCL; under reconsideration" },
-  { compound: "PFNA", mclPpt: 10, role: "Individual MCL; under reconsideration" },
-  { compound: "HFPO-DA (GenX)", mclPpt: 10, role: "Individual MCL; under reconsideration" },
-  { compound: "Hazard Index", mclPpt: 1, role: "Mixture MCL (unitless HI); under reconsideration" },
-];
+  "Sources: EPA UCMR 5 data summary (July 2026) and occurrence data. Detection shares are counted from the raw results, excluding lithium.";

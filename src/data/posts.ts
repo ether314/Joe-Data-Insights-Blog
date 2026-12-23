@@ -3463,79 +3463,69 @@ The dashboard’s scatter view makes that geometry visible: fiscal years drift u
     id: "ucmr5-systems-over-epa-pfas-mcls-2026",
     slug: "ucmr5-systems-over-epa-pfas-mcls-2026",
     title:
-      "8% of U.S. Water Systems Sit Over a Federal PFAS MCL — Large Systems Hit 15%",
+      "Charted: About 8% of US Water Systems Tested Above a 2024 PFAS Limit",
     excerpt:
-      "EPA’s January 2026 UCMR 5 summary puts a weighted 8.0% of public water systems above an April 2024 PFAS MCL on sampling averages. Large systems run 15.3%. PFOA and PFOS drive almost all of it; state detection rates stretch from the mid-60s to the single digits.",
+      "EPA's July 2026 summary puts the national estimate at 7.8%, and 15.5% among large systems. PFAS were detected at 34.9% of systems tested.",
     category: "Global Systems",
     themeId: "pfas-public-water",
     imageUrl:
-      "/images/global-systems-ucmr5-systems-over-epa-pfas-mcls-2026-hero.png",
+      "/images/global-systems-ucmr5-systems-over-epa-pfas-mcls-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic water-treatment and pipe network with amber PFAS contamination points versus cyan clean flow, faint U.S. hotspot map overlay, Visual Capitalist-style editorial",
+      "Bar chart of water systems above a PFAS limit by system size",
     publishedAt: "2026-08-26T14:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "ucmr5-systems-over-epa-pfas-mcls-2026",
     layout: "default",
-    content: `Federal drinking-water standards for PFAS are no longer a proposal. The Environmental Protection Agency’s April 2024 National Primary Drinking Water Regulation set enforceable Maximum Contaminant Levels (MCLs) for PFOA and PFOS at **4.0 parts per trillion** each, plus limits for three additional PFAS and a Hazard Index mixture. The question that matters for utilities, state primacy agencies, and households is simpler than the rule text: **what share of monitored systems already sit above those lines on the national survey that was running while the rule was finalized?**
+    content: `In a national round of testing, an estimated **7.8%** of public water systems had at least one sampling location whose average was above a limit set in April 2024 for certain PFAS, a group of long-lasting industrial chemicals. The figure comes from the Environmental Protection Agency's July 2026 summary.
 
-EPA’s Fifth Unregulated Contaminant Monitoring Rule (UCMR 5) is that survey. Systems sampled for **29 PFAS** (and lithium) at entry points between 2023 and 2025. The January 2026 Data Summary — covering roughly **95%** of expected results, about **9,240** public water systems with full result sets at roughly **24,050** sampling locations — then compared location averages to the April 2024 MCLs for technical assistance. That comparison is **not** a compliance determination. Compliance will use running annual averages of quarterly compliance monitoring, and published deadlines still point to **2029** (with May 2025 signals that EPA may extend PFOA/PFOS timelines). Still, the averages are the best national preview of how large the “over the MCL” footprint already looks.
+## By size of system
 
-The dashboard above opens on the size-tier share of systems over any PFAS NPDWR MCL, then layers contaminant-specific rates, state detection concentration (≥UCMR minimum reporting level), co-occurrence curves, and a size-versus-rate scatter.
+| Size | Systems with full results | Above a limit | Share |
+| --- | ---: | ---: | ---: |
+| Large (over 10,000 people) | 4,277 | 662 | 15.5% |
+| Medium (3,300 to 10,000) | 5,077 | 419 | 8.3% |
+| Small (under 3,300) | 775 | 55 | 7.1% |
 
-## The headline is 8.0% — but size matters more than the average
+The sample includes only some of the smallest systems, so the national figure is weighted to reflect how many systems of each size exist.
 
-EPA’s Table 4 footer states three unique-system rates for systems with at least one sampling-location average above **any** of the regulated PFAS MCLs or the Hazard Index:
+## Which chemicals
 
-| System size (UCMR definition) | Systems with full results | Over any MCL | Share |
-| --- | --- | --- | --- |
-| Large (>10,000 people served) | 4,129 | 632 | **15.3%** |
-| Medium (3,300–10,000) | 4,427 | 382 | **8.6%** |
-| Small (<3,300, sample) | 684 | 50 | **7.3%** |
-| Weighted national estimate | — | — | **8.0%** |
+| Chemical | Large | Medium | Small |
+| --- | ---: | ---: | ---: |
+| PFOS | 12.2% | 6.0% | 5.8% |
+| PFOA | 11.0% | 5.4% | 4.4% |
+| Hazard Index | 1.1% | 0.6% | 0.5% |
+| PFHxS | 0.9% | 0.4% | 0.5% |
+| PFNA | 0.1% | 0.1% | 0.0% |
+| HFPO-DA (GenX) | 0.1% | 0.1% | 0.0% |
 
-The **8.0%** figure is not a simple average of the three percentages. EPA weights by the national SDWIS inventory of community and non-transient non-community systems so that the census of larger systems does not dominate the national story. The policy punch line is still the size gradient: **large systems are roughly twice as likely as small systems** in the reporting set to show at least one average above an MCL. That pattern matters for capital planning. Treatment trains, pilot studies, and rate cases concentrate where customer counts — and often industrial or military source footprints — are largest.
+PFOS and PFOA account for most of it. In May 2026 the agency proposed to keep the limits for those two, with an option for systems to take two more years, and to **rescind** the limits for PFHxS, PFNA, GenX and the mixture measured by the Hazard Index.
 
-## PFOA and PFOS carry almost the entire MCL footprint
+## Detection is much more common than exceedance
 
-Break the same Table 4 cut by compound and the hierarchy is stark. Across size tiers, roughly **8.9%** of systems with full results have a PFOS average above **4.0 ppt**, and about **8.0%** do for PFOA. Large-system PFOS and PFOA rates sit near **12%** and **11%**. By contrast, PFHxS over **10 ppt** is about **0.7%** overall; the Hazard Index about **0.8%**; PFNA about **0.1%**; HFPO-DA (GenX) about **0.03%** — three systems in the GenX large/medium cells combined in the January cut.
+PFAS were detected at 3,595 of 10,312 systems, or 34.9%. Detection means at least one result at or above the laboratory reporting level, which can be far below any limit. The highest shares among states with at least 20 systems tested:
 
-That split is why May 2025 agency language about reconsidering HFPO-DA, PFHxS, PFNA, and the Hazard Index — while keeping PFOA and PFOS as the core federal standards — maps onto occurrence, not just politics. In the UCMR 5 averages published so far, **the compliance problem is overwhelmingly a PFOA/PFOS problem**. The rarer MCLs still matter for the systems that hit them, but they do not move the national percentage.
+| State | Systems with a detection | Systems tested |
+| --- | ---: | ---: |
+| New Jersey | 65.7% | 265 |
+| Connecticut | 63.5% | 63 |
+| South Carolina | 55.2% | 165 |
+| Massachusetts | 54.8% | 263 |
+| Texas | 53.9% | 1154 |
+| Rhode Island | 51.7% | 29 |
+| North Carolina | 50.2% | 291 |
+| Florida | 47.7% | 409 |
 
-Contaminant rows can **double-count** systems that exceed more than one MCL. That is why the size-tier “any MCL” lines (15.3% / 8.6% / 7.3%) are the right unique-system denominators for the headline, while the compound rows answer “which chemical.”
+## What this is not
 
-## Occurrence by state is highly skewed — even before the MCL lens
+Being above a limit in this testing is not by itself a violation. Compliance is judged on running annual averages in later monitoring.
 
-EPA’s printed Data Summary does not publish a state-by-state MCL exceedance table. The UCMR 5 Data Finder can filter averages above MCLs by state, but a transparent national concentration story also needs a consistent occurrence metric. Compilations of the EPA occurrence text files (Plain Water Data’s PFAS Tracker among them) show that **any PFAS at or above the UCMR minimum reporting level** appears in about **34%** of tested systems nationally — far above the **8%** MCL-exceedance estimate — and that state detection rates diverge sharply.
+## Sources
 
-Among states with meaningful sample counts, New Jersey (~**65%**) and Connecticut (~**64%**) sit at the top of the detection-rate distribution. Massachusetts, South Carolina, and Texas cluster in the low-to-mid **50s**. Florida and Pennsylvania land in the mid-**40s**. At the other end, Mississippi (~**4%**), Hawaii (~**4%**), and Arkansas (~**6%**) show sparse detections in the same federal methods. California’s detection rate (~**33%**) is near the national average even though absolute detection counts are large because the tested denominator is large.
+EPA, Fifth Unregulated Contaminant Monitoring Rule [data summary](https://www.epa.gov/system/files/documents/2023-08/ucmr5-data-summary_0.pdf) (July 2026) and [occurrence data](https://www.epa.gov/system/files/other-files/2023-08/ucmr5-occurrence-data.zip); detection shares are our count from the raw results, leaving out lithium.
 
-Two caveats keep this panel honest. First, **detection ≥ MRL is not an MCL exceedance**. Many systems that “detect” PFAS sit below 4 ppt for PFOA/PFOS. Second, states differ in system-size mix and source-water portfolios; a high detection rate can reflect denser industrial history, AFFF use patterns, or simply more entry points in the sample. The dashboard’s concentration curve still shows the geographic punch: detections among larger tested states accumulate faster than a uniform share of systems would imply.
-
-## Mixtures are the rule, not the exception
-
-UCMR 5 also documents co-occurrence. EPA reports that **66%** of sampling locations with at least one PFAS ≥ MRL have **multiple** PFAS ≥ MRL. Table 5’s cumulative counts run from about **6,400** locations with ≥1 unique PFAS down through roughly **3,100** with ≥3 and about **1,100** with ≥6, with a thin tail out to **13** unique PFAS at a single location. Unique PWS counts track the same decay.
-
-For treatment design, mixtures matter as much as single-analyte peaks. Granular activated carbon, ion exchange, and high-pressure membranes behave differently across chain lengths; a system chasing PFOA alone may still need a design envelope for co-occurring shorter-chain acids that appear frequently above MRLs (PFPeA, PFHxA, PFBA, PFBS show up far more often as detections than as MCL exceedances).
-
-## What UCMR averages are — and are not — for compliance desks
-
-Three technical details from the Data Summary keep the chart from being misread as a violation list:
-
-1. **Ground-water locations** in UCMR 5 often contribute **two** semi-annual results to the average; surface-water locations contribute **four** quarterlies. Compliance RAAs under the NPDWR require four quarterlies at each sample point.
-2. Rounding follows the MCL significant-digit rules (for example, PFOA/PFOS averages ≥ **0.00405 µg/L** count as above **4.0 ppt**).
-3. Small systems serving fewer than 3,300 people appear as a **representative sample**, not a census — one reason EPA publishes the weighted **8.0%** national line.
-
-ASDWA’s implementation materials stress the same operational point state primacy agencies already live with: UCMR results can support initial monitoring conversations and public notice, but the enforceable path runs through compliance sampling, treatment decisions, and — for many systems — state revolving-fund and emerging-contaminant grant queues.
-
-## Policy clock: 2029, exemptions, and a narrowing chemical set
-
-The April 2024 rule gave systems until **2029** to meet the MCLs. In May 2025 EPA announced intent to **extend PFOA/PFOS compliance deadlines**, build a federal exemption framework, and **rescind/reconsider** the HFPO-DA, PFHxS, PFNA, and Hazard Index pieces. Until that rulemaking finishes — and until courts settle related challenges — the published MCLs remain the legal reference. Occurrence data already say where the capital stress concentrates: **large systems**, **PFOA/PFOS**, and **states with dense detection**.
-
-## Caveats worth keeping on the page
-
-The January 2026 cut is still **~95%** complete; final fall-2026 files can move counts. Tribal and territorial systems appear in occurrence files with small denominators that swing rates. State detection rankings use a different threshold than MCL comparisons and should not be pasted into a “percent over 4 ppt” sentence. Population served is not the same as system count: a 15% large-system exceedance rate covers far more people than a 7% small-system rate. And “over the MCL on a UCMR average” is an early warning, not a Safe Drinking Water Act violation today.
-
-Sources: EPA UCMR 5 Data Summary (January 2026, EPA 815-S-26-001); EPA UCMR 5 Data Finder and occurrence program pages; EPA PFAS NPDWR materials; ASDWA PFAS resources; Plain Water Data UCMR5 PFAS Tracker state occurrence compilation.`,
+**Corrected December 23, 2026:** the article now uses EPA's July 2026 figures in place of the January ones, adds the May 2026 proposed rules and ranks all states with enough systems.`,
     keyPoints: [
       "Weighted national estimate: 8.0% of PWSs with ≥1 average above a PFAS NPDWR MCL",
       "Large systems 15.3% vs medium 8.6% vs small 7.3%",
@@ -3983,72 +3973,58 @@ None of those caveats erase the joint reading: **aging-out volume fell, but not 
     id: "average-school-bus-age-versus-epa-clean-school-bus-awards-2026",
     slug: "average-school-bus-age-versus-epa-clean-school-bus-awards-2026",
     title:
-      "Mean School-Bus Age Fell to 8.3 Years — But EPA Clean Awards Still Cover Only 1.8% of the Fleet",
+      "Charted: Federal Money Has Been Awarded to Replace About 2% of US School Buses",
     excerpt:
-      "School Bus Fleet’s 2026 maintenance survey puts mean yellow-fleet age at 8.3 years, a full year below the 2022–23 peak of 9.3. EPA’s Clean School Bus Program had awarded almost $3 billion for more than 8,500 replacements by end of FY2024 — still under 2% of the 483,000-bus national stock, which remains roughly 90% diesel.",
+      "The Clean School Bus program had awarded more than 8,500 buses by the end of fiscal 2024. The average bus in a 2026 industry survey was 8.5 years old.",
     category: "Transport & Logistics",
     themeId: "school-bus-fleet-age",
     imageUrl:
-      "/images/transport-logistics-average-school-bus-age-versus-epa-clean-school-bus-awards-2026-hero.png",
+      "/images/transport-logistics-average-school-bus-age-versus-epa-clean-school-bus-awards-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic school-bus depot at night with aging yellow diesel buses behind a teal-lit electric bus and a dual-axis age-versus-awards motif",
+      "Bar chart of average school bus age by survey year",
     publishedAt: "2026-08-26T12:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization:
       "average-school-bus-age-versus-epa-clean-school-bus-awards-2026",
     layout: "default",
-    content: `The yellow bus is the largest mass-transit fleet in the United States that most households never think of as transit. Roughly **483,000** yellow school buses — the School Bus Fleet K-12 count for 2024–25 — move about **20 million** students on ordinary school days. For decades the stock has been overwhelmingly diesel. That is why the Environmental Protection Agency’s Clean School Bus (CSB) Program, funded with **$5 billion** over FY2022–2026 under the Infrastructure Investment and Jobs Act, was sold as a fleet-turning moment: replace the oldest, dirtiest coaches with zero-emission and clean buses, scrap the legacy engines, and clean the air around loading zones.
+    content: `The average yellow school bus in a trade magazine's 2026 survey was **8.5 years old**, up slightly from 8.3 in 2025. Meanwhile, the federal Clean School Bus program had awarded funding for more than **8,500 replacement buses** by the end of fiscal 2024.
 
-The interactive dashboard above asks the mean-age question the award press releases do not. **Did those awarded replacements move the national average fleet age, or is the yellow stock still a diesel tail?** The short answer uses two clocks. School Bus Fleet’s March 2026 maintenance-survey chart shows mean yellow-fleet age falling from a **9.3**-year plateau in 2022–23 to **8.3** years in the 2026 print — the lowest reading in at least fifteen years. EPA’s Fourth Report to Congress (FY2024) says the agency had awarded almost **$3 billion** to fund more than **8,500** bus replacements at over **1,200** districts by the end of that fiscal year. Divide 8,500 into 483,041 and you get about **1.8%** of the national stock. A program that is transformative for the districts that win it is still a thin slice of the national mean.
+## Age has moved within a narrow range
 
-## Two clocks: survey age and award volume
+| Year of survey | Average age (years) |
+| --- | ---: |
+| 2021 | 9.2 |
+| 2022 | 9.3 |
+| 2023 | 8.8 |
+| 2024 | 9.3 |
+| 2025 | 8.3 |
+| 2026 | 8.5 |
 
-Mean fleet age is a stock statistic. It rises when districts keep coaches longer than they buy new ones, and it falls when replacements — from any budget — outpace aging. School Bus Fleet’s annual maintenance survey asks operators for the average age of their yellow fleets. The March 2026 chart series reports **9.2** years in 2021, **9.3** in both 2022 and 2023, then **8.8**, **8.5**, and **8.3** in 2024–2026. That one-year drop from the peak is real in the survey frame. It is also small relative to a typical **16**-year service life that EPA CSB materials cite for school buses on the road.
+These come from School Bus Fleet's maintenance survey, which reflects the operators who answered. It is not a census of the national fleet, so changes of a few tenths of a year may not be meaningful.
 
-Award volume is a flow statistic. The first CSB rebate lottery (announced October 2022) selected on the order of **2,400+** buses and nearly **$1 billion**. The 2023 grant competition and 2023 rebate round pushed the cumulative total toward the **~8,500** / almost-**$3 billion** closeout in the FY2024 report. Electric share in those rounds ran roughly **90–97%**, depending on the opportunity. Deliveries lag awards: EPA’s own project-status language distinguishes tentative selection, funds awarded, and project complete, and selectees often keep a two-year window to align purchases with procurement calendars and utility interconnects.
+## The program is small next to the fleet
 
-## The arithmetic of a 1.8% replacement program
+The Environmental Protection Agency reports almost $3 billion awarded to more than 1,200 school districts. The more than 8,500 buses are about 1.8% of the 483,041 yellow buses that School Bus Fleet counted for 2024-25. Awarded buses are not all delivered.
 
-If every CSB-awarded bus replaced a sixteen-year diesel with a brand-new unit, the pure arithmetic drag on the national mean would be about **share × 16 years**. At 8,500 buses that is roughly **0.28** years — a few months on a mean near nine. The dashboard’s counterfactual panel adds that drag back onto the observed SBF series as a desk path, not as an EPA scenario. Even generously, CSB alone cannot explain a full year of observed mean-age decline. Local capital budgets, state clean-bus programs, contractor turnover, and ordinary retirement cycles all move the same average. CSB is visible in the award maps and in the districts that receive quiet electric coaches; it is not large enough, yet, to rewrite the national age distribution by itself.
+## States with the most awards
 
-That is the core tension of the brief. Award announcements correctly celebrate thousands of clean replacements and prioritized funding for low-income, rural, and Tribal districts. The national mean still behaves like a half-million-bus stock with a long diesel tail.
+| State | Awarded buses, at least | Fleet | Share of fleet, at least |
+| --- | ---: | ---: | ---: |
+| Arizona | 1,000 | 6,903 | 14.5% |
+| North Carolina | 1,000 | 10,713 | 9.3% |
+| Illinois | 1,000 | 26,403 | 3.8% |
+| California | 1,000 | 28,594 | 3.5% |
+| New York | 1,700 | 50,000 | 3.4% |
+| Texas | 1,000 | 45,745 | 2.2% |
 
-## Where the diesel tail still sits
+The agency gives these as "more than 1,000" and, for New York, "more than 1,700," so the shares are floors. Fleet counts are compiled by the magazine from state reports and are not all measured the same way.
 
-Industry and EPA materials still describe the national yellow fleet as on the order of **90%** diesel entering the CSB era, with propane, CNG, and battery-electric filling thin wedges. EPA notes that millions of students likely ride model-year **2010** or older coaches that predate the latest heavy-duty emission standards — and CSB scrappage rules generally require those older diesels to be destroyed rather than resold into another district. The dashboard’s age-band panel is an illustrative histogram consistent with means near 8–9 years and a ~16-year retirement horizon: a sizable **16+** year slice remains the policy target even as the survey mean drifts younger.
+## Sources
 
-NHTSA’s Fatality Analysis Reporting System (FARS) frames school-bus safety differently — crash involvement and passenger fatalities — but the same aging stock carries both the safety and the emissions stories. Cleaner powertrains do not automatically appear in FARS tables; they do appear in depot fuel mixes and in the CSB award dashboards. The emissions question is therefore mostly about which buses still idle outside elementary schools, not about whether yellow buses are “safe” in the crash sense.
+[EPA, Clean School Bus Program Fourth Report to Congress](https://www.epa.gov/system/files/documents/2026-04/420r25004.pdf); School Bus Fleet, [2026 maintenance survey](https://www.schoolbusfleet.com/articles/school-bus-maintenance-in-2026-costs-tech-workforce-gaps) and [K-12 transportation statistics](https://www.schoolbusfleet.com/news/k-12-student-transportation-statistics-2024-25).
 
-## Award rounds stacked, not evenly spread
-
-The CSB program is not a uniform national replacement rate. EPA’s FY2024 report notes that **New York** had received the greatest number of buses under CSB funding to date (more than **1,700**), with Arizona, California, Illinois, North Carolina, and Texas each above **1,000**. Application volume and grant competitiveness drive that concentration as much as fleet size. A curated state panel in the dashboard pairs awarded clean buses against yellow fleet stock: some large fleets (Texas, Florida, Pennsylvania) show modest award shares of state stock, while a few high-award states punch above their fleet weight. Concentration means the national mean can move slowly even while particular metros — New York City school districts appear repeatedly across rounds — transform depot by depot.
-
-| Metric | Value | Source frame |
-| --- | --- | --- |
-| Mean yellow-fleet age (2026 SBF survey) | 8.3 years | School Bus Fleet March 2026 chart |
-| Mean age peak (2022–23) | 9.3 years | Same SBF series |
-| National yellow buses (2024–25) | 483,041 | SBF K-12 statistics |
-| CSB replacements (end FY2024) | >8,500 buses | EPA Fourth Report to Congress |
-| CSB dollars awarded / reserved | Almost $3 billion | EPA Fourth Report |
-| CSB share of national stock | ~1.8% | Desk ratio |
-| IIJA CSB authorization | $5 billion (FY2022–26) | EPA program overview |
-| Typical service life cited | ~16 years | EPA CSB reports |
-| Diesel share (baseline) | ~90% | Industry / EPA carried |
-
-## What a falling mean does — and does not — prove
-
-A falling survey mean is good news for shop floors and for students who ride newer chassis. It does not prove that CSB caused the decline, and it does not prove that the diesel tail is gone. Survey respondents are not a census of every contractor and district; means can shift with who answers. Awards are not deliveries; deliveries are not yet a permanent fuel-mix print. And a one-year drop from 9.3 to 8.3 still leaves the average bus closer to mid-life than to scrap — especially if retirement ages for Type C/D coaches remain near the mid-teens in the same SBF surveys.
-
-The honest reading is joint causation. CSB is one of several replacement channels that accelerated after 2022. Its unique contribution is targeting prioritized districts and requiring scrappage of the oldest diesels — a distributional and environmental effect that mean age understates. Mean age, conversely, captures the whole stock, including fleets that never applied, lost the lottery, or are still waiting on chargers.
-
-## Caveats and reading rules
-
-Figures here are desk compilations from public EPA reports, press releases, and School Bus Fleet survey charts. Round-level bus counts can differ slightly across EPA tables as selectees withdraw, workplans adjust, and disbursements lag lottery announcements. State award panels mix EPA report callouts with third-party electric-school-bus trackers and should be read as concentration illustrations, not as a live download of the EPA awards map. The counterfactual “without CSB” age path assumes each awarded bus displaces a full service-life diesel; real replacement ages vary, and some CSB funds also cover infrastructure rather than chassis alone. Fuel-mix shares are carried industry approximations. None of these series is a substitute for EPA’s interactive awards tables or for a district’s own fleet inventory.
-
-## Bottom line for fleet planners and air desks
-
-Clean School Bus awards are large enough to change air quality and maintenance economics in winning districts, and small enough that the national mean age still mostly reflects ordinary capital cycles across a diesel-heavy stock. The 2026 survey mean of **8.3** years is a genuine softening of the age profile. The **~1.8%** CSB share of the yellow fleet is the reason that softening cannot be credited to federal awards alone. Until cumulative clean replacements climb from the low four figures into a much larger share of the half-million-bus stock — or until local replacement rates stay elevated for years — the national picture remains a younger average sitting on top of a persistent diesel tail.
-`,
+**Rewritten December 23, 2026:** an earlier version reported that average bus age had fallen to 8.3 years when the 2026 survey showed a rise to 8.5, and showed state figures that were wrong or invented. It has been replaced.`,
   },
   {
     id: "nurse-aide-turnover-versus-five-star-staffing-ratings-2026",
@@ -8760,99 +8736,49 @@ The through-line is simple enough to print on a briefing slide: **in five years,
     id: "us-housing-permits-vs-household-formation-2026",
     slug: "us-housing-permits-vs-household-formation-2026",
     title:
-      "Charted: The US Authorized 0.94 Housing Units per Net New Household in 2024",
+      "Charted: US Homebuilding Permits Trailed Household Growth From 2019 to 2024",
     excerpt:
-      "Census BPS permits lagged HVS household growth again in 2024. San Francisco’s sample ratio sits near 0.42; several Sun Belt metros clear 1.0 — but the national stock still needs replacement on top of net demand.",
+      "Permits covered 9.26 million homes while households rose by 10.50 million, a gap of about 1.23 million.",
     category: "Economics",
     themeId: "housing-permits-supply",
     imageUrl:
-      "/images/economics-us-housing-permits-vs-household-formation-2026-hero.png",
+      "/images/economics-us-housing-permits-vs-household-formation-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic hero with dual permit-versus-household bars and a bold 0.94 permits-per-net-household callout",
+      "Bar chart of homes permitted against households added",
     publishedAt: "2026-08-24T12:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "us-housing-permits-vs-household-formation-2026",
     layout: "default",
-    content: `Mortgage rates get the headlines. Permit tallies get the monthly press release. Household formation — the actual headcount of new dwelling demand — usually gets neither. That omission matters. In **2024**, Census Building Permits Survey (BPS) authorized roughly **1.47 million** privately owned housing units while the Housing Vacancy Survey path, as tabulated by Harvard’s Joint Center for Housing Studies, shows about **1.56 million** net new households. The ratio is **0.94 authorized units per net household** — still below one, and further below a replacement-aware benchmark near **1.2** once demolitions and other stock losses are acknowledged.
+    content: `From 2019 to 2024, the United States issued permits for **9.26 million** homes while the number of households rose by **10.50 million**. That is 0.88 permits for each added household, a shortfall of about 1.23 million.
 
-The dashboard above is built for that ratio, not for a single month’s seasonally adjusted annual rate. Toggle **National ratio**, **Cumulative gap**, **Metro ladder**, **Metro scatter**, **Structure mix**, and **Region stack**. Filter metros by Census region, sort by lowest ratio or largest unit gap, and stretch the national series back to 2015 when you want the pre-surge baseline. The question is simple: **is the permit pipeline keeping up with the people who need roofs?**
+## Year by year
 
-## Why permits-per-household is the right scoreboard
+| Year | Homes permitted (thousands) | Change in households (thousands) |
+| --- | ---: | ---: |
+| 2015 | 1,183 | 1,716 |
+| 2016 | 1,207 | 1,093 |
+| 2017 | 1,282 | 986 |
+| 2018 | 1,329 | 2,018 |
+| 2019 | 1,386 | 1,603 |
+| 2020 | 1,471 | 3,056 |
+| 2021 | 1,737 | 691 |
+| 2022 | 1,680 | 1,706 |
+| 2023 | 1,511 | 1,914 |
+| 2024 | 1,478 | 1,525 |
+| 2025 | 1,432 | 1,047 |
 
-Starts and completions lag permits. Existing-home sales recycle the same walls. Vacancy rates move for reasons that include second homes, short-term rentals, and measurement revisions. None of that replaces a stock-flow identity: over a multi-year window, **net new households need net new housing units**, plus replacement for units lost to demolition, disaster, and conversion out of residential use.
+Single years swing widely because the household figures come from a sample survey. The change was 3,056 thousand in 2020 and 691 thousand in 2021. Totals over several years are more dependable than any one of them.
 
-BPS counts **authorized** units in permit-issuing places — a forward signal, not a certificate of occupancy. HVS household totals are survey-based and revised when independent housing-unit controls update. ACS 1-year household estimates at the metro scale carry sampling error that can swamp a single year’s change in smaller markets. Treat the national ratio as a **directional scoreboard** and the metro ladder as a **rank-order diagnostic**, not as audited deed counts.
+## Reading the gap
 
-Still, directionally the scoreboard has been unkind. From **2019 through 2022**, JCHS puts average annual household growth near **1.93 million**. Permits rose too — peaking near **1.74 million** authorized units in **2021** — but not enough to erase the gap. By **2023–2024**, household growth cooled to **1.61 million** and **1.56 million**, while permits settled near **1.47–1.48 million**. The ratio improved from the deep-surge lows near **0.7**, yet never reclaimed a durable surplus.
+A permit is not a finished home, and some homes replace ones that were demolished, so new supply available to added households is smaller than the permit count in some ways and later in others. Household formation also depends on housing costs: people who cannot afford a home may not form a separate household, so the count is not a pure measure of need. This comparison is national and says nothing about particular cities.
 
-## The national path since the surge
+## Sources
 
-Open the **National ratio** panel. Twin bars show authorized units and net household growth in thousands; the teal line is the ratio. Before the pandemic, the United States was already skating near or under 1.0 in several years. The surge years punched the denominator. **2020** and **2021** combined hot headship with strong immigration and remote-work reshuffling; permits recovered from the April 2020 trough but could not fully match the household pulse.
+U.S. Census Bureau, [Building Permits Survey annual data](https://www.census.gov/construction/nrc/xls/permits_cust.xlsx) and [Housing Vacancy Survey monthly household estimates](https://www.census.gov/housing/hvs/data/histtab13.xlsx). Household change is the difference between annual averages of the monthly estimates.
 
-The **Cumulative gap** panel sums annual permit-minus-household residuals from the selected start year. On the **2019–2024** window used in the headline stack, the running gap sits near **−920 thousand** units — almost a million authorized units “short” of net household growth before any replacement add-on. That is not the same as a realtor.com-style cumulative shortage since 2012; it is a narrower statement about **this** six-year vintage of flow imbalance.
-
-A replacement-adjusted reading is harsher. Housing analysts often budget **250–300 thousand** units per year nationally for demolitions and other losses — roughly **0.2%** of a ~145 million unit stock. Adding that to net household growth implies a permit (or completion) need closer to **1.8–1.9 million** in a 1.56-million-household year. Against that **~1.2** benchmark, 2024’s **0.94** ratio is not a near miss; it is a structural shortfall that rents and prices eventually price in.
-
-## Which metros sit furthest below replacement?
-
-National averages hide local extremes. The **Metro ladder** ranks a sixteen-metro sample by authorized units per net household over a recent multi-year window that pairs BPS CBSA annuals with ACS household change. **San Francisco–Oakland–Berkeley** prints near **0.42** — fewer than half a permitted unit per net new household. **Boston**, **Los Angeles**, **New York**, and **San Diego** cluster in the **0.49–0.59** band. These are not slow places in absolute permit volume; New York still authorizes tens of thousands of units. They are slow **relative to the household flow they actually experience**, once migration, headship, and international arrivals are netted.
-
-Sun Belt metros tell a different story. **Dallas**, **Houston**, **Austin**, **Charlotte**, and **Raleigh** clear **1.0** on the sample ladder, with Raleigh near **1.18**. That does not mean those markets feel “oversupplied” to renters — vacancy and absorption still matter — but it does mean the **permit response** is closer to measured household growth than the coastal constraint markets.
-
-The **Metro scatter** makes the geometry explicit: household growth on the x-axis, permits on the y-axis, bubble size scaled to rental vacancy. Points below the 1:1 diagonal under-permit relative to net demand. Coastal metros hug the lower-right or mid-right with subdued y-values; Texas and Carolinas sit closer to or above the diagonal with larger absolute volumes.
-
-| Metro (short) | Permits / net HH | Region | Rental vacancy (proxy %) |
-| --- | ---: | --- | ---: |
-| San Francisco | 0.42 | West | 5.8 |
-| Boston | 0.49 | Northeast | 4.1 |
-| Los Angeles | 0.55 | West | 4.6 |
-| New York | 0.58 | Northeast | 3.9 |
-| Seattle | 0.66 | West | 6.2 |
-| Chicago | 0.77 | Midwest | 6.0 |
-| Phoenix | 0.92 | West | 8.4 |
-| Dallas | 1.03 | South | 9.2 |
-| Austin | 1.09 | South | 10.5 |
-| Raleigh | 1.18 | South | 7.6 |
-
-Vacancy is not a perfect inverse of the ratio — Phoenix and Austin can clear higher vacancies while still permitting near household growth because prior boom years overshot and because single-family greenfield pipelines behave differently from urban infill. But the coastal cluster’s combination of **sub-0.7 ratios and mid-single-digit rental vacancies** is the textbook underbuilding signature.
-
-## Structure mix: apartments helped, then cooled
-
-The **Structure mix** panel tracks the share of authorized units in 1-unit, 2–4, and 5+ buildings. Multifamily’s share climbed into the mid-30%s around **2022–2023** as apartment developers raced to meet pandemic-era demand and cheap pre-rate-hike financing. By **2024**, the mix eased as multifamily starts rolled over — JCHS notes multifamily starts down sharply even while rents remained elevated. Single-family regained share, but not enough volume to close the national household gap.
-
-That composition shift matters for the metro ladder. Coastal underbuilders often rely on **5+** product because land and entitlement favor vertical delivery; when multifamily capital stalls, their ratios worsen first. Sun Belt metros can substitute **1-unit** subdivisions on the fringe. The national pie for **2024** still shows roughly **three-fifths** single-family and about **one-third** 5+ — a reminder that “housing supply” is not one industrial process.
-
-## The South still writes most of the permits
-
-Open **Region stack**. The South’s share of authorized units sits near **55%** of the 2024 national total in this dataset — a continuation of a long geographic reallocation of construction. Northeast and Midwest volumes are smaller in absolute terms and often serve slower household growth; West permits are larger than the Northeast but still insufficient for several Pacific metros’ household tallies.
-
-Geography therefore splits into two policy problems that look alike in national media and diverge in data:
-
-1. **Constraint metros** (coastal CA, Boston, parts of NY) — ratios far below 1.0, limited lots, long entitlement clocks, and political resistance to density where jobs already are.
-2. **Throughput metros** (Texas triangle, Carolinas, parts of Arizona) — ratios near or above 1.0, but infrastructure, insurance, and water constraints can still bind, and cumulative national shortages do not vanish just because Dallas clears parity.
-
-Sorting the ladder by **largest unit gap** rather than lowest ratio elevates the biggest absolute shortfalls — New York and Los Angeles can outrank a smaller metro with a worse ratio simply because tens of thousands of households are involved.
-
-## Caveats, measurement traps, and what the ratio cannot say
-
-Several traps deserve equal billing with the headline.
-
-**Permits are not homes.** Cancellation, multi-year build times, and manufactured housing outside the BPS frame all wedge authorization from occupancy. Completions series and Master Address File-based unit counts (where available) are better for stock accounting; permits remain the best high-frequency **intent** signal.
-
-**Household surveys disagree.** ACS, HVS, and AHS can differ by hundreds of thousands of households in a given year. JCHS emphasizes trailing averages for good reason. This post leans on the HVS/JCHS national path for the headline and ACS for metro change; swapping survey vintage would move point estimates without erasing the coastal-vs-Sun-Belt rank order in most published comparisons.
-
-**Metro definitions drift.** CBSA boundary updates and ACS margins of error mean a 0.42 vs 0.49 gap between San Francisco and Boston should be read as **both badly under 1.0**, not as a precise horse race.
-
-**Replacement is local.** Fire, flood, and teardown intensity vary. A national 1.2 benchmark overstates need in slow-teardown metros and understates it after disasters.
-
-**Demand is not destiny.** Some household growth is itself a function of rents and vacancies — people double up when units are scarce. Underbuilding can suppress measured household formation, which **improves** the apparent ratio while worsening welfare. The 2019–2022 surge showed the opposite: when incomes and preferences allowed, headship jumped and the ratio collapsed.
-
-## What to watch next
-
-Three prints will tell whether 2024’s 0.94 was a floor or a plateau. First, **BPS annual 2025** — whether authorized units hold near 1.45–1.50 million or slip as multifamily financing stays expensive. Second, **HVS household change** — JCHS already flags a further slowdown toward a **~1.26 million** annual pace into early 2025 as immigration and demographics cool; a softer denominator can lift the ratio even without a construction boom. Third, **metro ACS releases** — watch whether coastal ratios stay pinned below 0.6 while Sun Belt vacancies normalize from their post-boom highs.
-
-For desks that usually frame housing as a mortgage-credit story, the permits-per-household scoreboard is a useful discipline. Credit conditions explain who can buy the marginal unit. **Authorization versus household formation** explains whether the unit exists at all — and which metros remain furthest below replacement when the national average looks almost fine.
-`,
+**Rewritten December 23, 2026:** an earlier version showed city and regional figures that did not match Census data. They have been removed and the national series rebuilt.`,
   },
   {
     id: "us-cyber-insurance-premiums-vs-incurred-losses-2026",
@@ -8937,85 +8863,52 @@ The actionable briefing is therefore three numbers and one caveat: **$7.08B** do
     id: "us-counties-with-no-local-news-outlet-2026",
     slug: "us-counties-with-no-local-news-outlet-2026",
     title:
-      "Charted: 1,737 U.S. Counties Have Zero or One Local News Outlet",
+      "Charted: 212 US Counties Have No Local News Outlet",
     excerpt:
-      "Medill’s 2025 State of Local News census finds 212 counties with no locally based news source and 1,525 with only one — about 50 million people with limited or no local news. Zero-outlet deserts are up from ~150 in 2005; newspaper-only thin counties now hold 88 million residents.",
+      "Another 1,525 counties have only one, according to Medill's 2025 count. Almost 50 million people live in places with little or no local news.",
     category: "Politics",
     themeId: "local-information",
     imageUrl:
-      "/images/politics-us-counties-with-no-local-news-outlet-2026-hero.png",
+      "/images/politics-us-counties-with-no-local-news-outlet-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic map of U.S. counties with amber empty-masthead motifs marking news deserts and sparse local outlets",
+      "Bar chart of people in counties with little local news in four states",
     publishedAt: "2026-08-23T22:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "us-counties-with-no-local-news-outlet-2026",
     layout: "default",
-    content: `Local news is not evenly thin. It is **missing in some counties and hanging by a single masthead in many more**. Northwestern Medill’s State of Local News 2025 county-by-county census counts **212** U.S. counties with **zero** locally based news outlets and **1,525** with **only one** — typically a weekly newspaper [Medill 2025]. Together that is **1,737** limited-access counties and roughly **50 million** people living with limited or no local news under Medill’s all-outlet definition.
+    content: `In 2025, **212 U.S. counties** had no local news outlet and another **1,525** had only one, according to the Medill School's State of Local News report. Almost 50 million people live in those counties.
 
-Twenty years earlier, Medill puts the zero-outlet count near **150**. On a separate newspaper-only lens, people living in counties with zero or one newspaper rose from about **37 million in 2005** to more than **88 million in 2025** [Medill 2025]. The dashboard above toggles those frames, filters states by region, and walks the risk funnel from one-outlet counties into Medill’s watch list.
+## More counties with nothing
 
-## Scoreboard: deserts, single-source counties, and people
+| Year | Counties with no local news outlet |
+| --- | ---: |
+| 2005 | about 150 |
+| 2024 | 206 |
+| 2025 | 212 |
 
-| Cut | Year | Metric | Value |
-| --- | ---: | --- | ---: |
-| All outlets | 2025 | Zero-outlet counties | **212** |
-| All outlets | 2024 | Zero-outlet counties | **206** |
-| All outlets | 2005 | Zero-outlet counties | **~150** |
-| All outlets | 2025 | One-outlet counties | **1,525** |
-| All outlets | 2025 | Limited-access counties (0+1) | **1,737** |
-| All outlets | 2025 | People with limited/no local news | **~50M** |
-| Newspapers only | 2005 | People in 0–1 newspaper counties | **~37M** |
-| Newspapers only | 2025 | People in 0–1 newspaper counties | **~88M** |
-| Watch list | 2025 | Counties >40% desert risk / 10y | **250** |
-| Rural share | 2025 | Deserts in USDA rural counties | **~80%** |
+Since 2005, close to 3,500 newspapers have vanished, a net loss of 3,400 after new ones are counted. Almost 80% of the counties without news are predominantly rural.
 
-The headline is not that every American lost a paper. It is that **access collapsed into a two-tier map**: metro and college towns still host stacks of outlets, while large stretches of the county map run on one weekly — or none.
+## Where the most people are affected
 
-## Zero-outlet deserts keep rising
+| State | People in counties with zero or one outlet |
+| --- | ---: |
+| Georgia | 5.0 million |
+| Texas | 4.0 million |
+| North Carolina | 2.9 million |
+| Kentucky | 2.38 million |
 
-Medill’s desert count moved from **206 in 2024** to **212 in 2025**. That is not a mass chain wipeout of the 2010s style. Recent desert creation often traces to **small independents and thin chains** closing the last paper in a county — Medill cites examples such as Mississippi weeklies shut by a small owner group, Indiana’s Chesterton Tribune going dark again, and New Hampshire’s Eagle Times leaving Sullivan County without a local source.
+These are the four states the report names. In Mississippi, 72% of people live in a county with limited access to local news.
 
-UNC Hussman’s Expanding News Deserts work framed the same geography through the 2000s and 2010s: newspaper exits clustered where advertising bases were already thin. Medill’s 2025 print shows the **endpoint of that path** under a wider outlet definition that still cannot fill the holes digital startups leave in rural counties.
+## What may come next
 
-## One-outlet counties are the larger political map
+Medill's watch list identifies 249 counties with more than a 40% likelihood of losing their only news source within ten years. That is a model estimate, not a count of closures.
 
-Deserts get the metaphor. **One-outlet counties are the bigger population story.** At **1,525** counties, they outnumber deserts roughly **seven to one**. Medill notes the remaining source is usually a **weekly**, not a seven-day metro. That means a single ownership change, print-frequency cut, or retirement without succession can tip a county into desert status.
+## Sources
 
-The watch list makes that explicit: **250** one-outlet counties carry a modeled **>40%** chance of becoming deserts within a decade (Medill / Spiegel Research Center) [Medill 2025]. The funnel in the dashboard is the policy-relevant stack — not just “how many are empty now,” but “how many are one failure away.”
+[Medill Local News Initiative, The State of Local News](https://localnewsinitiative.northwestern.edu/projects/state-of-local-news/2025/report/), 2025 edition.
 
-## Where the people are: Georgia, Texas, North Carolina, Mississippi
-
-County counts and people counts diverge. Medill reports that the most residents in zero- or one-source counties live in **Georgia (~5 million)**, **Texas (~4 million)**, and **North Carolina (~2.9 million)**. **Mississippi** stands out on **share**: about **72%** of residents live in limited-access counties.
-
-That geography matters for politics because **statehouses, school boards, and sheriffs** in those counties often face thinner routine scrutiny. It is not an argument that voters are uninformed about national cable news. It is an argument that **local accountability journalism** — court calendars, zoning, hospital consolidations, water boards — is scarcer where the masthead count hits zero or one.
-
-## Rural deserts, urban newspaper losses
-
-Almost **80%** of news deserts sit in counties USDA classifies as predominantly rural [Medill 2025]. Digital startups do not mirror that map: Medill finds standalone and network digital sites concentrated in **more affluent, higher-education counties**, the demographic opposite of deserts. Broadband gaps compound the problem — in desert counties, Medill cites FCC data showing **less than half** of residents, on average, can reach the fastest terrestrial speeds, and in **20%** of deserts fewer than **10%** can.
-
-Yet the **raw newspaper death count** since 2005 is still heavily urban and suburban. Medill’s twenty-year newspaper path puts nearly **70%** of vanished papers in predominantly urban counties, with a quarter of losses in just ten metro areas. Rural America loses the last outlet; metros lose depth and frequency. Both show up as thinner local information — different mechanisms, same accountability gap.
-
-## Newspapers, owners, and the density collapse
-
-Medill’s structural path is brutal even before deserts: newspapers per 100,000 residents fell from about **3.0 in 2005** to **1.6 in 2025**; unique owners from roughly **4,000** to under **1,900**; combined circulation from around **120 million** toward **38 million**. Roughly **3,200+** papers disappeared net over two decades; **136** vanished in the latest year alone — more than two per week [Medill 2025].
-
-Public broadcasting is the incomplete backstop. Primary public stations reach about **46%** of deserts and **53%** of one-source counties; with repeaters those shares jump to about **82%** and **90%** [Medill 2025]. That reach is why CPB funding fights are local-information fights, not only cultural ones — especially where public radio is the **only** remaining professional source in a handful of counties.
-
-## Caveats and method
-
-Medill’s outlet census includes newspapers, standalone digital sites with original local reporting, network digital sites that clear that bar, ethnic/foreign-language outlets, and public broadcasters. Counties can still receive **out-of-county** metro coverage, statewide public radio, or social feeds that are not “local outlets” in the census sense. The **50 million** limited-access figure uses the all-outlet definition; the **37→88 million** path is **newspaper-only** and should not be mixed without a label. Mid-path desert years between Medill annual prints are estimated or carried and are marked in the data module. State limited-access population bars beyond GA/TX/NC (and MS’s share) are estimated for regional controls, not a second Medill table. Watch-list probabilities are model outputs, not deterministic forecasts.
-
-UNC Hussman’s earlier Expanding News Deserts maps remain useful historical context for the newspaper-era thinning that Medill’s wider 2025 census inherits — they are not a second contemporaneous county file for 2025.
-
-## What to watch next
-
-Three dials matter more than another national “news is dying” headline: (1) whether the **212** desert count keeps ticking up as one-outlet weeklies close, (2) whether **watch-list** counties convert faster after public-media funding shocks, and (3) whether digital and nonprofit startups ever **seed rural counties** at scale instead of clustering where advertising and philanthropy already concentrate [Medill 2025]. Until those dials move, the United States will keep running a two-speed local information system — dense where markets work, and **0–1 outlets** where they do not.
-
-The democracy cost is concrete: fewer local reporters means fewer people watching school budgets, hospital closures, and election administration in the places least served by national desks. Philanthropy and policy can slow the slide, but only if they target the **county map** Medill keeps updating — not only the metros where startups already cluster.
-
-Sources:
-[Medill 2025]: Northwestern Medill Local News Initiative — The State of Local News 2025 Report. https://localnewsinitiative.northwestern.edu/projects/state-of-local-news/2025/report/
-[Medill PR 2025]: Northwestern Medill — News deserts hit new high and 50 million have limited access to local news, study finds. https://www.medill.northwestern.edu/news/2025/news-deserts-hit-new-high-and-50-million-have-limited-access-to-local-news-study-finds.html`,
+**Corrected December 23, 2026:** an earlier version showed state population figures and a year-by-year path that the report does not publish, and understated Kentucky's figure. Those have been removed or corrected.`,
   },
   {
     id: "alliance-capacity-share-on-transpacific-2026",
@@ -9177,81 +9070,61 @@ Sources:
     id: "women-and-men-in-apprentice-trades-2026",
     slug: "women-and-men-in-apprentice-trades-2026",
     title:
-      "Charted: Women Are 14.8% of Apprentices Overall — But Only 4.5% in Construction Trades",
+      "Charted: Women Are 15% of US Apprentices and Enter Very Different Jobs",
     excerpt:
-      "Foreman’s log, FY 2023: women are 14.8% of apprentices with sex reported (up from 9.2% in 2014) — but the construction crew sheet reads 4.5% women while health and social assistance sits at 84.7%. The fastest shift is inside women’s own pipeline: health’s share rose from 5.6% to 16.0% (2016–2023) as construction’s slice fell.",
+      "Their share rose from 9.2% in 2014 to 14.8% in 2023. Nursing and child care are mostly women; the construction trades remain mostly men.",
     category: "Labor & Skills",
     themeId: "apprenticeship-pipelines",
     imageUrl:
-      "/images/labor-skills-women-and-men-in-apprentice-trades-2026-hero.png",
+      "/images/labor-skills-women-and-men-in-apprentice-trades-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic data-viz hero with amber construction trade bars beside magenta health-apprenticeship bars and geometric hard-hat and wrench motifs",
+      "Bar chart of women's share of apprentices by occupation",
     publishedAt: "2026-08-23T20:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "women-and-men-in-apprentice-trades-2026",
     layout: "default",
-    content: `5:45 a.m. The apprenticeship intake desk opens, and the RAPIDS ledger tells you what kind of year it has been before the first coffee pour: **intakes still heavily segregated by occupation**, even as women’s headcount has more than tripled since the mid-2010s. In FY 2023, women were **14.8%** of apprentices with sex reported — up from **9.2%** in 2014 — yet only **4.5%** of construction apprentices while making up **84.7%** of those in health care and social assistance. Registered apprenticeship keeps getting sold as a sex-blind earn-and-learn ladder into middle-class trades. The ledger disagrees.
+    content: `Women made up **14.8%** of U.S. registered apprentices in fiscal 2023, up from **9.2%** in 2014. Their number rose from 32,766 to 108,140, while the number of men rose from 323,750 to 621,153. The counts include active apprentices and those who completed that year.
 
-The interactive dashboard above uses **IWPR’s analysis of DOL RAPIDS** (active apprentices plus same-year completers), **DOL ETA Trendlines** for the FY 2024 active count, and **CPWR** construction new-registration shares. Toggle **Trade ladder**, **Wage scatter**, **Portfolio shift**, **System trend**, and **Program mix**; filter by trade family; sort the ladder by lowest share, highest share, or most women.
+## Different jobs
 
-## Scoreboard: segregation in one glance
+| Occupation | Women | Men | Women's share |
+| --- | ---: | ---: | ---: |
+| Early childhood education | 3,620 | 97 | 97.4% |
+| Medical assistant | 2,132 | 177 | 92.3% |
+| Registered nurse | 5,559 | 797 | 87.5% |
+| K-12 teacher | 1,487 | 244 | 85.9% |
+| Nurse assistant | 7,733 | 1,772 | 81.4% |
+| Correction officer | 1,325 | 3,670 | 26.5% |
+| Heavy truck driver | 1,371 | 11,234 | 10.9% |
+| Laborer | 1,687 | 24,681 | 6.4% |
+| Carpenter | 2,004 | 36,205 | 5.2% |
+| Electrician | 4,051 | 92,312 | 4.2% |
+| Pipefitter | 743 | 20,727 | 3.5% |
+| Plumber | 724 | 28,105 | 2.5% |
 
-| Cut | Year | Metric | Value |
-| --- | ---: | --- | ---: |
-| RAPIDS (sex reported) | FY 2023 | Women share of apprentices | **14.8%** |
-| RAPIDS | FY 2014 | Women share of apprentices | **9.2%** |
-| Construction industry | FY 2023 | Women share of apprentices | **4.5%** |
-| Health & social assistance | FY 2023 | Women share of apprentices | **84.7%** |
-| Electrician occupation | FY 2023 | Women share | **4.2%** |
-| Plumber occupation | FY 2023 | Women share | **2.5%** |
-| Nurse assistant | FY 2023 | Women share | **81.4%** |
-| Active women (DOL) | FY 2024 | Approx. active women apprentices | **~100,000 (~14%)** |
-| Completers | FY 2023 | Women/men median exit-wage ratio | **64.3%** |
+## Different industries
 
-The headline is not “women are absent from apprenticeships.” It is that **growth and integration are not the same thing**. Women’s numbers rose **230%** from 2014 to 2023 while men’s rose **97%**, and women absorbed about **one-fifth** of net new apprenticeships — yet the largest male trades barely moved their female shares, and women’s own portfolio tilted toward lower-paid care fields.
+| Industry | Share of women apprentices | Share of men apprentices |
+| --- | ---: | ---: |
+| Public administration and military | 38.2% | 24.1% |
+| Health and social care | 19.2% | 0.6% |
+| Education | 11.1% | 15.4% |
+| Construction | 11.0% | 42.6% |
+| Other services | 6.1% | 4.1% |
+| Manufacturing | 4.1% | 5.7% |
 
-## Female share by trade is the real map
+Construction took 42.6% of men and 11.0% of women, and women were 4.4% of construction apprentices. Health and social care was the reverse: 84.7% of its apprentices were women.
 
-System averages hide the occupation cliff. Among large construction titles in FY 2023, **painters** and **operating engineers** approach **10%** women. **Laborers** sit near **6.4%**, **carpenters** near **5.2%**, **electricians** near **4.2%**, **pipefitters** near **3.5%**, **plumbers** near **2.5%**, and **elevator constructors** near **1.7%**. On the other side of the ledger, **early childhood** apprentices are **97.4%** women, **medical assistants** **92.3%**, and **registered nurse** residencies **87.5%**.
+## Pay on completion
 
-That is not a gentle gradient. It is a **bimodal intake regime**: care and health titles that are already female-dominated in the wider labor market, and building trades that remain male-dominated even relative to women’s already-low share of construction employment. The dashboard’s trade ladder sorts that cliff; the wage scatter shows why it matters for earnings — high exit wages cluster where female shares are lowest.
+Across all occupations, the median woman completing an apprenticeship reported an exit wage of $22.00 an hour and the median man $34.00. Much of that reflects which occupations each enters. Within a single occupation the gap runs both ways: women carpenters reported $35.61 against $42.28 for men, and women plumbers $38.75 against $32.00.
 
-Within-occupation exit wages often show women matching or beating men at the median (electricians and plumbers are examples in IWPR’s tables). The **system-wide** completer gap — women at **$22.00**/hour versus men at **$34.20** — is therefore mostly a **composition** story: women are overrepresented in low-wage apprenticeship titles and underrepresented in the high-wage trades that still dominate the men’s top twenty.
+## Sources
 
-## Where the mix is changing fastest
+[Institute for Women's Policy Research](https://iwpr.org/wp-content/uploads/2024/03/IWPR-Apprenticeship-Report-March-2024.pdf), analysis of federal apprenticeship records for fiscal 2023 (Tables 1, 3a, 3b and 4). Occupations shown are among those with the most women apprentices.
 
-Speed of change is uneven. On the construction side of this build, **painters** show among the larger multi-year share gains (about **+2.4** percentage points on an IWPR-aligned 2016–2023 reading), with **operating engineers** and **truck drivers** also moving faster than electricians or plumbers. **Elevator** and **drywall** titles barely budge from near-zero female shares.
-
-The more consequential “fast change,” though, is inside **women’s own pipeline**. Between 2016 and 2023, the share of women apprentices sitting in **health and social assistance** rose from **5.6%** to **16.0%**, while the share sitting in **construction** fell from **14.3%** to **10.3%**. Expansion succeeded at pulling women into registered programs — and, at the margin, **intensified occupational segregation** by packing new women seats into care titles rather than into the trades that pay construction exit wages near **$34**/hour for both sexes.
-
-That portfolio shift is the dashboard’s stacked area panel. It answers the brief’s second question directly: the mix is changing fastest not inside electrician cohorts, but in **which industries absorb women’s apprenticeship growth**.
-
-## Union programs integrate; most sites still do not
-
-Program structure matters as much as occupation title — walk enough jobsites and you can tell which sponsors actually ran the pipeline. Across more than 6,700 registered construction apprenticeship programs, IWPR finds **78.5%** had **no** female apprentices. Only **7.1%** reported at least **10%** women — yet those more integrated programs accounted for about **30%** of women construction apprentices. A small slice of sponsors carries a disproportionate share of integration.
-
-**Union-sponsored** construction programs look different from non-union ones: **25.3%** of union sponsors had zero women, versus **88.6%** of non-union sponsors. Programs with at least 10% women were roughly twice as common in the union channel (**13.1%** vs **5.9%**). For women electricians, completion rates were nearly **three times** as high in union programs (**58.3%**) as in non-union ones (**20.2%**) [IWPR RAPIDS FY2023]. Intake segregation and retention failure compound: sparse female cohorts and higher cancellation risk shrink the completer pipeline even when registrations tick up.
-
-CPWR’s construction new-registration cut (2015–2021) puts women’s share of new construction apprentices near **4.1%** overall, with painters again near the top of the trade ranking and elevator/HVAC near the bottom — a registration-side echo of the stock shares in RAPIDS.
-
-## Geography still swings hard
-
-State averages remind readers that “national 14.8%” is a blended fiction. IWPR reports statewide women shares as high as **36.5%** in West Virginia and **35.4%** in South Carolina, and as low as **3.1%** in Delaware and **3.5%** in Oklahoma [IWPR RAPIDS FY2023]. Among 44 states with construction industry cuts, women’s construction share ranged from **1.6%** in South Dakota to **10.7%** in Massachusetts. Military and public-administration apprenticeships also pull the national average up: women were **22.2%** of that block and **38.2%** of all women apprentices, with military electrician female shares more than **triple** the civilian electrician rate (**12.4%** vs **4.2%**).
-
-Desks that only watch the national women-share line will miss both the **construction desert** and the **military/health** anchors that pad the average.
-
-## Caveats and measurement edges
-
-RAPIDS is powerful and incomplete. IWPR’s FY 2023 tables exclude apprentices with missing sex and note that Minnesota, Wisconsin, and the District of Columbia remain imperfectly covered in some years; earlier growth partly reflects **more states entering the database**, not only organic expansion. Occupation titles are program labels grouped to analogous trades — “electrician” spans interior, maintenance, and substation variants. Exit wages are medians for completers who report earnings, not career earnings ten years out. CPWR’s construction registration shares use a different window (2015–2021) and state set than IWPR’s FY 2023 stock tables; treat them as directional cross-checks, not identical vintages. FY 2024’s “nearly 100,000 active women / about 14%” figure from DOL Trendlines is an active-apprentice cut, not the active-plus-completer perimeter used in IWPR’s 14.8% headline.
-
-For policy readers, the practical implication is narrow: tracking “women in apprenticeship” as a single KPI will celebrate headcount growth while missing whether women are entering **electrician and plumber** seats or **nurse aide and childcare** seats. The segregation map — not the national share alone — is what predicts exit wages and retirement replacement in the trades.
-
-For policy readers, the practical implication is narrow: tracking “women in apprenticeship” as a single KPI will celebrate headcount growth while missing whether women are entering **electrician and plumber** seats or **nurse aide and childcare** seats. The segregation map — not the national share alone — is what predicts exit wages and retirement replacement in the trades. End of shift. Log it straight: **apprentice intakes remain starkly sex-segregated by trade**, construction integration is slow and sponsor-concentrated, and the fastest recent change in women’s apprenticeship mix has been toward health and care titles rather than toward the highest-paying building trades.
-
-Sources:
-[IWPR RAPIDS FY2023]: Institute for Women’s Policy Research — As Apprenticeships Expand, Breaking Down Occupational Segregation Is Key to Women’s Economic Success (analysis of DOL RAPIDS, March 2024). https://iwpr.org/wp-content/uploads/2024/03/IWPR-Apprenticeship-Report-March-2024.pdf
-[DOL Trendlines FY2024]: US Department of Labor ETA — Trendlines: Registered Apprenticeship active counts, FY 2024. https://www.apprenticeship.gov/data-and-statistics
-[CPWR 2015-2021]: CPWR — The Center for Construction Research and Training, women’s share of new construction apprenticeship registrations, 2015–2021. https://www.cpwr.com`,
+**Corrected December 23, 2026:** an earlier version presented per-occupation changes over time that the source does not contain, and trade shares and industry figures that were wrong. Those have been removed or corrected.`,
   },
   {
     id: "office-vacancy-versus-conversion-pipelines-2026",
@@ -9660,78 +9533,73 @@ Sources:
     id: "us-cattle-herd-at-seventy-year-lows-2026",
     slug: "us-cattle-herd-at-seventy-year-lows-2026",
     title:
-      "Charted: US Cattle Herd at a 75-Year Low — How Liquidation Maps Onto Beef Prices",
+      "Charted: The US Beef Cow Herd Is the Smallest Since 1961 and Beef Prices Are Up Sharply",
     excerpt:
-      "NASS puts Jan 1, 2026 all-cattle inventory at 86.2 million head — the lowest since 1951. Beef cows sit at 27.6 million. Drought-driven liquidation still shows up in retail beef values near record territory while replacement heifers print a fragile +1% rebuild cue.",
+      "There were 27.6 million beef cows at the start of 2026. Retail beef averaged $8.84 a pound in 2025, 52% more than in 2019.",
     category: "Food & Agriculture",
     themeId: "cattle-beef-squeeze",
     imageUrl:
-      "/images/food-agriculture-us-cattle-herd-at-seventy-year-lows-2026-hero.png",
+      "/images/food-agriculture-us-cattle-herd-at-seventy-year-lows-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic data-viz of a sparse amber cattle herd on cracked prairie beside a rising cutout price line and falling teal herd-size area",
+      "Bar chart of retail beef prices rising from 2019 to 2025",
     publishedAt: "2026-08-23T16:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "us-cattle-herd-at-seventy-year-lows-2026",
     layout: "default",
-    content: `86.2 million. That’s how many cattle and calves were left standing on January 1, 2026 — a number last this small when Harry Truman was still in office, as any ranch hand old enough to remember a full set of teeth will tell you over the fence. USDA’s National Agricultural Statistics Service (NASS) Cattle report puts **all cattle and calves at 86.2 million head**, a hair below the **86.5 million** print a year earlier and the lowest Jan-1 total since **1951**. The breeding engine is even tighter: **beef cows that have calved totaled 27.6 million**, down **1%** year over year and the smallest beef-cow herd since **1961** [USDA NASS Jan 2026]. That is not a one-year weather story. It is the visible tip of a multi-year liquidation that began after the 2019 cycle peak near **94.8 million** head and accelerated as drought priced pasture and hay out of reach across the Southern Plains and Mountain West.
+    content: `On January 1, 2026, the United States had **27.6 million beef cows**, the fewest since 1961. The count of all cattle and calves was 86.2 million, according to the Agriculture Department. Beef cows are the breeding herd, so their number limits how many calves can follow.
 
-The interactive dashboard above is built for the desk question that follows from those prints: **how does drought-driven herd liquidation map onto retail beef prices, and when does rebuilding begin?** Toggle **Herd vs price**, **Drought**, **Rebuild signals**, and **Price ladder**. Flip the herd series between **All cattle** and **Beef cows**; on the overlay view, switch the right axis between **Choice cutout** and **all-fresh retail**. The headline stack is deliberate. The herd is at a seventy-five-year low. Wholesale Choice cutout values, carried as an annual desk average near **$355/cwt** into 2026, sit in record territory relative to the last expansion. ERS all-fresh retail beef cleared **$8.01/lb** in 2024 and is carried near **$8.55–$8.85/lb** for 2025–26. Those are not the same object as a daily LM_XB403 print — they are the level story the inventory path implies.
+## A smaller breeding herd
 
-## Scoreboard: herd size vs cutout
+| January 1 | Beef cows (million) |
+| --- | ---: |
+| 1975 | 45.7 |
+| 1990 | 32.5 |
+| 2000 | 33.6 |
+| 2015 | 29.3 |
+| 2019 | 31.6 |
+| 2021 | 30.9 |
+| 2023 | 28.9 |
+| 2025 | 27.9 |
+| 2026 | 27.6 |
 
-| Metric | Value | Why it matters |
-| --- | ---: | --- |
-| All cattle & calves (Jan 1, 2026) | **86.2M head** | Lowest since 1951 |
-| Beef cows (Jan 1, 2026) | **27.6M head** | Lowest since 1961 |
-| Peak all-cattle inventory (1975) | **132M head** | Modern ceiling for context |
-| Last year above 100M head | **1997** | Structural downshift, not a blip |
-| Beef replacement heifers YoY | **+1%** | First expansion cue |
-| Calf crop (2025) | **32.9M (−2%)** | Pipeline stays tight |
-| Cattle on feed (Jan 1, 2026) | **13.8M (−3%)** | Near-term fed supply thinner |
-| Cattle inventory in drought (est.) | **~34%** | Still a large weather tax |
-| Choice cutout (2026 carried avg) | **~$355/cwt** | Wholesale scarcity signal |
-| All-fresh retail (2024 ERS / 2025e) | **$8.01 → ~$8.55/lb** | Grocery pass-through |
+## Prices rose sharply
 
-Read the table as two clocks. The inventory rows are **biological time** — cows, heifers, and calves that cannot be minted on a futures roll. The price rows are **market time** — cutout and retail values that reprice every session but still track the multi-year squeeze. When both clocks run hot in the same direction (herd down, prices up), the story is scarcity. When they diverge, the story is demand, trade, or packing margins.
+| Year | Wholesale cutout ($ per 100 lb) | Retail beef ($ per lb) |
+| --- | ---: | ---: |
+| 2014 | 239.21 | 5.60 |
+| 2015 | 237.47 | 6.04 |
+| 2016 | 206.68 | 5.74 |
+| 2017 | 209.74 | 5.65 |
+| 2018 | 214.06 | 5.69 |
+| 2019 | 222.86 | 5.82 |
+| 2020 | 236.36 | 6.38 |
+| 2021 | 280.20 | 6.95 |
+| 2022 | 263.94 | 7.30 |
+| 2023 | 299.02 | 7.60 |
+| 2024 | 307.99 | 8.01 |
+| 2025 | 359.15 | 8.84 |
 
-## From peak to trough: what seventy-five years of drawdown looks like
+From 2019 to 2025 the wholesale value of Choice beef rose 61% and the all-fresh retail price 52%. Tight supply is one reason. Demand, costs and inflation also affect prices, and these figures do not separate them.
 
-NASS’s long Jan-1 series makes the structural break obvious. The modern peak in **1975** sat near **132 million** head. Inventories spent the 1980s and 1990s stair-stepping lower as dairy shrank, productivity per animal rose, and competing meats claimed share. The last year the herd cleared **100 million** was **1997**. The cattle cycle that restarted around **2014** rebuilt into a soft peak near **94.8 million** in **2019**, then spent seven years contracting. That contraction is now in its **eighth** year on most cycle clocks and stretches a thirteen-year arc from the prior trough — longer than the textbook eight-to-twelve-year cattle cycle.
+## Where the cows are
 
-Productivity muddies a naive “fewer cattle, less beef” reading. Heavier carcasses, a higher share of grain-finished cattle, and dairy-beef crossbreeding have kept beef disappearance from falling one-for-one with inventory. ERS cattle-and-beef statistics still show total beef disappearance in the high-**20s of billions of pounds** even as the breeding herd thins. The scarcity that shows up in **cutout and retail** is therefore a *margin of tightness*, not a grocery-shelf empty claim. Desks that only watch weekly slaughter can miss the breeding-stock hole that will govern 2027–29 calf crops.
+| State | Share of US beef cows |
+| --- | ---: |
+| Texas | 14.7% |
+| Oklahoma | 7.1% |
+| Missouri | 6.5% |
+| Nebraska | 5.7% |
+| South Dakota | 5.3% |
+| Montana | 4.5% |
+| Kansas | 4.1% |
+| North Dakota | 3.2% |
 
-## Drought as the liquidation accelerator
+## Sources
 
-Drought did not invent the cattle cycle, but it compressed this contraction — and any hand who lived through 2022 will tell you the sky just quit. Extension and Drought Monitor summaries used here put roughly **34%** of the national cattle inventory inside drought-rated areas as of early 2026 — down from the **~50–55%** peaks of 2022–23, still far from a clean pasture year. When range and pasture rate “very poor” to “fair,” producers buy hay at elevated prices or sell cows. NASS hay-price spikes in 2022–23 were the cash-cost twin of that weather map. Beef-cow slaughter ran hot for multiple years; even after cow slaughter cooled — carried here as roughly an **18%** drop in the prior year — the Jan-1 **2026** beef-cow print still fell another **1%**. Selling slowed. Net inventory did not yet turn.
+[USDA National Agricultural Statistics Service, Cattle report](https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt), January 2026; [USDA Foreign Agricultural Service database](https://apps.fas.usda.gov/psdonline/downloads/psd_livestock_csv.zip) for the herd since 1960; USDA Economic Research Service [retail price history](https://www.ers.usda.gov/media/5028/historical-monthly-price-spread-data-for-beef-pork-broilers.csv?v=42616) and [wholesale prices](https://www.ers.usda.gov/media/5538/wholesale-prices.xlsx?v=43346); annual retail prices are averages of the monthly figures.
 
-The dashboard’s drought view pairs an estimated **drought-share path** with year-over-year **beef-cow changes**. The geometry is ugly in the obvious years: drought share climbs, cow numbers fall. Texas alone still accounts for on the order of **13%** of national beef cows in the analytical state panel; Oklahoma, Kansas, and the Dakotas thicken the Plains stress belt. A national “34% in drought” average hides county-level pasture failure. That is why liquidation looked national even when rainfall returned unevenly: cows sold in 2022 cannot calve in 2026.
-
-## How the squeeze reaches the cutout — and the grocery case
-
-Wholesale Choice boxed-beef cutout is the carcass-value bridge between fed cattle and retail packages. AMS publishes it daily; this post carries **annual averages** so the inventory path and the price path share a calendar. From the mid-**$200s/cwt** in the late 2010s expansion, cutout marched into the **$300s** as inventories fell. The 2025–26 carried averages near **$328–$355/cwt** sit far above the 2016–18 troughs that accompanied herd rebuilding last cycle.
-
-Retail is stickier and more composite. USDA ERS’s **all-fresh beef retail value** — a weighted mix of steaks, roasts, and ground product — rose from **$5.82/lb** in 2019 to **$8.01/lb** in 2024. That is roughly a **38%** lift in five years. BLS average-price series for ground beef and Choice sirloin tell the same directional story at the item level (ground beef into the high-**$6/lb** band by late 2025 in public CPI prints). Farm-to-retail spreads matter: packing margins, labor, and retail markups can widen even when fed-steer prices pause. The ladder view in the dashboard keeps **fed steer ($/cwt)**, **Choice cutout ($/cwt)**, and **all-fresh retail ($/lb)** on one timeline so the pass-through is visible without pretending the units are identical.
-
-The scatter panel makes the cycle geometry blunt: years with **smaller herds** cluster with **higher retail values**. Correlation is not a trading system. Demand shocks (pandemic protein runs, export bans, competing-meat prices) move the same points. Still, the 2019–26 path is the cleanest recent illustration of liquidation mapping into consumer beef inflation.
-
-## Rebuild signals: heifers first, cows later
-
-Herd expansion is a multi-year relay. Producers retain **heifers** instead of placing them on feed; those heifers calve; the calf crop rises; fed supplies thicken two to three years later. The Jan 1, 2026 report finally printed a positive cue on the first leg: **beef replacement heifers rose 1%** to **4.71 million**, and heifers expected to calve also rose **1%** [Farm Bureau Jan 2026]. That is necessary for expansion. It is not expansion. Beef cows still fell. The **2025 calf crop** fell **2%** to **32.9 million**. Cattle on feed fell **3%** to **13.8 million**. Milk cows rose **2%** to **9.57 million** — a dairy story that adds some beef via cull and crossbred calves but does not refill the beef-cow base.
-
-Most analysts now treat **2026** as a candidate cycle low, with confirmation only if the **January 2027** inventory rises. Even a clean turn in 2027 would leave retail beef tight through much of **2027–28** because biology does not clear on a fiscal-year close. Interest rates and pasture still gate heifer retention: high financing costs and residual drought keep some producers from converting strong calf prices into herd growth. Imports can soften the domestic hole at the margin; they do not recreate a Southern Plains cow herd overnight.
-
-## Caveats and what would falsify the story
-
-Several limits apply. Historical herd figures before the latest NASS revision window are **rounded** for charting; treat them as path geometry, not audit-grade cell values. Choice cutout annual averages for recent years are **desk-carried** from AMS boxed-beef markets and ERS Livestock Outlook framing — refresh against LM_XB403 before any trade. All-fresh retail for 2025–26 is **estimated** pending full ERS annual close. Drought shares of inventory are **estimated** from Drought Monitor / extension summaries, not a NASS line item. State pasture-stress scores are analytical. Rebuild timing language is a scenario, not a USDA forecast.
-
-The thesis weakens if **January 2027** inventory rises while cutout and retail roll over on demand destruction or a surge in competing meats; if drought share collapses and heifer retention accelerates faster than the biological lag implies; or if trade policy floods the domestic market with imported beef at a scale that caps cutout despite a small cow herd. The thesis strengthens if beef-cow inventories fall again in 2027, if calf crops stay below **33 million**, or if drought re-intensifies across Texas–Oklahoma–Kansas while replacement heifers stall.
-
-For desks and grocery buyers, the practical takeaway is narrower than cycle folklore: **price the breeding herd and the heifer cue**, not last week’s slaughter alone. An **86.2 million** head national herd with a **27.6 million** beef-cow base and only a **+1%** replacement uptick is still a scarcity regime — one that maps cleanly onto elevated cutout and retail until the biology of rebuilding shows up in calves, not just in optimism. The ranch-hand summary costs nothing: you can’t calve your way out of a hole in one spring, no matter what the futures board says.
-
-Sources:
-[USDA NASS Jan 2026]: USDA NASS — Cattle report, January 30, 2026 (Jan 1, 2026 inventory). https://www.nass.usda.gov/Newsroom/2026/01-30-2026.php
-[Farm Bureau Jan 2026]: American Farm Bureau Federation — Market Intel: Smaller cattle herd creates market volatility. https://www.fb.org/intel/markets/smaller-cattle-herd-creates-market-volatility
-[USDA ERS Livestock Outlook]: USDA ERS / AMS — Livestock, Dairy, and Poultry Outlook & all-fresh retail beef series. https://www.ers.usda.gov/topics/animal-products/cattle-beef`,
+**Corrected December 23, 2026:** an earlier version had the wholesale price wrong in most years, by about $31 per 100 pounds in 2025, understated recent retail prices and state shares, and showed drought figures with no source. Those have been corrected or removed.`,
   },
   {
     id: "us-generic-sterile-injectable-shortages-2026",
