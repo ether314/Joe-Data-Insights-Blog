@@ -15,4 +15,7 @@ export const LANE2_VISUALIZATIONS: Record<string, ComponentType> = {
   "l2-asteroid-passes": dynamic(() => import("./AsteroidPassesDashboard"), { ssr: false, loading }),
   "l2-earthquake-records": dynamic(() => import("./EarthquakeRecordsDashboard"), { ssr: false, loading }),
   "l2-irs-migration": dynamic(() => import("./IrsMigrationDashboard"), { ssr: false, loading }),
+  "l2-overdose-deaths": dynamic(() => import("./OverdoseDeathsDashboard"), { ssr: false, loading }),
+  "l2-customs-duties": dynamic(() => import("./CustomsDutiesDashboard"), { ssr: false, loading }),
+  "l2-noise-complaints": dynamic(() => import("./NoiseComplaintsDashboard"), { ssr: false, loading }),
 };

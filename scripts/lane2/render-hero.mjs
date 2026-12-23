@@ -13,6 +13,9 @@ const load = (name) => import(path.join(REPO_ROOT, "src/data/lane2", `${name}.da
 const asteroids = await load("asteroid-passes");
 const quakes = await load("earthquake-counts");
 const migration = await load("irs-migration");
+const overdose = await load("overdose-deaths");
+const customs = await load("customs-duties");
+const noise = await load("noise-complaints");
 
 const BLUE = "#4f9be8";
 const ORANGE = "#f47230";
@@ -105,7 +108,66 @@ function migrationHero() {
   );
 }
 
+function overdoseHero() {
+  const { SERIES, HEADLINE } = overdose;
+  const max = HEADLINE.peak.predicted;
+  const x = (i) => LEFT + (i / (SERIES.length - 1)) * (WIDTH - 90);
+  const y = (v) => BOTTOM - (v / max) * (BOTTOM - TOP - 30);
+  const points = SERIES.map((row, i) => `${x(i).toFixed(1)},${y(row.predicted).toFixed(1)}`).join(" ");
+  const mark = (row, dy, color) => {
+    const i = SERIES.findIndex((s) => s.month === row.month);
+    return `<circle cx="${x(i)}" cy="${y(row.predicted)}" r="9" fill="${color}"/>${text(x(i), y(row.predicted) + dy, `${Math.round(row.predicted / 1000)}k`, 34, INK, `font-weight="700"`)}`;
+  };
+  const body = `<line x1="${LEFT}" x2="${LEFT + WIDTH}" y1="${BOTTOM}" y2="${BOTTOM}" stroke="#34435f" stroke-width="2"/>
+    <line x1="${LEFT}" x2="${LEFT + WIDTH}" y1="${y(HEADLINE.y2019.predicted)}" y2="${y(HEADLINE.y2019.predicted)}" stroke="${ORANGE}" stroke-width="3" stroke-dasharray="10 8"/>
+    ${text(LEFT + 90, y(HEADLINE.y2019.predicted) - 14, "2019 level", 24, ORANGE)}
+    <polyline fill="none" stroke="${BLUE}" stroke-width="8" stroke-linejoin="round" points="${points}"/>
+    ${mark(HEADLINE.peak, -22, INK)}${mark(HEADLINE.latest, 56, BLUE)}
+    ${text(LEFT + 30, BOTTOM + 44, SERIES[0].month.slice(0, 4), 24, MUTED)}${text(x(SERIES.length - 1), BOTTOM + 44, HEADLINE.latest.month.slice(0, 4), 24, MUTED)}`;
+  return frame("Down From When?", "U.S. drug overdose deaths in the previous 12 months", [], body);
+}
+
+function tariffHero() {
+  const rows = customs.MONTHS.filter((m) => m.month >= "2024-01");
+  const up = Math.max(...rows.map((m) => m.gross));
+  const down = Math.max(...rows.map((m) => m.refunds));
+  const scale = (BOTTOM - TOP) / (up + down);
+  const zero = TOP + up * scale;
+  const slot = WIDTH / rows.length;
+  const bars = rows
+    .map((m, i) => {
+      const x = (LEFT + i * slot + 2).toFixed(1);
+      const w = (slot - 4).toFixed(1);
+      return `<rect x="${x}" y="${zero - m.gross * scale}" width="${w}" height="${m.gross * scale}" rx="3" fill="${BLUE}"/><rect x="${x}" y="${zero + 2}" width="${w}" height="${m.refunds * scale}" rx="3" fill="${ORANGE}"/>`;
+    })
+    .join("");
+  const body = `${bars}<line x1="${LEFT}" x2="${LEFT + WIDTH}" y1="${zero}" y2="${zero}" stroke="${MUTED}" stroke-width="2"/>
+    ${text(LEFT + 36, BOTTOM + 44, "2024", 24, MUTED)}${text(LEFT + WIDTH - 40, BOTTOM + 44, "Nov 2026", 24, MUTED)}`;
+  return frame("Collected, Then Returned", "U.S. customs duties by month", [["Collected", BLUE], ["Refunded", ORANGE]], body);
+}
+
+function noiseHero() {
+  const rows = noise.ANNUAL;
+  const max = Math.max(...rows.map((r) => r.total));
+  const slot = WIDTH / rows.length;
+  const bars = rows
+    .map((r, i) => {
+      const x = (LEFT + i * slot + 4).toFixed(1);
+      const w = (slot - 8).toFixed(1);
+      const h = (v) => (v / max) * (BOTTOM - TOP - 20);
+      const rest = h(r.total - r.top1);
+      return `<rect x="${x}" y="${BOTTOM - rest}" width="${w}" height="${rest}" rx="3" fill="${BLUE}"/><rect x="${x}" y="${BOTTOM - rest - h(r.top1) - 2}" width="${w}" height="${h(r.top1)}" rx="3" fill="${ORANGE}"/>`;
+    })
+    .join("");
+  const body = `${bars}${text(LEFT + 30, BOTTOM + 44, rows[0].year, 24, MUTED)}${text(LEFT + WIDTH - 36, BOTTOM + 44, `${rows.at(-1).year}*`, 24, MUTED)}
+    ${text(800, BOTTOM + 44, "*through December 22", 24, MUTED)}`;
+  return frame("What One Address Can Do", "New York City noise complaints per year", [["All other addresses", BLUE], ["Busiest single address", ORANGE]], body);
+}
+
 const HEROES = {
+  "health-economics-us-overdose-deaths-below-2019": overdoseHero,
+  "economics-us-tariff-collections-and-refunds-2025-2026": tariffHero,
+  "real-estate-new-york-noise-complaints-one-address": noiseHero,
   "technology-asteroids-closer-than-the-moon": asteroidHero,
   "global-systems-are-earthquakes-getting-more-frequent": quakeHero,
   "economics-irs-state-income-migration-2011-2024": migrationHero,

@@ -17,7 +17,7 @@ async function request(url, attempts = 4) {
   let lastError;
   for (let attempt = 1; attempt <= attempts; attempt++) {
     try {
-      const response = await fetch(url, { headers: HEADERS, signal: AbortSignal.timeout(90_000) });
+      const response = await fetch(url, { headers: HEADERS, signal: AbortSignal.timeout(180_000) });
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       return response;
     } catch (error) {
