@@ -743,6 +743,17 @@ Sixteenth round (older posts):
 | us-share-of-global-source-plasma-2026 | fixable, wrong volumes and shares | rebuilt from Marketing Research Bureau slides |
 | homeownership-rate-under-thirty-five-versus-older-cohorts-2026 | fixable, mislabeled year and wrong survey rates | rebuilt from Census tables, through Q3 2026 |
 
+Seventeenth round (older posts):
+
+| Post | Verdict | Action |
+| --- | --- | --- |
+| rent-burden-share-of-renter-income-2026 | fixable, unsourced metro columns | rebuilt from Harvard JCHS 2026 appendix |
+| us-crushed-stone-vs-construction-put-in-place-2026 | fixable, invented price adjustment | rebuilt from USGS, Census and BEA, 2021 to 2025 |
+| cropland-values-versus-farm-incomes-2026 | fixable, every farm income value wrong | rebuilt from USDA files |
+| vehicle-revenue-hours-versus-passenger-trips-2026 | fixable, wrong mode and agency values | rebuilt from National Transit Database, through 2025 |
+| construction-sand-extraction-and-trade-2026 | fixable, wrong European values and unsourced scores | rebuilt from WITS trade data and USGS |
+| office-vacancy-versus-conversion-pipelines-2026 | fabricated ratio built on estimates | rewritten from RentCafe and Cushman & Wakefield |
+
 Also rewrote the key takeaways on seven earlier corrected posts, which still showed the old figures.
 
 132 near-duplicate sequel posts were redirected (301, firebase.json) into the 20 main articles, with the owner's approval.
