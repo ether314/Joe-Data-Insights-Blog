@@ -898,6 +898,17 @@ Thirtieth round (posts the first check list missed):
 | ai-gpu-packaging-memory-bottleneck-2025 | forecasts shown as results, contradicted itself | rebuilt from TrendForce |
 | goldman-sachs-ai-capex-chips-data-centers-2027-2028 | core correct, supplier table unchecked | unchecked tables removed |
 
+Thirty-first round (posts the first check list missed):
+
+| Post | Verdict | Action |
+| --- | --- | --- |
+| global-electricity-generation-mix-2024 | wrong country count and low-carbon sum | rebuilt on 2025 data |
+| china-us-india-gdp-30-years | mixed dollar bases, wrong peak and per-person gap | rebuilt from World Bank data |
+| irena-renewable-capacity-record-2024 | stale record claim | rebuilt through 2025 |
+| money-market-funds-vs-deposits-2026 | central claim wrong | rebuilt from OFR and H.8 |
+| phosphate-fertilizer-export-dependence-2026 | volume chart contradicted its source | rebuilt from TFI |
+| bank-loan-chargeoffs-2026 | sound for 2026 Q1 | left as is |
+
 Also rewrote the key takeaways on seven earlier corrected posts, which still showed the old figures.
 
 132 near-duplicate sequel posts were redirected (301, firebase.json) into the 20 main articles, with the owner's approval.

@@ -691,7 +691,7 @@ const POSTS = [
   },
   {
     slug: "china-us-india-gdp-30-years",
-    marker: "The Great Divergence",
+    marker: "China, India and the U.S. since 1995",
     forbidden: "Loading interactive charts",
   },
   {
@@ -706,7 +706,7 @@ const POSTS = [
   },
   {
     slug: "global-electricity-generation-mix-2024",
-    marker: "Generation mix by source",
+    marker: "Where the world's electricity came from",
     forbidden: "Loading interactive charts",
   },
   {
@@ -761,7 +761,7 @@ const POSTS = [
   },
   {
     slug: "phosphate-fertilizer-export-dependence-2026",
-    marker: "Top-3 exporter share",
+    marker: "Who exports phosphate fertilizer",
     forbidden: "Loading interactive charts",
   },
   {
@@ -781,7 +781,7 @@ const POSTS = [
   },
   {
     slug: "irena-renewable-capacity-record-2024",
-    marker: "renewable",
+    marker: "Renewable power capacity through 2025",
     forbidden: "Loading interactive charts",
   },
   {
@@ -791,7 +791,7 @@ const POSTS = [
   },
   {
     slug: "money-market-funds-vs-deposits-2026",
-    marker: "money market",
+    marker: "Money market funds and bank deposits",
     forbidden: "Loading interactive charts",
   },
   {

@@ -10675,84 +10675,63 @@ Related reading: [CRE delinquency by bank size](/blog/bank-commercial-credit-res
   {
     id: "irena-renewable-capacity",
     slug: "irena-renewable-capacity-record-2024",
-    title: "Charted: Renewables Added a Record 585 GW in 2024 — China Took 64%",
-    excerpt: "IRENA’s 2025 capacity highlights: world renewable power stock hit 4,448 GW after +15.1% growth. Solar alone was 77% of additions; Africa got 0.7%. Even repeating 2024’s pace still misses the COP28 tripling path.",
-    content: `Energy headlines love generation mix pie charts — who burned what last year. IRENA’s Renewable Capacity Highlights for 2024 force a different meter: **who is installing gigawatts now**. The world added a record **585 GW** of renewable power capacity in 2024, lifting the stock to **4,448 GW** (+**15.1%**). Solar alone supplied **452 GW** — **77.3%** of renewable additions — and **China alone accounted for 63.9%** of the global renewable build.
+    title: "Charted: The World Added a Record 693 GW of Renewable Capacity in 2025",
+    excerpt: "Total renewable capacity reached 5,155 GW, and solar and wind made up 97% of the year's increase.",
+    content: `The world added about **693 gigawatts (GW)** of renewable power capacity in 2025, more than the 586 GW of 2024. Total capacity reached **5,155 GW**.
 
-Unlike our [global electricity generation mix](/blog/global-electricity-generation-mix-2024) map — which shows *how countries generate TWh today* — this post tracks *capacity additions and stocks*: the industrial pipeline that will shape tomorrow’s mix. Unlike our nuclear under-construction ledger — which counts reactors being poured — this is the intermittent-plus-hydro buildout that now dominates *all* power-capacity expansion (**92.5%** of total new power capacity in 2024, up from **85.8%** in 2023).
+Solar and wind made up 97% of the increase.
 
-## The headline ledger
+## Added each year
 
-| Metric (2024, IRENA) | Value |
-| --- | --- |
-| Renewable stock, end-2024 | 4,448 GW |
-| Net renewable additions | 585 GW |
-| Stock growth | +15.1% |
-| Solar additions | 452 GW (77.3%) |
-| Wind additions | 113 GW |
-| Solar + wind share of renewables adds | 96.6% |
-| Renewables’ share of *all* power capacity expansion | 92.5% |
-| China’s share of renewable additions | 63.9% (373.6 GW) |
-| Africa’s share of renewable additions | 0.7% (4.2 GW) |
-| COP28 2030 triple path (IRENA) | ~11.2 TW |
-| Path if 2024 growth persists | ~10.4 TW |
+| Year | Renewable capacity added, GW |
+| --- | ---: |
+| 2015 | 152.7 |
+| 2016 | 168.5 |
+| 2017 | 166.3 |
+| 2018 | 170.6 |
+| 2019 | 183.8 |
+| 2020 | 269.2 |
+| 2021 | 266.0 |
+| 2022 | 302.1 |
+| 2023 | 496.5 |
+| 2024 | 585.9 |
+| 2025 | 693.4 |
 
-The non-obvious cut is not “renewables are rising” — everyone already knows that. It is **concentration plus shortfall**: a record year that is still *too China-centric* and *still short* of the COP28 tripling arithmetic IRENA publishes alongside the celebration.
+These are changes in installed capacity from one year end to the next. Capacity is the most a plant can produce at one moment, not the electricity it generates over a year.
 
-## Solar ate the year
+## Total capacity at year end
 
-Technology composition in 2024 was almost a single-fuel story. Solar’s **452 GW** dwarfed wind’s **113 GW**. Hydropower (excluding pure pumped storage) added about **15 GW**; bioenergy **4.6 GW**; geothermal **0.4 GW**; marine effectively **0**. Solar plus wind were **96.6%** of renewable additions. Everything else is rounding error on the flow — even though hydro remains a large *stock* (**1,283 GW**, **29%** of renewable capacity).
+| Year | Solar, GW | Wind, GW | Hydropower and other, GW |
+| --- | ---: | ---: | ---: |
+| 2020 | 721 | 733 | 1,357 |
+| 2021 | 866 | 824 | 1,387 |
+| 2022 | 1,058 | 903 | 1,418 |
+| 2023 | 1,424 | 1,018 | 1,433 |
+| 2024 | 1,883 | 1,133 | 1,446 |
+| 2025 | 2,397 | 1,291 | 1,467 |
 
-That flow-vs-stock gap is the first analytical fork. End-2024 renewable stock is still a three-pillar mix: **solar 42% / hydro 29% / wind 25%**, with other renewables about **4%**. Solar has overtaken hydro as the largest renewable stock, but hydro’s installed base still stabilizes grids that solar’s annual torrent has not yet replaced. Debates that treat “renewables” as synonymous with “solar farms” are describing the *addition* curve, not the *fleet* that actually exists.
+## Largest solar additions in 2025
 
-Wind’s **11.1%** stock growth looks healthy in isolation and small next to solar’s **32.2%**. Policy narratives that bundle “solar and wind” as one growth machine obscure a solar monopoly on *incremental* GW. If your mental model of the energy transition is a balanced solar–wind–storage triad, 2024’s addition ledger says the world is mostly buying solar modules at industrial scale — and China is selling and installing most of them.
+| Country | Solar capacity added, GW |
+| --- | ---: |
+| China | 315.1 |
+| India | 37.9 |
+| United States | 34.0 |
+| Germany | 16.0 |
+| Brazil | 11.6 |
+| Spain | 9.0 |
 
-## China is the buildout; Africa is the footnote
+## Sources
 
-Asia took **421.5 GW** of renewable additions — **72%** of the world total — on a stock of **2,382 GW** (**53.6%** of global renewable capacity). Inside that Asia number, China’s **373.6 GW** is the system. Europe added **70.1 GW**; North America **45.9 GW**; South America **22.5 GW**. Africa added **4.2 GW** — **0.7%** of global renewable additions — on a stock of only **67 GW**.
+International Renewable Energy Agency figures as published by Our World in Data: [capacity by technology](https://ourworldindata.org/grapher/installed-global-renewable-energy-capacity-by-technology.csv?v=1&csvType=full&useColumnShortNames=true) and [solar capacity by country](https://ourworldindata.org/grapher/installed-solar-pv-capacity.csv?v=1&csvType=full&useColumnShortNames=true). Recent years are often revised.
 
-That is the shareable geopolitical cut. A continent with enormous solar resource and rising electricity demand received less than one percent of the world’s renewable capacity growth in the record year. Middle East additions (**3.3 GW**) were in the same rounding-error band. Oceania’s **8.7 GW** on a small base produced a **13.3%** regional growth rate — faster than Europe — without changing the global concentration story.
-
-Country solar leaders make the China outlier visceral: China **278 GW** of solar alone, then the United States **38.3**, India **24.5**, Brazil **15.2**, Germany **15.1**, South Korea **3.1**. China added more solar than the next five countries *combined*. Our nuclear construction piece showed China holding roughly half the world’s reactor build pipeline; IRENA shows China holding roughly two-thirds of renewable *capacity* additions. Different technologies, same industrial-scale concentration.
-
-## Renewables now dominate *all* expansion — and still miss the path
-
-IRENA’s second chart that markets under-read is the renewable share of *total* power capacity expansion: **85.8% in 2023 → 92.5% in 2024**. Fossil and other non-renewable capacity additions have been crowded to the margin of the *flow*. That does not mean fossil fleets are gone — stocks linger for decades — but it does mean the *new* machine the world is buying is overwhelmingly renewable, and overwhelmingly solar.
-
-Yet IRENA’s own COP28 tripling arithmetic remains unmet on current trajectories. The published path needs roughly **11.2 TW** of renewable capacity by 2030. End-2024 stock is **4.45 TW**. Even if the world *repeats* 2024’s **15.1%** growth every year through 2030, IRENA’s published arithmetic lands near **10.4 TW** — still about **0.8 TW short**. Persist at the slower 2018–23 CAGR and the shortfall widens toward an **8 TW** world. Record years can be both historically large and strategically insufficient.
-
-That dual message is why this post pairs celebration panels with a path panel. “Record additions” without the 2030 gap is marketing. “Missed path” without the 92.5% expansion share is doom without industrial evidence. Both are in the same IRENA release.
-
-## Who wins, who is exposed
-
-**Winners of the 2024 capacity machine:** Chinese module makers, EPC contractors, and grid operators absorbing hundreds of GW; countries and firms that can finance and interconnect solar at multi-GW annual rates; hydro-heavy systems that still provide the stock ballast while solar scales. **Exposed:** African grids and industry that remain off the addition map; European and US narratives that treat domestic GW as the global story when they are single-digit shares of the world flow; climate diplomacy that counts pledges in TWh rhetoric while GW concentration sits in one national industrial system; and any planner who assumes wind and hydro will co-expand with solar at similar rates — 2024 says they will not.
-
-Pair this with [US data-center power vs grid capacity](/blog/ai-power-grid-research-2026): demand spikes in one country can still outrun local interconnection even while *global* renewable additions set records. Global GW and local electrons are different constraints.
-
-## Historical context and what would change the story
-
-Renewable capacity growth at **15.1%** in 2024 is not a gentle continuation of the 2010s. Solar’s cost collapse and China’s manufacturing scale turned capacity addition into a volume industry. The renewable share of *all* expansion climbing into the low-90s means the remaining non-renewable additions are a thin residual — interesting for peaking and backup debates, less interesting as the growth engine.
-
-Several developments would rewrite the interpretation. A **collapse in Chinese additions** without offsetting US/India/EU growth would puncture both the record and the tripling path. A **sustained African GW ramp** into double-digit global shares would change the equity reading without necessarily changing the China stock lead. A **wind rebound** that rebalances the 96.6% solar–wind solar monopoly would reopen the “balanced portfolio” narrative. Faster **storage and transmission** deployment would convert capacity GW into firmer energy services — IRENA’s capacity meter deliberately does not measure that conversion. And if 2025–26 additions *accelerate* above 15.1%, the 10.4 TW path arithmetic moves; if they decelerate, the shortfall compounds.
-
-## Caveats and methodology
-
-- **Capacity ≠ generation.** IRENA reports installed power capacity (GW), not energy produced (TWh). Capacity factors differ enormously across solar, wind, and hydro; our [generation mix](/blog/global-electricity-generation-mix-2024) post is the complementary ledger.
-- **Hydropower definition.** Stock figures exclude pure pumped storage (**142 GW** additional in IRENA’s note). Including pumped storage changes the hydro stock without changing the solar-addition story.
-- **Estimated path anchors.** 2018–22 renewable shares of total expansion in the dashboard are trend anchors around disclosed 2023–24 endpoints, not a full year-by-year IRENA reconstructiontreat pre-2023 path points as estimated.
-- **Net additions.** Figures are net capacity changes; retirements and repowering affect interpretation at the margin.
-- **COP28 path is arithmetic, not a forecast model.** IRENA’s “if 2024 growth persists” line is compounding math on the published stock, not a probabilistic scenario with policy shocks.
-
-## The shareable takeaway
-
-2024 was a record renewable year — **585 GW** added, stock **4,448 GW**, renewables **92.5%** of all power-capacity expansion — and still a China story (**64%** of additions) with Africa nearly absent (**0.7%**). Solar ate **77%** of renewable additions. Even repeating that record pace leaves IRENA’s COP28 tripling path short by about **0.8 TW** by 2030. The world is installing green GW faster than ever, in fewer places than the speeches imply, and still not quite fast enough on the path it published.
-
-Related reading: [how major economies generate power today](/blog/global-electricity-generation-mix-2024) and who is building nuclear reactors now.`,
+**Updated December 23, 2026:** an earlier version called 2024 the record year after 2025 had already passed it, and included share estimates we could not trace.`,
     category: "Energy",
     themeId: "energy-systems",
-    imageUrl: "/images/energy-irena-renewable-capacity-record-2024-hero.png",
-    imageAlt: "Dark navy visualization of record renewable capacity additions",
+    imageUrl: "/images/energy-irena-renewable-capacity-record-2024-v2-hero.png",
+    imageAlt: "Bar chart of renewable power capacity added each year",
     publishedAt: "2026-07-31T17:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "irena-renewable-capacity",
     layout: "default",
@@ -10844,82 +10823,40 @@ Related reading: [Who hosts the world's refugees](/blog/global-refugee-hosting-b
   {
     id: "money-market-funds-deposits",
     slug: "money-market-funds-vs-deposits-2026",
-    title: "Charted: $7.85T Sits in Money Market Funds — Still 3.3 pp Above Bank Savings Yields",
-    excerpt: "ICI puts US money market fund assets at $7.85 trillion as of late July 2026. Government funds are 82% of the pile, and YE 2025 taxable MMF yields still beat money-market deposit accounts by about 3.3 percentage points.",
-    content: `Bank deposit rates get the headlines when the Federal Reserve cuts. The quieter cash story is where households and institutions actually parked money during — and after — the hiking cycle. As of the week ended **29 July 2026**, the Investment Company Institute puts US money market fund (MMF) assets at **$7.85 trillion**. That is more than double the **$3.63 trillion** year-end 2019 stock. Government funds alone are **$6.47 trillion** — **82.4%** of the total.
+    title: "Charted: Money Funds and Bank Deposits Both Grew Into Mid-2026",
+    excerpt: "Money market funds rose 11.7% in the year to June 2026 and bank deposits excluding large time deposits rose 6.2%.",
+    content: `U.S. money market funds held **US$8.4 trillion** at the end of June 2026, 11.7% more than a year earlier. Bank deposits, leaving out large time deposits, averaged **US$16.22 trillion** that month, up 6.2%.
 
-Unlike our personal saving rate piece — which tracks the *flow* of saving out of disposable income — this post maps the *stock* of cash that left (or never entered) bank checking and savings books and instead sat in money market share classes. The Fed’s own November 2025 FEDS Note on deposit–MMF substitution is the bridge: when policy rates rose, deposits excl. large time deposits stalled near **$15 trillion** while MMF AUM kept climbing, and the MMF share of the combined cash pile jumped from the low-20s into the low-30s.
+So money was not simply leaving banks for funds: both grew, with funds growing faster.
 
-## The headline pile: $7.85T and still growing
+## Month by month
 
-| Slice (29 Jul 2026) | Assets | Share |
-| --- | --- | --- |
-| Government MMFs | $6.47T | 82.4% |
-| Prime MMFs | $1.23T | 15.7% |
-| Tax-exempt MMFs | $0.15T | 1.9% |
-| Total | $7.85T | 100% |
-| Retail share classes | $3.08T | 39.2% |
-| Institutional share classes | $4.78T | 60.8% |
+| Month | Money market funds, US$ trillion | Bank deposits, US$ trillion | Funds' share of the two, % |
+| --- | ---: | ---: | ---: |
+| Jun 2025 | 7.52 | 15.27 | 33.0 |
+| Dec 2025 | 8.31 | 15.59 | 34.8 |
+| Jan 2026 | 8.24 | 15.66 | 34.5 |
+| Feb 2026 | 8.35 | 15.8 | 34.6 |
+| Mar 2026 | 8.25 | 15.91 | 34.1 |
+| Apr 2026 | 8.17 | 16.0 | 33.8 |
+| May 2026 | 8.4 | 16.12 | 34.3 |
+| Jun 2026 | 8.4 | 16.22 | 34.1 |
 
-The composition is the first non-obvious fact. Retail brokerage UIs make prime and “cash” sweep products feel ubiquitous, but the dollar majority of US MMFs is **government** — funds that hold Treasuries, agency paper, and repo against government collateral. That matters for stress narratives: the 2026 cash pile is not a return of 2008-style prime commercial-paper risk at the same scale. It is a government-dominated parking lot that grew because yields cleared bank deposit pricing.
+Fund totals are month-end figures and deposits are monthly averages, so the two are not measured on exactly the same days. Deposits cover banks chartered in the United States and are seasonally adjusted. The fund total comes from the Office of Financial Research and is larger than the widely quoted Investment Company Institute total, so the two should not be mixed.
 
-Institutional share classes still outweigh retail (**$4.78T vs $3.08T**). Both nearly doubled since 2019 YE (**retail $1.37T → $3.08T**; **institutional $2.26T → $4.78T**). The retail boom is real — app-based brokerage cash and high-yield savings alternatives pulled household dollars — but the institutional channel remains the larger ledger.
+## Sources
 
-## Two cash piles: MMFs rose while deposits stalled
+[Office of Financial Research money market fund total](https://data.financialresearch.gov/v1/series/timeseries?mnemonic=MMF-MMF_TOT-M) and the [Federal Reserve's H.8 release of August 7, 2026](https://www.federalreserve.gov/releases/h8/20260807/).
 
-The Fed FEDS Note (Im, Li, and Wang, November 2025) frames the substitution cleanly. Domestically chartered bank deposits *excluding large time deposits* sat near **$15 trillion** as of May 2025, while MMFs were about **$7 trillion**. In our dual-path series, MMF AUM rises from **$3.63T** (2019 YE) to **$7.85T** (Jul 2026) while the deposit pile — after the COVID stimulus peak — flattens in the mid-teens. The MMF share of the combined pile moves from roughly **23%** pre-hike into the **low-30s**, hitting about **34%** by mid-2026 on our estimated deposit path.
-
-That share shift is the monetary-policy transmission story banks underplay. When the Fed hiked, wholesale funding costs rose immediately; many banks lagged on retail deposit betas. Money market funds, by design, pass through higher short-rate income quickly. Households and corporates that could move cash did. The FEDS Note estimates a substitution elasticity around **−0.21** on weekly growth — not one-for-one, but large enough that deposit franchise value and MMF AUM became two sides of the same rate-cycle coin.
-
-Pair this with our [credit-card APR](/blog/consumer-finance-markets-research-2026) chart: cards stuck near **21%** while policy rates fell. Banks can be slow to cut lending rates *and* slow to raise deposit rates. The MMF industry is the residual claimant on that stickiness — it harvests the yield gap households notice when they open a brokerage cash screen.
-
-## The yield gap that pulled the cash
-
-Year-end 2025 ICI Fact Book commentary puts the average taxable MMF yield near **3.9%** versus about **0.6%** on money-market deposit accounts — a **3.3 percentage-point** gap. Earlier in the hiking cycle the gap was wider still; our estimated path peaks near **4.6 pp** around 2023 as policy rates crested and deposit betas lagged. Even after the first cuts, the gap did not collapse to zero. That is why AUM kept rising into 2026 instead of reversing the moment the Fed pivoted.
-
-The gap is not a mystery of “financial literacy.” It is industrial organization. MMFs compete on yield and same-day liquidity within a regulated wrapper. Banks compete on branch networks, payment rails, FDIC insurance framing, and relationship pricing that often underpays the marginal cash saver. As long as the overnight complex clears above what banks choose to pay on MMDAs and savings, the cash will keep a toehold in fund share classes — even if some dollars eventually rotate into T-bills or short bond ETFs.
-
-Government-fund dominance reinforces the point. Investors did not need to take prime credit risk to earn a competitive cash yield. They could buy government MMFs and still beat the bank quote by hundreds of basis points at the cycle peak.
-
-## Who wins and who is exposed
-
-**Winners:** MMF complexes and the brokerages that distribute them; Treasury and agency markets that absorb government-fund demand; households and CFOs who moved cash and captured the gap. **Exposed:** regional and community banks whose deposit betas stayed low and whose funding mix leaned on non-maturity deposits that proved rate-sensitive once alternatives were one click away; any soft-landing narrative that treats “deposits stable” as proof households are flush when a large cash stock simply relocated.
-
-The exposure is asymmetric. A $15T deposit pile that is flat is still enormous. But *marginal* funding — the next dollar of loan growth — got more expensive when the alternative yield was visible. That is how a 3.3 pp MMDA-vs-MMF gap shows up in loan officer surveys and in net interest margin compression even when headline deposit levels look calm.
-
-Institutional cash managers matter for market plumbing. When institutional MMF assets grow by trillions, overnight repo and Treasury bill markets deepen as absorption valves. When they shrink, the reverse can tighten funding. The 2026 stock is large enough that any future rapid reverse — a sudden deposit-rate war or a flight into duration — would move short-rate markets, not just fund marketing decks.
-
-## Historical context: from COVID cash to hike-era parking
-
-2019 YE MMFs at **$3.63T** were already a mature industry. COVID fiscal and monetary stimulus then flooded bank deposits; MMF totals rose more modestly into 2021 as yields collapsed toward zero and the opportunity cost of leaving cash in a checking account vanished. The regime change was 2022–23: policy rates ripped higher, MMF yields followed within weeks, and bank deposit pricing followed slowly. That is when AUM accelerated — **$4.79T** (2022) → **$5.92T** (2023) → **$6.85T** (2024) → **$7.75T** (2025 YE) → **$7.85T** (Jul 2026 weekly).
-
-The composition shift toward government funds is itself a post-2010 regulatory legacy. Reform after the financial crisis made prime funds less convenient for many investors; government funds became the default institutional cash sleeve. The hike cycle poured gasoline on that already-preferred wrapper. So the 2026 chart is not “speculation returned to prime” — it is “safe cash got paid.”
-
-## What would change the story
-
-A **sustained bank deposit-rate war** that closes the MMDA–MMF gap under 1 pp would slow inflows and could reverse some retail AUM. A **sharp Fed easing cycle** that drives taxable MMF yields toward 1% would shrink the opportunity cost of inertia — cash might stay put in funds out of habit, or rotate into short-duration bond products. A **regulatory shock** to MMF liquidity fees or gates could temporarily push cash back to insured deposits. A **Treasury bill shortage** that compresses government-fund yields relative to bank specials would flip relative pricing. None of those are in the Jul 2026 weekly snapshot — the snapshot still shows a wide gap and a rising stock.
-
-## Caveats and methodology
-
-- **Deposit path points outside May 2025 are estimated** from the FEDS Note narrative and H.8 trends; only the May 2025 ~$15T deposits excl. large time deposits figure is treated as disclosed in that note. MMF totals from ICI weekly and Fact Book year-ends are disclosed.
-- **Yield gap history before YE 2025** uses estimated anchors; the **3.9% vs 0.6%** YE 2025 comparison follows ICI Fact Book commentary and should not be read as a daily mark-to-market series.
-- **MMF share of the combined pile** depends on the deposit definition (excl. large time). Including large time deposits would shrink the MMF share; the FEDS Note’s definition is the relevant one for substitution analysis.
-- **2026 composition** is a mid-year weekly snapshot, not a year-end Fact Book totallevels can move week to week with bill supply and rate expectations.
-- **Retail vs institutional** is share-class reporting, not a perfect household-vs-corporate split; some household cash sits in institutional channels via advisers.
-
-## The shareable takeaway
-
-US money market funds hold **$7.85 trillion** — with **government funds at 82%** — and YE 2025 taxable yields still cleared bank money-market deposit accounts by about **3.3 percentage points**. Deposits excl. large time deposits stalled near **$15 trillion** while the MMF share of the combined cash pile climbed into the **low-30s**. The hiking cycle did not just raise loan rates; it relocated a multi-trillion-dollar cash stock into a yield-sensitive wrapper banks were slow to match.
-
-Related reading: US personal saving rate and [credit card APRs vs fed funds](/blog/consumer-finance-markets-research-2026).`,
+**Corrected December 23, 2026:** an earlier version said deposits had stalled near US$15 trillion, which was wrong, and compared yields we could not check.`,
     category: "Consumer Finance",
     themeId: "consumer-finance-markets",
-    imageUrl: "/images/consumer-finance-money-market-funds-vs-deposits-2026-hero.png",
-    imageAlt: "Dark navy chart of money market fund assets versus bank deposits",
+    imageUrl: "/images/consumer-finance-money-market-funds-vs-deposits-2026-v2-hero.png",
+    imageAlt: "Bar chart of money market fund assets and bank deposits",
     publishedAt: "2026-07-31T16:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
-    visualization: "money-market-funds-deposits",
-    layout: "canvas",
+    visualization: "money-market-funds-deposits",
   },
   {
     id: "commercial-aircraft-assembly",
@@ -11208,94 +11145,56 @@ Primary source: World Bank Migration and Development Brief 41 (December 2024) bl
     id: "phosphate-fertilizer-export",
     slug: "phosphate-fertilizer-export-dependence-2026",
     title:
-      "Charted: Morocco, China, and Saudi Arabia Control 67% of Phosphate Fertilizer Exports",
+      "Charted: Four Countries Supply 82% of Phosphate Fertilizer Exports",
     excerpt:
-      "Processed phosphate fertilizers — not just rock — are a seaborne chokepoint. TFI puts Morocco, China, and Saudi Arabia at 67% of MAP/DAP/TSP exports; add Russia and the top four clear ~82%. India's, Kenya's, and Brazil's DAP origins show which food systems sit downstream.",
-    content: `## The nutrient that has to arrive on a ship
+      "Morocco, China, Saudi Arabia and Russia dominate exports, and world shipments in 2024 were still 7% below 2021.",
+    content: `Four countries supplied **82%** of the world's exports of the main phosphate fertilizers: Morocco, China, Saudi Arabia and Russia. The figures come from The Fertilizer Institute (TFI), a U.S. industry group, and run through 2024.
 
-Phosphorus has no agricultural substitute. Farmers can stretch nitrogen with better timing and they can recycle some organic matter, but commercial grain systems still depend on **processed phosphate fertilizers** — chiefly **monoammonium phosphate (MAP)**, **diammonium phosphate (DAP)**, and **triple superphosphate (TSP)** — to replace what each harvest removes from soil. More than half of those finished products enter international trade. That is the chokepoint this post maps: **who exports the bags**, not who digs the rock.
+## Exports and production
 
-USGS mine and reserve tables show a related split: Morocco owns the geologic inventory, while China digs the most rock. This dashboard answers a different question — **which food systems depend on a short list of phosphate fertilizer exporters** — with shares from The Fertilizer Institute (TFI), corridor evidence from IFPRI, and trade-context from FAO and UN Comtrade patterns.
+| Country | Share of exports, % | Share of production, % |
+| --- | ---: | ---: |
+| Morocco | 30 | 14 |
+| China | 21 | 44 |
+| Saudi Arabia | 16 | 9 |
+| Russia | 15 | 9 |
+| United States | 4 | 8 |
 
-## Top-3 exporter share: 67%
+China produced far more than anyone else but exported less than Morocco.
 
-TFI's 2025 phosphorus brief ranks **22 exporting countries** for processed phosphates and finds a brutal concentration at the top:
+## Less on the market since 2021
 
-| Rank | Exporter | Export share | Production share |
-|---|---|---:|---:|
-| 1 | Morocco | **30%** | 14% |
-| 2 | China | **21%** | 44% |
-| 3 | Saudi Arabia | **16%** | 9% |
-| 4 | Russia | 15% | 9% |
-| 5 | United States | 4% | 8% |
-| — | Other | 14% | 16% |
+| Year | Exports compared with 2021, % |
+| --- | ---: |
+| 2022 | -18 |
+| 2023 | -10 |
+| 2024 | -7 |
 
-**Morocco + China + Saudi Arabia = 67% of world exports.** Add Russia and the **top four reach about 82%** — the same ballpark IFPRI cites when it says China, Morocco, Russia, and Saudi Arabia constitute roughly **80% of global DAP and MAP exports**. Production is also tight: TFI puts the **top five producers above 80%** of MAP/DAP/TSP output among roughly **30 producing countries**, with **China alone at 44%**.
+The comparison is in nutrient tons. China and Morocco together exported 1.9 million fewer metric tons of the two most traded products in 2024 than in 2021, although world production was 4% higher.
 
-The scatter and gap charts above make the asymmetry visible. **China produces far more than it exports** — a food-security state that keeps nutrient tons at home when domestic rice and maize affordability stays tight. **Morocco and Saudi Arabia export well above their production shares** — they are the seaborne swing suppliers when Chinese licensing bites.
+## Where U.S. imports came from, 2024
 
-## China closed the tap; the rest did not refill it
+| Supplier | Share of U.S. phosphate imports, % |
+| --- | ---: |
+| Saudi Arabia | 38 |
+| Israel | 13 |
+| Mexico | 12 |
+| Jordan | 9 |
+| Egypt | 6 |
 
-IFPRI's March 2025 review is blunt about the 2021–2024 shock path. China exported an average of about **9 million metric tons** of ammoniated phosphates in 2019–2020, hit a record **10 Mt in 2021**, then used export restrictions and licensing to prioritize the domestic market. By **2024**, Chinese exports were only **6.6 Mt** — roughly a **one-third cut** from the peak.
+## Source
 
-Russia and Saudi Arabia were already near capacity; IFPRI expects little volume relief until new plants arrive around **2027–2028**. Morocco raised exports after 2022, but gradually, and diverted more of its processed mix into **TSP**, which many DAP/MAP-habituated farmers treat as a second-best product. The stacked area in the dashboard shows the shape of that story: China's band shrinks after 2021; peers inch up without restoring the old seaborne surplus.
+The Fertilizer Institute, [phosphorus market summary](https://www.tfi.org/wp-content/uploads/2025/10/phosphorus-one-pager-1.pdf).
 
-FAO's fertilizer focus note puts global phosphate trade near **30.4 Mt in 2023** — a rebound of about 1 Mt year-over-year, yet still **more than 4 Mt below 2021**. TFI adds that **2024 processed-phosphate exports were about 7% below 2021** even though **global production exceeded 2021 by roughly 4%**. Tons were made. They were not all allowed onto the water.
-
-## Which food systems sit downstream
-
-Export concentration becomes a food-system risk only when importers cannot diversify origins. IFPRI's corridor work shows how thin that diversification often is:
-
-- **India (2023 DAP):** China about **39%**, Saudi Arabia ~18%, Morocco ~13%, Russia ~10%. China's share of Indian DAP swung from **19% in 2022 to 39% in 2023** as licensing eased — proof that New Delhi's planting calendar still tracks Beijing's permit desk.
-- **Brazil (2023 DAP):** a more plural mix, but still dominated by Morocco, Russia, and China (China alone ~**20%**, down from 27% in 2021 and up from 14% in 2022). Stocks looked healthier than in South Asia, yet much of the inventory was high-priced material that deterred farmer purchases.
-- **Kenya (2023 DAP):** a **two-origin market** — Saudi Arabia **83%**, Morocco **17%**. Russia held an 11% share in 2021 and then disappeared. That is not a contestable commodity market; it is a bilateral logistics relationship.
-- **European Union:** Morocco remains the primary origin, with Russia still material because fertilizers were exempted from EU sanctions — a political carve-out that keeps European phosphorus exposed to a sanctioned-state exporter.
-
-Toggle the **Food-system importers** lens above to see origin donuts and single-origin dominance bars. The pattern repeats: large agrarian importers do not face "the world phosphate market." They face **two to four state-linked supply systems**.
-
-## Rock chokepoint vs fertilizer chokepoint
-
-Readers who know the USGS rock table sometimes assume fertilizer trade mirrors mine ranks. It does not. China's **44% production / 21% export** split is the clearest proof: the largest processor can starve the seaborne market while still running plants. Morocco's **14% production / 30% export** split is the mirror: OCP's integrated system is built to ship. Saudi Arabia punches similarly above its production weight.
-
- Rock reserves answer "who owns the century." Fertilizer exports answer "who can cancel next season's application rates in India, Kenya, or Bangladesh." The same molecule; different binding constraint.
-
-For another physical chokepoint with a dig-versus-process split, see [copper mine vs refinery geography](/blog/copper-mine-vs-refinery-geography-2026). For a one-country mine monopoly in battery anodes, see [natural graphite](/blog/natural-graphite-mine-concentration-2024). Phosphate fertilizer is closer to copper's midstream logic than to graphite's mine monopoly — except the "midstream" here is acidulation and ammoniation of rock into MAP/DAP, and the customers are food systems rather than cable mills.
-
-## Prices, affordability, and the slow yield risk
-
-All fertilizer prices fell from 2022 peaks, but IFPRI notes phosphate remains roughly **double** early-2020 levels while urea is closer to **1.5×**. Affordability — phosphate cost relative to crop prices — deteriorated because crop prices retreated faster than phosphate. IFA's November 2024 update revised phosphate demand growth down for 2024–2025 versus earlier forecasts.
-
-The failure mode is slow. Skipping nitrogen shows up in the next harvest. Skipping phosphate can look fine for a season or two because soils buffer phosphorus — until they do not. IFPRI flags historical-low stocks in major markets by end-2024 and DAP scarcity protests during Indian sowing windows. Sub-Saharan application rates start low; Kenya still saw phosphate use contract about **42%** over 2020–2022. The global calorie system can absorb a one-year skim. A multi-year skim is how you bake lower yields into food prices.
-
-## Who is exposed, who benefits, what would change the story
-
-**Exposed:** South Asian and East African DAP buyers with two-to-four origin lists; any importer that treated 2019–2020 Chinese export volumes as a permanent feature of the market; US growers facing AD/CVD duties on Moroccan and Russian phosphates since 2019 that shifted imports toward costlier origins while domestic Florida plants took hurricane hits.
-
-**Relative beneficiaries under current geography:** Morocco/OCP as the scalable seaborne alternative; Saudi and Russian exporters running near capacity into a short market; traders who can arbitrate TSP versus DAP acceptance.
-
-**What would change the story:** Chinese licensing that returns exports toward the **9–10 Mt** band; greenfield capacity in Saudi Arabia, Morocco, and elsewhere that IFPRI dates to **2027–2028**; a lasting shift in farmer acceptance of TSP/NPKs; or phosphorus recycling at a scale that actually dents primary MAP/DAP demand — still small relative to tens of millions of nutrient tons.
-
-## Caveats
-
-- **Export and production shares are TFI aggregates for MAP/DAP/TSP**, not USGS phosphate-rock mine shares; do not mix the two tables.
-- **China export Mt figures are IFPRI-reported ammoniated phosphate exports**; product definitions can differ slightly from TFI share denominators.
-- **Importer corridor percentages** are IFPRI DAP-origin shares for cited years; Bangladesh is an illustrative South Asian pattern, not a primary IFPRI table reprint.
-- **Stacked volume history** anchors IFPRI's China 10→6.6 Mt path and interpolates peer volumes for visualization — treat peer Mt as approximate, not customs microdata.
-- **UN Comtrade HS codes** for phosphatic fertilizers fragment across DAP, MAP, and other headings; we use secondary research syntheses rather than a raw Comtrade scrape for headline shares.
-- **Western Sahara / Morocco** reporting conventions in rock statistics can differ from fertilizer-brand export statistics; TFI exporter shares follow commercial trade practice.
-
-## Methodology
-
-Headline top-3 and top-4 export shares and production shares: TFI Phosphorus/phosphate one-pager (2025). China export volumes 2019–2024 and qualitative capacity notes: IFPRI (March 2025). Importer DAP origin shares for India, Brazil, Kenya, and EU context: IFPRI fertilizer-trade analyses (2021–2023 updates). Global phosphate trade tonnage: FAO Focus on Fertilizers. Dashboard gaps and scatter positions are derived from the disclosed TFI share pairs. This post is about **processed fertilizer trade dependence**; rock geology remains covered in the linked USGS-based companion.
-
-**Unlike our helium supply concentration map — a two-country industrial-gas bottleneck — phosphate fertilizer exports are a four-country food-system bottleneck whose binding constraint is often an export license, not a depleted mine.**`,
+**Corrected December 23, 2026:** we removed a volume history that was partly interpolated and contradicted its source, and import shares for other countries that we could not check.`,
     category: "Global Systems",
     themeId: "chokepoint-commodities",
     imageUrl:
-      "/images/global-systems-phosphate-fertilizer-export-dependence-2026-hero.png",
+      "/images/global-systems-phosphate-fertilizer-export-dependence-2026-v2-hero.png",
     imageAlt:
-      "Dark navy data-viz hero of phosphate fertilizer export routes dominated by Morocco, China, and Saudi Arabia with a 67% top-3 callout",
+      "Bar chart of phosphate fertilizer export and production shares by country",
     publishedAt: "2026-07-31T10:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "phosphate-fertilizer-export",
     layout: "default",
@@ -11942,127 +11841,110 @@ Three dynamics will define the next chapter:
   {
     id: "gdp-analysis",
     slug: "china-us-india-gdp-30-years",
-    title: "Charted: 30 Years of GDP — China, the US & India",
+    title: "Charted: China's Economy Went From 10% to 63% of U.S. Size Since 1995",
     excerpt:
-      "From $738B to $20T: how China closed the gap with America, why India is rising, and what per-capita income reveals about the real story.",
-    content: `## The great divergence
+      "China peaked at 76.7% of U.S. GDP in 2021. In 2025 the figure was 63.4%.",
+    content: `China's economy was **9.7%** the size of the U.S. economy in 1995 and **63.4%** in 2025. The ratio was highest in 2021, at 76.7%.
 
-The line chart above tells a story of two speeds. America's economy grew steadily — tech booms, housing busts, pandemic stimulus — but never at the breakneck pace of an industrializing China. From WTO accession in 2001 through the 2008 stimulus and the 2010s property boom, China repeatedly posted double-digit real growth that translated into massive USD gains.
+## GDP in current U.S. dollars
 
-India's arc is quieter but unmistakable. Liberalization in the 1990s, the IT services revolution, and a young demographic profile pushed GDP from $760B to $4T. In several recent years, India has actually outpaced China in growth rate — a shift visible in the growth-gap charts.
+| Year | United States, US$ trillion | China, US$ trillion | India, US$ trillion |
+| --- | ---: | ---: | ---: |
+| 1995 | 7.64 | 0.74 | 0.36 |
+| 2000 | 10.25 | 1.22 | 0.47 |
+| 2005 | 13.04 | 2.32 | 0.82 |
+| 2010 | 15.05 | 6.19 | 1.68 |
+| 2015 | 18.3 | 11.28 | 2.1 |
+| 2020 | 21.38 | 15.0 | 2.67 |
+| 2021 | 23.73 | 18.2 | 3.17 |
+| 2025 | 30.77 | 19.5 | 3.91 |
 
-## China closing the gap
+These figures are not adjusted for inflation, and they move with exchange rates. A country can fall relative to the United States because its currency weakened, even while it produces more.
 
-Perhaps the most striking single metric is China's GDP as a percentage of America's. It crossed the halfway mark around 2011–2012, peaked near 70% in 2020, and has moderated slightly as China's property sector cooled and the yuan softened.
+## Per person, 2025
 
-Absolute convergence does not mean parity. American GDP per capita remains roughly **6× higher** than China's and **8× higher** than India's. Population is the denominator that changes everything: China peaked at 1.41 billion and is now declining; India surpassed China as the world's most populous nation in 2023.
+| Country | GDP per person, US$ |
+| --- | ---: |
+| United States | 90,027 |
+| China | 13,862 |
+| India | 2,670 |
 
-## Growth rate face-off
+U.S. output per person was about 6.5 times China's and 34 times India's.
 
-Who outgrew whom, year by year? Over the full 30-year window, China beat US growth by an average of **+5.8 percentage points** per year. India beat the US by **+3.2 pp**. China beat India by **+2.6 pp** — but that gap has narrowed dramatically in the 2020s.
+## Sources
 
-### Pivotal years
+World Bank, [GDP in current U.S. dollars](https://api.worldbank.org/v2/country/CHN;USA;IND/indicator/NY.GDP.MKTP.CD?date=1995:2025&format=json&per_page=200) and [population](https://api.worldbank.org/v2/country/CHN;USA;IND/indicator/SP.POP.TOTL?date=1995:2025&format=json&per_page=200), as updated in December 2026.
 
-- **2001:** China joins the WTO — locks in lower tariffs and becomes the anchor of global manufacturing supply chains
-- **2008:** Financial crisis — China launches a $586B stimulus; USD GDP spikes 25% YoY while the US contracts
-- **2020:** COVID — China is the only major economy with positive growth; China reaches 70% of US GDP
-- **2023:** India overtakes the UK as fifth-largest economy; China reopens after zero-COVID but consumer confidence stays weak
-- **2026 (est.):** IMF projects China at $20.9T, US at $32.4T, India at $4.2T — together representing roughly half of world GDP
-
-## Per-capita: the human scale
-
-Aggregate GDP dazzles, but per-capita income tells you how ordinary people live. In 2026 (est.):
-
-- **United States:** ~$91,000 per person
-- **China:** ~$14,400 per person
-- **India:** ~$2,700 per person
-
-China's middle class is real and growing — hundreds of millions lifted out of poverty since 1995. But the average Chinese citizen still earns a fraction of their American counterpart. India's challenge is scale: enormous growth potential, but starting from a much lower base.
-
-## What to watch next
-
-Three forces will shape the next decade of this rivalry:
-
-- **Demographics:** China's shrinking workforce vs India's youth bulge
-- **Technology:** AI, semiconductors, and export controls reshaping who captures value
-- **Property & debt:** China's real estate slump and local-government debt remain unresolved headwinds
-
-Absolute GDP parity between China and the US could arrive by the 2030s if current trajectories hold. Per-capita parity is a story for mid-century — if it happens at all.
-
-## Methodology
-
-All GDP figures are rebased to constant 2025 US dollars using the US CPI (World Bank FPCPITOTLZGUSA). Year-over-year growth rates are computed from those rebased levels. Population data from World Bank WDI; 2025–2026 GDP from IMF WEO April 2026. Exchange-rate movements still affect how foreign economies appear in USD, but inflation is stripped out for apples-to-apples comparison.`,
+**Corrected December 23, 2026:** an earlier version mixed inflation-adjusted and unadjusted dollars, misdated the peak of China's size relative to the United States, and badly understated the per-person gap with India.`,
     category: "Economics",
-    imageUrl: "/images/economics-gdp-china-us-india-hero.png",
-    imageAlt: "China, US, and India GDP race over 30 years — who wins next",
+    imageUrl: "/images/economics-china-us-india-gdp-30-years-v2-hero.png",
+    imageAlt: "Line chart of U.S., Chinese and Indian GDP from 1995 to 2025",
     publishedAt: "2026-07-05T17:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "gdp-analysis",
   },
   {
     id: "electricity-generation-mix",
     slug: "global-electricity-generation-mix-2024",
-    title: "Mapped: How Every Major Economy Powers Its Grid in 2024",
+    title: "Charted: Fossil Fuels Made 57% of the World's Electricity in 2025",
     excerpt:
-      "Coal still supplies a third of world electricity — but France runs on nuclear, Brazil on hydro, and the US on gas. Compare generation mix across 21 economies totaling 30.9 PWh.",
-    content: `## The global split
+      "Coal supplied 33.0% of world electricity in 2025 and low-carbon sources 42.6%. Compare 18 large producers.",
+    content: `Fossil fuels produced **57.4%** of the world's electricity in 2025. Coal alone produced **33.0%**.
 
-In 2024 the world generated **30.9 PWh** of electricity. Fossil fuels still account for **59.1%** of that total — coal alone delivers **34.3%**, more than hydro, nuclear, solar, and wind combined. Yet the picture varies wildly by country: Norway and Sweden exceed **98% low-carbon** generation, while India and South Africa remain above **75% fossil**.
+## The world in 2025
 
-The interactive chart above compares **21 major economies** plus the world aggregate. Filter by region, sort by total generation or coal share, and inspect source-by-source breakdowns for each grid.
+| Source | Share of generation, % |
+| --- | ---: |
+| Coal | 33.0 |
+| Gas | 21.8 |
+| Oil | 2.6 |
+| Nuclear | 8.8 |
+| Hydro | 14.0 |
+| Wind | 8.5 |
+| Solar | 8.7 |
+| Other renewables | 2.6 |
 
-## Coal's last strongholds
+The world generated 31,772 terawatt-hours (TWh). Low-carbon sources, which include nuclear power as well as renewables, supplied 42.6%.
 
-Coal remains the dominant fuel in **China (58%)**, **India (75%)**, **Indonesia (61%)**, **Poland (54%)**, and **South Africa (82%)**. China alone produced **10.1 PWh** in 2024 — roughly one-third of global output — and still relies on coal for nearly three-fifths of its mix despite record solar and wind installations.
+## Eighteen countries
 
-The US has moved faster: coal fell to **14.9%** of American generation in 2024, displaced by **42.5% gas** and rising wind and solar. The UK is effectively off coal (**0.8%**), leaning on **30% wind**, **30% gas**, and **14.5% nuclear**.
+| Country | Generation, TWh | Coal, % | Gas, % | Solar and wind, % | Low-carbon, % |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| China | 10,583 | 54.3 | 3.2 | 21.8 | 41.7 |
+| United States | 4,520 | 16.3 | 40.0 | 18.9 | 43.0 |
+| India | 2,082 | 70.8 | 2.3 | 14.4 | 26.7 |
+| Russia | 1,193 | 18.4 | 44.7 | 0.5 | 35.7 |
+| Japan | 1,030 | 32.1 | 32.8 | 11.1 | 32.7 |
+| Brazil | 751 | 2.3 | 7.3 | 27.5 | 88.7 |
+| Canada | 652 | 4.1 | 17.8 | 9.4 | 77.0 |
+| South Korea | 625 | 31.1 | 27.9 | 6.6 | 40.0 |
+| France | 570 | 0.3 | 3.0 | 13.7 | 94.9 |
+| Germany | 500 | 20.6 | 16.5 | 45.1 | 59.1 |
+| Mexico | 357 | 3.0 | 61.6 | 13.4 | 25.9 |
+| Vietnam | 310 | 48.1 | 6.2 | 12.1 | 45.4 |
+| United Kingdom | 292 | 0.1 | 31.1 | 36.0 | 64.4 |
+| Australia | 286 | 42.7 | 16.4 | 33.3 | 38.6 |
+| South Africa | 243 | 81.4 | 0.0 | 12.7 | 17.8 |
+| Poland | 173 | 50.4 | 14.3 | 25.5 | 31.5 |
+| Sweden | 171 | 0.0 | 0.1 | 25.4 | 98.8 |
+| Norway | 161 | 0.0 | 0.6 | 8.8 | 99.0 |
 
-## Gas, hydro, and nuclear anchors
+Of these, Norway had the highest low-carbon share and South Africa relied most on coal. The list is a selection of large electricity producers, not every country. Indonesia and Saudi Arabia are left out because the file had no complete 2025 data for them.
 
-Natural gas is the backbone of several large grids:
+## Source
 
-- **Mexico:** 60.8% gas — cheap US pipeline imports and peaker plants
-- **Russia:** 44.4% gas — domestic reserves feed both export and home demand
-- **Saudi Arabia:** 63.3% gas plus **34.5% oil** — almost entirely fossil
-- **United States:** 42.5% gas — the shale revolution reshaped the fuel mix this century
+[Our World in Data energy dataset](https://raw.githubusercontent.com/owid/energy-data/master/owid-energy-data.csv), which draws on Ember and the Energy Institute. Recent years are revised often.
 
-Hydro defines **Brazil (55.7%)**, **Canada (55.3%)**, **Norway (88.7%)**, and **Vietnam (31.3%)**. Nuclear anchors **France (68%)** and **South Korea (30.3%)**, while Germany exited nuclear entirely in 2023 and replaced capacity with **28% wind** and **15% solar**.
-
-## Renewables acceleration
-
-Solar and wind are no longer niche. **Germany** gets **43%** of generation from wind and solar combined. **Australia** reaches **29.5%**. Even **China** — often framed as a coal story — generated more absolute wind and solar TWh than any other country in 2024 because of scale.
-
-Globally, solar reached **6.9%** and wind **8.1%** of generation. Add hydro and the low-carbon share crosses **40.9%** — a milestone, but still short of what IPCC pathways require for a 1.5°C-aligned power sector by mid-century.
-
-## Why the mix matters
-
-Electricity is the lever for decarbonizing transport, buildings, and industry. A grid dominated by coal — as in India or South Africa — means every new EV or heat pump inherits a carbon-intensive upstream fuel. Conversely, France and Sweden offer near-zero-carbon power for electrification.
-
-For investors and policymakers, generation mix signals:
-
-- **Energy security:** gas-importing Europe vs. resource-rich North America and Middle East
-- **Transition speed:** UK and Germany retiring coal; Asia-Pacific still building coal capacity
-- **AI and data centers:** hyperscale siting decisions increasingly hinge on available clean power and interconnection queues
-
-## What to watch in 2025–2026
-
-- **China's coal plateau:** whether absolute coal TWh peaks as renewable additions accelerate
-- **India's solar surge:** 280 GW target and rising share from 6.5% solar in 2024
-- **US IRA effects:** tax credits pushing solar/wind share above 25% nationally
-- **European gas displacement:** LNG dependence vs. offshore wind build-out in the North Sea
-- **Nuclear restarts:** Japan and South Korea extending reactor lifetimes; SMR pilots in the US
-
-## Methodology
-
-Country-level data from **Our World in Data** (Ember & Energy Institute energy mix dataset), year **2024**. Generation totals in terawatt-hours; source shares as percent of national generation. Renewables aggregate includes hydro, solar, wind, and biofuels per OWID definitions. Regions assigned for dashboard grouping. World total is the OWID global aggregate row, not a sum of listed countries.`,
+**Updated and corrected December 23, 2026:** we moved to 2025 data and removed two errors about how many countries were covered and what makes up the low-carbon share.`,
     category: "Economics",
-    imageUrl: "/images/economics-electricity-generation-mix-hero.png",
+    imageUrl: "/images/economics-global-electricity-generation-mix-2024-v2-hero.png",
     imageAlt:
-      "Stacked bar chart of 2024 electricity generation mix across 21 major economies — coal, gas, nuclear, hydro, solar, and wind shares on a dark navy data-viz background",
+      "Bar chart of the world's electricity by source in 2025",
     publishedAt: "2026-07-10T22:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
-    visualization: "electricity-generation-mix",
-    layout: "canvas",
+    visualization: "electricity-generation-mix",
   },
   {
     id: "refugee-hosting-burden",
