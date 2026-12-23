@@ -641,7 +641,7 @@ const POSTS = [
   },
   {
     slug: "global-shipbuilding-gt-delivery-concentration-2026",
-    marker: "Global shipbuilding · GT deliveries",
+    marker: "Who builds the world's merchant ships",
     forbidden: "Loading interactive charts",
   },
   {
@@ -651,12 +651,12 @@ const POSTS = [
   },
   {
     slug: "demographic-cash-flows-research-2026",
-    marker: "Demographic cash flows — age, migration, and money",
+    marker: "Age, pensions and money sent home",
     forbidden: "Loading interactive charts",
   },
   {
     slug: "measurement-science-research-2026",
-    marker: "Where progress is funded and published",
+    marker: "Where research is funded and published",
     forbidden: "Loading interactive charts",
   },
   {
@@ -686,7 +686,7 @@ const POSTS = [
   },
   {
     slug: "china-fiscal-revenue-all-budgets-2024",
-    marker: "Granular Revenue by Line Item",
+    marker: "China's government revenue, 2024",
     forbidden: "Loading interactive charts",
   },
   {
@@ -696,12 +696,7 @@ const POSTS = [
   },
   {
     slug: "us-industrial-subsidies-vs-tariffs-30-years",
-    marker: "Total market support vs customs duties",
-    forbidden: "Loading interactive charts",
-  },
-  {
-    slug: "ccp-nomenklatura-hierarchy-2026",
-    marker: "Politburo",
+    marker: "Federal subsidies and customs duties",
     forbidden: "Loading interactive charts",
   },
   {
@@ -726,7 +721,7 @@ const POSTS = [
   },
   {
     slug: "deflationary-growth-economies-2025",
-    marker: "GDP growth vs CPI deflation",
+    marker: "Growth with falling prices",
     forbidden: "Loading interactive charts",
   },
   {
@@ -741,7 +736,7 @@ const POSTS = [
   },
   {
     slug: "us-social-security-trust-fund-depletion-path-2026",
-    marker: "Trust fund reserves path 2025",
+    marker: "Social Security trust fund dates",
     forbidden: "Loading interactive charts",
   },
   {
@@ -756,7 +751,7 @@ const POSTS = [
   },
   {
     slug: "global-remittance-corridors-2026",
-    marker: "Estimated bilateral corridors",
+    marker: "Money migrants send home",
     forbidden: "Loading interactive charts",
   },
   {
@@ -771,7 +766,7 @@ const POSTS = [
   },
   {
     slug: "natural-graphite-mine-concentration-2024",
-    marker: "natural graphite",
+    marker: "Where natural graphite is mined",
     forbidden: "Loading interactive charts",
   },
   {
@@ -786,7 +781,7 @@ const POSTS = [
   },
   {
     slug: "oecd-dac-oda-first-drop-2024",
-    marker: "OECD DAC ODA",
+    marker: "Aid from rich countries in 2025",
     forbidden: "Loading interactive charts",
   },
   {
@@ -796,12 +791,12 @@ const POSTS = [
   },
   {
     slug: "commercial-aircraft-final-assembly-2025",
-    marker: "Final-assembly",
+    marker: "Aircraft deliveries and A320 lines",
     forbidden: "Loading interactive charts",
   },
   {
     slug: "macro-growth-trade-research-2026",
-    marker: "Growth, trade & prices",
+    marker: "World trade outlook, October 2026",
     forbidden: "Loading interactive charts",
   },
   {

@@ -34,21 +34,6 @@ const SubsidiesTariffsDashboard = dynamic(
   },
 );
 
-const CcpNomenklaturaDashboard = dynamic(
-  () =>
-    import("@/components/visualizations/CcpNomenklaturaDashboard").then(
-      (m) => m.CcpNomenklaturaDashboard,
-    ),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
 const ChinaFiscalRevenueDashboard = dynamic(
   () =>
     import("@/components/visualizations/ChinaFiscalRevenueDashboard").then(
@@ -2461,11 +2446,8 @@ export function PostVisualization({
   if (type === "subsidies-tariffs") {
     return <SubsidiesTariffsDashboard />;
   }
-  if (type === "ccp-nomenklatura") {
-    return <CcpNomenklaturaDashboard />;
-  }
   if (type === "china-fiscal-revenue") {
-    return <ChinaFiscalRevenueDashboard embedded={embedded} />;
+    return <ChinaFiscalRevenueDashboard />;
   }
   if (type === "electricity-generation-mix") {
     return <ElectricityGenerationMixDashboard />;

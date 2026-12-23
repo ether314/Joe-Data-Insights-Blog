@@ -914,3 +914,32 @@ Also rewrote the key takeaways on seven earlier corrected posts, which still sho
 132 near-duplicate sequel posts were redirected (301, firebase.json) into the 20 main articles, with the owner's approval.
 
 Still to do: audit the rest of the archive; pre-correction hero images of rewritten articles are no longer referenced and can be deleted from public/images.
+
+Thirty-second round (the last of the non-roundup posts the first check list missed):
+
+| Post | Verdict | Action |
+| --- | --- | --- |
+| global-shipbuilding-gt-delivery-concentration-2026 | fixable | rebuilt on JSEA 2025 figures |
+| natural-graphite-mine-concentration-2024 | fixable | rebuilt on USGS 2026 |
+| commercial-aircraft-final-assembly-2025 | fixable | rebuilt; line counts limited to what FlightGlobal reports |
+| global-remittance-corridors-2026 | fixable | rebuilt on World Bank December 2024 estimates |
+| world-currency-pegs | headline false | retitled and rewritten; volatility column removed; regime classes only spot-checked |
+| us-industrial-subsidies-vs-tariffs-30-years | not supported in part | rebuilt on two BEA series; tax break series removed |
+| deflationary-growth-economies-2025 | not supported | rewritten from World Bank 2025 data |
+| us-social-security-trust-fund-depletion-path-2026 | superseded | rebuilt on the 2026 Trustees message |
+| oecd-dac-oda-first-drop-2024 | stale | rebuilt on UK statistics for 2024 and 2025 |
+| global-refugee-hosting-burden-2024 | tried, unverifiable | fixed three internal contradictions and added a note |
+| china-fiscal-revenue-all-budgets-2024 | wrong units | rebuilt on official 2024 actuals |
+| ccp-nomenklatura-hierarchy-2026 | wrong about named people | taken down; old address kept as a notice |
+| ai-voice-video-music-price-vs-quality-2026 | sound snapshot | one sentence reworded |
+
+Thirty-third round (research roundups, first six):
+
+| Post | Verdict | Action |
+| --- | --- | --- |
+| demographic-cash-flows-research-2026 | fixable | rebuilt on World Bank and Eurostat |
+| measurement-science-research-2026 | fixable | rebuilt on National Science Foundation figures |
+| fiscal-industrial-policy-research-2026 | tried, unverifiable | headline softened and a note added |
+| macro-growth-trade-research-2026 | stale | rebuilt on the WTO October 2026 outlook |
+| ai-power-grid-research-2026 | tried, unverifiable | removed a caveat that contradicted the chart |
+| ai-capex-spend-research-2026 | sound | left as is |
