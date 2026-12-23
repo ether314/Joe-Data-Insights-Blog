@@ -7,7 +7,7 @@
   </defs>
   <rect width="1200" height="675" fill="url(#bg)"/>
   <text x="600" y="52" text-anchor="middle" fill="#e2e8f0" font-family="system-ui,sans-serif" font-size="28" font-weight="700">Global Electricity Generation Mix 2024</text>
-  <text x="600" y="82" text-anchor="middle" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="16">21 major economies · 30.9 PWh · Our World in Data</text>
+  <text x="600" y="82" text-anchor="middle" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="16">21 major economies Â· 30.9 PWh Â· Our World in Data</text>
 
   <!-- World stacked bar -->
   <text x="80" y="130" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="14">World</text>
@@ -103,5 +103,5 @@
   <text x="960" y="512" text-anchor="middle" fill="#94a3b8" font-size="12" font-family="system-ui">FRANCE NUCLEAR</text>
   <text x="960" y="544" text-anchor="middle" fill="#7c3aed" font-size="30" font-weight="700" font-family="system-ui">68.0%</text>
 
-  <text x="600" y="640" text-anchor="middle" fill="#475569" font-size="11" font-family="system-ui">Source: Our World in Data (Ember &amp; Energy Institute) · 2024 country-level generation shares</text>
+  <text x="600" y="640" text-anchor="middle" fill="#475569" font-size="11" font-family="system-ui">Source: Our World in Data (Ember &amp; Energy Institute) Â· 2024 country-level generation shares</text>
 </svg>
