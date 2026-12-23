@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-23",
+  "posts": [
+    {
+      "slug": "instant-domestic-rails-vs-swift-for-retail-2026",
+      "title": "Withdrawn: Instant payment rails and Swift for retail payments",
+      "reason": "The article's headline split of retail payment value by rail, and the chart series behind it, were estimates presented as data. The cited central bank brief contains no such shares."
+    },
+    {
+      "slug": "state-unclaimed-property-holdings-versus-dollars-returned-2026",
+      "title": "Withdrawn: State unclaimed property held and returned",
+      "reason": "Several state figures were wrong or estimated from assumed ratios. For Florida the article showed $110 million returned, while the state's claim payments were about $429 million in fiscal 2023-24, which reverses the comparison the article drew."
+    },
+    {
+      "slug": "single-owner-subsea-cable-risk-2026",
+      "title": "Withdrawn: Single-owner risk in subsea cables",
+      "reason": "The headline share and the route length series had no source, and the article's own data did not add up to the figures in its text."
+    }
+  ]
+}

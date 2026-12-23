@@ -1,7 +1,7 @@
 /**
  * Withdraw posts whose claims cannot be supported.
  *
- *   node scripts/lane3/withdraw.mjs <plan.json>
+ *   node scripts/lane3/withdraw.mjs <plan.json> [--keep-files]
  *   plan: { "date": "YYYY-MM-DD", "posts": [ { "slug", "title", "reason" } ] }
  *
  * The posts.ts entry becomes a withdrawal notice (the URL stays up). The dashboard,
@@ -132,6 +132,10 @@ for (const { slug, title, reason } of plan.posts) {
   if (fs.existsSync(data) && !usedElsewhere(`${slug}-data`, [...components, data, qa])) gone.push(data);
   if (fs.existsSync(qa)) gone.push(qa);
   if (hero?.startsWith("/images/") && fs.existsSync(`public${hero}`) && !usedElsewhere(hero, [qa])) gone.push(`public${hero}`);
-  for (const f of gone) fs.rmSync(f);
-  console.log("withdrew", slug, `(removed ${gone.length} files)`);
+  if (process.argv.includes("--keep-files")) {
+    console.log("withdrew", slug, `(kept ${gone.length} now-unused files: ${gone.join(" ")})`);
+  } else {
+    for (const f of gone) fs.rmSync(f);
+    console.log("withdrew", slug, `(removed ${gone.length} files)`);
+  }
 }
