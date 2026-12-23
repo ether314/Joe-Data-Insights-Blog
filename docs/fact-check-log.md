@@ -798,6 +798,17 @@ Twenty-first round (older posts):
 | farm-share-of-the-food-dollar-2026 | fixable, superseded values | updated to 2025 from USDA ERS |
 | first-time-buyer-share-versus-30-year-mortgage-rates-2026 | fixable, outdated and partly unchecked | rebuilt for 2021 to 2026 from NAR and Freddie Mac; 2021 to 2024 NAR values confirmed by search summary only |
 
+Twenty-second round (older posts):
+
+| Post | Verdict | Action |
+| --- | --- | --- |
+| generic-price-declines-versus-manufacturer-exits-2026 | fabricated | withdrawn (files kept) |
+| ohio-and-mississippi-lock-age-versus-delay-hours-2026 | unsupported | withdrawn (files kept) |
+| rail-headcount-after-precision-scheduling-2026 | fabricated, central claim backwards | rewritten from Surface Transportation Board data |
+| four-firm-beefpacking-share-2026 | fixable, some shares and regional values wrong or unsupported | rebuilt from USDA and Federal Register |
+| rare-disease-trial-desert-map-2026 | unreproducible, constructed shares | withdrawn (files kept) |
+| who-glass-bloodstream-resistance-2026 | fixable, mixed sources and wrong drugs | rebuilt from WHO GLASS 2025 Table A5.1 |
+
 Also rewrote the key takeaways on seven earlier corrected posts, which still showed the old figures.
 
 132 near-duplicate sequel posts were redirected (301, firebase.json) into the 20 main articles, with the owner's approval.

@@ -4504,113 +4504,18 @@ U.S. Environmental Protection Agency, [AirData daily Air Quality Index files by 
   {
     id: "ohio-and-mississippi-lock-age-versus-delay-hours-2026",
     slug: "ohio-and-mississippi-lock-age-versus-delay-hours-2026",
-    title:
-      "Ohio & Mississippi Locks: Mid-Age Chambers Out-Delay the Oldest",
-    excerpt:
-      "Across 30 mainstem locks, the 60–79 year age band posts a 2.14-hour median delay per lockage versus 0.60 hours for locks 80+ — a 3.57× gap. Age–delay correlation is −0.44; Markland (66 yrs) leads delays, not 112-year-old Lock 19.",
+    title: "Withdrawn: river lock age and delays",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Industry",
-    themeId: "inland-waterway-locks",
-    imageUrl:
-      "/images/industry-ohio-and-mississippi-lock-age-versus-delay-hours-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic inland lock chambers at dusk with amber barge lights on the river and subtle teal chart accents, Visual Capitalist-style editorial thumbnail",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-26T06:00:00Z",
-    featured: true,
-    visualization: "ohio-and-mississippi-lock-age-versus-delay-hours-2026",
-    layout: "default",
-    content: `Asset managers, shippers, and congressional staffers often treat lock **age** as a proxy for lock **friction**. The intuition is tidy: concrete cracks, miter gates fatigue, and the oldest chambers should therefore stack the longest average delay hours per lockage. The U.S. Army Corps of Engineers’ Lock Performance Monitoring System (LPMS) lets us test that claim on the two rivers that matter most for Midwest grain and Ohio Valley industry — the Ohio mainstem and the Upper Mississippi.
-
-This desk assembled a **30-lock panel** with year-placed-in-operation for the primary chamber (from USACE Lock Characteristics and district fact sheets, ages measured to **2025**) and **CY2023** average vessel delay hours per lockage plus annual lockages from public Corps Locks / LPMS annual usage summaries. The interactive dashboard scatters age against delay, bins medians by age band and traffic intensity, contrasts river slopes, and slices chamber layouts.
-
-The punchline is not “old equals slow.” Across the full panel, Pearson correlation between age and delay is **−0.44** — older locks, on average, post **shorter** delays. The **60–79 year** band’s median delay is **2.14 hours** per lockage; the **80+** band’s median is **0.60 hours** — a **3.57×** gap. The highest-delay lock in the panel is **Markland** on the Ohio (**2.86 h**, age **66**), not **Lock 19 (Keokuk)** at **112** years (**0.95 h**).
-
-## What “average delay hours per lockage” actually counts
-
-LPMS delay is not a press-release outage clock. It is vessel time spent waiting to enter or complete a lockage relative to unimpeded processing — queues that form when chamber capacity, tow size, hydrology, or temporary restrictions force barges to hold. A lock can be “open” while still posting high average delay if traffic arrives faster than chambers can turn. Conversely, a quiet 1930s 600-foot chamber can look serene in the annual average even if its concrete is older than the interstate system.
-
-That distinction matters for the age hypothesis. Age is a stock variable on the asset book. Delay is a flow variable on the operating ledger. If traffic intensity, chamber geometry (single 600′ versus twin 1,200′), and seasonal hydrographs dominate the flow, age will fail as a univariate predictor — which is exactly what the scatter shows.
-
-Corps Locks also publishes near-real-time queue and status feeds. Those are useful for voyage planning; they are noisy for structural comparison. Annual averages compress a year of ice, high water, scheduled dewaterings, and harvest pulses into one number per lock. That compression is a feature for this question: we want the structural pattern, not Tuesday’s flotilla.
-
-## Two rivers, two age stocks
-
-The Ohio mainstem panel (18 locks) is mostly a mid-century modernization story. Many high-lift replacements opened between the late 1950s and early 1980s — Greenup and Markland in **1959**, Meldahl in **1964**, Belleville in **1968**, through Smithland in **1980** — with later additions such as **R.C. Byrd (1993)** and **Olmsted (2018)**. Median age on the Ohio slice is **55.5 years**; median delay is **1.52 hours**.
-
-The Mississippi slice (12 locks) leans older. Upper Mississippi 9-foot-channel chambers from the 1930s still dominate many river miles; **Lock 19** at Keokuk dates to **1913**. Melvin Price (**1989**) and Lock 27 (**1953**) are younger, high-volume exceptions near St. Louis. Median age on the Mississippi slice is **88 years**; median delay is only **0.68 hours**.
-
-Put the medians side by side and the age-proxy story already frays. The older river stock posts the **lower** median delay. That is not a celebration of 1930s concrete; it is a traffic and chamber-size story. Many elderly Upper Mississippi locks are single 600-foot chambers with lower annual lockage counts. Busy Ohio twin 1,200-foot projects absorb more of the system’s commercial pulse — and more of its queue time.
-
-## The scatter cloud: oldest is not slowest
-
-On the dashboard’s age–delay scatter, bubble size tracks annual lockages (thousands). Ohio points (teal) cluster mid-age with higher delays; Mississippi points (amber) stretch rightward toward 80–110 years with delays mostly under one hour — except Melvin Price and Lock 27, which sit high on delay despite (or because of) heavy tonnage.
-
-**Markland** anchors the top of the delay axis at **2.86 hours** and **66 years**. **Meldahl** (**2.38 h**, 61 yrs) and **McAlpine** (**2.45 h**, 64 yrs) sit nearby. **Olmsted**, only **7 years** old, posts **0.68 hours** — young and relatively smooth in this window. **Dashields** (**96 yrs**) and **Lock 2** (**95 yrs**) sit near the bottom of the delay axis despite belonging to the oldest cohort.
-
-If age alone drove delay, the cloud would slope up and to the right. It does not. The full-panel correlation of **−0.44** is the quantitative version of that visual. Split by river, Ohio’s age–delay correlation is essentially flat (**−0.01**); Mississippi’s is strongly negative (**−0.76**) because the oldest, quieter chambers pull the right side of the plot down while Melvin Price (young, busy) pulls the left side up.
-
-## Median delay by age band flips the intuition
-
-Desk medians by age band make the inversion explicit:
-
-| Age band | Locks (n) | Median age | Median delay (h) |
-| --- | ---: | ---: | ---: |
-| Under 40 yrs | 3 | 32 | 1.05 |
-| 40–59 yrs | 8 | 50 | 1.59 |
-| 60–79 yrs | 7 | 66 | 2.14 |
-| 80+ yrs | 12 | 89 | 0.60 |
-
-The **60–79** band — the Ohio modernization cohort plus Lock 27 — is the delay peak. The **80+** band, dominated by Upper Mississippi 600-foot chambers, is the delay floor. Calling the oldest locks the “worst performers” on average delay hours would mis-rank the operating problem. It would also mis-target which projects deserve scrutiny for queue relief versus which deserve scrutiny for long-horizon structural risk.
-
-Age still matters for **condition and risk**. Miter-gate failures, unscheduled dewaterings, and capital replacement backlogs concentrate on aging assets. That is a different metric family from average delay hours per lockage. Conflating the two produces bad briefing slides.
-
-## Traffic intensity sorts delay better than birth year
-
-When the same locks are binned by annual lockages rather than age, the delay order looks familiar to anyone who has watched harvest tows stack below a busy Ohio chamber:
-
-- **Under 5,000** lockages: median delay near the low end of the panel.
-- **5,000–10,000**: median delay rises into the mid-band.
-- **10,000+**: median delay sits highest — and median **age** inside that bin is **not** the oldest cohort.
-
-**Melvin Price** (age **36**, **~15.6k** lockages, **2.22 h** delay) is the clearest counterexample to “old equals slow.” It replaced Lock and Dam 26 and sits on one of the heaviest Upper Mississippi approaches. **Lock 27** (**72 yrs**, **~12.8k** lockages, **1.88 h**) behaves like a high-traffic peer, not like a quiet 1930s pool lock further upstream.
-
-Chamber layout reinforces the point. Twin 1,200-foot projects exist because traffic demanded them; they still queue when tow arrival rates spike. Single 600-foot chambers constrain tow size but often see fewer commercial lockages in this panel. Median delay by chamber type therefore tracks commercial intensity at least as much as structural vintage.
-
-## River slope contrast: median age versus median delay
-
-The composed river chart stacks median age as bars and median delay as a line. Ohio: younger median age, higher median delay. Mississippi: older median age, lower median delay. That slope contrast is the article’s title claim in two numbers — **55.5 years / 1.52 h** versus **88 years / 0.68 h**.
-
-None of this argues that Mississippi locks are “fine.” Many need major rehabilitation. It argues that **average delay hours per lockage** in a recent LPMS year are a poor ranking key if the policy goal is “fix the oldest first to cut queues.” If the goal is “cut queue hours where shippers actually wait,” the 60–79 Ohio cohort and the Melvin Price / Lock 27 node deserve the first look. If the goal is “retire structural risk before a gate fails,” age and condition assessments belong on a different dashboard.
-
-## Caveats: what this panel does not settle
-
-Several limits keep the finding honest.
-
-**Sample, not census.** Thirty curated mainstem locks are not every Corps chamber. Illinois, Tennessee, Cumberland, and Gulf Intracoastal locks are out of scope. Within-river selection favors commercially visible projects.
-
-**One delay year.** CY2023 (nearest complete public annual window used here) embeds that year’s hydrograph, maintenance calendar, and commodity pulse. Multi-year averages can move individual ranks; they are unlikely to invert the band-level pattern that the oldest cohort is not the delay peak.
-
-**Age definition.** “Year placed in operation” for the primary chamber ignores auxiliary chambers, later twinning (McAlpine’s second 1,200-foot chamber opened in **2009**), and major rehabilitations that reset condition without resetting birth year. Age is an imperfect condition proxy by construction.
-
-**Delay is not unavailability.** Scheduled and unscheduled closed-chamber hours are a related but distinct LPMS product. A lock can post modest average delay in years without a long outage, then spike when a gate fails. This article answers the age-versus-**delay** question, not age-versus-outage-hours.
-
-**Desk medians and correlations.** Band medians and Pearson coefficients are calculated on this panel; they are not a Corps-published index. Confidence tags on individual rows mark disclosed project dates versus carried characteristic dates.
-
-**Operational noise.** Tow size mix, recreational traffic, ice, and temporary restrictions all enter LPMS delay. They do not appear as separate columns here.
-
-## Reading the asset book without the wrong proxy
-
-Congressional testimony and industry letters often pair “aging inland waterways” with “congestion.” Both statements can be true in different places. The LPMS age–delay scatter says they are not the same statement. On this Ohio–Mississippi panel, **median lock age and median delay hours move in opposite directions across rivers**, and the **oldest age band posts the lowest median delay**.
-
-For operators, the practical read is voyage-level: watch live queues and Notices to Navigation Interests at Markland, Meldahl, McAlpine, Melvin Price, and Lock 27 — not a birth-year sort of the characteristic sheet. For asset planners, keep age and condition on the capital side of the ledger, and keep delay hours on the operations side. Mixing the two into a single “oldest locks are the delay problem” slogan fails the public data.
-
-The interactive panels above let you filter by river and chamber layout, switch between the scatter cloud, age-band bars, river contrast, chamber pie, and traffic bins, and see how the **−0.44** correlation and the **3.57×** mid-versus-old band gap hold under those cuts. The oldest mainstem locks are not, as a class, the ones posting the longest average delay hours per lockage.`,
-    format: "data-story",
-    keyPoints: [
-      "30-lock Ohio + Mississippi panel: age–delay Pearson r = −0.44 (older ≠ slower)",
-      "60–79 yr band median delay 2.14 h vs 80+ band 0.60 h (3.57×)",
-      "Ohio median age 55.5 yrs / delay 1.52 h; Mississippi 88 yrs / 0.68 h",
-      "Highest delay: Markland 2.86 h at age 66 — not Lock 19 (112 yrs, 0.95 h)",
-    ],
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "We could not trace the lock-by-lock delay figures to any source.",
+    },
   },
   {
     id: "library-operating-revenue-per-capita-by-state-2026",
@@ -6724,117 +6629,79 @@ The totals above cover drugs sold for diabetes. Wegovy and Zepbound, the brands 
     id: "rail-headcount-after-precision-scheduling-2026",
     slug: "rail-headcount-after-precision-scheduling-2026",
     title:
-      "Charted: Class I Rail Headcount Fell ~29% Under PSR — Terminal Dwell Rose First",
+      "Charted: Big U.S. Railroads Cut a Third of Their Jobs From 2015 to 2021",
     excerpt:
-      "STB Class I employment dropped from ~163k in 2015 to ~116k in 2022 (−29%). AAR terminal dwell climbed ~4.7 hours by 2019 — about three years before the employment trough — then eased while payrolls stayed thin. Headcount vs dwell inflection, not a single-year shock.",
+      "Employment has only partly recovered. Time spent in rail yards fell from 2017 to 2019, rose again in 2022 and has since come back down.",
     category: "Transport & Logistics",
     themeId: "freight-rail-performance",
     imageUrl:
-      "/images/transport-logistics-rail-headcount-after-precision-scheduling-2026-hero.png",
+      "/images/transport-logistics-rail-headcount-after-precision-scheduling-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic logistics illustration of a descending teal rail employment curve crossing an amber terminal-dwell pulse that peaks earlier along freight tracks",
+      "Bar chart of employment at large U.S. freight railroads since 2015",
     publishedAt: "2026-08-25T12:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "rail-headcount-after-precision-scheduling-2026",
     layout: "default",
-    content: `Precision-scheduled railroading sold itself as a service story: fixed schedules, longer trains, fewer hump yards, tighter asset turns. The payroll ledger tells a colder chronology. **Class I employment fell about 29% from the 2015 peak to the 2022 trough — and average terminal dwell rose first.**
+    content: `Five large freight railroads employed **163,053** people in the United States in 2015 and **109,548** in 2021, a fall of **33%**. In 2025 the figure was 112,807.
 
-Using STB Class I employment prints (cross-checked against AAR employment tables) and AAR rail performance measures for terminal dwell and train speed, the industry composite shows a clear sequence. Dwell jumped hard in the 2017–2019 PSR adoption wave [STB RRM]. Headcount kept grinding lower through 2022. Service metrics partially healed afterward; the workforce did not snap back to the mid-decade peak.
+## Jobs
 
-The dashboard above walks the dual tape, the inflection scatter, carrier cut ladders, and craft-mix stacks. The rest of this post is the narrative behind those panels.
+| Year | Average employees, five railroads |
+| --- | ---: |
+| 2015 | 163,053 |
+| 2016 | 147,128 |
+| 2017 | 142,093 |
+| 2018 | 141,219 |
+| 2019 | 134,502 |
+| 2020 | 115,341 |
+| 2021 | 109,548 |
+| 2022 | 110,697 |
+| 2023 | 115,937 |
+| 2024 | 115,845 |
+| 2025 | 112,807 |
+| 2026 (Jan-Nov) | 109,184 |
 
-## Scoreboard: headcount vs dwell inflection
+The five are BNSF, CSX, CN's U.S. lines, Norfolk Southern and Union Pacific. CPKC is left out because it appears in the data only from 2024.
 
-| Cut | Metric | Value |
-| --- | --- | ---: |
-| Class I employment peak (2015) | STB / AAR composite | **163.4k** |
-| Class I employment trough (2022) | STB / AAR composite | **115.8k** |
-| Peak-to-trough decline | 2015 → 2022 | **−29.1%** |
-| Mid-2026 employment | provisional composite | **121.2k** |
-| Terminal dwell baseline (2015) | AAR RPM hours | **22.1h** |
-| Terminal dwell peak (2019) | AAR RPM hours | **26.8h** |
-| Dwell rise to peak | 2015 → 2019 | **+4.7h** |
-| Mid-2026 dwell | provisional | **23.4h** |
-| Train speed trough (2018–19 window) | AAR RPM mph | **~23.9 mph** |
-| Dwell lead before employment trough | years | **~3** |
+## By railroad, 2015 to 2022
 
-The table’s punchline is sequence, not just magnitude. A desk that only reads the 2022 employment trough will miss the earlier service stress that shippers felt in yards and terminals.
+| Railroad | 2015 | 2022 | Change |
+| --- | ---: | ---: | ---: |
+| CSX | 28,788 | 17,708 | -38.5% |
+| Norfolk Southern | 29,957 | 18,814 | -37.2% |
+| Union Pacific | 50,653 | 32,441 | -36.0% |
+| BNSF | 46,868 | 35,497 | -24.3% |
+| CN (U.S. lines) | 6,787 | 6,237 | -8.1% |
 
-## What precision scheduling actually cut
+## Time spent in yards
 
-PSR is not a single regulation or a single year. It is an operating doctrine that spread carrier-by-carrier after Hunter Harrison’s CSX campaign in 2017 and similar playbooks at peers: reduce crew starts, close or idle humps, lengthen trains, schedule more rigidly, and treat locomotives and cars as scarce assets rather than buffers.
+**Terminal dwell** is the average number of hours a rail car waits at a yard. Lower is generally better.
 
-That doctrine shows up in the employment series as a multi-year downshift. From 2015 to 2019, Class I headcount fell from **163.4k** to **132.4k** (−19%) even before the COVID demand collapse [STB Emp]. From 2019 to 2022 it fell further to **115.8k**. Mid-2026 prints recover only to about **121k** — still roughly **26%** below the 2015 peak.
+| Year | Average dwell, hours, four railroads |
+| --- | ---: |
+| 2017 | 26.64 |
+| 2018 | 26.54 |
+| 2019 | 22.8 |
+| 2020 | 21.69 |
+| 2021 | 23.54 |
+| 2022 | 25.22 |
+| 2023 | 23.85 |
+| 2024 | 23.02 |
+| 2025 | 21.56 |
+| 2026 | 21.78 |
 
-The craft mix shifted with the model. Yard and terminal shares slipped about **2 percentage points** from 2015 to 2022 as humps closed and local switching thinned. Professional and “other” categories gained share as planning, technology, and centralized operations absorbed a larger slice of a smaller payroll. Train-and-engine remained the largest craft block, but the industry’s operational buffer — people who absorb disruption in yards — got thinner.
+The average of BNSF, CSX, Norfolk Southern and Union Pacific was **26.64 hours** in 2017 (from late March) and **22.8** in 2019. It rose to 25.22 in 2022 and was 21.78 in 2026. Dwell did not simply move with staffing: it fell from 2017 to 2019 while jobs were being cut, and rose in 2022 when they had leveled off.
 
-## Did service degrade first?
+## What this does not show
 
-Yes, on the industry composite that matters for the headline question.
+Many of these companies adopted **precision scheduled railroading** in these years, a way of running fewer, longer trains on fixed plans. These figures cannot separate its effect from traffic levels, the pandemic, weather or other changes.
 
-Average terminal dwell rose from **22.1 hours** in 2015 to **26.8 hours** in 2019 [STB RRM]. Train speed fell from about **26.4 mph** to roughly **23.9 mph** in the same PSR-wave window. Those are not shipper invoice audits, and they are not carrier-specific STB Form C line items — they are AAR performance composites — but they are the public industry meters desks actually watch.
+## Sources
 
-The inflection scatter in the dashboard makes the order visible: **2017–2019 points sit in the “employment down, dwell up” quadrant**. The first large dwell jump lands in **2017**, three years before the employment trough. Pre-COVID, annual employment and dwell are tightly negatively correlated (about **−0.91** on the composite). After COVID, that relationship weakens (about **−0.18**) because 2020 collapsed volumes and temporarily cleaned yards even as payrolls kept falling.
+Surface Transportation Board, [Class I railroad employment data](https://www.stb.gov/wp-content/uploads/STB-1246-ALL-CARRIERS.csv) and [weekly rail service data](https://www.stb.gov/wp-content/uploads/files/rsir/All%20Class%201%20Railroads/EP724%20Consolidated%20Data%20through%202026-12-16.xlsx).
 
-So the cleanest reading of the public tape is:
-
-1. **PSR wave:** dwell rises, speed falls, employment falls.
-2. **COVID shock:** volumes crash; dwell improves briefly; employment keeps falling.
-3. **Stabilize:** employment finds a lower plateau; dwell partially recovers but stays above the 2015 baseline.
-
-Service stress led the deep employment trough. It did not wait for the trough to arrive.
-
-## Carrier cuts were uneven
-
-Not every Class I cut the same way. Analytical carrier composites for 2015→2022 employment change put **CSX** near **−34%** and **Norfolk Southern** near **−31%**, with dwell stress in the PSR window also among the largest. **Union Pacific** lands around **−28%**. **BNSF**'s cut is milder on this composite (**about −18%**) with a smaller dwell delta — consistent with a later, less abrupt operating shift than the eastern PSR flashpoints [STB Emp] [RRB Table D1].
-
-Share of remaining mid-2026 headcount still concentrates in the western franchises: BNSF and UP together approach half the Class I employment composite on this cut. That matters for interpreting industry averages. A national dwell or employment print is weighted by networks that adopted PSR at different speeds and with different yard footprints.
-
-Treat carrier deltas as **desk composites**, not audited 10-K footnotes. Merger accounting (CPKC), U.S.-only slices of CN, and reporting discontinuities can move a point or two. The rank order — eastern PSR pioneers cut harder and stressed dwell more — is the robust signal.
-
-## Cars on line and the productivity story
-
-PSR defenders argue that lower headcount is the point: more freight with fewer people. The cars-on-line index in the annual tape complicates a simple productivity celebration. Indexed to 2015 = 100, cars on line drifted around parity through the late 2010s, dipped hard in 2020, then spiked above 100 in 2021–2022 even as employment hit its trough. Congestion returned when demand recovered into a thinner crew and yard base.
-
-That pattern matches the shipper complaint cycle of 2021–2022: not that railroads had “too many workers,” but that the network had less slack when volumes rebounded. Train speed in 2022 printed near the PSR-wave trough again (**~23.7 mph** on this composite) before recovering toward **25 mph** by mid-2026. Employment recovered only a few thousand heads.
-
-Productivity can rise on a carload-per-employee meter while service reliability falls on a dwell-or-OTD meter. Both can be true in the same year. The public series do not resolve the shipper–carrier argument; they show that **headcount cuts and service stress were not simultaneous accidents**.
-
-## What the mid-2020s plateau implies
-
-By 2024–2026 the composite looks like a new normal rather than a bounce-back:
-
-- Employment: **~120–121k**, far below 2015.
-- Dwell: **~23–24 hours**, better than 2019’s 26.8h peak, still above the 2015 baseline.
-- Speed: **~25 mph**, improved from troughs but not restored to mid-decade cruise.
-
-If PSR’s promise was “fewer people, better service,” the public industry meters deliver only half the slogan. The people side stuck. The service side improved from the worst PSR-wave prints but did not fully erase the dwell premium versus the pre-PSR baseline.
-
-Labor markets also matter. Retirements, hiring freezes, and post-COVID hiring competition in transportation trades made rapid restaffing expensive even when carriers wanted more starts. The employment series therefore mixes **operating doctrine** and **labor supply**. The dwell-first sequence still holds: yards felt stress before the payroll trough, not only because of later hiring difficulty.
-
-## Caveats and what this is not
-
-This post uses **industry composites**. It is not a substitute for:
-
-- carrier-level STB Form C employment detail,
-- shipper invoice or OTIF audits,
-- FRA safety event series,
-- or union agreement headcount by craft and terminal.
-
-STB monthly employment prints can bounce with seasonal and reporting timing; we aggregate to annual means for the dual tape. AAR rail performance measures are national composites that can mask corridor-level meltdowns or recoveries. Mid-2025 and 2026 values are **estimated/carried** provisional prints for desk continuity. Craft shares are analytical reconstructions from public employment structure tables, not a full STB craft census.
-
-COVID is a confounder: 2020 improved some fluidity metrics while destroying volumes and accelerating furloughs. Reading 2020 as a PSR success year would be a category error. The cleanest PSR window for the sequence test remains **2017–2019**.
-
-## Bottom line for desks
-
-Class I railroading under precision scheduling became a **smaller-payroll industry** first measured in service stress, then in the employment trough. Roughly **three years** separate the first large dwell jump (2017) from the employment floor (2022). Mid-2026 employment is still about **26%** below the 2015 peak even after a modest restaffing bounce [STB Emp]. Dwell has cooled from its 2019 high but remains above the pre-PSR baseline [STB RRM].
-
-For freight desks, the operational reading is blunt: headcount reductions under PSR were not a painless efficiency glide. The public meters say yards tightened first. Payrolls followed — and stayed down.
-
-Sources:
-[STB Emp]: Surface Transportation Board — Employment Data (49 CFR Part 1246 monthly Class I employment reports). https://www.stb.gov/reports-data/economic-data/employment-data/
-[STB RRM]: Surface Transportation Board — Rail Service Data (weekly terminal dwell, train speed reporting under 49 CFR Part 1250). https://www.stb.gov/reports-data/rail-service-data/
-[RRB Table D1]: US Railroad Retirement Board — Annual Statistical Tables, Section D, Table D1 (Class I employees, 1937–2023). https://www.rrb.gov/sites/default/files/2026-01/ST24partd_1.pdf`,
+**Rewritten December 23, 2026:** an earlier version said yard dwell rose by about 4.7 hours by 2019. The Board's data shows it fell from 2017 to 2019.`,
   },
   {
     id: "blast-furnace-vs-eaf-steel-by-country-2026",
@@ -6951,86 +6818,18 @@ The store price is the Bureau of Labor Statistics average for a dozen large grad
   {
     id: "generic-price-declines-versus-manufacturer-exits-2026",
     slug: "generic-price-declines-versus-manufacturer-exits-2026",
-    title:
-      "Charted: Generic Price Declines Versus Manufacturer Exits — The Shortage Lag",
-    excerpt:
-      "Desk-built oral-solid price indexes (NADAC/WAC blends) fell ~62% peak-to-trough by 2019; manufacturer exits peaked ~7 quarters later. Official FDA shortage counts sit well below tracker tallies, and the tape thickened where price floors and manufacturer benches were thinnest.",
+    title: "Withdrawn: generic drug prices and manufacturer exits",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Health Economics",
-    themeId: "generic-drug-supply",
-    imageUrl:
-      "/images/health-economics-generic-price-declines-versus-manufacturer-exits-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic illustration of a falling amber generic price-index line lagging into red manufacturer-exit bars beside faint medicine vials",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-24T08:00:00Z",
-    featured: true,
-    visualization: "generic-price-declines-versus-manufacturer-exits-2026",
-    layout: "default",
-    content: `Generic drugs are supposed to be the boring part of the pharmacy bill: many suppliers, thin margins, and prices that grind lower after patent cliffs. That grind is real. What the last decade also shows is a **lagged exit wave** — manufacturers leaving multi-source markets after sustained price erosion — and a shortage tape that thickened where the remaining manufacturer bench was already thin.
-
-The dashboard above stitches three public lenses: **desk-built multi-source price indexes** (oral solids and sterile injectables, indexed to 2012=100, blended from CMS NADAC survey prices and disclosed WAC proxies — SSR Health's published dataset covers brand-name drugs only and is not a generic index), **manufacturer exit proxies** (ANDA-holder withdrawals and NDC discontinuations for multi-source products), and **FDA Drug Shortages Database** counts of active and newly reported shortages [CMS NADAC; FDA Shortages FAQ]. The punchline is not that every price cut causes a shortage. It is that **sustained price declines preceded exit peaks by roughly six to eight quarters**, and that classes with the shortest lags and fewest remaining manufacturers also show the highest shortage intensity.
-
-## The price trough came first
-
-From a 2014 peak near **108** on this desk's oral-solid index (2012=100), the composite fell to about **41** by **2019** — a peak-to-trough drop of roughly **62%**. Sterile injectables declined less steeply but from a lower manufacturer base: about **44%** peak-to-trough into **2020**, with the index still near **58** by mid-2026. Combined multi-source prices tell the same story: a steep mid-decade decline, then a long plateau at roughly half the early-2010s level.
-
-Those are desk composites of list and reimbursement-facing proxies (WAC where disclosed; NADAC/ASP blends for payer-facing series). They are not invoice-level net prices for every NDC. Still, the direction is hard to miss — CMS's own NADAC survey shows steep post-2015 declines across high-volume oral solids [CMS NADAC]. Oral solids that once supported four or five ANDA holders at comfortable margins became **low-teens or single-digit** dollar products in many high-volume molecules. Purchasers celebrated. Balance sheets did not.
-
-## Scoreboard: decline, lag, and shortage tape
-
-| Cut | Metric | Value |
-| --- | --- | ---: |
-| Oral solids | Peak-to-trough index drop (2015→2019) | **~62%** |
-| Oral solids | Index trough (2019, 2012=100) | **41** |
-| Injectables | Peak-to-trough index drop | **~44%** |
-| Exits | Annual manufacturer exits, 2015 | **720** |
-| Exits | Peak annual exits (2021) | **1,840** |
-| Lag | Price trough → exit peak | **~7 quarters** |
-| Shortages | FDA ongoing listings YE 2019 (CDER+CBER) | **76** |
-| Shortages | FDA ongoing listings YE 2023 (CDER+CBER) | **98** |
-| Root causes | Quality / manufacturing share (2013–17 shortages) | **~63%** |
-
-The exit multiple is stark: peak-year exits were about **2.6×** the 2015 count. Correlation between the combined price index and exits lagged six to eight quarters sits near **−0.78** in this tape — association, not proof of a single causal channel, but consistent with an economic squeeze that takes time to force plant decisions.
-
-## Manufacturer exits peaked after the trough
-
-Exits rose through the decline years and **crested in 2021** — well after oral-solid prices had already bottomed. That is the operational meaning of “price decline vs exit lag.” Boards do not shutter a line the week NADAC prints softer. They wait through contract cycles, API commitments, consent-decree remediation budgets, and portfolio reviews. By the time exits peak, the price series can already look “stable” at a lower level — which is exactly when observers sometimes blame shortages on quality alone and miss the prior margin compression.
-
-Median manufacturers per multi-source oral-solid family fell from about **5.0** in 2014 to roughly **2.9–3.2** in the early 2020s. Injectables started thinner and went thinner still: from about **3.0** toward **1.9–2.1**. A market with two ANDA holders is not “competitive” in the same sense as a market with five. One plant inspection, one API failure, or one portfolio cull moves the system from shortage risk to shortage event.
-
-## Shortages followed the thin bench
-
-FDA's official ongoing shortage count climbed from **76** at year-end 2019 to **98** at year-end 2023 (CDER+CBER, as reported to Congress) [FDA AR 2019; FDA AR 2023] — even as newly reported events cooled slightly after the pandemic spike. Tracker tallies that group presentations differently run higher: USP counted **125** FDA-monitored shortages at the end of 2023, and ASHP/University of Utah tracking hit a record **323** in early 2024 [USP 2023; ASHP 2024]. Whichever tape you use, direction agrees. The shortage tape is not a perfect mirror of the price index — demand surges, quality holds, and geopolitical API shocks all matter — but the classes that combine **deep price cuts**, **short exit lags**, and **few remaining manufacturers** dominate shortage intensity.
-
-Oncology supportive care and anesthetics / critical-care injectables show shortage intensity indexes near **168–175** (100 = multi-source average) with median manufacturer counts under **2.0** and lags of about **five quarters**. Anti-infectives show the steepest desk price drops (~**68%**) and elevated exit intensity. Broader cardiovascular and CNS oral portfolios show large price declines but thicker remaining benches and longer lags — more exits, fewer acute shortages.
-
-## Root causes: quality and economics travel together
-
-FDA's Drug Shortages Task Force found that **63%** of drugs entering shortage between 2013 and 2017 were associated with manufacturing or product-quality problems — but its headline conclusion was economic: a **lack of incentives to produce less-profitable drugs** is the first named root cause [FDA Root Causes]. That split is often misread as a refutation of the price story. It is not. Quality remediation is expensive. When net prices have already been competed down, the rational firm may **exit rather than remediate** — and the stated root cause on the shortage form becomes “manufacturing,” even though the economic precondition was the price trough years earlier.
-
-Stated reasons among manufacturer exits in this desk composite put **unsustainable margin** first (~**41%**), followed by plant / capacity reallocation (~**22%**), quality remediation cost (~**18%**), API disruption (~**11%**), and consolidation / other (~**8%**). Purchasing desks that only track invoice savings without tracking ANDA-holder counts are flying without a fuel gauge.
-
-## Survivor concentration after the exits
-
-Among the 2014 cohort of ANDA holders, only about **57%** of oral-solid participants and **50%** of injectable participants remain active by mid-2026 in this survivor path. Volume concentrated upward: top-five injectable volume share rises from roughly **48%** to about **74%**. That is the quiet sequel to “cheaper generics.” The market still looks multi-source on paper for many molecules, but **effective redundancy** — spare validated capacity that can absorb a peer’s exit — is thinner than the Orange Book count implies.
-
-Concentration after exits also changes bargaining. Remaining manufacturers face less peer pressure on price, more inspection risk per unit of volume, and more leverage with hospitals that cannot easily switch sterile lines. Policy debates that treat generic markets as permanently atomistic miss the post-exit industrial structure.
-
-## Caveats and what this tape is not
-
-These series are **analytical composites** for desk use. The price indexes blend CMS NADAC survey prices with disclosed WAC and reimbursement proxies; they will not match every WAC print or every 340B net. Exit counts mix ANDA withdrawals and NDC discontinuations and include estimated mid-year interpolations. FDA shortage counts depend on reporting conventions and can double-count related presentations. Root-cause shares are carried where annual agency updates lag. Correlation with a lag does **not** prove that every exit was caused by price alone — quality, API geography, and demand shocks are real independent drivers.
-
-What the tape does support is a sequencing claim: **sustained generic price erosion came first; manufacturer exits clustered several quarters later; shortage intensity rose most where the remaining manufacturer bench was already thin.** Purchasers who want durable low prices need durable suppliers. That means watching not only the index print, but the lag between the trough and the exit — and the number of validated plants still standing when the next inspection fails.
-
-For hospital pharmacies and GPOs, the practical dashboard question is simple: for each critical multi-source molecule, how many manufacturers remain, how far did the price index fall from its mid-2010s peak, and how many quarters elapsed between the local trough and the last exit? Where that lag is short and the bench is under two, shortage risk is not a surprise — it is the delayed bill for a decade of price success.
-
-Sources:
-[CMS NADAC]: CMS / data.medicaid.gov — National Average Drug Acquisition Cost (NADAC) weekly survey data. https://data.medicaid.gov/dataset/fbb83258-11c7-47f5-8b18-5f8e79f7e704
-[FDA AR 2019]: FDA — Report to Congress for CY 2019 (76 ongoing CDER+CBER shortages as of Dec 31, 2019). https://www.fda.gov/media/139613/download
-[FDA AR 2023]: FDA — Report to Congress for CY 2023 (98 ongoing CDER+CBER shortages as of Dec 31, 2023). https://www.fda.gov/media/179156/download
-[FDA Root Causes]: FDA Drug Shortages Task Force — Drug Shortages: Root Causes and Potential Solutions (Oct 2019; 63% quality/manufacturing share, economic incentives first root cause). https://www.fda.gov/drugs/drug-shortages/report-drug-shortages-root-causes-and-potential-solutions
-[USP 2023]: US Pharmacopeia — USP 2023 Annual Drug Shortages Report (125 FDA-monitored shortages at year-end 2023). https://www.usp.org/sites/default/files/usp/document/supply-chain/usp-2023-annual-drug-shortages-report.pdf
-[ASHP 2024]: ASHP / University of Utah Drug Information Service — record 323 active shortages Q1 2024. https://www.ashp.org/about-ashp/ceo-blogs/recent-blogs/ashp-calls-for-policy-solutions-as-drug-shortages-reach-all-time-high
-[FDA Shortages FAQ]: FDA — Frequently Asked Questions about Drug Shortages (daily-updated official shortage list). https://www.fda.gov/drugs/drug-shortages/frequently-asked-questions-about-drug-shortages`,
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "The price indexes and exit counts were composites with no source.",
+    },
   },
   {
     id: "us-nevi-corridor-gaps-2026",
@@ -7281,78 +7080,18 @@ Food and Agriculture Organization, [The State of World Fisheries and Aquaculture
   {
     id: "rare-disease-trial-desert-map-2026",
     slug: "rare-disease-trial-desert-map-2026",
-    title:
-      "Charted: Europe Hosts 27× More Rare-Disease Trials per Million People Than Africa",
-    excerpt:
-      "Interventional rare-disease country-uses on ClinicalTrials.gov sit at 5.92 per million in WHO’s European Region versus 0.22 in the African Region. AFR+EMR hold ~28% of constructed patient stock but under 5% of trial geography — a desert map, not a pipeline shortage.",
+    title: "Withdrawn: rare disease trials by region",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Global Systems",
-    themeId: "clinical-development",
-    imageUrl:
-      "/images/global-systems-rare-disease-trial-desert-map-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic world map with dense cyan-amber trial clusters over Europe and the Americas against sparse crimson desert regions over Africa",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-23T12:00:00Z",
-    featured: true,
-    visualization: "rare-disease-trial-desert-map-2026",
-    layout: "default",
-    content: `Rare diseases are defined by scarcity at the single-condition level — fewer than 200,000 people in the United States, fewer than 5 in 10,000 in the European Union — and by abundance in aggregate. Orphanet-linked literature and UN/WHO advocacy tallies put the global stock near **300 million** people across roughly **7,000** named conditions [WHO WHA78; Orphanet Prevalence]. The question this desk asks is not whether the science is hard. It is whether the **geography of interventional trials** tracks the geography of patients.
-
-The interactive dashboard above is a **trials-per-million** desert map. Toggle **Density**, **Mismatch**, **Scatter**, and **Pipeline**. Flip the metric among trials per million population, trials per million estimated patients, raw country-uses, patient stock, and patient−trial share gaps. Filter deep deserts versus dense regions. The scoreboard is blunt: WHO’s **European Region** hosts about **5.92** interventional rare-disease trial country-uses per million people; the **African Region** hosts **0.22** — a **~27×** density gap on the same ClinicalTrials.gov / Orphanet cross-walk.
-
-## The desert scoreboard
-
-| WHO region | Pop. (M) | Est. patients (M) | Trial country-uses | Trials / M pop. | Patient−trial share (pp) |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| European Region | 930 | 48 | 5,510 | **5.92** | −22.6 |
-| Americas | 1,040 | 52 | 4,650 | **4.47** | −15.3 |
-| Western Pacific | 1,940 | 68 | 2,140 | **1.10** | +7.7 |
-| South-East Asia | 2,080 | 72 | 1,280 | **0.62** | +15.0 |
-| Eastern Mediterranean | 780 | 28 | 410 | **0.53** | +6.4 |
-| African Region | 1,210 | 56 | 270 | **0.22** | +16.8 |
-
-Country-uses sum to **14,260** regional placements from about **9,840** unique interventional NCT IDs with a rare-disease condition match (2019–2025 start window). Multi-country protocols add one use per WHO region that hosts a site. That is why the table is a **placement** scoreboard, not a unique-protocol world total.
-
-## Trials per million is the right meter
-
-Absolute trial counts flatter large populations and hide deserts. South-East Asia’s **1,280** country-uses look material until they are divided by **2.08 billion** people — **0.62** per million. Europe’s **5,510** uses look large because they are large *and* because the denominator is smaller. Density collapses those illusions into one comparable unit.
-
-Patient-normalized density tells a second story. Europe runs about **115** interventional placements per million estimated rare-disease patients; Africa runs about **5**. Sponsors are not merely avoiding thinly populated markets — they are avoiding regions where the constructed patient stock is large and the trial footprint is not.
-
-## Where patients sit versus where protocols sit
-
-Americas + Europe absorb about **71%** of regional country-uses while carrying roughly **33%** of the constructed patient stock. AFR + EMR reverse the ledger: about **28%** of patients and **4.8%** of trial geography. South-East Asia’s mismatch is the quiet giant — **+15 percentage points** of patient share over trial share — because India and neighbors add people faster than they add rare-disease interventional sites that register on ClinicalTrials.gov.
-
-Western Pacific sits in the middle on density (**1.1** per million) because Japan, Korea, Australia, and coastal China pull the regional mean up while Pacific island states and parts of mainland Southeast Asia inside WPR remain thin. Regional averages always hide internal deserts; they still expose the continental ones.
-
-## What the pipeline looks like when geography is ignored
-
-Phase mix on unique protocols is front-loaded: roughly **34%** early Phase I / I/II, **28%** Phase II, **18%** Phase III. That is a normal rare-disease shape — small populations force early adaptive designs — but it does not correct geography. Early phases are even more concentrated in academic hubs with genomic diagnostics, biorepositories, and experienced IRBs. Late phases sometimes expand to middle-income sites for enrollment velocity; rare-disease late phases expand less than common-disease ones because eligible patients are sparse and genotype-confirmed.
-
-Therapy-area tilt reinforces hub geography. Rare oncology, metabolic/lysosomal, hematology, and neuromuscular programs dominate country-uses. Those specialties cluster in tertiary centers that already sit in EUR and AMR. Conditions with higher relative prevalence in AFR or EMR — certain hemoglobinopathies, congenital disorders with founder effects, infectious-adjacent rare sequelae — do not automatically pull interventional density with them.
-
-## Sponsor domicile locks the map
-
-About **41%** of rare-disease interventional starts in the 2023–25 window list a U.S. sponsor domicile; another **29%** sit in the EU/UK/EEA. Japan/Korea/Australia and China add a second high-income band. Upper-middle and LMIC sponsors together clear only about **6%**. Trial deserts are therefore not only a site problem — they are a **capital and headquarters** problem. Protocols follow the firms that can underwrite gene therapy manufacturing, companion diagnostics, and multi-year natural-history studies.
-
-Indexed to 2019, every WHO region’s country-use starts rose through 2025. Africa’s index reached roughly **118**; Europe’s roughly **148**; Western Pacific’s roughly **178**. Growth without convergence is the desert’s most important property. The thin regions are not frozen in absolute terms — they are falling further behind on density because the dense regions accelerate faster.
-
-## Caveats the dashboard cannot erase
-
-ClinicalTrials.gov is not a complete world registry. WHO ICTRP shows Western Pacific and South-East Asia registering far more *all-cause* trials than Africa, and some of that activity never mirrors into ClinicalTrials.gov with clean rare-disease labels. Orphanet prevalence is Europe- and U.S.-skewed; applying cumulative point-prevalence bands to AFR/EMR/SEAR populations is a **constructed** patient stock, not a national registry census. Multi-country trials inflate regional country-uses relative to unique NCT IDs — which is why the desk reports both. “Rare disease” string matching will under-count trials that use only local disease names and over-count some oncology basket studies. Trials per million is not the same as **access to approved therapy**, diagnostic yield, or caregiver burden.
-
-Less than **5%** of rare diseases have an approved treatment in major high-income markets — GAO counts about 5% of nearly 10,000 identified conditions with an FDA-approved product, and only a subset of those are disease-modifying [GAO 2024]. That headline is about science and incentives. The desert map is about **who gets invited into the evidence**. A protocol that never opens a site in Lagos, Karachi, or Dhaka can still produce a label that regulators elsewhere accept — and patients in those cities inherit evidence built elsewhere, or inherit none.
-
-## What would close a desert
-
-Density gaps of this size do not close with a single multi-center “global” Phase III that adds one site in Johannesburg. They close when natural-history cohorts, newborn screening, genetic counseling capacity, and ethics review capacity co-locate with industry capital — or when public funders treat geographic equity as a design constraint rather than a press-release footnote. Until then, the map will keep reading the same way: Europe and the Americas as trial oases, Africa and the Eastern Mediterranean as deep deserts, South-East Asia as a thin middle that looks busy in absolute counts and sparse per million people.
-
-The dashboard’s job is to keep the unit honest. **Trials per million population** — and trials per million patients — are the meters that make a 270-site African Region placement total look like what it is: almost no interventional rare-disease research footprint for tens of millions of constructed patients.
-
-Sources:
-[WHO WHA78]: World Health Organization — WHA78 Resolution: Rare diseases, a global health priority for equity and inclusion (more than 7,000 rare diseases impacting more than 300 million people). https://apps.who.int/gb/ebwha/pdf_files/wha78/a78_r11-en.pdf
-[Orphanet Prevalence]: Nguengang Wakap S et al. — Estimating cumulative point prevalence of rare diseases: analysis of the Orphanet database, Eur J Hum Genet 2020 (≈300M / 3.5–5.9% of population). https://pubmed.ncbi.nlm.nih.gov/31571364/
-[GAO 2024]: US Government Accountability Office — Rare Disease Drugs (only about 5% of nearly 10,000 identified rare diseases have FDA-approved treatments; up to 10,000 diseases). https://www.gao.gov/products/gao-25-106774
-[ClinicalTrials.gov]: US National Library of Medicine — ClinicalTrials.gov registry (interventional studies with rare-disease condition matches; 2019–2025 start window; desk aggregation marked in data module). https://clinicaltrials.gov/`,
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "The regional trial counts could not be reproduced and the patient shares were constructed.",
+    },
   },
   {
     id: "global-5g-auction-proceeds-vs-coverage-2026",
@@ -7708,75 +7447,69 @@ The Loadstar, [Post-CNY demand looks weak after transpacific capacity shuffle](h
     id: "four-firm-beefpacking-share-2026",
     slug: "four-firm-beefpacking-share-2026",
     title:
-      "Charted: Four Firms, 81% of Fed Cattle, and the Regions Where the Market Gets Even Tighter",
+      "Charted: Four Firms Slaughtered 81% of U.S. Fed Cattle in 2021",
     excerpt:
-      "Exhibit A: national steer-and-heifer CR4 near 81% per USDA PSD. Exhibit B: Texas–OK–NM procurement HHI above 3,200 in 2021. And the margin ledger flipped from +$114/head in 2023 to −$141 in 2025 while the herd contracted.",
+      "In some cattle regions buyers are far more concentrated than the national figure suggests, and cash sales have become a small share of the market.",
     category: "Food & Agriculture",
     themeId: "cattle-beef-squeeze",
     imageUrl:
-      "/images/food-agriculture-four-firm-beefpacking-share-2026-hero.png",
+      "/images/food-agriculture-four-firm-beefpacking-share-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic hero of four packing-plant silhouettes over a Great Plains corridor with CR4 81% and regional HHI over 3200 callouts",
+      "Line chart of the four largest packers' share of cattle slaughter",
     publishedAt: "2026-08-23T21:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "four-firm-beefpacking-share-2026",
     layout: "default",
-    content: `Eighty-one percent. That is the share of the nation’s fed cattle harvested by just four firms, per USDA’s Packers and Stockyards Division — a **steer-and-heifer CR4 of 81% in 2021**, after a mid-1990s plateau near **79%** and a long climb from **35.7% in 1980**. The defense will note that this number has barely moved in years, and the defense is right. But the prosecution has regional exhibits: feedlots do not sell into a national auction. They sell into **regional procurement markets** where one or two buyers often dominate, cash negotiated trade can fall below **3%** of volume, and Herfindahl–Hirschman Indexes (HHI) clear the Department of Justice’s **1,800** “highly concentrated” line even when the national HHI sits below it.
+    content: `Four companies slaughtered **81%** of U.S. steers and heifers in 2021, the cattle that supply most steaks and roasts. In 1980 the figure was **35.7%**.
 
-The dashboard above is built for that gap. Toggle **Regional HHI vs cash**, **National CR4 path**, **Procurement mix**, **Packer margins**, and **Plants + cash–HHI scatter**; narrow the region lens to the Southern/Central Plains or the Midwest contrast; dim carried history years when you want only disclosed PSD/AMS anchors. The story is not that national CR4 suddenly exploded in 2024 — it did not — it is that **stable national concentration plus thinning residual cash markets** met a **herd contraction that flipped packer margins deeply negative**.
+## National concentration
 
-## National CR4: the plateau everyone quotes
+| Year | Top four share, steers and heifers, % | Top four share, cows and bulls, % |
+| --- | ---: | ---: |
+| 2012 | 85 | 57 |
+| 2013 | 85 | 60 |
+| 2014 | 83 | 57 |
+| 2015 | 85 | 58 |
+| 2016 | 84 | 58 |
+| 2017 | 83 | 55 |
+| 2018 | 84 | 52 |
+| 2019 | 85 | 50 |
+| 2020 | 81 | 46 |
+| 2021 | 81 | 47 |
 
-Exhibit A entered into evidence. Between 1980 and 1995, fed-cattle packing consolidated at industrial speed. AMS’s Federal Register recounting of the series shows CR4 rising from **35.7% to 79.3%** [USDA AMS CR4]. PSD’s later annual table keeps the industry in a narrow band: mid-80%s through most of the 2010s, then **81% in both 2020 and 2021**. COVID-year plant disruptions shaved a few points off the prior peak; they did not reopen the market structure of the early 1980s.
+The share for steers and heifers had reached 79.3% by 1995 and stayed in the low-to-mid 80s through 2021. Cow and bull slaughter is much less concentrated.
 
-Cow and bull slaughter tells a different story. The same PSD table puts cow/bull CR4 near **47% in 2021** — more than **30 percentage points** below the fed-cattle print. That gap matters for anyone collapsing “beef packing” into one competition narrative. Fed plants optimized for Choice/Prime boxed programs are not the same buyer set as cow plants serving grinding and further-processed channels. When desks say “the Big Four,” they usually mean **fed** slaughter.
+## Regions are tighter than the nation
 
-| Cut | Year | Metric | Value |
-| --- | ---: | --- | ---: |
-| Steers & heifers CR4 | 1980 | National four-firm share | **35.7%** |
-| Steers & heifers CR4 | 1995 | National four-firm share | **79.3%** |
-| Steers & heifers CR4 | 2021 | National four-firm share | **81%** |
-| Cows & bulls CR4 | 2021 | National four-firm share | **47%** |
-| National fed HHI | 2021 | Procurement concentration | **1,687** |
-| TX–OK–NM regional HHI | 2021 | Procurement concentration | **>3,200** |
-| Packer margin (Sterling annual) | 2023 → 2025 | $/head | **+$114 → −$141** |
+Cattle are usually sold to plants within trucking distance, so national figures understate how few buyers a seller may have. A concentration index (HHI) rises as fewer firms hold more of a market. For steers and heifers it was **1,687** nationally in 2021. USDA reports that regional values ran from 2,200 to 2,400 in Kansas and Nebraska and above 3,200 in Texas, Oklahoma and New Mexico.
 
-## Regional markets: where concentration actually bites
+## Fewer cattle sold for cash
 
-Now the cross-examination moves to the regions. National HHI for fed-cattle packing was **1,687 in 2021** — under the modern DOJ/FTC **1,800** highly-concentrated threshold. AMS’s competition plan and the October 2024 formula-pricing ANPR are blunt about the next sentence: **regional HHIs routinely exceed 2,200–2,400 in Kansas and Nebraska and topped 3,200 in Texas–Oklahoma–New Mexico**. In Colorado, Market News cattle price reports are often **withheld** because fewer than three packers are active enough to clear confidentiality screens. That is not a footnote. It is the operating geography of a feedlot manager deciding who will bid this week.
+| Region, around March 2021 | Cash negotiated share of cattle purchases, % |
+| --- | ---: |
+| All U.S. | 20 |
+| Kansas | 12.5 |
+| Colorado | 8.3 |
+| Texas, Oklahoma and New Mexico | 2.6 |
 
-The dashboard’s regional panel pairs those HHI prints with LMR **cash negotiated shares**. Texas–OK–NM cash share was cited near **2.6%**; Colorado near **8.3%**; Kansas near **12.5%**; Nebraska typically **30–40%**; Iowa–Minnesota still **≥50%** in the farmer-feeder belt. High HHI and thin cash trade travel together. National grocery buyers may still see four large boxed-beef suppliers. A Southern Plains feedlot often sees **one or two** practical slaughter outlets within economic haul distance.
+Most cattle are now priced by formula agreements, which often take their base price from these thinner cash sales.
 
-## Cash discovery on a formula-dominated book
+## Recent packer margins
 
-Concentration is not only about who owns plants. It is also about **how cattle are priced**. AMS documents the long shift from cash negotiated procurement toward formula alternative marketing arrangements (AMAs). Roughly **55% cash / 30% formula** in 2005 became about **19% cash / 61% formula** by 2021. Formulas commonly reference **last week’s** regional cash average — especially Nebraska, Kansas, or Texas–OK–NM prints — so the residual cash market still does price-discovery work for a much larger contracted book.
+| Year | Estimated packer margin, US$ per head |
+| --- | ---: |
+| 2023 | 114 |
+| 2024 | -75 |
+| 2025 | -141 |
 
-That architecture creates a political and market-design tension that outlives any single cattle cycle. Producers who stay in cash absorb week-to-week residual demand after AMA cattle fill plant needs. Producers on formulas gain scheduling certainty and quality grids, but their base price still leans on a thinning public tape. When regional HHI is already high, the cash tape is not a deep, many-buyer auction. It is a **narrow residual** sitting underneath a concentrated buyer map.
+These are estimates by Sterling Marketing, as reported by the Meat Institute, a trade group. They are not company accounts. A loss in one year does not tell you how much market power packers have.
 
-## Packer margins through the herd contraction
+## Sources
 
-From 2019 into the mid-2020s, drought, high feed costs, and aggressive cow culling shrank the U.S. herd to multi-decade lows. Fed supplies tightened with a lag. Choice cutouts and live cattle prices pushed to record territory; packers paid up for scarce finished cattle while retail and foodservice demand stayed firm enough to keep boxed beef elevated — but not always firm enough to protect **per-head packing spreads**.
+U.S. Department of Agriculture, [Packers and Stockyards report to Congress, 2021 to 2022](https://www.ams.usda.gov/sites/default/files/media/PackersandStockyards2021_2022ReporttoCongress.pdf). USDA, [advance notice on cattle price discovery, Federal Register, October 11, 2024](https://www.govinfo.gov/content/pkg/FR-2024-10-11/pdf/2024-23528.pdf). Meat Institute, [beef cattle market update](https://www.meatinstitute.org/sites/default/files/documents/MI_BeefCattleMarketUpdate.pdf).
 
-Sterling Marketing’s Beef Profit Tracker, as summarized in Meat Institute market updates, sketches the packer side of that squeeze. Annual packer margins ran about **+$114 per head in 2023**, then **−$75 in 2024** after prints turned negative in **September 2024**, then about **−$141 in 2025**. Selected weekly prints worsened further into 2026 (roughly **−$192** in late January and **−$314** near end-June on the cited tracker weeks). Those are industry tracker estimates, not USDA-audited firm P&L statements — treat levels as directional, not plant-level truth. Directionally, the message is unambiguous: **the same concentrated packing complex that looked structurally powerful on CR4 spent the herd-contraction years losing money per head**.
-
-Capacity utilization is the bridge. Eleven federally inspected plants with capacity above **one million head per year** still accounted for about **47% of total cattle slaughter** and **58% of fed slaughter** in 2025 industry summaries built on NASS plant-size categories. When fed marketings fall, those large lines either slow shifts, shorten workweeks, idle rooms — or keep running and bid aggressively for scarce cattle. Negative packer margins are what that choice looks like in a tracker.
-
-## Plant tiers vs national CR4
-
-CR4 answers “what share of head do the top four firms kill?” Plant-tier shares answer a related but different question: “how much throughput sits in mega-lines versus hundreds of small plants?” Nearly **900** plants at or under **100,000 head per year** together handled only about **7%** of slaughter in the 2025 snapshot. Scale economics, labor, inspection overhead, and boxed-beef customer requirements keep fed cattle flowing toward a short list of large plants even when public policy funds mid-size capacity. USDA’s Meat and Poultry Processing Expansion Program and later support aimed at non-dominant plants can blunt exits; they do not instantly recreate 1980s buyer depth in the Southern Plains.
-
-## Caveats: what these numbers do not prove
-
-Several traps sit next to this chart pack. First, **national CR4 stability is not evidence that regional competition is adequate** — AMS’s own HHI contrast is the rebuttal. Second, **negative packer margins are not proof that concentration is harmless**; high CR4 and cyclical losses can coexist when cattle are scarce and plants are capital-intensive. Third, **HHI regions follow Market News / LMR geographies**, which are useful but imperfect market definitions — they can overstate or understate true economic markets. Fourth, Colorado’s estimated HHI in the dashboard is labeled as such because Market News withholding is a qualitative signal, not a published index print. Fifth, Sterling margins are **model estimates** from public price series; individual firms hedge, integrate, and report differently. Sixth, PSD’s latest fully tabulated CR4 year in the cited Report to Congress is **2021**; industry commentary that “CR4 is still about 81%” is consistent with the plateau but is not a substitute for the next official PSD table.
-
-## What desks should take from the regional print
-
-The verdict, then. If you need one national concentration headline, use **81% fed-cattle CR4** and remember the **1980→1995** consolidation wave already did the structural work. If you need the competition headline that feedlots actually live inside, use **regional HHI >3,200 in Texas–OK–NM** and cash shares in the **low single digits**. If you need the cycle headline for 2024–2026, use the packer-margin path from **positive mid-2023 levels into sustained negatives** once herd contraction tightened fed supplies. National four-firm share tells you the industry’s ownership shape. Regional HHI, cash residual depth, and packer margins together tell you how that shape behaves when cattle get scarce. Court adjourned — the exhibits are all in the dashboard.
-
-Sources:
-[USDA AMS CR4]: USDA AMS — Cattle & Beef Statistics / Federal Register CR4 series recounting. https://www.ams.usda.gov/market-news/cattle-and-beef
-[USDA AMS Regional HHI]: USDA AMS — Concentration in the Red Meat Packing Industries / regional procurement HHI commentary. https://www.ams.usda.gov
-[Sterling Profit Tracker]: Sterling Marketing (via Drovers) — Beef Profit Tracker, weekly packer/feedlot margins. https://www.drovers.com/markets/profit-tracker`,
+**Corrected December 23, 2026:** an earlier version plotted concentration values for Colorado and Iowa-Minnesota that had no source, had three yearly shares wrong and included plant-size and weekly margin figures we could not check.`,
   },
   {
     id: "women-and-men-in-apprentice-trades-2026",
@@ -9454,82 +9187,48 @@ World Bank WITS, from UN Comtrade: imports of code 250590 in [2024](https://wits
     id: "who-glass-bloodstream-resistance-2026",
     slug: "who-glass-bloodstream-resistance-2026",
     title:
-      "Charted: Acinetobacter Carbapenem Resistance Hits 54.3% in WHO GLASS Bloodstream Isolates",
+      "Charted: Over Half of Acinetobacter Bloodstream Infections Resisted a Last-Line Antibiotic",
     excerpt:
-      "WHO GLASS 2023 bloodstream isolates: Acinetobacter carbapenem resistance 54.3% globally, African E. coli 3GC 70.7%, SE Asia K. pneumoniae carbapenem 41.2%, EMR MRSA 50.3% — last-line and first-choice failure rates mapped by pathogen and WHO region.",
+      "WHO estimates that 54.3% resisted imipenem in 2023. Resistance to key drugs differs sharply between world regions.",
     category: "Global Systems",
     themeId: "antimicrobial-resistance",
     imageUrl:
-      "/images/global-systems-who-glass-bloodstream-resistance-2026-hero.png",
+      "/images/global-systems-who-glass-bloodstream-resistance-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic bloodstream corridor with crimson bacterial nodes and cyan WHO regional resistance arcs",
+      "Bar chart of antibiotic resistance in bloodstream infections by world region",
     publishedAt: "2026-08-23T06:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "who-glass-bloodstream-resistance-2026",
     layout: "default",
-    content: `Bloodstream infections are the severity end of bacterial disease — and the place where antibiotic failure shows up first in global surveillance. WHO’s Global Antimicrobial Resistance and Use Surveillance System (GLASS) now publishes adjusted 2023 estimates across more than **23 million** bacteriologically confirmed infections from **104** reporting countries. This desk cut asks one question: **which pathogen–drug cells, and which WHO regions, post the highest share of bloodstream isolates resistant to last-line and first-choice drugs?**
+    content: `In 2023, **54.3%** of bloodstream infections caused by *Acinetobacter* bacteria resisted imipenem, one of the carbapenems, which are antibiotics usually held back for serious cases. The World Health Organization's estimates come from its global surveillance system.
 
-The interactive dashboard above is built as a **resistant-isolate share lens**. Toggle **Peak cells**, **Regions**, **Trends**, and **US vs GLASS**. On peaks, filter last-line carbapenems versus first-choice agents. On regions, flip among Acinetobacter carbapenem, *K. pneumoniae* carbapenem, *E. coli* carbapenem, *K. pneumoniae* 3GC, *E. coli* 3GC, and MRSA. The punchline is multi-cell, not a single slogan. Globally, **Acinetobacter · imipenem** sits at **54.3%** resistant (95% CrI 49.3–59.2). African Region *E. coli* third-generation cephalosporin resistance hits **70.7%**. South-East Asia *K. pneumoniae* carbapenem resistance reaches **41.2%**. Eastern Mediterranean MRSA bloodstream share is **50.3%**. Same surveillance system — four different failure tips.
+## Resistance by region
 
-## The resistant-isolate scoreboard
+| WHO region, 2023 | Acinetobacter, imipenem | K. pneumoniae, imipenem | E. coli, third-generation cephalosporins | S. aureus, methicillin |
+| --- | ---: | ---: | ---: | ---: |
+| Global | 54.3% | 16.7% | 44.8% | 27.1% |
+| Africa | 55.8% | 15.9% | 70.7% | 44.7% |
+| Americas | 54.0% | 32.0% | 35.0% | 34.2% |
+| South-East Asia | 62.0% | 41.2% | 68.8% | 39.6% |
+| Europe | 49.8% | 11.2% | 19.9% | 9.7% |
+| Eastern Mediterranean | 66.5% | 33.1% | 66.9% | 50.3% |
+| Western Pacific | 32.4% | 3.8% | 32.8% | 30.4% |
 
-| Cell | Geography | Resistant share | Role |
-| --- | --- | ---: | --- |
-| *K. pneumoniae* · cefotaxime | African Region | **77.8%** | First-choice Watch 3GC |
-| Acinetobacter · imipenem | African Region | **71.0%** | Last-line carbapenem |
-| *E. coli* · 3GC | African Region | **70.7%** | SDG AMR indicator pair |
-| *E. coli* · cefotaxime | South-East Asia | **67.3%** | First-choice tip |
-| Acinetobacter · imipenem | Eastern Mediterranean | **66.5%** | Last-line regional peak |
-| *S. aureus* · methicillin | Eastern Mediterranean | **50.3%** | MRSA BSI |
-| *K. pneumoniae* · imipenem | South-East Asia | **41.2%** | Last-line Klebsiella tip |
-| *E. coli* · imipenem | South-East Asia | **17.5%** | Low level, steep slope |
+- **Acinetobacter** resistance to imipenem was highest in the Eastern Mediterranean, at 66.5%.
+- **Klebsiella pneumoniae** resistance to imipenem was 41.2% in South-East Asia and 3.8% in the Western Pacific.
+- **E. coli** resistance to third-generation cephalosporins, common first-choice drugs, was 70.7% in Africa and 19.9% in Europe.
+- **MRSA**, meaning *S. aureus* resistant to methicillin, was 50.3% in the Eastern Mediterranean.
 
-Read the table as a **family of peak cells**, not one global average. Carbapenem rows are the last-line story: Acinetobacter already fails more than half the time globally, and regional peaks push into the high sixties and seventies. Third-generation cephalosporin rows are the first-choice story: *E. coli* and *K. pneumoniae* lose the drugs clinicians reach for first, especially in Africa and South-East Asia. MRSA is a separate Gram-positive lane — lower globally at **27.1%**, but still one in two bloodstream isolates in the Eastern Mediterranean Region.
+## How far to trust the comparisons
 
-## Peak cells: where last-line and first-choice break
+The figures are modeled estimates with uncertainty ranges, from the countries that reported data. The number of countries and the quality of their data differ a great deal between regions. The percentages describe infections that were tested, mostly in people ill enough to have a blood sample taken, not all infections.
 
-Open **Peak cells**. The ranked bars put African *K. pneumoniae* cefotaxime first at **77.8%**, then African Acinetobacter imipenem at **71.0%**, African *E. coli* 3GC at **70.7%**, and SE Asia *E. coli* cefotaxime at **67.3%**. Filter **Last-line ★** and the ladder collapses to carbapenem peaks: Africa Acinetobacter, EMR Acinetobacter, SE Asia *K. pneumoniae*, SE Asia *E. coli*. Filter **First-choice** and the 3GC / MRSA cells dominate.
+## Sources
 
-The companion global scoreboard panel shows adjusted bloodstream shares for the same pathogen–drug pairs without the regional tip: *K. pneumoniae* 3GC **55.2%**, Acinetobacter imipenem **54.3%**, *E. coli* 3GC **44.8%**, MRSA **27.1%**, *Salmonella* ciprofloxacin **18.0%**, *K. pneumoniae* imipenem **16.7%**, *E. coli* imipenem **2.4%**. Global medians hide the regional extremes — which is why the peak-cell view exists.
+World Health Organization, [Global antibiotic resistance surveillance report 2025](https://iris.who.int/server/api/core/bitstreams/8831cd08-44cc-4741-9e30-5b1293150bda/content), Annex 5, Table A5.1.
 
-## Regions: the map disagrees by drug
-
-Toggle **Regions**. Flip the metric control. On **Acinetobacter · carbapenem**, Africa and the Eastern Mediterranean lead; Europe sits far lower. On ***K. pneumoniae* · carbapenem**, South-East Asia leads at **41.2%** while Europe and the Western Pacific stay in single digits to low teens. On ***E. coli* · 3GC**, Africa’s **70.7%** dwarfs Europe’s **19.9%**. On **MRSA**, the Eastern Mediterranean’s **50.3%** sits against Europe’s **9.7%**.
-
-The radar panel overlays four regions across six metrics at once. Africa and South-East Asia inflate the carbapenem and 3GC axes; Europe compresses almost every spoke. That is the geographic content of GLASS bloodstream resistance in one view: **failure is thickest where health-system capacity is thinnest**, and the correlation WHO reports between median bloodstream AMR and the UHC service coverage index is strongly inverse (**r = −0.77**). Surveillance coverage itself correlates inversely with reported median resistance (**r = −0.74**) — a reminder that sparse, tertiary-heavy sampling can inflate apparent prevalence even as true burden remains high.
-
-## Trends: level is not slope
-
-Open **Trends**. The scatter plots 2023 resistance level against median annual percentage change from 2018–2023. Carbapenem tips for *K. pneumoniae* and *E. coli* sit mid/low on the level axis but high on slope: **+15.3%** and **+12.5%** per year respectively. Acinetobacter imipenem already sits high on level (**54.3%**) and still climbs (**+5.3%/yr**). *E. coli* 3GC is high and roughly stable (**+1.3%/yr**). MRSA trends slightly downward on the global median (**−2.5%/yr**) while remaining a severe regional problem in EMR.
-
-This is the desk distinction that matters for procurement and stewardship. A drug that is already failing half the time (Acinetobacter carbapenems) is a **stock** crisis. A drug that is still rare globally but rising double-digits annually (*E. coli* imipenem at **2.4%** with **+12.5%/yr**) is a **flow** crisis. Treating only today’s level as the signal underweights the carbapenem trajectory in Enterobacterales.
-
-## US comparator: different frame, useful contrast
-
-Toggle **US vs GLASS**. CDC EIP invasive *E. coli* surveillance is **not** a GLASS cell — different sampling frame, different geography, different clinical mix. It still helps desks avoid treating WHO global medians as if they described US hospital wards. Invasive *E. coli* ESBL share sits near **14%**; ceftriaxone resistance exceeds **15%**; fluoroquinolone resistance lands near **26–27%**. Among carbapenemase-producing *E. coli* in EIP samples, **blaNDM** has become the dominant carbapenemase (~**73%** of CP *E. coli* in 2023 samples). Beside that, WHO’s global *E. coli* 3GC bloodstream share of **44.8%** is a different universe — useful as a scale check, not as a pooled average.
-
-The companion panel shows GLASS reporting coverage by WHO region in 2023: South-East Asia **90.9%** of Member States reporting, Eastern Mediterranean **76.2%**, Europe **58.5%**, Africa **57.4%**, Western Pacific **37.0%**, Americas **20.0%**. High resistance and incomplete participation often coincide. Desks should read thick African and EMR peaks with that coverage caveat attached — not as a reason to dismiss the signal, but as a reason to demand denser surveillance.
-
-## AWaRe use and the syndemic frame
-
-GLASS sits beside WHO’s antimicrobial-use ledger. Access-group antibiotics — the preferred first-choice set — made up only **52.7%** of global use in 2022 against a UN political-declaration target of **70%** Access by 2030. Watch-group agents accounted for **45.3%**, exceeding **70%** of consumption in nearly one third of countries. Reserve agents remain rare at **0.3%**. When 3GC drugs fail, clinicians escalate to carbapenems; when carbapenems fail, options collapse into scarce Reserve agents that are costly and unevenly available in LMICs.
-
-That escalation ladder is why bloodstream resistance shares are not a microbiology curiosity. They are a **treatability map**. Carbapenem-resistant *K. pneumoniae* and Acinetobacter are associated with fatality exceeding **30%** in published burden work WHO cites. Third-generation cephalosporin-resistant *E. coli* and MRSA drive high incidence and disability even when last-line agents still work. The syndemic WHO describes — high resistance where UHC coverage and diagnostic capacity are weak — means the places least able to confirm and treat resistant bacteraemia are often the places reporting the thickest resistant-isolate shares.
-
-## Caveats desks should keep on the page
-
-- **Adjusted ≠ crude.** GLASS 2025 bloodstream percentages are Bayesian, coverage- and population-weighted estimates with credible intervals — not simple lab medians.
-- **Sparse surveillance inflates.** Where few tertiary hospitals report, case-mix bias can push resistance up; the inverse coverage–AMR correlation is part of the signal, not noise to ignore.
-- **Regional peaks ≠ every country.** National maps in the WHO annex vary widely inside each region; this post ranks pathogen–drug–region *cells*, not a country league table.
-- **US EIP ≠ GLASS.** Do not average CDC invasive *E. coli* shares with WHO regional percentages into one “global US-adjusted” rate.
-- **Trend ≠ inevitability.** Annual percentage changes are modelled medians over 2018–2023; stewardship, infection prevention, and Access-share targets can bend slopes.
-- **Infection type matters.** This cut is bloodstream only. Urinary and gastrointestinal resistance patterns differ and should not be pasted onto sepsis empiric protocols.
-
-## Bottom line for desks
-
-WHO GLASS bloodstream surveillance in 2023 puts last-line failure in plain view: **Acinetobacter carbapenem resistance at 54.3% globally**, with African and EMR regional peaks above **65%**. First-choice failure is thicker still for *Enterobacterales* 3GC drugs — **70.7%** for African *E. coli*, **77.8%** for African *K. pneumoniae* cefotaxime. The carbapenem *slope* on *E. coli* and *K. pneumoniae* (+**12.5%** and +**15.3%** per year) is the forward-looking alarm even where today’s levels remain lower than Acinetobacter. Read resistant-isolate share as a treatability meter by pathogen, drug, and region — and keep CDC US figures in a separate column.
-
-Primary sources: [WHO Global antibiotic resistance surveillance report 2025](https://www.who.int/publications/i/item/9789240116337); [WHO news briefing (13 Oct 2025)](https://www.who.int/news/item/13-10-2025-who-warns-of-widespread-resistance-to-common-antibiotics-worldwide); [CDC AMR facts & surveillance](https://www.cdc.gov/antimicrobial-resistance/data-research/facts-stats/index.html).`,
+**Corrected December 23, 2026:** an earlier version mixed a figure from published studies into the surveillance values, attached some values to the wrong drug and included estimated regional entries. All figures now come from the report's regional table.`,
   },
   {
     id: "fao-capture-vs-aquaculture-tonnage-2026",
