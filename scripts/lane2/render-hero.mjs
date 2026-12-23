@@ -34,6 +34,7 @@ const iceData = await load("sea-ice");
 const degreeData = await load("degrees");
 const householdData = await load("households");
 const movingData = await load("moving");
+const pilotData = await load("pilots");
 const driverData = await load("drivers");
 const ecommerceData = await load("ecommerce");
 const homeSizeData = await load("home-size");
@@ -358,7 +359,20 @@ const driverHero = () => {
   return frame("Keys Come Later", "Share of U.S. 16-year-olds with a driver's license, selected years", [["Licensed at 16", BLUE]], body);
 };
 
+const pilotHero = () => {
+  const rows = pilotData.HELD.map((r) => ({ year: r.year, others: r.all - r.student, students: r.student }));
+  const max = Math.max(...rows.map((r) => r.others + r.students));
+  const step = WIDTH / rows.length;
+  const body = rows.map((r, i) => {
+    const h = (v) => (v / max) * (BOTTOM - TOP - 20);
+    const x = LEFT + i * step + step * 0.15;
+    return `<rect x="${x}" y="${BOTTOM - h(r.others)}" width="${step * 0.7}" height="${h(r.others)}" fill="${BLUE}"/><rect x="${x}" y="${BOTTOM - h(r.others) - h(r.students) - 3}" width="${step * 0.7}" height="${h(r.students)}" fill="${ORANGE}"/>`;
+  }).join("") + text(LEFT + 36, BOTTOM + 44, String(rows[0].year), 24, MUTED) + text(LEFT + WIDTH - 36, BOTTOM + 44, String(rows.at(-1).year), 24, MUTED);
+  return frame("Students Lift the Count", "U.S. pilot certificate holders, 2016 to 2025", [["All other pilots", BLUE], ["Student pilots", ORANGE]], body);
+};
+
 const HEROES = {
+  "transport-logistics-student-certificates-drive-us-pilot-growth": pilotHero,
   "transport-logistics-fewer-16-year-olds-hold-drivers-licenses": driverHero,
   "economics-online-share-of-us-retail-sales": ecommerceHero,
   "real-estate-new-homes-are-smaller-than-in-2015": homeSizeHero,

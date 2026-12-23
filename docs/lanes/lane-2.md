@@ -112,4 +112,6 @@ NODE_OPTIONS="--import $PWD/scripts/lane2/use-system-chromium.mjs" node scripts/
 - Batch 22 (20:17 UTC round): one post, driver's licenses by age (FHWA tables
   DL-20 and DL-220). FHWA's statistics index page refuses scripts (403); the
   table pages load.
+- Batch 23 (21:17 UTC round): one post, U.S. pilot certificates (FAA Civil
+  Airmen Statistics; needs LibreOffice to read the workbook).
 - Before each batch: merge `master` and read `docs/fact-check-log.md` (lane 3).
