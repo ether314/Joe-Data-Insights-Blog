@@ -969,3 +969,12 @@ Thirty-sixth round (research roundups, next four):
 | geopolitics-institutions-research-2026 | tried, IMF figures unverifiable | added today's veto, linked the UN Library list and added a note |
 | migration-humanitarian-research-2026 | partly unverifiable | removed an untraced 2026 funding share and added a note |
 | ai-financing-research-2026 | fixable | corrected a bond description and two totals |
+
+Thirty-seventh round (research roundups, last four):
+
+| Post | Verdict | Action |
+| --- | --- | --- |
+| heavy-industrial-capacity-research-2026 | sound | left as is |
+| ai-supply-chain-research-2026 | tried, unverifiable | left as is; the SEMI publisher refuses our requests |
+| ai-capex-intensity-research-2026 | sound; a few older cells unchecked | left as is |
+| adaptation-economics-research-2026 | fixable | corrected a figure mislabeled in the source, a range shown as one year and a broken link |

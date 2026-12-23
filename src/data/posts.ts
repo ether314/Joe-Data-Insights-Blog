@@ -9140,10 +9140,12 @@ The Climate Policy Initiative tracks a wider total, including domestic spending 
 | --- | ---: | ---: | ---: |
 | 2019 | $26B | $19B | $3B |
 | 2020 | $36B | $18B | $2B |
-| 2021 | $39B | $44B | $2B |
+| 2021 | About $31B* | $44B | $2B |
 | 2022 | $39B | $35B | $7B |
 | 2023 | $40B | $14B | $9B |
 | 2024 | $41B | $19B | $4B |
+
+*The report prints 39 on this bar, but the bar's length and the report's own total for 2021 point to about 31.
 
 Figures are rounded and leave out money with no identified source. Domestic public spending swings from year to year, and the initiative notes that much of the national development bank share comes from a single lender, the China Development Bank. Private adaptation finance is small and poorly tracked.
 
@@ -9153,10 +9155,10 @@ These numbers are not comparable with UNEP's: they cover different countries and
 
 Adaptation lowers damage; insurance spreads what is left. Swiss Re's resilience index estimates how much of the needed natural catastrophe protection private insurance provides. In 2025 it was **27.3%** worldwide, up from 25.3% in 2015.
 
-| Region | Protection covered, 2025 |
+| Region | Protection covered |
 | --- | ---: |
 | Advanced Europe, Middle East and Africa | 41.3% |
-| North America | 40-42% |
+| North America | 40-42% (range since 2015) |
 | Advanced Asia-Pacific | 29.1% |
 | World | 27.3% |
 | Latin America and emerging EMEA | 8-9% |
@@ -9170,7 +9172,7 @@ For a set of US projects approved between 2010 and 2022 that published a benefit
 
 ## Sources
 
-[UNEP Adaptation Gap Report 2026](https://www.unep.org/en/news-and-stories/press-release/world-heads-overshoot-15degc-adaptation-too-slow); [Climate Policy Initiative, Global Landscape of Climate Finance 2026](https://www.climatepolicyinitiative.org/wp-content/uploads/2026/06/Global-Landscape-of-Climate-Finance-2026.pdf); [Swiss Re Institute on the protection gap](https://www.swissre.com/institute/research/topics-and-risk-dialogues/climate-and-natural-catastrophe-risk/growing-exposure/Natcat-protection); [Swiss Re sigma 1/2026](https://www.swissre.com/dam/jcr%3A4b5669a3-b7e2-4682-bf96-a597085958a6/sigma-1-2026-natural-catastrophes-report.pdf).
+[UNEP Adaptation Gap Report 2026](https://www.unep.org/en/news-and-stories/press-release/world-heads-overshoot-15degc-adaptation-too-slow); [Climate Policy Initiative, Global Landscape of Climate Finance 2026](https://www.climatepolicyinitiative.org/wp-content/uploads/2026/06/Global-Landscape-of-Climate-Finance-2026.pdf); [Swiss Re Institute on the protection gap](https://www.swissre.com/institute/research/topics-and-risk-dialogues/climate-and-natural-catastrophe-risk/growing-exposure/Natcat-protection-gap.html); [Swiss Re sigma 1/2026](https://www.swissre.com/dam/jcr%3A4b5669a3-b7e2-4682-bf96-a597085958a6/sigma-1-2026-natural-catastrophes-report.pdf).
 
 **Rewritten December 23, 2026:** an earlier version of this article attributed chart figures to these organizations that they had not published, including regional insurance figures and a split of who bears the costs. It also misdescribed the protection gap. Those have been removed or corrected.`,
     category: "Energy",
