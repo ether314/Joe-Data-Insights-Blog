@@ -666,6 +666,17 @@ Ninth round (older posts):
 | epa-pm2-5-smoke-days-versus-population-2026 | fabricated | withdrawn (files kept) |
 | global-5g-auction-proceeds-vs-coverage-2026 | fabricated | withdrawn (files kept) |
 
+Tenth round (older posts):
+
+| Post | Verdict | Action |
+|---|---|---|
+| motor-vehicle-theft-rates-versus-violent-crime-rates-2026 | fixable, state charts invented | rebuilt from FBI estimates |
+| time-to-disposition-for-civil-jury-cases-2026 | fabricated | rebuilt on federal courts from Table T-3 |
+| trucking-spot-rates-versus-carrier-exits-2026 | fabricated | rebuilt from FMCSA and USDA data |
+| ncsc-civil-pending-caseload-per-judge-2026 | fabricated | withdrawn (files kept) |
+| plasma-center-density-vs-poverty-2026 | fabricated | withdrawn (files kept) |
+| ssa-odar-pending-hearings-versus-average-wait-months-2026 | unverified, unsupported charts | withdrawn (files kept) |
+
 132 near-duplicate sequel posts were redirected (301, firebase.json) into the 20 main articles, with the owner's approval.
 
 Still to do: audit the rest of the archive; pre-correction hero images of rewritten articles are no longer referenced and can be deleted from public/images.

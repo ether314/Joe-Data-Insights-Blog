@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-23",
+  "posts": [
+    {
+      "slug": "ncsc-civil-pending-caseload-per-judge-2026",
+      "title": "Withdrawn: Pending civil cases per judge",
+      "reason": "The national medians and state ranking were modeled, and no source publishes the series the article showed."
+    },
+    {
+      "slug": "plasma-center-density-vs-poverty-2026",
+      "title": "Withdrawn: Plasma donation centers and poverty",
+      "reason": "The figures comparing center density with local poverty were estimates with no matching of records behind them, and they contradicted each other."
+    },
+    {
+      "slug": "ssa-odar-pending-hearings-versus-average-wait-months-2026",
+      "title": "Withdrawn: Social Security disability hearing backlog",
+      "reason": "The office and region figures were unsupported estimates, some yearly totals were worked backward, and we could not confirm the rest against Social Security's own tables."
+    }
+  ]
+}
