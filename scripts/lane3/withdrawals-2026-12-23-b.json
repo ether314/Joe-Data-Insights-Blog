@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-23",
+  "posts": [
+    {
+      "slug": "newspaper-employment-vs-hedge-fund-ownership-2026",
+      "title": "Withdrawn: Newspaper employment and hedge fund ownership",
+      "reason": "The article listed newspapers under the wrong owners. For example, it showed the daily paper of New Castle County, Delaware, as owned by Alden's MediaNews; The News Journal is owned by Gannett. No claim the article made about ownership or related job cuts should be relied on."
+    },
+    {
+      "slug": "emma-defaulted-municipal-par-by-sector-2026",
+      "title": "Withdrawn: Defaulted municipal bonds by sector",
+      "reason": "The article said Puerto Rico had left the stock of defaulted municipal debt and put the total at $4.85 billion. Moody's lists about $8.96 billion of defaulted Puerto Rico Electric Power Authority bonds, and the Congressional Research Service reports the restructuring was still unresolved in 2026. The total and sector shares were wrong."
+    },
+    {
+      "slug": "nurse-aide-turnover-versus-five-star-staffing-ratings-2026",
+      "title": "Withdrawn: Nurse aide turnover and staffing star ratings",
+      "reason": "The article's state staffing ratings did not match CMS data. It gave Montana an average of 2.35 stars, while CMS reports about 3.5. Its headline correlation between turnover and ratings was not supported."
+    },
+    {
+      "slug": "medical-collections-on-consumer-credit-reports-2026",
+      "title": "Withdrawn: Medical collections on consumer credit reports",
+      "reason": "The article estimated most state figures instead of using the Urban Institute's published state table, and the estimates did not match it. For Wyoming it showed 4.7%; Urban reports 8.5%."
+    },
+    {
+      "slug": "cms-pbj-hours-per-resident-day-versus-the-federal-floor-2026",
+      "title": "Withdrawn: Nursing home staffing hours and the federal floor",
+      "reason": "The article's state shares of nursing homes below the federal staffing floor did not match the underlying facility data. It showed 21% for Delaware, where the data has none below, and 55% for Texas, where the figure is about 72%."
+    },
+    {
+      "slug": "deceased-donor-kidney-discard-versus-offer-filters-2026",
+      "title": "Withdrawn: Unused donor kidneys and offer filters",
+      "reason": "A chart of why donor kidneys went unused, attributed to a published study, showed the recipient list being exhausted as the smallest reason. The study says failing to find a recipient was the predominant one. Other chart values were estimates that did not match national registry figures."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-23",
+  "posts": [
+    {
+      "slug": "rural-hospital-closures-and-drive-times-2026",
+      "title": "Withdrawn: Rural hospital closures and drive times",
+      "reason": "The article's yearly closure counts did not match the Sheps Center list it cited, some county rows were placeholders rather than real hospitals, and the added drive times had no calculation behind them."
+    },
+    {
+      "slug": "uninsurance-by-state-after-medicaid-unwinding-2026",
+      "title": "Withdrawn: Uninsurance by state after the Medicaid unwinding",
+      "reason": "The article's state uninsured rates did not match the Census American Community Survey it cited. It showed Mississippi's under-65 rate rising by 1.3 points, while the survey shows it falling by about 1.4 points. Its headline conclusion does not hold."
+    },
+    {
+      "slug": "dormancy-periods-versus-escheat-inflows-2026",
+      "title": "Withdrawn: Dormancy periods and unclaimed property inflows",
+      "reason": "The article reported that Ohio shortened its dormancy period for bank accounts to three years in 2019. Ohio law sets five years. Remittance and return figures it attributed to state programs also did not match published state figures."
+    },
+    {
+      "slug": "contract-renewal-season-vs-spot-divergence-2026",
+      "title": "Withdrawn: Truckload contract renewals and spot rates",
+      "reason": "The article's charts showed spot truckload rates far above contract rates in 2022. DAT, the source it cited, shows the reverse: in July 2022 van spot averaged $2.63 a mile against $3.21 for contract. Its sector-by-sector bid figures had no source."
+    },
+    {
+      "slug": "hospital-system-clout-vs-commercial-prices-2026",
+      "title": "Withdrawn: Hospital system market share and commercial prices",
+      "reason": "The article gave admission shares and price ratios for named health systems with no reproducible method. It described a panel of 48 metros that held 30, and the headline price gap between concentrated and unconcentrated markets does not appear in its own metro figures."
+    },
+    {
+      "slug": "endowment-payout-vs-tuition-dependence-2026",
+      "title": "Withdrawn: Endowment payout and tuition dependence",
+      "reason": "The chart meant to answer the article's central question was synthetic rather than observed data, and the article did not say so. Tuition and endowment shares it gave for named universities did not match their financial reports."
+    },
+    {
+      "slug": "homeschool-and-private-share-of-school-age-kids-2026",
+      "title": "Withdrawn: Homeschool and private school share of children",
+      "reason": "The article presented a federal figure that includes full-time online students (5.2%) as the homeschool rate. The federal homeschool rate for 2022-23 is 3.4%. Its state enrollment changes also did not match federal tables."
+    },
+    {
+      "slug": "north-america-battery-recycling-capacity-versus-ev-sales-2026",
+      "title": "Withdrawn: North American battery recycling capacity and EV sales",
+      "reason": "The article's capacity total appears to count one British Columbia operation twice, under an old and a new company name, and it mixed pre-processing capacity with recovery capacity. Many plant figures were estimates with no stated source."
+    },
+    {
+      "slug": "state-sales-tax-base-erosion-2026",
+      "title": "Withdrawn: State sales tax bases and the service economy",
+      "reason": "The article's counts of services taxed by each state did not match the Federation of Tax Administrators table it cited (for North Carolina it said 30; the table says 62), and its headline shares had no stated method."
+    },
+    {
+      "slug": "job-switcher-premium-across-cohorts-2026",
+      "title": "Withdrawn: The job-switcher wage premium across groups",
+      "reason": "The article's figures did not match the Atlanta Fed Wage Growth Tracker it cited. It put the March 2022 premium for job switchers at 2.6 points; the tracker shows 1.3."
+    }
+  ]
+}
