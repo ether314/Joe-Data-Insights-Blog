@@ -65,4 +65,23 @@ NODE_OPTIONS="--import $PWD/scripts/lane2/use-system-chromium.mjs" node scripts/
 - NOAA flood counts are nested (`minCount` includes the moderate and major days).
   Pacific island gauges use lowered thresholds; do not rank them with the rest.
 - Exoplanet sizes: count only transiting planets with a value, not a limit.
+- 2026-12-23: batch 4, two posts (tornado ratings, park visit concentration).
+  Commit a batch only after its fact-check, so the open pull request only holds
+  checked work.
+- Tornado rating -9 is "unrated" and belongs with EF0 for recent years.
+- Before comparing years, check for sites or series that start partway through
+  (the Appalachian Trail is first counted in 2025).
+- 2026-12-23: batch 5, one post (flight delays by departure hour, 2025). One post
+  per round while earlier pull requests wait for review.
+- bts.gov, transportation.gov and ssa.gov refuse this container; do not retry.
+  transtats.bts.gov works.
+- The BTS Reporting Carrier file omits some regional operators (Endeavor,
+  Horizon and others); the Marketing Carrier file includes them. Say which.
+- 2026-12-23: batch 6, one post (commercial bank counts, FDIC). The FDIC summary
+  data counts savings institutions as banks only from 2019, and their office
+  counts omit head offices before then: compare branches, not offices (savings
+  counts are in the SAVINGS field). MERGERS on commercial rows includes failed
+  thrifts (tofail): subtract them.
+- 2026-12-23: batch 7, one post (Nobel laureates' age at award, Nobel Prize API).
+- 2026-12-23: batch 8, one post (Great Lakes water levels, NOAA GLERL).
 - Before each batch: merge `master` and read `docs/fact-check-log.md` (lane 3).
