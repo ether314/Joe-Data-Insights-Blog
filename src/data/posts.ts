@@ -13582,7 +13582,7 @@ Related reading: [CCP nomenklatura hierarchy](/blog/ccp-nomenklatura-hierarchy-2
 
 This post asks a two-part question: **who delivers the world’s new merchant-ship capacity, and who owns versus builds?** GT measures the physical size of vessels leaving yards. Deadweight tons (dwt) measure carrying capacity on the water. Beneficial ownership asks which country’s companies control that capacity — regardless of flag. The interactive dashboard above stacks those ledgers so the build map and the own map cannot be confused.
 
-For a parallel in aerospace — high-value assembly with a very different geography — see our [commercial aircraft final-assembly map](/blog/commercial-aircraft-final-assembly-2025). For an earlier cut of the same maritime concentration theme, see [global shipbuilding concentration](/blog/global-shipbuilding-gt-delivery-concentration-2026).
+For a parallel in aerospace — high-value assembly with a very different geography — see our [commercial aircraft final-assembly map](/blog/commercial-aircraft-final-assembly-2025).
 
 ## The 2024 delivery scoreboard
 
@@ -14399,7 +14399,7 @@ Several developments would rewrite the interpretation. A sustained **collapse in
 
 Data centres used **415 TWh** in 2024 and are on track, in the IEA Base Case, for about **945 TWh** by 2030 — a doubling that still leaves them near **3%** of global electricity. The binding constraint is not that global percentage. It is that **US and China drive ~80% of the growth**, **~half of US capacity sits in five clusters**, **renewables cover only about half of incremental supply** while gas and coal cover most of the rest, and **~20% of planned projects** sit at grid-delay risk while US interconnection medians stretch past **five years**. Electricity *can* be built for AI. The open question is whether wires, transformers, and interconnection processes will let it show up where the GPUs actually plug in.
 
-Related reading: [US data-center power vs grid capacity](/blog/ai-power-grid-research-2026) and [record renewable capacity additions in 2024](/blog/irena-renewable-capacity-record-2024).
+Related reading: [record renewable capacity additions in 2024](/blog/irena-renewable-capacity-record-2024).
 
 **Updated December 23, 2026:** the scenario chart used to draw in-between years that the IEA had not published. It now shows only published points.`,
     category: "Energy",
@@ -15755,7 +15755,7 @@ Primary source: World Bank Migration and Development Brief 41 (December 2024) bl
 
 Phosphorus has no agricultural substitute. Farmers can stretch nitrogen with better timing and they can recycle some organic matter, but commercial grain systems still depend on **processed phosphate fertilizers** — chiefly **monoammonium phosphate (MAP)**, **diammonium phosphate (DAP)**, and **triple superphosphate (TSP)** — to replace what each harvest removes from soil. More than half of those finished products enter international trade. That is the chokepoint this post maps: **who exports the bags**, not who digs the rock.
 
-Our companion [phosphate rock supply concentration](/blog/phosphate-fertilizer-export-dependence-2026) piece used USGS mine and reserve tables: Morocco owns the geologic inventory; China digs the most rock. This dashboard answers a different question — **which food systems depend on a short list of phosphate fertilizer exporters** — with shares from The Fertilizer Institute (TFI), corridor evidence from IFPRI, and trade-context from FAO and UN Comtrade patterns.
+USGS mine and reserve tables show a related split: Morocco owns the geologic inventory, while China digs the most rock. This dashboard answers a different question — **which food systems depend on a short list of phosphate fertilizer exporters** — with shares from The Fertilizer Institute (TFI), corridor evidence from IFPRI, and trade-context from FAO and UN Comtrade patterns.
 
 ## Top-3 exporter share: 67%
 
@@ -15797,7 +15797,7 @@ Toggle the **Food-system importers** lens above to see origin donuts and single-
 
 Readers who know the USGS rock table sometimes assume fertilizer trade mirrors mine ranks. It does not. China's **44% production / 21% export** split is the clearest proof: the largest processor can starve the seaborne market while still running plants. Morocco's **14% production / 30% export** split is the mirror: OCP's integrated system is built to ship. Saudi Arabia punches similarly above its production weight.
 
-That is why pairing this post with the [phosphate rock](/blog/phosphate-fertilizer-export-dependence-2026) dashboard matters. Rock reserves answer "who owns the century." Fertilizer exports answer "who can cancel next season's application rates in India, Kenya, or Bangladesh." The same molecule; different binding constraint.
+ Rock reserves answer "who owns the century." Fertilizer exports answer "who can cancel next season's application rates in India, Kenya, or Bangladesh." The same molecule; different binding constraint.
 
 For another physical chokepoint with a dig-versus-process split, see [copper mine vs refinery geography](/blog/copper-mine-vs-refinery-geography-2026). For a one-country mine monopoly in battery anodes, see [natural graphite](/blog/natural-graphite-mine-concentration-2024). Phosphate fertilizer is closer to copper's midstream logic than to graphite's mine monopoly — except the "midstream" here is acidulation and ammoniation of rock into MAP/DAP, and the customers are food systems rather than cable mills.
 
