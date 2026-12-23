@@ -143,38 +143,18 @@ ForeignAssistance.gov, [country-level data download](https://s3.amazonaws.com/fi
   {
     id: "summer-heat-deaths-in-sun-belt-metros-versus-national-trend-2026",
     slug: "summer-heat-deaths-in-sun-belt-metros-versus-national-trend-2026",
-    title:
-      "Phoenix and Las Vegas Alone Took Nearly 12% of U.S. Heat-Coded Deaths",
-    excerpt:
-      "Across 2018–2023, Maricopa and Clark counties logged 1,039 CDC heat-coded deaths — about 11.9% of the national total — while U.S. heat mortality climbed from 1,008 to 2,325.",
+    title: "Withdrawn: Heat deaths in Sun Belt metros",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Global Systems",
-    themeId: "heat-related-deaths-cdc",
-    imageUrl:
-      "/images/global-systems-summer-heat-deaths-in-sun-belt-metros-versus-national-trend-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic Sun Belt skyline under a searing sun with orange heat-wave contours suggesting metro concentration of heat deaths",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-09-02T18:00:00Z",
-    featured: true,
-    visualization:
-      "summer-heat-deaths-in-sun-belt-metros-versus-national-trend-2026",
-    layout: "default",
-    content: "National heat-coded mortality is no longer a flat background risk. CDC WONDER tallies that treat ICD-10 codes for exposure to excessive natural heat and related heat effects as an underlying or contributing cause show **2,325** U.S. deaths in **2023**, up from **1,008** in **2018** — a **131%** rise in six years. The geography of those certificates is not evenly spread. A small set of Sun Belt metros, led by **Phoenix** and **Las Vegas**, absorb a disproportionate share of the national count.\n\nThis piece asks a narrow question: **which large Sun Belt metros account for the largest share of recent CDC heat-coded deaths, and how does that metro concentration sit against the national climb?** The dashboard answers with metro share bars, a national trend panel, a rate-versus-summer-temperature scatter, and an attribution stack that holds five desert and Texas cores against the rest of the country.\n\n## How heat shows up on a death certificate\n\nCDC heat-coded deaths are not the same object as “everyone who died on a hot day.” The operational definition used in the JAMA 2024 research letter and related WONDER extracts flags certificates that list **X30** (exposure to excessive natural heat), **T67** (effects of heat and light), or **P81.0** (environmental hyperthermia of newborn) as underlying or contributing causes. Man-made heat (**W92**) is typically excluded when the goal is natural-heat exposure.\n\nThat coding choice matters for metro comparisons. Desert counties with aggressive medical-examiner protocols and long outdoor-exposure case histories print more heat codes. Humid Gulf and Southeast metros can see large all-cause mortality bumps during heat waves without a matching surge in X30/T67 mentions. Shares calculated from coded deaths therefore measure **where heat is written on the certificate**, not the full excess-mortality burden of heat.\n\nLocal medical-examiner series can be even wider. Maricopa County’s heat-associated death tallies have reached hundreds in a single recent summer under a case definition that includes heat as a contributing environmental factor beyond the narrow ICD set. Those local counts are useful for city operations; they are **not** interchangeable with WONDER when computing national shares. This dashboard stays on the CDC-coded side of that line.\n\n## The national climb after 2016\n\nJoinpoint work published in JAMA shows a structural break: age-adjusted heat-related mortality rates were roughly flat-to-down through the mid-2010s, then rose sharply. Anchored annual counts for the recent window are:\n\n| Year | Heat-coded deaths | Age-adjusted rate / 100k |\n| --- | ---: | ---: |\n| 2018 | 1,008 | 0.28 |\n| 2019 | 905 | 0.25 |\n| 2020 | 1,175 | 0.32 |\n| 2021 | 1,600 | 0.40 |\n| 2022 | 1,714 | 0.46 |\n| 2023 | 2,325 | 0.62 |\n\n**2018**, **2021**, **2022**, and **2023** are disclosed CDC / JAMA / USAFacts anchors. **2019** and **2020** are desk interpolations consistent with the published trend and should be treated as directional. Even with that caveat, the path is unambiguous: the United States roughly **doubled** heat-coded deaths between 2018 and 2023, and the 2023 print is the highest in the modern WONDER series.\n\nThe six-year sum used for metro shares in this desk is **8,727** national heat-coded deaths. That denominator is the reference for every share percentage below.\n\n## Phoenix and Las Vegas dominate the metro share table\n\nWhen county WONDER compilations for **2018–2023** are read as metro proxies, two Southwest cores lead by a wide margin:\n\n- **Phoenix (Maricopa County):** **648** deaths — **7.43%** of the national period total.\n- **Las Vegas (Clark County):** **391** deaths — **4.48%** of the national period total.\n\nTogether, those two counties alone account for about **11.9%** of all U.S. heat-coded deaths in the window. No other large metro in the panel clears four percent. Tucson (Pima) adds **113** deaths (**1.3%**). A five-metro Sun Belt core — Phoenix, Las Vegas, Tucson, Dallas–Fort Worth (Dallas + Tarrant), and Houston (Harris) — sums to **1,390** deaths, or **15.9%** of the national total.\n\nThat concentration is the headline. The United States added more than a thousand heat-coded deaths between 2018 and 2023; a meaningful slice of the cumulative ledger sits in a handful of desert and inland Southwest counties.\n\n## Rate versus share: Lake Havasu is not Phoenix\n\nShare and rate answer different questions. **Mohave County** (Lake Havasu City–Kingman) logged **239** heat-coded deaths over the same window — fewer than Las Vegas, but against a population near **217,000**. Its crude window rate is about **18.4** deaths per 100,000 residents, far above Phoenix’s **2.4** or Houston’s **0.31**.\n\nHigh-rate micropolitans matter for local public health. They do not dominate the **national share** ledger, because the denominator is population-scaled death volume. Phoenix’s share lead comes from combining a high desert climate with a metro population above **4.4 million**. Lake Havasu’s rate lead comes from extreme heat against a thin population base. The scatter panel plots NOAA summer daily highs against window rates with bubble size proportional to deaths so both stories stay visible.\n\nYuma County prints a similar pattern: **66** deaths and a **5.2** per-100,000 window rate — deadly for residents, modest in the national share ranking.\n\n## Texas and Florida metros: large populations, thin coding\n\nDallas–Fort Worth’s principal-county pair (Dallas + Tarrant) sums to **149** coded deaths — more than Tucson in absolute terms, but a window rate near **0.5** per 100,000 and a national share under **2%**. Harris County (Houston) shows **89** deaths and a **0.31** rate despite a population larger than Maricopa’s. Derived estimates for Miami and Atlanta sit even lower on the coded ledger.\n\nThose humid metros are not “safe” in an epidemiologic sense. Excess all-cause analyses and recent media modeling routinely argue that official heat codes understate Gulf and Southeast burdens, especially where death investigators are less likely to list heat on the certificate. For **share-of-coded-deaths**, however, the Southwest still concentrates the ink. Treating Houston or Miami as “low risk” because their WONDER cells are small would reverse the meaning of the metric.\n\nNOAA Climate Normals put summer daily highs in Phoenix and Las Vegas above **100°F**, while Houston and Miami sit in the low **90s** with much higher humidity. Dry-bulb extremes and heat-index extremes do not map one-to-one onto certificate coding. The dashboard’s climate axis is a context layer, not a causal claim that every degree of mean summer high produces a fixed share of national deaths.\n\n## Reading the Sun Belt stack against the national trend\n\nThe stack panel attributes each national year using the **fixed period share** of the five-metro Sun Belt core (**15.9%**). That is an attribution device, not a claim that those metros’ year-by-year WONDER extracts were pulled separately. It shows what a constant Southwest core share implies as the national total climbs from roughly **1,000** to **2,300** deaths: the absolute attributed core rises even when the percentage is held flat.\n\nIf coding intensity or homelessness-linked outdoor exposure in Maricopa and Clark rose faster than the national average — a pattern suggested by local examiner reports — the true recent-year share of those metros would be higher than the period-average attribution. The desk does not force that acceleration into the chart without year-by-metro WONDER extracts; the caveat is the point.\n\n## Caveats that change how you should use the numbers\n\nSeveral limits are structural, not cosmetic:\n\n1. **Definition mismatch.** WONDER ICD coding ≠ local “heat-associated” medical-examiner tallies ≠ excess all-cause heat mortality.\n2. **Geography proxies.** Several rows use principal counties as CBSA stand-ins. Peripheral counties can add deaths; San Bernardino is not folded into the Riverside row.\n3. **Derived cells.** Miami, Atlanta, and San Antonio figures are illustrative scalings where top-county lists did not disclose a clean CBSA total — marked as such in the data module.\n4. **Suppression and small cells.** CDC suppresses or flags unreliable rates for sparse counties; humid metros may look artificially quiet.\n5. **COVID-era confounding.** Excess-mortality methods struggle in 2020–2022; cause-specific heat codes avoid some of that noise but still inherit changes in investigation practice.\n6. **Climate normals ≠ event heat.** A 30-year summer mean does not capture a single 31-day streak above 110°F. Event timing drives spikes that annual metro sums blur.\n\nUse the share ranking to answer “where do coded deaths concentrate?” Use the rate ranking to answer “where is risk densest per resident?” Use the national trend to answer “is the country getting worse?” Do not collapse those three questions into one bar.\n\n## What the metro map implies for adaptation desks\n\nIf nearly **12%** of national heat-coded deaths already sit in two Southwest counties, cooling centers, street outreach, shade, and housing policy in Phoenix and Las Vegas are national-scale mortality interventions, not merely local amenities. If humid metros under-code heat, their emergency-management case for resilience funding should not wait for X30 counts to catch up with desert metros.\n\nThe interactive filters let you toggle **large metros only**, **Sun Belt only**, or **desert stations with summer highs ≥100°F**, and sort by deaths, share, or rate. Start on the share panel for the concentration story; switch to the scatter when someone asks why Lake Havasu outranks Houston on risk density; use the national trend when the question is whether 2023 was an outlier or the new slope.\n\n**Bottom line:** CDC heat-coded deaths surged nationally from **1,008** (2018) to **2,325** (2023). Inside that climb, **Phoenix and Las Vegas** alone absorbed about **11.9%** of the **2018–2023** national total, and a five-metro Sun Belt core held roughly **one in six** coded deaths — a metro concentration that the national trend line alone cannot show.",
-    tags: [
-      "heat mortality",
-      "CDC WONDER",
-      "Sun Belt",
-      "Phoenix",
-      "Las Vegas",
-      "climate health",
-    ],
-    format: "data-story",
-    keyPoints: [
-      "Phoenix (Maricopa) alone: 7.43% of U.S. heat-coded deaths, 2018–2023",
-      "Phoenix + Las Vegas: ~11.9% of the national period total",
-      "National heat-coded deaths rose 131% from 2018 (1,008) to 2023 (2,325)",
-      "Five-metro Sun Belt core holds ~15.9% of coded deaths",
-      "Lake Havasu’s rate (~18.4/100k) dwarfs Phoenix’s share-driven lead",
-    ],
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "The metro death counts were not real. Arizona's health department reports about three times as many heat-related deaths in Maricopa County over 2018 to 2023 as we showed.",
+    },
   },
   {
     id: "pit-homelessness-versus-rental-vacancy-in-large-cocs-2026",
@@ -2034,91 +2014,75 @@ None of those caveats erase the headline. On the latest FSA print, **most federa
     id: "homeownership-rate-under-thirty-five-versus-older-cohorts-2026",
     slug: "homeownership-rate-under-thirty-five-versus-older-cohorts-2026",
     title:
-      "43.4 Points: Homeownership Under 35 Versus Householders 65+",
+      "Charted: 36.6% of Households Under 35 Own a Home, Against 79.1% of Those 65 and Older",
     excerpt:
-      "Census CPS/HVS puts the under-35 homeownership rate at 35.2% in 2026 Q2 against 78.6% for householders 65 and older — a 43.4-point gap that is 1.8 points wider than the same quarter in 2019.",
+      "The gap was 42.5 points in the third quarter of 2026. It averaged 39.1 points in 2001.",
     category: "Real Estate",
     themeId: "homeownership-by-age-census",
     imageUrl:
-      "/images/real-estate-homeownership-rate-under-thirty-five-versus-older-cohorts-2026-hero.png",
+      "/images/real-estate-homeownership-rate-under-thirty-five-versus-older-cohorts-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic graphic contrasting a low teal under-35 housing silhouette with a taller amber 65+ house and a bold 43.4 pp ownership gap callout",
+      "Bar chart of U.S. homeownership rates by age of householder",
     publishedAt: "2026-08-30T21:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "homeownership-rate-under-thirty-five-versus-older-cohorts-2026",
     layout: "default",
-    content: `## The age ladder still defines who owns
+    content: `In the third quarter of 2026, **36.6%** of American households headed by someone under 35 owned their home, against **79.1%** of those headed by someone 65 or older, a gap of **42.5 points**. These are Census Bureau estimates.
 
-The Census Bureau's Current Population Survey / Housing Vacancy Survey (CPS/HVS) remains the cleanest high-frequency read on who owns the homes Americans occupy. In the second quarter of 2026, the national homeownership rate sat at **65.0%**. That headline hides a steep age ladder: householders under 35 owned at **35.2%**, while householders 65 and older owned at **78.6%**. The gap between those bookends is **43.4 percentage points**.
+## The latest quarter by age
 
-That shape is not new. Ownership has risen with age for decades because down payments, credit depth, dual incomes, and household formation accumulate over time. What matters for the 2019-2026 window is whether the ladder steepened again after the pandemic spike. On a matched second-quarter basis, the under-35 rate fell **1.2 points** from 36.4% in 2019 Q2 to 35.2% in 2026 Q2, while the 65+ rate rose **0.6 points** from 78.0% to 78.6%. The gap therefore widened by **1.8 points**.
+| Age of householder | Homeownership rate, July to September 2026 |
+| --- | ---: |
+| Under 35 | 36.6% |
+| 35 to 44 | 60.1% |
+| 45 to 54 | 70.4% |
+| 55 to 64 | 75.4% |
+| 65 and older | 79.1% |
 
-The dashboard above walks the age ladder, the dual cohort path, the long gap series, the pairing of FHFA house prices with young ownership, an ACS cross-check, and estimated regional gaps. The prose below answers the core question with the published Census quarters and the caveats that keep a survey rate from being a personal timeline.
+Single quarters move around. The under-35 rate was 35.2% one quarter earlier, when the gap was 43.4 points.
 
-## How large is the under-35 versus 65+ gap?
+## Over the longer run
 
-| Year (annual avg) | Under 35 | 35-44 | 45-54 | 55-64 | 65+ | Gap (65+ minus under 35) |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2015 | 35.0 | 58.5 | 70.0 | 75.4 | 78.9 | 43.9 |
-| 2019 | 36.7 | 60.1 | 70.1 | 75.2 | 78.6 | 41.9 |
-| 2020 | 39.2 | 62.7 | 71.1 | 76.5 | 80.0 | 40.9 |
-| 2022 | 39.0 | 62.2 | 70.5 | 75.1 | 79.1 | 40.1 |
-| 2024 | 37.1 | 61.8 | 70.7 | 76.1 | 79.0 | 41.9 |
-| 2025 | 37.1 | 60.8 | 69.8 | 75.9 | 78.6 | 41.5 |
-| 2026 H1 | 36.0 | 61.0 | 69.5 | 75.4 | 78.5 | 42.5 |
+| Year | Under 35 | 65 and older | Gap, points |
+| --- | ---: | ---: | ---: |
+| 1994 | 37.35% | 77.38% | 40.0 |
+| 2001 | 41.25% | 80.35% | 39.1 |
+| 2004 | 43.08% | 81.03% | 38.0 |
+| 2006 | 42.62% | 80.9% | 38.3 |
+| 2010 | 39.08% | 80.53% | 41.5 |
+| 2016 | 34.55% | 78.8% | 44.2 |
+| 2019 | 36.73% | 78.6% | 41.9 |
+| 2022 | 38.98% | 79.1% | 40.1 |
+| 2024 | 37.1% | 78.97% | 41.9 |
+| 2025 | 37.1% | 78.62% | 41.5 |
 
-Annual averages smooth quarter noise. They show the gap compressed during 2020-2022, when pandemic-era demand and low mortgage rates briefly lifted younger ownership, then re-opened as rates and prices reset. By 2024 the annual gap was back to the 2019 level (about 41.9 points); the 2026 first-half average sits wider still at **42.5 points**, and the latest quarter print is **43.4**.
+Among the full years since 1994, the under-35 rate was lowest in 2016, at 34.55%. Annual figures are our averages of the four quarterly estimates.
 
-Middle rungs matter for interpretation. Householders ages 35-44 own near **61%** — almost twice the under-35 rate — while ages 55-64 sit in the mid-70s. The biggest cliff remains the jump into the mid-30s, which is exactly where first-time purchase conditions, student-debt amortization, and dual-earner household formation usually kick hardest. The 45-54 band, historically a high-ownership decade, has been flatter than the senior peak since the mid-2010s, but it still sits more than **30 points** above the under-35 rate.
+## A second survey agrees on the pattern
 
-## Did the gap widen since 2019?
+The Census Bureau's larger American Community Survey uses a different method and gives somewhat different levels.
 
-Yes — on the comparison that matches the press-release cadence. **2019 Q2 to 2026 Q2** is the cleanest like-for-like: gap **41.6 to 43.4 pp** (+1.8). Using full-year averages, 2019's **41.87** versus 2025's **41.52** looks flat-to-slightly-narrower, but that comparison underweights the soft 2026 under-35 print and the fact that 65+ rates barely moved off the high-70s band.
+| Year | Under 35 | 65 and older |
+| --- | ---: | ---: |
+| 2021 | 36.62% | 78.67% |
+| 2022 | 36.57% | 78.35% |
+| 2023 | 36.09% | 78.52% |
+| 2024 | 35.41% | 78.62% |
 
-The composition of the widening is asymmetric. Nearly all of the Q2 gap increase comes from younger householders losing ownership share, not from seniors suddenly owning far more. Seniors were already near the ceiling of the modern series; under-35 ownership is the moving piece. The 2020 Q2 spike — under-35 ownership briefly at **40.6%** — remains the outlier that compressed the gap to the low-40s before the unwind.
+The two surveys should not be mixed in one series.
 
-Quarterly paths since 2019 also show a late soft patch: after recovering into the high-30s through 2022-23, under-35 ownership drifted to **36.3%** by 2024 Q4 and then to **35.2%** in 2026 Q2. That is below the 2019 Q2 starting point and close to the mid-2010s trough zone when viewed on a second-quarter basis.
+## Sources
 
-## Prices rose while young ownership slipped
+U.S. Census Bureau, [Housing Vacancies and Homeownership, Table 19](https://www.census.gov/housing/hvs/data/histtab19.xlsx), and American Community Survey one-year table B25007, 2021 to 2024.
 
-The Federal Housing Finance Agency purchase-only House Price Index (seasonally adjusted) is roughly **65%** above its 2019 level by early 2026. Mortgage rates that spent years near 3% now clear far higher. Those two forces raise the cash and income hurdles for first-time buyers more than for older owners who locked cheap debt, bought decades earlier, or already hold substantial equity.
-
-A scatter of cumulative FHFA gains versus the under-35 rate since 2019 shows the uncomfortable pairing: as the price index climbed, young ownership faded from the 2020-22 bounce. Correlation is not a full causal model — household formation timing, student debt, delayed marriage, and metro mix also matter — but the timing matches an affordability squeeze concentrated at the bottom of the age ladder. Senior ownership, by contrast, barely budged while the same price index rose, which is consistent with a stock of owners who are not shopping at today's entry prices.
-
-## ACS agrees on the shape, not every decimal
-
-The American Community Survey's tenure-by-age tables (B25007-style composites) are annual and methodologically different from CPS/HVS, yet they tell the same story: under-35 ownership in the mid-to-high 30s, 65+ ownership near the high 70s, and a gap around **40-43 points**. ACS and HVS gaps track within a few points across 2019-2023. That cross-check reduces the risk that the HVS quarterly path is only a sampling artifact.
-
-ACS is better for state and metro detail; HVS is better for timely national age cuts. Using both keeps the narrative honest: the ownership gap by age is a Census-consistent fact, not a single-survey quirk. Where ACS and HVS differ by a point or two, treat the gap's **order of magnitude** as disclosed and the exact decimal as survey-sensitive.
-
-## Regions stretch the same ladder
-
-Published HVS regional homeownership rates are highest in the Midwest and South and lowest in the Northeast and West. Age detail by region is thinner in the public quarterly packet, so regional under-35 / 65+ cuts in the dashboard are estimated and tagged accordingly. Even so, the pattern is consistent: coastal and Western young householders sit furthest from senior ownership rates, while the Midwest keeps a higher under-35 floor. The national gap is not a single-coast story, but geography amplifies it — especially where entry prices and insurance costs raise the cash hurdle for first buyers.
-
-## What the long series still says
-
-Back to 1994, second-quarter under-35 ownership peaked near the mid-40s in the mid-2000s housing boom, then collapsed through the foreclosure crisis to the mid-30s by 2015-16. The 65+ series stayed high — often **78-81%** — so the gap's modern peak near **44.5 points** in 2012 was a young-owner crash as much as a senior boom. Today's 43.4-point Q2 reading is not the all-time widest in the Table 19 window, but it is back in the upper range of the post-crisis era and wider than 2019.
-
-The boom-bust memory matters for policy narratives. A temporary pandemic lift in young ownership looked like a catch-up; the subsequent fade looks more like a return to the post-2012 regime in which senior ownership is sticky and under-35 ownership is the shock absorber for prices and rates.
-
-## Caveats and reading rules
-
-CPS/HVS rates are survey estimates with published margins of error; small quarter-to-quarter moves can be noise. Inventory controls and population controls are periodically revised, which can shift levels slightly without changing the age ordering. The homeownership rate is owner-occupied households divided by occupied households — it is not the share of adults who own, and it is sensitive to who is counted as a householder. Young adults living with parents are not householders, so the under-35 rate describes young *householders*, not all young adults.
-
-Annual ACS figures are not identical to HVS. Regional age cuts in this piece are estimated where Census does not publish a full quarterly age-by-region grid. FHFA HPI measures repeat-sales prices for financed purchases, not the full cost of becoming an owner (taxes, insurance, down-payment norms, and local supply rules). None of these series alone prove that any individual cohort is permanently locked out; they do show that the national age gap remains wide and, on the Q2 comparison, wider than in 2019.
-
-## Bottom line
-
-As of **2026 Q2**, Census puts under-35 homeownership at **35.2%** and 65+ homeownership at **78.6%**. The **43.4-point** gap is **1.8 points** wider than in **2019 Q2**, driven mainly by younger householders falling back while senior ownership holds near the modern ceiling. Prices are far above 2019; the age ladder did not flatten with them.
-`,
+**Corrected December 23, 2026:** an earlier version labeled 2002 figures as 2001, gave wrong American Community Survey rates for under-35 households and showed a regional chart that was estimated without a source.`,
     tags: ["homeownership", "census", "housing", "age cohorts", "HVS"],
     format: "data-story",
     keyPoints: [
-      "2026 Q2 under-35 ownership 35.2% vs 65+ at 78.6% — gap 43.4 pp",
-      "Gap widened 1.8 pp versus 2019 Q2 (41.6 → 43.4)",
-      "Under-35 rate down 1.2 pp since 2019 Q2; 65+ up 0.6 pp",
-      "FHFA purchase-only HPI ~65% above 2019 levels",
-      "ACS tenure-by-age composites confirm a ~40–43 pp gap",
+      "36.6% of households headed by someone under 35 owned their home in the third quarter of 2026",
+      "The rate for households 65 and older was 79.1%, a gap of 42.5 points",
+      "The under-35 annual rate was 37.1% in 2025, against 43.08% in 2004",
     ],
   },
   {
@@ -3459,104 +3423,45 @@ EPA, Fifth Unregulated Contaminant Monitoring Rule [data summary](https://www.ep
   {
     id: "diesel-share-of-new-school-bus-deliveries-2026",
     slug: "diesel-share-of-new-school-bus-deliveries-2026",
-    title: "Diesel Still Takes 66% of New School Bus Deliveries",
+    title: "Charted: About 64% of New School Buses in 2024-25 Were Diesel",
     excerpt:
-      "In the 2024–25 OEM production cycle, diesel accounted for 66.1% of new Type A/C/D school buses — up 6.5 points from 2022–23 — while electric held near 7% and propane slipped to 4%.",
+      "Manufacturers reported 26,677 diesel school buses in the year to October 2025, against 10,326 gasoline and 2,906 electric.",
     category: "Transport & Logistics",
     themeId: "school-bus-fleet-age",
     imageUrl:
-      "/images/transport-logistics-diesel-share-of-new-school-bus-deliveries-2026-hero.png",
+      "/images/transport-logistics-diesel-share-of-new-school-bus-deliveries-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic school-bus silhouette with stacked diesel-majority fuel-mix bar in teal and amber accents",
+      "Bar chart of new school buses by fuel type",
     publishedAt: "2026-08-26T18:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "diesel-share-of-new-school-bus-deliveries-2026",
     layout: "default",
-    content: `Every autumn, school-bus manufacturers report how many Type A, C, and D coaches left their factories in the prior November-to-October production cycle. Those factory counts are the closest public census of **new deliveries** into North American pupil transportation. The fuel mix inside that census is the question that still surprises people outside the industry: despite multi-billion-dollar federal replacement programs and a decade of propane and electric marketing, **diesel remains the default new bus**.
+    content: `Manufacturers reported building **26,677 diesel school buses** in the year from November 2024 to October 2025, according to the annual survey by School Transportation News. Diesel was **64.2%** of the buses counted by fuel. Electric buses numbered 2,906.
 
-In the **2024–25** cycle, School Transportation News’ OEM survey put total output near **40,345** units. Of those, **26,677** were diesel — **66.1%** of the cycle. Electric held **2,906** units (**7.2%**). Propane fell to **1,617** (**4.0%**). Gasoline, concentrated in Type A cutaways, stayed above **10,000** units. The interactive dashboard above stacks those fuels by cycle, traces diesel’s share rebound, splits body styles, and contrasts OEM electric output with EPA Clean School Bus award rounds.
+## Buses by fuel
 
-## The delivery ledger, not the parked fleet
-
-Parked-fleet statistics and new-delivery statistics answer different questions. Engine Technology Forum analysis of registration-style data still puts diesel above **87%** of the *operating* yellow-bus stock, with electric near **1%**. That stock share moves slowly because the national fleet turns over over many years. **New deliveries** move faster — and they are the right lens for whether procurement is actually shifting.
-
-STN’s annual factory survey of roughly ten OEMs is the industry’s benchmark ledger. Cycles run roughly **November 1 to October 31**. Counts are manufacturer-reported production, a close proxy for deliveries into U.S. and Canadian school districts and contractors. They are not VIN-level registration extracts, and they are not EPA award tallies. Treating them as the same series is how desks misread both the Clean School Bus Program and the diesel rebound.
-
-## Four cycles of fuel mix
-
-| Production cycle | Total units | Diesel | Diesel % | Electric | Propane | Gasoline |
+| Production year | Diesel | Gasoline | Electric | Propane | CNG | Diesel share |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2021–22 (carried) | 32,930 | 21,450 | 65.1% | 1,184 | 1,220 | 8,920 |
-| 2022–23 | 38,528 | 22,970 | 59.6% | 2,902 | 1,814 | 9,671 |
-| 2023–24 | 37,624 | 22,889 | 60.8% | 2,928 | 1,958 | 10,404 |
-| 2024–25 | 40,345 | 26,677 | 66.1% | 2,906 | 1,617 | 10,326 |
+| 2022-23 | 22,970 | 9,671 | 2,902 | 1,814 | 195 | 61.2% |
+| 2023-24 | 22,889 | 10,404 | 2,928 | 1,958 | n/a | 60.0% |
+| 2024-25 | 26,677 | 10,326 | 2,906 | 1,617 | 6 | 64.2% |
 
-The trough in diesel’s *share* sits in **2022–23**, when electric jumped more than **145%** year over year to **2,902** units and total production rebounded **17%**. Diesel units still rose, but the denominator grew faster and alternative fuels claimed a larger slice. By **2023–24**, diesel share ticked back to **60.8%** even as electric edged up only **26** units. In **2024–25**, diesel volume spiked by about **3,700** units while electric stayed flat near **2,900** — and diesel’s share jumped to **66.1%**, roughly **6.5 percentage points** above the 2022–23 trough.
+CNG is compressed natural gas. The 2023 to 2024 row is as first reported and did not include a CNG figure, so its diesel share is slightly higher than it would be with one.
 
-That pattern is the article’s core claim: **alternative-fuel volume can plateau while diesel volume and share both rise** when total factory output expands and federal award pacing softens.
+## Why there are two answers for the share
 
-## Electric plateau, propane retreat
+The magazine's headline total for 2024 to 2025 is 40,345 buses, while its counts by fuel add up to 41,532. Set against the headline total, diesel would be 66.1%. We use the sum of the fuel counts so that each year's shares add to 100%.
 
-Electric’s absolute ceiling in the OEM survey has been stubborn. After the 2022–23 surge, the next two cycles printed **2,928** and **2,906** electric units — essentially flat. Industry commentary points to finite EV line capacity, uneven chassis and battery supply, and district hesitation once grant timing becomes uncertain. OEM forecasts that a third to a half of *future* sales will be electric remain forward-looking statements, not current delivery math.
+## Sources
 
-Propane’s path is thinner. Blue Bird and Micro Bird remain the primary propane suppliers via ROUSH CleanTech systems after competitors stepped back from propane options. Volume peaked near **1,958** in 2023–24, then fell to **1,617** in 2024–25 (**4.0%** of the cycle). CNG is now a rounding error — **six** units in the latest cycle after roughly **100** the year before. For desks tracking “diesel versus electric or propane,” propane is still the second alternative by stock folklore, but it is no longer expanding in the new-delivery ledger.
+School Transportation News annual manufacturer surveys: [2022 to 2023](https://stnonline.com/blogs/uptrend/), [2023 to 2024](https://stnonline.com/news/electric-school-bus-production-remains-flat-mirrors-overall-data/) and 2024 to 2025 ([totals](https://stnonline.com/blogs/signs-point-in-the-right-direction/), [by fuel](https://stnonline.com/blogs/as-school-bus-production-spikes-so-do-alternative-vehicles/)).
 
-Gasoline is the quiet giant of Type A. In 2023–24, STN noted that **7,947** of **10,404** gasoline units were Type A coaches on Ford or GM chassis. Those cutaways dilute diesel’s share of the *all-types* total without saying much about conventional Type C route buses. When readers ask “are big yellow buses still diesel?”, the Type C/D panel in the dashboard is the better answer than the all-fuels headline alone.
-
-## Type A, C, and D tell different fuel stories
-
-Body-style mix shifted across the same window. Type C conventional coaches remain the volume center: about **26,098** in 2023–24 and **30,654** in 2024–25 (**~76%** of that cycle). Type A jumped in 2023–24 to **8,538** (driver-shortage workarounds and easing cutaway chassis constraints), then cooled as Type A-1 under-10,000-lb units collapsed and Type A-2 recovered. Type D transit-style buses stay a single-digit share of output.
-
-Derived fuel splits for 2023–24 underline the body-style divide. Type A is overwhelmingly gasoline. Type C and Type D remain **diesel-majority**, with electric and propane taking the meaningful alternative slices. A district replacing Type C route buses is still choosing diesel most of the time — even in a year when national EV factory output sits near three thousand units.
-
-## Clean School Bus awards are not OEM deliveries
-
-The EPA Clean School Bus Program authorized **$5 billion** over FY2022–2026 to scrap older diesels and fund zero- and low-emission replacements. Award rounds have been heavily electric: the **2023 grant** competition funded about **2,737** buses with nearly all electric; the **2023 rebate** round funded about **3,441** buses with **92%** electric. Cumulative program messaging cites on the order of **8,500** funded replacements across more than a thousand districts.
-
-Those award counts **do not equal** OEM calendar-year electric production. Awards lag purchase orders; some districts buy propane or CNG under “clean” windows; some awarded buses land in later production cycles; and OEM surveys include non-CSB electric and propane orders. The dashboard’s OEM-versus-CSB panel is deliberately a contrast, not a reconciliation. When CSB pacing pauses or restarts — commentary around 2025–2026 described award timing as disrupted even as remaining IIJA funds were expected to move again — diesel OEMs can fill the capacity the grant pipeline was supposed to claim.
-
-DOE’s Alternative Fuels Data Center remains useful context for which fuels are *available* on school-bus platforms. It is not a substitute factory census. AFDC pages explain propane, CNG, and battery-electric options; STN OEM counts show which options buyers actually took delivery of.
-
-## Why diesel rebounded in 2024–25
-
-Several concurrent forces fit the data without requiring a single master narrative:
-
-**Grant timing.** CSB heavily favored electric awards. When award and disbursement cadence softens, districts that still need seats for the next school year default to familiar diesel bids with known residual values and technician skills.
-
-**Total market expansion.** A **~7%** rise in total production to **40,345** units creates room for diesel absolute gains even if alternative-fuel units hold steady. Share math is merciless: flat EV units against a larger denominator *and* a diesel spike is a double hit to EV share.
-
-**Propane supplier concentration.** With fewer OEMs offering propane, districts that once shopped multiple propane catalogs face a thinner menu. Some migrate to gasoline Type A or back to diesel Type C rather than wait on a single propane pipeline.
-
-**Regulatory uncertainty.** Pending greenhouse-gas rules for vocational engines, state ZEV school-bus timelines, and federal political turnover all raise the option value of delaying a fleet-wide fuel bet. Diesel’s aftertreatment stack (DPF + SCR on 2010+ engines) is already the compliance path fleets know how to maintain.
-
-None of that makes diesel “winning a climate argument.” It makes diesel **winning the delivery calendar** in the latest OEM print.
-
-## Caveats and confidence
-
-**Survey coverage.** STN surveys major OEMs; incomplete responses or MFSABs (multifunction school-activity buses) can leave small residuals between fuel-category sums and headline totals. We use disclosed cycle totals as the share denominator.
-
-**2021–22 carry.** Early-cycle cells marked carried or derived — including the electric back-cast from the stated **+145%** jump to 2,902 — are directional scaffolding, not a second audited print.
-
-**Body-fuel splits.** Type A/C/D fuel percentages for 2023–24 are desk allocations anchored on STN’s gasoline-in-Type-A disclosure plus residual balancing. Treat them as illustrative, not OEM line-item releases.
-
-**Awards versus production.** CSB bus counts are funded replacements; OEM counts are factory output. Do not subtract one from the other and call the remainder “unfunded demand.”
-
-**Geography.** Factory surveys are North American OEM totals. California, New York, and other state ZEV timelines can dominate local procurement while barely moving the national delivery mix in a single cycle.
-
-Confidence is highest on the **order of magnitude**: diesel near **60–66%** of recent new deliveries, electric stuck near **7%**, propane in the **4–5%** band, and a clear **diesel-share rebound** into 2024–25. Absolute unit cells for CNG and for carried 2021–22 fuels are lower confidence.
-
-## What the 66% figure means for 2026 buying
-
-If the policy goal is to change the *operating* fleet’s emissions, new-delivery mix is the inflow that eventually compounds. A world where electric holds ~3,000 units a year while diesel clears ~27,000 will not electrify the yellow-bus stock on a decade-scale clock without either much larger EV factory throughput, sustained grant volume, or diesel retirement that outruns diesel replacement — the last of which fights the industry’s seat-capacity needs.
-
-For transportation directors, the practical read is narrower. Budget for diesel residual values and technician pipelines unless a specific award letter or state mandate locks an alternative fuel. For analysts, separate three series: **OEM fuel mix** (this piece), **CSB awards** (funded intent), and **parked-fleet fuel share** (slow stock). Conflating them produced the premature obituaries for diesel deliveries that the 2024–25 factory print just contradicted.
-
-The dashboard’s fuel-mix, diesel-share, body-type, CSB, and OEM-versus-CSB views are built for that three-ledger reading. Toggle the cycle and highlight-fuel controls to watch the **66.1%** headline hold or soften — and remember that the next OEM Buyer’s Guide cycle, not a single award press release, is what will move it.`,
+**Corrected December 23, 2026:** an earlier version included a 2021 to 2022 row that had no source and a split of fuels by bus body type that was invented. Both have been removed.`,
     keyPoints: [
-      "2024–25 OEM cycle: diesel 66.1% (26,677 of 40,345 units)",
-      "Electric stuck near 2,900 units (~7%) for three cycles",
-      "Diesel share up 6.5 pp from the 2022–23 trough",
-      "Propane fell to 4.0%; Type C still ~76% of body mix",
+      "Manufacturers reported 26,677 diesel school buses built in the year to October 2025",
+      "Diesel was 64.2% of the buses counted by fuel",
+      "Electric school buses numbered 2,906, against 2,928 a year earlier",
     ],
     format: "data-story",
   },
@@ -7052,86 +6957,78 @@ Sources: ILOSTAT STR_DAYS_ECO_RT (ECO_SECTOR_TOTAL); OECD industrial-disputes co
     id: "trade-wages-versus-college-majors-2026",
     slug: "trade-wages-versus-college-majors-2026",
     title:
-      "Charted: After License Costs, Electricians Out-Earn Biology Majors by $12,800 at Year 10",
+      "Charted: By Ages 35 to 45, Biology Graduates Out-Earn Electricians by About $10,900",
     excerpt:
-      "Modeled experience paths from BLS OEWS, Georgetown CEW, and NY Fed labor dynamics: at 10 years on the job, electricians clear biology by about $12,800 gross — and roughly $17,800 once tuition and license costs are amortized.",
+      "Census survey data show the two nearly level at ages 22 to 27. By 35 to 45 the median biology graduate earned $83,958 and the median electrician $73,098.",
     category: "Labor & Skills",
     themeId: "skilled-trades-aging",
     imageUrl:
-      "/images/labor-skills-trade-wages-versus-college-majors-2026-hero.png",
+      "/images/labor-skills-trade-wages-versus-college-majors-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic illustration comparing a trades worker and a graduate with crossing wage-path lines at a ten-year marker, Visual Capitalist-style data editorial",
+      "Bar chart of median wages at ages 35 to 45 for skilled trades and college majors",
     publishedAt: "2026-08-24T12:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "trade-wages-versus-college-majors-2026",
     layout: "default",
-    content: `The college-or-trade debate usually compares **starting pay** or **lifetime headlines**. That framing hides the schedule that matters for a household budget: **what you earn at the same number of years on the job, after the cost of getting in**. License fees, tools, and apprenticeship dues are not free. Four years of net tuition are not free either. This desk puts both on the same clock.
+    content: `Among full-time, year-round workers aged 35 to 45, the median **biology graduate** earned **$83,958** and the median **electrician** without a bachelor's degree earned **$73,098**, a difference of **$10,860** in favor of the biology degree. At ages 22 to 27 the two were nearly level. These are our calculations from the Census Bureau's American Community Survey, 2020 to 2024, in 2024 dollars.
 
-Using BLS Occupational Employment and Wage Statistics (OEWS) May 2024 medians for selected trades, Georgetown Center on Education and the Workforce (CEW) major-earnings tables for bachelor's holders, and early-career wage-growth patterns consistent with New York Fed labor-market dynamics research, we model annual wages at 0, 2, 5, 10, 15, and 20 years of experience. Upfront costs are amortized straight-line over ten years. The punchline is concrete: **at ten years, an electrician's modeled path clears a biology bachelor's path by about $12,800 in gross wages — and about $17,800 once amortization is subtracted**.
+## Electricians and biology graduates by age
 
-## The comparison clock, not the prestige clock
+| Age | Electricians | Biology graduates |
+| --- | ---: | ---: |
+| 22 to 27 | $47,730 | $46,922 |
+| 28 to 33 | $59,662 | $64,435 |
+| 35 to 45 | $73,098 | $83,958 |
 
-Prestige rankings sort majors by mid-career medians. Licensing boards sort trades by exam pass rates. Neither answers the household question: *if two people start working the same year, who is ahead after a decade?*
+At 22 to 27 the electricians were ahead by $808. By 28 to 33 the biology graduates were ahead.
 
-OEWS gives a national occupational snapshot — electricians at a $62,350 median, plumbers at $61,550, HVAC technicians at $57,460, welders at $48,940 (May 2024). CEW tables give major-family medians for full-time workers whose highest degree is a bachelor's — mechanical engineering near $98,000 mid-career, nursing around $84,000, business around $72,000, biology around $67,000, psychology around $55,000, education around $52,000. Those are **levels**, not **paths**.
+## Ages 35 to 45, four trades and seven majors
 
-To put them on the same experience axis, we interpolate between OEWS entry and experienced percentiles for trades and between CEW early-career and mid-career cells for majors, then apply growth rates in the range reported by NY Fed equitable-growth / labor-dynamics work for early-career wage gains. The result is a desk model, not a longitudinal survey of the same people. It is designed to answer a schedule question with disclosed anchors.
+| Group | Median annual wage, ages 35 to 45 |
+| --- | ---: |
+| Mechanical engineering | $122,891 |
+| General business | $92,873 |
+| Nursing | $88,155 |
+| Biology | $83,958 |
+| Psychology | $73,321 |
+| Electricians | $73,098 |
+| Plumbers and pipefitters | $64,976 |
+| Heating and cooling techs | $62,563 |
+| General education | $59,662 |
+| Elementary education | $56,213 |
+| Welders | $55,860 |
 
-## Wage gap at 10 years: the headline pair
+Electricians were ahead of general and elementary education graduates and about level with psychology graduates. The major matters more than the choice between college and a trade.
 
-The cleanest contrast is **electrician versus biology**. Biology is a large STEM-adjacent major that often leads to lab, health-adjacent, or further-schooling tracks — not automatically to engineering pay. On our path:
+## What is being compared
 
-- Year 0: electrician ~$42,800 vs biology ~$38,400 (**+$4,400**)
-- Year 5: ~$60,100 vs ~$51,600 (**+$8,500**)
-- Year 10: ~$71,200 vs ~$58,400 (**+$12,800**)
-- Year 20: ~$84,900 vs ~$70,200 (**+$14,700**)
+- The **trades** are people currently working in that job who do not have a bachelor's degree.
+- The **majors** are people whose first bachelor's degree was in that field and who have no higher degree, whatever job they now hold.
+- Each age group is made of different people surveyed in the same years. It is not one group followed over time.
+- The figures are wages before tax. They do not subtract tuition, student debt or license costs, or add the years of pay a student gives up.
 
-Psychology and education widen further. Against psychology at year 10 the electrician gap is about **$19,100**; against education, about **$18,800**. Business is closer: plumber versus business sits slightly underwater on gross wages at year 10 (−$2,300) before cost amortization flips the net comparison.
+Leaving out graduate degrees lowers the biology figure. Including them, the median biology graduate aged 35 to 45 earned $112,165.
 
-Mechanical engineering remains the counter-example that keeps the story honest. At year 10 the electrician trails mech-eng by roughly **$27,000** gross. Nursing (BSN) also stays ahead of the trade median band. Trades do not "beat college." They beat **specific** bachelor's fields on a **cost-adjusted experience clock**.
+## A second source
 
-## What "after license costs" actually subtracts
+The Federal Reserve Bank of New York publishes wages by college major, for people with a bachelor's degree or higher.
 
-Trades are not zero-cost. A realistic national midpoint for license, exam, tools, and early dues lands near **$6,400–$9,200** depending on the craft — we use about $9,200 for electricians and $8,600 for plumbers. Straight-line over ten years, that is roughly **$640–$920 per year**.
+| Major | Early career, 22 to 27 | Mid-career, 35 to 45 |
+| --- | ---: | ---: |
+| Mechanical engineering | $80,000 | $120,000 |
+| General business | $60,000 | $90,000 |
+| Nursing | $70,000 | $87,000 |
+| Biology | $45,000 | $83,000 |
+| Psychology | $45,000 | $72,000 |
+| General education | $45,000 | $56,000 |
+| Elementary education | $45,000 | $55,000 |
 
-Bachelor's net prices are an order of magnitude larger. College Board Trends in College Pricing 2024 implies a four-year public net tuition-fees-books path near **$54,000–$64,000** for many students who receive aid but still pay substantial net costs. Amortized over ten years, that is about **$5,400–$6,400 per year** — a permanent drag on the early-career wage comparison even before student-loan interest.
+## Sources
 
-Subtract those annual amortizations from year-10 wages and the electrician–biology gap rises from **$12,800 to about $17,800**. Plumber versus business flips from a small gross deficit to a modest net surplus. The amortization is deliberately simple: it is not a full NPV with discount rates, tax treatment, or living costs during school. It is a transparent way to stop pretending tuition is free.
+U.S. Census Bureau, [American Community Survey public use microdata, 2020 to 2024](https://www2.census.gov/programs-surveys/acs/data/pums/2024/5-Year/). Federal Reserve Bank of New York, [The Labor Market for Recent College Graduates](https://www.newyorkfed.org/medialibrary/research/interactives/data/college-labor-market/college-labor-outcomes-by-major-data.csv).
 
-| Track | Upfront cost | Wage @ 10y | Amort / yr | Net @ 10y |
-| --- | ---: | ---: | ---: | ---: |
-| Electrician | $9,200 | $71,200 | $920 | $70,280 |
-| Plumber | $8,600 | $69,500 | $860 | $68,640 |
-| HVAC tech | $7,800 | $65,100 | $780 | $64,320 |
-| Welder | $6,400 | $56,400 | $640 | $55,760 |
-| Mechanical eng. | $62,000 | $98,200 | $6,200 | $92,000 |
-| Nursing (BSN) | $64,000 | $84,600 | $6,400 | $78,200 |
-| Business | $56,000 | $71,800 | $5,600 | $66,200 |
-| Biology | $58,000 | $58,400 | $5,800 | $52,600 |
-| Psychology | $56,000 | $52,100 | $5,600 | $46,500 |
-| Education | $54,000 | $52,400 | $5,400 | $47,000 |
-
-## Cumulative net earnings: when the paths cross
-
-Annual gaps understate cash in the bank. Cumulating net wages from career start, the electrician path **passes biology around year six** on our schedule — earlier than the year-10 headline because biology's early wages are soft while the trade is already collecting journey-level pay. Psychology is passed even sooner. Mechanical engineering stays ahead throughout the twenty-year window; the area chart in the dashboard makes that hierarchy visible without slogans.
-
-This cumulative view also clarifies apprenticeship: many trades earn *during* training, while many bachelor's paths defer full-time earnings. Our year-0 trade wages already reflect post-apprenticeship entry rather than unpaid classroom years. If anything, that convention is **conservative against trades** for students who forgo four years of full-time earnings.
-
-## Regional premiums change the edge, not the ranking
-
-OEWS geographic profiles show Pacific and New England electricians well above the national median; East South Central sits below. Applying division-style premiums to both electrician and biology paths, the year-10 trade edge stays positive everywhere in our set — widest in East North Central (~$15,100) and narrowest in East South Central (~$10,400). High-cost coasts lift both tracks; they do not erase the biology gap. Local union scales, prevailing-wage rules, and hospital labor markets can rearrange individual metros — the national model is a baseline, not a zip-code forecast.
-
-## Caveats the dashboard cannot paper over
-
-Several limits matter. First, **composition**: CEW major medians mix industries; OEWS trades mix residential and industrial employers. Second, **hours and overtime**: construction paychecks often embed overtime that salaried BA roles do not. Third, **injury and cycle risk**: trades carry higher physical risk and sharper downturn sensitivity than many office majors. Fourth, **graduate school**: biology and psychology paths frequently continue into advanced degrees that change both cost and earnings — our BA-only CEW perimeter excludes that upside (and that tuition). Fifth, **amortization** ignores interest, grants that reduce net price to near zero for some students, and employer-paid apprenticeship costs. Sixth, the experience paths are **modeled**, not person-level panel data; NY Fed dynamics inform growth rates, they do not identify each SOC–major pair.
-
-None of those caveats reverse the narrow claim we are making: **on a same-experience, cost-aware clock, licensed trades clear several large bachelor's fields by year ten — with a headline electrician–biology gross gap near $12,800 and a net gap near $17,800**.
-
-## What the interactive panels show
-
-The dashboard opens on **wage paths** for a selectable trade and major, with gross or net-of-cost toggles and an experience-year control. **Gap ladder** ranks trade-minus-major differences at the selected year. **Cost scatter** plots upfront training cost against net wage at year 10. **Cumulative net** shows the electrician crossover versus biology and the persistent engineering lead. **Region edge** applies OEWS-style premiums to the year-10 trade advantage.
-
-Use the experience buttons to watch gaps open: many trade–major pairs look close at year 0 and decisive at year 10. That is the schedule the prestige debate usually skips.`,
+**Rewritten December 23, 2026:** an earlier version said electricians out-earned biology majors by $12,800 after ten years. That figure came from wage paths we had modeled, not measured, and the survey data show the opposite ranking.`,
   },
   {
     id: "local-police-fire-plan-underfunding-2026",
@@ -9116,87 +9013,57 @@ From 2019 to 2025 the wholesale value of Choice beef rose 61% and the all-fresh 
     id: "us-generic-sterile-injectable-shortages-2026",
     slug: "us-generic-sterile-injectable-shortages-2026",
     title:
-      "Charted: Sterile Injectables Are 71% of Active US Drug Shortages",
+      "Charted: Sterile Injectables Were 71% of U.S. Drug Shortages at the End of 2025",
     excerpt:
-      "USP’s end-2025 shortage map puts sterile injectables at 71% of 75 active shortages, while ASHP’s molecule tally sits at 227 in Q2 2026—with 48% of new shortages sole-source and one North Carolina plant still anchoring ~8% of hospital injectable volume.",
+      "Of 75 active shortages in the U.S. Pharmacopeia's count, most were injected drugs, and the average shortage had lasted more than five years.",
     category: "Health Economics",
     themeId: "generic-drug-supply",
     imageUrl:
-      "/images/health-economics-us-generic-sterile-injectable-shortages-2026-hero.png",
+      "/images/health-economics-us-generic-sterile-injectable-shortages-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic viz of glowing hospital vials and a single factory beacon marking sterile-injectable supply risk",
+      "Bar chart of U.S. drug shortages by dosage form at the end of 2025",
     publishedAt: "2026-08-23T16:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "us-generic-sterile-injectable-shortages-2026",
     layout: "default",
-    content: `Hospital pharmacies do not run out of “drugs” in the abstract. They run out of **vials, ampules, and premixed bags**—the sterile injectable products that keep operating rooms, ICUs, oncology chairs, and emergency departments moving. When those lines thin, the clinical problem is immediate and the economic problem is structural: few plants, thin margins, and long restart clocks.
+    content: `At the end of 2025 there were **75** active drug shortages in the United States in the count used by the U.S. Pharmacopeia (USP), and **71%** of them involved **sterile injectable** drugs, according to the organization's annual report.
 
-The United States Pharmacopeia’s 2026 Annual Drug Shortages Report, mapping FDA Center for Drug Evaluation and Research shortage listings through the USP Medicine Supply Map as of **31 December 2025**, counts **75** active shortages. Of those, **71%** are sterile injectables—about **53** products—versus **16%** oral solids and **13%** other forms. That injectable share is the headline of this post. The second question is how little manufacturing depth sits behind the tip: ASHP and the University of Utah Drug Information Service put the broader molecule-level shortage tally at **227** in Q2 2026, and report that **48%** of *new* 2026 shortages are sole-source. One disclosed plant vignette still matters for scale: Pfizer’s Rocky Mount, North Carolina site has been described by the company and the FDA as supplying roughly **8%** of sterile injectables used in US hospitals.
+## By type of medicine
 
-The interactive dashboard above toggles **Dosage mix**, **Shortage path**, **Site depth**, **Makers**, and **Geography**. Switch path metrics between ASHP counts and injectable share; flip site units between share and an index on the ASHP tally; change the geography lens among volume share, shortage-volume share, and the gap between them.
+| Dosage form | Share of shortages |
+| --- | ---: |
+| Sterile injectables | 71% |
+| Oral solids | 16% |
+| Everything else | 13% |
 
-## The injectable share is not a rounding error
+"Everything else" is what remains after the two named groups.
 
-Dosage form is the first cut that matters. Oral solids can often be multi-sourced across dozens of finished-dose plants. Sterile injectables cannot. Aseptic fill-finish requires specialized cleanrooms, validated lines, and quality systems that fail loudly when they fail. USP’s end-2025 map makes the imbalance numerical: injectables are more than four times the oral-solid share of active shortages.
+## Shortages are lasting longer
 
-That imbalance is durable, not a one-quarter spike. Desk anchors that carry USP’s injectable share back through the early 2020s sit in the mid-to-high sixties even as absolute shortage counts rose and then partially fell. The 2025 print—**71%**—is the highest clear dosage-form tip in the recent USP series. When shortages fall in *count* while injectables stay dominant in *share*, the residual list is more hospital-critical, not less.
+The average shortage had lasted more than 5 years at the end of 2025, up from 4.3 years in 2024 and about 2 years in 2019. Only 4 of the 75 were first reported in 2025.
 
-| Dosage form (USP end-2025) | Share of active shortages | Approx. count (of 75) |
+Product discontinuations rose from **106** in 2024 to **170** in 2025, the most since 2019. Oral solids made up 55% of them and injectables 29%.
+
+## Where injectables are made
+
+| Where made | Share of injectable volume | Share of injectable volume in shortage |
 | --- | ---: | ---: |
-| Sterile injectable | **71%** | **~53** |
-| Oral solid | 16% | ~12 |
-| Other forms | 13% | ~10 |
+| United States | 47% | 57% |
+| European Union | 20% | 5% |
+| India | 16% | 26% |
 
-Read the table as a **form-factor claim**, not a claim that every injectable molecule is unavailable. Presentation-level FDA registries can show hundreds of injectable NDC entries in short supply even when molecule-level USP or ASHP counts sit lower. The form tip survives the unit-of-analysis change: injectables dominate whichever lens you pick.
+The United States makes more of the injectables in shortage than its share of all injectables, so domestic production does not by itself protect supply.
 
-## Three counters, one fragility story
+## A different count
 
-Shortage statistics confuse desks that treat every published number as the same object. Three counters run in parallel:
+The American Society of Health-System Pharmacists counts shortages differently. Its number stood at 225 at the end of the third quarter of 2026, below a high of 323 in early 2024. The two counts should not be compared.
 
-- **USP / FDA molecule-mapped actives** — **75** at end-2025, down **23%** from **98** in 2024 on USP’s series. Nearly all were carryovers; only **four** new shortages first appeared in 2025.
-- **ASHP / Utah molecule actives** — **216** at end-2025, **223** in Q1 2026, **227** in Q2 2026, still well below the **323** peak in Q1 2024 but rising for a third straight quarter.
-- **FDA presentation-level registry** — thousands of NDC/status rows; independent desk summaries put active injectable presentations in the high hundreds, again ~**70%** injectable by form.
+## Sources
 
-These are not contradictions. ASHP registers disruption when pharmacies cannot obtain product; FDA lists national medically necessary mismatches; USP’s annual map freezes a year-end FDA-linked set and overlays Medicine Supply Map geography. A hospital can feel ASHP’s **227** while USP’s **75** correctly describes a narrower national confirmation set. For this post, the **71% injectable share** is the USP year-end form tip; the **227** is the operational load still sitting on health-system pharmacies.
+USP, [annual drug shortages report announcement](https://www.biospace.com/press-releases/usp-annual-drug-shortages-report-finds-rising-discontinuations-hidden-upstream-risk), and coverage of the report by [Healio](https://www.healio.com/news/hematology-oncology/20260617/drug-shortages-lasting-longer-discontinuations-at-highest-level-since-2019), [Pharmaceutical Commerce](https://www.pharmaceuticalcommerce.com/view/how-drug-discontinuations-surged-despite-shortage-numbers-declining) and [Pharmaceutical Manufacturing](https://www.pharmamanufacturing.com/quality-risk/supply-chain/article/55383266/geographic-distribution-of-manufacturing-remains-a-driver-of-drug-shortages-usp). The pharmacists' count is as reported by [CancerNetwork](https://www.cancernetwork.com/view/flood-damaged-plant-may-prolong-us-chemotherapy-shortages-to-2028).
 
-## How many sites stand between patients and empty shelves?
-
-“How many manufacturing sites?” is the question buyers ask after the share chart. The honest answer is layered.
-
-At the **manufacturer** layer, ASHP reports that **48%** of new shortages so far in 2026 are sole-source—one company left standing. Dual- and multi-source products still fail, but sole-source failures convert a quality event or business exit into a national gap overnight. Analytical site-redundancy buckets in the dashboard put roughly half of new shortages on a single manufacturer, with the remainder split between dual- and multi-source—labels that are carried where agencies publish sole-source shares without a full ANDA census.
-
-At the **plant** layer, concentration is even more visceral. Public FDA and Pfizer disclosures after the July 2023 Rocky Mount tornado put that single facility at about **8%** of US *hospital* sterile-injectable volume, inside a Pfizer franchise that itself was described as roughly one-third of the hospital sterile-injectable market. USP Medicine Supply Map work around that event pointed to well over a hundred products associated with the site, many on essential-medicine lists. Redundancy at the molecule level does not erase the fact that a weather event at one address can reallocate an entire hospital class of SKUs.
-
-At the **upstream** layer, USP’s KSM module shows that **44%** of drugs in shortage have at least one key starting material manufactured in a single country—typically China or India. On the 2025 Vulnerable Medicines List, **48%** carry the same single-country KSM flag, and **63%** of the hundred vulnerable medicines are injectables. Finished-dose diversity can be an illusion when every ANDA holder pulls the same starting material from one geography.
-
-## Manufacturers at the tip of the registry
-
-Presentation-level shortage registries concentrate on a short list of sterile-injectable labels. Desk roll-ups of recent FDA registry summaries put **Hospira (Pfizer)** near **166** active entries, **Fresenius Kabi** near **160**, and **Hikma USA** near **97**—about **423** entries across the top three alone. Those figures are not a complete market census, and they are not interchangeable with USP’s 75-molecule map. They do show where hospital buyers already know the pain: the same firms that fill OR and ICU carts are the firms whose quality holds or line outages ripple nationally.
-
-Concentration is not evidence of malice. It is evidence of economics. Sterile injectable generics are hard to make, expensive to keep compliant, and priced as if they were commodities. When a line stops, rivals cannot spin up aseptic capacity in a quarter. The manufacturer ladder in the dashboard is therefore a **fragility roster**, not a league table of villains.
-
-## Geography: domestic plants still own the shortage volume
-
-USP’s geography print for injectables is easy to misread as an offshoring morality play. The United States produced about **47%** of injectable finished-dose volume in the mapped set and **57%** of the volume tied to shortages. India produced **16%** of volume and **26%** of shortage volume. The European Union produced **20%** of volume and only **5%** of shortage volume. Domestic production does not immunize against shortage; it can *concentrate* shortage when the domestic plants are the ones under quality and margin stress.
-
-The geography panel’s gap lens (shortage-volume share minus volume share) makes that concrete: the US and India sit positive; the EU sits deeply negative. Policymakers who hear “reshoring” as a shortage cure need that split. Bringing more volume onshore without fixing the incentive to maintain redundant, high-quality aseptic lines simply moves the chokepoint—it does not remove it.
-
-## Duration, discontinuations, and the price floor
-
-Share and sites describe *who* fails. Duration describes *how long patients wait*. USP puts average shortage duration at **5.3 years** in 2025, up from **4.3** in 2024 and roughly **two years** in 2019. **64%** of active shortages have lasted more than three years; **39%** more than five. Injectables drive that stickiness: once a sterile line is down, requalification, remediation, and second-source tech transfer chew years.
-
-Discontinuations compound the problem. USP counts **170** discontinuations in 2025, a **60%** jump from 2024 and the highest print since 2019. Prices on discontinued medicines fell—consistent with a market that exits when the floor is too low to fund compliance. A shortage that resolves because the last manufacturer walks away is not a recovery; it is a deletion.
-
-## What the dashboard is for
-
-Use **Dosage mix** for the form tip and duration bands. Use **Shortage path** to watch ASHP counts ease from the 2024 peak while injectable share drifts upward. Use **Site depth** for sole-source exposure and the Rocky Mount-scale capacity facts. Use **Makers** for the presentation-entry ladder. Use **Geography** for the volume-versus-shortage scatter and gap bars. Therapy-stress indexes and upstream KSM flags are analytical overlays—useful for prioritization conversations, not FDA severity grades.
-
-## Caveats
-
-This is a desk synthesis, not a substitute for FDA, ASHP, or hospital pharmacy allocation systems. USP year-end molecule counts, ASHP rolling molecule counts, and FDA presentation-level rows measure different objects; do not average them into a fake “true” shortage total. Manufacturer entry tallies and dual/multi-source splits mix disclosed anchors with carried estimates and will move as registries refresh. Rocky Mount’s **8%** hospital sterile-injectable figure is a 2023 disclosure snapshot, not a live telemetry feed. Geography shares describe mapped finished-dose volume, not every vial in every hospital cupboard. Stress indexes by therapy class are analytical, not regulatory. Nothing here is clinical advice, formulary guidance, or a claim about any single patient’s access.
-
-The economic punchline survives the caveats. **Seventy-one percent** of the USP-mapped active shortage list is sterile injectable. Nearly half of new shortages in 2026 still lean on a single manufacturer. And a single disclosed plant can still represent on the order of **eight percent** of what US hospitals inject. Empty shelves are not a mystery of demand. They are a map of thin aseptic capacity priced like a commodity.
-`,
+**Rewritten December 23, 2026:** an earlier version showed a yearly series for the injectable share from 2019 to 2024 and a split by number of suppliers that we could not find in any source. They have been removed.`,
   },
   {
     id: "freight-rail-velocity-versus-shipper-rates-2026",
@@ -10656,92 +10523,50 @@ The three sources count different things, facilities, country participation and 
     id: "us-share-of-global-source-plasma-2026",
     slug: "us-share-of-global-source-plasma-2026",
     title:
-      "Charted: US Collects ~68% of Global Source Plasma — EU PDMP Feedstock Still ~38% US-Origin",
+      "Charted: The U.S. Supplied About Two-Thirds of the World's Plasma for Medicines in 2024",
     excerpt:
-      "Source plasma for fractionation remains a US-centric feedstock: ~62.5M liters and ~1,247 centers in 2025, ~68% of the world pool, while EU manufacturing still draws ~38% of its plasma from US donors — matching the entire EU-4 commercial bloc.",
+      "North America collected about 66% of roughly 90 million liters, and the United States is about 99% of North America's total.",
     category: "Global Systems",
     themeId: "blood-plasma",
     imageUrl:
-      "/images/global-systems-us-share-of-global-source-plasma-2026-hero.png",
+      "/images/global-systems-us-share-of-global-source-plasma-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic data-viz of a glowing world map with teal United States plasma volume rings and amber arcs flowing toward Europe",
+      "Bar chart of world plasma collection by region in 2024",
     publishedAt: "2026-08-23T06:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "us-share-of-global-source-plasma-2026",
     layout: "default",
-    content: `Plasma protein therapies do not start in a reactor. They start in a chair. Source plasma — the straw-colored fraction collected by plasmapheresis specifically for fractionation — is the scarce biological input behind immunoglobulins, albumin, clotting factors, and a long list of rare-disease products. The geography of that input is extreme. Desk synthesis of PPTA framing, Marketing Research Bureau flow tables, and 2025 center/liter tallies puts the **United States at roughly 68% of global source plasma** collected for medicines, inside a world pool near **92 million liters**. Absolute US volume sits around **62.5 million liters** across about **1,247** FDA-licensed centers. That is not a footnote in biotech logistics. It is the main tank.
+    content: `In 2024 the world collected about **90 million liters** of plasma for making medicines, and **North America** supplied about **66%** of it, according to the Marketing Research Bureau, a firm that tracks the market. The United States is about 99% of North America's total, which puts its share of the world at roughly **65%**.
 
-The interactive dashboard above is built as a **feedstock map**, not a therapy market-share chart. Toggle **Global share**, **EU dependence**, **Intensity**, and **Capacity**. The punchline is deliberately two-sided. On the *collection* side, the US dominates liters and centers. On the *use* side, EU plasma-derived medicinal product (PDMP) manufacturing still draws about **38%** of its plasma from US donors — the same share PPTA and industry analyses assign to the entire EU-4 commercial bloc (Germany, Austria, Czechia, Hungary). European patients are not abstractly “globalized.” They are specifically tethered to American donation chairs.
+## Two kinds of plasma
 
-## The collection scoreboard
+**Source plasma** is collected on its own by a machine that returns the rest of the blood to the donor. **Recovered plasma** is separated from ordinary blood donations. The figures here cover both together.
 
-| Metric | Value | Why it matters |
-| --- | ---: | --- |
-| US share of global source plasma (2025 desk) | **~68%** | Feedstock tip for fractionation |
-| US source plasma collected (2025) | **62.5M L** | Absolute volume behind the share |
-| FDA-licensed US plasma centers (end-2025) | **1,247** | Capacity footprint |
-| EU PDMP feedstock from US plasma | **~38%** | Patient-side dependence |
-| EU-4 commercial share of EU PDMP plasma | **~38%** | Domestic compensated counterweight |
-| Other EU domestic (mostly VNRD) | **~24%** | 23 Member States without commercial collections |
-| EU structural deficit (approx.) | **3.8–5M L** | Liters short of Ig self-sufficiency framing |
-| US collection rate (2019 anchor) | **163 L / 1,000** | Intensity gap vs VNRD systems |
+## By region
 
-Read the table as a **supply-chain balance sheet**. The top rows say where liters are collected. The middle rows say how those liters enter European manufacturing. The bottom rows say why the imbalance is structural: compensated systems pull intensity rates that voluntary non-remunerated donation (VNRD) systems have not matched at scale.
+| Region | Share of plasma for fractionation, 2024 |
+| --- | ---: |
+| North America | 66% |
+| Asia and Pacific | 20% |
+| Europe | 13% |
+| Rest of world | 1% |
 
-## Global share: one country, most of the pool
+China was more than 70% of the Asia and Pacific total. The 2024 world total was up 6% from 2023, and collection has been driven mainly by source plasma, which grew 11% a year on average after 2020.
 
-Open **Global share**. The regional donut is not subtle. The United States alone clears about **two-thirds** of the world source-plasma pool used for medicines. The EU-4 commercial countries — the only EU jurisdictions with mature compensated plasmapheresis industries — add roughly **9%**. China and other Asia sit in a mid-single-digit to high-single-digit band on carried estimates. CANZUK systems (Canada, Australia, New Zealand, United Kingdom) contribute little to global *surplus* feedstock even when their domestic blood operators run strong VNRD programs; most of them remain net importers of plasma or finished PDMP.
+## The European Union
 
-The composed path on the same view shows *why* the share stayed high through a pandemic shock. World collections fell about **14.5%** from 2019 to 2020 (Marketing Research Bureau / Hotchko IPFA tables). US liters dipped, then recovered as collectors added licensed centers — roughly **100+** new FDA licenses in 2020 and again in 2021 — and raised donor fees. By 2025, US volume is back above pre-pandemic levels even while the US *share* of the world pool sits nearer **68%** than the late-2010s peak near **77%**. Absolute dominance and peak percentage dominance are different stories; both still leave the US as the indispensable collector.
+The European Union collected a little over 10 million liters in 2024, up 7.6% from 2023. **66%** of it was source plasma and 34% recovered. Commercial collectors, which operate in only 4 member countries, gathered 52% of the total.
 
-Analytical HHI on the regional buckets lands in the high thousands — a concentrated feedstock market by any commodities desk’s definition. That concentration is not an accident of geology. It is an accident of **regulation and payment rules**: FDA-permitted donation frequency and compensated commercial collection create a throughput machine that most other health systems have chosen not to copy.
+## Collection centers in the United States
 
-## EU dependence: 38% equals 38%
+An independent analyst counted **1,247** plasma collection centers in the United States and Puerto Rico at the end of 2025 and estimated that about 62.5 million liters were collected there that year.
 
-Switch to **EU dependence**. The origin pie is the political economy chart. Roughly **38%** of plasma used to manufacture PDMPs for Europe comes from **US imports**. Another **38%** comes from the **EU-4 compensated collectors**. The remaining **~24%** comes from other EU domestic collection, mostly VNRD. In other words, the entire non-commercial EU majority produces less feedstock for European PDMP manufacturing than either the US import channel or the four-country commercial bloc.
+## Sources
 
-That arithmetic explains why European Commission and EDQM self-sufficiency language keeps returning to **strategic autonomy**. Vox Sanguinis and related SoHO policy discussions have framed Europe as needing on the order of **2 million additional donors** and roughly **4–5 million liters** of additional plasma to shrink US dependence — a structural deficit that widened as immunoglobulin demand grew roughly **6–10% per year** for two decades. The EU was nearer balance in the early 2010s; by the late 2010s the US cover share of EU PDMP plasma had climbed into the mid-to-high thirties. The deficit area chart in the dashboard tracks that climb: liters short rise even when domestic collection programs expand, because demand outruns VNRD growth.
+Marketing Research Bureau, [Global plasma collection: is there enough?](https://ipfa.nl/wp-content/uploads/2025/06/Global-plasma-collection-Is-there-enough-M.-Hotchko.pdf), presented to the International Plasma and Fractionation Association in 2025. Peter Jaworski, [America's plasma contribution to the world](https://peterjaworski.substack.com/p/americas-plasma-contribution-to-the-1d5).
 
-About **300,000** EU patients rely on plasma-derived therapies. For those patients, “import dependence” is not a trade slogan. It is inventory risk. When US collections fell in 2020, immunoglobulin rationing and use restrictions appeared across multiple health systems. The lesson was not that US plasma is unsafe. The lesson was that **geographic single-sourcing of a biological input** behaves like every other chokepoint commodity when the main basin shrinks.
-
-## Intensity: liters per thousand people
-
-Open **Intensity**. Collection rate per 1,000 residents is the cleanest way to see the policy fork. The United States collected about **163 liters per 1,000 residents** in the late-2010s anchor window — more than **twice** Czechia’s compensated rate and roughly **nine times** the Netherlands’ strong VNRD performance. Germany’s compensated system lands near **40 L/1,000**. Australia’s widely praised non-compensated system reaches about **29 L/1,000** and still imports a large share of immunoglobulin needs. Canada’s combined operators sit near **10 L/1,000** on estimates that include limited commercial activity; self-reliance for Ig has hovered nearer **20–30%** than autarky.
-
-Filter the ladder to **Compensated** versus **VNRD only**. The pattern is monotonous enough to be useful: every mature compensated jurisdiction in the set runs a surplus or near-surplus relative to domestic PDMP needs; every jurisdiction that bans or tightly constrains compensation runs a deficit that grows with Ig demand. Industry and academic reviews (Niskanen, Jaworski, PPTA) treat that regularity as the central empirical finding of the last twenty years. You do not have to endorse compensation as a moral ideal to notice that **the liters follow the payment rule**.
-
-The scatter on the same view plots **self-reliance %** against **US import share %**. The United States sits alone at full self-reliance with zero US import share (by definition). Canada and the United Kingdom sit in the high-import corner. Mid-European systems fan between **40–85%** self-reliance depending on whether they host commercial collectors. The chart is a dependency map disguised as a scatter.
-
-## Capacity: centers are the physical plant
-
-**Capacity** shows the industrial footprint. US center counts climbed from the mid-hundreds in the mid-2010s to **~1,050** by end-2021 and about **1,247** by end-2025. The EU commercial alliance associated with PPTA’s European collectors operates on the order of **190** centers across four countries — material, but an order of magnitude smaller than the US fleet. Bubble size in the dashboard encodes global share pressure: the US is the outlier on both axes (centers and liters per 1,000).
-
-Centers matter because fractionation cannot invent plasma. A plant can be built in months to years; a mature donor network takes longer and depends on zoning, donor fees, regulatory licensing, and local labor markets. When collectors slowed real-estate expansion after the pandemic fee spike, liters still rose because existing fleets matured. That is efficiency. It is also a reminder that **throughput, not ribbon-cuttings**, is the binding constraint for patient supply.
-
-## Why EU patients stay exposed
-
-Three forces keep EU exposure high even when Brussels talks about SoHO strategic autonomy.
-
-First, **demand growth outruns VNRD supply**. Immunoglobulin indications expanded; grams per 1,000 residents rose for two decades. Domestic collection programs that looked adequate in 2011 look short by 2025.
-
-Second, **policy asymmetry**. Most EU Member States prohibit commercial compensated plasmapheresis. They still consume therapies fractionated from compensated US plasma. The ethical preference for VNRD and the clinical requirement for liters collide; imports resolve the collision quietly.
-
-Third, **industrial location**. Global fractionators (CSL, Grifols, Takeda, Octapharma, Kedrion and peers) optimized collection fleets where rules allow frequency and compensation. US FDA licensing, twice-weekly donation rules, and a commercial center model produced the densest collection geography on Earth. Europe’s commercial density is real but geographically narrow.
-
-None of this implies that recovered plasma from whole-blood donation is worthless. It implies that **source plasma for fractionation** — the product that scales Ig manufacturing — concentrates where compensated plasmapheresis is legal and industrialized.
-
-## Caveats and confidence
-
-Treat the headline **~68%** as a **desk estimate**, not a single PPTA press-release cell. Agencies and industry groups often publish **shares and center counts** more cleanly than a fully reconciled world liter table. The 2025 US **62.5M L** figure is an industry/independent tally; the world total near **92M L** is implied by that share and should move if Asia’s domestic reporting revises. EU **38%** US-origin feedstock is a PPTA-anchored manufacturing share, not a customs HS-code scrape of every intermediate shipment. Per-capita intensity rows lean on EDQM / Jaworski late-2010s anchors and are carried forward where 2023–2025 national microdata are incomplete. Country self-reliance percentages are **illustrative bands** for Ig/PDMP feedstock framing, not hospital inventory audits.
-
-Also distinguish **source plasma** from **recovered plasma**, and **plasma for transfusion** from **plasma for fractionation**. Mixing those series invents fake self-sufficiency. This post tracks the fractionation feedstock that becomes PDMP.
-
-## What to watch next
-
-Watch three meters. **US center utilization and liters per center** — if fleets keep raising throughput without much net new square footage, global share can stay high even with slower site growth. **EU SoHO implementation and any Member State openings to compensated collection** — a few additional commercial jurisdictions would move the EU origin pie faster than another decade of VNRD campaigning alone. **Ig demand growth** — if grams per capita keep rising at mid-to-high single digits, today’s 38% US cover share is a floor under stress, not a ceiling.
-
-For desks that underwrite healthcare supply chains, the operational sentence is simple: **most of the world’s source plasma for medicines is still collected in the United States, and roughly two-fifths of the plasma Europe uses to make those medicines still comes from American donors.** Until intensity rates outside the compensating five converge, that sentence remains the base case.
-`,
+**Rewritten December 23, 2026:** an earlier version put the U.S. share of source plasma at 68%, a figure our sources do not give, and showed yearly volumes and a regional split that were wrong. It also said four European Union countries supply 38% of the bloc's plasma, for which we found no support.`,
   },
   {
     id: "heavy-industrial-capacity-research-2026",
