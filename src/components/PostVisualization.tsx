@@ -1024,21 +1024,6 @@ const PlasmaCenterDensityVsPoverty2026Dashboard = dynamic(
   },
 );
 
-const RegisteredApprenticeshipsVsTradesRetirements2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/RegisteredApprenticeshipsVsTradesRetirements2026Dashboard"
-    ).then((m) => m.RegisteredApprenticeshipsVsTradesRetirements2026Dashboard),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
 const FreightRailVelocityVersusShipperRates2026Dashboard = dynamic(
   () =>
     import(
@@ -1474,36 +1459,6 @@ const SocialHousingStockShareInOecd2026Dashboard = dynamic(
   },
 );
 
-const ReinsuranceRateOnLineVsResidualTakeUp2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/ReinsuranceRateOnLineVsResidualTakeUp2026Dashboard"
-    ).then((m) => m.ReinsuranceRateOnLineVsResidualTakeUp2026Dashboard),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
-const GlobalRoadDeathsVsVehicleStock2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/GlobalRoadDeathsVsVehicleStock2026Dashboard"
-    ).then((m) => m.GlobalRoadDeathsVsVehicleStock2026Dashboard),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
 const LocalPoliceFirePlanUnderfunding2026Dashboard = dynamic(
   () =>
     import(
@@ -1689,21 +1644,6 @@ const HealthInsuranceCoverageGapsCensus2026Dashboard = dynamic(
     import(
       "@/components/visualizations/HealthInsuranceCoverageGapsCensus2026Dashboard"
     ).then((m) => m.HealthInsuranceCoverageGapsCensus2026Dashboard),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
-const RemoteSalesTaxCollectionAfterWayfair2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/RemoteSalesTaxCollectionAfterWayfair2026Dashboard"
-    ).then((m) => m.RemoteSalesTaxCollectionAfterWayfair2026Dashboard),
   {
     ssr: false,
     loading: () => (
@@ -3115,10 +3055,6 @@ export function PostVisualization({
     return <PlasmaCenterDensityVsPoverty2026Dashboard />;
   }
 
-  if (type === "registered-apprenticeships-vs-trades-retirements-2026") {
-    return <RegisteredApprenticeshipsVsTradesRetirements2026Dashboard />;
-  }
-
   if (type === "freight-rail-velocity-versus-shipper-rates-2026") {
     return <FreightRailVelocityVersusShipperRates2026Dashboard />;
   }
@@ -3235,14 +3171,6 @@ export function PostVisualization({
     return <SocialHousingStockShareInOecd2026Dashboard />;
   }
 
-  if (type === "reinsurance-rate-on-line-vs-residual-take-up-2026") {
-    return <ReinsuranceRateOnLineVsResidualTakeUp2026Dashboard />;
-  }
-
-  if (type === "global-road-deaths-vs-vehicle-stock-2026") {
-    return <GlobalRoadDeathsVsVehicleStock2026Dashboard />;
-  }
-
   if (type === "local-police-fire-plan-underfunding-2026") {
     return <LocalPoliceFirePlanUnderfunding2026Dashboard />;
   }
@@ -3293,10 +3221,6 @@ export function PostVisualization({
 
   if (type === "health-insurance-coverage-gaps-census-2026") {
     return <HealthInsuranceCoverageGapsCensus2026Dashboard />;
-  }
-
-  if (type === "remote-sales-tax-collection-after-wayfair-2026") {
-    return <RemoteSalesTaxCollectionAfterWayfair2026Dashboard />;
   }
 
   if (type === "credit-outcomes-of-gig-dependent-households-2026") {
