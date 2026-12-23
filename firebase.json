@@ -658,6 +658,46 @@
         "source": "/blog/ai-capex-intensity-update-2026",
         "destination": "/blog/ai-capex-intensity-research-2026",
         "type": 301
+      },
+      {
+        "source": "/blog/ai-capex-spend-geography-2026q3",
+        "destination": "/blog/ai-capex-spend-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/ai-capex-spend-geography-2026",
+        "destination": "/blog/ai-capex-spend-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/ai-capex-spend-concentration-202608",
+        "destination": "/blog/ai-capex-spend-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/ai-capex-spend-concentration-2026q3",
+        "destination": "/blog/ai-capex-spend-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/ai-capex-spend-concentration-2026",
+        "destination": "/blog/ai-capex-spend-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/ai-capex-spend-update-202608",
+        "destination": "/blog/ai-capex-spend-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/ai-capex-spend-update-2026q3",
+        "destination": "/blog/ai-capex-spend-research-2026",
+        "type": 301
+      },
+      {
+        "source": "/blog/ai-capex-spend-update-2026",
+        "destination": "/blog/ai-capex-spend-research-2026",
+        "type": 301
       }
     ]
   },

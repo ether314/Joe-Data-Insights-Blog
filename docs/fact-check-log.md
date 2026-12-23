@@ -571,3 +571,22 @@ Sources and findings as recorded by the checkers. Not every row was re-checked a
 - Claim: JOLTS quits about 3.0% at peak, 1.9% latest
   - Found: 2.9 (Dec 2021, Mar 2022); 1.9 (Jul 2026)
   - Source: https://fred.stlouisfed.org/data/JTSQUR.txt
+
+## Main theme articles (checked before duplicates were redirected into them)
+
+Only the four most load-bearing numbers of each were checked.
+
+| Post (-research-2026) | Verdict | Action |
+|---|---|---|
+| macro-growth-trade | sound (spring 2026 vintage) | none |
+| demographic-cash-flows | fixable | dependency ratios corrected |
+| fiscal-industrial-policy | fixable | unsupported 2022 point removed |
+| measurement-science | fixable | citation impact corrected |
+| ai-capex-spend | fixable, high severity | rewritten from SEC filings |
+| chokepoint-commodities | fixable | NOT yet corrected: antimony, lithium, platinum, cobalt and other rows differ from USGS MCS 2025; the whole table needs rebuilding |
+
+The other 14 main articles are unchecked.
+
+132 near-duplicate sequel posts were redirected (301, firebase.json) into the 20 main articles, with the owner's approval.
+
+Still to do: rebuild chokepoint-commodities from the USGS data release; the unused pre-correction hero images for the tax expenditure and AI capex articles can be deleted from public/images.
