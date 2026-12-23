@@ -13,6 +13,12 @@ interface PostImageProps {
 const HERO = /^\/images\/([^/]+)\.(?:png|jpe?g)$/i;
 const WIDTHS = [480, 960, 1536];
 
+/** The small JPEG copy used for link previews (same script). */
+export function shareImagePath(src: string): string {
+  const name = HERO.exec(src)?.[1];
+  return name ? `/images/variants/${name}-share.jpg` : src;
+}
+
 export function PostImage({
   src,
   alt,

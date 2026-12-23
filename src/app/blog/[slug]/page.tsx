@@ -8,7 +8,7 @@ import { ArticleTrustFooter } from "@/components/ArticleTrustFooter";
 import { Byline } from "@/components/Byline";
 import { FullscreenShell } from "@/components/FullscreenShell";
 import { ArticleJsonLd } from "@/components/JsonLd";
-import { PostImage } from "@/components/PostImage";
+import { PostImage, shareImagePath } from "@/components/PostImage";
 import { PostVisualization } from "@/components/PostVisualization";
 import { RelatedPosts } from "@/components/RelatedPosts";
 import { countCitedSources, renderPostContent } from "@/lib/markdown";
@@ -61,7 +61,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       description: post.excerpt,
       publishedTime: post.publishedAt,
       authors: [SITE_NAME],
-      images: [{ url: post.imageUrl, alt: post.imageAlt }],
+      images: [{ url: shareImagePath(post.imageUrl), alt: post.imageAlt }],
     },
   };
 }

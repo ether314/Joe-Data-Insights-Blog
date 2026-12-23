@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 /**
  * Write small WebP copies of the PNG/JPG heroes to public/images/variants/ (git-ignored).
- * Listing cards and article pages load these; the originals stay for social-card meta tags.
+ * Listing cards and article pages load these. Each image also gets a 1200 px JPEG for
+ * link previews, because some apps skip preview images over about 600 KB.
  * Runs before `next build` and `next dev`; only missing or outdated copies are made.
  */
 import fs from "node:fs";
@@ -11,6 +12,8 @@ import sharp from "sharp";
 
 /** Must match the widths in src/components/PostImage.tsx. */
 const WIDTHS = [480, 960, 1536];
+/** Must match shareImagePath in src/components/PostImage.tsx. */
+const SHARE_WIDTH = 1200;
 const source = path.join(process.cwd(), "public", "images");
 const target = path.join(source, "variants");
 fs.mkdirSync(target, { recursive: true });
@@ -36,8 +39,10 @@ const jobs = [];
 for (const name of originals) {
   const from = path.join(source, name);
   const changed = fs.statSync(from).mtimeMs;
-  for (const width of WIDTHS) {
-    const file = `${name.replace(/\.[^.]+$/, "")}-${width}.webp`;
+  const base = name.replace(/\.[^.]+$/, "");
+  const copies = WIDTHS.map((width) => ({ file: `${base}-${width}.webp`, width }));
+  copies.push({ file: `${base}-share.jpg`, width: SHARE_WIDTH });
+  for (const { file, width } of copies) {
     wanted.add(file);
     const to = path.join(target, file);
     if (!fs.existsSync(to) || fs.statSync(to).mtimeMs < changed) jobs.push({ from, to, width });
@@ -54,7 +59,12 @@ async function worker() {
     const { from, to, width } = jobs[next++];
     const partial = `${to}.partial`;
     try {
-      await sharp(from).resize({ width, withoutEnlargement: true }).webp({ quality: 80 }).toFile(partial);
+      const image = sharp(from).resize({ width, withoutEnlargement: true });
+      // JPEG has no transparency, so see-through areas get the site's dark navy.
+      const encoded = to.endsWith(".jpg")
+        ? image.flatten({ background: "#0f172a" }).jpeg({ quality: 82, mozjpeg: true })
+        : image.webp({ quality: 80 });
+      await encoded.toFile(partial);
     } catch (error) {
       throw new Error(`cannot read ${path.relative(process.cwd(), from)}: ${error.message}`);
     }
