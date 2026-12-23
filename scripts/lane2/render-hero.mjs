@@ -33,6 +33,7 @@ const laserData = await load("laser-strikes");
 const iceData = await load("sea-ice");
 const degreeData = await load("degrees");
 const householdData = await load("households");
+const movingData = await load("moving");
 const contractData = await load("contract-months");
 const recallData = await load("product-recalls");
 
@@ -305,7 +306,10 @@ const degreeHero = () => {
 
 const householdHero = () => frame("Smaller at Home", "Average people per U.S. household, 1940 to 2026", [], columns(householdData.AVERAGE.map((r) => ({ v: r.people })), [["v", BLUE]], ["1940", "2026"]));
 
+const movingHero = () => frame("Staying Put", "Share of Americans who moved in a year, surveys from 1948 to 2023", [], columns(movingData.YEARS.map((r) => ({ v: r.movers / r.population })), [["v", BLUE]], ["1948", "2023"]));
+
 const HEROES = {
+  "economics-americans-moving-rate-record-low": movingHero,
   "economics-average-us-household-smallest-since-1940": householdHero,
   "transport-logistics-laser-strikes-on-aircraft-fall-from-peak": laserHero,
   "global-systems-arctic-winter-sea-ice-ties-record-low": iceHero,

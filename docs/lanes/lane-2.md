@@ -99,4 +99,6 @@ NODE_OPTIONS="--import $PWD/scripts/lane2/use-system-chromium.mjs" node scripts/
   Screen new topics against every slug AND title on master plus lane 2.
 - Batch 16 (hourly round): one post, household size (Census), added to the same PR
   as batch 15 while it waits.
+- Batch 17 (hourly round): one post, how often Americans move (Census table A-1).
+  Columns in its hero are survey years; the 1970s gap years are simply absent.
 - Before each batch: merge `master` and read `docs/fact-check-log.md` (lane 3).
