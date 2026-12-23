@@ -36,6 +36,7 @@ const householdData = await load("households");
 const movingData = await load("moving");
 const pilotData = await load("pilots");
 const beerData = await load("beer");
+const bankruptcyData = await load("bankruptcy");
 const driverData = await load("drivers");
 const ecommerceData = await load("ecommerce");
 const homeSizeData = await load("home-size");
@@ -381,7 +382,19 @@ const beerHero = () => {
   return frame("Beer or Spirits?", "Pure alcohol per person, fixed drink strengths", [["Beer", BLUE], ["Spirits", ORANGE]], body);
 };
 
+const bankruptcyHero = () => {
+  const rows = bankruptcyData.YEARLY;
+  const max = Math.max(...rows.map((r) => r.all));
+  const step = WIDTH / rows.length;
+  const body = rows.map((r, i) => {
+    const h = (r.all / max) * (BOTTOM - TOP - 20);
+    return `<rect x="${LEFT + i * step + step * 0.15}" y="${BOTTOM - h}" width="${step * 0.7}" height="${h}" fill="${i === rows.length - 1 ? ORANGE : BLUE}"/>`;
+  }).join("") + text(LEFT + 36, BOTTOM + 44, String(rows[0].year), 24, MUTED) + text(LEFT + WIDTH - 36, BOTTOM + 44, String(rows.at(-1).year), 24, MUTED);
+  return frame("Who Is Filing?", "U.S. bankruptcy cases, years to September 30", [["Earlier years", BLUE], [String(rows.at(-1).year), ORANGE]], body);
+};
+
 const HEROES = {
+  "finance-business-bankruptcies-above-2019-personal-filings-are-not": bankruptcyHero,
   "food-agriculture-did-spirits-pass-beer-depends-on-assumed-strength": beerHero,
   "transport-logistics-student-certificates-drive-us-pilot-growth": pilotHero,
   "transport-logistics-fewer-16-year-olds-hold-drivers-licenses": driverHero,

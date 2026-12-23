@@ -117,4 +117,7 @@ NODE_OPTIONS="--import $PWD/scripts/lane2/use-system-chromium.mjs" node scripts/
 - Batch 24 (22:17 UTC round): one post, spirits against beer (NIAAA per
   capita report and data file, TTB beer statistics; needs pdftotext and
   LibreOffice).
+- Batch 25 (23:17 UTC round): one post, bankruptcy filings (U.S. Courts table
+  F-2, years to September 30, 2007 to 2026; older tables use another column
+  layout; needs LibreOffice).
 - Before each batch: merge `master` and read `docs/fact-check-log.md` (lane 3).
