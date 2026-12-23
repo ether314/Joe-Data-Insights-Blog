@@ -244,82 +244,66 @@ Until those prints move together, the dashboard's simplest summary stands. **Fir
     id: "motor-vehicle-theft-rates-versus-violent-crime-rates-2026",
     slug: "motor-vehicle-theft-rates-versus-violent-crime-rates-2026",
     title:
-      "MV Theft Index Hit 145 While Violent Crime Sat Near 99 — Then Both Retreated",
+      "Charted: Vehicle Theft Jumped 46% From 2019 to 2023 While Violent Crime Held Level",
     excerpt:
-      "Indexed to 2019, FBI motor-vehicle theft rose to 144.9 by 2023 while the violent-crime index slipped to 99.2. The 2024 retreat cut MV theft volume by about 19%, but the rate is still above its pre-pandemic baseline.",
+      "FBI estimates show the vehicle theft rate surging after 2019 and falling 19% in 2024. Violent crime changed by less than 1% from 2019 to 2023.",
     category: "Politics",
     themeId: "motor-vehicle-theft-nibrs",
     imageUrl:
-      "/images/politics-motor-vehicle-theft-rates-versus-violent-crime-rates-2026-hero.png",
+      "/images/politics-motor-vehicle-theft-rates-versus-violent-crime-rates-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic street scene with a sedan silhouette and dual glowing index lines contrasting motor-vehicle theft against violent crime",
+      "Bar chart of the national vehicle theft rate by year",
     publishedAt: "2026-09-02T15:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization:
       "motor-vehicle-theft-rates-versus-violent-crime-rates-2026",
     layout: "default",
-    content: `The political argument about “crime” often treats every Part I offense as if it moved together. The FBI’s own rate series say otherwise. Indexed to **2019 = 100**, the national **motor-vehicle theft** rate climbed to **144.9** by **2023**, while the **violent-crime** index sat at **99.2** — a **45.7-point** divergence at the peak. In **2024** both series retreated: MV theft volume fell an estimated **18.6%**, the largest one-year drop the bureau has recorded for that offense, and violent crime fell about **4.5%**. The theft index closed the year near **117.7**, still above the 2019 baseline; the violent index closed near **94.6**.
+    content: `Motor vehicle theft in the United States rose **46%** per resident between 2019 and 2023. Violent crime over the same span barely moved, changing by -0.3%. In 2024 vehicle theft fell **19%**, but stayed above its 2019 level.
 
-This dashboard answers a narrow question: **did MV theft per 100,000 rise faster than violent crime after 2019, and has it since cooled?** The answer is yes on both counts — with important caveats about the NIBRS transition, incomplete 2021 coverage, and the difference between offense rates and public safety narratives.
+## Rates per 100,000 residents
 
-## Why index both series to 2019
+| Year | Vehicle theft | Violent crime |
+| --- | ---: | ---: |
+| 2014 | 215.4 | 361.6 |
+| 2015 | 222.2 | 373.7 |
+| 2016 | 237.3 | 397.5 |
+| 2017 | 237.7 | 394.9 |
+| 2018 | 230.2 | 383.4 |
+| 2019 | 220.8 | 380.8 |
+| 2020 | 246.0 | 398.5 |
+| 2021 | 255.9 | 387.0 |
+| 2022 | 284.5 | 388.7 |
+| 2023 | 321.3 | 379.5 |
+| 2024 | 258.8 | 359.1 |
 
-Raw rates live on different scales. Violent crime in 2019 ran about **366.7** offenses per 100,000 inhabitants; motor-vehicle theft ran about **219.9**. Plotting levels alone invites a false visual: violent crime looks “larger” every year simply because its base is higher. Rebasing both series to **2019 = 100** puts the *path* in the same frame. The desk then defines a **divergence gap** as MV-theft index minus violent index. Before 2019 that gap mostly hovered near zero. After 2021 it exploded.
+## States moved very differently
 
-The interactive panels let you flip between **index** and **rate** modes, trim the window to post-2019 or the full 2009–2024 span, and filter regional or selected-state views. Use the dual-index panel for the national story; use the gap panel when you want the wedge itself; use the scatter when you want to see which states printed the widest percentage-point spreads.
+Between 2019 and 2023 the vehicle theft rate rose in 37 of 51 places, counting the 50 states and the District of Columbia. The table shows the six largest increases per resident, then the five largest falls.
 
-## The national path: slow climb, sharp peak, partial retreat
+| State | 2019 | 2023 | 2024 |
+| --- | ---: | ---: | ---: |
+| District of Columbia | 329.4 | 1060.5 | 787.2 |
+| Maryland | 186.3 | 556.5 | 412.8 |
+| Washington | 325.5 | 680.2 | 433.5 |
+| Nevada | 364.7 | 681.4 | 475.4 |
+| Colorado | 377.2 | 659.5 | 490.6 |
+| Illinois | 150.1 | 341.9 | 290.4 |
+| South Carolina | 294.0 | 254.7 | 215.1 |
+| Florida | 181.9 | 136.5 | 123.0 |
+| Utah | 210.2 | 147.2 | 116.5 |
+| Oklahoma | 340.5 | 265.2 | 222.6 |
+| Alaska | 356.7 | 269.8 | 245.6 |
 
-From **2015 through 2019**, both series were relatively calm. MV theft rates drifted from **222.2** to **219.9** per 100,000; violent rates eased from **373.7** to **366.7**. The pandemic year **2020** lifted both — violent to about **398.5**, MV theft to **248.1** — but the indexes stayed within a few points of each other. The real break arrives in **2022–2023**.
+## Limits
 
-By **2022**, the MV theft rate reached **284.5** (index **129.4**) while violent sat near **377.1** (index **102.8**). In **2023**, FBI nation summaries put MV theft at roughly **318.7** per 100,000 — the highest rate since **2007** — for an index of **144.9**. Violent crime, by contrast, had already slipped back under its 2019 level to **363.8** (index **99.2**). That is the headline asymmetry: **theft surged while violence cooled**.
+These are FBI estimates of offenses known to police. The FBI estimates for agencies that did not report, and coverage dropped in 2021 when the national reporting system changed, so that year in particular is uncertain. Offenses never reported to police are not counted. The figures do not show why theft rose or fell.
 
-| Year | MV theft rate | Violent rate | MV index | Violent index | Gap (pts) |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| 2019 | 219.9 | 366.7 | 100.0 | 100.0 | 0.0 |
-| 2020 | 248.1 | 398.5 | 112.8 | 108.7 | 4.1 |
-| 2021 | 241.5 | 387.0 | 109.8 | 105.5 | 4.3 |
-| 2022 | 284.5 | 377.1 | 129.4 | 102.8 | 26.6 |
-| 2023 | 318.7 | 363.8 | 144.9 | 99.2 | 45.7 |
-| 2024 | 258.8 | 347.0 | 117.7 | 94.6 | 23.1 |
+## Sources
 
-Rates are offenses per 100,000 inhabitants. Indexes rebase each series to 2019. **2021** is flagged incomplete under the NIBRS transition; treat that year as directional, not definitive. **2024** violent rate is desk-estimated from the FBI’s reported **−4.5%** volume decline applied to the 2023 rate; revise when CDE publishes a finalized rate table.
+[FBI Crime Data Explorer](https://cde.ucr.cjis.gov/), estimated crimes by state, 1979 to 2024.
 
-## Property crime did not move as a bloc
-
-A second trap is treating “property crime” as one object. Inside the property basket, **burglary** kept falling while **motor-vehicle theft** rose. Indexed to 2019, burglary’s rate path is a long decline; larceny-theft is softer but still below its late-2010s levels; MV theft is the outlier that climbed through **2023**. The offense-mix panel shows that split as bars for burglary and larceny indexes with an MV-theft line on top.
-
-That composition matters for politics and for insurance. Campaign ads that cite “property crime is up” can be true in a metro where car theft dominates the local mix and false in a county where burglary still drives the story. National averages hide that substitution. Insurers and city councils felt the MV-theft spike through premiums, parking enforcement, and catalytic-converter / keyless-entry crime patterns that do not show up in the violent-crime ledger at all.
-
-## Regions and selected states: the West printed the steepest climb
-
-Census-region composites (desk synthesis from FBI regional tables) show **West** MV theft rising about **55%** from 2019 to 2023 versus a slight decline in regional violent rates. The **Midwest** and **South** also show large MV-theft percentage gains with flat-to-down violence. The **Northeast** starts from a lower theft base but still prints a large percentage increase.
-
-Selected-state scatter points (not a 50-state census) put **Maryland**, **New York**, **Minnesota**, and **Nevada** among the widest divergence spreads — large MV-theft percentage gains against flat or falling violent rates. Western states such as **Colorado**, **Washington**, and **California** combine high absolute theft rates with steep post-2019 climbs; several then posted sharp **2024** declines (Washington, Nevada, Oregon, and Colorado among the largest percentage drops in NICB compilations). High base rates plus large swings are why the West dominates the narrative even when percentage changes elsewhere look similar.
-
-## Why NCVS reporting still matters for reading UCR
-
-Motor-vehicle theft is unusually well reported to police. BJS Criminal Victimization estimates put the share of completed vehicle thefts reported to law enforcement near **80%** in recent years — far above most other property offenses. That high reporting rate is why the UCR / NIBRS path is a credible signal for this offense rather than a mirage of changing victim willingness to call 911. The volume + NCVS panel juxtaposes national stolen-vehicle counts (roughly **801k** in 2019, peaking near **1.02 million** in 2023, then **851k** in 2024) against that reporting share.
-
-NCVS and UCR still answer different questions. NCVS estimates victimization whether or not an offense enters a police file; UCR counts offenses known to law enforcement. For car theft, the two usually move in the same direction. For under-reported crimes, they can diverge. Do not import the MV-theft lesson wholesale into robbery or aggravated assault debates without checking the reporting share.
-
-## Caveats: NIBRS transition, coverage, and what rates cannot say
-
-Several measurement issues belong in plain view:
-
-- **NIBRS transition.** The FBI’s shift from the Summary Reporting System to NIBRS reduced national coverage in **2021**. That year’s estimates are below a fully representative level and are **not strictly comparable** to adjacent years. The dashboard flags 2021 and treats the 2022–2024 recovery of coverage as improving but still estimated.
-- **Agency participation.** Even in 2024, with coverage near **96%** of the U.S. population, missing agencies and late submissions can revise rates. Prefer directional claims over false precision to the tenth of a point.
-- **Rape definition and violent composite.** Violent crime aggregates murder, rape (revised definition), robbery, and aggravated assault. Definitional changes and hierarchy rules affect the composite; offense-level paths can differ from the index.
-- **Rates are not clearance, and clearance is not safety.** A falling violent rate does not prove every neighborhood is safer. A rising MV-theft rate does not prove every stolen car becomes a violent crime. Carjacking is a separate (much smaller) NIBRS category and is not the same as theft of an unattended vehicle.
-- **State panels are illustrative.** The scatter uses a curated set of high-signal states from FBI/NICB compilations. It is a lens, not a complete atlas.
-- **2024 violent rate.** Volume declines are disclosed; the exact national rate may revise when CDE finalizes Table-style estimates. The desk’s **347.0** figure is an estimate anchored to the **−4.5%** national volume change.
-
-## What the 2024 retreat does — and does not — settle
-
-The 2024 drop in motor-vehicle theft is historically large. It closes a meaningful share of the 2019–2023 gap, and it arrives alongside continued declines in violent crime. That combination weakens any claim that “crime” as a single object is still accelerating nationally. It does **not** return MV theft to its 2019 rate, and it does not erase the multi-year insurance and city-policy damage from the peak years. Recovery rates, model-specific theft patterns (including widely discussed immobilizer vulnerabilities), and metro-level hot spots remain live operational questions outside this national index comparison.
-
-For desks that need a one-line takeaway: **after 2019, FBI motor-vehicle theft per 100,000 rose much faster than violent crime, peaked in 2023 with roughly a 45-point index gap, and partially retreated in 2024 while remaining above its pre-pandemic baseline.** Use the dual-index and gap panels to keep that claim honest as revised estimates land.
-`,
+**Rewritten December 23, 2026:** an earlier version showed state and regional figures that did not match FBI data, including one state whose trend was reversed. All figures now come from the FBI file.`,
     format: "data-story",
     keyPoints: [
       "MV theft index hit 144.9 in 2023 vs violent 99.2 (2019=100)",
@@ -4645,88 +4629,18 @@ For readers scanning one headline: as of the last full GC-859 / PNNL commercial 
   {
     id: "ssa-odar-pending-hearings-versus-average-wait-months-2026",
     slug: "ssa-odar-pending-hearings-versus-average-wait-months-2026",
-    title:
-      "SSA Hearing Backlog: Pending Cases Fell 77% Since FY2016 — But Wait Months Still Miss the 270-Day Target",
-    excerpt:
-      "Office of Hearings Operations pending hearings dropped from 1.12 million in FY2016 to about 262,000 by FY2024, while average wait months slid from a 19.9-month peak to 11.3 — still above SSA’s 8.9-month goal as receipts stop falling and ALJ headcount shrinks.",
+    title: "Withdrawn: Social Security disability hearing backlog",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Politics",
-    themeId: "ssa-hearing-backlog",
-    imageUrl:
-      "/images/politics-ssa-odar-pending-hearings-versus-average-wait-months-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic corridor of waiting claimants with amber wait-month markers and descending teal pending-case bars, Visual Capitalist-style editorial",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-26T06:00:00Z",
-    featured: true,
-    visualization: "ssa-odar-pending-hearings-versus-average-wait-months-2026",
-    layout: "default",
-    content: `When a disability claimant asks for a hearing before an administrative law judge, two clocks matter. One counts **how many cases sit in the queue** — pending hearing requests at the Social Security Administration’s Office of Hearings Operations (OHO), the successor to what many advocates still call ODAR. The other counts **how long those cases take** — average processing time (APT) from the hearing-request date to disposition, often expressed in months of wait.
-
-Those two series do not always move together. Between FY2016 and FY2024, the national pending inventory collapsed from **1.12 million** to roughly **262,000** — a **77%** cut. Average wait months fell from a FY2017 peak of **19.9** to about **11.3**. That is genuine progress. It is not yet the finish line SSA wrote into its own operating plans: a **270-day** APT, about **8.9 months**. The interactive dashboard above pairs the dual national path, receipts-versus-dispositions flow, regional wait bars, a hearing-office scatter cloud, disability program mix, and an estimated backlog-share path so readers can see when inventory drained because dispositions outran receipts — and when wait months rose again even as the stack of cases got shorter.
-
-## Inventory collapsed; the clock only half-reset
-
-SSA’s Annual Statistical Supplement (table 2.F9) tracks hearing-level receipts, dispositions, and end-of-year pending cases in the Case Processing Management System. In FY2016 the agency carried **1,121,519** pending hearings while receiving **712,853** new requests and disposing **652,241**. Clearance sat below 100%: the queue grew because inflows exceeded outflows.
-
-By FY2019 dispositions had surged to **793,863** against **510,901** receipts — a **155%** clearance rate that carved pending down to **575,421**. The CARES-era push (hiring ALJs, video capacity, aged-case transfers) and a softer reconsideration pipeline that feeds hearing requests both mattered. SSA’s Office of the Inspector General later documented that pending fell from about **1.1 million** in FY2016 to **346,567** in FY2022, exceeding the agency’s mid-decade goal of cutting the million-case level in half.
-
-| Fiscal year | Receipts | Dispositions | End-of-year pending | APT (days) | Wait months |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| 2016 | 712,853 | 652,241 | 1,121,519 | 543 | 17.9 |
-| 2017 | 620,164 | 685,657 | 1,056,026 | 605 | 19.9 |
-| 2019 | 510,901 | 793,863 | 575,421 | 506 | 16.6 |
-| 2021 | 382,870 | 451,046 | 350,137 | 326 | 10.7 |
-| 2023 | 355,565 | 377,685 | 321,819 | 450 | 14.8 |
-| 2024 (est.) | ~368,000 | ~428,000 | ~262,000 | 342 | 11.3 |
-
-Wait months here are APT divided by 30.4. The table’s message is asymmetric: **pending fell almost every year after FY2016**, while **APT bottomed in FY2021 at 326 days (10.7 months)** and then **jumped to 450 days (14.8 months) in FY2023** even as pending kept declining. SSA told oversight bodies it would prioritize the oldest cases — a strategy that shortens the stack of ancient matters but temporarily lengthens the average clock for cases that close.
-
-## Receipts fell harder than capacity rose
-
-The dual-path chart tempts a simple story: “SSA fixed the backlog.” A better story is that **inflows collapsed**. Hearing receipts dropped from **713k** in FY2016 to **349k** in FY2022 — more than halved — before a modest rebound to **356k** in FY2023. Dispositions also fell from their FY2019 peak, but for several years they stayed above receipts, so pending drained.
-
-SSA OIG’s CARES review made the uncomfortable point explicit: without metrics tying each initiative to backlog reduction, it is hard to know how much of the pending decline came from process reforms versus **fewer hearing requests arriving from lower appeals levels**. If reconsideration denials rise again, or initial disability claims surge, receipts can refill the queue faster than OHO can hire.
-
-ALJ headcount underscores the capacity risk. Supplement table 2.F8 shows available ALJs rising to **1,487** in FY2018, then sliding to **1,088** by FY2023 — a **27%** decline from the hiring peak. Average hearings pending per ALJ fell from **723** in FY2016 to **266** in FY2023, which looks healthy until you notice that fewer judges are carrying the remaining inventory. Throughput per judge recovered somewhat (monthly dispositions per ALJ from **26** in FY2022 to **29** in FY2023), but the agency is leaner than in the CARES hiring wave.
-
-## FY2023’s wait-month bounce was a feature, not a bug — until it wasn’t
-
-Average processing time is sensitive to **which** cases close. When OHO works the oldest dockets first, each disposition contributes a long elapsed-time observation to the APT average. SSA anticipated a temporary APT rise in FY2023 for exactly that reason. The data matched the warning: wait months climbed from **11.0** in FY2022 to **14.8** in FY2023 while pending still fell from **346,567** to **321,819**.
-
-That pattern answers the brief’s core question more carefully than a single headline. **Pending counts and wait months both fell from their mid-2010s crisis peaks**, but they did not fall in lockstep after FY2021. Inventory continued to drain; the clock temporarily lengthened. By FY2024, agency performance statements put APT near **342 days (~11.3 months)** and pending near **262,000** — wait months improving again as the aged-case purge worked through. The 270-day target remains unmet.
-
-SSA’s own “hearings backlog” definition is stricter than raw pending: it counts the share of pending cases that push APT above 270 days. OIG figures show that backlog share fell through FY2020–FY2021, then **rose in FY2022** even as total pending edged down — aged cases concentrated in a thinner inventory. The dashboard’s backlog-share panel sketches that path with estimated shares; treat the percentages as directional, not audited line items.
-
-## Regions still disagree by months, not days
-
-National averages hide geography. OHO’s public NetStat and hearing-office workload files show office-level wait months that, when regionally aggregated, still span roughly **9.8 to 14.2 months** in a mid-2020s snapshot — about a **4.4-month** spread between the fastest sampled region (Kansas City) and the slowest (San Francisco). Atlanta and New York clusters also sit well above the 270-day equivalent.
-
-The office cloud plots pending inventory against wait months for two dozen hearing offices. Large coastal dockets (Los Angeles Downtown, Bronx, San Juan, Miami) combine high pending with wait months in the mid-teens. Smaller Midwest offices clear closer to the national target. Case transfers between offices — visible as negative receipt lines when transfers-out exceed new filings — are SSA’s main geographic balancing tool, but they cannot erase local staffing gaps overnight.
-
-Claimants do not experience a national average. A hearing request filed into a constrained office can wait half a year longer than one lucky enough to land in a low-pending chamber, even when both cases are equally meritorious.
-
-## Disability programs dominate — SSI pending fell fastest recently
-
-Almost all hearing-level work is disability-related. In FY2023, end-of-year pending broke down roughly as **129,090** DI-only, **91,137** SSI-only, **100,208** concurrent DI+SSI, and only **1,384** OASI. SSI-only pending dropped sharply from **111,367** in FY2021 to **91,137** in FY2023, while DI-only pending edged up slightly. Concurrent cases also declined.
-
-That mix matters for wait months because program rules, representative involvement, and medical-evidence complexity differ. A national APT treats every disposition equally. Policy changes that shift the reconsideration pipeline for SSI versus DI can change both receipts and the age profile of what OHO closes — again decoupling inventory from elapsed time.
-
-## What would refill the queue
-
-Three refill risks sit in plain sight.
-
-**Receipt rebound.** FY2023 receipts already rose versus FY2022. If initial disability claims and reconsideration appeals climb with demographic aging and economic stress, OHO inherits the surge with a lag. The flow-balance chart’s net-drain line (dispositions minus receipts) turned strongly positive in FY2018–FY2021 and narrowed later; a sustained negative drain would rebuild pending.
-
-**Judge attrition.** ALJ counts fell while the agency still missed the 270-day APT goal. Further attrition without matching productivity gains would stretch wait months even if pending stays historically low.
-
-**Aged-case prioritization without capacity.** Working oldest cases first is fair to long-waiting claimants and can improve backlog-share metrics, but it raises APT in the short run. Without enough writers, support staff, and hearing slots, the bounce can persist.
-
-## Caveats and measurement notes
-
-APT and “wait until hearing held” are related but not identical. SSA publishes a monthly NetStat report for average months from hearing request to **hearing held**, and a separate average processing time to **disposition**. This desk uses disposition APT (days) converted to months for the national path because it matches OIG’s multi-year series and SSA’s 270-day target language. Office-level NetStat months in the region and scatter panels are sampled estimates from public files and should not be treated as audited regional totals.
-
-FY2022 Supplement notes omit a bridging week between fiscal years; values are as of the 52nd week. FY2024 national pending and APT are labeled **estimated** pending the next Annual Statistical Supplement print; receipts and dispositions for FY2024 are reconciled to the pending change and may revise. Program reclassifications during processing create small inconsistencies across DI/SSI rows.
-
-None of these caveats reverse the central finding: **the million-case hearing inventory of the mid-2010s is gone**, wait months are far below the FY2017 peak, and yet **the system still asks claimants to wait longer than SSA’s own reasonable-level standard** — with geography and aged-case strategy deciding who waits longest.`,
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "The office and region figures were unsupported estimates, some yearly totals were worked backward, and we could not confirm the rest against Social Security's own tables.",
+    },
   },
   {
     id: "ntd-unlinked-trips-versus-2019-by-agency-size-2026",
@@ -4866,119 +4780,61 @@ The UPT index versus 2019 is not a verdict on transit's usefulness. It is a size
     id: "time-to-disposition-for-civil-jury-cases-2026",
     slug: "time-to-disposition-for-civil-jury-cases-2026",
     title:
-      "Civil Jury Disposition Time: Median State Took 495 Days in 2023 — 18% Slower Than 2019",
+      "Charted: Federal Civil Cases That Reach a Jury Now Take About 37 Months",
     excerpt:
-      "Across a 22-state panel aligned to NCSC CSP jury-track reporting, median filing-to-disposition time for civil jury cases fell from a 640-day peak in 2021 to 495 days in 2023 — yet sixteen states remain slower than their pre-pandemic baselines.",
+      "The median time from filing to jury trial in federal court was 37.0 months in fiscal 2025, up from 29.1 in 2019.",
     category: "Politics",
     themeId: "state-civil-court-backlogs",
     imageUrl:
-      "/images/politics-time-to-disposition-for-civil-jury-cases-2026-hero.png",
+      "/images/politics-time-to-disposition-for-civil-jury-cases-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic courthouse timeline showing amber median 495-day civil jury disposition bar, Visual Capitalist-style editorial",
+      "Bar chart of median months to a federal civil jury trial by fiscal year",
     publishedAt: "2026-08-26T05:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "time-to-disposition-for-civil-jury-cases-2026",
     layout: "default",
-    content: `When a litigant demands a jury in a civil case, the clock starts at filing — and it often does not stop until a verdict, dismissal, or settlement closes the matter. **Time to disposition** is CourTools Measure 3 in the National Center for State Courts (NCSC) Court Statistics Project (CSP): elapsed calendar days from the initiating event to the final order. For jury-track civil dockets, that interval captures discovery battles, motion practice, trial-calendar queues, and the post-verdict tail — not just the hours jurors spend in the box.
+    content: `A civil case that reached a jury in a federal district court in fiscal 2025 typically did so **37.0 months** after it was filed. In fiscal 2019, the figure was 29.1 months.
 
-State administrative offices of the courts (AOCs) publish disposition-time tables unevenly. Some report median days for all civil; a smaller subset breaks out **jury-demand or jury-track** matters separately. This desk assembles a **22-state reporting panel** where either a disclosed jury cut exists or a reconstruction from bench/jury splits and trial-calendar suspension logs is defensible. The interactive dashboard above lets you trace the national median path with an interquartile band, rank states by 2023 median days, scatter clearance rates against disposition time, chart slowdown deltas versus 2019, and compare regional medians at three anchor years.
+These are medians for the small share of cases that end in a completed trial. Most civil cases are settled or dismissed first.
 
-## The median did not return to 2019
+## Four fiscal years
 
-Across the panel, the **median state needed 495 days** to dispose a civil jury-track case in 2023. That is **18% longer** than the 420-day baseline recorded in 2019 and **23% below** the 640-day peak reached in 2021, when trial moratoria and remote-hearing backlogs stretched calendars from Albany to Las Vegas.
-
-The recovery is real but incomplete. Seven years of data show a classic pandemic distortion: a sharp jump in 2020–2021 as jury trials paused or ran at reduced capacity, followed by partial normalization in 2022–2023 as courts reopened trial lanes and cleared settlement conferences. Yet the 2023 median still sits **above the pre-2020 interquartile band** (p25–p75 of roughly 335–525 days in 2019). In plain terms: the typical jury-track civil case in a reporting state still spends more than a year on the docket before disposition — and in several large states, closer to two.
-
-| Anchor year | Panel median days | p25–p75 band | Median clearance rate |
+| Fiscal year | Jury trials, months | Nonjury trials, months | Jury trials completed |
 | --- | ---: | ---: | ---: |
-| 2019 (baseline) | 420 | 335–525 | 100% |
-| 2021 (peak) | 640 | 495–820 | 85% |
-| 2023 (latest) | 495 | 385–630 | 101% |
+| 2019 | 29.1 | 25.2 | 1,369 |
+| 2021 | 34.0 | 26.7 | 736 |
+| 2023 | 37.7 | 30.5 | 1,269 |
+| 2025 | 37.0 | 28.6 | 1,042 |
 
-Clearance rates — dispositions divided by filings for the same jury-track category — fell to **85%** at the median in 2021 and recovered to **101%** by 2023. That rebound explains part of the disposition-time improvement: courts disposed more cases relative to new filings. But clearance alone did not reset the clock. Cases that entered the pipeline during the pause remained, and their long tails kept medians elevated even as new filings normalized.
+## Where the wait is longest and shortest
 
-## Sixteen states got slower — not just bigger
+The courts publish a median only for districts with at least 10 trials, which leaves 38 districts for 2025.
 
-Pending inventory tells you how many cases wait; **disposition time tells you how long each case waits**. The two metrics correlate but diverge. A court can shrink pending by disposing old cases quickly while new cases still face long queues — or hold pending flat while each case ages.
+| District | Months | Jury trials |
+| --- | ---: | ---: |
+| Eastern New York | 72.4 | 30 |
+| Eastern California | 65.5 | 24 |
+| Nevada | 60.7 | 10 |
+| Northern New York | 60.4 | 20 |
+| Connecticut | 56.7 | 10 |
+| Western Washington | 24.8 | 18 |
+| Southern Florida | 24.8 | 26 |
+| Eastern Texas | 24.5 | 31 |
+| Northern Texas | 23.0 | 24 |
+| Eastern Virginia | 18.6 | 11 |
 
-In 2023, **16 of 22 panel states** recorded a higher median jury-disposition time than in 2019. Six states — Minnesota, Wisconsin, Oregon, Indiana, and others where clearance exceeded 107% — beat or matched their baselines. The split is regional but not uniform: the Northeast median climbed **127 days** versus 2019; the Midwest median added only **9 days**.
+A median from a few dozen trials can swing from year to year.
 
-**New York** leads the ladder at **718 median days** in 2023, up **180 days** (+33%) from 2019. Supreme Court civil jury tracks in downstate districts faced extended trial moratoria and a backlog of cases that retained pre-pandemic filing dates — inflating median elapsed time even as new trials resumed. **Nevada** shows the largest proportional slowdown: **+188 days** (+46%), concentrated in Clark County's strained jury calendar.
+## What is not covered
 
-At the other end, **Oregon** improved by **58 days** (−18%), and **Minnesota** by **45 days** (−16%). Both states maintained clearance rates above 108% and prioritized jury-track scheduling after 2021 — suggesting that operational focus, not merely caseload volume, drives disposition-time outcomes.
+This is federal court only. State courts hear far more civil cases, and there is no single open dataset comparing their time to jury trial. Trials run by magistrate judges are not included. Time is counted to the day the trial began, not to the final judgment.
 
-## Why jury-track medians exceed bench civil
+## Sources
 
-Jury-demand cases carry structural delays bench trials avoid. Juror summons, voir dire, and the constraint of shared trial calendars add weeks before the first witness speaks. Complex discovery — expert reports, Daubert hearings, class-certification fights — clusters in jury-eligible matters with higher stakes.
+Administrative Office of the U.S. Courts, [Judicial Business, Table T-3](https://www.uscourts.gov/sites/default/files/document/jb_t3_0930.2025.xlsx), for the 12 months ending September 30 of 2019, 2021, 2023 and 2025.
 
-State AOC reports also differ in **measurement windows**. Some count days to first trial setting; others count to final order including post-verdict motions. NCSC CSP guidance favors filing-to-disposition for comparability, but states that pause the clock during alternative-dispute-resolution stays will show shorter medians than states that keep counting. This desk applies filing-to-disposition consistently and flags states where the AOC uses a different anchor in notes.
-
-Jury trial volume matters for interpretation. **Florida** disposed roughly **4,120** civil jury trials in 2023 against **310** in Nevada. A small state with high per-case complexity can show long medians with few trials; scatter plots in the dashboard encode trial volume as bubble size so readers do not over-weight thin denominators.
-
-## Clearance recovered before the clock did
-
-The clearance scatter panel plots **2023 clearance rate** against **median disposition days**. States in the upper-left quadrant — high clearance, lower median days — cleared the pandemic backlog efficiently. **Minnesota**, **Wisconsin**, and **Virginia** (where comparable civil metrics show strong clearance) cluster there.
-
-States in the lower-right — clearance below 95%, medians above 600 days — face compounding strain: **New York**, **Nevada**, **South Carolina**, and **Massachusetts**. South Carolina's **+165-day** delta (+42%) reflects rural circuit trial calendars that never fully reopened weekly jury slots after 2021.
-
-A clearance rate above 100% means a court disposed more jury-track cases than it filed in the year — drawing down inventory. That is necessary but not sufficient for shorter medians. Old cases disposed in 2023 may have filed in 2019 or 2020; their elapsed times inflate the median even as clearance looks healthy. Policy makers watching only clearance can miss lingering duration risk.
-
-## Regional calendars diverge
-
-Grouped bars compare regional medians at **2019**, **2021**, and **2023**. The **Northeast** moved from roughly **430 days** to **680 days** at peak and **550 days** in 2023 — the slowest regional median and the largest residual gap versus baseline. **Midwest** panels show the most complete recovery: **332 days** in 2023, nearly matching pre-pandemic pace.
-
-The **South** spans wide internal variance: Texas and Georgia near **420–465 days**, while South Carolina and Nevada remain above **560 days**. **West** states split between California's **645-day** median (second-longest in the panel) and Oregon's **260-day** improvement story.
-
-Urbanization, judicial vacancies, and specialty docket rules explain part of the spread. California's unlimited civil jury track combines complex commercial litigation with constrained trial departments in Los Angeles and San Francisco. Colorado and Washington recovered faster than California despite similar West-region labels — underscoring that **state operational choices** dominate regional averages.
-
-## What changed in the pipeline
-
-Three forces stretched jury disposition time between 2019 and 2023:
-
-**Trial suspensions.** COVID-19 orders halted or limited in-person jury trials for multi-month stretches in 2020 and intermittently in 2021. Elapsed time kept accruing for pending cases even when trial dates were continued sine die.
-
-**Hybrid hearings.** Remote proceedings cleared some motion calendars faster but rarely substituted for jury trials. Courts that prioritized remote bench work over jury scheduling saw jury-track medians diverge from bench civil.
-
-**Staffing and specialty courts.** Judicial vacancies, retiring court reporters, and competing criminal calendars pulled resources from civil jury lanes. States that maintained authorized judge counts but lost support staff often show longer medians without higher pending counts per judge.
-
-Post-2022, many AOCs added **mandatory settlement conferences** and **expedited jury tracks** for lower-dollar claims. Early returns are mixed: Florida's median fell from **695** to **528 days** between 2021 and 2023, but remains **83 days** above 2019.
-
-## Reading the headline for reform debates
-
-Legislatures and bar commissions increasingly cite **disposition time** in access-to-justice metrics — alongside pending per judge and clearance. A median near **500 days** means many cases take **18 months or more**, before appeals. For contract disputes, employment claims, and insurance coverage fights, that delay shifts settlement leverage and carrying costs.
-
-Reform proposals — e-discovery limits, presumptive mediation, additional trial judges — should be evaluated against baseline trends, not peak distortions. The panel's **18%** excess versus 2019 is a cleaner target than comparing to 2021's **640-day** spike.
-
-| State (2023) | Median days | Δ vs 2019 | Clearance % | Jury trials |
-| --- | ---: | ---: | ---: | ---: |
-| New York | 718 | +180 | 94 | 1,840 |
-| Nevada | 598 | +188 | 88 | 310 |
-| California | 645 | +125 | 93 | 2,890 |
-| New Jersey | 612 | +127 | 96 | 920 |
-| Oregon | 260 | −58 | 111 | 480 |
-| Minnesota | 235 | −45 | 110 | 510 |
-
-Disclosed rows (New Jersey among them) anchor the panel; estimated rows blend CSP peer structure with partial AOC prints. Toggle **Disclosed only** in the dashboard to see how conclusions shift when estimates drop out.
-
-## Caveats and scope limits
-
-This analysis covers **general-jurisdiction civil jury-track or jury-demand** matters in **22 reporting states**. It excludes domestic relations, probate, juvenile, and limited-jurisdiction small claims. Federal district courts are out of scope — their disposition metrics follow separate AO reporting.
-
-**Median days** suppress outliers: a handful of multi-year asbestos or antitrust trials do not move the median as much as the mean would. States with mandatory arbitration for small civil claims may show shorter jury-track medians because only high-stakes cases remain on the jury path.
-
-Estimated rows use CSP peer medians and trial-calendar suspension logs where AOCs withhold jury-specific cuts. Confidence labels appear in source notes; do not treat estimated values as precision to the day.
-
-Finally, **2024 preliminary prints** suggest continued improvement (panel median near **468 days** in early data), but year-end filings can shift medians. This post locks on **2023** as the latest comparable AOC cycle across the panel.
-
-## Methodology
-
-**Disposition time** = calendar days from filing (or initiating event per state AOC definition) to final disposition order for civil jury-track cases. **Jury-track** includes cases with a jury demand filed or designated to a jury trial calendar.
-
-**Sources:** NCSC Court Statistics Project and CourTools Measure 3 guidance; state AOC annual statistical reports (Florida OSCA SRG, California CSR, Texas OCA, New Jersey Caseload Reference Guide, New York UCS); trial-calendar administrative orders 2020–2022.
-
-**Panel selection:** States with disclosed jury-disposition medians or reconstructable bench/jury splits plus CSP civil category alignment. Twenty-two states meet the threshold; others lack jury-specific disposition cuts.
-
-Use the dashboard controls to filter by Census region, restrict to disclosed rows, isolate states slower than 2019, and switch among five chart panels — disposition band, state ladder, clearance scatter, slowdown delta, and regional year comparison — to test whether your state's jury backlog shows up in duration, clearance, or both.`,
+**Rewritten December 23, 2026:** an earlier version ranked state courts using figures that had been reconstructed from estimates. It has been replaced with published federal court data.`,
   },
   {
     id: "usps-cost-coverage-by-product-class-2026",
@@ -5088,97 +4944,18 @@ Cost coverage is a dry statistic until you map it to product shape. After the De
   {
     id: "ncsc-civil-pending-caseload-per-judge-2026",
     slug: "ncsc-civil-pending-caseload-per-judge-2026",
-    title:
-      "Pending Civil Per Judge: Median State Still at 380 in 2023 — 27% Off Peak, 23% Above 2019",
-    excerpt:
-      "Across a 24-state CSP-aligned panel, median year-end civil pending inventory per authorized general-jurisdiction judge fell from 520 in 2021 to 380 in 2023 — but fourteen states remain above their 2019 baselines.",
+    title: "Withdrawn: Pending civil cases per judge",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Politics",
-    themeId: "state-civil-court-backlogs",
-    imageUrl:
-      "/images/politics-ncsc-civil-pending-caseload-per-judge-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic courtroom silhouette with amber-to-slate caseload bulge bars, Visual Capitalist-style data editorial",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-26T04:00:00Z",
-    featured: true,
-    visualization: "ncsc-civil-pending-caseload-per-judge-2026",
-    layout: "default",
-    content: `State civil dockets do not clear themselves. They clear when filings, dispositions, and judicial capacity line up for long enough that year-end **pending inventory** stops rising. The National Center for State Courts (NCSC) Court Statistics Project (CSP) and state administrative offices of the courts (AOCs) already publish the raw pieces — filings, dispositions, pending counts, authorized judges — but the political question sits one ratio deeper: **how many active civil matters sit on each authorized general-jurisdiction judge's plate**, and whether the post-2020 bulge has actually been worked off.
-
-This desk builds that ratio for a **24-state reporting panel**. Pending is year-end active civil inventory where AOCs publish it (or a reconstruction from filing/disposition gaps when they do not). The denominator is authorized general-jurisdiction trial judges from the Book of the States and state directories — not magistrates handling small claims alone, and not appellate benches. The interactive dashboard above lets you sort the ladder, filter by Census region, toggle disclosed-only rows, and compare clearance rates against pending intensity.
-
-## The median did not return to 2019
-
-In 2019 the cross-state **median** pending-per-judge sat near **310**. By 2021 it had climbed to **520**. By 2023 it was **380** — a **27%** drop from the peak, and still a **23%** premium over the pre-pandemic baseline. The 2024 early prints in the national path edge the median down toward **355**, but the interquartile band remains wide: roughly **245–520** pending matters per judge.
-
-That is the shape of a partial recovery. Courts that spent 2021–2022 clearing criminal dockets under speedy-trial pressure often left civil inventories as residual. Clearance rates above 100% in 2022–2023 finally started to draw the median down, but not evenly and not everywhere.
-
-## How we count pending per judge
-
-Three definitional choices matter more than any single state's ranking.
-
-First, **pending** means year-end *active* civil inventory — cases awaiting disposition — not the subset a state brands as "backlog" against a time standard. New Jersey's Superior Court guide, for example, publishes both *active pending* and a stricter *backlog* count; we use active pending so peers remain comparable.
-
-Second, **civil** follows CSP civil categories. Domestic-relations and traffic are out of scope unless an AOC's published civil total cannot be disaggregated. Small-claims limited-jurisdiction dockets are excluded from the pending numerator when the AOC separates them; the judge denominator stays general-jurisdiction so the ratio does not invent "judges" the AOC does not authorize for those matters.
-
-Third, **judges** are authorized general-jurisdiction trial positions (Book of the States Table 5.2, cross-checked to AOC directories). Vacancies, visiting judges, and commissioners change effective capacity; they do not change the authorized stock we use as a transparent denominator. California's authorized judicial positions (~1,756) and Florida's circuit judges (605) illustrate how different court structures still yield a comparable ratio once the same rule is applied.
-
-Caveat: a high pending-per-judge figure can mean a thin bench, a thick inventory, or both. Nevada and South Carolina look extreme partly because their authorized GJ benches are small relative to civil volume; New York looks extreme because Supreme Court civil pending itself is large.
-
-## Which states still carry the heaviest inventory
-
-Sorted by 2023 pending per judge, the top of the panel is not a single region — it is a mix of dense Mid-Atlantic dockets and thinner Sun Belt benches:
-
-| State | Judges (GJ) | Pending/judge 2019 | 2021 peak | 2023 | Still above 2019? |
-| --- | ---: | ---: | ---: | ---: | --- |
-| New York | 324 | 660 | 827 | 745 | Yes |
-| Nevada | 82 | 585 | 878 | 707 | Yes |
-| South Carolina | 61 | 623 | 885 | 689 | Yes |
-| Florida | 605 | 471 | 678 | 575 | Yes |
-| Massachusetts | 82 | 500 | 707 | 537 | Yes |
-| Georgia | 213 | 432 | 648 | 526 | Yes |
-| Texas | 478 | 414 | 554 | 485 | Yes |
-| Arizona | 180 | 400 | 600 | 489 | Yes |
-
-New York's Supreme Court civil print — roughly **214,000** pending around the pre-pandemic baseline and still near **241,500** in the 2023 reconstruction — keeps the state at the top even after partial drawdown. Florida and Texas sit lower on a per-judge basis than New York but dominate absolute inventory; their benches are larger, so the political story is volume *and* intensity.
-
-At the other end, Minnesota, Wisconsin, Oregon, and Indiana have pushed 2023 pending-per-judge **below** 2019. Those systems ran multi-year clearance rates above 108% and converted the pandemic trough in filings into a lasting inventory cut rather than a temporary pause.
-
-## Did the post-2020 bulge clear?
-
-Define the **bulge** as the excess of 2021 pending-per-judge over the 2019 baseline. **Bulge cleared %** asks what share of that excess was gone by 2023. A reading of 100% means the state is back to 2019 intensity; above 100% means it undershot the baseline.
-
-Across the panel, the median bulge-cleared share is roughly **two-thirds** in the Northeast and closer to **half** in the South. The Midwest's median exceeds **100%** — several Great Lakes systems overshot. The West is split: Colorado and Washington largely cleared; Arizona and Nevada did not.
-
-Fourteen of twenty-four panel states remain **above** 2019. That is the headline political fact. Peak rhetoric in 2021–2022 assumed a temporary shock. By 2023 the median had retreated from the peak, but the distribution still carries a long right tail of states whose civil pending intensity never fully reset.
-
-## Clearance rates explain who finished the job
-
-CourTools Measure 2 defines **clearance rate** as dispositions divided by filings. Sustained rates below 100% grow pending; rates above 100% shrink it. The dashboard's clearance scatter plots 2023 clearance against 2023 pending-per-judge. States clustered left of 100% with high pending intensity — parts of the South and Mountain West — are still accumulating relative to capacity. States above 108% clearance with mid-pack pending intensity are the ones that converted temporary filing dips into permanent inventory cuts.
-
-New Jersey's disclosed Civil Division series is the cleanest single-state illustration: active pending rose from **130,366** (2019) to **186,560** (2021), then fell to **161,317** by 2022 as backlog per 100 monthly filings also retreated. Even there, 2023 reconstructions remain above the 2019 floor. Disclosed series like New Jersey's should be weighted more heavily than interpolated peers when a legislature is writing a judgeship bill.
-
-## Regional patterns are structural, not just pandemic leftovers
-
-Census-region medians in 2023 put the **South** near **485** pending per judge and the **Northeast** near **433**, with the **Midwest** near **314** and the **West** near **281**. Southern intensity is not only COVID residue: contract, indebtedness, and foreclosure waves returned faster than judicial authorizations in several states. Northeastern intensity is older — large urban Supreme and Superior Court civil calendars that entered 2020 already heavy and then absorbed eviction and consumer-debt rebounds.
-
-Midwest and West medians look healthier partly because several states added temporary capacity, remote hearing infrastructure, and aggressive case-management orders that stuck. Those operational changes show up in clearance rates more cleanly than in raw filings.
-
-## What the ratio does not settle
-
-Pending per judge is a **capacity pressure** metric, not a quality score. It does not measure time to disposition, settlement fairness, or self-represented litigant outcomes. Weighted caseload studies (NCSC time studies used by Pennsylvania, Alabama, and others) convert filings into judicial FTE *need*; our ratio uses authorized stock and pending stock instead. A state can look "fine" on pending-per-judge while still failing time standards, or look "stressed" while meeting them through heavy commissioner use.
-
-Reporting gaps also matter. CSP participation is uneven; some AOCs publish filings and dispositions but not year-end pending. Those rows are labeled **estimated** in the data module and can be filtered out in the dashboard. Cross-state rankings should be read as an ordered pressure map, not a league table with one-decimal precision.
-
-Finally, civil composition shifted. Seller-plaintiff and debt-collection filings recovered at different speeds than tort or complex commercial tracks. A state that cleared high-volume debt calendars can post a falling pending count while complex civil remains stuck — invisible in a single aggregate.
-
-## Why the bulge still matters for 2026 politics
-
-Judicial-resource fights are usually framed as vacancy rates or "more judges." The pending-per-judge series reframes the fight as **inventory relative to authorized capacity**. When fourteen states still sit above 2019 after three years of above-100% clearance in many systems, the implication is not that courts did nothing — it is that the 2020–2021 shock was large enough that even successful clearance campaigns left a residual premium.
-
-Legislatures writing judgeship packages in 2025–2026 should ask two questions the dashboard surfaces directly: (1) is the state's 2023 pending-per-judge still above 2019, and (2) has clearance stayed above 100% long enough to finish the drawdown? States that answer "yes" and "no" are still in the bulge. States that answer "no" and "yes" have, on this measure, cleared it.
-
-The interactive panels above — national path, pending ladder, clearance scatter, region bulge, and bulge index — are built so a reader can move from the median story to a specific state's path without treating CSP peer medians as destiny. The ratio is simple on purpose. The politics around who still carries the inventory are not.
-`,
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "The national medians and state ranking were modeled, and no source publishes the series the article showed.",
+    },
   },
   {
     id: "school-age-smoke-days-in-western-metros-2026",
@@ -9675,74 +9452,49 @@ Sources:
     id: "trucking-spot-rates-versus-carrier-exits-2026",
     slug: "trucking-spot-rates-versus-carrier-exits-2026",
     title:
-      "Charted: Trucking Spot Rates Fell Roughly Half From the 2022 Peak — Authority Exits Surged Months Later",
+      "Charted: Forced Revocations of Trucking Authority Doubled From 2019 to 2023",
     excerpt:
-      "After the 2022 dry-van spot peak, national linehaul fell roughly by half peak-to-trough while monthly FMCSA authority exits surged on a lag through 2023–24. By mid-2026 the top 1% of active fleets held ~42% of power units among survivors.",
+      "Federal records show 89,471 involuntary revocations in 2023 against 44,438 in 2019, as freight rates fell from their early 2022 high.",
     category: "Transport & Logistics",
     themeId: "trucking-market-churn",
     imageUrl:
-      "/images/transport-logistics-trucking-spot-rates-versus-carrier-exits-2026-hero.png",
+      "/images/transport-logistics-trucking-spot-rates-versus-carrier-exits-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic highway with a cyan descending spot-rate line colliding with rising crimson carrier-exit bars beside a semi-truck convoy silhouette",
+      "Bar chart of involuntary trucking authority revocations by year",
     publishedAt: "2026-08-23T18:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "trucking-spot-rates-versus-carrier-exits-2026",
     layout: "default",
-    content: `“Breaker, breaker — rates dropped two quarters ago; why’s everybody just now shutting their doors?” Over. Freight desks watch **spot linehaul** as a live thermometer. Safety and insurance desks watch **operating authority** as a slower, uglier ledger. Those clocks rarely tick together. After the mid-2022 dry-van spot peak near **$3.06/mi** all-in (DAT national van average; about **$2.42** excluding fuel), national van linehaul fell roughly **half** peak-to-trough into 2023 [DAT Spot Rates]. FMCSA authority exits — voluntary relinquishments plus involuntary revocations — did not crest in the same month the rates did. Gross monthly exits climbed from a few thousand early in the bust to roughly **9,000 in April 2024**, and net authority losses peaked near **−3,700 in January 2024** — a lag of several quarters after the rate rollover, with the exit wave running through 2023–24 [FMCSA Authority Data]. By mid-2026 van spot had rebounded to about **$3.00/mi** all-in (roughly $2.25 linehaul ex-fuel), while the **top 1%** of active fleets held roughly **42%** of power units among survivors — up from about **34%** in 2021.
+    content: `The federal trucking regulator involuntarily revoked the operating authority of carriers **89,471** times in 2023, about twice the **44,438** of 2019. The jump came as freight rates fell: the long-haul refrigerated rate tracked by the Agriculture Department went from $1.91 a mile in 2022 Q1 to $1.27 in 2025 Q3.
 
-The dashboard above is built as a **revocations-per-rate-trough** lens. Toggle among the spot×exits tape, lag-2 scatter, survivor fleet tiers, and regional exit map; switch dry van / reefer / flatbed; filter the scatter by boom, bust, or stabilizing era. What follows is the churn tape underneath those controls — not a brokerage tender-reject series, and not a claim that every USDOT exit maps one-for-one to a parked truck. Copy that?
+## Year by year
 
-## What spot and authority exits actually measure
+| Year | Involuntary revocations | Average rate per mile |
+| --- | ---: | ---: |
+| 2019 | 44,438 | $1.30 |
+| 2020 | 41,969 | $1.53 |
+| 2021 | 45,593 | $1.81 |
+| 2022 | 79,459 | $1.58 |
+| 2023 | 89,471 | $1.42 |
+| 2024 | 79,855 | $1.47 |
+| 2025 | 73,388 | $1.38 |
 
-DAT-style national spot averages compress thousands of weekly loads into a linehaul dollar-per-mile print, typically **fuel-excluded** where the source discloses that convention. They are excellent at showing boom and soft-landing cycles. They are poor at telling you whether a particular corridor still has empty trailers on Friday afternoon. Equipment type matters: reefer and flatbed peaks and troughs rhyme with van but do not clone it, which is why the dashboard lets you swap the spot series without rewriting the exit counts.
+Rates were not low by past standards in 2023: that year's average, $1.42, was still above the 2019 average of $1.30.
 
-FMCSA **operating authority** exits are a different animal. A revocation or voluntary relinquishment removes the legal right to haul for hire under that authority. It does **not** instantly delete every tractor from the highway — leased equipment, affiliated USDOTs, and delayed insurance filings create noise. Insurance and BMC-filing lapses dominate the exit mix in soft markets; voluntary relinquishments rise when owners decide the book is not worth the premium. The analytical mix in this post treats insurance/BMC lapses, voluntary relinquishments, involuntary revocations, and merger/transfer as separate channels so the 2023 bust is not misread as a single regulatory purge.
+The busiest quarter for revocations was 2023 Q1, with 23,488. In 2025 revocations were still 65% above their 2019 level.
 
-## The 2022 peak and the lagged exit wave
+## A revocation is not always a failed business
 
-Late 2021 through mid-2022 was the freight boom in chart form: van spot climbing through the mid-**$2.70s** toward **$3.06** all-in by February–March 2022 (a record), active for-hire authority counts swelling as new entrants chased rates, and large-fleet ATA-style voluntary turnover stuck near **90%+** [DAT Spot Rates]. Capacity felt scarce even as the census of authorities expanded — a classic boom paradox where new paper authorities arrive faster than experienced drivers and insured trucks.
+Authority can be revoked for a lapse in required insurance or other filings, and a carrier can get it back. A carrier revoked in two different months is counted twice. The counts cover common and contract authority and leave out revocations a carrier asked for.
 
-The soft landing started while many desks were still talking peak. Van spot rolled over through late 2022 into 2023, bottoming near **$1.54–$1.65** linehaul ex-fuel and flatlining for nearly two years [DAT Freight Recession]. Exit counts climbed on a long lag: gross monthly revocations ran in the low thousands through early 2023, then surged past **9,000 in April 2024** as FMCSA insurance/BMC cleanups and voluntary exits compounded [FMCSA Authority Data]. That multi-quarter lag is the operational punchline. Rate troughs show up on broker screens immediately. Authority exits wait for unpaid premiums, failed cargo claims, and owners who finally stop renewing. The radio stays quiet right up until it doesn’t.
+The rate is for refrigerated loads hauled long distances, not for ordinary dry vans. The two series moving in opposite directions does not show that one caused the other; the number of carriers that entered the industry in earlier years matters too.
 
-| Milestone | Van spot ($/mi) | Monthly authority exits | Active authorities (k) |
-| --- | ---: | ---: | ---: |
-| 2022Q1 rate peak (all-in) | **3.06** | ~2,000 | 668 |
-| 2023–24 exit wave | **1.60 (linehaul)** | **~9,000 peak month (Apr 2024)** | 612 |
-| 2026Q2 latest | **3.00 (all-in)** | ~6,000 gross | 583 |
+## Sources
 
-Read the table as two clocks with different units: DAT's published averages mix fuel-surcharge conventions across vintages (the 2022 record was an all-in print; trough quotes are linehaul-only), and FMCSA exit counts are **monthly gross actions**, not quarterly totals — desk summaries differ on filters for brokers, passengers, and private carriers.
+Federal Motor Carrier Safety Administration, [revocation records](https://data.transportation.gov/resource/sa6p-acbp.json), last updated May 14, 2026; USDA Agricultural Marketing Service, [refrigerated truck rates](https://agtransport.usda.gov/resource/8xc6-nwjr.json).
 
-The lag-2 scatter in the dashboard makes the relationship geometric: higher spot at quarter *t* pairs with fewer exits at *t+2*; the bust cluster sits in the low-spot / high-exit quadrant. Across 2019–2026 the lagged correlation prints near **−0.72** — strong enough for a desk heuristic, not a trading signal.
-
-## How concentrated is capacity among survivors?
-
-Authority counts and power units tell different stories. Owner-operators and micro fleets (1–5 power units) still dominate **authority share**, but they never dominated **power-unit share**. From 2021 to mid-2026, owner-op authority share slipped from about **48%** to **44%**, while mega fleets (500+ power units) rose from roughly **0.8%** to **2.5%** of authorities and from **26%** to **28%** of power units. The **top 1%** of fleets by size moved from about **34%** to **42%** of power units; the bottom half of the authority census held only about **4%** of power units by 2026.
-
-That is survivor concentration, not a merger wave alone. Soft markets cull thin-balance-sheet fleets first. Insurance markets price the cull. Brokers then discover that the remaining tender board is thicker at the large-fleet end even when total active authorities are down. The regional panel shows the Southwest and Southeast with the hottest 2023 revocation indexes relative to 2021 — corridors where boom-era entry was aggressive and the spot drop was steep.
-
-## Driver turnover did not fall with spot
-
-Large-fleet voluntary turnover is the third series on the tape. ATA-style prints near **94%** at the boom peak did not collapse when spot did. By mid-2026 turnover still printed near **78%** — lower than peak, still historically elevated. Exits remove carriers; they do not automatically stabilize driver tenure at survivors. Fleets that remain often compete harder for experienced CDL holders, which keeps churn elevated even as linehaul softens. Reading spot alone as a "driver shortage solved" narrative misses that wedge.
-
-## Equipment and corridor nuance
-
-Dry van is the headline series because it is the broadest national print. Reefer peaks higher and softens on produce and protein calendars; flatbed tracks construction and industrial loads with its own lag structure. The dashboard equipment control is there so desks do not pretend one number speaks for all trailers. Regionally, a **40%+** van peak-to-trough drop in the Southwest paired with a 2023 revocation index near **228** (2021 = 100), while the Northeast showed a milder spot drop and a softer exit print. National averages hide that geography.
-
-## Caveats and what this does not prove
-
-This composite is **estimated/carried** in places: quarterly means of weekly spot prints, interpolated ATA turnover where prints are annual, and mid-year MCMIS power-unit snapshots. Authority exits are not one-to-one with parked trucks. Some "exits" are insurance cleanup on dormant paper; some active fleets operate under multiple USDOTs. Spot is not contract; contract rates lag and damp the boom-bust amplitude. Correlation with a two-quarter lag is not causation — diesel, insurance pricing, shipper inventory cycles, and enforcement intensity all co-move.
-
-Use the charts as a **churn map**: when spot troughs, watch exits two quarters later, and watch power-unit concentration among who remains. Do not use them as a prediction that the next soft patch will double exits on the same calendar, or that mega fleets will absorb every discarded load without service gaps.
-
-## What desks should watch next
-
-Three prints matter more than a single national van quote. First, the **lagged exit count** — if spot softens again, the authority ledger will tell you whether the soft landing is still flushing thin fleets. Second, **top-1% power-unit share** — further climbs mean tender boards concentrate even if authority headcount looks stable. Third, **insurance/BMC lapse share** of exits — when that channel dominates, the market is pricing risk, not just volumes. Those three together answer the brief: spot downturns **do** precede revocation waves with a lag of several quarters, and survivor capacity **is** concentrating upward. Keep the rubber side down; this tape will keep rolling.
-
-Sources:
-[DAT Spot Rates]: DAT Freight & Analytics — national van spot/contract rate releases (2022 record; June 2026 spot tops contract). https://www.globenewswire.com/news-release/2026/07/09/3324951/0/en/DAT-Dry-van-spot-rates-top-contract-for-first-time-since-February-2022-flatbed-rates-hit-record-high.html
-[DAT Freight Recession]: DAT Freight & Analytics — Dry Van Report: How small fleets weathered the Great Freight Recession (trough $1.54–$1.65/mi linehaul). https://www.dat.com/blog/dry-van-report-how-small-fleets-weathered-the-great-freight-recession
-[FMCSA Authority Data]: FMCSA operating-authority grants/revocations via Trucking Dive analysis — monthly exit counts, 2024 peak. https://www.truckingdive.com/news/fmcsa-revocations-data-q2-2024/720780/
-`,
+**Rewritten December 23, 2026:** an earlier version showed revocation counts that were far too low, along with fleet concentration and exit-reason figures with no source. They have been removed.`,
   },
   {
     id: "employer-coverage-of-glp-1-weight-loss-drugs-2026",
@@ -10148,78 +9900,18 @@ These figures describe operations. They do not show what shippers paid.
   {
     id: "plasma-center-density-vs-poverty-2026",
     slug: "plasma-center-density-vs-poverty-2026",
-    title:
-      "Charted: Highest-Poverty ZIPs Host 1.9x More Plasma Centers per 100k Adults",
-    excerpt:
-      "A desk join of FDA plasma collection sites to ACS ZIP poverty rates shows the densest fifth of high-poverty ZCTAs at 0.66 centers per 100k adults - nearly double the lowest-poverty fifth - while 2021-25 openings still land 41% in >=15% poverty ZIPs that hold only 22% of adults.",
+    title: "Withdrawn: Plasma donation centers and poverty",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Global Systems",
-    themeId: "blood-plasma",
-    imageUrl:
-      "/images/global-systems-plasma-center-density-vs-poverty-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic map of US ZIP lattice with rose density clusters over high-poverty bands and sparse teal markers over low-poverty zones",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-23T14:00:00Z",
-    featured: true,
-    visualization: "plasma-center-density-vs-poverty-2026",
-    layout: "default",
-    content: `The United States is the world's primary warehouse for source plasma - the raw fluid that becomes immunoglobulin, clotting factors, and albumin. That warehouse is not a handful of mega-plants. It is more than **1,200 storefront collection centers**, each competing for twice-weekly donors who can leave with roughly **$65** in average compensation. The policy question is not whether paid plasma exists. It is **where the doors open**, relative to the adults who live nearby.
-
-This desk joins **FDA Blood Establishment Registration** addresses for active source-plasma / plasmapheresis sites to **Census ACS** poverty rates and adult (18+) population by ZIP Code Tabulation Area (ZCTA). The punchline is a density skew, not a vibes map: the **highest-poverty ZCTA quintile** hosts about **0.66 centers per 100k adults**, versus **0.35** in the lowest-poverty fifth - a **1.9x** gap. Openings since 2021 still place **41%** of new sites in ZCTAs with poverty at or above **15%**, even though those ZCTAs hold only about **22%** of the adult population.
-
-The interactive dashboard above toggles **Density**, **Openings**, **States**, and **Context**. Switch the density metric among centers per 100k, location index, and center share; filter the state panel by Census region. What follows is the geography underneath those controls.
-
-## Density, not just count
-
-Raw center counts flatter large, poor states and bury the ratio question. Texas can lead the absolute leaderboard and still look different once you divide by adults. Nationally, with roughly **1,247** active US sites (including Puerto Rico in the end-2025 industry/FDA tally) against on the order of **258 million** adults, the country averages about **0.48 centers per 100k adults**. That national mean hides a staircase by poverty.
-
-Slice ZCTAs into equal-adult poverty quintiles and the staircase is visible. Q1 (lowest poverty) sits near **0.35** centers per 100k. Q3 is close to the national mean. Q5 (highest poverty) clears **0.66**. The **location index** - center share divided by adult share - moves from about **0.72** in Q1 to about **1.37** in Q5. An index of 1.0 would mean centers track adults one-for-one. Above 1.0 means over-representation; below means under-representation. Q5 is not a rounding error.
-
-| ZCTA poverty quintile | Poverty band | Centers / 100k adults | Location index |
-| --- | --- | ---: | ---: |
-| Q1 lowest poverty | <6.5% | **0.35** | 0.72 |
-| Q2 | 6.5-10% | 0.39 | 0.80 |
-| Q3 | 10-14% | 0.46 | 0.95 |
-| Q4 | 14-20% | 0.56 | 1.17 |
-| Q5 highest poverty | >=20% | **0.66** | **1.37** |
-
-Read the table as a **relative** claim. It does not say every high-poverty ZIP has a center. It says that, conditional on adult population, high-poverty ZCTAs are more heavily supplied with collection doors.
-
-## What new centers are doing
-
-Stock and flow are different stories. Industry and press tallies of the early-2020s expansion emphasize a rising **middle-class** share of openings - on the order of **43%** of 2021-2025 new sites versus about **32%** of pre-existing stock, depending on how "middle class" is banded. That shift is real enough to matter for narrative: plasma is no longer only a strip-mall story next to payday lenders.
-
-It is not, however, a proportional story relative to adults. Desk bands that put **>=15%** ACS poverty in the "high" bucket still capture about **41%** of recent openings while holding roughly **22%** of adults. Low-poverty ZCTAs (<10%) hold a large adult share and a smaller-than-proportional center share even among new sites. The industry can broaden into moderate-income suburbs **and** remain over-indexed on poorer ZCTAs at the same time. Those statements are not contradictions; they are different denominators.
-
-Cohort panels make the same point in density units. Pre-2015 stock shows the widest high-versus-low poverty density gap. 2015-2020 openings narrow it slightly. 2021-2025 openings narrow it again - high-poverty density falls, low-poverty density rises - without erasing the skew. Softening is not equalization.
-
-## States are not a clean poverty machine
-
-Cross a selected set of states and the scatter of ACS poverty versus centers per 100k is noisy. **Mississippi** and **Louisiana** combine high poverty with high density. **Utah** and **Iowa** post high per-capita center counts with comparatively modest poverty rates - a reminder that collection footprints also chase labor markets, highway retail pads, and operator networks, not poverty alone. **New York** and **Massachusetts** sit low on density despite urban poverty pockets, reflecting land cost, zoning, and competitive siting as much as need.
-
-**Texas** still dominates absolute counts (on the order of **178** centers in late-2024 published tallies - roughly Europe's commercial total). Per 100k adults it remains elevated but not the national maximum. **California** looks under-supplied on a per-adult basis relative to its size. State scatterplots are useful for humility: poverty predicts tract and ZIP density better than it predicts a clean 50-state regression line.
-
-## Tract evidence that predates the latest boom
-
-Before the center count cleared 1,000, Michigan Poverty Solutions researchers geocoded FDA-approved plasmapheresis addresses as of **May 2017** and compared census tracts with and without a center using ACS 2011-2015. Tracts with centers averaged **12.0%** of residents in deep poverty (below 50% of the federal poverty line) versus **7.3%** in tracts without - a **64%** elevation. Poverty between 50% and 100% of the line was similarly elevated. Multivariate models kept the poverty associations after race/ethnicity and urbanicity entered; urban tracts dominated placement (**96.8%** of centers versus about **82%** of tracts classified urban).
-
-That study is not a 2025 ZIP dashboard. It is a disclosed historical anchor: when the industry was already large but still smaller than today, **community poverty traveled with the doors**. The newer ZIP density work asks whether the post-2020 build-out erased that pattern. The desk answer is no - it softened the edges.
-
-## Collections, compensation, and why siting pays
-
-PPTA-era collection narratives and industry tallies put US source-plasma volumes on a steep climb from the late 2000s through the 2010s, with **2019** often cited near **53.5 million** donations. More recent liter-based tallies put **2024** collections around **62.5 million liters**, with 2025 growth driven as much by next-generation plasmapheresis yield as by net new doors. Compensation on the order of **$4-5 billion** annually flowing to donor households is not a side note; it is the labor-market hinge that makes retail siting sensitive to local cash needs.
-
-Operators do not publish a poverty-targeting memo. They publish throughput. Throughput prefers places where appointment books fill twice a week. Neighborhood poverty is a noisy but useful correlate of that constraint - alongside parking, lease rates, and competitor spacing. Treating the map as predatory by ZIP code overstates intent; treating it as random with respect to poverty contradicts the density ladder.
-
-## Caveats and what this is not
-
-Several limits are load-bearing. **ZCTA is not donor home.** Centers draw from a commute shed; a site on a commercial arterial can sit in a poorer ZCTA while drawing suburban donors, or the reverse. **ACS poverty is a neighborhood proxy**, not a donor survey; we lack a public microdata file of who sells plasma. **Desk joins** of FDA addresses to ACS are analytical products - geocoding error, establishment-type filters, and vintage mismatch (active list versus ACS 5-year window) all matter. **Confidence tags** in the data module mark disclosed study figures separately from estimated ZIP density ranks. **Middle-class share** definitions vary by outlet; treat the 43% / 32% contrast as directional. **State panels** are a selected cross-section, not a full 50-state census of every license. Finally, **density is not harm**: this post measures clustering relative to adults, not clinical outcomes for donors or patients.
-
-## What to watch next
-
-Three observables will tell whether the skew keeps softening. First, the **location index** on Q5 versus Q1 in the next FDAxACS refresh - if new pads keep landing in >=20% poverty ZCTAs faster than adults live there, the 1.9x gap holds. Second, the **high-poverty share of openings** versus the adult share in those ZCTAs - the gap between roughly 41% and 22% is the flow test. Third, whether **liter growth** continues to outpace **door growth**; if yield technology does more of the work, siting pressure may ease even if the existing stock remains skewed.
-
-Plasma is a global therapeutics input assembled from local retail labor. The US map of that labor is still tilted toward poorer ZCTAs on a per-adult basis. The tilt is less cartoonish than a decade ago. It has not gone away.
-`,
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "The figures comparing center density with local poverty were estimates with no matching of records behind them, and they contradicted each other.",
+    },
   },
   {
     id: "ogallala-aquifer-saturated-thickness-decline-2026",

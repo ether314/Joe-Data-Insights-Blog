@@ -993,21 +993,6 @@ const OgallalaAquiferSaturatedThicknessDecline2026Dashboard = dynamic(
   },
 );
 
-const PlasmaCenterDensityVsPoverty2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/PlasmaCenterDensityVsPoverty2026Dashboard"
-    ).then((m) => m.PlasmaCenterDensityVsPoverty2026Dashboard),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
 const FreightRailVelocityVersusShipperRates2026Dashboard = dynamic(
   () =>
     import(
@@ -1839,21 +1824,6 @@ const SchoolAgeSmokeDaysInWesternMetros2026Dashboard = dynamic(
   },
 );
 
-const NcscCivilPendingCaseloadPerJudge2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/NcscCivilPendingCaseloadPerJudge2026Dashboard"
-    ).then((m) => m.NcscCivilPendingCaseloadPerJudge2026Dashboard),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
 const UspsCostCoverageByProductClass2026Dashboard = dynamic(
   () =>
     import(
@@ -1889,21 +1859,6 @@ const NtdUnlinkedTripsVersus2019ByAgencySize2026Dashboard = dynamic(
     import(
       "@/components/visualizations/NtdUnlinkedTripsVersus2019ByAgencySize2026Dashboard"
     ).then((m) => m.NtdUnlinkedTripsVersus2019ByAgencySize2026Dashboard),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
-const SsaOdarPendingHearingsVersusAverageWaitMonths2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/SsaOdarPendingHearingsVersusAverageWaitMonths2026Dashboard"
-    ).then((m) => m.SsaOdarPendingHearingsVersusAverageWaitMonths2026Dashboard),
   {
     ssr: false,
     loading: () => (
@@ -2984,10 +2939,6 @@ export function PostVisualization({
     return <OgallalaAquiferSaturatedThicknessDecline2026Dashboard />;
   }
 
-  if (type === "plasma-center-density-vs-poverty-2026") {
-    return <PlasmaCenterDensityVsPoverty2026Dashboard />;
-  }
-
   if (type === "freight-rail-velocity-versus-shipper-rates-2026") {
     return <FreightRailVelocityVersusShipperRates2026Dashboard />;
   }
@@ -3208,10 +3159,6 @@ export function PostVisualization({
     return <SchoolAgeSmokeDaysInWesternMetros2026Dashboard />;
   }
 
-  if (type === "ncsc-civil-pending-caseload-per-judge-2026") {
-    return <NcscCivilPendingCaseloadPerJudge2026Dashboard />;
-  }
-
   if (type === "usps-cost-coverage-by-product-class-2026") {
     return <UspsCostCoverageByProductClass2026Dashboard />;
   }
@@ -3222,10 +3169,6 @@ export function PostVisualization({
 
   if (type === "ntd-unlinked-trips-versus-2019-by-agency-size-2026") {
     return <NtdUnlinkedTripsVersus2019ByAgencySize2026Dashboard />;
-  }
-
-  if (type === "ssa-odar-pending-hearings-versus-average-wait-months-2026") {
-    return <SsaOdarPendingHearingsVersusAverageWaitMonths2026Dashboard />;
   }
 
   if (type === "us-spent-fuel-in-wet-pools-versus-dry-cask-inventory-2026") {
