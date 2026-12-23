@@ -45,7 +45,7 @@ const POSTS = [
   },
   {
     slug: "motor-vehicle-theft-rates-versus-violent-crime-rates-2026",
-    marker: "MV theft vs violent index",
+    marker: "Vehicle theft and violent crime rates",
     forbidden: "Loading interactive charts",
   },
   {
@@ -280,28 +280,18 @@ const POSTS = [
     forbidden: "Loading interactive charts",
   },
   {
-    slug: "ssa-odar-pending-hearings-versus-average-wait-months-2026",
-    marker: "Headline — pending hearings 1.12M → 262k",
-    forbidden: "Loading interactive charts",
-  },
-  {
     slug: "ntd-unlinked-trips-versus-2019-by-agency-size-2026",
     marker: "UPT index vs 2019 path",
     forbidden: "Loading interactive charts",
   },
   {
     slug: "time-to-disposition-for-civil-jury-cases-2026",
-    marker: "Headline — median 495 days to disposition",
+    marker: "How long federal civil jury trials take",
     forbidden: "Loading interactive charts",
   },
   {
     slug: "usps-cost-coverage-by-product-class-2026",
     marker: "Cost coverage % by class",
-    forbidden: "Loading interactive charts",
-  },
-  {
-    slug: "ncsc-civil-pending-caseload-per-judge-2026",
-    marker: "Headline — median 380 pending civil",
     forbidden: "Loading interactive charts",
   },
   {
@@ -551,7 +541,7 @@ const POSTS = [
   },
   {
     slug: "trucking-spot-rates-versus-carrier-exits-2026",
-    marker: "Revocations per rate trough",
+    marker: "Truck operating authority revocations and freight rates",
     forbidden: "Loading interactive charts",
   },
   {
@@ -577,11 +567,6 @@ const POSTS = [
   {
     slug: "freight-rail-velocity-versus-shipper-rates-2026",
     marker: "Freight rail speed and yard dwell",
-    forbidden: "Loading interactive charts",
-  },
-  {
-    slug: "plasma-center-density-vs-poverty-2026",
-    marker: "Plasma · density vs poverty",
     forbidden: "Loading interactive charts",
   },
   {
