@@ -130,7 +130,7 @@ const POSTS = [
   },
   {
     slug: "federal-student-loan-balances-versus-borrowers-in-repayment-2026",
-    marker: "39% of ED-managed dollars in repayment",
+    marker: "Federal student loans by status",
     forbidden: "Loading interactive charts",
   },
   {
@@ -265,11 +265,6 @@ const POSTS = [
     forbidden: "Loading interactive charts",
   },
   {
-    slug: "hearing-level-allowance-rates-versus-initial-denials-2026",
-    marker: "Headline — cohort gap 29.7 pp → 13.3 pp trough",
-    forbidden: "Loading interactive charts",
-  },
-  {
     slug: "us-spent-fuel-in-wet-pools-versus-dry-cask-inventory-2026",
     marker: "Pool 42,037 vs dry 48,926 MTiHM",
     forbidden: "Loading interactive charts",
@@ -291,7 +286,7 @@ const POSTS = [
   },
   {
     slug: "school-age-smoke-days-in-western-metros-2026",
-    marker: "School-year USG+ days by metro",
+    marker: "Unhealthy particle days in the school year",
     forbidden: "Loading interactive charts",
   },
   {
@@ -361,7 +356,7 @@ const POSTS = [
   },
   {
     slug: "health-insurance-coverage-gaps-census-2026",
-    marker: "Working-age uninsured — Texas 21.6%",
+    marker: "Uninsured working-age adults by state",
     forbidden: "Loading interactive charts",
   },
   {
@@ -406,7 +401,7 @@ const POSTS = [
   },
   {
     slug: "oecd-strike-days-per-1-000-employees-2026",
-    marker: "Days not worked per 1,000",
+    marker: "Working days lost to strikes",
     forbidden: "Loading interactive charts",
   },
   {
@@ -556,7 +551,7 @@ const POSTS = [
   },
   {
     slug: "ogallala-aquifer-saturated-thickness-decline-2026",
-    marker: "High Plains · saturated-thickness change",
+    marker: "High Plains aquifer since about 1950",
     forbidden: "Loading interactive charts",
   },
   {
