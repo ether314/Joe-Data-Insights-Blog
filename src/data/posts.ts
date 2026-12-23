@@ -1920,95 +1920,50 @@ These are deaths classed as heat-related. They are not an estimate of all the ad
     id: "federal-student-loan-balances-versus-borrowers-in-repayment-2026",
     slug: "federal-student-loan-balances-versus-borrowers-in-repayment-2026",
     title:
-      "39% of Federal Student Loan Dollars Sit With Borrowers in Repayment",
+      "Charted: 41% of Federal Student Loan Dollars Are With Borrowers in Repayment",
     excerpt:
-      "As of March 31, 2026, only $633B of the $1.64T ED-managed book is in current repayment or delinquency. Forbearance, deferment, default, and in-school statuses still hold the majority of outstanding balances.",
+      "That was $687 billion of $1.67 trillion in September 2026. Balances in default more than doubled in 15 months, to over $250 billion.",
     category: "Consumer Finance",
     themeId: "federal-student-loans",
     imageUrl:
-      "/images/consumer-finance-federal-student-loan-balances-versus-borrowers-in-repayment-2026-hero.png",
+      "/images/consumer-finance-federal-student-loan-balances-versus-borrowers-in-repayment-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic abstract bars comparing federal student loan dollars in repayment versus forbearance and default, Visual Capitalist-style editorial",
+      "Bar chart of federal student loan balances by repayment status",
     publishedAt: "2026-08-30T17:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization:
       "federal-student-loan-balances-versus-borrowers-in-repayment-2026",
     layout: "default",
-    content: `Headline debt figures treat the federal student loan book as if every outstanding dollar is “owed and being paid.” Federal Student Aid’s March 31, 2026 portfolio print says otherwise. Of the **$1.64 trillion** Education Department–managed stock — Direct Loans plus ED-held FFEL and Perkins — only about **$633 billion, or 39%**, sits with recipients who have at least one loan in **current repayment or delinquency**. The rest of the book is parked in forbearance, deferment, default, in-school, grace, or other nonpayment statuses that do not require a monthly bill.
+    content: `At the end of September 2026, **$687 billion** of the $1.67 trillion federally managed student loan portfolio was with borrowers in repayment or delinquency. That is **41%** of the dollars.
 
-That split is the question this piece answers. Not “how big is student debt,” and not “who should get forgiveness,” but **what share of outstanding Direct Loan and ED-managed dollars is actually with borrowers expected to pay right now**. The dashboard above walks the status mix over recent quarters, the forbearance path from the pandemic peak, the recipient-versus-dollar ladder, active-repayment delinquency inside the paying cohort, and income-driven repayment concentration.
+## Where the balances sat in September 2026
 
-## The book that is not in repayment
+| Loan status | US$ billions |
+| --- | ---: |
+| Repayment or delinquency | 687 |
+| Forbearance | 414 |
+| Default (more than) | 250 |
+| Deferment | 154 |
 
-FSA’s GENERAL-26-38 refresh puts the full outstanding federal portfolio at **$1.7 trillion** across **42.6 million** recipients. Direct Loans are more than **90%** of that stock; FFEL is about **9%**; Perkins is a rounding error. The **federally managed** slice — the piece ED services and reports by loan status — is **$1.64 trillion** across **40.9 million** recipient accounts, more than **95%** of the total portfolio.
+About 17.4 million recipients had at least one loan in repayment or delinquency, 7.4 million had one in forbearance, 3.4 million had one in deferment and 9.8 million were in default. A borrower can appear in more than one group, and the statuses listed do not cover the whole portfolio.
 
-Inside that managed book, status is not a single label per person. FSA counts recipients at the **loan** level, so a borrower with one loan in deferment and another in forbearance appears in both buckets. Shares of recipients therefore can (and do) sum past 100%. Dollar shares are the cleaner book-level cut for the repayment question.
+## How it has changed
 
-| Status (Mar 31, 2026) | Balance | Share of $1.64T | Recipients with ≥1 loan in status |
-| --- | ---: | ---: | ---: |
-| Current repayment or delinquency | $633B | 39% | 17.2M (42%) |
-| Forbearance (incl. residual SAVE) | $485B | ~30% | 8.4M (~20%) |
-| Default (≥360 days) | $220B | >13% | ~9M |
-| Deferment | $157B | ~10% | 3.6M (9%) |
-| In-school + grace (balance share) | — | >8% | >14% in-school; 3% grace |
+| As of | Portfolio, US$ billions | In repayment | Forbearance | Default | Share in repayment |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Jun 2025 | 1,580 | 600 | 582 | 117 | 38% |
+| Dec 2025 | 1,610 | 647 | 504 | 180 | 40% |
+| Mar 2026 | 1,640 | 633 | 485 | 220 | 39% |
+| Sep 2026 | 1,670 | 687 | 414 | over 250 | 41% |
 
-Source: FSA GENERAL-26-38 (data through March 31, 2026). Recipient counts can double-count multi-status borrowers. In-school/grace dollar share is disclosed as a combined balance share; residual “other” statuses (bankruptcy, disability) fill the remaining managed stock.
+Default balances grew from $117 billion in June 2025 to more than $250 billion, about 15% of the portfolio. Forbearance fell as borrowers in the SAVE repayment plan began moving out of it.
 
-Read the table left to right: repayment is the largest **single** dollar bucket, but it is still a **minority** of the managed portfolio. Forbearance alone is almost three-tenths of outstanding dollars. Default is already more than one dollar in eight. Add deferment and school-related nonpayment, and a clear majority of the book is not in active monthly repayment.
+## Sources
 
-## Forbearance is shrinking — and still enormous
+Federal Student Aid, U.S. Department of Education, announcements of portfolio data: [June 2025](https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2025-08-21/federal-student-aid-posts-updated-reports-fsa-data-center), [December 2025](https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-03-13/federal-student-aid-posts-updated-reports-fsa-data-center), [March 2026](https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-06-23/federal-student-aid-posts-updated-reports-fsa-data-center) and [September 2026](https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-12-02/federal-student-aid-posts-updated-reports-fsa-data-center).
 
-Forbearance is the status that most confuses casual readers of the debt stock. During the pandemic payment pause it ballooned to **$1.14 trillion** in June 2023. Before the pause, in February 2020, forbearance held only about **$133 billion**. By June 2025 it was still **$582 billion** across **10.3 million** recipients, heavily inflated by litigation-driven **SAVE** plan forbearance. December 2025 cut that to **$504 billion** / **8.8 million** recipients. March 2026 prints **$485 billion** / **8.4 million** — a further decline as some SAVE borrowers begin exiting forbearance.
-
-That path matters for the repayment-share question. Every dollar that leaves forbearance does not automatically land in “current.” Some borrowers resume scheduled payments. Some land in income-driven plans with very low monthly amounts. Some slip into delinquency and, after 360 days, into default. The March 2026 print already shows the default wave: roughly **1.3 million** additional defaulted borrowers versus the prior quarter, taking the default stock to about **nine million** borrowers and **$220 billion**.
-
-Forbearance at nearly half a trillion dollars is still roughly **3.6×** the pre-pause baseline. The repayment share cannot rise much while that parked stock remains large — even if the headline portfolio keeps growing with new originations.
-
-## Recipients and dollars tell slightly different stories
-
-About **42%** of managed recipients have at least one loan in current repayment or delinquency, but those loans hold only **39%** of dollars. Default is the inverse skew: roughly **nine million** borrowers (a large recipient footprint once overlaps are considered) hold **$220 billion**, more than **13%** of the managed book. Forbearance sits in between: about one-fifth of recipients, nearly three-tenths of dollars — meaning the average forbearance balance is heavier than the average repayment balance.
-
-That recipient-versus-dollar gap is why desk charts that show only borrower counts understate the fiscal weight of pause statuses. A borrower with a large graduate balance in SAVE forbearance moves the dollar needle more than several small undergraduate balances in current repayment. The interactive scatter in the dashboard plots each status on both axes so the overweight and underweight buckets are visible at a glance.
-
-Average balance language is fragile here because of loan-level double counting, but the directional pattern is robust: **nonpayment statuses concentrate dollars**, while repayment concentrates people relative to dollars.
-
-## Inside the paying cohort, delinquency is still elevated
-
-Restrict the lens to **active repayment** — borrowers whose loans are in a repayment status and who are expected to make a monthly payment — and the picture sharpens. As of March 2026, more than **80%** of ED-serviced recipients in active repayment are current (on time or under 31 days delinquent). That leaves **20%**, about **3.5 million** recipients, more than 30 days late. Roughly **1.4 million** of those are in late-stage delinquency and at risk of defaulting within about six months.
-
-By dollars, the active-repayment **31+ day** delinquency rate is **15.5%**, versus **12.7%** in December 2019 — the last quarter before the payment pause, at the end of a multi-year decline in delinquency. The post-pause book is larger, the servicing stack has been rebuilt, and a cohort that spent years without required payments is being re-billed. Elevated delinquency inside the “paying” slice is therefore not a footnote; it is the early-warning series for the next default wave.
-
-FSA also publishes institutional **nonpayment rates** for borrowers who entered repayment between January 2020 and May 2025 and were more than 90 days delinquent. The May 2026 refresh shows about **2,000** institutions at or above a **25%** nonpayment rate — roughly **200** more schools than the February 2026 print. That metric is not the official cohort default rate, but it is a clearer near-term signal while CDR calculations are still distorted by pandemic flexibilities.
-
-## Income-driven plans hold most of the repayment-plan dollars
-
-Income-driven repayment (IDR) is not a loan status in the same sense as forbearance or default, but it reshapes what “in repayment” means for cash flow. As of March 2026, about **13 million** Direct Loan and ED-serviced FFEL borrowers in repayment, deferment, or forbearance are enrolled in an IDR plan — including SAVE borrowers still in nonpayment. That is **44%** of the ED-serviced repayment-plan population by unduplicated borrowers.
-
-By dollars the concentration is sharper: **$784 billion**, or **62%** of the ED-serviced repayment-plan universe, sits in IDR, up from **$728 billion** / **55%** a year earlier. Part of the rise is compositional — borrowers moving into default drop out of the repayment-plan denominator in ways that can lift IDR’s share among those who remain. Part of it is genuine enrollment and balance growth on income-driven menus.
-
-For budget readers, the implication is straightforward. Even among dollars that are notionally in a repayment plan, a majority are on schedules tied to income, not on fixed standard amortization. Cash collections per dollar of outstanding balance are therefore not a simple function of the 39% repayment-status share.
-
-## How NY Fed and CBO frames sit beside FSA status
-
-The New York Fed’s Consumer Credit Panel tracks household student-loan **balances** on credit reports — on the order of **$1.66 trillion** in recent quarters — but it does not partition that stock into FSA’s administrative statuses. Private loans are in the CCP total; ED’s forbearance-versus-repayment cut is not. Use the Fed series for household leverage and delinquency transitions on the credit file; use FSA for the federal program’s operational mix.
-
-CBO’s student-loan baseline and budget options speak to subsidy costs, income-driven plan design, and long-run federal outlays. Those projections embed assumptions about repayment, forgiveness, and default that are downstream of the status mix FSA publishes each quarter. When forbearance is half a trillion dollars and default is already past $200 billion, baseline cash flows and reestimate risk move even if the headline $1.7 trillion stock looks stable.
-
-## Caveats and reading rules
-
-A few limits should travel with every share cited here. **Loan-level recipient counts** double-count multi-status borrowers; do not sum recipient percentages across statuses and call the result a population share. **Active repayment** excludes grace, in-school, deferment, forbearance, bankruptcy, and disability — so delinquency rates inside that cohort are not delinquency rates for the whole $1.64 trillion book. **SAVE forbearance** is still unwinding; subsequent quarterly prints will shift the forbearance and repayment columns. **IDR enrollment** includes borrowers whose loans are in deferment or forbearance, so “IDR dollars” are not a subset of the $633 billion repayment-status bucket. **Vintage comparability** is weak across the payment-pause years; FSA itself warns that recent data are not cleanly comparable to pre-2020 prints. Desk-carried residuals in our dashboard (in-school/other) are labeled estimated where FSA discloses a balance share without a matching recipient cut that sums cleanly.
-
-None of those caveats erase the headline. On the latest FSA print, **most federally managed student-loan dollars are not with borrowers in current repayment**. Until forbearance keeps falling and the post-pause default wave stabilizes, the 39% repayment-dollar share is the clearest single window into how much of the book is actually on a monthly bill.
-
-### Sources
-
-- [FSA GENERAL-26-38 — Updated Reports to FSA Data Center (data through Mar 31, 2026)](https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-06-23/federal-student-aid-posts-updated-reports-fsa-data-center)
-- [FSA GENERAL-26-15 — Updated Reports (data through Dec 31, 2025)](https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-03-13/federal-student-aid-posts-updated-reports-fsa-data-center)
-- [FSA — Updated Reports (data through Jun 30, 2025)](https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2025-08-21/federal-student-aid-posts-updated-reports-fsa-data-center)
-- [FSA Data Center](https://studentaid.gov/data-center)
-- [NY Fed — Quarterly Report on Household Debt and Credit](https://www.newyorkfed.org/microeconomics/hhdc)
-- [CBO — Education / student loan topics](https://www.cbo.gov/topics/education)
-`,
+**Updated and corrected December 23, 2026:** the post now runs through September 2026. An earlier version had the June 2025 repayment and default figures wrong and showed September 2025 values we could not check.`,
   },
   {
     id: "homeownership-rate-under-thirty-five-versus-older-cohorts-2026",
@@ -4089,97 +4044,18 @@ Punjala and colleagues, Transplantation Proceedings, 2024; Liyanage and colleagu
   {
     id: "hearing-level-allowance-rates-versus-initial-denials-2026",
     slug: "hearing-level-allowance-rates-versus-initial-denials-2026",
-    title:
-      "ALJ vs DDS Allowance Gap: Hearing Wins Still Clear Initial Rates by ~14–20 Points",
-    excerpt:
-      "SSA application-year data show the hearing-or-above medical allowance rate still sits well above initial DDS allowances. The gap compressed from 29.7 percentage points for the 2008 cohort to about 13 pp by 2017, then edged back toward 17–20 pp as ALJ rates rebounded while initial rates stayed near the mid-to-high 30s.",
+    title: "Withdrawn: hearing-level disability allowance rates",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Politics",
-    themeId: "ssa-hearing-backlog",
-    imageUrl:
-      "/images/politics-hearing-level-allowance-rates-versus-initial-denials-2026-hero.png",
-    imageAlt:
-      "Dark navy editorial graphic with a tall amber hearing-allowance bar beside a shorter blue initial-DDS bar and a rose gap wedge between them",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-26T08:00:00Z",
-    featured: true,
-    visualization: "hearing-level-allowance-rates-versus-initial-denials-2026",
-    layout: "default",
-    content: `Disability claims move through a stacked decision machine. State Disability Determination Services (DDS) make the first medical call. Most denials that keep climbing the ladder next hit reconsideration — another DDS look, usually colder than the first. Only then do claimants reach a hearing before an administrative law judge (ALJ) at the Social Security Administration’s Office of Hearings Operations (OHO), the successor to what advocates still shorthand as ODAR.
-
-For decades, that hearing rung has allowed a far larger share of medical decisions than the initial rung. The policy fight is not whether a gap exists — it does — but **how wide it remains** and **whether oversight, staffing, and caseload changes actually closed it**. The interactive dashboard above tracks application-year allowance rates from SSA’s Disability Insurance Annual Statistical Report (DI ASR), fiscal-year ALJ decisional rates from OIG and OHO public files, the FY2024 stage ladder, regional DDS initial rates, and program mix so readers can watch the gap compress, bottom out, and partially reopen.
-
-## What “allowance rate” means at each rung
-
-An **allowance rate** here is medical allowances divided by medical decisions at that adjudicative level — not the share of all filed applications that eventually win benefits. Technical denials (insufficient work credits, excess income for SSI, and similar nonmedical screens) sit outside the medical rate. That distinction matters: a rising share of technical denials can make the overall award rate look worse even when medical allowance rates barely move.
-
-At the hearing level, SSA’s DI ASR publishes **hearing level or above** rates by **year of application**. Those cohort rates are the cleanest apples-to-apples comparison with initial DDS medical rates in the same tables. Separately, OHO and oversight reports publish **fiscal-year ALJ decisional allowance rates** — allowances as a share of ALJ decisions in a given fiscal year. The two series rhyme but are not identical: one follows filing cohorts through the pipeline; the other snapshots the hearing office’s decision mix in a budget year.
-
-Reconsideration sits in the middle of the ladder and usually looks stingy. In FY2024, SSA’s State Agency Operations Report (SAOR) put the national initial medical allowance rate at **38.3%** and reconsideration at **15.9%**. The same year’s ALJ aggregate sat near **58%**. That is the operational stage picture: initial in the high 30s, reconsideration in the teens, hearing in the high 50s.
-
-## The gap compressed — then stopped falling
-
-DI ASR Tables 61 and 63 (all disabled beneficiaries) let us subtract initial medical allowance rates from hearing-or-above rates for the same application year. For the **2008** filing cohort, initial sat at **38.7%** while hearing-or-above cleared **68.4%** — a **29.7 percentage-point** gap. By **2017**, initial was **36.6%** and hearing-or-above **49.9%**, a **13.3-point** gap. That is a **16.4-point** compression from the late-2000s peak.
-
-| Application year | Initial DDS (%) | Reconsideration (%) | Hearing or above (%) | Gap (pp) |
-| --- | ---: | ---: | ---: | ---: |
-| 2008 | 38.7 | 10.8 | 68.4 | 29.7 |
-| 2010 | 36.9 | 9.0 | 59.6 | 22.7 |
-| 2014 | 35.2 | 8.7 | 49.4 | 14.2 |
-| 2017 | 36.6 | 10.0 | 49.9 | 13.3 |
-| 2018 | 37.0 | 10.8 | 50.5 | 13.5 |
-| 2020 | 35.9 | 12.9 | 53.1 | 17.2 |
-
-The trough is real. It is also not a collapse to zero. Even at the tightest mature cohorts in this window, hearing-or-above still cleared initial by roughly **13–14 points**. After 2017 the gap edged **wider** again: **15.3 pp** for 2019 and **17.2 pp** for 2020 as hearing-level rates drifted up while initial rates stayed near the mid-30s. Recent filing years remain incomplete — many 2021–2023 hearing decisions are still pending — so the dashboard’s mature-cohort filter is the honest view of the long compression.
-
-## Why fiscal-year ALJ rates tell a parallel story
-
-Fiscal-year ALJ decisional rates fell hard from the late-2000s peak. SSA’s Inspector General reported about **67%** for ALJs with substantial FY2010 dockets. Oversight write-ups of agency data put the path near **63%** in FY2008–FY2009 and down to about **45%** by FY2014. OIG later marked FY2015 at **53.5%** — the lowest national decisional average in more than two decades at the time — then OHO public-file aggregates and later OIG prints show the mid-50s through the late 2010s, a trough near **52%** in FY2021, and a rebound to about **57%** in FY2023 and **58%** in FY2024.
-
-Put that next to initial DDS rates that mostly lived between **35%** and **39%** over the same span, and the **operational gap** never vanished. It shrank toward roughly **10 pp** around the FY2014 ALJ trough, then rebuilt toward **~20 pp** once hearing rates recovered while DDS initial rates did not race upward in lockstep. FY2024’s **58%** versus **38.3%** is a **19.7-point** operational gap — wider than the 2016–2018 cohort trough, narrower than the 2008–2010 peaks.
-
-GAO’s hearings work (GAO-18-37) adds the consistency layer: even as average allowance rates fell, the **spread across judges** remained large. A typical claim’s estimated allowance chance could still swing by tens of points depending on which ALJ heard it. Closing the national gap is not the same as equalizing outcomes across hearing offices.
-
-## Initial denials still feed most of the hearing docket
-
-The brief’s second half — “versus initial denials” — is about selection, not just rates. Hearings are not a random redraw of the applicant pool. They are concentrated among people who already lost at DDS and chose to keep fighting. That selection alone would push hearing allowance rates above initial rates even if every adjudicator applied the same medical standard with the same evidence.
-
-In practice, evidence quality also changes. By the hearing date, months or years have passed. Impairments can worsen. Representatives assemble fuller longitudinal records. Vocational experts and medical experts appear. None of that proves every allowance is correct, and Appeals Council agree-rate monitoring exists precisely because quality risk cuts both ways. It does explain why a durable double-digit gap is not, by itself, evidence that ALJs ignore the statute while DDS examiners alone defend it.
-
-Reconsideration’s low teens rate sharpens the selection story. Many claimants who reach a hearing have already been denied twice on the written record. The hearing is the first time most of them testify in person. Measuring that stage against the first DDS medical decision without acknowledging the funnel is how political talking points get manufactured.
-
-## Regional DDS floors change how high the hearing rung looks
-
-FY2024 SAOR regional prints show initial allowance rates from the mid-30s to the mid-40s. Atlanta’s region sat near **35.9%**; Kansas City near **43.7%**; Boston near **42.4%**; Dallas near **37.5%**. Against a national ALJ average near **58%**, the implied gap versus a low-initial region exceeds **20 points**, while a high-initial region sits closer to **14–16 points**.
-
-That does not mean every southern hearing office allows more aggressively than every midwestern one. Hearing-office mixes, local labor markets, impairment distributions, and representation rates all intervene. It does mean the national “ALJ versus DDS” talking point is a blend of **level differences across adjudicative stages** and **geography inside the initial stage**. The dashboard’s region panel keeps the DDS floor visible so the gap is not treated as a single national constant.
-
-Program type matters too. In the mature **2018** DI ASR cohort, Social Security-only claims showed a smaller stage gap (**46.0%** initial versus **58.8%** hearing-or-above, **12.8 pp**) than concurrent DI/SSI claims (**24.2%** versus **41.7%**, **17.5 pp**). Concurrent claims start from a colder initial floor, so the hearing rung’s lift looks larger even when absolute hearing rates are lower.
-
-## Did oversight narrow the gap — and did the narrowing stick?
-
-The mid-2010s compression lines up with a management era: closer monitoring of outlier ALJs, quality review sampling, slower per-judge dispositions, and public spotlight on extreme allowance rates. OIG’s later look at FY2023 outliers still found individual judges from the single digits to the mid-90s, but fewer ALJs clustered above **70%** than in FY2010. Averages moved. Tails thinned. The national gap versus DDS did not disappear.
-
-Then the FY series rebounded. From the FY2014 trough near **45%**, ALJ aggregates climbed back into the high 50s by FY2023–FY2024 while DDS initial rates stayed in a comparatively narrow band. The cohort gap’s post-2017 widening matches that rebound. Compression was real; permanence was not automatic.
-
-Workload context matters here without turning this piece into a queue story. When hearing receipts fall and aged cases clear, the mix of impairments and representation on the docket can shift. When staffing tightens or video/hearing formats change, decision tempo shifts. Rate gaps respond to composition as well as to policy. That is a caveat, not an excuse to ignore the numbers.
-
-## Caveats that should travel with every chart
-
-First, **application-year cohort rates for recent filing years are incomplete**. DI ASR notes that hearing-level rates for the newest years will revise as pending decisions close. Treat 2021+ hearing figures as provisional; prefer the mature 2008–2019 window for trend claims.
-
-Second, **FY ALJ rates and application-year hearing rates are different instruments**. Mixing them without labels creates fake precision. The dashboard separates the cohort path from the FY ALJ toggle for that reason.
-
-Third, **medical allowance rates exclude technical denials**. Debates that quote “most applicants are denied” often blend medical denials with nonmedical screens. Both matter for claimants; only the medical series answers the ALJ-versus-DDS consistency question cleanly.
-
-Fourth, **regional and program composition** can move national averages without any change in how a typical identical claim would be decided. Concurrent share, age mix, and state DDS capacity all shift.
-
-Fifth, **representation, hearing format, and expert availability** are omitted from the national rate tables. GAO’s work suggests representation is strongly associated with allowances; that channel is invisible in the DI ASR stage averages.
-
-## Bottom line for the gap question
-
-Hearing-level allowance rates still sit **well above** initial DDS medical allowances — on the order of **13–20 percentage points** depending on whether you read the mature cohort trough, the 2020 partial cohort, or the FY2024 operational snapshot. The gap **did narrow** sharply from the late-2000s peak near **30 pp** to a mid-2010s trough near **13–14 pp**. It did **not** keep narrowing without interruption: as ALJ fiscal-year rates rebounded into the high 50s while initial DDS rates stayed near the mid-to-high 30s, the operational gap rebuilt toward roughly **20 pp**.
-
-That is the durable politics of the disability pipeline. Initial denials remain the volume gate. Hearings remain the high-allowance rung. Oversight can pull the hearing average down and thin the extreme tails — and did — without erasing the stage gap that selection, evidence development, and live testimony keep rebuilding.
-`,
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "We could not check the main figures against their source tables, and a second chart repeated one set of values under another label.",
+    },
   },
   {
     id: "us-spent-fuel-in-wet-pools-versus-dry-cask-inventory-2026",
@@ -4609,98 +4485,72 @@ Cost coverage is a dry statistic until you map it to product shape. After the De
     id: "school-age-smoke-days-in-western-metros-2026",
     slug: "school-age-smoke-days-in-western-metros-2026",
     title:
-      "Fresno Posts 31 School-Year USG+ Days — Inland West Outruns Coastal Peers",
+      "Charted: Boise Had 24 Days of Unhealthy Fine-Particle Air in the 2024-25 School Year",
     excerpt:
-      "Among 16 large Western metros, SY2023–24 median school-year days with PM2.5 AQI ≥ 101 was 15. Fresno led at 31; Cascade–Valley inland corridors ran ~24 days versus ~8 on the California coast. Panel child-days hit 86.3 million.",
+      "Los Angeles had 17, Bakersfield 16 and Fresno 15, while Seattle, Denver and Reno had none, according to EPA daily air quality files.",
     category: "Health Economics",
     themeId: "wildfire-smoke-days",
     imageUrl:
-      "/images/health-economics-school-age-smoke-days-in-western-metros-2026-hero.png",
+      "/images/health-economics-school-age-smoke-days-in-western-metros-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic Western metro skyline under amber wildfire smoke haze with geometric school-year smoke-day ranking bars, Visual Capitalist-style health-economics editorial",
+      "Bar chart of days with unhealthy fine-particle pollution by Western metro area",
     publishedAt: "2026-08-26T06:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "school-age-smoke-days-in-western-metros-2026",
     layout: "default",
-    content: `Wildfire season is usually told as a summer story: orange skies in July, closed parks in August, then a sigh of relief when school starts. That calendar is wrong for Western children. The days that matter for classrooms, recess, and pediatric clinics are the ones that land while school is in session — September through May — when daily PM2.5 pushes Air Quality Index (AQI) into the unhealthy range for sensitive groups and beyond.
+    content: `From September 2024 through May 2025, the Boise area had **24 days** when fine particle pollution reached a level the Environmental Protection Agency calls unhealthy for sensitive groups, a group that includes children. Seattle, Denver and Reno had none.
 
-This desk joins EPA Air Quality System (AQS) daily PM2.5 readings for sixteen large Western metros with Census Bureau metro populations and ACS ages 5–17 counts. A **school-year unhealthy-range day** is a calendar day from September 1 through May 31 when the CBSA composite daily PM2.5 AQI reaches **101 or higher** (Unhealthy for Sensitive Groups, or USG, and worse). The dashboard above ranks metros by those days, maps child-day volume, walks corridor vintages since SY2018–19, and splits USG+ days into AQI bands and months.
+## Days by metro area and school year
 
-**Headline from SY2023–24:** Fresno posted **31** school-year USG+ days. The panel median was **15**. Inland Cascade and Central Valley metros clustered near **24**; coastal California peers near **8**. Across the panel, school-age × USG+ days summed to **86.3 million child-days** of unhealthy-range air during the school season.
+| Metro area | 2023-24 | 2024-25 |
+| --- | ---: | ---: |
+| Boise | 5 | 24 |
+| Los Angeles | 3 | 17 |
+| Bakersfield | 11 | 16 |
+| Fresno | 14 | 15 |
+| Phoenix | 4 | 9 |
+| San Diego | 0 | 9 |
+| Salt Lake City | 1 | 6 |
+| Las Vegas | 3 | 3 |
+| Portland | 0 | 2 |
+| Sacramento | 1 | 1 |
+| Spokane | 1 | 1 |
+| Albuquerque | 0 | 1 |
+| Denver | 0 | 0 |
+| Reno | 0 | 0 |
+| Seattle | 0 | 0 |
 
-## Why the school year, not the fire year
+We counted days with an Air Quality Index of **101 or higher** where fine particles (PM2.5) were the main pollutant, from 1 September to 31 May.
 
-Summer smoke still matters for camps, outdoor sports, and family exposure. But school-age economics — attendance, HVAC filtration spend, nurse visits, outdoor PE cancellations — run on the instructional calendar. Counting only June–August understates the days when districts decide whether to keep kids inside, when parents rearrange childcare around “purple air” alerts, and when ER asthma visits collide with September enrollment.
+## When the days happened
 
-The Sep–May window also captures the two tails that pure “fire season” averages miss: late-season September–October plumes that ride into the first grading period, and May starts that hit spring testing weeks. Winter basin inversions in Salt Lake, Reno, and Boise add a non-wildfire PM2.5 contribution that still registers as USG+ on the same AQI scale children breathe at the bus stop.
+| Month | Boise | Los Angeles | Bakersfield | Fresno |
+| --- | ---: | ---: | ---: | ---: |
+| Sep | 11 | 1 | 0 | 1 |
+| Oct | 11 | 0 | 0 | 0 |
+| Nov | 1 | 1 | 1 | 0 |
+| Dec | 1 | 9 | 13 | 9 |
+| Jan | 0 | 5 | 2 | 5 |
+| Feb | 0 | 1 | 0 | 0 |
 
-## How an “unhealthy-range” day is counted
+Boise's days fell mostly in September and October, and those in the three California areas mostly in December and January.
 
-EPA’s AQI for PM2.5 treats **101–150** as Unhealthy for Sensitive Groups — explicitly including children — and **151+** as Unhealthy, Very Unhealthy, or Hazardous. This analysis counts every day at **AQI ≥ 101**. That is a policy-relevant threshold for schools, not a claim that every USG day equals an ER visit.
+## What these counts do not show
 
-Method notes, kept short:
+- **Cause.** The data do not say whether particles came from wildfire smoke, winter stagnation, traffic or anything else.
+- **Every bad-air day.** On a day when ozone or another pollutant scored higher, high particle levels would not be counted here.
+- **Individual schools.** A metro-area value can come from a single monitor and may not match the air at a particular school.
 
-- **Geography:** Core-based statistical areas (CBSAs) for sixteen Western metros with sizable school-age populations, spanning Central Valley, Cascade, Mountain, Southwest, and Coastal California corridors.
-- **Monitor composite:** Daily CBSA PM2.5 AQI from AQS monitor networks (desk aggregation). Sparse-monitor metros carry more estimation uncertainty.
-- **School year:** September 1–May 31 for SY2018–19 through SY2023–24 (six seasons). Instructional calendars vary by district; the fixed window keeps metros comparable.
-- **Child-days:** ages 5–17 × USG+ school-year days. An analytical exposure volume, not an EPA product.
+## Sources
 
-## The SY2023–24 league table
+U.S. Environmental Protection Agency, [AirData daily Air Quality Index files by metro area](https://aqs.epa.gov/aqsweb/airdata/download_files.html), 2023 to 2025 files.
 
-Ranked by school-year USG+ days:
-
-| Rank | Metro | Corridor | USG+ days | Unhealthy+ (AQI≥151) | School-age (000s) | Child-days (M) |
-| --- | --- | --- | ---: | ---: | ---: | ---: |
-| 1 | Fresno | Central Valley | 31 | 11 | 198 | 6.1 |
-| 2 | Bakersfield | Central Valley | 27 | 9 | 182 | 4.9 |
-| 3 | Spokane | Cascade | 25 | 8 | 98 | 2.5 |
-| 4 | Sacramento | Central Valley | 23 | 7 | 412 | 9.5 |
-| 5 | Reno | Mountain | 22 | 7 | 78 | 1.7 |
-| 6 | Boise | Mountain | 20 | 6 | 142 | 2.8 |
-| 7 | Portland | Cascade | 18 | 5 | 398 | 7.2 |
-| 8 | Salt Lake City | Mountain | 16 | 4 | 268 | 4.3 |
-| 9 | Seattle | Cascade | 14 | 3 | 652 | 9.1 |
-| 10 | Denver | Mountain | 10 | 2 | 498 | 5.0 |
-| 11 | San Francisco Bay | Coastal CA | 9 | 2 | 698 | 6.3 |
-| 12 | Albuquerque | Southwest | 9 | 2 | 148 | 1.3 |
-| 13 | Los Angeles | Coastal CA | 8 | 2 | 1,980 | 15.8 |
-| 14 | Las Vegas | Southwest | 7 | 1 | 378 | 2.6 |
-| 15 | Phoenix | Southwest | 6 | 1 | 862 | 5.2 |
-| 16 | San Diego | Coastal CA | 4 | 0 | 512 | 2.0 |
-
-Fresno’s **31** days are about **11%** of the Sep–May calendar (~273 days). That is not “most of the school year,” but it is roughly **one unhealthy-range day every school week** if they were evenly spaced — and they are not. September–October and May clusters create multi-day closures of outdoor activity that districts feel as operational shocks.
-
-## Inland corridors versus the coast
-
-The corridor split is the clearest pattern in the panel. Central Valley metros average the highest school-year USG+ means. Cascade metros (Spokane, Portland, Seattle) sit next — Spokane often outranking much larger coastal peers on **days**, while Seattle’s size lifts it on **child-days**. Mountain metros (Reno, Boise, Salt Lake, Denver) mix wildfire transport with winter stagnation. Southwest metros (Phoenix, Las Vegas, Albuquerque) post fewer school-year USG+ days in this PM2.5 AQI cut, though ozone and dust seasons are separate stories. Coastal California (Bay Area, Los Angeles, San Diego) posts the lowest day counts — San Diego at **4** — yet Los Angeles still leads the panel on child-day volume because nearly two million school-age residents turn even a moderate day count into a large exposure ledger.
-
-Health economics care about both metrics. **Days** answer “how often does the air cross the children’s threshold?” **Child-days** answer “how many kid-school-days were spent under that air?” A Spokane-heavy day ranking and an LA-heavy volume ranking are not contradictions; they are two pricing problems — facility filtration in inland districts versus aggregate pediatric burden in megacities.
-
-## Vintage: SY2020–21 still warps the mean
-
-Six school years show why single-season ranks bounce. SY2020–21 remains the panel’s shock year: Portland’s **48** USG+ school-year days, Spokane’s **44**, Fresno’s **41**, Reno’s **42**. Cascade and Valley corridor means spiked together as continental-scale smoke overlapped the academic calendar. SY2021–22 and SY2022–23 stepped down but did not return to SY2018–19 quiet. SY2023–24 sits in a “new normal” band — lower than 2020–21, higher than the late-2010s baseline for inland corridors.
-
-That vintage matters for capital planning. HVAC upgrades, portable filtration, and outdoor-activity policies amortized over a quiet decade look underbuilt when one in six school years looks like 2020–21. Conversely, budgeting every year as if it were Portland SY2020–21 overstates routine cost. Corridor vintage charts in the dashboard are the practical compromise: expect inland means in the high teens to twenties, with rare forties.
-
-## When the days land inside the school year
-
-Month shares of Western-panel USG+ school-year days concentrate in September (~28%) and October (~22%), with a secondary May bump (~14%). Mid-winter months are smaller shares of the **wildfire-associated** USG+ total but still matter in inversion basins where wood smoke and stagnant PM2.5 push AQI over 101 without a plume on the satellite loop. For district operations, the message is asymmetric: fall is the peak planning window for “smoke days,” spring is the under-discussed second peak, and winter is geography-specific.
-
-Band mix reinforces a second point: about **72%** of USG+ school-year days in the panel sit in the USG band (101–150), not the purple-sky Hazardous tier. Only about **28%** reach Unhealthy or worse (AQI ≥ 151). Media images favor the extreme days; school-age lungs also accumulate exposure on the more common amber-alert days that cancel PE but do not make national news.
-
-## What this does and does not claim
-
-**Caveats.** Monitor density varies; a CBSA composite can miss neighborhood peaks near freeways or industrial sources and can also be pulled by a single elevated monitor. AQI ≥ 101 is a threshold choice — some pediatric guidance treats lower concentrations as actionable for asthmatic children. Wildfire smoke is not the only PM2.5 source in Western winters. Child-days assume the metro’s school-age population is uniformly exposed to the CBSA composite; that is a first-order volume metric, not a personal exposure model. Census age counts are ACS estimates, not school enrollment (private and homeschool kids still breathe the same outdoor air). The panel is Western metros only — Midwestern agricultural burning and Eastern wildfire transport are out of scope.
-
-**What it does claim:** On a school-year calendar, inland Western metros — especially Fresno, Bakersfield, Spokane, and Sacramento — post the most days with PM2.5 in the unhealthy range for sensitive groups. Coastal California peers post fewer such days. Population turns moderate day counts in Los Angeles and Seattle into large child-day totals. SY2020–21 remains the outlier that still lifts multi-year means. For health economics, that is the exposure calendar any credible school-filtration or pediatric-asthma cost ledger for the West has to start from.
-
-The practical read for boards and budget offices: price **days** for inland districts that already live near two dozen USG+ school-year days, and price **volume** for coastal megacities where fewer days still touch hundreds of thousands of children. Both are school-year problems — not just August problems.`,
+**Rewritten December 23, 2026:** an earlier version reported counts that EPA's files do not support. It showed 25 days for Spokane in 2023-24, for example, where the files show 1.`,
     keyPoints: [
-      "Fresno led SY2023–24 with 31 school-year USG+ days (AQI ≥ 101); panel median 15",
-      "Inland Cascade–Valley corridor median ~24 days vs ~8 for coastal California peers",
-      "Panel child-days totaled 86.3M; LA leads volume despite only 8 USG+ days",
-      "SY2020–21 peak: Portland 48 USG+ school-year days — still warps six-year means",
-      "Sep–Oct hold ~50% of school-year USG+ days; ~72% of USG+ days stay in the 101–150 band",
+      "Boise had 24 days with unhealthy fine-particle air from September 2024 through May 2025",
+      "Los Angeles had 17 such days, Bakersfield 16 and Fresno 15",
+      "The counts do not identify the cause, so they are not a count of wildfire smoke days",
     ],
     tags: [
       "wildfire smoke",
@@ -5918,102 +5768,69 @@ U.S. Census Bureau, [Business Dynamics Statistics 2023, firm age table](https://
     id: "health-insurance-coverage-gaps-census-2026",
     slug: "health-insurance-coverage-gaps-census-2026",
     title:
-      "Charted: Texas Still at 21.6% Working-Age Uninsured as 18 States Lost Ground After Medicaid Unwinding",
+      "Charted: 21.8% of Working-Age Texans Had No Health Insurance in 2025, Against 3.9% in Massachusetts",
     excerpt:
-      "Census ACS puts the U.S. working-age (19–64) uninsured rate at 11.3% in 2024, up from 11.0%. Texas leads at 21.6%; Massachusetts sits at 3.7%. Seventeen states plus D.C. saw significant increases as continuous enrollment ended — while California, Mississippi, and North Carolina moved the other way.",
+      "Nationally it was 11.8% of adults aged 19 to 64. States that have not expanded Medicaid averaged 16.9%, against 9.8% in those that have.",
     category: "Health Economics",
     themeId: "medicaid-coverage-unwinding",
     imageUrl:
-      "/images/health-economics-health-insurance-coverage-gaps-census-2026-hero.png",
+      "/images/health-economics-health-insurance-coverage-gaps-census-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic U.S. coverage-gap map with 21.6% Texas working-age uninsured callout and teal-amber unwinding sparkline",
+      "Bar chart of the states with the highest share of uninsured working-age adults",
     publishedAt: "2026-08-25T20:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "health-insurance-coverage-gaps-census-2026",
     layout: "default",
-    content: `The continuous-enrollment era is over on the survey tape. Census Bureau American Community Survey (ACS) 1-year estimates put the **U.S. working-age (19–64) uninsured rate at 11.3% in 2024**, up from **11.0% in 2023**. That **+0.3 percentage-point** national move is small in absolute terms and enormous in distribution: **Texas still clears 21.6%**, **Massachusetts sits at 3.7%**, and **17 states plus the District of Columbia** posted statistically significant working-age increases after Medicaid continuous enrollment ended on **March 31, 2023**.
-
-The desk question is not whether the national average twitched. It is **where working-age adults remain uninsured at scale**, and **which states lost ground** during the first ACS year that fully overlaps the post-unwinding renewal cycle. The dashboard above is built for that split. Toggle **State ladder**, **Unwinding delta**, **National path**, **Expansion gap**, **Age & race**, and **Biggest movers**. Filter by Census region and Medicaid expansion status; on the ladder, sort by rate, delta, or estimated headcount.
-
-## What the ACS measures — and why 2024 is the first clean post-unwinding print
-
-ACS asks about **coverage at the time of interview**, averaged across a calendar year. That is not the same concept as the Current Population Survey Annual Social and Economic Supplement (CPS ASEC), which uses a different reference period and yields a national uninsured rate that held near **8.0%** in the 2024 CPS release even as ACS all-ages uninsured rose from **7.9% to 8.2%**. For **state geography**, ACS is the workhorse: sample size supports 50-state-plus-D.C. comparisons with disclosed margins of error.
-
-Policy timing matters for interpretation. The Families First continuous-coverage requirement kept Medicaid enrollees on the rolls through the public-health emergency. Congress ended that requirement effective **March 31, 2023**. States then had a **14-month window** — through **June 30, 2024** — to resume renewals and disenrollments. States started at different speeds. Full-year 2024 ACS averages therefore mix early-unwinding and late-unwinding months; they are the first annual ACS vintage that is not dominated by continuous enrollment, but they are **not** a single-day postmortem of every procedural termination.
-
-Medicaid’s national footprint shrank on the same tape. ACS all-ages **Medicaid coverage fell from 21.3% to 20.5%**, and Census notes declines in **30 states**. Only **California** and **North Carolina** recorded rising Medicaid coverage rates — both tied to eligibility expansions that pulled against the national unwind.
-
-## The level map: who still carries double-digit working-age gaps
-
-Sort states by 2024 working-age uninsured and the Southern non-expansion bloc still owns the top of the ladder. **Texas (21.6%)** remains the highest in the country — nearly **double** the national **11.3%** and almost **six times** Massachusetts. **Georgia (16.5%)**, **Oklahoma (15.9%)**, **Florida (15.5%)**, **Nevada (15.5%)**, and **New Mexico (14.9%)** fill out the high band. At the floor: **Massachusetts (3.7%)**, **Hawaii (4.9%)**, **D.C. (5.7%)**, **Rhode Island (6.3%)**, and **Vermont (6.3%)**.
-
-Census notes that **17 states** had working-age rates **above** the national average in 2024, with **10 of those 17 in the South**. Every Northeastern state printed **below** the national average. That regional pattern is durable: expansion status, employer-coverage density, immigration and labor-market composition, and outreach capacity all stack in the same direction.
-
-Headcount is a different ranking than rate. Desk estimates that apply ACS rates to civilian noninstitutionalized working-age populations put **Texas near 4.1 million** uninsured adults 19–64 — larger than the next several high-rate states combined. **Florida (~2.0M)** and **California (~2.1M)** remain large absolute gaps even where California’s *rate* improved. Rate maps without headcounts understate where the uninsured *live*.
-
-| State | 2023 rate | 2024 rate | Δ pp | Expansion (Jan 2024) |
-| --- | ---: | ---: | ---: | --- |
-| Texas | 21.7% | 21.6% | −0.1 | Non-expansion |
-| Georgia | 16.1% | 16.5% | +0.4 | Non-expansion |
-| Oklahoma | 16.1% | 15.9% | −0.2 | Expanded |
-| Florida | 15.5% | 15.5% | 0.0 | Non-expansion |
-| Nevada | 14.6% | 15.5% | +0.9 | Expanded |
-| New Mexico | 13.3% | 14.9% | +1.7* | Expanded |
-| Mississippi | 15.2% | 14.2% | −0.9* | Non-expansion |
-| Wyoming | 15.6% | 14.2% | −1.4 | Non-expansion |
-| North Carolina | 13.3% | 12.1% | −1.2* | Expanded |
-| California | 9.0% | 8.4% | −0.7* | Expanded |
-| Massachusetts | 3.5% | 3.7% | +0.2 | Expanded |
-
-*Statistically significant at the ACS 90% confidence level (ACSBR-024).
-
-## Who lost ground: the unwinding delta, not the level
-
-The **change** map tells a different story than the **level** map. Significant working-age increases clustered in **expansion states** that had previously compressed uninsured rates with continuous enrollment — then watched renewals bite. The largest jumps: **District of Columbia (+2.2 pp, 3.5% → 5.7%)**, **Kentucky (+1.8)**, **New Mexico (+1.7)**, **Louisiana (+1.6)**, **Minnesota (+1.4)**, **North Dakota and Vermont (+1.3)**, **Colorado (+1.2)**, and a Midwest band of **Illinois, Indiana, Nebraska (+1.0 each)**.
-
-Significant **declines** were rare and policy-colored. **North Carolina (−1.2 pp)** and **California (−0.7)** moved with Medicaid eligibility expansions that raised public coverage against the national tide. **Mississippi (−0.9)** fell from a very high base without expanding Medicaid — a reminder that sampling noise, migration, and private-coverage churn can move a single-year print even when the structural gap remains large.
-
-Texas’s rate was essentially flat (**21.7% → 21.6%**). Flat at the top of the ladder is not good news; it means the highest-scale gap did not heal while other states were actively losing coverage. Florida’s working-age rate was likewise unchanged at **15.5%**.
-
-## Expansion vs non-expansion: still the structural fault line
-
-As of **January 1, 2024**, ten states had not expanded Medicaid under the Affordable Care Act: **Alabama, Florida, Georgia, Kansas, Mississippi, South Carolina, Tennessee, Texas, Wisconsin, and Wyoming**. Population-weighted desk means of ACS working-age rates put that bloc near **16.8%**, versus roughly **9.4%** among expansion states and D.C. — a gap of about **seven percentage points**.
-
-Unwinding did **not** erase that gap. It layered a renewal shock on top of it. Several of the largest *deltas* landed in expansion states (KY, NM, LA, MN, CO, IL) that started from lower bases; several non-expansion states stayed high and quiet on the change tape (TX, FL, GA). Wisconsin — non-expansion but historically lower-rate — posted a significant **+0.7 pp** rise to **7.3%**, showing that “low base” is not immunity.
-
-Recent expanders complicate the binary. **North Carolina** and **South Dakota** expanded on or before January 1, 2024; Oklahoma and Missouri expanded earlier in the 2021–22 window. NC’s improvement is the cleanest ACS illustration that **eligibility policy can still move the rate** even in an unwind year.
-
-## Age and race: where the gap concentrates inside the working-age band
-
-CPS ASEC fills the demographic grain ACS state tables do not. Among working-age adults in 2024, uninsured rates fall with age: **19–25 at 14.3%**, **35–44 at 10.8%**, **45–64 at 8.8%**. Young adults remain the coverage soft underbelly — less tethered to employer plans, more likely to cycle on and off Medicaid or Marketplace coverage, and more exposed to procedural churn.
-
-Race and ethnicity gaps dwarf many state-to-state differences. **Hispanic working-age adults (any race) print 23.0%** uninsured — about **twice** the Black rate (**12.3%**) and more than **triple** White non-Hispanic (**6.8%**) and Asian (**6.9%**) rates. The Black working-age rate rose **1.2 percentage points** year over year in CPS — the largest disclosed race/ethnicity move in that release. Coverage policy that ignores ethnicity and age will miss where the residual uninsured population actually sits.
-
-## Coverage mix: private ticked up; public and Medicaid fell
-
-National ACS coverage type shifts help explain the uninsured bump. **Private coverage** edged up (**67.0% → 67.2%**), driven more by **direct-purchase** than by employer-sponsored insurance, which was statistically flat near **54.6–54.7%**. **Public coverage** fell (**37.4% → 36.8%**), led by Medicaid. Marketplace subsidies remained enhanced through 2025 under the Inflation Reduction Act framework — a partial offset for some Medicaid leavers — but take-up was never one-for-one. KFF and Census both emphasize the same arithmetic: **Medicaid exits exceeded private gains**, so the uninsured rate rose.
-
-For children under 19, ACS uninsured rose from **5.4% to 6.0%**, with significant increases in **19 states** and the largest jump in **North Dakota (+3.1 pp)**. Child coverage is not this post’s primary lens, but it confirms that unwind pressure was not confined to adults 19–64.
-
-## Caveats, definitions, and what this post is not
-
-**ACS vs CPS.** Point-in-time ACS coverage is not interchangeable with CPS ASEC. National narratives that cite only one survey will disagree on the size of the 2023–24 move even when the state geography story is consistent.
-
-**Significance.** Many state deltas are within the margin of error. This post flags ACS 90% significance where Census does; non-significant moves can still be directionally useful but should not be treated as definitive policy verdicts.
-
-**Headcounts.** Million-person estimates for large states are **desk products** (rate × population), rounded. They rank scale; they are not Census official state uninsured counts from ACSBR-024.
-
-**Expansion labels.** Status is frozen at **January 1, 2024** per ACSBR Appendix Table 1 / KFF. Later eligibility or waiver changes are outside that freeze date.
-
-**Unwinding heterogeneity.** Procedural vs eligibility-based disenrollment, ex parte renewal rates, and call-center capacity varied sharply by state. ACS cannot separate “lost eligibility” from “lost paperwork.”
-
-This post is **not** a hospital-pricing piece, **not** a GLP-1 pharmacy-budget piece, and **not** a rural facility-closure map. It is the **working-age coverage gap** on Census geography after continuous enrollment ended.
-
-## What to watch before the next ACS vintage
-
-Three markers will tell you whether 2024 was a one-year unwind scar or a new plateau. First, **Texas and Georgia working-age rates** — still the scale story if they stay above 16–21%. Second, **whether expansion-state deltas reverse** in 2025 as renewal backlogs clear and Marketplace enrollment digests Medicaid leavers. Third, **Medicaid share** — if the all-ages Medicaid rate stabilizes near **20.5%** rather than reclaiming the **21.3%** continuous-enrollment peak, the coverage floor has shifted.
-
-Until then, the 2024 ACS print is clear enough for desks: **the national working-age uninsured rate ticked up**, **the South and non-expansion bloc still own the level gap**, and **a long list of expansion states lost ground on the change tape** even as California and North Carolina showed that eligibility policy can still move the needle the other way.`,
+    content: `In 2025, **11.8%** of U.S. adults aged 19 to 64 had no health insurance. The share was **21.8% in Texas** and **3.9% in Massachusetts**, according to the Census Bureau's American Community Survey.
+
+## Where the uninsured share is highest
+
+| State | Uninsured, ages 19 to 64, 2025 |
+| --- | ---: |
+| Texas | 21.8% |
+| Alaska | 17.4% |
+| Oklahoma | 17.2% |
+| Georgia | 16.4% |
+| Arizona | 16.2% |
+| Nevada | 16.1% |
+| New Mexico | 16.1% |
+| Mississippi | 15.4% |
+| Florida | 15.1% |
+| Montana | 15.0% |
+| South Carolina | 15.0% |
+| Tennessee | 14.4% |
+
+Seventeen states had rates above the national figure by a statistically meaningful margin. Nine of those had not expanded Medicaid.
+
+## Where it is lowest
+
+| State or district | Uninsured, ages 19 to 64, 2025 |
+| --- | ---: |
+| Massachusetts | 3.9% |
+| District of Columbia | 4.7% |
+| Hawaii | 5.9% |
+| Vermont | 6.0% |
+| Rhode Island | 6.2% |
+| New York | 6.7% |
+| New Hampshire | 7.7% |
+| Minnesota | 7.8% |
+| Oregon | 8.0% |
+| Michigan | 8.0% |
+
+## Medicaid expansion
+
+Ten states have not expanded Medicaid to more low-income adults under the Affordable Care Act. Their average uninsured rate for working-age adults was **16.9%**, against **9.8%** in states that expanded. The comparison does not isolate the effect of expansion, since states differ in income, jobs and other ways.
+
+## The year before
+
+The national rate for this age group rose from 11.0% in 2023 to 11.3% in 2024. The Census Bureau changed its insurance question and processing in 2025 and advises care in comparing 2025 with earlier years, so we do not draw a line from 2024 to 2025.
+
+## Sources
+
+U.S. Census Bureau, [Health Insurance Coverage by State: 2025](https://www2.census.gov/library/publications/2026/demo/acsbr-027.pdf) and [the 2024 edition](https://www2.census.gov/library/publications/2025/demo/acsbr-024.pdf).
+
+**Updated and corrected December 23, 2026:** the post now uses 2025 data. An earlier version said 18 states had seen increases when the count was 17 states and the District of Columbia, and it had some headcounts, age figures and yearly values wrong.`,
   },
   {
     id: "state-sales-tax-base-erosion-2026",
@@ -6680,107 +6497,74 @@ The catalog holds objects large enough to be tracked and whose records are publi
     id: "oecd-strike-days-per-1-000-employees-2026",
     slug: "oecd-strike-days-per-1-000-employees-2026",
     title:
-      "Charted: Days Not Worked per 1,000 — Which OECD Countries Still Lose Material Time to Strikes?",
+      "Charted: Where Strikes Cost the Most Working Days",
     excerpt:
-      "ILOSTAT puts Canada at 376 days not worked per 1,000 employees in 2023 and Finland at 368 in 2022 — while Sweden sits near zero. The post-2022 inflation bump was real in several countries; the UK’s 2024 cool-down shows it was not permanent everywhere.",
+      "Canada lost 376 days per 1,000 workers in 2023 while Sweden lost about one. The U.S. rate for large strikes spiked in 2023 and fell back in 2024.",
     category: "Economics",
     themeId: "organized-labor",
     imageUrl:
-      "/images/economics-oecd-strike-days-per-1-000-employees-2026-hero.png",
+      "/images/economics-oecd-strike-days-per-1-000-employees-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic illustration of horizontal strike-intensity bars in crimson and teal over industrial silhouettes, Visual Capitalist-style data editorial",
+      "Bar chart of days not worked because of strikes per 1,000 workers by country",
     publishedAt: "2026-08-27T12:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "oecd-strike-days-per-1-000-employees-2026",
     layout: "default",
-    content: `Strike headlines travel faster than strike statistics. A single national walkout can dominate a news cycle; the measure that lets you compare countries over time is quieter and meaner: **days not worked per 1,000 employees**. ILOSTAT’s industrial-relations series (STR_DAYS_ECO_RT) and the OECD’s long-standing industrial-disputes composites both use that intensity rate so that a large economy and a small one are not ranked by raw person-days alone.
+    content: `Canada lost **376 days of work per 1,000 workers** to strikes and lockouts in 2023, and Finland **368** in 2022, according to the International Labour Organization's database. Sweden lost about one.
 
-The question for 2026 desks is twofold. First: **which OECD reporters still lose material days** on that scale? Second: after the 2022–23 inflation bargaining wave, **did the bump reverse** — or did a handful of countries simply re-price conflict into a higher baseline?
+## Latest year for each country
 
-The short answer from the dashboard’s intensity ladder: material conflict is still concentrated. On the latest usable ILOSTAT economy-wide totals (plus careful gap-fills), **Canada (375.9 in 2023)**, **Chile (173.5 in 2024)**, **Finland (82.1 in 2024 after a 367.5 spike in 2022)**, and **France (99 in 2022)** sit in a different league from **Germany (12 in 2024)**, **Australia (10.5)**, **Sweden (0.8)**, or **Switzerland (0.8)**. The post-2022 bump is real in Canada, Finland, Norway, and (on a major-stoppage estimate) the United States — but the **United Kingdom’s drop from 83 in 2023 to 22.7 in 2024** is a clean reminder that a wave can crest and fall without rewriting a country’s long-run strike culture.
+| Country and latest year | Days not worked per 1,000 workers |
+| --- | ---: |
+| Canada (2023) | 375.9 |
+| Chile (2024) | 173.5 |
+| Hungary (2024) | 164.0 |
+| France (2022) | 99.0 |
+| Finland (2024) | 82.1 |
+| Spain (2024) | 32.5 |
+| United Kingdom (2024) | 22.7 |
+| South Korea (2024) | 21.0 |
+| Lithuania (2023) | 20.9 |
+| Portugal (2022) | 16.2 |
+| Germany (2024) | 12.0 |
+| Norway (2024) | 10.9 |
+| Australia (2024) | 10.5 |
+| Israel (2023) | 3.4 |
+| Sweden (2023) | 0.8 |
+| Switzerland (2024) | 0.8 |
+| Poland (2024) | 0.2 |
+| Latvia (2024) | 0.0 |
+| Slovakia (2024) | 0.0 |
 
-## Scoreboard: latest days not worked per 1,000
+The latest year differs from country to country, shown in brackets, so this is not a single-year ranking. One large dispute can move a country's figure many times over.
 
-| Country | Latest rate | Year | 2015–19 avg | 2022–24 avg | Read |
-| --- | ---: | ---: | ---: | ---: | --- |
-| Canada | **375.9** | 2023 | 78.6 | **243.6** | Inflation-era surge |
-| Chile | **173.5** | 2024 | ~312 | 158.8 | Still high; cooling from 2019 |
-| Finland | **82.1** | 2024 | 60.8 | **160.4** | 2022 spike, partial cool-down |
-| France | **99** | 2022 | 107.8 | 99 | Structurally elevated |
-| Spain | **32.5** | 2024 | 35.4 | 38.1 | Mid-tier, stable |
-| United Kingdom | **22.7** | 2024 | 109.5* | 61.6 | 2022–23 wave, then reverse |
-| Korea | **21** | 2024 | 43.5 | 17.8 | Below late-2010s |
-| Germany | **12** | 2024 | 15.1 | 11.3 | Low by OECD high-strike standards |
-| Norway | **10.9** | 2024 | 18.8 | 34.7 | Hot 2020–22, cooler 2024 |
-| Australia | **10.5** | 2024 | 8.3 | 11.4 | Mild uptick |
-| Sweden | **0.8** | 2023 | 0.9 | 1.0 | Near floor |
-| United States† | **12** | 2024 | ~8 | ~46 | Major-stoppage estimate |
+## The United States
 
-\\*UK 2015–19 average is pulled up by large 2016–18 disputes; ILOSTAT is missing 2019–21 totals. †USA rates are BLS major work stoppages ÷ CES employment × 1,000 — not the all-disputes perimeter used by many European NSOs.
+| Year | Days idle per 1,000 nonfarm employees |
+| --- | ---: |
+| 2015 | 5.2 |
+| 2016 | 10.7 |
+| 2017 | 3.0 |
+| 2018 | 18.9 |
+| 2019 | 21.5 |
+| 2020 | 6.8 |
+| 2021 | 10.6 |
+| 2022 | 14.4 |
+| 2023 | 107.0 |
+| 2024 | 21.3 |
 
-Toggle the dashboard’s **horizon** control from “latest year” to **2015–19** or **2022–24** averages if you want the ranking without a single spike year. That is the right move for Finland (2022) and Canada (2023): the headline year is the story, but the period average is the policy-relevant temperature.
+We calculated the U.S. rate from Bureau of Labor Statistics figures on **stoppages involving 1,000 or more workers**, divided by nonfarm payroll employment. It leaves out smaller strikes, so it is not directly comparable with the other countries, and it is not in the ranking. It rose to 107 in 2023 and fell to 21 in 2024.
 
-## The concentration pattern has not disappeared
+## How to read the numbers
 
-International strike comparisons used to be caricatured as “France always, Germany never.” The microdata are messier, but the ordinal map is stubborn. ETUI’s Strike Map decade averages — useful where ILOSTAT economy-wide totals go dark — still place **France, Belgium, Denmark, Finland, and Spain** in the high-conflict European club for the 2000s, with **Germany, the Netherlands, and Switzerland** near the floor [ETUI / Euronews compilation]. OECD Employment Outlook industrial-dispute tables through the mid-2010s told the same structural story: Southern and some Nordic systems lose far more days per employee than Germanic or East Asian reporters in quiet years [OECD industrial disputes].
+National statistics offices differ in which disputes they count. Some exclude small strikes or certain sectors. Gaps in a country's series mean no figure is in the database, not that there were no strikes.
 
-What changed after COVID and the inflation spike is not that Sweden suddenly became France. It is that a few mid- and high-conflict systems **loaded more idle days into 2022–23**, while low-conflict systems mostly stayed low. Germany’s five-year average for 2020–24 is about **10 days per 1,000** on IW Köln’s reading — up from the 2000s, still nowhere near Canada’s 2023 print or Finland’s 2022 spike [IW Köln].
+## Sources
 
-Chile is the important non-European reminder. ILOSTAT shows **382 days per 1,000 in 2019**, then a grinding decline to **103.5 in 2023** and a rebound to **173.5 in 2024**. That is not a Europe-only inflation story; it is a high-conflict OECD economy whose intensity remains **material even after a multi-year cool-down**.
+International Labour Organization, ILOSTAT, [days not worked due to strikes and lockouts](https://rplumber.ilo.org/data/indicator/?id=STR_DAYS_ECO_RT_A&format=.csv). U.S. Bureau of Labor Statistics work stoppage and employment series, [retrieved through DBnomics](https://db.nomics.world/BLS/ws).
 
-## Did the post-2022 bump reverse?
-
-Open the dashboard’s **Post-2022 bump** panel. The chart subtracts each country’s **2015–19 average** from its **2022–24 average**. Desk rule for a “bump”: recent average at least **five days per 1,000** hotter than baseline.
-
-On that rule, **Canada and Finland** are unambiguous. Canada’s period average jumps from roughly **79 to 244**; Finland from **61 to 160**. Norway’s recent average (**35**) also clears the baseline (**19**), even though **2024 alone (10.9)** looks calm. Australia and Portugal show smaller positive deltas. Spain’s recent average is only a couple of days above baseline — noise, not a regime shift.
-
-Reversal is country-specific, not universal:
-
-- **United Kingdom:** 79.2 (2022) → 83 (2023) → **22.7 (2024)**. The wave is visible; so is the cool-down.
-- **Finland:** 367.5 (2022) → 31.6 (2023) → **82.1 (2024)**. Not a full return to the late-2010s quiet years, but nothing like 2022 either.
-- **Norway:** 66.8 (2022) → 26.5 (2023) → **10.9 (2024)**. Classic crest-and-fade.
-- **Canada:** ILOSTAT’s latest total is still **2023 at 375.9** — Statistics Canada also flags 2023 person-days not worked as the highest since 1986, concentrated in education and public administration [Statistics Canada]. A 2024 ILOSTAT total is not yet in the panel; treat “reversal” as **not yet measurable** on this series.
-- **United States (major-stoppage estimate):** ~21 (2022) → ~104 (2023) → ~12 (2024). The Hollywood/auto idle-day year dominates 2023; 2024 looks like a snap-back on the major-stoppage perimeter.
-
-So the honest headline is not “strikes are back permanently.” It is: **several OECD systems ran a hot inflation bargaining cycle; some have already cooled; a few (Canada on 2023 data; France on levels) still look structurally expensive in idle days.**
-
-## Europe’s split screen: France vs Germany vs the Nordics
-
-France’s latest ILOSTAT total (**99 in 2022**) sits near its 2015–19 average (**108**). That is the definition of a high-conflict equilibrium: even “normal” French years clear what would be a crisis print in Germany. ETUI’s 2020–21 average for France (**79**) was lower than the 2010s decade average (**128**), but still led the European pack in that thin pandemic window [ETUI].
-
-Germany remains the foil. Sparse mid-2010s ILOSTAT coverage, then **5–15 days per 1,000** through 2020–24. IW’s narrative that German industrial action rose from a low base is compatible with the series — and still leaves Germany in the **low** intensity band on our dashboard thresholds (≥100 high, ≥40 elevated, ≥15 moderate, ≥5 low).
-
-The Nordic contrast inside one model family is sharper than the France–Germany cliché. **Finland** can print **367** in a single year; **Sweden** prints **0.8**. Norway oscillates with bargaining rounds (**50.6 and 42.1 in 2020–21**, **66.8 in 2022**, then down). Denmark lacks a recent ILOSTAT economy-wide total in the download; ETUI’s 2020–21 average (**49**) and 2000–09 average (**105**) still mark it as a high-conflict system by European standards. If your mental model is “Nordic = peaceful,” the Finland and Denmark rows will force a rewrite.
-
-Belgium is another gap-fill case: no recent ILOSTAT economy-wide total, but ETUI’s 2020–21 average (**57**) and OECD’s older 2008–18 composite (~**98**) keep it in the elevated European cluster. The dashboard flags these rows when you enable **Hide caution / gap-fill**.
-
-## Outside Europe: Chile hot, Korea cooling, Anglosphere mixed
-
-Chile’s path is the LatAm OECD stress test: multi-year rates above **100 days per 1,000** even after the 2019 peak. Korea moved the other way — **43.5** average in 2015–19 down to **17.8** in 2022–24 — a quieting that rarely makes wire stories. Australia remains in the low-to-moderate band with a mild post-2022 uptick. Poland’s 2019 spike (**170.9**) is a reminder that single-year shocks happen in otherwise quiet systems; 2020–24 sits near zero again.
-
-North America is a methods minefield. Canada’s ILOSTAT totals are in the same conceptual family as European NSO submissions and show a genuine 2023 explosion. The United States series in ILOSTAT is effectively unusable for ranking (near-zero prints), so the dashboard uses a **BLS major-work-stoppage estimate**. That perimeter misses small disputes by construction; it still captures why 2023 felt historic in U.S. labor coverage and why 2024 looks quieter on idle days.
-
-## How to read the dashboard without fooling yourself
-
-Five panels, on purpose:
-
-1. **Intensity ladder** — ordinal ranking for a chosen horizon (latest, 2015–19, 2020–21, or 2022–24).
-2. **Country trends** — annual lines so you can see spikes instead of worshipping averages.
-3. **Post-2022 bump** — diverging deltas for the core question.
-4. **Baseline vs recent scatter** — same comparison in x–y space; points above the diagonal heated up.
-5. **Intensity bands + ETUI context** — distribution of the panel, plus Europe decade averages for gap-fill honesty.
-
-Use **region** and **hide caution** before you screenshot a ranking. A league table that mixes ILOSTAT totals, ETUI gap-fills, and BLS estimates without labels is how bad Twitter charts are born.
-
-## Caveats and comparability (read before citing a rank)
-
-National statistical offices disagree on almost every operational detail that matters: minimum size thresholds, whether public-sector strikes are fully covered, whether lockouts count, and how “days not worked” are imputed from hours. The OECD has warned for years that industrial-dispute statistics support **trend and ordinal** comparisons better than precise level gaps [OECD industrial disputes]. France’s private/public splice in ETUI methodology is a known undercount risk for some public functions. Hungary’s post-2016 ILOSTAT levels look discontinuous versus earlier decades — we show the prints with a caution flag rather than quietly dropping a high bar. Türkiye’s 2024 ILOSTAT total (**140,530**) is excluded as an implausible outlier pending source correction.
-
-Timing gaps matter too. France’s latest economy-wide total in this pull stops at **2022**; Canada’s at **2023**; several small European reporters have multi-year holes. “Latest” is not a synchronized OECD snapshot — it is the freshest usable observation per country.
-
-None of that erases the core pattern. On days not worked per 1,000 employees, **a short list of OECD economies still lose material time to industrial action**; **the 2022–23 inflation bargaining wave raised intensity in identifiable places**; and **by 2024, several of those places had already cooled** — without converting Germany into France, or Sweden into Finland.
-
-Sources: ILOSTAT STR_DAYS_ECO_RT (ECO_SECTOR_TOTAL); OECD industrial-disputes composites; ETUI Strike Map averages as compiled in public summaries; IW Köln OECD peer comparison; BLS Major Work Stoppages; Statistics Canada labour-dispute release for 2023.`,
+**Corrected December 23, 2026:** an earlier version had wrong U.S. figures for several years, including 12 instead of 21 for 2024, wrong averages for Poland and Latvia, and averages for Denmark and Belgium that the source does not contain.`,
   },
   {
     id: "trade-wages-versus-college-majors-2026",
@@ -8917,73 +8701,61 @@ These figures describe operations. They do not show what shippers paid.
     id: "ogallala-aquifer-saturated-thickness-decline-2026",
     slug: "ogallala-aquifer-saturated-thickness-decline-2026",
     title:
-      "Charted: Ogallala Saturated Thickness — Which Counties Are Mining Fastest, and How Many Years Remain?",
+      "Charted: The Ogallala Aquifer's Water Level Has Fallen 44 Feet in Texas and 16.5 Feet Overall",
     excerpt:
-      "USGS puts High Plains area-weighted water levels −16.5 ft since predevelopment — Texas −44.1 ft. In a mining panel, Hale County, TX is losing ~2.4 ft/yr with roughly 12 years to a 30-ft high-capacity floor.",
+      "Between about 1950 and 2019 the aquifer lost 286.4 million acre-feet of water, and Texas accounted for about 59% of the net loss.",
     category: "Global Systems",
     themeId: "freshwater-basins",
     imageUrl:
-      "/images/global-systems-ogallala-aquifer-saturated-thickness-decline-2026-hero.png",
+      "/images/global-systems-ogallala-aquifer-saturated-thickness-decline-2026-v2-hero.png",
     imageAlt:
-      "Dark navy data-journalism hero of High Plains aquifer cross-section with amber-crimson shrinking saturated-thickness wedge and cyan water table",
+      "Bar chart of the change in Ogallala aquifer water levels by state",
     publishedAt: "2026-08-23T12:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "ogallala-aquifer-saturated-thickness-decline-2026",
     layout: "default",
-    content: `The High Plains aquifer — the Ogallala system in public shorthand — still holds about **2.91 billion acre-feet** of recoverable water. That sounds infinite until you price the stack the way irrigators experience it: **feet of saturated thickness** above the base of the aquifer, drained at **feet per year**. USGS Scientific Investigations Report 2023–5143 puts the **area-weighted** water-level change from predevelopment (~1950) to 2019 at **−16.5 ft** across 111.8 million acres in eight states. Texas alone averages **−44.1 ft**. Kansas averages **−27.3 ft**. Nebraska averages **−0.4 ft**. The same aquifer hosts both a multi-decade mining belt and a near-stable northern shelf.
+    content: `Water levels in the High Plains aquifer, often called the Ogallala, fell by an average of **44.1 feet in Texas** between about 1950 and 2019. The average fall across the whole aquifer was **16.5 feet**.
 
-The dashboard above is built for that geography. Toggle **County decline** for composite ft/yr rates, **Years to floor** for a 30-ft high-capacity lifetime, **Mining scatter** for decline versus years (bubble size ≈ irrigated acres), **State ledger** for the USGS state table and thickness-loss bands, and **Era path** for the cumulative area-weighted decline to the 2019 endpoint.
+## Change in water level by state
 
-## What saturated thickness actually measures
+| State | Average change in water level, feet, about 1950 to 2019 |
+| --- | ---: |
+| Texas | -44.1 |
+| Kansas | -27.3 |
+| New Mexico | -19.1 |
+| Oklahoma | -14.2 |
+| Colorado | -14.0 |
+| Wyoming | -0.8 |
+| Nebraska | -0.4 |
+| South Dakota | 0.5 |
 
-Saturated thickness is the vertical distance from the water table to the base of the aquifer. USGS HA 730 and Gutentag and others (1984) framed the High Plains as an unconfined system whose thickness ranges from essentially zero in discontinuous patches to roughly **1,200 ft** in the thickest Nebraska settings. A large water-level decline in a thick stack is a different economic event than the same decline where only **50–80 ft** remain. That is why percent change in saturated thickness (SIR 2023–5143 figure 3) is not a redundant map of water-level change: a modest foot-drop can erase half the usable column where the predevelopment stack was thin.
+These are area-weighted averages over each state's part of the aquifer, leaving out areas where there is little or no water-bearing thickness. Averages hide much larger local declines and some local rises.
 
-High-capacity irrigation wells do not run usefully to zero. Kansas Geological Survey usable-lifetime maps treat roughly **30 ft** of remaining saturated thickness as the practical floor for large-volume pumping. The years-to-floor math in this post follows that convention: **(remaining sat − 30) ÷ recent decline rate**. It is a linear projection, not a hydrogeologic simulation — and it is the right first cut for asking which counties are on a short clock.
+## Water lost from storage
 
-## The state ledger: Texas and Kansas carry the storage loss
+| State | Change in recoverable water, million acre-feet |
+| --- | ---: |
+| Texas | -169.6 |
+| Kansas | -72.0 |
+| Colorado | -18.3 |
+| Oklahoma | -12.1 |
+| New Mexico | -11.4 |
+| Nebraska | -2.7 |
+| Wyoming | -0.5 |
+| South Dakota | 0.2 |
 
-From predevelopment to 2019, recoverable storage in the High Plains fell by about **286.4 million acre-feet** — roughly a **10%** decline from the predevelopment inventory. Texas accounts for **−169.6 Macre-ft** of that loss; Kansas for **−72.0**. Nebraska's long-run storage change is only **−2.7 Macre-ft**, and from 2017 to 2019 Nebraska **gained** **4.3 Macre-ft** while Texas lost another **2.7**. The two-year map is not a reprieve for the southern mining belt; it is a reminder that wet years and northern recharge can move the aquifer-wide average even while Panhandle and southwest Kansas wells keep digging.
+The aquifer held about 2.91 billion acre-feet in 2019, **286.4 million acre-feet less** than around 1950. Texas accounted for about 59% of that net loss.
 
-Area-weighted averages also hide the extremes. Individual wells in the USGS comparison show declines as large as **265 ft** in Texas and rises as large as **86 ft** in Nebraska. About **12%** of the aquifer area (excluding little-or-no saturated thickness) has seen water-level declines of **50 ft or more**. About **5.7%** of the area has lost **half or more** of its predevelopment saturated thickness. Those are the patches that set land markets, well-deepening costs, and local groundwater rules — not the eight-state mean.
+## What we do not show
 
-## County mining: who is draining fastest
+This post does not estimate how many years of water any county has left. That depends on local thickness, pumping and recharge, and we have not checked county-level data.
 
-County-scale rates are where the policy argument lives. The panel in the dashboard is a **desk composite**: recent decline rates consistent with published southwest Kansas / southern High Plains ranges, joined to representative remaining saturated thickness. It is not a substitute for section-level KGS or TWDB well networks — and it is enough to rank the mining front.
+## Sources
 
-On that panel, **Hale County, Texas** leads at about **2.4 ft/yr** with roughly **58 ft** remaining — about **12 years** to a 30-ft floor if the rate holds. **Lamb** (~2.1 ft/yr), **Haskell, Kansas** (~2.2), **Parmer** (~2.0), and **Grant, Kansas** (~2.0) sit in the same multi-foot class. **Finney County**, long among Kansas's heaviest groundwater users, lands near **1.9 ft/yr** with a thicker remaining stack (~110 ft) and a longer — but still finite — clock. **Thomas County** in northwest Kansas shows the GMD 4 pattern: slower decline (~0.7 ft/yr) against a still-usable column. **Holt County, Nebraska** is near-stable (~0.15 ft/yr) on a thick northern stack — the opposite problem from Hale.
+U.S. Geological Survey, [Water-level and storage changes in the High Plains aquifer, predevelopment to 2019 and 2017 to 2019, Scientific Investigations Report 2023-5143](https://pubs.usgs.gov/sir/2023/5143/sir20235143.pdf).
 
-Sort the same panel by irrigated acres and the ranking shifts toward large cotton and feed-grain counties; sort by years-to-floor and the thin southern stacks jump to the front even when absolute remaining feet look similar. Decline rate without thickness is incomplete. Thickness without rate is a museum label.
-
-## Kansas GMDs: three districts, three clocks
-
-Kansas Geological Survey Technical Series 25 (2023) compresses the Ogallala region of Kansas into groundwater management districts with blunt averages. **GMD 3** (southwest) shows about **101 ft** of average decline since predevelopment, **142 ft** remaining, and a **1.8 ft/yr** average annual decline over 1996–2022 — a long runway that is still being spent fast. **GMD 1** (west-central) is the short stack: about **32 ft** remaining after losing roughly **61%** of original thickness, even though its long-run rate (~0.6 ft/yr) is slower than GMD 3. **GMD 4** (northwest) sits in between: **~75 ft** remaining, **~0.5 ft/yr**, and a **25%** thickness loss. District averages smooth over section-scale hotspots — the CRP literature and KGS maps both show pockets inside Finney, Haskell, and neighbors that exceed **2 ft/yr** — but the GMD trio is the right state-policy frame: programmed depletion is not one Kansas story.
-
-## Irrigation demand still sits on the mined stack
-
-USGS / USDA inventories put irrigated acreage overlying the High Plains aquifer near **14.8 million acres** in 2017 — about **14%** of the aquifer area excluding little-or-no saturated thickness. Groundwater remains the dominant irrigation source on most of that footprint; roughly **95%** of High Plains groundwater withdrawals in 2015 were for irrigation. Withdrawals have fallen from the peak era (on the order of **19 Macre-ft** around 2000 toward about **13 Macre-ft** in 2015 in national water-use estimates), yet water levels in the southern and central mining belts keep falling because recharge is small relative to pumping where precipitation is low and the unsaturated zone is deep.
-
-That is the saturated-thickness punchline. Efficiency gains and acreage shifts can slow the **rate**, but they do not rewrite the **column**. A county losing **2 ft/yr** on **60 ft** remaining is not rescued by a 10% cut in application rate unless the cut is sustained and large enough to change the trend — and even then the arithmetic only buys decades, not a new aquifer.
-
-## Caveats the linear clock does not erase
-
-Years-to-floor is a planning lens, not a prophecy. Decline rates vary by wet and dry years; 2017–2019 shows aquifer-wide average rise even as Texas kept falling. Specific yield varies spatially; recoverable storage is not simply saturated thickness times area. Wells can fail economically before the 30-ft convention, or keep limping past it at lower yields. County means hide north–south splits inside the same county (Finney is the textbook case). Predevelopment dates differ by locale. Management rules — allocations, LEMA-style cuts, district caps — can change the slope. None of those caveats flatten the ranking: the southern High Plains and southwest Kansas are mining the column on a shorter clock than the northern shelf, and the USGS state ledger already says so in area-weighted feet and million acre-feet of storage.
-
-| County (panel) | State | Decline (ft/yr) | Remaining sat (ft) | Years to 30-ft floor |
-| --- | --- | ---: | ---: | ---: |
-| Hale | TX | 2.4 | 58 | ~12 |
-| Haskell | KS | 2.2 | 95 | ~30 |
-| Lamb | TX | 2.1 | 62 | ~15 |
-| Grant | KS | 2.0 | 105 | ~38 |
-| Parmer | TX | 2.0 | 85 | ~28 |
-| Finney | KS | 1.9 | 110 | ~42 |
-| Lubbock | TX | 1.9 | 70 | ~21 |
-| Curry | NM | 1.7 | 75 | ~26 |
-| Yuma | CO | 1.1 | 120 | ~82 |
-| Thomas | KS | 0.7 | 90 | ~86 |
-| Chase | NE | 0.6 | 180 | ~250 |
-| Holt | NE | 0.15 | 280 | near-stable |
-
-Sources: USGS SIR 2023–5143 (McGuire and Strauch) area-weighted water-level and storage changes; USGS HA 730 / Gutentag and others (1984) saturated-thickness framework; Kansas Geological Survey Technical Series 25 (2023) GMD averages; KGS usable-lifetime 30-ft floor convention; USDA / USGS irrigated-acreage context. County rates and remaining thickness are analytical composites for ranking — not well-level forecasts.`,
+**Rewritten December 23, 2026:** an earlier version gave county-by-county decline rates and years of water remaining that had no source. They have been removed.`,
   },
   {
     id: "veterinary-antibiotic-sales-vs-human-use-2026",

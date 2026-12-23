@@ -765,6 +765,17 @@ Eighteenth round (older posts):
 | jail-adp-versus-property-crime-after-2019-2026 | fixable, wrong crime rates, headline reverses | rebuilt from BJS and FBI publications |
 | us-farmland-values-usda-nass-2026 | fixable, wrong older values | rebuilt from NASS Land Values 2026 |
 
+Nineteenth round (older posts):
+
+| Post | Verdict | Action |
+| --- | --- | --- |
+| health-insurance-coverage-gaps-census-2026 | fixable, state count and several values wrong | updated to 2025 from ACSBR-027 |
+| oecd-strike-days-per-1-000-employees-2026 | fixable, U.S. series and some averages wrong | rebuilt from ILOSTAT and BLS |
+| federal-student-loan-balances-versus-borrowers-in-repayment-2026 | fixable, June 2025 wrong, outdated | updated to September 2026 from FSA |
+| hearing-level-allowance-rates-versus-initial-denials-2026 | not verifiable, one chart copied from another | withdrawn (files kept); restore if SSA DI ASR Tables 61 to 63 can be checked |
+| ogallala-aquifer-saturated-thickness-decline-2026 | fabricated county table | rewritten at state level from USGS SIR 2023-5143 |
+| school-age-smoke-days-in-western-metros-2026 | fabricated | rewritten from EPA AirData |
+
 Also rewrote the key takeaways on seven earlier corrected posts, which still showed the old figures.
 
 132 near-duplicate sequel posts were redirected (301, firebase.json) into the 20 main articles, with the owner's approval.
