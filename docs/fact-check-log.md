@@ -831,6 +831,17 @@ Twenty-fourth round (older posts):
 | us-work-stoppage-idleness-versus-union-density-2026 | national series checked, industry chart not checkable | left as is; port strike row worth checking |
 | airline-fares-cpi-versus-jet-fuel-prices-2026 | sound, latest fare months unchecked | left as is |
 
+Twenty-fifth round (older posts):
+
+| Post | Verdict | Action |
+| --- | --- | --- |
+| auto-insurance-cpi-versus-used-car-and-repair-prices-2026 | fixable, 2026 direction backwards | rebuilt from BLS consumer price data |
+| bead-allocations-versus-fcc-unserved-locations-2026 | fabricated, location counts worked back from funding | withdrawn (files kept) |
+| cbp-southwest-land-border-encounters-versus-prior-peaks-2026 | sound | added the completed fiscal 2026 |
+| coffee-and-carbonated-drink-cpi-versus-typical-wages-2026 | fixable, beer series used as soft drinks | rebuilt from BLS data |
+| credit-card-90-day-delinquency-versus-revolving-balances-2026 | sound | left as is |
+| credit-card-interest-rates-versus-new-account-openings-2026 | rates checked, account openings not checked | one percentage fixed |
+
 Also rewrote the key takeaways on seven earlier corrected posts, which still showed the old figures.
 
 132 near-duplicate sequel posts were redirected (301, firebase.json) into the 20 main articles, with the owner's approval.
