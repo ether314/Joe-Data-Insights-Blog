@@ -5515,87 +5515,54 @@ Use the dashboard's gap-over-time view for the widening claim, the ladder for wh
     id: "lead-pipe-replacement-pace-versus-inventory-2026",
     slug: "lead-pipe-replacement-pace-versus-inventory-2026",
     title:
-      "Lead Lines: ~4M Still in the Ground — A 10% Pace Means ~400k Replacements a Year",
+      "Lead Pipes: About 4 Million Service Lines Are Still to Be Replaced",
     excerpt:
-      "EPA’s 2025 inventory synthesis puts about 4 million lead and galvanized lines still needing replacement. LCRI-style 10% clearance implies ~400,000 lines per year. City capital plans show crash programs finishing in years — and mega-inventories stretching decades.",
+      "Meeting a 10% yearly pace across the whole estimate would mean 400,000 replacements a year. Denver and Washington show how far city timelines can differ.",
     category: "Global Systems",
     themeId: "lead-service-lines",
     imageUrl:
-      "/images/global-systems-lead-pipe-replacement-pace-versus-inventory-2026-hero.png",
+      "/images/global-systems-lead-pipe-replacement-pace-versus-inventory-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic underground water-service cross-section with amber remaining lead laterals and teal replaced lines, descending inventory curve motif, Visual Capitalist-style infrastructure editorial",
+      "Bar chart of years to replace 4 million lead lines at different yearly rates",
     publishedAt: "2026-08-26T05:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "lead-pipe-replacement-pace-versus-inventory-2026",
     layout: "default",
-    content: `The United States no longer debates whether lead service lines exist. Inventories under the Lead and Copper Rule Revisions forced water systems to count them. The harder question is arithmetic: **how many lines come out of the ground each year relative to what remains?** That ratio — annual replacements versus remaining lead and galvanized-requiring-replacement (GRR) inventory — decides whether federal ten-year clocks are credible or whether households sit on multi-decade waitlists.
+    content: `The United States has about **4 million** lead and galvanized service lines to replace, according to the Environmental Protection Agency's 2025 estimate. About 3 million were reported by water systems and another 1 million are projected from lines of unknown material. A service line is the pipe from the water main to a building.
 
-EPA’s 2025 update to the 7th Drinking Water Infrastructure Needs Survey and Assessment, built from LCRR inventory filings, now estimates about **4 million** lead and galvanized service lines still requiring replacement nationwide. Apply a Lead and Copper Rule Improvements (LCRI) default of a **10% cumulative average annual** replacement rate and the implied national machine is roughly **400,000 full replacements per year**. Convert that stock with an illustrative 60-foot mean lateral and you are talking on the order of **45,000 miles** of service pipe still in place and about **4,500 miles** of clearance work per year if the LCRI share held everywhere. Most large-city capital plans do not run at that share of their own remaining piles.
+## What a national pace would take
 
-The dashboard above stacks national clearance scenarios, city years-to-clear at disclosed paces, a remaining-versus-annual scatter, the inventory revision from the older ~9 million DWINSA cut to the ~4 million inventory synthesis, required rate bands, and Denver Water’s recent program path.
+Federal rules finalized in 2024 generally call for systems to replace **10%** a year on average. Applied to the whole estimate, that is 400,000 lines a year.
 
-## What “inventory” means after LCRR
+| Share of 4 million replaced each year | Lines a year | Years to finish |
+| --- | ---: | ---: |
+| 2% a year | 80,000 | 50 |
+| 5% a year | 200,000 | 20 |
+| 10% a year | 400,000 | 10 |
 
-A service line is the pipe from the water main to the building — often split between utility-owned and customer-owned segments. Under LCRR and LCRI, systems classify each connection as lead, GRR, non-lead, or unknown, then keep a living inventory as materials are verified and lines are replaced. Galvanized requiring replacement matters because lead can scale onto galvanized steel downstream of a lead segment; regulators treat GRR as part of the replacement pool, not a cosmetic label.
+This is arithmetic, not a forecast. Some systems have longer deadlines, and estimates of the total have already moved: the previous one was about 9 million.
 
-The 2025 DWINSA update is not a brand-new field census of every trench. It folds state-submitted LCRR inventory summaries into the needs survey, with EPA adjustments for blanks and unknowns (including prorating unknowns using ratios of known lead among known materials). That is why the national figure can move when inventory quality improves. The agency’s FY2025 and FY2026 IIJA lead-service-line-replacement allotment memoranda both restate the same headline: approximately **4 million** lead and galvanized lines requiring replacement.
+## Two cities with published numbers
 
-Miles are a secondary translation. Capital plans, LCRI rates, and city annual reports almost always count **lines** (addresses or connections). Mile equivalents help readers picture scale; they are not how compliance is scored.
-
-## The inventory revision that changed the denominator
-
-For allotment planning, the denominator mattered before LCRR inventories matured. The initial 7th DWINSA LSL need assessment and the 2024 one-time update both pointed near **9 million** lead service lines. The 2025 inventory-based cut roughly halves that stock to about **4 million** lead+GRR. That revision does not mean 5 million lines vanished overnight. It means the funding and compliance conversation now runs on a tighter, inventory-anchored stock — while unknowns remain large enough that prorated “projected lead” still moves state allotments.
-
-A smaller denominator makes a 10% annual share look more achievable in absolute line counts (400,000 instead of 900,000). It does not automatically raise the construction crews, contractor capacity, or customer-side access that determine real pace. Cities with enormous remaining piles still face decade-plus calendars unless annual throughput rises with inventory quality.
-
-## LCRI math: 10% is a rate, not a vibe
-
-LCRI generally expects community water systems to replace lead and GRR service lines on a path consistent with a **cumulative average annual replacement rate of 10%**, with formal assessment beginning after program year 3. Systems with very large inventories relative to connections can qualify for deferred deadlines when 10% of known lead+GRR exceeds **39 replacements per 1,000 service connections** — a feasibility off-ramp that exists precisely because some inventories are so deep that a strict ten-year path collides with construction reality.
-
-Translate the default rate onto the national 4 million stock and you get the desk’s headline machine:
-
-| Pace band | Share of starting stock / year | Lines / year at 4M | Years to clear if held |
+| City | Replaced in the latest year | Remaining | Years at that pace |
 | --- | ---: | ---: | ---: |
-| Slow blend | 2% | 80,000 | 50 |
-| Mid | 5% | 200,000 | 20 |
-| LCRI default | 10% | 400,000 | 10 |
-| Crash | 20% | 800,000 | 5 |
+| Denver | 7,973 (2024) | 29,139 | 3.7 |
+| Washington, DC | 2,199 (FY2024) | 34,196 | 15.6 |
 
-These are straight-line illustrations against a fixed starting stock. Real inventories grow when unknowns resolve to lead or GRR and shrink when replacements land. The table still answers the brief’s core question: **annual replacements only “keep up” with a ten-year national story if they approach the 10% band.**
+Denver's remaining figure is the utility's own estimate. The last column assumes each city keeps the same count every year, which may not happen.
 
-## City paces: crash, on-track, behind, multi-decade
+## Elsewhere
 
-Published program reports show how uneven the machine is when you divide remaining lines by recent annual throughput.
+- **Newark** replaced 23,190 lines in its program, according to a New Jersey audit.
+- **Pittsburgh** replaced 1,370 public-side and 1,255 private-side lines in 2024.
+- **Chicago** has the most: an estimated 412,000 of about 491,000 lines are at least partly lead or contaminated with it, and the city did not plan to finish until 2076, [Grist reported](https://grist.org/accountability/chicago-lead-pipe-replacement-map-health/).
 
-**Newark, New Jersey** ran a crash program: **23,190** lead service lines replaced across a concentrated multi-year push, with peak months near **900** replacements after the city removed customer cost-share and moved neighborhood-by-neighborhood. Remaining inventory for the known lead pool went to essentially zero on that campaign — the rare case where years-to-clear collapses because the annual pace briefly rivaled the stock.
+## Sources
 
-**Denver Water**’s Lead Reduction Program is the cleanest disclosed on-track path in the large-system set. In **2024** the utility completed **7,973** replacements — a **12.5%** annual replacement rate and a **9.5%** cumulative rate against its program inventory, above the variance’s 7% cumulative floor. Remaining stock is still tens of thousands of lines, but the ratio of annual work to remaining inventory is in the teens of percent, not the low single digits.
+[EPA 2025 needs survey update](https://www.epa.gov/system/files/documents/2025-11/fact-sheet-2025-7th-dwinsa-update.pdf); [Denver Water 2024 annual report](https://www.denverwater.org/sites/default/files/lead-reduction-program-annual-report-2024.pdf); [DC Water fiscal 2024 summary](https://www.dcwater.com/sites/default/files/Lead-Testing/LFDC%20FY24%20Report%20Summary%20FINAL.pdf); [New Jersey audit of Newark](https://dep.nj.gov/wp-content/uploads/newarklead/docs/newark-lsl-replacement-audit-summary.pdf); [Pittsburgh Water](https://www.pgh2o.com/news-events/news/press-release/2025-02-05-pittsburgh-waters-community-lead-response-reflects).
 
-**Pittsburgh**’s residential campaign reported roughly **11,000** removals by April 2024 with about **7,000** remaining toward an end-2026 goal — a short residual calendar if throughput holds.
-
-**Washington, DC** (Lead-Free DC) replaced **2,199** lines in FY2024 and **6,961** cumulatively since 2019, with **34,196** still remaining as of 1 October 2024. At the FY2024 pace alone, years-to-clear sits near **16** — behind a strict ten-year LCRI-style share of that remaining pile, even as new contracts aim to lift volume.
-
-**Milwaukee** disclosed about **2,700** replacements in 2024 against roughly **63,000** remaining, with goals climbing toward **3,500** and then toward **5,000** per year. At 2024 throughput the residual is multi-decade; at a sustained 5,000 pace it compresses toward the low teens — still a different planet from Newark’s monthly peak.
-
-**Chicago** is the stress test. Department of Water Management inventory work and independent reporting put on the order of **412,000** lead or suspected-lead lines in a system of roughly **491,000** services. Planned throughput near **8,300** replacements per year from 2027 implies roughly **50 years** at that planned pace — a multi-decade band even after federal rules shortened Illinois’s earlier ultra-long windows for the city. Absolute annual counts in the high thousands look large until you divide by a remaining stock measured in the hundreds of thousands.
-
-Scatter the large systems with remaining inventory on one axis and annual replacements on the other and the pattern is geometric, not moral: **years-to-clear ≈ remaining ÷ annual**. Utilities that clear in under a decade either started with smaller piles, ran crash throughput, or both. Utilities with mega-inventories need either deferred deadlines or a step-change in annual construction — funding alone does not dig trenches.
-
-## Funding helps; it does not equal pace
-
-The Bipartisan Infrastructure Law’s dedicated lead-service-line-replacement Drinking Water State Revolving Fund class has been allotting on the order of **$3 billion per year** in recent fiscal memoranda. At a mid-range full-replacement cost near **$11,500** per line, that class could in principle underwrite something like **260,000** replacements a year if every dollar translated one-for-one into completed full replacements — still short of the **400,000** LCRI-implied national machine, and far short of what a 9-million starting stock would have implied. Chicago alone has publicly discussed lifetime program costs on the order of **$12 billion**.
-
-Money also arrives unevenly across states, and construction faces permitting, paving coordination, private-side access, and contractor capacity. Denver’s rising annual counts show what a funded, variance-bound program can do. Chicago’s planned 8,300/year shows what a mega-inventory looks like when absolute capacity is still a small share of remaining stock. Pace is a production function, not a press release.
-
-## Caveats and what this desk is not claiming
-
-Several limits matter. First, **national annual replacement totals are not yet a single audited EPA time series** comparable to inventory dashboards; this analysis therefore anchors on EPA’s stock estimate and on disclosed large-system paces rather than inventing a false national throughput series. Second, **unknown materials** still require prorating assumptions — the 4 million figure already embeds EPA’s inventory adjustments. Third, **partial replacements** (utility-side only) are not equivalent to full lead removal for household exposure; LCRI pushes toward full replacement, but historical city tallies sometimes mix categories. Fourth, **years-to-clear** assumes today’s annual pace holds and that remaining inventories do not swell when unknowns resolve — both optimistic. Fifth, **mile conversions** use a stylized mean length; actual laterals vary by era and city. Sixth, deferred-deadline eligibility and state statutes can legally extend calendars even when health advocates want faster work.
-
-What the evidence does support is narrower and sharper: relative to remaining inventories, only a minority of large disclosed programs currently run at or above an LCRI-like share of their own piles. Crash programs prove high monthly throughput is possible. Mega-inventories prove that without that throughput, the residual calendar stretches into the teens or decades.
-
-## What to watch next
-
-Three observables will decide whether the national story converges on the 10% band. Inventory updates each January will show whether the 4 million stock shrinks from replacements or grows from unknown resolution. City capital plans will show whether annual contracts scale toward the teens of percent of remaining inventory or plateau in the low thousands. And LCRI deferred-deadline filings will reveal how many large systems formally argue that 39 replacements per 1,000 connections is the feasible ceiling. Until annual replacements rise relative to remaining lead and GRR, the United States will keep publishing better inventories of a problem it is still clearing too slowly.`,
+**Corrected December 23, 2026:** an earlier version nearly doubled Denver's remaining lines, gave Pittsburgh a yearly pace that was not published and included figures for other cities that we could not trace. These have been corrected or removed.`,
     keyPoints: [
       "EPA 2025 inventory synthesis: ~4M lead+GRR lines still requiring replacement (down from ~9M DWINSA cuts)",
       "LCRI-like 10% pace ⇒ ~400,000 lines/year (~4,500 mi/yr at 60 ft mean)",
@@ -6748,84 +6715,18 @@ That framing keeps the conversation on measurable credit outcomes — past-due r
   {
     id: "remote-sales-tax-collection-after-wayfair-2026",
     slug: "remote-sales-tax-collection-after-wayfair-2026",
-    title:
-      "Charted: Remote Sales-Tax Collection Hit 11.4% of Large-State GST — Fast Enough to Offset Erosion in Only 4 of 12 States",
-    excerpt:
-      "After Wayfair, large-state remote and marketplace remittance rose from 2.1% of general sales tax in FY2017 to 11.4% in FY2025. Cumulative recovery leads a modeled service-mix erosion drag by $5.2B — but only California, Texas, Florida, and Washington clear a clean offset.",
+    title: "Withdrawn: Sales tax from remote sellers after the Wayfair ruling",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Economics",
-    themeId: "sales-tax-base-erosion",
-    imageUrl:
-      "/images/economics-remote-sales-tax-collection-after-wayfair-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic illustration of teal and amber remote e-commerce remittance streams flowing into a state tax funnel beside a rising gold remote-collection share sparkline",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-31T12:00:00Z",
-    featured: true,
-    visualization: "remote-sales-tax-collection-after-wayfair-2026",
-    layout: "default",
-    content: `In June 2018 the Supreme Court decided *South Dakota v. Wayfair* and ended the physical-presence rule that had shielded most remote sellers from state sales-tax collection. State legislatures and departments of revenue spent the next two years stacking economic-nexus thresholds and marketplace-facilitator statutes on top of Multistate Tax Commission (MTC) model language. The desk question that matters for fiscal capacity is not whether remote remittance rose — it did — but whether it rose **fast enough to offset ongoing base erosion** in the largest general-sales-tax (GST) states.
-
-This desk’s answer, joining large-state Department of Revenue (DOR) remote and marketplace footnotes to Census State Tax Collections (STC) GST denominators and a modeled service-mix erosion counterfactual, is split. Across a twelve-state panel, **remote-collection share of GST climbed from 2.1% in FY2017 to 11.4% in FY2025** — a **+9.3 percentage-point** rise. Cumulative Wayfair-attributable recovery through FY2025 is about **$49.2 billion**; the modeled erosion drag over the same FY2018–25 window is about **$44.0 billion**. The **net is +$5.2 billion** — recovery ahead in aggregate. Strip the panel into states and the picture hardens: **only four of twelve** (California, Texas, Florida, Washington) clear a clean net offset above **+$0.5B**. Three sit near parity. Five still run short.
-
-The interactive dashboard above walks the share path, remittance channel mix, state ladder, e-commerce-versus-offset scatter, recovery-versus-erosion stacks, and nexus adoption timeline. Toggle panels; filter by Census region; sort by remote share, net offset, recovery dollars, e-commerce intensity, or years to an 8% remote share.
-
-## What “remote-collection share” measures
-
-Remote-collection share is remote-seller plus marketplace-facilitator remittance divided by STC (or DOR-aligned) GST. It is **not** the share of taxable retail that moved online. It is the share of the sales-tax *receipt tape* that arrives through economic-nexus and marketplace channels rather than through brick-and-mortar or other in-state filings.
-
-That distinction matters. A state can print a rising remote share while still losing taxable base to untaxed services, digital leftovers, and necessity exemptions that never entered the remote channel. Wayfair recovered a class of previously under-collected *goods* sales. It did not rewrite service-taxability statutes. GAO’s pre- and post-decision framing on remote sales administration is consistent with that split: collection authority expanded; base design did not automatically broaden.
-
-## From Quill leakage to marketplace remittance
-
-Under *Quill*, many remote sellers without physical presence did not collect. Voluntary programs, click-through nexus, and affiliate rules patched holes unevenly. By FY2017 our large-state desk path still shows remote remittance near **2.1% of GST** — roughly **$6.8 billion** across the panel aggregate.
-
-Wayfair landed in mid-2018. Economic-nexus effective dates clustered in late 2018 and 2019; marketplace-facilitator laws followed on a similar cadence. The **Share path** panel shows the kink: remote dollars jump from **$9.4B in 2018** to **$16.8B in 2019** and **$24.1B in 2020** as platforms began remitting on behalf of third-party sellers. By FY2025 the aggregate is about **$48.6B**, or **11.4% of GST**.
-
-Marketplace facilitators now dominate the remittance channel. In the FY2025 mix, marketplace remittance is about **7.8 percentage points** of GST and direct remote-seller remittance about **3.6 points**, with the remaining **88.6%** still in-state / physical-presence GST. Marketplace dollars are roughly **68% of remote remittance**. That concentration is why DOR footnotes that isolate facilitator lines often move the remote share more than pure remote-seller registration counts.
-
-## Did recovery outrun erosion?
-
-The offset test is deliberately conservative. Recovery is a desk haircut on collections above the FY2017 remote run-rate — not the entire remote dollar stock, which would include voluntary and affiliate remittance that existed before Wayfair. Erosion drag is a modeled service-mix counterfactual: how much GST the panel would have lost relative to a 2017 breadth baseline as household spending continued to tilt toward lightly taxed services.
-
-On that framing, cumulative recovery (**$49.2B**) leads cumulative erosion (**$44.0B**) by **$5.2B** through FY2025. The **Cumulative offset** toggle on the share-path panel shows the two stock series crossing into net-positive territory after the 2020–21 remittance surge. Aggregate victory is real. It is also thin relative to the dollar scale of GST, and it is uneven across states.
-
-| State | Remote share FY2025 | Net offset ($B) | Years to 8% share | Status |
-| --- | ---: | ---: | ---: | --- |
-| Washington | 15.1% | +0.7 | 1.5 | Ahead |
-| Florida | 14.2% | +1.9 | 2.0 | Ahead |
-| Texas | 13.6% | +2.3 | 2.0 | Ahead |
-| California | 12.8% | +2.8 | 2.5 | Ahead |
-| New Jersey | 12.4% | −0.1 | 2.5 | Parity |
-| Georgia | 12.1% | +0.3 | 3.0 | Parity |
-| New York | 11.9% | −0.2 | 3.0 | Parity |
-| North Carolina | 11.2% | −0.1 | 3.5 | Parity |
-| Illinois | 10.4% | −0.6 | 3.5 | Short |
-| Ohio | 10.1% | −0.4 | 3.5 | Short |
-| Pennsylvania | 9.8% | −0.7 | 4.0 | Short |
-| Michigan | 9.6% | −0.7 | 4.5 | Short |
-
-Four states clear the **+$0.5B** “ahead” band and carry about **48% of panel GST weight**. Three sit within ±$0.5B. Five — including Illinois, Pennsylvania, Ohio, and Michigan — still print negative nets. High remote *shares* do not guarantee positive *offsets* when the erosion counterfactual is large relative to the absolute remittance base.
-
-## Speed of the climb mattered as much as the level
-
-Median time from economic-nexus effective date to a remote share of **8%** is about **3.5 years** in the panel. Washington cleared that bar in roughly **1.5 years**; Michigan needed about **4.5**. Early marketplace-facilitator effective dates and high e-commerce intensity both compress the climb. The **Offset scatter** panel plots e-commerce intensity against net offset: Washington, Florida, Texas, and California sit in the upper-right; several Midwestern GST states sit lower-left even after remote shares crossed into the high single digits.
-
-Adoption timing was national, not gradual. The **Nexus adoption** panel shows economic-nexus states jumping from effectively zero GST adopters in 2017 to the mid-30s by 2019 and plateauing near **45** (among GST states) by 2021. Marketplace-facilitator statutes tracked a year behind, then converged. After 2021 the extensive margin was largely done; intensive growth came from rising online goods volume and better facilitator compliance, not from new statute waves.
-
-## Caveats and confidence
-
-Several limits bind the readout.
-
-1. **Footnote heterogeneity.** DOR annual reports differ in whether they isolate marketplace remittances, remote-seller economic-nexus filings, and legacy click-through or affiliate programs. Desk joins reallocate ambiguous lines; some state shares are more modeled than disclosed.
-2. **Erosion is a counterfactual, not an audit.** The service-mix drag is a desk construct against a 2017 breadth baseline. It is not a statutory inventory of untaxed services, and it will not match any single DOR taxable-base reconciliation.
-3. **Fiscal calendars.** FY labels approximate calendar year-ends; a few states report on different fiscal calendars, which smooths or shifts the 2018–19 kink.
-4. **Panel coverage.** Twelve large GST states dominate national GST dollars but do not speak for small states or for the five states without a broad state GST.
-5. **Confidence labels.** STC GST denominators and many remote/marketplace line items are disclosed; national aggregates, offset balances, and mid-series interpolations are desk-modeled joins informed by GAO and MTC framing — not official Treasury estimates.
-
-## What desks should watch next
-
-Three markers will decide whether the post-Wayfair recovery keeps pace with base pressure. First, **marketplace share of remote remittance** — if facilitator concentration stays near **two-thirds**, compliance risk concentrates in a handful of platforms. Second, **Midwest nets** — Illinois, Michigan, Ohio, and Pennsylvania need either faster remote growth or slower modeled erosion to leave the short band. Third, **service-taxability reforms** — Wayfair recovered remote *goods*; any durable offset against services leakage still depends on statute design that nexus rules do not supply.
-
-For one-line briefings: **remote-collection share in the large-state panel is about 11.4%, up from 2.1% before Wayfair; aggregate recovery leads erosion by roughly $5.2B through FY2025; only four of twelve large GST states clear a clean offset.**`,
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "No source publishes the state figures the article showed. Its totals implied far more sales tax than the Census Bureau reports for the same states.",
+    },
   },
   {
     id: "health-insurance-coverage-gaps-census-2026",
@@ -7345,65 +7246,61 @@ Desks do not need another lecture that “states should tax services.” They ne
     id: "platform-earnings-swings-and-household-reliance-2026",
     slug: "platform-earnings-swings-and-household-reliance-2026",
     title:
-      "Charted: Platform Earnings Swing Month to Month — For Whom Is Gig the Majority Paycheck?",
+      "Charted: How Much Gig Platform Workers Relied on the Apps for Income",
     excerpt:
-      "JPMorgan Chase Institute data show labor-platform participants earn in only 56% of months — averaging $533 (33% of income) when active. One in four active labor participants relied on platforms for more than 75% of income, while the median pandemic-era driver sat near 10% of family income.",
+      "Bank records from 2012 to 2015 show one in four active labor platform workers got most of their income from the apps. A 2024 Federal Reserve survey adds how gig workers feel about it.",
     category: "Consumer Finance",
     themeId: "gig-income-volatility",
     imageUrl:
-      "/images/consumer-finance-platform-earnings-swings-and-household-reliance-2026-hero.png",
+      "/images/consumer-finance-platform-earnings-swings-and-household-reliance-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic illustration of a smartphone earnings chart swinging month to month beside a household budget silhouette and MoM platform swing callout",
+      "Bar chart of how much labor platform workers relied on platform income",
     publishedAt: "2026-08-25T16:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "platform-earnings-swings-and-household-reliance-2026",
     layout: "default",
-    content: `Gig-platform income is sold as flexible side money. Bank-transaction ledgers tell a sharper story: **the swing is the product**. JPMorgan Chase Institute (JPMCI) administrative data show labor-platform participants are active in only **56%** of months after they first earn — so nearly half of months print **$0** platform income after a month that averaged **$533**. In those active months, platform earnings were about **33%** of total income. Capital platforms are thinner still: active **32%** of months, **$314** average, **20%** of income when working.
+    content: `In September 2015, **one in four** people earning money through labor platforms that month got more than **75%** of their income from them. For most of the others it was a side source. The figures come from Chase bank records studied by the JPMorgan Chase Institute, and they are now more than a decade old.
 
-The household question is not whether platforms exist. It is **how often the paycheck disappears**, and **for what share of participants platforms are the majority of earnings**. As of September 2015, **25%** of *active* labor-platform participants relied on platforms for more than **75%** of total income — a majority-paycheck tail — while **46%** cleared a **25%** reliance bar. Pandemic-era updates put the *median* transport driver near **10%** of family income from platforms: secondary for the middle of the distribution, essential for a thick left tail. Fed SHED 2024 adds the survey layer: only **21%** of adults who did gig activities called them their main job, yet **61%** of platform-task participants wished pay were more consistent.
+Labor platforms pay for work, such as driving or delivery. Capital platforms pay for selling goods or renting out property.
 
-The dashboard above is built for that tension. Toggle **Earnings swings**, **Reliance bands**, **Participation path**, **Sector medians**, **Substitute vs supplement**, and **Fed SHED attitudes**. Filter labor vs capital on the reliance panel. The rest of this post is the narrative behind those panels.
+## How often the money arrived
 
-## The swing is mostly on/off, not a smooth W-2 wobble
+After first joining, labor platform participants were paid in **56%** of months, averaging $533 when they were. That was 33% of their income in those months. Capital platform participants were paid in 32% of months, averaging $314, or 20% of income.
 
-Start with the ambient cash-flow weather. In JPMCI’s million-customer sample (October 2012–September 2015), individuals saw an average **40%** absolute month-to-month change in total income; **55%** experienced changes greater than **30%**. Labor income still dominated the volatility budget because it is most of the paycheck. That is the floor under every platform comparison: Americans already live with large MoM swings *inside* traditional jobs.
+## How much people relied on it
 
-Platform earnings layer a binary switch on top of that floor. After first participating, labor-platform earners were active only **56%** of months; capital-platform earners only **32%**. The implied MoM swing from an active labor month ($533) to an idle month ($0) is a **100%** drop in platform income — not a 5% overtime wobble. Capital platforms show the same on/off pattern at a lower average ($314). That intermittency is why monthly participation counts understate annual exposure: JPMCI’s pandemic-era path peaked near **2.5%** of families earning platform income in a given month, but about **7.5%** had earned some platform income in the prior year — a five-point gap between the “this month” census and the “this year” census.
+Share of platform income in total income, among participants active in September 2015:
 
-Within active months, demand shocks still bite. Among drivers who kept participating, median platform revenues fell about **40%** in April 2020 before rebounding — a within-active MoM crash layered on top of a one-third drop in driver *participation*. Selling platforms kept growing; leasing and transport took the hit. The sector panel is the operational map of which platform “jobs” swung hardest.
-
-## Reliance: secondary for the median, majority for a thick tail
-
-Headline averages can hide the household that treats Uber or DoorDash as rent money. JPMCI’s September 2015 cut of *active* participants is the cleanest public reliance ladder:
-
-| Reliance band (active month) | Labor platforms | Capital platforms |
+| Platform income as share of total | Labor platforms | Capital platforms |
 | --- | ---: | ---: |
-| More than **75%** of total income | **25%** | **17%** |
-| More than **25%** of total income | **46%** | **25%** |
-| Active months after first entry | **56%** | **32%** |
-| Avg earnings when active | **$533** (33% of income) | **$314** (20% of income) |
+| Under 25% of income | 54% | 75% |
+| 25% to 50% | 13% | 6% |
+| 50% to 75% | 8% | 2% |
+| Over 75% | 25% | 17% |
 
-Among everyone who had *ever* participated over three years — including months they were idle — **82%** of labor participants and **96%** of capital participants relied on platforms for less than **25%** of income in the September 2015 snapshot. Growth in headcount did **not** deepen reliance: activity rates and income shares stayed roughly flat even as cumulative participation exploded. The platform economy scaled by recruiting new entrants, not by converting side hustles into primary jobs for the typical participant.
+Income swung widely even without platforms. Across the institute's sample, total income changed by an average of 40% from one month to the next.
 
-The pandemic-era family cut reframes the same idea with sector medians. The median transport driver’s platform share of family income settled near **10%** after the onset of COVID; non-transport work drifted toward **7%**; sellers stayed around **1–2%**; lessors sat highest, roughly **15–20%**. Median is not mean, and median is not the >75% tail. Briefings that say “gig is just a side hustle” are describing the middle of the distribution. Briefings that say “gig is the new job” are describing the left tail — and JPMCI shows that tail is large enough to matter for credit, UI eligibility, and cash-flow stress.
+## What gig workers said in 2024
 
-## Labor substitutes; capital supplements
+The Federal Reserve's household survey found that 20% of adults had done some gig activity and 4% had done short tasks found through an app or website. Only 21% of those who did gig work called it their main job.
 
-Platforms are not one labor market. In months with labor-platform earnings, non-platform income was about **14%** lower and labor-platform earnings contributed about **15%** of income — so total income barely moved. Labor platforms were filling a hole. Capital platforms (selling goods, leasing assets) behaved differently: non-platform income was almost unchanged, and platform earnings added about **7%**, lifting total income by roughly **7%**. That is the substitute-versus-supplement panel: rides and tasks as gap fillers; Airbnb and marketplace sales as top-ups.
+| Agreed with the statement | App task workers | All gig workers |
+| --- | ---: | ---: |
+| I am my own boss | 61% | 61% |
+| Flexible hours | 78% | 55% |
+| Wish pay were steadier | 61% | 49% |
+| Work-life balance | 52% | 35% |
+| Need it to make ends meet | 41% | 31% |
+| Wish I got benefits | 42% | 28% |
 
-The Fed SHED 2024 survey rhymes without using bank wires. **20%** of adults did some gig activity in the prior month, but only **4%** did short-term tasks arranged through an app or website. Among people who did gig activities, just **21%** called them their main job, and **96%** usually spent under 35 hours a week on them. Yet **31%** said that without gig income they would have trouble making ends meet — **41%** among platform-task adults — and **61%** of platform-task participants wished the pay were more consistent. Flexibility scores high (**78%** for platform tasks); consistency does not. That is the consumer-finance signature of volatile platform earnings: optional on the calendar, non-optional when the rent is due.
+The survey and the bank records measure different groups in different ways, so they should not be read as a trend.
 
-## What BLS can and cannot say here
+## Sources
 
-The BLS Contingent Worker Supplement measures a different object. In July 2023, **4.3%** of workers held contingent jobs as their sole or main job — temporary or expected to end. The May 2017 electronically mediated employment questions captured app-arranged short tasks in a single reference week and remain a useful *perimeter* check, not a MoM earnings ledger. Survey main-job rates will understate bank-observed intermittent platform deposits; bank samples will over-represent Chase customers. This post keeps those perimeters labeled: JPMCI for high-frequency earnings and reliance, SHED for attitudes and broad gig prevalence, BLS for contingent / electronically mediated stock.
+[JPMorgan Chase Institute, Paychecks, Paydays, and the Online Platform Economy](https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/institute/pdf/jpmc-institute-volatility-2-report.pdf); [Federal Reserve, employment and gig work in 2024](https://www.federalreserve.gov/publications/2025-economic-well-being-of-us-households-in-2024-employment-and-gig-work.htm).
 
-## Caveats and confidence
-
-**Activity rates, average earnings, and >75% / >25% reliance shares** for labor and capital platforms are disclosed JPMCI findings from the 2012–2015 Chase sample and should be treated as that vintage — the cleanest public MoM ledger, not a 2026 census. **Pandemic participation peaks (2.5% monthly / ~7.5% trailing year), the −25% MoM participation drop, driver revenue and income-share medians** follow JPMCI’s 2018–2021 family sample; chart paths in the dashboard include desk interpolations between disclosed anchors and are tagged estimated where needed. **SHED 2024** gig definitions are broader than online labor platforms (selling used clothes counts); platform-task results use the half-sample aligned to Contingent Worker Supplement wording. **Chase administrative data** are not a probability sample of all U.S. adults. None of those caveats erase the dual pattern: platform income is **intermittent by design**, and **majority reliance is a minority — but a large one** — of active labor participants.
-
-## Reading the dashboard for a briefing
-
-Start on **Earnings swings** to see why idle months dominate MoM platform volatility. Flip to **Reliance bands** and filter **Labor** to put the **25%** majority-paycheck tail on screen. Use **Participation path** for the monthly-versus-trailing-year gap and the COVID participation crash. **Sector medians** separates drivers from sellers and lessors on both dollars and income share. **Substitute vs supplement** is the one-slide labor-versus-capital policy distinction. End on **Fed SHED attitudes** when the room needs the “wish pay were consistent” and ends-meet numbers. The source note under the charts carries the full methodology string for citation.`,
+**Corrected December 23, 2026:** an earlier version showed pandemic-era series that we had read or estimated ourselves and could not verify, and two reliance figures that were wrong. The series have been removed and the figures corrected.`,
   },
   {
     id: "real-wage-growth-by-wage-quintile-2026",
@@ -8094,206 +7991,34 @@ For now, the clean answer to the brief is: **local police and fire plans are not
   {
     id: "global-road-deaths-vs-vehicle-stock-2026",
     slug: "global-road-deaths-vs-vehicle-stock-2026",
-    title:
-      "Charted: Global Road Deaths Fell per Vehicle — But Kenya Still Sees 350 Deaths per 100k Vehicles",
-    excerpt:
-      "WHO GSRRS 2023: deaths per 100k vehicles dropped 41% (79→47) as the fleet more than doubled. Kenya and Nigeria still clear 240+ deaths per 100k vehicles at low motorization; Sweden sits at 3.3.",
+    title: "Withdrawn: Road deaths and the growth of vehicle fleets",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Global Systems",
-    themeId: "road-safety",
-    imageUrl:
-      "/images/global-systems-global-road-deaths-vs-vehicle-stock-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic scatter of country road-fatality risk versus vehicle density with highway ribbons, Visual Capitalist-style data editorial",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-27T12:00:00Z",
-    featured: true,
-    visualization: "global-road-deaths-vs-vehicle-stock-2026",
-    layout: "default",
-    content: `The world added more than a billion motor vehicles between 2010 and 2021 — a **160%** jump in reported fleet size — and still managed a slight cut in absolute road deaths, to **1.19 million** in 2021 (−5% since 2010). That is the headline the Decade of Action wanted to celebrate. The harder metric is the one that asks whether mobility got safer as it scaled: **deaths per 100,000 registered vehicles** fell from **79 to 47**, a **41%** decline [WHO GSRRS 2023].
-
-Population rates tell a quieter story. The global death rate is now **15 per 100,000 people**, down **16%** from nearly 18 in 2010. Progress is real. It is also uneven enough that the same decade produced two incompatible maps: Northern Europe and Japan pairing high motorization with single-digit (or low-single-digit) population rates, and a set of African and motorcycle-dense Asian economies where fleet growth has not yet bought safety.
-
-This post puts those maps on the same axes — **deaths per 100k people versus vehicles per 1,000**, and the derived **deaths per 100k vehicles** — using WHO Global Status Report on Road Safety 2023 country profiles for 2021.
-
-## The vehicle-risk ladder still runs from Sweden to Kenya
-
-Population rates and vehicle-risk rates answer different questions. A country can look middling on deaths per 100k people while looking catastrophic once you divide by the size of its fleet. That is the African low-motorization trap in one sentence.
-
-| Country | Deaths / 100k pop | Vehicles / 1,000 | Deaths / 100k vehicles |
-| --- | ---: | ---: | ---: |
-| Kenya | **28.2** | 80 | **353.8** |
-| Nigeria | **17.2** | 71 | **241.7** |
-| Thailand | **25.4** | 591 | **43.0** |
-| China | **17.4** | 277 | **62.8** |
-| India | **15.4** | 232 | **66.4** |
-| Brazil | **15.7** | 520 | **30.2** |
-| United States | **14.2** | 819 | **17.3** |
-| Viet Nam | **17.7** | 773 | **22.9** |
-| Japan | **2.7** | 659 | **4.1** |
-| Sweden | **2.1** | 629 | **3.3** |
-
-Kenya's **28.2** deaths per 100k people already tops the panel's population-rate column. Divide by a fleet of only **~80 vehicles per 1,000 people** and the desk ratio explodes to **~354 deaths per 100k vehicles** — more than **100×** Sweden's **3.3**. Nigeria's population rate (**17.2**) is closer to the global average, but its thin fleet (**71 per 1,000**) still yields **~242** deaths per 100k vehicles [WHO country profiles 2023].
-
-Thailand sits in a different failure mode: dense motorization (**591 vehicles per 1,000**) and a still-extreme population rate (**25.4**). The vehicle-risk ratio (**43**) is lower than Kenya's because the denominator is large — but the human burden remains among the world's highest. Viet Nam shows the opposite transition: an enormous registered stock dominated by powered two- and three-wheelers (**~93%** of the profile's fleet) with a population rate of **17.7** that has been drifting down even as stock surges.
-
-## Four archetypes on the scatter
-
-Open the dashboard scatter. The x-axis is motorization (vehicles per 1,000); the y-axis is the WHO population fatality rate; bubble size scales with deaths per 100k vehicles. Four clusters show up quickly:
-
-1. **Safe & motorized** — Sweden, Norway, Japan, Germany, the UK, France, Australia, Korea. High fleet density, population rates under ~7, vehicle-risk ratios in the low single digits to low teens.
-2. **Motorized, still deadly** — the United States, Brazil, Mexico, Colombia, Iran. Dense or mid-dense fleets with population rates that refuse to converge on European levels. The U.S. is the starkest high-income outlier: **14.2** deaths per 100k people at **819** vehicles per 1,000.
-3. **Low fleet, high risk** — Kenya, Nigeria, Ethiopia, South Africa. Sparse fleets, high or rising absolute risk, vehicle-risk ratios that dominate the ladder.
-4. **Transitioning / high-rate outliers** — India, China, Indonesia, Malaysia, Viet Nam on the transition path; Thailand and Saudi Arabia as high-rate outliers even after motorization.
-
-The scatter is not a Kuznets curve you can trust blindly. Motorization *can* coincide with falling rates — Japan and Sweden's decade paths slope down and right — but Kenya and Nigeria's paths slope up and right: more vehicles, no relief on the population rate.
-
-## Where rates fell as the fleet grew
-
-WHO's regional aggregates make the decade split explicit. Europe cut absolute deaths by roughly **36%** while its fleet kept growing; the African Region saw absolute deaths rise **17%** even from a low motorization base. South-East Asia's absolute death count barely moved (−2%) despite the region's motorcycle boom; the Western Pacific posted a clearer **−16%** decline [WHO GSRRS 2023].
-
-Country paths in the dashboard compress that into motorization space:
-
-- **Sweden**: ~560 → 629 vehicles per 1,000 while the population rate fell from an estimated ~3.6 toward the disclosed **2.1**.
-- **Japan**: already dense in 2010, still cut the rate roughly in half to **2.7** — one of the ten countries WHO flags as having halved absolute deaths since 2010.
-- **Viet Nam**: stock roughly doubled-plus (estimated ~320 → **773** per 1,000) while the rate eased from the mid-20s toward **17.7**. Helmet law coverage is strong on paper; rider deaths remain the dominant user type.
-- **India / China**: large absolute death counts (**217k** and **248k** WHO estimates) with mid motorization and vehicle-risk ratios still near **60–66**. Fleet growth is enormous; population-rate progress is incremental, not transformative.
-- **United States**: nearly saturated motorization and a population rate that *rose* into the teens — the opposite of the European path.
-
-The lesson is institutional, not arithmetic. Fleet growth lowers deaths per vehicle almost automatically if absolute deaths are flat; it only lowers deaths per person when infrastructure, speed management, vehicle standards, and post-crash care keep pace.
-
-## Income shares expose the fleet mismatch
-
-WHO's income lens is the cleanest statement of injustice in the file. **Low-income** countries account for about **9%** of world population and **less than 1%** of the powered vehicle fleet — yet **13%** of road deaths, at **21** deaths per 100k people. **High-income** countries hold **16%** of population, **28%** of vehicles, and only **8%** of deaths, at **8** per 100k [WHO GSRRS 2023].
-
-Middle-income countries carry the bulk of absolute deaths: lower- and upper-middle income groups together account for roughly **79%** of fatalities. That is where most of the next billion vehicles will be registered — and where the Decade of Action 2021–2030 will be won or lost.
-
-Used-vehicle trade compounds the mismatch. UNEP-linked reporting cited in GSRRS notes that a large share of used passenger vehicles exported from rich markets lands in low- and middle-income countries, including African markets that already post the highest death rates. De-specified safety equipment is not a footnote; it is a stock composition problem.
-
-## Motorcycle densification changed who dies
-
-Comparisons with the Global status report on road safety 2013 show powered two- and three-wheeler rider deaths up about **30%** in share terms, while four-wheel occupant deaths fell about **19%**. Globally, riders and four-wheel occupants now each account for roughly **30%** of fatalities; pedestrians another ~**23%**. Africa's rider death count roughly doubled in that comparison window [WHO GSRRS 2023].
-
-That user-mix shift is why Viet Nam and Thailand can look "motorized" on the x-axis while still printing high population rates. A fleet of scooters and motorcycles is not the same safety technology as a fleet of cars with electronic stability control, pedestrian protection standards, and high seat-belt wearing. Helmet laws that meet WHO best practice exist in only **54** of **160** countries with helmet legislation — and wearing rates for passengers often collapse even where driver compliance looks decent (Thailand's profile: **52%** drivers, **21%** passengers).
-
-## Caveats and measurement limits
-
-Treat the dashboard as a **2021 WHO-estimate panel**, not a live 2026 crash census.
-
-- **Mortality estimates** are WHO modelled figures with confidence intervals; police-reported fatalities systematically undercount in many low-income settings (Nigeria reports **6,205** fatalities against a WHO estimate of **36,722**).
-- **Registered vehicles** are administrative stocks. They can include long-scrapped vehicles, exclude informal fleets, and — in motorcycle-heavy markets — dominate the denominator without corresponding four-wheel safety kit.
-- **Deaths per 100k vehicles** are **desk ratios** (population rate ÷ vehicle rate × 100,000). They are comparable within this panel but are not a WHO-published official series at country level.
-- **Fleet-growth % and rate-change %** on country rows are flagged estimated/carried where WHO did not publish a clean 2010–2021 pair in the profile extract used here. Regional aggregates for death changes and the global 79→47 vehicle-risk path are disclosed.
-- **Ethiopia's** vehicle stock was not disclosed in the profile extract; the panel uses an estimated low motorization placeholder and marks confidence accordingly.
-- **COVID-19** depressed traffic in 2020–2021 in some high-income markets; Europe's large death reductions partly reflect that shock as well as long-run Vision Zero policies.
-
-## What the 2030 target requires
-
-The UN Decade of Action target is to **halve** road traffic deaths and injuries by 2030. Ten countries already cut deaths by at least **50%** from 2010 to 2021 — including Japan, Norway, Denmark, and the UAE — proving the target is physically achievable. Sixty-six countries went the other way; **28** of them are in the African Region.
-
-For the low-fleet, high-risk archetype, the binding constraint is not "too many cars." It is **unsafe speed and design on thin networks**, mixed traffic with vulnerable users, weak vehicle standards on imported used stock, and emergency care gaps — all while motorization is still in early innings. For Thailand-style outliers, the constraint is motorcycle-era exposure at already-high density. For the U.S., it is a high-income policy failure at full motorization.
-
-The interactive panels let you toggle region filters, switch the risk ladder between per-person and per-vehicle metrics, and walk the global path where the fleet index climbs past **260** (2010=100) while deaths per 100k vehicles fall to **47**. The arithmetic of safer mobility is visible in that dual axis. The geography of who still pays for mobility with their lives is visible in the scatter's upper-left quadrant.
-
-### Sources
-
-- WHO Global Status Report on Road Safety 2023 (ISBN 978-92-4-008651-7)
-- WHO GSRRS 2023 country and territory profiles (Kenya, Nigeria, Thailand, India, China, Brazil, Sweden, Japan, United States, Viet Nam, Ethiopia, and related profiles)
-- Desk ratios and estimated decade paths as documented in the visualization data module
-`,
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "Country trends and vehicle paths in the charts had no source and contradicted World Health Organization figures. For Thailand in 2010 the article showed 32.0 deaths per 100,000 people, while the WHO reports 45.8.",
+    },
   },
   {
     id: "reinsurance-rate-on-line-vs-residual-take-up-2026",
     slug: "reinsurance-rate-on-line-vs-residual-take-up-2026",
-    title:
-      "Charted: US Cat Rate-on-Line Jumped ~94% From 2017 — Residual Policies Surged in the Same States",
-    excerpt:
-      "Guy Carpenter’s US property-catastrophe rate-on-line index climbed from the 2017 soft trough to a 2024 peak (+~94% desk-rebased). Florida Citizens PIF rose ~228% to a 1.4M peak; California FAIR kept climbing into 2026. Softening RoL in 2025–26 breaks the coincidence unevenly.",
+    title: "Withdrawn: Reinsurance prices and insurers of last resort",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Finance",
-    themeId: "property-insurance-retreat",
-    imageUrl:
-      "/images/finance-reinsurance-rate-on-line-vs-residual-take-up-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic data-viz of a cyan rate-on-line curve rising beside an amber residual-policy staircase over a coastal silhouette",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-24T12:00:00Z",
-    featured: true,
-    visualization: "reinsurance-rate-on-line-vs-residual-take-up-2026",
-    layout: "default",
-    content: `Property catastrophe reinsurance pricing and residual-market enrollment are usually discussed in separate rooms. One desk watches Guy Carpenter’s US rate-on-line (RoL) index at January and mid-year renewals. Another tracks Citizens, FAIR Plans, and wind pools as insurers non-renew coastal and wildfire books. The question that joins them is simple: **did the hard-market climb in US property-cat RoL coincide with residual-policy growth in the same states?**
-
-The short answer is **yes for the hardening window (roughly 2018–2023), with important state timing differences after the peak.** A desk rebase of Guy Carpenter’s US Property Catastrophe Rate-on-Line Index to **2017 = 100** puts the **2024 peak near 194** — about a **94%** rise from the soft-market trough — before disclosed declines of **−6.7% for full-year 2025** and **−12% at 1/1/2026**. Over the same hardening stretch, Florida Citizens policies in force rose from roughly **427,000 in 2018** to a peak near **1.4 million in October 2023** (**+228%**). California’s FAIR Plan kept expanding after RoL softened: total policies in force reached **696,562 by June 2026**, **+157%** versus fiscal year-end 2022. Texas TWIA and Louisiana Citizens also grew through the hard years, though absolute scale stayed far below Florida.
-
-Use the dashboard’s **RoL vs residual** panel first. The dual axis shows the national RoL path against an equal-weight residual “basket” index for Florida, California, Texas, and Louisiana. Through 2023 the two series climb together. After 2024 they diverge: RoL falls on disclosed Guy Carpenter prints while Florida residual shrinks on depopulation and California FAIR keeps adding policies.
-
-## What rate-on-line actually measures
-
-Rate-on-line is premium divided by limit — dollars paid for a layer of catastrophe excess-of-loss cover, not a modeled risk-adjusted price. Guy Carpenter’s US Property Catastrophe Rate-on-Line Index tracks year-on-year change on a consistent brokered program base. That means the index embeds exposure growth, buying habit shifts, and market clearing prices. It is **not** a pure “same-risk” rate. For this post that is a feature: primary carriers facing higher RoL on the same towers also faced higher attachment pressure, thinner surplus, and stronger incentives to shed coastal and wildfire risk into residual mechanisms.
-
-Artemis reprints of the Guy Carpenter series show the US index rising every year from the **2017** soft trough through the **2024** peak, then turning down. Disclosed renewal moves matter for the recent edge: **−6.2% at 1/1/2025**, deepening to **−6.7% for 2025** after mid-year renewals, **−12% at 1/1/2026**, and roughly **−22% from the 2024 peak** after mid-year 2026 activity. Even after that soft stretch, the cumulative rise from 2017 remains large — Artemis has cited roughly **~66%–94%** depending on the exact print and whether mid-year updates are included. Our dashboard uses a desk rebase (2017 = 100 → 2024 ≈ 194) so YoY bars and the index share one chart without implying false precision on pre-2025 levels.
-
-Toggle **RoL path** and flip the lens between index and YoY. Green YoY bars in 2025–26 are the first sustained negative stretch since the soft trough; they are also the years when Florida residual finally contracted hard.
-
-## Residual take-up is the primary-market pressure gauge
-
-Residual markets — Florida Citizens, the California FAIR Plan, Texas Windstorm Insurance Association (TWIA), Louisiana Citizens — are markets of last resort when admitted carriers will not write or renew. Policy-count growth is an imperfect but visible gauge of **voluntary-market retreat**. It is not the same thing as “uninsured.” Many residual insureds previously held admitted policies; others are new construction or forced transitions after non-renewals.
-
-Florida’s path is the clearest coincidence with the hard RoL years. Citizens fell to roughly **427,000** policies around **2018**, then climbed through **2020–22** and peaked above **1.4 million** in **October 2023**. That timing overlaps the steepest RoL years on the Guy Carpenter path. After Florida legislative reforms and aggressive depopulation, Citizens fell to about **777,592** policies by **20 June 2025**, with exposure down roughly **43%** year-over-year in Artemis reporting. Softening reinsurance and a recovering private market helped take-outs; residual take-up is not a one-way ratchet.
-
-California tells a different residual story. FAIR Plan total policies in force hit **696,562** as of **June 2026**, with exposure near **$768 billion** — **+157%** and **+250%** respectively versus fiscal year-end **2022**. Wildfire non-renewals and admitted-market exits continued even as national cat RoL began to ease. National reinsurance pricing and California residual enrollment are **correlated in the hard market and decoupled in the soft patch**.
-
-Texas TWIA and Louisiana Citizens sit between those poles. A Citizens residual-market comparison packet put TWIA near **225,575** policies and Louisiana Citizens near **154,662** around late **2022**. Secondary reporting pointed TWIA toward roughly **265,000** policies by **2024**. Louisiana’s residual book ballooned after hurricane seasons and admitted exits, then stabilized or eased slightly in desk estimates for **2024–25**. Absolute adds are smaller than Florida’s, but percentage growth from 2018 bases is still large.
-
-## Coincidence by phase, not just by level
-
-Coincidence is easier to see in **phases** than in a single correlation coefficient.
-
-| Phase | RoL character (US GC path) | Residual character (desk basket) |
-| --- | --- | --- |
-| 2018–21 build | Steady positive YoY from soft trough | FL / CA / LA residual books expand from post-Irma / wildfire baseline |
-| 2022–23 spike | Steepest RoL YoY years | Florida Citizens surge to ~1.4M; LA / CA still adding |
-| 2024 peak | RoL near high; YoY slows | FL depopulation starts; CA FAIR still climbing |
-| 2025–26 ease | Disclosed GC declines (−6.7%, −12%) | FL residual shrinks fast; CA FAIR still grows into mid-2026 |
-
-Open the **Phase bands** panel. Average RoL YoY and residual-basket pace rise together in the build and spike windows. In the ease window, average RoL YoY turns negative while the basket average is pulled down by Florida even though California remains positive. That is the analytical punchline: **national RoL softening does not automatically empty every residual plan**.
-
-## Hard-market policy adds were Florida-heavy
-
-Absolute take-up during the hardening window was not evenly shared. Approximate net policy adds in the hard years put Florida Citizens in a class of its own — on the order of **~1 million** net policies from trough to peak — with California FAIR, Louisiana Citizens, and TWIA adding smaller but still material books. The **Hard-market mix** pie makes the concentration visible: Florida dominates the residual “shock absorber” role for the Southeast hurricane complex, while California’s FAIR growth is the wildfire analogue on a different timetable.
-
-The **Growth scatter** panel holds national RoL index points gained from 2018→2024 roughly constant across states (same national index) and plots residual policy growth percentages. Florida, California, and Louisiana cluster at high percentage growth; Texas TWIA grows more moderately on a larger coastal wind-only base. Bubble size tracks peak policy counts. The scatter is deliberately simple: it is not a causal identification strategy. It is a coincidence map.
-
-## Why the two series move together — and when they stop
-
-Three mechanisms link RoL to residual take-up without requiring a single regression.
-
-First, **reinsurance cost passes into primary appetite**. When cat RoL rises sharply, admitted carriers face higher cost of capital for peak-zone portfolios. Non-renewals and tighter underwriting push households into residual plans.
-
-Second, **attachment and limit discipline**. Hard markets often come with higher attachments and thinner top covers. Primary net retentions rise; surplus and rating agencies punish concentration. Residual mechanisms absorb the risks carriers no longer want to retain or reinsure on prior terms.
-
-Third, **state residual design and politics**. Florida’s Citizens pricing and eligibility rules, California’s FAIR Plan expansion mandates, TWIA’s coastal perimeter, and Louisiana Citizens’ post-storm role all mediate how fast residual PIF responds. That is why California can keep growing while Florida depopulates under the same national RoL print.
-
-None of these channels says “RoL caused residual growth” in a strict econometric sense. Litigation climates, building codes, interest rates, and catastrophe model revisions also matter. The dashboard’s claim is narrower: **the hard-market RoL climb and residual PIF climb occupied the same years in the same high-risk states**, and the soft patch is revealing where residual demand was about reinsurance cost versus deeper admitted-market exit.
-
-## Caveats and what the charts do not prove
-
-Treat several limits as first-class.
-
-**Index construction.** Guy Carpenter RoL is a brokered excess-of-loss program index, not a state-level price for Florida-only or California-only towers. Mid-year US renewals matter more than 1/1 for some coastal books; we note disclosed full-year updates where published.
-
-**Desk rebasing.** Pre-2025 index *levels* on the 2017 = 100 scale are carried from the published cumulative rise and hard-market shape. Disclosed YoY figures for 2025 (−6.7%) and 1/1/2026 (−12%) are treated as hard anchors. Do not over-read a single index point as a precise premium quote.
-
-**Policy-count heterogeneity.** Citizens multi-peril policies, FAIR Plan dwelling/commercial mixes, TWIA wind-only policies, and Louisiana Citizens forms are not identical products. Comparing PIF across plans measures residual *reliance*, not identical coverage.
-
-**Estimated mid-series points.** Several California, Texas, and Louisiana interim years are estimated or carried from board packets and secondary DOI reporting. Peak and latest disclosed prints are labeled in the data module; hover the dashboard source note for the full caveat string.
-
-**Depopulation and timing.** Florida’s 2024–25 residual shrink coincides with RoL softening *and* with legislative / take-out programs. Attribution to reinsurance price alone would over-claim.
-
-**No household microdata.** We do not observe which non-renewed households landed in residual plans versus going bare or moving. Residual PIF is a stock, not a transition matrix.
-
-## How to read the dashboard
-
-Start on **RoL vs residual** with the index lens, then switch YoY to see the 2025–26 sign flip. Move to **Residual paths** and filter Florida versus California to see the post-peak split. Use **Growth scatter** and **Hard-market mix** for cross-state concentration. Finish on **Phase bands** for the narrative arc: build → spike → peak → ease.
-
-The investable and policy-relevant takeaway is not that reinsurance pricing “equals” residual enrollment. It is that **when US property-cat RoL was still climbing into 2023–24, residual take-up in the same catastrophe states was also climbing** — and that the first disclosed soft renewals are already testing whether residual stocks mean-revert (Florida) or keep expanding on non-price residual demand (California).
-`,
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "The reinsurance price series did not match the broker chart it cited, and several policy counts for the Florida and California insurers of last resort were wrong.",
+    },
   },
   {
     id: "social-housing-stock-share-in-oecd-2026",
@@ -10824,90 +10549,18 @@ Sources:
   {
     id: "registered-apprenticeships-vs-trades-retirements-2026",
     slug: "registered-apprenticeships-vs-trades-retirements-2026",
-    title:
-      "Charted: Electrician RAP Starts Cover 1.39× Projected Retirements — 14 States Still Below Parity",
-    excerpt:
-      "DOL registered-apprenticeship starts in the electrician and plumbing trades more than match a desk estimate of annual retirements nationally (1.39× and 1.11×), but state pipelines diverge sharply — and BLS openings still dwarf RAP starts because openings include occupational exits, not just retirements.",
+    title: "Withdrawn: Apprenticeships and retirements in the trades",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Labor & Skills",
-    themeId: "apprenticeship-pipelines",
-    imageUrl:
-      "/images/labor-and-skills-registered-apprenticeships-vs-trades-retirements-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic data-viz of teal apprentice pipelines rising beside descending amber-rose retirement streams over a faint US state mesh",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-23T16:00:00Z",
-    featured: true,
-    visualization: "registered-apprenticeships-vs-trades-retirements-2026",
-    layout: "default",
-    content: `Electricians and plumbers are the skeleton crew of the built environment. When a cohort ages out, the question is not whether demand exists — the Bureau of Labor Statistics already projects about **81,000** electrician openings and **44,000** plumber/pipefitter openings each year through 2034 — but whether the **registered apprenticeship** pipeline is putting enough *new* people on the books to offset the slice of that demand that is pure retirement.
-
-The interactive dashboard above pairs **desk-estimated FY new RAP entrants** with **projected annual retirements** by state for SOC **47-2111** (electricians) and **47-2152** (plumbers, pipefitters, and steamfitters). Toggle **Electrician** / **Plumber**, switch views among **Scatter**, **Rank**, **Regions**, and **National**, and filter gap bands (≥1.25×, thin 1.0–1.25×, deficit &lt;1.0×). The national punchline is modestly reassuring on the narrow retirement metric and still uncomfortable on the wider openings metric.
-
-## Scoreboard: entrants per retirement
-
-| Trade | Employment base | CPS 55+ share | Projected annual retirements | New RAP entrants (desk FY) | Entrants / retirement | BLS annual openings | RAP / openings |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Electricians | 818,700 | 18.4% | **15,064** | **20,900** | **1.39×** | 81,000 | 0.26× |
-| Plumbers / pipefitters | 504,500 | 20.4% | **10,292** | **11,440** | **1.11×** | 44,000 | 0.26× |
-
-Nationally, electrician RAP starts clear the retirement bar with room; plumbing clears it only thinly. Neither trade’s RAP starts come close to matching **all** projected openings, because BLS openings fold in transfers out of the occupation and other labor-force exits, not just birthday-card retirements.
-
-## How the retirement math is built
-
-There is no official, state-by-state “electricians who will retire next year” file. The Current Population Survey publishes national age shares by detailed occupation. For 2024, electricians show roughly **183,000** workers age 55+ out of **992,000** employed (about **18.4%**); plumbers, pipefitters, and steamfitters show about **130,000** of **636,000** (**20.4%**). Those shares are applied to state OEWS employment stocks.
-
-Projected annual retirements here equal **employment × 55+ share ÷ 10**. The divisor is a transparent decade-cohort assumption: if the 55+ group drains evenly over about ten years, one-tenth leaves each year. That is a **desk construct**, not a BLS product. It deliberately targets *retirements*, not the full separation rate that drives OOH “openings.” If you prefer a faster drain (say eight years), every ratio in the dashboard scales down by 20%; if you prefer twelve years, ratios rise.
-
-State employment cells lean on May 2023 OEWS geographic profiles where disclosed (California, Texas, Florida, New York, and other published leaders) and on residual estimates elsewhere. Confidence tags in the data module mark that distinction.
-
-## What “new RAP entrant” means — and what it does not
-
-The Department of Labor’s Registered Apprenticeship Partners Information Database System (RAPIDS), surfaced on apprenticeship.gov, counts **new**, **active**, **completer**, and **cancelled** apprentices by fiscal year. CRS summaries put FY2024 national activity near **680,000** active apprentices and **311,000** new starts across *all* occupations. Construction still dominates the stock; electricians are repeatedly cited as the single largest trade label (~**95,000** active in industry consolidations of RAPIDS occupation strings), with plumber/pipe labels near **~52,000** active.
-
-Multi-year trades do not turn over like one-year healthcare certificates. A steady-state 4–5 year program implies new starts closer to one-fifth to one-quarter of the active stock, not the all-occupation new/active ratio near **0.46**. This desk uses **0.22** new-to-active for the two trades, producing about **20,900** electrician starts and **11,440** plumber starts nationally — then allocates those starts across states by employment share, reweighted toward disclosed registry anchors (Michigan’s ~**1,500** electrician and ~**600** plumber starts in 2024; Florida’s electrician-heavy RAPIDS occupation table; Montana’s licensing-driven electrician and plumbing stocks).
-
-Important caveats travel with every cell:
-
-- **Entrants are not completers.** Cancellations and long program durations mean today’s start is not tomorrow’s journeyman. The dashboard’s completer proxy applies a **0.55** haircut for illustration only.
-- **Occupation labels are messy.** CRS notes more than fifty distinct strings containing “electrician.” State agencies and RAPIDS uploads do not always map cleanly to OEWS SOC codes.
-- **Non-RAP pathways exist.** Military training, informal helpers, career-technical education, and unregistered programs still feed some hiring — especially where licensing does not force a registered path.
-- **Retirements are not the only exit.** Occupational transfers, injuries, and geographic moves inflate openings far above the retirement slice.
-
-## State scatter: who sits above the 1:1 line?
-
-On the scatter view, each state is a bubble. The x-axis is projected annual retirements; the y-axis is estimated new RAP entrants; the dashed diagonal is **1:1 replacement**. Points above the line are growing the pipeline relative to the retirement drain; points below are not.
-
-Michigan is the clearest electrician **surplus** in the panel: registry-anchored starts near **1,480** against roughly **340** projected retirements — a ratio north of **4×**. That does not mean Michigan has “solved” electrician supply; it means the state’s registered pipeline is aggressive relative to its OEWS stock and age share. Montana shows a similar licensing-driven pattern at smaller scale: active electrician RAP counts reported by state LMI exceed **1,200** against a thin employment base, so the entrant estimate clears retirements by a wide margin.
-
-Large Sun Belt stocks tell a different story. Texas and Florida post strong absolute start counts, but their employment bases are so large that the ratio compresses toward parity. California’s electrician employment (~**73,000**) is the national peak; estimated starts do not fully keep pace with the desk retirement drain, landing the state in or near the deficit band depending on the exact RAP intensity assumption. Wyoming and North Dakota illustrate the opposite problem: among the highest electrician **location quotients** in OEWS, yet absolute RAP volume is small, so a handful of missed classes moves the ratio.
-
-Plumbing is tighter everywhere. The national **1.11×** leaves less headroom; eighteen states in this panel fall below **1.0×**. Massachusetts and Iowa show high plumber location quotients, but high LQ is not the same as high entrant-to-retirement cover — dense employment with only middling RAP intensity still prints thin ratios.
-
-## Rank and gap: ratios versus headcount
-
-The rank view sorts states by **entrants per retirement**. Use it to answer “where is the pipeline thick relative to aging?” The companion gap bars answer “where is the absolute headcount shortfall or surplus?” A small state can post a spectacular ratio on fifty extra starts; a large state can post a modest ratio while adding more net heads than any peer.
-
-That distinction matters for contractors and workforce boards. A **1.3×** ratio in a 3,000-electrician state adds fewer net bodies than a **1.05×** ratio in a 70,000-electrician state. Policy that only celebrates ratios will mis-rank the places where absolute backfill is failing.
-
-Filter the gap control to **&lt;1.0×** to isolate the deficit set. For electricians, fourteen states in the panel sit there under baseline assumptions; for plumbers, eighteen. Re-running the retirement divisor at eight years instead of ten would pull still more states under the line — a reminder that the headline national surplus is sensitive to how fast you assume the 55+ cohort exits.
-
-## Regions: South carries the stock, Midwest punches above weight
-
-Census-region rollups (built only from states in this panel, not a full 50-state census) show the **South** carrying the largest absolute employment and retirement totals for both trades — Texas and Florida dominate — while the **Midwest** often posts higher median ratios, helped by Michigan’s registry surge and denser JATC corridors in Ohio, Illinois, Wisconsin, and Minnesota. The **Northeast** mixes high-wage, high-barrier states (New York, New Jersey, Massachusetts) where licensing and union program slots can throttle starts even when wages signal shortage. The **West** spans California’s scale problem and Mountain states where licensing rules (Montana) or high LQs (Utah, Idaho, Wyoming) create opposite pipeline shapes.
-
-None of these regional averages should be read as destiny. A single large state can dominate a region’s sum; the dashboard’s state rank remains the better operating view.
-
-## National RAPIDS trend versus trade openings
-
-The national view charts all-occupation RAPIDS totals from FY2019–FY2024: active apprentices climbed from about **547,000** to **680,000**; new starts recovered from the FY2020 dip to roughly **311,000**. Completers hover near **112,000**. That is a real expansion of earn-and-learn capacity.
-
-It is also not enough, by itself, to staff BLS openings in the two trades. Electrician RAP starts at ~**21,000** cover only about **26%** of the **81,000** annual openings; plumber starts at ~**11,000** cover about **26%** of **44,000** openings. The retirement-only lens looks healthier precisely because it asks a narrower question. Desks that conflate “we need 81,000 electrician hires” with “we need 81,000 new apprentices” will overstate the RAP gap; desks that treat a national **1.39×** retirement cover as “mission accomplished” will understate state deficits and non-retirement exits.
-
-## Caveats and reading rules
-
-Treat every state RAP cell as an **estimate** unless your agency published a matching occupation start count for the same fiscal year. Treat every retirement cell as a **scenario** keyed to CPS age shares and a ten-year drain. Do not compare RAP starts directly to OEWS employment without dividing by program length. Do not ignore helpers and unregistered trainees where licensing allows them. And do not forget growth: BLS projects electrician employment up **9%** from 2024–34 (**+77,400** jobs), so replacement alone is not the full hiring ask — electrification load is still adding net seats on top of the retirement conveyor.
-
-The operational takeaway is narrow enough to print on a whiteboard. If you need a single national headline for **retirement backfill**, use **1.39×** for electricians and **1.11×** for plumbers. If you need a state action list, open the deficit filter and start with the large-employment states whose bubbles sit under the 1:1 line. If you need a hiring plan, remember openings still run roughly **four times** RAP starts in both trades — the rest of the market still has to come from somewhere.
-`,
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "The state figures were estimates, and the headline count of states falling short did not follow from the article's own data.",
+    },
   },
   {
     id: "plasma-center-density-vs-poverty-2026",

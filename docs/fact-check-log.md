@@ -633,6 +633,17 @@ Sixth round (older posts):
 The data, chart, check script and hero files of the three posts withdrawn in this round are unused but
 still in the repository, to be deleted by the owner.
 
+Seventh round (older posts):
+
+| Post | Verdict | Action |
+|---|---|---|
+| platform-earnings-swings-and-household-reliance-2026 | fixable, unverifiable series and two wrong figures | rebuilt from the published 2016 and 2024 figures |
+| lead-pipe-replacement-pace-versus-inventory-2026 | fixable, Denver and Pittsburgh figures wrong | rebuilt from EPA and utility reports |
+| global-road-deaths-vs-vehicle-stock-2026 | fabricated | withdrawn (files kept) |
+| reinsurance-rate-on-line-vs-residual-take-up-2026 | fabricated | withdrawn (files kept) |
+| remote-sales-tax-collection-after-wayfair-2026 | fabricated | withdrawn (files kept) |
+| registered-apprenticeships-vs-trades-retirements-2026 | fabricated | withdrawn (files kept) |
+
 132 near-duplicate sequel posts were redirected (301, firebase.json) into the 20 main articles, with the owner's approval.
 
 Still to do: audit the rest of the archive; pre-correction hero images of rewritten articles are no longer referenced and can be deleted from public/images.

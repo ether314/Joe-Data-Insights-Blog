@@ -321,7 +321,7 @@ const POSTS = [
   },
   {
     slug: "lead-pipe-replacement-pace-versus-inventory-2026",
-    marker: "National stock under 2% / 5% / 10% annual clearance",
+    marker: "Lead service lines left to replace",
     forbidden: "Loading interactive charts",
   },
   {
@@ -385,11 +385,6 @@ const POSTS = [
     forbidden: "Loading interactive charts",
   },
   {
-    slug: "remote-sales-tax-collection-after-wayfair-2026",
-    marker: "Remote-collection share",
-    forbidden: "Loading interactive charts",
-  },
-  {
     slug: "health-insurance-coverage-gaps-census-2026",
     marker: "Working-age uninsured — Texas 21.6%",
     forbidden: "Loading interactive charts",
@@ -416,7 +411,7 @@ const POSTS = [
   },
   {
     slug: "platform-earnings-swings-and-household-reliance-2026",
-    marker: "Month-over-month platform earnings swing",
+    marker: "How much households rely on platforms",
     forbidden: "Loading interactive charts",
   },
   {
@@ -452,16 +447,6 @@ const POSTS = [
   {
     slug: "local-police-fire-plan-underfunding-2026",
     marker: "Local police / fire · funded-ratio gap",
-    forbidden: "Loading interactive charts",
-  },
-  {
-    slug: "global-road-deaths-vs-vehicle-stock-2026",
-    marker: "Deaths per 100k vs vehicles",
-    forbidden: "Loading interactive charts",
-  },
-  {
-    slug: "reinsurance-rate-on-line-vs-residual-take-up-2026",
-    marker: "RoL vs residual take-up",
     forbidden: "Loading interactive charts",
   },
   {
@@ -607,11 +592,6 @@ const POSTS = [
   {
     slug: "freight-rail-velocity-versus-shipper-rates-2026",
     marker: "Velocity vs revenue per carload",
-    forbidden: "Loading interactive charts",
-  },
-  {
-    slug: "registered-apprenticeships-vs-trades-retirements-2026",
-    marker: "Apprenticeship pipelines · entrants per retirement",
     forbidden: "Loading interactive charts",
   },
   {

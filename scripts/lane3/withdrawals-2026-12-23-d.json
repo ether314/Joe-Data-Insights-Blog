@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-23",
+  "posts": [
+    {
+      "slug": "global-road-deaths-vs-vehicle-stock-2026",
+      "title": "Withdrawn: Road deaths and the growth of vehicle fleets",
+      "reason": "Country trends and vehicle paths in the charts had no source and contradicted World Health Organization figures. For Thailand in 2010 the article showed 32.0 deaths per 100,000 people, while the WHO reports 45.8."
+    },
+    {
+      "slug": "reinsurance-rate-on-line-vs-residual-take-up-2026",
+      "title": "Withdrawn: Reinsurance prices and insurers of last resort",
+      "reason": "The reinsurance price series did not match the broker chart it cited, and several policy counts for the Florida and California insurers of last resort were wrong."
+    },
+    {
+      "slug": "remote-sales-tax-collection-after-wayfair-2026",
+      "title": "Withdrawn: Sales tax from remote sellers after the Wayfair ruling",
+      "reason": "No source publishes the state figures the article showed. Its totals implied far more sales tax than the Census Bureau reports for the same states."
+    },
+    {
+      "slug": "registered-apprenticeships-vs-trades-retirements-2026",
+      "title": "Withdrawn: Apprenticeships and retirements in the trades",
+      "reason": "The state figures were estimates, and the headline count of states falling short did not follow from the article's own data."
+    }
+  ]
+}
