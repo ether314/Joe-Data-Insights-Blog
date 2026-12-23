@@ -4,8 +4,9 @@ import { claim, mdTable } from "./util";
 
 const NAMES = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 const when = (month: string) => `${NAMES[Number(month.slice(5)) - 1]} ${month.slice(0, 4)}`;
-const money = (v: number) => `${v < 0 ? "−" : ""}$${Math.abs(v).toFixed(1)} billion`;
-const cell = (v: number) => `${v < 0 ? "−" : ""}$${Math.abs(v).toFixed(1)}bn`;
+const figure = (v: number) => Math.abs(v).toFixed(Math.abs(v) < 0.1 ? 2 : 1);
+const money = (v: number) => `${v < 0 ? "−" : ""}$${figure(v)} billion`;
+const cell = (v: number) => `${v < 0 ? "−" : ""}$${figure(v)}bn`;
 const month = (m: string) => MONTHS.find((x) => x.month === m)!;
 const year = (fy: number) => YEARS.find((y) => y.fy === fy)!;
 const shareOfReceipts = (fy: number) => `${((100 * year(fy).net) / year(fy).receipts).toFixed(1)}%`;
@@ -16,6 +17,11 @@ const monthsInWave = MONTHS.filter((m) => m.month >= refundWave.from).length;
 const excessRefunds = refundWave.refunds - monthsInWave * average2024Refunds;
 const grossGrowth = Math.round((100 * (year(2026).gross - year(2025).gross)) / year(2025).gross);
 
+const earlier = MONTHS.filter((m) => m.month >= "2024-01" && m.month <= "2025-03").map((m) => m.gross);
+const earlierLow = Math.min(...earlier);
+const earlierHigh = Math.max(...earlier);
+
+claim(earlierLow > 6 && earlierHigh < 9, "gross duties between 6 and 9 billion before April 2025");
 claim(monthsInWave === 7, "seven months in the refund wave");
 claim(excessRefunds > 100 && excessRefunds < 166, "excess refunds are large but below the IEEPA estimate");
 claim(year(2026).gross > year(2025).gross && year(2026).net < year(2025).net, "gross up, net down in fiscal 2026");
@@ -43,7 +49,7 @@ The Monthly Treasury Statement reports three figures for customs duties: gross r
 
 ## The climb
 
-Gross duties held near ${money(average2024Gross)} a month through 2024 and early 2025. They reached ${money(month("2025-04").gross)} in April 2025, ${money(month("2025-05").gross)} in May and ${money(month("2025-07").gross)} in July, and peaked in ${when(peakGross.month)}. At that point collections were more than four times their 2024 average.
+From January 2024 through March 2025, gross duties ran between ${money(earlierLow)} and ${money(earlierHigh)} a month. They reached ${money(month("2025-04").gross)} in April 2025, ${money(month("2025-05").gross)} in May and ${money(month("2025-07").gross)} in July, and peaked in ${when(peakGross.month)}. At that point collections were more than four times their 2024 average.
 
 ## A ruling changes the picture
 

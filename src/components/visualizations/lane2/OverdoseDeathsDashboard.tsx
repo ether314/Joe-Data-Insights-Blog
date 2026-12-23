@@ -40,7 +40,7 @@ export default function OverdoseDeathsDashboard() {
       slug="l2-overdose-deaths"
       title="Down from when?"
       deck={`U.S. drug overdose deaths, 12-month totals through ${HEADLINE.latest.month}. National decline, uneven by state.`}
-      source={`Source: CDC/NCHS VSRR provisional drug overdose death counts, adjusted for reporting delay. Retrieved ${RETRIEVED}.`}
+      source={`Source: CDC/NCHS VSRR provisional drug overdose death counts, adjusted for reporting delay. Oregon's recent data are unusually incomplete. Retrieved ${RETRIEVED}.`}
     >
       <Stats
         items={[
@@ -107,13 +107,13 @@ export default function OverdoseDeathsDashboard() {
       </Panel>
       <Panel
         title="How high it climbed, how far it fell"
-        subtitle="Each dot is a state. Across: rise from 2019 to its peak. Down: change from that peak to now."
+        subtitle="Each dot is a state or D.C. Across: how far its peak, in any year, sits above its 2019 level. Down: change from that peak to now."
         legend={[{ label: "Western states", color: SERIES[1] }, { label: "Other states and D.C.", color: SERIES[0] }]}
       >
         <Chart height={320}>
           <ScatterChart margin={{ top: 8, right: 12, left: 0, bottom: 8 }}>
             <CartesianGrid stroke={GRID} />
-            <XAxis type="number" dataKey="surge" name="Rise, 2019 to peak" unit="%" {...AXIS} domain={[0, 250]} ticks={[0, 50, 100, 150, 200, 250]} />
+            <XAxis type="number" dataKey="surge" name="Peak above 2019" unit="%" {...AXIS} domain={[0, 250]} ticks={[0, 50, 100, 150, 200, 250]} />
             <YAxis type="number" dataKey="fromPeak" name="Change from peak" unit="%" {...AXIS} width={48} />
             <ZAxis type="category" dataKey="name" name="State" range={[60, 60]} />
             <Tooltip {...TOOLTIP} cursor={{ stroke: GRID }} />

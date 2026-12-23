@@ -59,7 +59,10 @@ const states = [...new Set(stateRows.map((r) => r.state))].sort().map((code) => 
     latest: value(latest),
     latestMonth: period(latest),
     y2019: value(rows.find((r) => period(r) === "2019-12")),
+    y2019Reported: Number(rows.find((r) => period(r) === "2019-12").data_value),
     change: Math.round((1000 * (value(latest) - value(peak))) / value(peak)) / 10,
+    reported: Number(latest.data_value),
+    pendingPct: Math.round(Number(latest.percent_pending_investigation) * 100) / 100,
   };
 });
 
@@ -73,7 +76,7 @@ writeDataModule("src/data/lane2/overdose-deaths.data.ts", {
   script: "scripts/lane2/fetch-overdose-deaths.mjs",
   types: `export type Month = { month: string; reported: number; predicted: number };
 export type DrugMonth = { month: string; synthetic: number | null; stimulants: number | null; cocaine: number | null; natural: number | null; heroin: number | null };
-export type StateFall = { code: string; name: string; peak: number; peakMonth: string; latest: number; latestMonth: string; y2019: number; change: number };
+export type StateFall = { code: string; name: string; peak: number; peakMonth: string; latest: number; latestMonth: string; y2019: number; change: number; reported: number; y2019Reported: number; pendingPct: number };
 `,
   exports: {
     RETRIEVED: { value: today() },

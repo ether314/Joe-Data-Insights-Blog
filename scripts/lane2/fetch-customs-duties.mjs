@@ -13,7 +13,8 @@ const API = "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/
 const FIELDS = "record_date,current_month_gross_rcpt_amt,current_month_refund_amt,current_month_net_rcpt_amt";
 const rows = async (line) =>
   (await fetchJson(`${API}?filter=classification_desc:eq:${encodeURIComponent(line)}&sort=record_date&page[size]=1000&fields=${FIELDS}`)).data;
-const bn = (value) => Math.round(Number(value) / 1e7) / 100;
+// Billions to four decimals: annual sums must not accumulate monthly rounding.
+const bn = (value) => Math.round(Number(value) / 1e5) / 1e4;
 
 const customs = await rows("Customs Duties");
 const receipts = new Map((await rows("Total -- Receipts")).map((r) => [r.record_date.slice(0, 7), bn(r.current_month_net_rcpt_amt)]));
@@ -28,7 +29,7 @@ const months = customs.map((r) => {
   };
 });
 
-const sum = (list, key) => Math.round(list.reduce((s, r) => s + r[key], 0) * 100) / 100;
+const sum = (list, key) => Math.round(list.reduce((s, r) => s + r[key], 0) * 1e4) / 1e4;
 // Federal fiscal year N runs from October of N-1 through September of N.
 const fiscalYear = (month) => Number(month.slice(0, 4)) + (Number(month.slice(5)) >= 10 ? 1 : 0);
 const years = [...new Set(months.map((m) => fiscalYear(m.month)))].map((fy) => {

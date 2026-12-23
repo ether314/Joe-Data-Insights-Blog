@@ -93,7 +93,7 @@ export default function NoiseComplaintsDashboard() {
     >
       <Stats
         items={[
-          { label: `Complaints in ${FOCUS_YEAR}`, value: compact(focus.total), note: "most since 2010" },
+          { label: `Complaints in ${FOCUS_YEAR}`, value: compact(focus.total), note: "highest since records begin in 2010" },
           { label: "At one address", value: compact(TOP_ADDRESS.complaints), note: `${Math.round((1000 * focus.top1) / focus.total) / 10}% of the year` },
           { label: "Addresses named", value: compact(ADDRESSES.total), note: `${compact(ADDRESSES.once)} only once` },
           { label: "Busiest 1% of addresses", value: `${Math.round((1000 * ADDRESSES.top1.complaints) / ADDRESSES.located) / 10}%`, note: "of located complaints" },

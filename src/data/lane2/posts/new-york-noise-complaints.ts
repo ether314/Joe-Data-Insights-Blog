@@ -39,7 +39,13 @@ const growthTable = mdTable(
   BOROUGHS.map(([key, label]) => [label, num(borough2019[key]), num(boroughRest[key]), `+${growth(borough2019[key], boroughRest[key])}%`]),
 );
 
-claim(BOROUGHS.every(([key]) => boroughRest[key] > borough2019[key]), "every borough grew from 2019");
+const channel2010 = pick(BY_CHANNEL.all, 2010);
+const online2010 = share(channel2010.ONLINE, year(2010).total);
+
+claim(BOROUGHS.every(([key]) => boroughRest[key] > borough2019[key] && boroughAll[key] > pick(BY_BOROUGH.all, 2019)[key]), "every borough grew from 2019, with or without");
+claim(year(2019).topBorough === "QUEENS" && now.topBorough === "BRONX", "boroughs of the removed addresses");
+claim(rest(2020) > rest(FOCUS_YEAR) && rest(2021) > rest(FOCUS_YEAR), "2020 and 2021 outrank the focus year without top addresses");
+claim(channel2010.Other > 5 * channel2010.ONLINE && channel2010.MOBILE === 0, "2010 non-phone complaints mostly lack a channel");
 claim(year(FOCUS_YEAR).top10 / year(FOCUS_YEAR).total > 0.15 && year(2010).top10 / year(2010).total < 0.03, "top ten share rose sharply");
 claim(ANNUAL.every((a) => a.year === FOCUS_YEAR || a.total < now.total), "focus year has the most complaints");
 claim(TOP_ADDRESS.borough === "BRONX" && TOP_ADDRESS.complaints === now.top1, "top address is in the Bronx");
@@ -52,7 +58,7 @@ claim(byHour.indexOf(Math.max(...byHour)) === 22 && byHour.indexOf(Math.min(...b
 
 const yearTable = mdTable(
   ["Year", "All noise complaints", "Biggest single address", "Without it"],
-  [2010, 2015, 2019, 2020, 2022, 2024, FOCUS_YEAR, nextYear].map((y) => [y === nextYear ? `${y} (to Dec 22)` : y, num(year(y).total), num(year(y).top1), num(rest(y))]),
+  [2010, 2015, 2019, 2020, 2021, 2022, 2024, FOCUS_YEAR, nextYear].map((y) => [y === nextYear ? `${y} (to early Dec 22)` : y, num(year(y).total), num(year(y).top1), num(rest(y))]),
 );
 const bandTable = mdTable(
   ["Complaints at an address", "Addresses", "Complaints"],
@@ -80,7 +86,7 @@ ${yearTable}
 
 With everything included, ${FOCUS_YEAR} is the peak and ${nextYear} looks like a sharp retreat. Without each year's biggest address, ${nextYear} had already passed ${FOCUS_YEAR} with more than a week still to run: ${num(rest(nextYear))} against ${num(rest(FOCUS_YEAR))}.
 
-The longer rise does not go away. Complaints were far higher in the 2020s than in the 2010s either way, with a large jump in 2020, the year the pandemic began.
+Nor is ${FOCUS_YEAR} the record once those addresses are removed: 2020 and 2021 were both higher. The longer rise does not go away. Complaints were far higher in the 2020s than in the 2010s either way, with a large jump in 2020, the year the pandemic began.
 
 ## A few addresses, a large share
 
@@ -104,7 +110,7 @@ ${boroughTable}
 
 On the raw count the Bronx is first by a wide margin. With one address removed it is third, behind Brooklyn and Manhattan.
 
-Against 2019, every borough logged more noise complaints in ${FOCUS_YEAR}, even with the biggest addresses removed from both years.
+Every borough logged more noise complaints in ${FOCUS_YEAR} than in 2019. The figures below leave out each year's single busiest address, which was in Queens in 2019 and in the Bronx in ${FOCUS_YEAR}.
 
 ${growthTable}
 
@@ -124,7 +130,7 @@ The largest category is residential noise, with ${num(types["Noise - Residential
 
 ## From the telephone to the app
 
-In 2010, ${phoneShare(pick(BY_CHANNEL.all, 2010))}% of noise complaints came by phone. In ${FOCUS_YEAR}, leaving out the biggest address, it was ${phoneShare(pick(BY_CHANNEL.withoutTop, FOCUS_YEAR))}%. Filing online or in the app takes less effort than a phone call, so part of the long rise may reflect how easy complaining has become. These data cannot say how large that part is.
+In 2010, ${phoneShare(pick(BY_CHANNEL.all, 2010))}% of noise complaints came by phone. Most of the rest have no channel recorded, and only ${online2010}% were filed online. In ${FOCUS_YEAR}, leaving out the biggest address, it was ${phoneShare(pick(BY_CHANNEL.withoutTop, FOCUS_YEAR))}%. Filing online or in the app takes less effort than a phone call, so part of the long rise may reflect how easy complaining has become. These data cannot say how large that part is.
 
 ## What a complaint count is not
 
@@ -138,7 +144,7 @@ Anyone comparing neighborhoods, buildings or years with 311 data should check ho
 
 ## How this was built
 
-A script queries the 311 service request datasets on NYC Open Data for complaint types beginning with "Noise", from 2010 through December 22, 2026. It counts complaints by year, type, channel, borough, hour and address. Address text is used only to group and count, and none is stored. The article's figures and charts are generated from those counts, retrieved on December 23, 2026.
+A script queries the 311 service request datasets on NYC Open Data for complaint types beginning with "Noise", from 2010 into the early hours of December 22, 2026. It counts complaints by year, type, channel, borough, hour and address. Address text is used only to group and count, and none is stored. The article's figures and charts are generated from those counts, retrieved on December 23, 2026.
 
 Sources:
 [NYC-311]: NYC Open Data — 311 Service Requests from 2020 to present https://data.cityofnewyork.us/d/erm2-nwe9

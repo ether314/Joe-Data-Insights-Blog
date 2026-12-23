@@ -55,4 +55,8 @@ NODE_OPTIONS="--import $PWD/scripts/lane2/use-system-chromium.mjs" node scripts/
 - 2026-12-23: batch 1 (asteroid passes, earthquake counts, IRS state migration)
   submitted for review. The "nonstop" wake-up was switched off after a usage
   limit hit; all lanes share one limit, so run light.
+- 2026-12-23: batch 2 (overdose deaths by state, tariff collections and refunds,
+  New York noise complaints) added after the owner asked for the next batch.
+- Noise data: count and group addresses, never store or publish one.
+- CDC reports New York City apart from New York state; add them together.
 - Before each batch: merge `master` and read `docs/fact-check-log.md` (lane 3).

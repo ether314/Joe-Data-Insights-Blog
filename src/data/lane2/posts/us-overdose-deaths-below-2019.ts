@@ -57,6 +57,15 @@ claim(west.length === 13 && elsewhere.length === 38, "region sizes");
 claim(sumOf(west, "latest") > sumOf(west, "y2019") && sumOf(elsewhere, "latest") < sumOf(elsewhere, "y2019"), "west above 2019, the rest below");
 claim(peakYears.every((p) => p.n > 0) && offCycle.length === 4, "four states peaked outside 2021-2024");
 
+const oregon = STATES.find((s) => s.code === "OR")!;
+const aboveByReported = STATES.filter((s) => s.reported >= s.y2019Reported).length;
+const nearPeak = biggest.filter((s) => s.change > -10);
+
+claim(oregon.pendingPct > 2 && oregon.pendingPct > 5 * HEADLINE.pendingPct, "Oregon has an unusually high pending share");
+claim(oregon.latest >= oregon.y2019 && oregon.reported < oregon.y2019Reported, "Oregon is above 2019 only after adjustment");
+claim(STATES.every((s) => s.change >= oregon.change), "Oregon shows the steepest fall from peak");
+claim(nearPeak.length === 1 && nearPeak[0].code === "AZ" && biggest.length === 8, "seven of the eight are well down");
+
 claim(HEADLINE.statesCurrent === STATES.length && STATES.length === 51, "all 50 states and D.C. are current");
 claim(latest.predicted < y2019.predicted, "national total is below 2019");
 claim(atOrAbove.length >= 25 && atOrAbove.length <= 27, "about half the states are at or above 2019");
@@ -80,13 +89,13 @@ const stateTable = (list: typeof rises) =>
   );
 
 const content = `
-In the 12 months ending ${when(latest.month)}, the Centers for Disease Control and Prevention (CDC) estimates that ${num(latest.predicted)} people in the United States died of a drug overdose. That is ${fallPct}% fewer than at the peak, ${num(peak.predicted)} in the 12 months ending ${when(peak.month)}. It is also below the ${num(y2019.predicted)} recorded for 2019.
+In the 12 months ending ${when(latest.month)}, the Centers for Disease Control and Prevention (CDC) estimates that ${num(latest.predicted)} people in the United States died of a drug overdose. That is ${fallPct}% fewer than at the peak, ${num(peak.predicted)} in the 12 months ending ${when(peak.month)}. It is also below CDC's estimate of ${num(y2019.predicted)} for 2019.
 
 The national figure hides a split. In ${atOrAbove.length} of the 50 states and the District of Columbia, overdose deaths are still at or above their 2019 level.
 
 ## What is being counted
 
-Each figure covers a rolling 12 months, so it moves slowly and smooths out seasons. The recent ones are provisional. CDC explains that "provisional counts are often incomplete and causes of death may be pending investigation resulting in an underestimate relative to final counts."
+Each figure covers a rolling 12 months, so it moves slowly and smooths out seasons. All come from CDC's provisional series, and the most recent are the least complete. CDC explains that "provisional counts are often incomplete and causes of death may be pending investigation resulting in an underestimate relative to final counts."
 
 To allow for that, CDC publishes a second, "predicted" count adjusted for reporting delays. We use the predicted figure throughout. For the latest period the reported count is ${num(latest.reported)} and the predicted one ${num(latest.predicted)}.
 
@@ -94,7 +103,7 @@ To allow for that, CDC publishes a second, "predicted" count adjusted for report
 
 ${yearTable}
 
-Deaths rose for years, surged after 2019, stayed above 100,000 through 2023 and then fell quickly. The fall has continued into 2026, though the latest points are the ones most likely to be revised.
+Deaths rose through 2017, leveled off, surged after 2019, stayed above 100,000 through 2023 and then fell quickly. The fall has continued into 2026, though the latest points are the ones most likely to be revised.
 
 ## Fewer deaths across the major drug groups
 
@@ -130,7 +139,7 @@ Percentages can flatter or alarm when the base is small. These eight states have
 
 ${biggestTable}
 
-Each is well down from its own peak. They differ in where that leaves them relative to 2019, because their surges started from different places and ran to different heights.
+Seven of the eight are well down from their own peaks. Arizona is only ${Math.abs(Math.round(nearPeak[0].change))}% below its ${when(nearPeak[0].peakMonth)} high. They also differ in where that leaves them relative to 2019, because their surges started from different places and ran to different heights.
 
 ## The states did not turn together
 
@@ -143,6 +152,10 @@ That spread matters for anyone trying to credit a fall to one policy or event. A
 Measured from each state's own worst point, the picture is more uniform. Every state but one is now below its peak. The exception is ${atPeak[0].name}, where the latest figure, ${num(atPeak[0].latest)}, is the highest in the series.
 
 A state can have fallen a long way and still be above 2019, because it climbed so high first. That is why the two comparisons can point in different directions, and why it is worth asking "down from when?" of any claim about overdose trends.
+
+## Treat Oregon's fall with caution
+
+On paper Oregon has fallen further from its peak than any other state. Its recent data are also unusually unfinished: ${oregon.pendingPct}% of its deaths were still pending investigation, against ${HEADLINE.pendingPct}% nationally. The reported count is ${num(oregon.reported)} and CDC's adjusted one ${num(oregon.latest)}, a wide gap, so the fall is likely overstated. Oregon also sits above its 2019 level only after the adjustment. Comparing reported counts for both periods, ${aboveByReported} states and D.C. would be at or above 2019, not ${atOrAbove.length}.
 
 ## What these figures cannot tell us
 

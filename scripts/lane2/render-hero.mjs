@@ -160,7 +160,7 @@ function noiseHero() {
     })
     .join("");
   const body = `${bars}${text(LEFT + 30, BOTTOM + 44, rows[0].year, 24, MUTED)}${text(LEFT + WIDTH - 36, BOTTOM + 44, `${rows.at(-1).year}*`, 24, MUTED)}
-    ${text(800, BOTTOM + 44, "*through December 22", 24, MUTED)}`;
+    ${text(800, BOTTOM + 44, "*to early December 22", 24, MUTED)}`;
   return frame("What One Address Can Do", "New York City noise complaints per year", [["All other addresses", BLUE], ["Busiest single address", ORANGE]], body);
 }
 
