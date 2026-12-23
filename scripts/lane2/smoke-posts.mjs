@@ -15,4 +15,5 @@ export const LANE2_SMOKE_POSTS = [
   { slug: "us-commercial-banks-fell-mostly-through-mergers", marker: "Where the banks went" },
   { slug: "nobel-science-laureates-are-older", marker: "Science laureates are getting older" },
   { slug: "lake-michigan-huron-record-low-to-near-record-high", marker: "A century of Great Lakes water levels" },
+  { slug: "major-atlantic-hurricanes-cluster-in-six-weeks", marker: "When Atlantic storms reach full strength" },
 ].map((post) => ({ ...post, forbidden: "Loading interactive charts" }));

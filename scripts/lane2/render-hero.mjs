@@ -25,6 +25,7 @@ const flights = await load("flight-delays");
 const banks = await load("bank-counts");
 const nobel = await load("nobel-ages");
 const lakes = await load("lake-levels");
+const hurricanes = await load("hurricane-season");
 
 const BLUE = "#4f9be8";
 const ORANGE = "#f47230";
@@ -254,7 +255,17 @@ function lakeHero() {
   return frame("The Lake That Came Back", "Lake Michigan-Huron, annual level above a baseline near its lowest, 1918 to 2025", [], columns(means.map((v) => ({ level: v - base })), [["level", BLUE]], ["1918", "2025"]));
 }
 
+function hurricaneHero() {
+  const rows = [6, 7, 8, 9, 10, 11].flatMap((m) =>
+    [[1, 10], [11, 20], [21, 31]].map(([a, b]) => ({
+      count: hurricanes.STORMS.filter((s) => s.major && Number(s.major.slice(0, 2)) === m && Number(s.major.slice(3)) >= a && Number(s.major.slice(3)) <= b).length,
+    })),
+  );
+  return frame("Six Weeks of Fury", `Major Atlantic hurricanes by the date they reached that strength, ${hurricanes.FIRST_YEAR} to ${hurricanes.LAST_YEAR}`, [], columns(rows, [["count", ORANGE]], ["June", "November"]));
+}
+
 const HEROES = {
+  "global-systems-major-atlantic-hurricanes-cluster-in-six-weeks": hurricaneHero,
   "global-systems-lake-michigan-huron-record-low-to-near-record-high": lakeHero,
   "global-systems-nobel-science-laureates-are-older": nobelHero,
   "economics-us-commercial-banks-fell-mostly-through-mergers": bankHero,
