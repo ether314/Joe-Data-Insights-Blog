@@ -1549,21 +1549,6 @@ const CoverageGapsInGigAndSmallFirmWork2026Dashboard = dynamic(
   },
 );
 
-const CashRentsVersusLandPricesByState2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/CashRentsVersusLandPricesByState2026Dashboard"
-    ).then((m) => m.CashRentsVersusLandPricesByState2026Dashboard),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
 const UsFarmlandValuesUsdaNass2026Dashboard = dynamic(
   () =>
     import(
@@ -2926,10 +2911,6 @@ export function PostVisualization({
 
   if (type === "coverage-gaps-in-gig-and-small-firm-work-2026") {
     return <CoverageGapsInGigAndSmallFirmWork2026Dashboard />;
-  }
-
-  if (type === "cash-rents-versus-land-prices-by-state-2026") {
-    return <CashRentsVersusLandPricesByState2026Dashboard />;
   }
 
   if (type === "us-farmland-values-usda-nass-2026") {

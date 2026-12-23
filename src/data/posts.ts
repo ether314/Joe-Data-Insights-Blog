@@ -1659,7 +1659,7 @@ Composition of the latest large PIT increase:
 | Unsheltered | +17,614 | 14.9% | +6.9% |
 | Total PIT | +118,376 | 100% | +18.1% |
 
-Inside the sheltered bucket, the January **2024** CoC national populations report shows **431,478** people in emergency shelter and **65,778** in transitional housing. Emergency shelter now dominates the sheltered stock; transitional housing has been declining for years as programs convert to permanent housing or reclassify as emergency shelter. The “sheltered increase” story is therefore mostly an **emergency shelter** story, not a rebirth of long-stay transitional models.
+Inside the sheltered bucket, the January **2024** CoC national populations report shows **431,478** people in emergency shelter and **65,778** in transitional housing and safe havens. Emergency shelter now dominates the sheltered stock; transitional housing has been declining for years as programs convert to permanent housing or reclassify as emergency shelter. The “sheltered increase” story is therefore mostly an **emergency shelter** story, not a rebirth of long-stay transitional models.
 
 ## January 2025 pulled back — still mostly on the sheltered side
 
@@ -1688,13 +1688,15 @@ None of those caveats reverse the arithmetic of the latest large increase. On HU
 ## What the sheltered-versus-unsheltered split is for
 
 Composition is a briefing tool for budgets, bed inventory, and street outreach — not a verdict on which form of homelessness “matters more.” Sheltered growth asks whether emergency capacity, hotel contracts, and transitional conversions are absorbing demand that housing markets are not. Unsheltered growth asks whether outreach, encampment responses, and permanent housing placements are keeping pace with people who never enter the shelter door. On the narrow question this brief asks — how the latest large PIT increase split — the published answer is clear: **85% sheltered, 15% unsheltered**, with January 2025’s partial pullback still majority sheltered. Use the dashboard’s window and change-focus toggles to hold the 2023→2024 jump, the longer 2007–2025 stack, or the 2025 decline alone.
+
+**Corrected December 23, 2026:** the Hawaii split and the 2012 and 2021 sheltered counts now match HUD's file, and the 65,778 figure is labeled as including safe havens.
 `,
     format: "data-story",
     keyPoints: [
       "2023→2024 PIT +118,376: 100,762 sheltered (85%) vs 17,614 unsheltered (15%)",
       "Sheltered rose 25.4%; unsheltered rose 6.9%; total rose 18.1% to 771,480",
       "Jan 2025 pulled back to 745,652 — first overall drop since 2016; ~69% of decline was sheltered",
-      "2024 mix: 431,478 emergency shelter, 65,778 transitional housing, 274,224 unsheltered",
+      "2024 mix: 431,478 emergency shelter, 65,778 transitional housing and safe havens, 274,224 unsheltered",
     ],
   },
   {
@@ -3176,7 +3178,7 @@ The acreage series did **not** scale with suppression. It dipped through the mid
 
 Suppression dollars and fuels acres answer different operational questions. Suppression pays for aircraft, crews, contracts, and overtime on active incidents. Fuels appropriations and accomplishment acres measure advance work — prescribed fire, mechanical thinning, and related treatments, including some acres where managed wildfire is counted toward fuels objectives. Dividing one by the other does **not** mean each treated acre “buys” a dollar of avoided suppression. It does mean the agency’s reactive cost ledger has grown far faster than its reported treatment footprint.
 
-That bridge metric rose from **$177/ac** in FY2010 to **$1,116/ac** in FY2021 before easing to **$693/ac** in FY2023 — still about **4×** the starting ratio. Era averages make the same point without pinning everything on a single spike year: pre-spike FY2010–14 averages roughly **$400/ac**, mega-fire FY2015–20 about **$750/ac**, and crisis-ramp FY2021–23 about **$850/ac**.
+That bridge metric rose from **$177/ac** in FY2010 to **$1,116/ac** in FY2021 before easing to **$693/ac** in FY2023 — still about **4×** the starting ratio. Era averages make the same point without pinning everything on a single spike year: pre-spike FY2010–14 averages roughly **$400/ac**, mega-fire FY2015–20 about **$700/ac**, and crisis-ramp FY2021–23 about **$930/ac**.
 
 ## What “treated acre” actually counts
 
@@ -3206,7 +3208,9 @@ Finally, FY2024 suppression was not yet published in the NIFC table used for thi
 
 If the political goal is to “treat our way out of suppression,” the FY2010–FY2023 record is a warning, not a proof of failure. Treatment acres can rise — they did in FY2023 — without catching a suppression ledger that responds to climate, housing, and fire behavior on a different timescale. The actionable read is narrower: **watch the ratio and the indexes together**. When suppression indexes sit near 450–650 while fuels indexes hover near 70–120, the agency is still living in a world where reactive costs dominate the fiscal narrative, even as fuels programs claim record years.
 
-The dashboard’s scatter view makes that geometry visible: fiscal years drift up the suppression axis faster than they move right on the acres axis. Closing that gap would require treatment pace, treatment quality on the right acres, and fire seasons that stop writing blank checks — three conditions that rarely arrive together.`,
+The dashboard’s scatter view makes that geometry visible: fiscal years drift up the suppression axis faster than they move right on the acres axis. Closing that gap would require treatment pace, treatment quality on the right acres, and fire seasons that stop writing blank checks — three conditions that rarely arrive together.
+
+**Corrected December 23, 2026:** the averages for FY2015 to 2020 and FY2021 to 2023 were misstated in the text. They are about $700 and $930 an acre.`,
     format: "data-story",
     keyPoints: [
       "FS suppression rose from $578M (FY2010) to $2.7B (FY2023), peaking at $3.74B in FY2021",
@@ -3730,80 +3734,47 @@ Sources: BJS *Prisoners in 2010* and *Prisoners in 2022 – Statistical Tables* 
     id: "afcars-exit-reasons-versus-median-time-in-care-2026",
     slug: "afcars-exit-reasons-versus-median-time-in-care-2026",
     title:
-      "Foster Care Exits: Reunification Fell to 44% as Median Stay Lengthened",
+      "Charted: Nearly Half of Children Leaving Foster Care Go Back to Their Parents",
     excerpt:
-      "After FY2019, national median months in care at exit rose from 15.5 to 17.5 by FY2022 while reunification's share of discharges slipped from 47% to 44% by FY2023. Adoption held near 26–27%; emancipation peaked at 9% then eased.",
+      "In fiscal 2025, 46% of exits were reunifications, 26% adoptions and 9% young people aging out.",
     category: "Politics",
     themeId: "foster-care-exits-afcars",
     imageUrl:
-      "/images/politics-afcars-exit-reasons-versus-median-time-in-care-2026-hero.png",
+      "/images/politics-afcars-exit-reasons-versus-median-time-in-care-2026-v2-hero.png",
     imageAlt:
-      "Dark navy editorial chart of foster-care exit mix bars against a rising median months-in-care line for FY2019–FY2023",
+      "Bar chart of how children left U.S. foster care",
     publishedAt: "2026-08-26T12:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "afcars-exit-reasons-versus-median-time-in-care-2026",
     layout: "default",
-    content: `Federal foster-care statistics are rarely read as a single time series of **two clocks**. One clock is the **exit mix**: the share of children who leave care through reunification with a parent or primary caretaker, adoption, guardianship, living with another relative, or emancipation (aging out without a permanent family exit). The other is **time in care at exit** — especially the national **median months** from the start of the foster-care episode to discharge. After FY2019, those clocks moved in different registers. Median months in care for children exiting rose from **15.5** in FY2019 to **17.5** in FY2021 and held at **17.5** in FY2022, while the reunification share of discharges drifted from **47%** toward **44%** by FY2023. Adoption's share edged from **26%** to **27%**; emancipation rose to **9%** in the pandemic window and later eased. The interactive dashboard above plots that dual story from Children's Bureau AFCARS reports and the FY2023 dashboard printable.
+    content: `In fiscal 2025, **46%** of the 169,927 children who left U.S. foster care went back to a parent or primary caretaker. Another 26% were adopted, and 9% aged out without joining a permanent family. Fiscal years end on September 30.
 
-The core policy question is not whether exits "got better" in the abstract. It is whether the **composition of exits** shifted as the typical exit episode lengthened — and whether that shift is large enough to treat as a structural change rather than noise around a still reunification-dominated system.
+## How children left
 
-## Two clocks: exit mix and median months
-
-AFCARS (the Adoption and Foster Care Analysis and Reporting System) is the Children's Bureau's case-level census of children served by title IV-E agencies. Annual report tables publish, among other things, the **reason for discharge** for children exiting during the federal fiscal year and the **mean and median months in care** for that exit cohort. Those are cross-sectional exit-year statistics, not a longitudinal survival curve for a single entry cohort — but they are the figures Congress, states, and advocates most often cite when asking whether permanency practice is speeding up or slowing down.
-
-From FY2019 through FY2022 (legacy AFCARS report tables), the national median for children exiting moved as follows:
-
-| Fiscal year | Exits (report N) | Median months in care | Reunification | Adoption | Emancipation | Guardianship |
+| Fiscal year | Children leaving | Back to parents | Adoption | Guardianship | Aged out | To a relative |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| FY2019 | 248,669 | 15.5 | 47% | 26% | 8% | 11% |
-| FY2020 | 224,396 | 15.9 | 48% | 25% | 9% | 10% |
-| FY2021 | 214,971 | 17.5 | 47% | 25% | 9% | 12% |
-| FY2022 | 201,372 | 17.5 | 46% | 27% | 9% | 11% |
-| FY2023* | 184,095 | ~18 (est.) | 44% | 27% | 8% | 10% |
+| 2019 | 248,669 | 47% | 26% | 11% | 8% | 6% |
+| 2021 | 214,971 | 47% | 25% | 12% | 9% | 6% |
+| 2022 | 201,372 | 46% | 27% | 11% | 9% | 6% |
+| 2024 | 176,730 | 45% | 27% | 11% | 9% | 6% |
+| 2025 | 169,927 | 46% | 26% | 10% | 9% | 6% |
 
-*FY2023 detailed shares follow AFCARS 2020 reporting rules in the dashboard printable (No. 31, as of May 1, 2025); Washington and Wyoming were absent from that detailed snapshot. The FY2023 median is estimated from the published time-in-care distribution because a single national median was not printed in the same form as Reports #27–#30.
+The shares leave out smaller reasons and missing records, so they do not add to 100%.
 
-The median's **two-month** step-up from FY2019 to FY2021 is the cleanest single number in the series. The mix shift is smaller in percentage points but directionally consistent: reunification's dominance softened, adoption regained and then held a slightly higher share, and emancipation's share of a shrinking exit pool stayed elevated through FY2022.
+## Time in care
 
-## Reunification slipped while the exit pool shrank
+The Children's Bureau reported that the median child leaving care had spent **15.5 months** there in 2019, and **17.5 months** in 2021 and 2022. Its 2024 and 2025 summaries do not print a median. In 2025, **36%** of children leaving had been in care for two years or more.
 
-Reunification remains the plurality exit. Nothing in the national series suggests a collapse of family reunification as the modal pathway. What changed is the **margin**. FY2019's **47%** reunification share (about **117,010** children in Report #27) became **46%** by FY2022 (**91,115** children) and **44%** (**80,857**) in the FY2023 dashboard printable. Absolute reunification exits fell faster than the share alone implies because total exits fell — from roughly a quarter-million in FY2019 to about **184,000** on the FY2023 glance ladder.
+## Read across years with care
 
-That volume context matters for politics as much as for practice. A one- or three-point share shift in a growing system can mean more reunifications in absolute terms. Here the system was **contracting**: entries, in-care stocks on September 30, and exits all declined on the Numbers at a Glance ladder from FY2019 through FY2023. Fewer children entered; fewer exited; the stock of children in care on the last day of the fiscal year fell from about **426,000** to about **343,000**. Against that backdrop, a lower reunification *share* of a smaller exit pool is a softer signal about family preservation than raw percentages alone suggest — and a sharper signal about who still remains in the exit mix.
+States began reporting under new federal rules in 2023, and the Children's Bureau says earlier counts should be treated as a separate series. Washington first reported under them in 2025 and Wyoming in 2024. The 2025 figures are preliminary. We left out 2020 and 2023 because we did not check their detailed tables.
 
-Living with other relatives (legacy wording) or living with relative(s) under AFCARS 2020 stayed near **6–7%**. Guardianship oscillated between **10%** and **12%**. Those kin and guardianship channels did not absorb the entire reunification softening; adoption and, in some years, emancipation took part of the residual.
+## Sources
 
-## Adoption's share edged up as absolute adoptions fell
+U.S. Children's Bureau, AFCARS reports for [2019](https://acf.gov/sites/default/files/documents/cb/afcarsreport27.pdf), [2021](https://acf.gov/cb/report/afcars-report-29) and [2022](https://acf.gov/sites/default/files/documents/cb/afcars-report-30.pdf), and the dashboard printouts for [2024](https://acf.gov/sites/default/files/documents/cb/2024-afcars-dashboard-printable.pdf) and [2025](https://acf.gov/sites/default/files/documents/cb/2025-afcars-dashboard-printable.pdf).
 
-Adoption's **share** of exits rose from **26%** in FY2019 to **27%** in FY2022 and FY2023, even as **absolute** adoption exits declined on the glance ladder (about **64,200** in FY2019 to about **50,200** in FY2023). That is the classic shrinking-denominator pattern: adoption became a slightly larger slice of a smaller pie.
-
-For desks that track title IV-E adoption incentives or court backlog narratives, the dual reading is mandatory. A rising adoption *share* can coexist with fewer finalized adoptions if entries and the in-care stock are falling faster. Report #30 and the FY2023 printable both show adoption exits near the low-50,000s after a mid-decade plateau above 60,000. The mix story ("adoption is a larger share of exits") and the volume story ("fewer children exit to adoption") are both true; they answer different questions.
-
-The Children's Bureau's multi-year follow-up brief on time to permanency underscores why adoption and reunification never move on the same clock. In entry cohorts followed for five years, reunification's median time to exit was about **seven months**, while adoption's median was about **27 months**. When an exit-year median for *all* exits rises, the composition can tilt toward pathways that take longer — without any single pathway's internal pace necessarily worsening. The dashboard's "permanency pace" panel isolates that cohort statistic so it is not confused with the annual exit-cohort median.
-
-## Emancipation rose, then partially reversed
-
-Emancipation — exits without reunification, adoption, or guardianship, typically as youth age out — is the outcome most often treated as a permanency failure in federal performance frameworks. Its national share of discharges was **8%** in FY2019, **9%** in FY2020–FY2022, and **8%** again in the FY2023 printable. Absolute emancipation exits fell from about **20,400** to about **15,600** over that span, tracking the smaller exit pool.
-
-The pandemic window is visible here. FY2020 and FY2021 compressed court calendars, visitation, and some reunification services even as entries fell. A higher emancipation share in those years is consistent with delayed permanency work for older youth, not necessarily with a permanent redesign of aging-out policy. By FY2023 the share had returned to the FY2019 level even though the estimated median stay remained elevated — a reminder that **mix** and **median** can decouple again on the way down.
-
-## Why the median lengthened after FY2019
-
-Three forces sit behind the median's step-up, and AFCARS national tables alone cannot fully separate them.
-
-First, **case mix**. When short-stay reunification exits become a smaller share of the exit pool, the median of the remaining pool rises even if every pathway's internal duration is unchanged. Reunification's three-point share decline from FY2019 to FY2023 is large enough to matter at the median, especially because reunification is the fastest major pathway in cohort studies.
-
-Second, **system throughput**. Entries fell sharply after FY2019. A system that brings fewer new short-stay cases onto the caseload will, all else equal, see exit cohorts that look older in episode duration — more of the exits are children who were already in care when the entry wave slowed. The glance ladder's drop in entries (about **252,000** to **175,000**) is the scale of that intake change.
-
-Third, **reporting regime**. FY2023 detailed tables use AFCARS 2020 definitions and exclude two states from the May 2025 detailed snapshot. Cross-walking FY2022 legacy shares to FY2023 AFCARS 2020 shares requires caution: living-arrangement and discharge categories were redesigned. The dashboard flags FY2023 points in amber on the scatter panel for that reason. Treat FY2023 as directionally consistent with the FY2019–FY2022 legacy path, not as a perfectly continuous micro-series.
-
-## What the dual chart answers — and what it does not
-
-Did the mix of reunification, adoption, and emancipation shift as median months in care moved after FY2019? **Yes, modestly, and in a coherent direction.** Median months rose about **two months** from FY2019 to FY2021 and plateaued through FY2022; reunification's share softened; adoption's share edged up; emancipation's share rose then partially reversed. The shifts are measured in single-digit percentage points, not a wholesale replacement of reunification by other exits.
-
-What the national dual chart does **not** answer: whether any given state's courts slowed reunification hearings; whether kinship guardianship substituted for reunification in particular jurisdictions; whether racial disparities in time to permanency widened; or whether NCANDS maltreatment referral patterns explain the entry decline. Those questions need state files, entry-cohort survival methods, and maltreatment surveillance — not only the national exit-year crosstabs.
-
-Caveats worth keeping on the page: preliminary AFCARS estimates revise as states resubmit; report Ns and glance-ladder Ns can differ slightly by vintage; FY2023's estimated median is a distribution-based approximation; and "other" residual categories (transfer, runaway, death, missing) are small but not zero. The honest headline is therefore not a crisis slogan. It is a calibration: **as the typical exit stayed longer, reunification became a slightly smaller share of a shrinking exit pool, while adoption held a slightly larger share of that pool.** That is the national AFCARS reading after FY2019 — and the frame the dashboard is built to keep honest as later fiscal years revise.`,
+**Corrected December 23, 2026:** an earlier version ended at 2023, plotted an estimated median as if it were published and led with reunification falling to 44%. Newer official figures show 45% in 2024 and 46% in 2025.`,
   },
   {
     id: "emma-defaulted-municipal-par-by-sector-2026",
@@ -4905,79 +4876,52 @@ What to watch in the next RPW and 10-K cycle: whether Shipping pieces stabilize 
     id: "epa-lead-service-line-unknown-share-by-state-2026",
     slug: "epa-lead-service-line-unknown-share-by-state-2026",
     title:
-      "EPA Lead Inventories: 23.5M Service Lines Still Unknown — PA and TX Dominate the Fog",
+      "Charted: Illinois Has the Most Lead Water Pipes to Replace",
     excerpt:
-      "Late-2025 EPA LCRR inventories still label ~23.7% of reported service lines as unknown material. Confirmed lead + GRR is ~2.94M; EPA projects ~4M after prorating unknowns. Pennsylvania (~2.34M) and Texas (~2.29M) hold the largest unknown piles.",
+      "EPA projects about 4 million lead and galvanized service lines need replacing. Illinois, Ohio and New York have the largest counts.",
     category: "Global Systems",
     themeId: "lead-service-lines",
     imageUrl:
-      "/images/global-systems-epa-lead-service-line-unknown-share-by-state-2026-hero.png",
+      "/images/global-systems-epa-lead-service-line-unknown-share-by-state-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic underground service-line cross-section with teal known pipes and ghostly amber unknown pipes under a city street, Visual Capitalist-style water-infrastructure editorial",
+      "Bar chart of projected lead and galvanized service lines by state",
     publishedAt: "2026-08-25T21:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "epa-lead-service-line-unknown-share-by-state-2026",
     layout: "default",
-    content: `The United States just finished the first near-census of drinking-water **service line materials** under the Lead and Copper Rule Revisions. Water systems had to classify every connection as lead, galvanized requiring replacement (GRR), non-lead, or **lead-status unknown**, then report those counts through state primacy agencies to EPA. The public SDWIS Service Line Inventory dashboard that followed is the best national picture yet — and it still leaves a fog thick enough to matter for funding, replacement timelines, and household risk.
+    content: `The Environmental Protection Agency projects that about **4 million** water service lines need replacing because they are lead or galvanized pipe covered by the replacement rule. **Illinois** has the most, **631,642**. A service line is the pipe from the water main to a building.
 
-The headline is blunt. About **23.5 million** reported service lines remain unknown material — roughly **23.7%** of the inventory stack EPA and analysts have tallied from the late-2025 release. Confirmed lead plus GRR sits near **2.94 million**. Using state-specific ratios of known lead among known materials, EPA projects that about **1 million** of those unknowns are likely lead or GRR, bringing the national replacement target to roughly **4 million** lines. That is a sharp cut from the **9 million** figure tied to the 7th Drinking Water Infrastructure Needs Survey, but it is not a declaration that the remaining work is small. It is a declaration that **material certainty** and **lead certainty** are different problems — and that unknown share is now a first-order policy variable.
+## The largest counts
 
-The dashboard above ranks states by unknown share and unknown count, stacks material mixes, plots unknown share against confirmed lead burden, walks the survey-to-inventory vintage, and shows how unknowns concentrate in a handful of large states.
+| State | Lead | Galvanized to replace | Total | Share of all lines |
+| --- | ---: | ---: | ---: | ---: |
+| Illinois | 561,532 | 70,110 | 631,642 | 16.5% |
+| Ohio | 337,371 | 69,194 | 406,565 | 11.1% |
+| New York | 333,779 | 49,611 | 383,390 | 10.1% |
+| Michigan | 230,346 | 64,042 | 294,388 | 11.1% |
+| Pennsylvania | 167,306 | 97,655 | 264,961 | 6.7% |
+| Indiana | 230,380 | 31,517 | 261,897 | 12.5% |
+| New Jersey | 103,092 | 103,619 | 206,711 | 8.2% |
+| Wisconsin | 179,636 | 13,753 | 193,389 | 13.5% |
+| Texas | 6,116 | 137,872 | 143,988 | 1.5% |
+| Missouri | 53,871 | 63,402 | 117,273 | 5.3% |
+| Minnesota | 86,742 | 21,458 | 108,200 | 7.2% |
+| Kansas | 21,490 | 75,931 | 97,421 | 10.3% |
 
-## Why “unknown” is not a residual category
+The mix differs a lot. Illinois is mostly lead pipe. **Texas** is almost all galvanized: 137,872 lines against 6,116 lead ones.
 
-Under the LCRR inventory rules, unknown is a formal classification: the utility cannot document that a line is lead, GRR, or non-lead with evidence that meets the rule’s standards. That can mean missing paper records for a century-old neighborhood, split ownership where the customer-side segment was never inspected, or a deliberate caution after customer-notification requirements made overconfident “lead” labels costly.
+## What is still unknown
 
-Unknowns are therefore not noise at the edge of a clean map. They are a **managed uncertainty** that shapes who gets annual notices, how states score replacement need for Bipartisan Infrastructure Law allotments, and how quickly a system can claim it is done. EPIC’s reading of the same EPA release notes that roughly **one-third of states** still report more than **30%** of lines as unknown — a coverage failure at the scale of entire primacy programs, not a handful of incomplete Excel sheets.
+Water systems had to list what each line is made of. The Environmental Policy Innovation Center counted **23,521,065** lines reported as unknown material, alongside 1,973,932 reported lead lines and 969,771 galvanized lines needing replacement. EPA's projections estimate how many of the unknown lines will turn out to need replacing. We could not find complete unknown counts for every state, so we do not rank states by them.
 
-Caveat: non-lead counts reported to EPA were optional under the initial inventory cadence until November 2027. Most states still provided them; Maryland and New Hampshire were notable gaps that analysts and EPA filled with SDWIS connection totals or state correspondence. Unknown shares that divide by incomplete denominators can inflate. The desk treats published totals as the best public frame, not as an audited property-by-property census.
+These are estimates, and they can change as systems dig and check.
 
-## National stack: three million confirmed, twenty-three million unresolved
+## Sources
 
-Across reporting systems, the late-2025 aggregates look roughly like this:
+U.S. EPA, [2025 updated service line projections](https://www.epa.gov/system/files/documents/2025-09/2025-updated-service-line-projections.xlsx). Environmental Policy Innovation Center, [what the best available data tells us about lead service lines](https://www.policyinnovation.org/insights/what-best-available-data-tells-us-about-lead-service-lines).
 
-| Material class | Lines (approx.) | Share of reported stack |
-| --- | ---: | ---: |
-| Non-lead | 73.0 million | 73.4% |
-| Lead-status unknown | 23.5 million | 23.7% |
-| Lead | 1.97 million | 2.0% |
-| Galvanized requiring replacement | 0.97 million | 1.0% |
-
-More than half of reporting systems say they have **no** lead service lines at all — a useful reminder that the national lead problem is geographically concentrated even while the **unknown** problem is broadly distributed. About **3,060** systems reportedly classified **all** lines as unknown; about **15,600** reported a mix. The inventory is therefore both a lead map and an identification-capacity map.
-
-EPA’s proration method for unknowns matters for money. For allotments, the agency applies each state’s ratio of reported lead (and GRR) to total **known** materials, then attributes a slice of that state’s unknowns to the lead column. Illinois’s known-lead ratio is among the highest — on the order of **one in six** known lines — so a given unknown in Illinois “costs” more projected lead than an unknown in a low-ratio Sun Belt state. That is why a state can dominate the **unknown count** without dominating the **projected lead** ranking, and vice versa.
-
-## Which states own the remaining confirmed lead
-
-On projected LSL+GRR, the top of the EPA-derived ladder is still a Midwestern and Northeastern story. **Illinois** leads with about **632,000** projected lines, followed by **Ohio (~407,000)**, **New York (~383,000)**, **Michigan (~294,000)**, and **Pennsylvania (~265,000)**. Indiana, New Jersey, and Wisconsin fill out the next tier. The top ten projected states account for roughly **73%** of national projected need and about **61%** of confirmed lead+GRR in published rollups — a classic heavy-tail infrastructure problem.
-
-Confirmed counts tell a slightly different story than projections. Michigan and Wisconsin show relatively high confirmed lead+GRR against moderate unknown piles, which means their inventories have already forced a large share of the hard labels into the open. Pennsylvania is the opposite extreme: only about **109,000** confirmed lead+GRR against **~2.34 million** unknowns inside a ~3.85 million-line inventory. Texas posts **~2.29 million** unknowns inside a ~9.35 million-line system — an enormous absolute fog, but a lower known-lead ratio that keeps projected lead far below Illinois.
-
-Chicago remains the single largest municipal node in secondary rollups of the same dashboard, with hundreds of thousands of projected lines and a large unknown residual after reclassification. That city-level concentration is why state rankings alone understate where crews, traffic disruption, and customer-side replacement fights will actually land.
-
-## Unknown share versus unknown mass
-
-Share and mass diverge. New Mexico and Pennsylvania sit in the EPIC band where **fewer than half** of reported lines have an identified material — a share crisis. Oregon, Alaska, California, Colorado, and Washington sit above **90%** identified — a clarity band that makes full replacement planning look tractable even when absolute inventories are large.
-
-California’s accepted statewide table is the cleanest public illustration of a high-identification West: essentially **zero** reported lead, about **12,000** GRR, **~588,000** unknowns (**~5.9%**), and **~9.4 million** non-lead. Absolute unknowns still number in the mid-hundreds of thousands, but the share problem is contained. Contrast Pennsylvania’s majority-unknown inventory: there, the operational question is not “finish the last 6%,” it is “build an identification machine before the replacement machine.”
-
-Texas shows how population scale manufactures unknown **mass** even when share is not the worst in the country. Florida, Georgia, and other large southern inventories behave similarly in the desk panel: non-trivial unknown counts, relatively thin confirmed lead rows, and projected lead that depends heavily on how aggressively unknowns get prorated.
-
-## What changed when inventories replaced surveys
-
-The path from AWWA-era estimates (~6.1 million LSLs in mid-2010s survey work) to the 7th DWINSA (~9 million projected, with large unreported and unknown wedges) to the LCRR inventory (~3 million confirmed, ~4 million projected) is not a simple story of pipes disappearing. Coverage exploded — from a few thousand survey respondents to tens of thousands of systems in SDWIS. Reported lead+GRR fell by more than half even as more systems entered the frame. Non-lead reporting jumped. Unknowns held near **24 million**.
-
-Three mechanisms sit under that shift. First, non-respondents in the inventory regime were often treated as non-lead for national projection purposes — a conservative funding assumption that likely understates true lead in incomplete states. Second, customer notification and public inventories pushed utilities to prefer **unknown** over a premature lead label; Chicago’s swing from hundreds of thousands of claimed LSLs with no unknowns to a much smaller lead count plus a quarter-million unknowns is the cautionary exhibit. Third, BIL-funded inventory work and statistical verification tools moved many previous unknowns into the non-lead column — genuine information gain, not just relabeling.
-
-The desk’s vintage panel therefore shows projected need collapsing from survey-era highs while the unknown stock barely budges. That is the political economy of the next two years: replacement dollars track projected lead, but household anxiety and annual notices track the unknown column.
-
-## Funding, deadlines, and what the fog still hides
-
-EPA has already used inventory-based need for FY25/FY26 lead service line replacement allotments. States with high known-lead ratios and large unknown stocks will continue to draw more replacement capital — and more pressure to convert unknowns into knowns before the next inventory refresh. LCRI timelines push systems toward full lead and GRR removal on a roughly decade-scale clock, with deferred deadlines available when the replacement share of connections is extreme. None of that works cleanly if a third of a state’s lines still lack a material label.
-
-What this panel cannot claim: it is not the live SDWIS query for every PWSID; several state rows outside the published top-ten and California table are desk composites scaled to national leftovers and EPIC coverage bands. Unreported systems (New Mexico’s incomplete submissions; New York’s large unreported connection residual in secondary analyses) sit outside the unknown column entirely. Customer-side versus system-side splits, gooseneck connectors due in the 2027 inventory update, and local verification quality all move cell values. Treat the dashboard as a **priority map for identification effort**, not as a property-level exposure model.
-
-Still, the directional result is stable across EPA’s dashboard, EPIC’s national read, and independent state rollups. Nearly a quarter of the reported inventory is still fog. Confirmed lead is concentrated in a familiar industrial-belt set of states. The largest unknown piles sit in Pennsylvania and Texas. Until those two facts move together — fewer unknowns **and** fewer confirmed lead lines — the country’s lead-pipe problem remains half a replacement program and half a records program.`,
+**Rewritten December 23, 2026:** an earlier version ranked states by the share of unknown pipes using values that mostly had no source, and several state lead counts were far from EPA's.`,
     tags: [
       "lead service lines",
       "EPA LCRR",
@@ -4987,10 +4931,10 @@ Still, the directional result is stable across EPA’s dashboard, EPIC’s natio
     ],
     format: "deep-dive",
     keyPoints: [
-      "23.5M service lines (~23.7%) still unknown material in late-2025 EPA inventories",
-      "Confirmed lead+GRR ~2.94M; EPA projects ~4M after prorating unknowns",
-      "PA (~2.34M) and TX (~2.29M) hold the largest unknown piles",
-      "IL leads projected LSL+GRR (~632k); top 10 states ~73% of projected need",
+      "EPA projects 3,956,383 lead and galvanized service lines to replace",
+      "Illinois has the most, 631,642, followed by Ohio and New York",
+      "Texas's total is mostly galvanized pipe: 137,872 lines",
+      "Water systems reported 23,521,065 lines of unknown material",
     ],
   },
   {
@@ -5276,75 +5220,18 @@ USDA National Agricultural Statistics Service, [Land Values 2026 Summary](https:
   {
     id: "cash-rents-versus-land-prices-by-state-2026",
     slug: "cash-rents-versus-land-prices-by-state-2026",
-    title:
-      "Charted: U.S. Cropland Rent Yields Compressed 0.48 pp as Land Prices Outran Cash Rents",
-    excerpt:
-      "USDA NASS cash rents rose 14% from 2021 to 2025 while cropland values jumped 34%. The implied rent yield fell from 3.24% to 2.76%. Nebraska’s −0.91 pp compression led a Northern Plains / Lake States pack where appreciation demand outpaced farming returns.",
+    title: "Withdrawn: cash rents and cropland values by state",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Food & Agriculture",
-    themeId: "farmland-values-usda",
-    imageUrl:
-      "/images/food-agriculture-cash-rents-versus-land-prices-by-state-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic farmland dusk with a descending amber rent-yield curve over rising teal land-price ridges beside grain bins, Visual Capitalist-style data editorial",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-25T16:00:00Z",
-    featured: true,
-    visualization: "cash-rents-versus-land-prices-by-state-2026",
-    layout: "default",
-    content: `Cash rent is the farming return you can write a check for. Land price is the bid someone will pay to own the acre. When the second rises faster than the first, the implied **rent yield** — cash rent divided by cropland value — compresses. That compression is the market’s way of saying buyers are paying for something other than today’s lease cash flow: expected future rents, scarcity, balance-sheet hedges, or pure appreciation demand.
-
-USDA’s National Agricultural Statistics Service (NASS) priced **U.S. cropland at $5,830 per acre in 2025**, up **4.7%** from 2024 and **34%** above the **$4,350** print in 2021. Over the same 2021–2025 window, the national average cash rent for cropland moved from **$141** to **$161** — only about **+14%**. The implied yield therefore fell from roughly **3.24%** to **2.76%**, a **−0.48 percentage-point** compression. The interactive dashboard above walks that national path, ranks states by how hard yields compressed, scatters value growth against rent growth, maps 2025 regional yields, and overlays Federal Reserve ag-credit pulse prints where values and rents stopped moving together.
-
-## Yield is the cleanest rent-versus-price metric
-Appraisers and ag lenders already live in capitalization-rate language. A current yield of rent ÷ price is not a full income-approach valuation — it ignores property taxes, management, and expected rent growth — but it is the cleanest public ratio NASS lets you build at state scale. When rents rise in line with values, yield holds. When values outrun rents, yield falls and the buyer is accepting a thinner cash return for the same acre.
-
-From 2019 through 2020, U.S. cropland yields hovered near **3.4%**. The 2021–2025 appreciation wave pulled the national figure under **3%** by 2023 and to **2.76%** by 2025 even as rents kept posting small nominal gains. That is not a story of rents collapsing. It is a story of the denominator winning.
-
-## Where compression hit hardest
-On a 26-state panel joining NASS cropland values to Cash Rents Survey prints (and region-anchored estimates where state highlight tables do not publish both vintages), **Nebraska** leads with about **−0.91 pp** of yield compression: rent yield from roughly **4.23%** in 2021 to **3.32%** in 2025. Minnesota (**−0.66**), Wisconsin (**−0.63**), and South Dakota (**−0.62**) fill out a Northern Plains / Lake States cluster. Ohio and Georgia also clear roughly half a point. The Corn Belt giants — Iowa (**−0.45**), Illinois (**−0.23**), Indiana (**−0.27**) — compressed less than the Plains leaders even though their absolute rents remain the country’s highest outside irrigated West Coast specialty acreage.
-
-That geographic pattern matters. Nebraska’s cropland value rose from **$4,660** to **$6,800** (+**46%**) while cash rent rose from **$197** to **$226** (+**15%**). Iowa’s value climb was also steep (**$7,490 → $10,300**, +**38%**), but its rent path kept more pace (**$233 → $274**, +**18%**). Compression is not “expensive land.” It is **value growth minus rent growth**, expressed in yield points.
-
-| State | Value 2021 | Value 2025 | Rent 2021 | Rent 2025 | Yield 2021 | Yield 2025 | Compression |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Nebraska | $4,660 | $6,800 | $197 | $226 | 4.23% | 3.32% | −0.91 pp |
-| Minnesota | $5,030 | $7,000 | $177 | $200 | 3.52% | 2.86% | −0.66 pp |
-| South Dakota | $3,190 | $4,610 | $115 | $138 | 3.61% | 2.99% | −0.62 pp |
-| Iowa | $7,490 | $10,300 | $233 | $274 | 3.11% | 2.66% | −0.45 pp |
-| Illinois | $7,800 | $9,850 | $227 | $264 | 2.91% | 2.68% | −0.23 pp |
-| United States | $4,350 | $5,830 | $141 | $161 | 3.24% | 2.76% | −0.48 pp |
-
-## Regional yields still disagree on what an acre “should” earn
-ERS’s 2025 regional table shows why a single national yield misleads. **Mountain** cropland still clears about **3.79%** ($106 rent on $2,800 value). **Delta States** sit near **3.57%**. **Northern Plains** print about **2.91%** — above the U.S. average even after compression — because the starting yields were high. **Corn Belt** and **Lake States** cluster near **2.6–2.7%**. **Northeast** and **Southern Plains** sit under **2%**, where urban adjacency, amenity value, or pasture-heavy mixes pull prices up relative to cash rents.
-
-Low yield is not automatically “more compressed.” A Northeast acre that has long traded as lifestyle or development optionality can show a thin yield without a recent compression spike. The dashboard’s **region yields** panel holds the 2025 cross-section still; the **compression ladder** asks which states moved farthest from their 2021 starting point.
-
-## Growth scatter: the 45-degree test
-Plot 2021→2025 cash-rent growth on the x-axis and cropland-value growth on the y-axis. States above the 45-degree line appreciated faster than their rents — the mechanical definition of yield compression. Bubble size scales with compression points. The Northern Plains and Lake States cluster sits high and left-of-diagonal: big value gains, middling rent gains. California and Arizona show high absolute rents and high values, but smaller compression prints because both sides of the ratio moved more together from already-elevated bases. Montana’s low rent ($39.50 in 2025) and low value ($1,320) keep yield compressed only modestly even as the national wave rolled through.
-
-The scatter is deliberately not a causal identification strategy. Drought, irrigation mix, livestock cycles, and nonfarm demand all move both axes. It is a coincidence map that answers a desk question: **did the acre’s lease cash flow keep up with the appraisal?**
-
-## What Federal Reserve ag-credit surveys add
-NASS is an annual August tape. Federal Reserve ag-credit surveys are the quarterly pulse lenders hear in credit meetings. The Kansas City Fed’s Tenth District story for late 2024 into Q1 2025 is blunt: farmland values that had been racing flattened, then eased — nonirrigated land about **−2%** year-over-year in Q1 2025, irrigated about **−4%** — while **cash rents were unchanged**. Over a longer horizon the same district notes values still more than **50%** above 2020 levels while rents are only about **30%** higher. That is the compression narrative in lender language: the stock of land wealth ran ahead of the flow of lease payments.
-
-Chicago Fed’s Seventh District AgLetter paints a related Midwestern picture. District farmland values fell about **1%** in calendar 2024, ending a multi-year surge, even as some quarterly prints stabilized. Separate AgLetter commentary on 2025 cash rents pointed to a **2%** decline in annual rents even while early-2025 values ticked slightly higher year-over-year. When rents stall or fall while values hold, yields compress from the numerator. When values keep rising with soft rents, they compress from the denominator. Recent Fed prints show both mechanisms in play across districts.
-
-## Appreciation demand versus farming returns
-A compressed yield does not prove that every buyer is a non-operator investor. Expanding neighbors, 1031 exchange capital, and multi-generation farms all bid. The signal is about **what is being capitalized**. If expected farm returns alone justified the price path, cash rents — the market’s negotiated claim on those returns for non-operators — should have climbed closer to values. They did not. National rent growth lagged value growth by roughly **20 percentage points** from 2021 to 2025. That gap is the purest public proxy for appreciation (and option-value) demand relative to current farming returns.
-
-Caveats belong in the same paragraph as the claim. Cash rent covers only cash-leased acres; share leases and owner-operators sit outside the ratio. State averages mix irrigated and non-irrigated ground. Northeast and Florida prints embed urban influence that is not “row-crop yield” in the Corn Belt sense. Some state rents in the panel are estimated from regional anchors and prior disclosed vintages — the dashboard’s **Disclosed only** toggle drops those rows. And yield compression can reverse quickly if land values cool while multi-year leases roll to higher rents.
-
-## What to watch next
-Three tapes decide whether 2021–2025 compression sticks. First, the August NASS land-value and cash-rent releases: if values flatten while rents catch up, yields heal from the denominator. Second, Fed district surveys: watch whether rent indexes stay sticky while value indexes slip — a numerator-led heal. Third, farm income and interest rates: weaker crop receipts and still-elevated farm mortgage rates raise the opportunity cost of thin current yields. The Kansas City Fed’s lender panel already shows more respondents expecting modest value declines than further gains.
-
-For one-line briefings: **U.S. cropland rent yield compressed about 0.48 percentage points from 2021 to 2025 as values outran rents by roughly twenty points of cumulative growth, and Nebraska’s near-one-point compression led a Plains and Lake States pack where appreciation demand left farming cash returns behind.**`,
-    tags: [
-      "farmland",
-      "cash rents",
-      "USDA NASS",
-      "rent yield",
-      "land values",
-      "agriculture",
-    ],
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "We could not verify the state rent figures behind the ranking. Current official land values are in our farmland values article.",
+    },
   },
   {
     id: "coverage-gaps-in-gig-and-small-firm-work-2026",
