@@ -1219,21 +1219,6 @@ const UsCrushedStoneVsConstructionPutInPlace2026Dashboard = dynamic(
   },
 );
 
-const RareDiseaseTrialDesertMap2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/RareDiseaseTrialDesertMap2026Dashboard"
-    ).then((m) => m.RareDiseaseTrialDesertMap2026Dashboard),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
 const BiologicallyUnsustainableStocksShare2026Dashboard = dynamic(
   () =>
     import(
@@ -1269,21 +1254,6 @@ const UsChildcarePriceVsWomenSPrimeAgeLfp2026Dashboard = dynamic(
     import(
       "@/components/visualizations/UsChildcarePriceVsWomenSPrimeAgeLfp2026Dashboard"
     ).then((m) => m.UsChildcarePriceVsWomenSPrimeAgeLfp2026Dashboard),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
-const GenericPriceDeclinesVersusManufacturerExits2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/GenericPriceDeclinesVersusManufacturerExits2026Dashboard"
-    ).then((m) => m.GenericPriceDeclinesVersusManufacturerExits2026Dashboard),
   {
     ssr: false,
     loading: () => (
@@ -1708,23 +1678,6 @@ const LibraryOperatingRevenuePerCapitaByState2026Dashboard = dynamic(
     import(
       "@/components/visualizations/LibraryOperatingRevenuePerCapitaByState2026Dashboard"
     ).then((m) => m.LibraryOperatingRevenuePerCapitaByState2026Dashboard),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
-const OhioAndMississippiLockAgeVersusDelayHours2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/OhioAndMississippiLockAgeVersusDelayHours2026Dashboard"
-    ).then(
-      (m) => m.OhioAndMississippiLockAgeVersusDelayHours2026Dashboard,
-    ),
   {
     ssr: false,
     loading: () => (
@@ -2887,10 +2840,6 @@ export function PostVisualization({
     return <UsCrushedStoneVsConstructionPutInPlace2026Dashboard />;
   }
 
-  if (type === "rare-disease-trial-desert-map-2026") {
-    return <RareDiseaseTrialDesertMap2026Dashboard />;
-  }
-
   if (type === "biologically-unsustainable-stocks-share-2026") {
     return <BiologicallyUnsustainableStocksShare2026Dashboard />;
   }
@@ -2901,10 +2850,6 @@ export function PostVisualization({
 
   if (type === "us-childcare-price-vs-women-s-prime-age-lfp-2026") {
     return <UsChildcarePriceVsWomenSPrimeAgeLfp2026Dashboard />;
-  }
-
-  if (type === "generic-price-declines-versus-manufacturer-exits-2026") {
-    return <GenericPriceDeclinesVersusManufacturerExits2026Dashboard />;
   }
 
   if (type === "egg-price-shocks-and-pass-through-2026") {
@@ -3017,10 +2962,6 @@ export function PostVisualization({
 
   if (type === "library-operating-revenue-per-capita-by-state-2026") {
     return <LibraryOperatingRevenuePerCapitaByState2026Dashboard />;
-  }
-
-  if (type === "ohio-and-mississippi-lock-age-versus-delay-hours-2026") {
-    return <OhioAndMississippiLockAgeVersusDelayHours2026Dashboard />;
   }
 
   if (type === "school-age-smoke-days-in-western-metros-2026") {
