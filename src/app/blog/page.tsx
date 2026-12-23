@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/Link";
 import { LatestPostsSection } from "@/components/LatestPostsSection";
 import { SitePageHeader } from "@/components/SitePageHeader";
 import { getAllPosts, toCardData } from "@/lib/posts";

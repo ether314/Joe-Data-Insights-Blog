@@ -103,6 +103,19 @@ async function main() {
     }
     ok(`homepage links the ${newest.length} newest posts`);
 
+    // Every image the homepage can ask for must exist, including each srcset size.
+    const imageUrls = await page.evaluate(() =>
+      Array.from(document.images)
+        .flatMap((img) => [img.getAttribute("src"), ...img.srcset.split(",")])
+        .map((candidate) => (candidate || "").trim().split(" ")[0])
+        .filter(Boolean),
+    );
+    for (const url of new Set(imageUrls)) {
+      const response = await page.request.get(new URL(url, `${baseUrl}/`).href);
+      if (!response.ok()) fail(`homepage image ${url} returned ${response.status()}`);
+    }
+    ok(`homepage images resolve (${new Set(imageUrls).size} files)`);
+
     // --- Page weight ---
     for (const route of ["/", "/blog"]) {
       const bytes = (await (await page.request.get(`${baseUrl}${route}`)).body()).length;

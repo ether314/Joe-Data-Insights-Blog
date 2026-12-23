@@ -396,7 +396,6 @@ export type PostCardData = Pick<
   | "publishedAt"
   | "imageUrl"
   | "imageAlt"
-  | "visualization"
 >;
 
 /** Lightweight fields for client-side site search (no full content body). */

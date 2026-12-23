@@ -5,11 +5,11 @@ interface ThetaScribeLogoProps {
   size?: number;
 }
 
-/** Theta Scribe brand mark from source PNG. */
+/** Theta Scribe brand mark (96 px copy of public/images/theta-scribe-icon.png). */
 export function ThetaScribeLogo({ className = "", size = 36 }: ThetaScribeLogoProps) {
   return (
     <Image
-      src="/images/theta-scribe-icon.png"
+      src="/theta-scribe-logo.png"
       alt=""
       width={size}
       height={size}

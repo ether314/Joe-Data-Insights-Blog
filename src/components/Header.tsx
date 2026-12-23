@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import { CATEGORIES, categorySlug } from "@/types/post";
 import { SiteSearch } from "./SiteSearch";
 import { ThetaScribeLogo } from "./ThetaScribeLogo";

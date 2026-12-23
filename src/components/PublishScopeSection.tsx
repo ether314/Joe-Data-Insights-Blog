@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 
 const WE_PUBLISH = [
   "Standalone visual essays: one question, one original figure set, one sourced argument.",

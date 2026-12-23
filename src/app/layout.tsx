@@ -38,10 +38,6 @@ export const metadata: Metadata = {
     title: `${SITE_NAME} | Research & Visual Analytics`,
     description: SITE_DESCRIPTION,
   },
-  icons: {
-    icon: [{ url: "/images/theta-scribe-icon.png", sizes: "512x512", type: "image/png" }],
-    apple: "/images/theta-scribe-icon.png",
-  },
   other: {
     "google-adsense-account": ADSENSE_CLIENT,
   },

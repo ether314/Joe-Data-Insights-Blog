@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import type { Category, Post } from "@/types/post";
 import { categorySlug } from "@/types/post";
 import { CATEGORY_THEMES } from "@/lib/category-themes";

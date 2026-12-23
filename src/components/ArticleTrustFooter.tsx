@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import { SITE_NAME, SITE_PUBLISHER, SITE_TAGLINE } from "@/lib/site";
 
 /**

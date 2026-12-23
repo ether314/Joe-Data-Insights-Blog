@@ -64,8 +64,8 @@ export async function getPostsGroupedByCategory(): Promise<
 
 
 export function toCardData(post: Post): PostCardData {
-  const { id, slug, title, excerpt, category, publishedAt, imageUrl, imageAlt, visualization } = post;
-  return { id, slug, title, excerpt, category, publishedAt, imageUrl, imageAlt, visualization };
+  const { id, slug, title, excerpt, category, publishedAt, imageUrl, imageAlt } = post;
+  return { id, slug, title, excerpt, category, publishedAt, imageUrl, imageAlt };
 }
 
 export async function getPostSearchIndex(): Promise<PostSearchRecord[]> {

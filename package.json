@@ -3,11 +3,11 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build && node scripts/fix-segment-payloads.mjs && node scripts/sync-static-article-assets.mjs",
+    "dev": "node scripts/make-image-variants.mjs && next dev",
+    "build": "node scripts/make-image-variants.mjs && next build && node scripts/fix-segment-payloads.mjs && node scripts/sync-static-article-assets.mjs",
     "start": "next start",
     "lint": "eslint",
-    "export": "next build",
+    "export": "node scripts/make-image-variants.mjs && next build",
     "deploy": "npm run build && npx tsx scripts/test-all-costs.ts && node scripts/smoke-test-viz-posts.mjs && node scripts/qa-homepage-and-fullscreen.mjs",
     "deploy:hosting": "node --dns-result-order=ipv4first scripts/firebase-deploy-hosting.mjs",
     "deploy:firebase": "npm run deploy && node --dns-result-order=ipv4first scripts/firebase-deploy-hosting.mjs && node scripts/smoke-test-viz-posts.mjs --live && node scripts/qa-homepage-and-fullscreen.mjs --live",
@@ -53,8 +53,9 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.2.10",
+    "playwright": "^1.52.0",
+    "sharp": "^0.34.5",
     "tailwindcss": "^4",
-    "typescript": "^5",
-    "playwright": "^1.52.0"
+    "typescript": "^5"
   }
 }

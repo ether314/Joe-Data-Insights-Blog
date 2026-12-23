@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import { SITE_LINKTREE, SITE_LINKTREE_LABEL, SITE_NAME, SITE_TAGLINE } from "@/lib/site";
 
 function LinktreeIcon({ className = "" }: { className?: string }) {
