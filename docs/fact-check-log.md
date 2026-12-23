@@ -887,6 +887,28 @@ Twenty-ninth round (last of the older posts):
 | usps-first-class-decline-versus-shipping-packages-2026 | stale | rebuilt FY2019 to FY2026 |
 | va-disability-claims-pending-versus-average-days-to-complete-2026 | real data, small errors | rebuilt from 16 weekly reports |
 
+Thirtieth round (posts the first check list missed):
+
+| Post | Verdict | Action |
+| --- | --- | --- |
+| us-brokerage-fintech-investing-bonuses | 663 rows with no source, one checked offer wrong | withdrawn |
+| global-ai-data-center-build-tracker | not supported, no source links, double counting | withdrawn |
+| major-ai-brands-token-consumption-2022-2026 | comparison mostly estimates | rewritten on Google quarterly statements |
+| global-last-mile-delivery-robotics-2026 | untraced totals | rewritten on China Daily figures |
+| ai-gpu-packaging-memory-bottleneck-2025 | forecasts shown as results, contradicted itself | rebuilt from TrendForce |
+| goldman-sachs-ai-capex-chips-data-centers-2027-2028 | core correct, supplier table unchecked | unchecked tables removed |
+
+Thirty-first round (posts the first check list missed):
+
+| Post | Verdict | Action |
+| --- | --- | --- |
+| global-electricity-generation-mix-2024 | wrong country count and low-carbon sum | rebuilt on 2025 data |
+| china-us-india-gdp-30-years | mixed dollar bases, wrong peak and per-person gap | rebuilt from World Bank data |
+| irena-renewable-capacity-record-2024 | stale record claim | rebuilt through 2025 |
+| money-market-funds-vs-deposits-2026 | central claim wrong | rebuilt from OFR and H.8 |
+| phosphate-fertilizer-export-dependence-2026 | volume chart contradicted its source | rebuilt from TFI |
+| bank-loan-chargeoffs-2026 | sound for 2026 Q1 | left as is |
+
 Also rewrote the key takeaways on seven earlier corrected posts, which still showed the old figures.
 
 132 near-duplicate sequel posts were redirected (301, firebase.json) into the 20 main articles, with the owner's approval.

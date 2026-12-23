@@ -690,23 +690,13 @@ const POSTS = [
     forbidden: "Loading interactive charts",
   },
   {
-    slug: "global-ai-data-center-build-tracker",
-    marker: "Tracked sites",
-    forbidden: "Loading interactive charts",
-  },
-  {
     slug: "china-us-india-gdp-30-years",
-    marker: "The Great Divergence",
+    marker: "China, India and the U.S. since 1995",
     forbidden: "Loading interactive charts",
   },
   {
     slug: "us-industrial-subsidies-vs-tariffs-30-years",
     marker: "Total market support vs customs duties",
-    forbidden: "Loading interactive charts",
-  },
-  {
-    slug: "us-brokerage-fintech-investing-bonuses",
-    marker: "programs",
     forbidden: "Loading interactive charts",
   },
   {
@@ -716,7 +706,7 @@ const POSTS = [
   },
   {
     slug: "global-electricity-generation-mix-2024",
-    marker: "Generation mix by source",
+    marker: "Where the world's electricity came from",
     forbidden: "Loading interactive charts",
   },
   {
@@ -726,12 +716,12 @@ const POSTS = [
   },
   {
     slug: "ai-gpu-packaging-memory-bottleneck-2025",
-    marker: "CoWoS packaging",
+    marker: "AI memory and packaging",
     forbidden: "Loading interactive charts",
   },
   {
     slug: "major-ai-brands-token-consumption-2022-2026",
-    marker: "June 2026 provider comparison",
+    marker: "Tokens through Google's model APIs",
     forbidden: "Loading interactive charts",
   },
   {
@@ -741,12 +731,12 @@ const POSTS = [
   },
   {
     slug: "global-last-mile-delivery-robotics-2026",
-    marker: "Fleet size by company",
+    marker: "China's driverless delivery vehicles",
     forbidden: "Loading interactive charts",
   },
   {
     slug: "goldman-sachs-ai-capex-chips-data-centers-2027-2028",
-    marker: "Baseline AI capex by layer",
+    marker: "A scenario for AI spending",
     forbidden: "Loading interactive charts",
   },
   {
@@ -771,7 +761,7 @@ const POSTS = [
   },
   {
     slug: "phosphate-fertilizer-export-dependence-2026",
-    marker: "Top-3 exporter share",
+    marker: "Who exports phosphate fertilizer",
     forbidden: "Loading interactive charts",
   },
   {
@@ -791,7 +781,7 @@ const POSTS = [
   },
   {
     slug: "irena-renewable-capacity-record-2024",
-    marker: "renewable",
+    marker: "Renewable power capacity through 2025",
     forbidden: "Loading interactive charts",
   },
   {
@@ -801,7 +791,7 @@ const POSTS = [
   },
   {
     slug: "money-market-funds-vs-deposits-2026",
-    marker: "money market",
+    marker: "Money market funds and bank deposits",
     forbidden: "Loading interactive charts",
   },
   {

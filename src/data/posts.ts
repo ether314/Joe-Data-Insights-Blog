@@ -10675,84 +10675,63 @@ Related reading: [CRE delinquency by bank size](/blog/bank-commercial-credit-res
   {
     id: "irena-renewable-capacity",
     slug: "irena-renewable-capacity-record-2024",
-    title: "Charted: Renewables Added a Record 585 GW in 2024 — China Took 64%",
-    excerpt: "IRENA’s 2025 capacity highlights: world renewable power stock hit 4,448 GW after +15.1% growth. Solar alone was 77% of additions; Africa got 0.7%. Even repeating 2024’s pace still misses the COP28 tripling path.",
-    content: `Energy headlines love generation mix pie charts — who burned what last year. IRENA’s Renewable Capacity Highlights for 2024 force a different meter: **who is installing gigawatts now**. The world added a record **585 GW** of renewable power capacity in 2024, lifting the stock to **4,448 GW** (+**15.1%**). Solar alone supplied **452 GW** — **77.3%** of renewable additions — and **China alone accounted for 63.9%** of the global renewable build.
+    title: "Charted: The World Added a Record 693 GW of Renewable Capacity in 2025",
+    excerpt: "Total renewable capacity reached 5,155 GW, and solar and wind made up 97% of the year's increase.",
+    content: `The world added about **693 gigawatts (GW)** of renewable power capacity in 2025, more than the 586 GW of 2024. Total capacity reached **5,155 GW**.
 
-Unlike our [global electricity generation mix](/blog/global-electricity-generation-mix-2024) map — which shows *how countries generate TWh today* — this post tracks *capacity additions and stocks*: the industrial pipeline that will shape tomorrow’s mix. Unlike our nuclear under-construction ledger — which counts reactors being poured — this is the intermittent-plus-hydro buildout that now dominates *all* power-capacity expansion (**92.5%** of total new power capacity in 2024, up from **85.8%** in 2023).
+Solar and wind made up 97% of the increase.
 
-## The headline ledger
+## Added each year
 
-| Metric (2024, IRENA) | Value |
-| --- | --- |
-| Renewable stock, end-2024 | 4,448 GW |
-| Net renewable additions | 585 GW |
-| Stock growth | +15.1% |
-| Solar additions | 452 GW (77.3%) |
-| Wind additions | 113 GW |
-| Solar + wind share of renewables adds | 96.6% |
-| Renewables’ share of *all* power capacity expansion | 92.5% |
-| China’s share of renewable additions | 63.9% (373.6 GW) |
-| Africa’s share of renewable additions | 0.7% (4.2 GW) |
-| COP28 2030 triple path (IRENA) | ~11.2 TW |
-| Path if 2024 growth persists | ~10.4 TW |
+| Year | Renewable capacity added, GW |
+| --- | ---: |
+| 2015 | 152.7 |
+| 2016 | 168.5 |
+| 2017 | 166.3 |
+| 2018 | 170.6 |
+| 2019 | 183.8 |
+| 2020 | 269.2 |
+| 2021 | 266.0 |
+| 2022 | 302.1 |
+| 2023 | 496.5 |
+| 2024 | 585.9 |
+| 2025 | 693.4 |
 
-The non-obvious cut is not “renewables are rising” — everyone already knows that. It is **concentration plus shortfall**: a record year that is still *too China-centric* and *still short* of the COP28 tripling arithmetic IRENA publishes alongside the celebration.
+These are changes in installed capacity from one year end to the next. Capacity is the most a plant can produce at one moment, not the electricity it generates over a year.
 
-## Solar ate the year
+## Total capacity at year end
 
-Technology composition in 2024 was almost a single-fuel story. Solar’s **452 GW** dwarfed wind’s **113 GW**. Hydropower (excluding pure pumped storage) added about **15 GW**; bioenergy **4.6 GW**; geothermal **0.4 GW**; marine effectively **0**. Solar plus wind were **96.6%** of renewable additions. Everything else is rounding error on the flow — even though hydro remains a large *stock* (**1,283 GW**, **29%** of renewable capacity).
+| Year | Solar, GW | Wind, GW | Hydropower and other, GW |
+| --- | ---: | ---: | ---: |
+| 2020 | 721 | 733 | 1,357 |
+| 2021 | 866 | 824 | 1,387 |
+| 2022 | 1,058 | 903 | 1,418 |
+| 2023 | 1,424 | 1,018 | 1,433 |
+| 2024 | 1,883 | 1,133 | 1,446 |
+| 2025 | 2,397 | 1,291 | 1,467 |
 
-That flow-vs-stock gap is the first analytical fork. End-2024 renewable stock is still a three-pillar mix: **solar 42% / hydro 29% / wind 25%**, with other renewables about **4%**. Solar has overtaken hydro as the largest renewable stock, but hydro’s installed base still stabilizes grids that solar’s annual torrent has not yet replaced. Debates that treat “renewables” as synonymous with “solar farms” are describing the *addition* curve, not the *fleet* that actually exists.
+## Largest solar additions in 2025
 
-Wind’s **11.1%** stock growth looks healthy in isolation and small next to solar’s **32.2%**. Policy narratives that bundle “solar and wind” as one growth machine obscure a solar monopoly on *incremental* GW. If your mental model of the energy transition is a balanced solar–wind–storage triad, 2024’s addition ledger says the world is mostly buying solar modules at industrial scale — and China is selling and installing most of them.
+| Country | Solar capacity added, GW |
+| --- | ---: |
+| China | 315.1 |
+| India | 37.9 |
+| United States | 34.0 |
+| Germany | 16.0 |
+| Brazil | 11.6 |
+| Spain | 9.0 |
 
-## China is the buildout; Africa is the footnote
+## Sources
 
-Asia took **421.5 GW** of renewable additions — **72%** of the world total — on a stock of **2,382 GW** (**53.6%** of global renewable capacity). Inside that Asia number, China’s **373.6 GW** is the system. Europe added **70.1 GW**; North America **45.9 GW**; South America **22.5 GW**. Africa added **4.2 GW** — **0.7%** of global renewable additions — on a stock of only **67 GW**.
+International Renewable Energy Agency figures as published by Our World in Data: [capacity by technology](https://ourworldindata.org/grapher/installed-global-renewable-energy-capacity-by-technology.csv?v=1&csvType=full&useColumnShortNames=true) and [solar capacity by country](https://ourworldindata.org/grapher/installed-solar-pv-capacity.csv?v=1&csvType=full&useColumnShortNames=true). Recent years are often revised.
 
-That is the shareable geopolitical cut. A continent with enormous solar resource and rising electricity demand received less than one percent of the world’s renewable capacity growth in the record year. Middle East additions (**3.3 GW**) were in the same rounding-error band. Oceania’s **8.7 GW** on a small base produced a **13.3%** regional growth rate — faster than Europe — without changing the global concentration story.
-
-Country solar leaders make the China outlier visceral: China **278 GW** of solar alone, then the United States **38.3**, India **24.5**, Brazil **15.2**, Germany **15.1**, South Korea **3.1**. China added more solar than the next five countries *combined*. Our nuclear construction piece showed China holding roughly half the world’s reactor build pipeline; IRENA shows China holding roughly two-thirds of renewable *capacity* additions. Different technologies, same industrial-scale concentration.
-
-## Renewables now dominate *all* expansion — and still miss the path
-
-IRENA’s second chart that markets under-read is the renewable share of *total* power capacity expansion: **85.8% in 2023 → 92.5% in 2024**. Fossil and other non-renewable capacity additions have been crowded to the margin of the *flow*. That does not mean fossil fleets are gone — stocks linger for decades — but it does mean the *new* machine the world is buying is overwhelmingly renewable, and overwhelmingly solar.
-
-Yet IRENA’s own COP28 tripling arithmetic remains unmet on current trajectories. The published path needs roughly **11.2 TW** of renewable capacity by 2030. End-2024 stock is **4.45 TW**. Even if the world *repeats* 2024’s **15.1%** growth every year through 2030, IRENA’s published arithmetic lands near **10.4 TW** — still about **0.8 TW short**. Persist at the slower 2018–23 CAGR and the shortfall widens toward an **8 TW** world. Record years can be both historically large and strategically insufficient.
-
-That dual message is why this post pairs celebration panels with a path panel. “Record additions” without the 2030 gap is marketing. “Missed path” without the 92.5% expansion share is doom without industrial evidence. Both are in the same IRENA release.
-
-## Who wins, who is exposed
-
-**Winners of the 2024 capacity machine:** Chinese module makers, EPC contractors, and grid operators absorbing hundreds of GW; countries and firms that can finance and interconnect solar at multi-GW annual rates; hydro-heavy systems that still provide the stock ballast while solar scales. **Exposed:** African grids and industry that remain off the addition map; European and US narratives that treat domestic GW as the global story when they are single-digit shares of the world flow; climate diplomacy that counts pledges in TWh rhetoric while GW concentration sits in one national industrial system; and any planner who assumes wind and hydro will co-expand with solar at similar rates — 2024 says they will not.
-
-Pair this with [US data-center power vs grid capacity](/blog/ai-power-grid-research-2026): demand spikes in one country can still outrun local interconnection even while *global* renewable additions set records. Global GW and local electrons are different constraints.
-
-## Historical context and what would change the story
-
-Renewable capacity growth at **15.1%** in 2024 is not a gentle continuation of the 2010s. Solar’s cost collapse and China’s manufacturing scale turned capacity addition into a volume industry. The renewable share of *all* expansion climbing into the low-90s means the remaining non-renewable additions are a thin residual — interesting for peaking and backup debates, less interesting as the growth engine.
-
-Several developments would rewrite the interpretation. A **collapse in Chinese additions** without offsetting US/India/EU growth would puncture both the record and the tripling path. A **sustained African GW ramp** into double-digit global shares would change the equity reading without necessarily changing the China stock lead. A **wind rebound** that rebalances the 96.6% solar–wind solar monopoly would reopen the “balanced portfolio” narrative. Faster **storage and transmission** deployment would convert capacity GW into firmer energy services — IRENA’s capacity meter deliberately does not measure that conversion. And if 2025–26 additions *accelerate* above 15.1%, the 10.4 TW path arithmetic moves; if they decelerate, the shortfall compounds.
-
-## Caveats and methodology
-
-- **Capacity ≠ generation.** IRENA reports installed power capacity (GW), not energy produced (TWh). Capacity factors differ enormously across solar, wind, and hydro; our [generation mix](/blog/global-electricity-generation-mix-2024) post is the complementary ledger.
-- **Hydropower definition.** Stock figures exclude pure pumped storage (**142 GW** additional in IRENA’s note). Including pumped storage changes the hydro stock without changing the solar-addition story.
-- **Estimated path anchors.** 2018–22 renewable shares of total expansion in the dashboard are trend anchors around disclosed 2023–24 endpoints, not a full year-by-year IRENA reconstructiontreat pre-2023 path points as estimated.
-- **Net additions.** Figures are net capacity changes; retirements and repowering affect interpretation at the margin.
-- **COP28 path is arithmetic, not a forecast model.** IRENA’s “if 2024 growth persists” line is compounding math on the published stock, not a probabilistic scenario with policy shocks.
-
-## The shareable takeaway
-
-2024 was a record renewable year — **585 GW** added, stock **4,448 GW**, renewables **92.5%** of all power-capacity expansion — and still a China story (**64%** of additions) with Africa nearly absent (**0.7%**). Solar ate **77%** of renewable additions. Even repeating that record pace leaves IRENA’s COP28 tripling path short by about **0.8 TW** by 2030. The world is installing green GW faster than ever, in fewer places than the speeches imply, and still not quite fast enough on the path it published.
-
-Related reading: [how major economies generate power today](/blog/global-electricity-generation-mix-2024) and who is building nuclear reactors now.`,
+**Updated December 23, 2026:** an earlier version called 2024 the record year after 2025 had already passed it, and included share estimates we could not trace.`,
     category: "Energy",
     themeId: "energy-systems",
-    imageUrl: "/images/energy-irena-renewable-capacity-record-2024-hero.png",
-    imageAlt: "Dark navy visualization of record renewable capacity additions",
+    imageUrl: "/images/energy-irena-renewable-capacity-record-2024-v2-hero.png",
+    imageAlt: "Bar chart of renewable power capacity added each year",
     publishedAt: "2026-07-31T17:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "irena-renewable-capacity",
     layout: "default",
@@ -10844,82 +10823,40 @@ Related reading: [Who hosts the world's refugees](/blog/global-refugee-hosting-b
   {
     id: "money-market-funds-deposits",
     slug: "money-market-funds-vs-deposits-2026",
-    title: "Charted: $7.85T Sits in Money Market Funds — Still 3.3 pp Above Bank Savings Yields",
-    excerpt: "ICI puts US money market fund assets at $7.85 trillion as of late July 2026. Government funds are 82% of the pile, and YE 2025 taxable MMF yields still beat money-market deposit accounts by about 3.3 percentage points.",
-    content: `Bank deposit rates get the headlines when the Federal Reserve cuts. The quieter cash story is where households and institutions actually parked money during — and after — the hiking cycle. As of the week ended **29 July 2026**, the Investment Company Institute puts US money market fund (MMF) assets at **$7.85 trillion**. That is more than double the **$3.63 trillion** year-end 2019 stock. Government funds alone are **$6.47 trillion** — **82.4%** of the total.
+    title: "Charted: Money Funds and Bank Deposits Both Grew Into Mid-2026",
+    excerpt: "Money market funds rose 11.7% in the year to June 2026 and bank deposits excluding large time deposits rose 6.2%.",
+    content: `U.S. money market funds held **US$8.4 trillion** at the end of June 2026, 11.7% more than a year earlier. Bank deposits, leaving out large time deposits, averaged **US$16.22 trillion** that month, up 6.2%.
 
-Unlike our personal saving rate piece — which tracks the *flow* of saving out of disposable income — this post maps the *stock* of cash that left (or never entered) bank checking and savings books and instead sat in money market share classes. The Fed’s own November 2025 FEDS Note on deposit–MMF substitution is the bridge: when policy rates rose, deposits excl. large time deposits stalled near **$15 trillion** while MMF AUM kept climbing, and the MMF share of the combined cash pile jumped from the low-20s into the low-30s.
+So money was not simply leaving banks for funds: both grew, with funds growing faster.
 
-## The headline pile: $7.85T and still growing
+## Month by month
 
-| Slice (29 Jul 2026) | Assets | Share |
-| --- | --- | --- |
-| Government MMFs | $6.47T | 82.4% |
-| Prime MMFs | $1.23T | 15.7% |
-| Tax-exempt MMFs | $0.15T | 1.9% |
-| Total | $7.85T | 100% |
-| Retail share classes | $3.08T | 39.2% |
-| Institutional share classes | $4.78T | 60.8% |
+| Month | Money market funds, US$ trillion | Bank deposits, US$ trillion | Funds' share of the two, % |
+| --- | ---: | ---: | ---: |
+| Jun 2025 | 7.52 | 15.27 | 33.0 |
+| Dec 2025 | 8.31 | 15.59 | 34.8 |
+| Jan 2026 | 8.24 | 15.66 | 34.5 |
+| Feb 2026 | 8.35 | 15.8 | 34.6 |
+| Mar 2026 | 8.25 | 15.91 | 34.1 |
+| Apr 2026 | 8.17 | 16.0 | 33.8 |
+| May 2026 | 8.4 | 16.12 | 34.3 |
+| Jun 2026 | 8.4 | 16.22 | 34.1 |
 
-The composition is the first non-obvious fact. Retail brokerage UIs make prime and “cash” sweep products feel ubiquitous, but the dollar majority of US MMFs is **government** — funds that hold Treasuries, agency paper, and repo against government collateral. That matters for stress narratives: the 2026 cash pile is not a return of 2008-style prime commercial-paper risk at the same scale. It is a government-dominated parking lot that grew because yields cleared bank deposit pricing.
+Fund totals are month-end figures and deposits are monthly averages, so the two are not measured on exactly the same days. Deposits cover banks chartered in the United States and are seasonally adjusted. The fund total comes from the Office of Financial Research and is larger than the widely quoted Investment Company Institute total, so the two should not be mixed.
 
-Institutional share classes still outweigh retail (**$4.78T vs $3.08T**). Both nearly doubled since 2019 YE (**retail $1.37T → $3.08T**; **institutional $2.26T → $4.78T**). The retail boom is real — app-based brokerage cash and high-yield savings alternatives pulled household dollars — but the institutional channel remains the larger ledger.
+## Sources
 
-## Two cash piles: MMFs rose while deposits stalled
+[Office of Financial Research money market fund total](https://data.financialresearch.gov/v1/series/timeseries?mnemonic=MMF-MMF_TOT-M) and the [Federal Reserve's H.8 release of August 7, 2026](https://www.federalreserve.gov/releases/h8/20260807/).
 
-The Fed FEDS Note (Im, Li, and Wang, November 2025) frames the substitution cleanly. Domestically chartered bank deposits *excluding large time deposits* sat near **$15 trillion** as of May 2025, while MMFs were about **$7 trillion**. In our dual-path series, MMF AUM rises from **$3.63T** (2019 YE) to **$7.85T** (Jul 2026) while the deposit pile — after the COVID stimulus peak — flattens in the mid-teens. The MMF share of the combined pile moves from roughly **23%** pre-hike into the **low-30s**, hitting about **34%** by mid-2026 on our estimated deposit path.
-
-That share shift is the monetary-policy transmission story banks underplay. When the Fed hiked, wholesale funding costs rose immediately; many banks lagged on retail deposit betas. Money market funds, by design, pass through higher short-rate income quickly. Households and corporates that could move cash did. The FEDS Note estimates a substitution elasticity around **−0.21** on weekly growth — not one-for-one, but large enough that deposit franchise value and MMF AUM became two sides of the same rate-cycle coin.
-
-Pair this with our [credit-card APR](/blog/consumer-finance-markets-research-2026) chart: cards stuck near **21%** while policy rates fell. Banks can be slow to cut lending rates *and* slow to raise deposit rates. The MMF industry is the residual claimant on that stickiness — it harvests the yield gap households notice when they open a brokerage cash screen.
-
-## The yield gap that pulled the cash
-
-Year-end 2025 ICI Fact Book commentary puts the average taxable MMF yield near **3.9%** versus about **0.6%** on money-market deposit accounts — a **3.3 percentage-point** gap. Earlier in the hiking cycle the gap was wider still; our estimated path peaks near **4.6 pp** around 2023 as policy rates crested and deposit betas lagged. Even after the first cuts, the gap did not collapse to zero. That is why AUM kept rising into 2026 instead of reversing the moment the Fed pivoted.
-
-The gap is not a mystery of “financial literacy.” It is industrial organization. MMFs compete on yield and same-day liquidity within a regulated wrapper. Banks compete on branch networks, payment rails, FDIC insurance framing, and relationship pricing that often underpays the marginal cash saver. As long as the overnight complex clears above what banks choose to pay on MMDAs and savings, the cash will keep a toehold in fund share classes — even if some dollars eventually rotate into T-bills or short bond ETFs.
-
-Government-fund dominance reinforces the point. Investors did not need to take prime credit risk to earn a competitive cash yield. They could buy government MMFs and still beat the bank quote by hundreds of basis points at the cycle peak.
-
-## Who wins and who is exposed
-
-**Winners:** MMF complexes and the brokerages that distribute them; Treasury and agency markets that absorb government-fund demand; households and CFOs who moved cash and captured the gap. **Exposed:** regional and community banks whose deposit betas stayed low and whose funding mix leaned on non-maturity deposits that proved rate-sensitive once alternatives were one click away; any soft-landing narrative that treats “deposits stable” as proof households are flush when a large cash stock simply relocated.
-
-The exposure is asymmetric. A $15T deposit pile that is flat is still enormous. But *marginal* funding — the next dollar of loan growth — got more expensive when the alternative yield was visible. That is how a 3.3 pp MMDA-vs-MMF gap shows up in loan officer surveys and in net interest margin compression even when headline deposit levels look calm.
-
-Institutional cash managers matter for market plumbing. When institutional MMF assets grow by trillions, overnight repo and Treasury bill markets deepen as absorption valves. When they shrink, the reverse can tighten funding. The 2026 stock is large enough that any future rapid reverse — a sudden deposit-rate war or a flight into duration — would move short-rate markets, not just fund marketing decks.
-
-## Historical context: from COVID cash to hike-era parking
-
-2019 YE MMFs at **$3.63T** were already a mature industry. COVID fiscal and monetary stimulus then flooded bank deposits; MMF totals rose more modestly into 2021 as yields collapsed toward zero and the opportunity cost of leaving cash in a checking account vanished. The regime change was 2022–23: policy rates ripped higher, MMF yields followed within weeks, and bank deposit pricing followed slowly. That is when AUM accelerated — **$4.79T** (2022) → **$5.92T** (2023) → **$6.85T** (2024) → **$7.75T** (2025 YE) → **$7.85T** (Jul 2026 weekly).
-
-The composition shift toward government funds is itself a post-2010 regulatory legacy. Reform after the financial crisis made prime funds less convenient for many investors; government funds became the default institutional cash sleeve. The hike cycle poured gasoline on that already-preferred wrapper. So the 2026 chart is not “speculation returned to prime” — it is “safe cash got paid.”
-
-## What would change the story
-
-A **sustained bank deposit-rate war** that closes the MMDA–MMF gap under 1 pp would slow inflows and could reverse some retail AUM. A **sharp Fed easing cycle** that drives taxable MMF yields toward 1% would shrink the opportunity cost of inertia — cash might stay put in funds out of habit, or rotate into short-duration bond products. A **regulatory shock** to MMF liquidity fees or gates could temporarily push cash back to insured deposits. A **Treasury bill shortage** that compresses government-fund yields relative to bank specials would flip relative pricing. None of those are in the Jul 2026 weekly snapshot — the snapshot still shows a wide gap and a rising stock.
-
-## Caveats and methodology
-
-- **Deposit path points outside May 2025 are estimated** from the FEDS Note narrative and H.8 trends; only the May 2025 ~$15T deposits excl. large time deposits figure is treated as disclosed in that note. MMF totals from ICI weekly and Fact Book year-ends are disclosed.
-- **Yield gap history before YE 2025** uses estimated anchors; the **3.9% vs 0.6%** YE 2025 comparison follows ICI Fact Book commentary and should not be read as a daily mark-to-market series.
-- **MMF share of the combined pile** depends on the deposit definition (excl. large time). Including large time deposits would shrink the MMF share; the FEDS Note’s definition is the relevant one for substitution analysis.
-- **2026 composition** is a mid-year weekly snapshot, not a year-end Fact Book totallevels can move week to week with bill supply and rate expectations.
-- **Retail vs institutional** is share-class reporting, not a perfect household-vs-corporate split; some household cash sits in institutional channels via advisers.
-
-## The shareable takeaway
-
-US money market funds hold **$7.85 trillion** — with **government funds at 82%** — and YE 2025 taxable yields still cleared bank money-market deposit accounts by about **3.3 percentage points**. Deposits excl. large time deposits stalled near **$15 trillion** while the MMF share of the combined cash pile climbed into the **low-30s**. The hiking cycle did not just raise loan rates; it relocated a multi-trillion-dollar cash stock into a yield-sensitive wrapper banks were slow to match.
-
-Related reading: US personal saving rate and [credit card APRs vs fed funds](/blog/consumer-finance-markets-research-2026).`,
+**Corrected December 23, 2026:** an earlier version said deposits had stalled near US$15 trillion, which was wrong, and compared yields we could not check.`,
     category: "Consumer Finance",
     themeId: "consumer-finance-markets",
-    imageUrl: "/images/consumer-finance-money-market-funds-vs-deposits-2026-hero.png",
-    imageAlt: "Dark navy chart of money market fund assets versus bank deposits",
+    imageUrl: "/images/consumer-finance-money-market-funds-vs-deposits-2026-v2-hero.png",
+    imageAlt: "Bar chart of money market fund assets and bank deposits",
     publishedAt: "2026-07-31T16:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
-    visualization: "money-market-funds-deposits",
-    layout: "canvas",
+    visualization: "money-market-funds-deposits",
   },
   {
     id: "commercial-aircraft-assembly",
@@ -11208,94 +11145,56 @@ Primary source: World Bank Migration and Development Brief 41 (December 2024) bl
     id: "phosphate-fertilizer-export",
     slug: "phosphate-fertilizer-export-dependence-2026",
     title:
-      "Charted: Morocco, China, and Saudi Arabia Control 67% of Phosphate Fertilizer Exports",
+      "Charted: Four Countries Supply 82% of Phosphate Fertilizer Exports",
     excerpt:
-      "Processed phosphate fertilizers — not just rock — are a seaborne chokepoint. TFI puts Morocco, China, and Saudi Arabia at 67% of MAP/DAP/TSP exports; add Russia and the top four clear ~82%. India's, Kenya's, and Brazil's DAP origins show which food systems sit downstream.",
-    content: `## The nutrient that has to arrive on a ship
+      "Morocco, China, Saudi Arabia and Russia dominate exports, and world shipments in 2024 were still 7% below 2021.",
+    content: `Four countries supplied **82%** of the world's exports of the main phosphate fertilizers: Morocco, China, Saudi Arabia and Russia. The figures come from The Fertilizer Institute (TFI), a U.S. industry group, and run through 2024.
 
-Phosphorus has no agricultural substitute. Farmers can stretch nitrogen with better timing and they can recycle some organic matter, but commercial grain systems still depend on **processed phosphate fertilizers** — chiefly **monoammonium phosphate (MAP)**, **diammonium phosphate (DAP)**, and **triple superphosphate (TSP)** — to replace what each harvest removes from soil. More than half of those finished products enter international trade. That is the chokepoint this post maps: **who exports the bags**, not who digs the rock.
+## Exports and production
 
-USGS mine and reserve tables show a related split: Morocco owns the geologic inventory, while China digs the most rock. This dashboard answers a different question — **which food systems depend on a short list of phosphate fertilizer exporters** — with shares from The Fertilizer Institute (TFI), corridor evidence from IFPRI, and trade-context from FAO and UN Comtrade patterns.
+| Country | Share of exports, % | Share of production, % |
+| --- | ---: | ---: |
+| Morocco | 30 | 14 |
+| China | 21 | 44 |
+| Saudi Arabia | 16 | 9 |
+| Russia | 15 | 9 |
+| United States | 4 | 8 |
 
-## Top-3 exporter share: 67%
+China produced far more than anyone else but exported less than Morocco.
 
-TFI's 2025 phosphorus brief ranks **22 exporting countries** for processed phosphates and finds a brutal concentration at the top:
+## Less on the market since 2021
 
-| Rank | Exporter | Export share | Production share |
-|---|---|---:|---:|
-| 1 | Morocco | **30%** | 14% |
-| 2 | China | **21%** | 44% |
-| 3 | Saudi Arabia | **16%** | 9% |
-| 4 | Russia | 15% | 9% |
-| 5 | United States | 4% | 8% |
-| — | Other | 14% | 16% |
+| Year | Exports compared with 2021, % |
+| --- | ---: |
+| 2022 | -18 |
+| 2023 | -10 |
+| 2024 | -7 |
 
-**Morocco + China + Saudi Arabia = 67% of world exports.** Add Russia and the **top four reach about 82%** — the same ballpark IFPRI cites when it says China, Morocco, Russia, and Saudi Arabia constitute roughly **80% of global DAP and MAP exports**. Production is also tight: TFI puts the **top five producers above 80%** of MAP/DAP/TSP output among roughly **30 producing countries**, with **China alone at 44%**.
+The comparison is in nutrient tons. China and Morocco together exported 1.9 million fewer metric tons of the two most traded products in 2024 than in 2021, although world production was 4% higher.
 
-The scatter and gap charts above make the asymmetry visible. **China produces far more than it exports** — a food-security state that keeps nutrient tons at home when domestic rice and maize affordability stays tight. **Morocco and Saudi Arabia export well above their production shares** — they are the seaborne swing suppliers when Chinese licensing bites.
+## Where U.S. imports came from, 2024
 
-## China closed the tap; the rest did not refill it
+| Supplier | Share of U.S. phosphate imports, % |
+| --- | ---: |
+| Saudi Arabia | 38 |
+| Israel | 13 |
+| Mexico | 12 |
+| Jordan | 9 |
+| Egypt | 6 |
 
-IFPRI's March 2025 review is blunt about the 2021–2024 shock path. China exported an average of about **9 million metric tons** of ammoniated phosphates in 2019–2020, hit a record **10 Mt in 2021**, then used export restrictions and licensing to prioritize the domestic market. By **2024**, Chinese exports were only **6.6 Mt** — roughly a **one-third cut** from the peak.
+## Source
 
-Russia and Saudi Arabia were already near capacity; IFPRI expects little volume relief until new plants arrive around **2027–2028**. Morocco raised exports after 2022, but gradually, and diverted more of its processed mix into **TSP**, which many DAP/MAP-habituated farmers treat as a second-best product. The stacked area in the dashboard shows the shape of that story: China's band shrinks after 2021; peers inch up without restoring the old seaborne surplus.
+The Fertilizer Institute, [phosphorus market summary](https://www.tfi.org/wp-content/uploads/2025/10/phosphorus-one-pager-1.pdf).
 
-FAO's fertilizer focus note puts global phosphate trade near **30.4 Mt in 2023** — a rebound of about 1 Mt year-over-year, yet still **more than 4 Mt below 2021**. TFI adds that **2024 processed-phosphate exports were about 7% below 2021** even though **global production exceeded 2021 by roughly 4%**. Tons were made. They were not all allowed onto the water.
-
-## Which food systems sit downstream
-
-Export concentration becomes a food-system risk only when importers cannot diversify origins. IFPRI's corridor work shows how thin that diversification often is:
-
-- **India (2023 DAP):** China about **39%**, Saudi Arabia ~18%, Morocco ~13%, Russia ~10%. China's share of Indian DAP swung from **19% in 2022 to 39% in 2023** as licensing eased — proof that New Delhi's planting calendar still tracks Beijing's permit desk.
-- **Brazil (2023 DAP):** a more plural mix, but still dominated by Morocco, Russia, and China (China alone ~**20%**, down from 27% in 2021 and up from 14% in 2022). Stocks looked healthier than in South Asia, yet much of the inventory was high-priced material that deterred farmer purchases.
-- **Kenya (2023 DAP):** a **two-origin market** — Saudi Arabia **83%**, Morocco **17%**. Russia held an 11% share in 2021 and then disappeared. That is not a contestable commodity market; it is a bilateral logistics relationship.
-- **European Union:** Morocco remains the primary origin, with Russia still material because fertilizers were exempted from EU sanctions — a political carve-out that keeps European phosphorus exposed to a sanctioned-state exporter.
-
-Toggle the **Food-system importers** lens above to see origin donuts and single-origin dominance bars. The pattern repeats: large agrarian importers do not face "the world phosphate market." They face **two to four state-linked supply systems**.
-
-## Rock chokepoint vs fertilizer chokepoint
-
-Readers who know the USGS rock table sometimes assume fertilizer trade mirrors mine ranks. It does not. China's **44% production / 21% export** split is the clearest proof: the largest processor can starve the seaborne market while still running plants. Morocco's **14% production / 30% export** split is the mirror: OCP's integrated system is built to ship. Saudi Arabia punches similarly above its production weight.
-
- Rock reserves answer "who owns the century." Fertilizer exports answer "who can cancel next season's application rates in India, Kenya, or Bangladesh." The same molecule; different binding constraint.
-
-For another physical chokepoint with a dig-versus-process split, see [copper mine vs refinery geography](/blog/copper-mine-vs-refinery-geography-2026). For a one-country mine monopoly in battery anodes, see [natural graphite](/blog/natural-graphite-mine-concentration-2024). Phosphate fertilizer is closer to copper's midstream logic than to graphite's mine monopoly — except the "midstream" here is acidulation and ammoniation of rock into MAP/DAP, and the customers are food systems rather than cable mills.
-
-## Prices, affordability, and the slow yield risk
-
-All fertilizer prices fell from 2022 peaks, but IFPRI notes phosphate remains roughly **double** early-2020 levels while urea is closer to **1.5×**. Affordability — phosphate cost relative to crop prices — deteriorated because crop prices retreated faster than phosphate. IFA's November 2024 update revised phosphate demand growth down for 2024–2025 versus earlier forecasts.
-
-The failure mode is slow. Skipping nitrogen shows up in the next harvest. Skipping phosphate can look fine for a season or two because soils buffer phosphorus — until they do not. IFPRI flags historical-low stocks in major markets by end-2024 and DAP scarcity protests during Indian sowing windows. Sub-Saharan application rates start low; Kenya still saw phosphate use contract about **42%** over 2020–2022. The global calorie system can absorb a one-year skim. A multi-year skim is how you bake lower yields into food prices.
-
-## Who is exposed, who benefits, what would change the story
-
-**Exposed:** South Asian and East African DAP buyers with two-to-four origin lists; any importer that treated 2019–2020 Chinese export volumes as a permanent feature of the market; US growers facing AD/CVD duties on Moroccan and Russian phosphates since 2019 that shifted imports toward costlier origins while domestic Florida plants took hurricane hits.
-
-**Relative beneficiaries under current geography:** Morocco/OCP as the scalable seaborne alternative; Saudi and Russian exporters running near capacity into a short market; traders who can arbitrate TSP versus DAP acceptance.
-
-**What would change the story:** Chinese licensing that returns exports toward the **9–10 Mt** band; greenfield capacity in Saudi Arabia, Morocco, and elsewhere that IFPRI dates to **2027–2028**; a lasting shift in farmer acceptance of TSP/NPKs; or phosphorus recycling at a scale that actually dents primary MAP/DAP demand — still small relative to tens of millions of nutrient tons.
-
-## Caveats
-
-- **Export and production shares are TFI aggregates for MAP/DAP/TSP**, not USGS phosphate-rock mine shares; do not mix the two tables.
-- **China export Mt figures are IFPRI-reported ammoniated phosphate exports**; product definitions can differ slightly from TFI share denominators.
-- **Importer corridor percentages** are IFPRI DAP-origin shares for cited years; Bangladesh is an illustrative South Asian pattern, not a primary IFPRI table reprint.
-- **Stacked volume history** anchors IFPRI's China 10→6.6 Mt path and interpolates peer volumes for visualization — treat peer Mt as approximate, not customs microdata.
-- **UN Comtrade HS codes** for phosphatic fertilizers fragment across DAP, MAP, and other headings; we use secondary research syntheses rather than a raw Comtrade scrape for headline shares.
-- **Western Sahara / Morocco** reporting conventions in rock statistics can differ from fertilizer-brand export statistics; TFI exporter shares follow commercial trade practice.
-
-## Methodology
-
-Headline top-3 and top-4 export shares and production shares: TFI Phosphorus/phosphate one-pager (2025). China export volumes 2019–2024 and qualitative capacity notes: IFPRI (March 2025). Importer DAP origin shares for India, Brazil, Kenya, and EU context: IFPRI fertilizer-trade analyses (2021–2023 updates). Global phosphate trade tonnage: FAO Focus on Fertilizers. Dashboard gaps and scatter positions are derived from the disclosed TFI share pairs. This post is about **processed fertilizer trade dependence**; rock geology remains covered in the linked USGS-based companion.
-
-**Unlike our helium supply concentration map — a two-country industrial-gas bottleneck — phosphate fertilizer exports are a four-country food-system bottleneck whose binding constraint is often an export license, not a depleted mine.**`,
+**Corrected December 23, 2026:** we removed a volume history that was partly interpolated and contradicted its source, and import shares for other countries that we could not check.`,
     category: "Global Systems",
     themeId: "chokepoint-commodities",
     imageUrl:
-      "/images/global-systems-phosphate-fertilizer-export-dependence-2026-hero.png",
+      "/images/global-systems-phosphate-fertilizer-export-dependence-2026-v2-hero.png",
     imageAlt:
-      "Dark navy data-viz hero of phosphate fertilizer export routes dominated by Morocco, China, and Saudi Arabia with a 67% top-3 callout",
+      "Bar chart of phosphate fertilizer export and production shares by country",
     publishedAt: "2026-07-31T10:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "phosphate-fertilizer-export",
     layout: "default",
@@ -11503,158 +11402,93 @@ All reserve levels, trust fund ratios, depletion years, and payable percentages 
   {
     id: "goldman-sachs-ai-capex",
     slug: "goldman-sachs-ai-capex-chips-data-centers-2027-2028",
-    title: "Charted: Goldman Sachs Puts 2027 AI Capex at $961B — Chips and Data Centers",
+    title: "Charted: A Goldman Sachs Scenario Puts AI Spending at $1 Trillion in 2027",
     excerpt:
-      "Goldman's Tracking Trillions model: $661B on compute and $300B on data centers in 2027, rising to $808B and $353B in 2028. A scenario framework — not a forecast — but the clearest public split of the AI build-out.",
-    content: `## The direct answer from Goldman
+      "The baseline has $661 billion for computing hardware, $300 billion for data centers and $50 billion for power in 2027. It is a scenario, not a forecast.",
+    content: `In April 2026 the Goldman Sachs Global Institute published a baseline scenario with **$961 billion** of spending on computing hardware and data centers in 2027, and **$1,011 billion** including power.
 
-Goldman Sachs Global Institute published the most detailed public breakdown of global AI infrastructure spending in **[Tracking Trillions: The Assumptions Shaping the Scale of the AI Build-Out](https://www.goldmansachs.com/insights/articles/tracking-trillions-the-assumptions-shaping-scale-of-the-ai-build-out)** (April 2026, authors George Lee and Lucas Greenbaum).
+It is a scenario, not a forecast, and the authors say it is not a product of Goldman Sachs Global Investment Research.
 
-The interactive chart above maps their baseline scenario model. For the years most investors ask about:
+## The baseline, 2026 to 2031
 
-| Year | Compute / chips | Data centers | Chips + DC | Total incl. power |
-|------|-----------------|--------------|------------|-------------------|
-| **2027** | **$661B** | **$300B** | **$961B** | **$1,011B** |
-| **2028** | **$808B** | **$353B** | **$1,161B** | **$1,220B** |
+| US$ billion | Compute | Data centers | Power | Total |
+| --- | ---: | ---: | ---: | ---: |
+| 2026 | 494 | 232 | 39 | 765 |
+| 2027 | 661 | 300 | 50 | 1,011 |
+| 2028 | 808 | 353 | 59 | 1,220 |
+| 2029 | 934 | 393 | 65 | 1,392 |
+| 2030 | 1,073 | 433 | 72 | 1,579 |
+| 2031 | 1,127 | 436 | 73 | 1,636 |
 
-"Compute" is accelerators and systems (GPUs and ASICs including node costs) — the closest line to **chips**. "Data centers" is shell, cooling, and fit-out at a baseline **$15M per MW**. Power generation is reported separately and remains small relative to the other two layers.
+Over the six years the total is **$7.6 trillion**. Figures are rounded, so a row may not add up exactly.
 
-## Not a forecast — read the disclaimer first
+"Compute" means processors and the systems built around them. "Data centers" means the buildings, cooling and fit-out.
 
-Goldman is explicit that this is **not a house forecast**. The report describes itself as a *scenario-based framework* to explore how infrastructure assumptions affect aggregate capital requirements. The disclaimer states it was prepared by the **Goldman Sachs Global Institute** and **is not a product of Goldman Sachs Global Investment Research**.
+## The cost of a data center changes the answer
 
-That distinction matters because a different Goldman number circulates constantly: **~$1.14 trillion in hyperscaler capex for 2027** (Investment Research base case, strategist Ryan Hammond, June 2026). That figure is **narrower** — hyperscaler spending only, not all-in global AI infrastructure. Street consensus on hyperscaler capex sits near **$920B**. Do not mix the scopes.
+The baseline assumes $15 million per megawatt (MW). The report shows what other costs would mean for the data center line.
 
-## What drives the data center line
+| Cost assumption | 2027, US$ billion | 2028, US$ billion |
+| --- | ---: | ---: |
+| $11M per MW | 220 | 259 |
+| $13M per MW | 260 | 306 |
+| $15M per MW | 300 | 353 |
+| $17M per MW | 340 | 400 |
+| $19M per MW | 380 | 447 |
 
-The data center capex figure is the most assumption-sensitive piece. Goldman's baseline uses **$15M/MW**. Legacy hyperscale cloud was built around **$10M/MW**; next-generation AI facilities are running **$15–20M/MW** with upside as density and redundancy rise.
+Other baseline assumptions include a 75% NVIDIA share of compute spending.
 
-At **$11M/MW**, 2027 data center capex drops to **$220B** and 2028 to **$259B**. At **$19M/MW**, those rise to **$380B** and **$447B**. The compute line is unchanged — only the facility cost assumption moves.
+## Source
 
-## Cumulative build-out: $7.6 trillion
+George Lee and Lucas Greenbaum, [Tracking Trillions: The Assumptions Shaping the Scale of the AI Build-Out](https://www.goldmansachs.com/insights/articles/tracking-trillions-the-assumptions-shaping-scale-of-the-ai-build-out), Goldman Sachs Global Institute, April 2026.
 
-Across **2026–2031**, the baseline model totals:
-
-- **$5.1T** compute
-- **$2.1T** data centers
-- **$358B** power
-- **$7.6T** all-in
-
-Compute alone crosses **$1T annually by 2030** ($1,073B) in the baseline path.
-
-## Chip stack: top-down model vs bottom-up checks
-
-Tracking Trillions does **not** roll compute into a single semiconductor industry revenue forecast. Global Institute builds the **$661B / $808B** compute lines top-down from accelerator shipments; equity research sizes suppliers separately. Those bottom-up figures — Broadcom AI silicon, HBM, MediaTek ASICs, TSMC capex — are in the **chip & component table** in the chart above, not in the main scenario model.
-
-Worth noting outside that table: Goldman **raised its 2027 HBM market estimate from $75B to $116B**, a signal that memory is tightening faster than earlier assumptions.
-
-## What actually moves the total
-
-Goldman ranks four assumptions as decisive:
-
-1. **Economic useful life of AI silicon** — does not change annual compute capex but swings implied depreciation by hundreds of billions
-2. **Data center cost per MW** — the biggest lever on the facility line
-3. **Chip and architecture mix**
-4. **Elongation from power, labor, and equipment bottlenecks**
-
-It argues three widely debated factors — training vs inference mix, per-chip memory growth, and behind-the-meter vs grid power — affect returns and value distribution but **do not materially change aggregate capital required**.
-
-## Methodology
-
-All figures from Goldman Sachs Global Institute, **Tracking Trillions** (April 2026). Baseline assumptions: NVIDIA forward data center revenue estimates (March 3, 2026), 75% NVIDIA share of compute, VR200 at $80.5K/GPU and 3,000W, $15M/MW data center cost, $2,500/kW new power, PUE 1.2, 15–30% brownfield space exclusion rising through 2031. Hyperscaler cross-check figures from GS Investment Research via public reporting, June 2026. Chip/component rows in the dashboard from GS equity research (Broadcom, MediaTek, TSMC) and Lee/Schneider memory research, 2026.
-
-**Primary source:** [Tracking Trillions: The Assumptions Shaping the Scale of the AI Build-Out](https://www.goldmansachs.com/insights/articles/tracking-trillions-the-assumptions-shaping-scale-of-the-ai-build-out)`,
+**Corrected December 23, 2026:** we removed a table of supplier estimates and a comparison with other forecasts that we could not check.`,
     category: "Technology",
-    imageUrl: "/images/technology-goldman-sachs-ai-capex-hero.png",
+    imageUrl: "/images/technology-goldman-sachs-ai-capex-chips-data-centers-2027-2028-v2-hero.png",
     imageAlt:
-      "Goldman Sachs AI capex forecast 2027 2028 — stacked bar chart of compute chips and data center spending on dark navy background",
+      "Stacked scenario of AI spending on compute, data centers and power",
     publishedAt: "2026-07-28T22:30:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
-    visualization: "goldman-sachs-ai-capex",
-    layout: "canvas",
+    visualization: "goldman-sachs-ai-capex",
   },
   {
     id: "last-mile-delivery-robotics",
     slug: "global-last-mile-delivery-robotics-2026",
-    title: "Charted: 60,000 Delivery Robots — and China Owns 88% of Them",
+    title: "Charted: Two Companies Run Nine in Ten of China's Driverless Delivery Vehicles",
     excerpt:
-      "Neolix and Zelos operate 45,000 road-legal robovans while Starship, Serve, and Coco fight over 7,500 sidewalk bots. The global last-mile robotics race looks nothing like Western headlines suggest.",
-    content: `## Two industries, one label
+      "Zelos had 25,000 and Neolix 17,000 of about 47,000 vehicles in the first quarter of 2026.",
+    content: `China had about **47,000** driverless delivery vehicles in the first quarter of 2026, up from around 10,000 in 2024. **Two companies** accounted for nine in ten of them.
 
-Western coverage frames last-mile delivery robotics as a race between **Starship**, **Serve Robotics**, and **Coco** — each operating 1,000–3,000 sidewalk bots in US and European cities. That story is real, but it describes a **rounding error** in the global fleet.
+## Who runs them
 
-The interactive chart above tracks **12 operators** with disclosed fleet counts totaling **~60,600 vehicles** as of July 2026. **Chinese robovans** — road-legal vans carrying 200–500 kg for parcel carriers — account for **~53,000 units (88%)**. The entire sidewalk-class fleet worldwide is **~7,600**.
+| Company | Vehicles in operation | Share, % |
+| --- | ---: | ---: |
+| Zelos | 25,000 | 53.2 |
+| Neolix | 17,000 | 36.2 |
+| All others | about 5,000 | 10.6 |
 
-**Neolix** alone fields **25,000+ vehicles** across 300 cities. **Zelos** (merged with Alibaba's Cainiao AV unit in January 2026) operates **20,000+**. Together they outnumber every Western sidewalk operator combined by roughly **six to one**.
+The figures for all others are what remains after subtracting the two leaders.
 
-## Why China chose a bigger vehicle
+## How fast it grew
 
-The Chinese winners skipped the sidewalk entirely. Instead of 10 kg of takeout for consumers, they built **road-legal vans** for **B2B parcel contracts** with SF Express, China Post, JD Logistics, and DiDi Freight.
+The fleet was more than four times larger than in 2024. More than 100 cities allowed these vehicles on public roads. Soochow Securities, a Chinese brokerage, projected more than 100,000 by the end of 2026. That is a projection, not a count.
 
-That choice changes the economics:
+These are road vehicles. They are not the small sidewalk robots used in some U.S. cities, and we found no count that puts the two on the same basis.
 
-- **Route density** — one van replaces dozens of sidewalk trips
-- **Revenue per vehicle** — B2B parcel fees dwarf per-delivery food commissions
-- **Regulatory path** — ~300 Chinese cities had unmanned-vehicle frameworks by February 2026
+## Source
 
-Neolix reported **~$140M revenue** in FY2025 and monthly profitability in H1'25. Zelos signed a **7,000-unit order** with China Post. Serve Robotics — the only listed Western pure-play — guided **$26M revenue** on **~2,000 deployed bots**.
+China Daily, [report citing the China Communications and Transportation Association](https://global.chinadaily.com.cn/a/202606/15/WS6a2f5a94a310986e2b45ff05.html), June 15, 2026.
 
-## The Western sidewalk story
-
-Sidewalk-class operators are not idle. **Starship** claims **3,000+ robots** across 300 service areas and says it is profitable. **Serve** is public on Nasdaq (SERV) with **812 daily-active robots** averaging Q1 2026. **Coco** targets **10,000 units** with a **1,000/month production** goal after an **$80M round** in June 2025.
-
-But capital markets have soured. Serve fell from an **$18.64** 52-week high to roughly **$4.81** — a **~$372M market cap** — even as revenue grew **578% year over year**. Investors price the gap between fleet size and revenue: roughly **$13,000 annual revenue per robot**.
-
-## Platforms hold the leverage
-
-Almost no Western operator owns its customer. **Uber Eats** runs Serve, Coco, Cartken, Avride, and historically Nuro. **DoorDash** runs both Coco and Serve. Multi-sourcing is deliberate — it caps per-order pricing and means **no robot vendor can hold a platform hostage**.
-
-Barclays sizes the profit unlocked for delivery platforms at roughly **$16B per year**. ABI Research puts robotic last-mile **revenue** at only **~$260M in 2025** growing to **$1.74B by 2032**. The value accrues to platforms, not robot builders.
-
-## Consolidation and the graveyard
-
-The sector is consolidating fast:
-
-- **Alibaba's Cainiao** folded its AV unit into **Zelos** (Jan 2026)
-- **Amazon** bought **RIVR** (Mar 2026), re-entering delivery robotics 3.5 years after killing Scout
-- **Serve** acquired **Vayu Robotics** and **Diligent Robotics** (hospital bots)
-- **Grab** bought **Infermove/Carri** for Singapore's Punggol testbed (late 2026)
-
-**23 companies** that appear on "top robotics startup" lists are now **acquired, dead, or repositioned** — including programs from **Amazon, FedEx, Waymo, and Alibaba**. Sidewalk-robot VC funding collapsed from **~$1.09B in 2021** to **~$86M in 2025** (Tracxn).
-
-## Where robots actually deploy
-
-City-level counts are rarely published. The best-documented deployments:
-
-| City | Robots | Operators |
-|------|--------|-----------|
-| Qingdao | 1,200 | Neolix |
-| Los Angeles | 800 | Serve, Coco |
-| Shenzhen | 432 | Neolix, MINIEYE, White Rhino |
-| Abu Dhabi | ~300 | Neolix, Zelos |
-| Tokyo | 24 | Rakuten, Panasonic, LOMBY |
-
-Japan remains **demo-scale** — Rakuten's **10 robots** in Chuo Ward is the largest disclosed fleet. Korea is the only APAC market outside China with genuine commercial consumer robot delivery via **Yogiyo/Neubility** and **Baemin/Dilly**.
-
-## What to watch
-
-- **Neolix HK IPO** — targeting 2026 at a **$10–15B** analyst corridor
-- **Serve unit economics** — can revenue per robot close the gap with Chinese robovans?
-- **Chicago pilot expiry** — May 2027; one alderman froze expansion after **83.7%** ward opposition
-- **UK legislation** — Starship says it would place **10,000+ robots** and build a UK factory if pavement law is clarified
-- **Grab/Carri Singapore testbed** — eight-operator government program launching late 2026
-
-## Methodology
-
-Fleet counts from company press releases, SEC filings (Serve), Estonian Business Register (Starship subsidiary), and trade press (Caixin, 36Kr, SCMP, TechCrunch) as of **28 July 2026**. Sidewalk class = 10–30 kg PDDs; robovan class = 200–500 kg road-legal vehicles. Drone delivery and indoor-only robots excluded. City counts mix disclosed figures and allocations from company totals (±40% where estimated). Revenue in USD; Chinese figures converted at approximate prevailing rates where cited in RMB.`,
+**Rewritten December 23, 2026:** an earlier version gave a worldwide total and company fleets that we could not trace to a source, and that did not agree with the national figure.`,
     category: "Technology",
-    imageUrl: "/images/technology-last-mile-delivery-robotics-hero.png",
+    imageUrl: "/images/technology-global-last-mile-delivery-robotics-2026-v2-hero.png",
     imageAlt:
-      "Global last-mile delivery robotics fleet comparison — Chinese robovans dwarf Western sidewalk robots on a dark navy data visualization",
+      "Bar chart of driverless delivery vehicles in China by company",
     publishedAt: "2026-07-28T20:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
-    visualization: "last-mile-delivery-robotics",
-    layout: "canvas",
+    visualization: "last-mile-delivery-robotics",
   },
   {
     id: "china-fiscal-revenue",
@@ -11772,228 +11606,101 @@ Leadership roster compiled from CRS IF12505 (Apr 2026), 20th Central Committee p
   {
     id: "ai-data-centers",
     slug: "global-ai-data-center-build-tracker",
-    title: "Mapped: The Global AI Data Center Boom — 107 Megaprojects Racing for Power",
-    excerpt:
-      "Stargate, Meta Hyperion, xAI Colossus, and 100+ more — every major AI data center build tracked by site, country, cost, IT load, and completion timeline.",
-    content: `## The terawatt arms race
-
-Hyperscalers and neoclouds are building AI infrastructure faster than the grid can keep up. OpenAI's **Stargate** program alone spans multiple gigawatt-scale campuses across Texas, Michigan, and the UAE. Meta is planning **5 GW at Hyperion** in Louisiana. xAI's **Colossus** campuses in Memphis and Mississippi are already live while Colossus 3 ramps in 2026.
-
-The interactive tracker above maps **107 publicly announced AI-focused sites** across seven regions — from 38 MW in Lagos to 15 GW in China's national AI grid program. Filter by region and status, sort by IT load or estimated cost, and explore regional share in the charts.
-
-## North America dominates planned load
-
-The US and Canada account for the bulk of tracked megawatt capacity: Stargate, Fairwater, Project Rainier, Meta Prometheus/Hyperion, CoreWeave, Crusoe, and dozens of greenfield gigasites in Wyoming, Utah, and Indiana. BloombergNEF counted **~16 GW under construction in the US alone** as of late 2025 — this tracker captures the named projects driving that figure.
-
-## Power is the product
-
-Annual energy in the table assumes **90% capacity factor** on disclosed IT load (MW × 8,760 hours × 0.9). A single 1 GW campus can draw nearly **8 TWh per year** — comparable to a small country's electricity consumption. That is why developers are signing nuclear PPAs, building behind-the-meter gas, and siting in Malaysia, India, and Poland where grid queues are shorter.
-
-## Cost estimates are messy
-
-Disclosed capex ranges from **$720M** (Ascenty São Paulo) to **$400B** (Stargate program-level). Many rows show "Part of …" or "Undisclosed" because hyperscalers bundle shell, power, and GPU fit-out differently. The cost rollup chart sums only rows with parseable dollar figures — umbrella programs are excluded to avoid double counting.
-
-## What to watch
-
-- **2026 completions:** Stargate Abilene, Fairwater Wisconsin, AWS Rainier phases, and dozens of neocloud halls targeting H2 2026
-- **Grid bottlenecks:** Tokyo and Seoul queues stretch 7–10 years — pushing builds to Southeast Asia and the Middle East
-- **China's parallel build:** NDRC's **$295B** national AI infrastructure program targets 15 GW across Guizhou, Inner Mongolia, and Ningxia hubs
-
-## Methodology
-
-Site list compiled from public announcements, SEC filings, press releases, and industry trackers (BNEF, McKinsey/JLL) as of **June 2026**. IT load figures reflect developer-disclosed peak capacity, not always energization dates. Status: Operational, Partially Live, Under Construction, or Planned. This is not exhaustive of every colocation or enterprise facility globally.`,
+    title: "Withdrawn: AI data center tracker",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Technology",
-    imageUrl: "/images/technology-ai-data-centers-hero.png",
-    imageAlt: "107 AI megaprojects — the global race for terawatts of data center power",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-07-05T23:30:00Z",
-    featured: true,
-    visualization: "ai-data-centers",
-    layout: "canvas",
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "No site in the tracker had a source link, some capacity was counted twice, and the totals could not be traced.",
+    },
   },
   {
     id: "ai-packaging-bottleneck",
     slug: "ai-gpu-packaging-memory-bottleneck-2025",
-    title: "Charted: The Real AI GPU Bottleneck — HBM Memory & CoWoS Packaging, Not 3nm Fabs",
+    title: "Charted: AI's Memory and Packaging Supply Runs Through Very Few Firms",
     excerpt:
-      "TSMC CoWoS is sold out through 2026 while HBM hits $46.7B — SK hynix, Amkor, and OSAT partners matter more than another fab line. 27 sourced supply-chain records across capacity, demand, and allocation.",
-    content: `## The bottleneck moved downstream
+      "Three companies make high-bandwidth memory, with SK hynix forecast at 52.3% of the market in 2025.",
+    content: `AI processors need two things that few firms can supply: high-bandwidth memory (HBM) and advanced packaging that joins the memory to the processor. For 2025, the research firm TrendForce forecast that **SK hynix** would hold **52.3%** of the HBM market.
 
-Headlines still obsess over **3nm and 2nm wafer capacity** at TSMC and Samsung. But in 2025 the binding constraint on AI accelerator shipments shifted to **two packaging layers**: **High Bandwidth Memory (HBM)** stacked beside the GPU die, and **CoWoS** (Chip-on-Wafer-on-Substrate) — the only production-proven 2.5D integration technology that wires them together.
+## Memory
 
-TSMC Chairman C.C. Wei said CoWoS was **sold out through 2025 and into 2026**. Every NVIDIA Blackwell, AMD MI300, and Google TPU needs both a CoWoS slot and an HBM allocation. Without both, a finished AI GPU cannot ship — no matter how many front-end wafers exist.
+| HBM market share, 2025 forecast | Share, % |
+| --- | ---: |
+| SK hynix | 52.3 |
+| Samsung | 28.7 |
+| Micron | 19.0 |
 
-The interactive chart above tracks **27 sourced supply-chain records** across HBM vendors, CoWoS capacity, customer allocations, and OSAT outsourcing.
+These were forecasts made in August 2025, not final results. TrendForce put Samsung's share the year before at 41%.
 
-## HBM: a $46.7B market sold out
+One customer provided about 27% of SK hynix's total revenue in the first half of 2025. The company did not name it; industry sources pointed to NVIDIA.
 
-TrendForce projects the global HBM market reaches **$46.7 billion in 2025** — up **156%** from $18.2B in 2024. HBM will account for **34% of total DRAM revenue** and **85% of HBM shipments will be HBM3E**, driven by NVIDIA Blackwell.
+## Packaging
 
-The supplier hierarchy is stark:
+TSMC's main packaging method for AI chips is called CoWoS. In June 2026, TrendForce relayed a Taiwanese newspaper report that demand exceeded supply by about **20%**, and that the gap could narrow to about **10%** by the end of 2026.
 
-- **SK hynix — 52.3%** HBM market share (TrendForce, Aug 2025); sold out for 2025, taking 2026 orders
-- **Samsung — 28.7%**; down from 41% as 12-hi HBM3E NVIDIA verification lagged
-- **Micron — 19.0%**; ramping Idaho and Malaysia lines toward 20–25% share
+The same report said TSMC's monthly capacity could reach 120,000 to 140,000 wafers in 2026, with another 50,000 to 60,000 from other packaging firms. These are analysts' estimates.
 
-NVIDIA alone drove an estimated **27% of SK hynix total revenue** in 1H25 — more than any other customer in the company's history. BofA forecasts HBM TAM reaches **$54.6B in 2026** (+58% YoY).
+## Sources
 
-## CoWoS: capacity doubles, demand triples
+TrendForce, [HBM shares and SK hynix's largest customer](https://www.trendforce.com/news/2025/08/18/news-nvidia-reportedly-drives-27-of-sk-hynix-revenue-in-1h25-cementing-ai-chip-partnership), August 2025, and [the CoWoS supply gap](https://www.trendforce.com/news/2026/06/15/news-tsmc-cowos-supply-demand-gap-reportedly-seen-narrowing-from-20-to-10-by-end-2026-as-capacity-expands), June 2026.
 
-TSMC expanded CoWoS from roughly **37,500 wpm at end-2024** to a target of **75,000 wpm by end-2025** — nearly doubling output via AP8 (ex-Innolux) and Taichung lines. The 2026 target: **120,000–130,000 wpm**.
-
-Yet demand outruns supply:
-
-| Year | CoWoS demand | TSMC capacity (annualized) |
-|------|-------------|---------------------------|
-| 2024 | ~370K wafers | ~450K wafers |
-| 2025 | ~670K wafers | ~900K wafers |
-| 2026 | ~1.0M wafers | ~1.5M wafers (target) |
-
-Even at the 2026 capacity target, lines stay **fully booked** with **52–78 week lead times**. Capacity growth ≠ availability when demand grows faster.
-
-## Who gets the slots?
-
-**NVIDIA** dominates allocation: an estimated **400,000 CoWoS wafers in 2025** (~60% of TSMC output), rising to **700,000 in 2026** as Blackwell Ultra and Vera Rubin ramp. The remainder is split among AMD (~55K), Google (~80K rising to 240K target), Broadcom custom ASICs (~40K), and Marvell.
-
-Google's TPU v7 push illustrates the squeeze: target demand of **240,000 wafers in 2026**, but GlobalSemiResearch estimates TSMC can deliver only **150,000–180,000** — enough for ~3.2M TPUs against a ~6M unit goal.
-
-## OSAT: TSMC's relief valve
-
-TSMC is outsourcing a growing share of CoWoS workload to OSAT partners:
-
-- **Amkor — 180,000–190,000 wafers/yr** (2026), Arizona and Vietnam
-- **SPIL/ASE — 60,000–80,000 wafers/yr** (2026), Taiwan
-- **Combined OSAT — 240,000–270,000 wafers/yr**
-
-NVIDIA reportedly outsources **50% of CoWoS in 2025** and **70–80% in 2026** as CoWoS-L complexity rises. OSAT is not a full substitute — TSMC retains CoWoS-L with silicon bridge interposers — but it relieves CoWoS-S substrate bottlenecks.
-
-## Why this is not a fab problem
-
-Leading-edge **N2 and A16 nodes** at TSMC are also tight, but the queue mechanics differ. Fab capacity expands on predictable cadences; CoWoS requires **specialized cleanroom bays, interposer fabs, and substrate supply chains** that cannot be cloned in 12 months. HBM needs **TSV drilling, stacking, and logic-die proximity** that conventional DRAM lines cannot produce.
-
-The compound constraint: a single B200 module needs **~192GB HBM3E** (8 stacks × 24GB) **and** a CoWoS-L package **and** a reticle-limited 4NP logic die. Missing any one component zeros the shipment.
-
-## What to watch in 2025–2026
-
-- **HBM4 qualification** for NVIDIA Vera Rubin — SK hynix and Samsung both qualified by mid-2026
-- **CoWoS-L to CoPoS transition** — TSMC's next-gen panel-level packaging for 2027+
-- **Amkor Arizona ramp** — first major US advanced-packaging volume for AI chips
-- **Samsung HBM recovery** — whether 12-hi HBM3E share recovers or Micron takes slot 3 permanently
-- **Custom ASIC HBM demand** — Goldman projects +82% YoY for ASIC-attached HBM, diversifying beyond NVIDIA
-- **CoWoS pricing** — packaging BOM reportedly +20% on AI accelerator builds in 2026
-
-## Methodology
-
-Supply-chain records compiled from **TrendForce** (HBM market sizing, supplier share, CoWoS capacity), **TSMC investor disclosures** (C.C. Wei, Jun He), **SK hynix** investor materials, **Silicon Analysts** CoWoS capacity tracker, and **GlobalSemiResearch** customer allocation estimates. Primary data year **2025**; 2026 figures are publicly sourced forecasts and capacity targets, not realized output. CoWoS capacity in wafer starts per month (wpm); annual demand in wafers per year. HBM market share figures are TrendForce revenue-based estimates (Aug 2025). OSAT outsourcing figures trace to GlobalSemiResearch sell-side models — medium confidence, single-source. This dataset tracks the packaging/memory bottleneck specifically; it does not include leading-edge fab utilization or substrate (ABF) supply, which are separate constraints.`,
+**Corrected December 23, 2026:** an earlier version presented forecasts as results, said CoWoS demand had tripled although its own table did not show that, and included market sizes we could not trace.`,
     category: "Technology",
-    imageUrl: "/images/technology-ai-packaging-bottleneck-hero.png",
+    imageUrl: "/images/technology-ai-gpu-packaging-memory-bottleneck-2025-v2-hero.png",
     imageAlt:
-      "HBM memory stacks and CoWoS packaging wafer — the binding AI GPU supply-chain bottleneck beyond 3nm fabs",
+      "Bar chart of high-bandwidth memory market share by company",
     publishedAt: "2026-07-11T00:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
-    visualization: "ai-packaging-bottleneck",
-    layout: "canvas",
+    visualization: "ai-packaging-bottleneck",
   },
   {
     id: "ai-token-consumption",
     slug: "major-ai-brands-token-consumption-2022-2026",
     title:
-      "Charted: Chinese Models Now Process More AI Tokens Than American Ones (Updated November 2026)",
+      "Charted: Google's Model APIs Went From 7 Billion to 32 Billion Tokens a Minute",
     excerpt:
-      "19 providers, 836 records, refreshed November 16. China's national count now tops 500 trillion tokens a day, Google's API is running at about 46 trillion tokens a day, and the gap between what companies claim and what the market pays for is still the real story.",
-    content: `## November 2026 update: what changed since June
+      "Direct API use of Google's own models rose more than fourfold in a year, according to its quarterly statements.",
+    content: `Google says customers using its own models through its programming interfaces (APIs) now send and receive **nearly 32 billion tokens per minute**. A year earlier the figure was 7 billion.
 
-This piece was first published on July 10 and refreshed on November 16 with every new disclosure we could verify. The model below still ends in June 2026: apart from Google, no provider has published a comparable figure since, and extrapolating the other eighteen would mean inventing data. The new evidence sits on top of it instead.
+A token is a small piece of text, often part of a word. It is how AI services measure use.
 
-- **China's national count now tops 500 trillion tokens a day.** It was reported as of June 2026 ([TechNode](https://technode.com/2026/08/28/chinas-daily-ai-token-usage-tops-500-trillion-as-compute-demand-grows/), citing CCTV) and repeated in October by Tencent Cloud's Dowson Tong, who dated it to July. The March figure was 140 trillion a day. That is a 3.6x jump in one quarter, faster than any single provider disclosed, and the counting rules are unpublished. It does soften the puzzle below: ByteDance's 180 trillion a day is now about 36% of the national figure instead of exceeding it.
-- **Google's API is running at about 46 trillion tokens a day.** Alphabet's [Q3 call](https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/) on October 28 put first-party model APIs at roughly 46 trillion tokens a day (Google quotes the meter per minute; this is the same rate over a day): up 40% in a quarter and more than 4x in a year.
-- **Most labs stayed quiet.** ByteDance's newest figure is still June's 180 trillion a day. OpenAI's DevDay and Alibaba's Apsara conference produced no new throughput number in the coverage we reviewed.
+## Five quarters
 
-## The blind spot in every Western token chart
+| Reported with results for | Tokens per minute | Google's wording |
+| --- | ---: | ---: |
+| Q3 2025 | 7 billion | 7 billion |
+| Q4 2025 | 10 billion | over 10 billion |
+| Q1 2026 | 16 billion | more than 16 billion |
+| Q2 2026 | 22 billion | approximately 22 billion |
+| Q3 2026 | 32 billion | nearly 32 billion |
 
-Tokens are the atomic unit of AI economics — they drive inference cost, API pricing, and data center power draw. Almost no lab publishes a clean "tokens processed" figure, so most public estimates are built from whatever US companies happen to mention on stage.
+At the latest rate, that is roughly 46 trillion tokens a day.
 
-That produces a badly distorted picture. An earlier version of this dataset tracked eight American and Canadian brands and put global volume near 127 trillion tokens a day. **It was missing the single largest token processor on earth, and eight more Chinese providers behind it.**
+## What this leaves out
 
-The rebuilt dashboard above tracks **836 records** across **19 providers** — ten Chinese, seven American, plus Mistral and Cohere — from November 2022 through June 2026. Rows sitting on a published figure are flagged **disclosed**; the rest are interpolated between anchors.
+This is one company and one channel: direct API use of Google's own models. It does not include Google's consumer products. Google has also reported a much larger total across all its services, on a different basis, so the two should not be mixed.
 
-## The numbers do not reconcile, and that is the story
+We do not compare companies. Others publish figures on different bases, or none at all.
 
-China's National Data Administration said the **entire country** processed 140 trillion tokens a day in March 2026. Three months later ByteDance said **one of its model families** does 180 trillion a day. Both could not be true on a common basis, and then the national figure was restated at more than 500 trillion a day, a 3.6x jump in a quarter that no provider's disclosures explain. The arithmetic now works; the definitions still do not, because nobody publishes counting rules.
+## Sources
 
-At Volcano Engine's FORCE conference in June 2026, president Tan Dai disclosed that the **Doubao model family processes over 180 trillion tokens per day** — 1,500x its May 2024 launch volume of 120 billion a day. ByteDance has published a figure at nearly every FORCE conference since December 2024, which makes it the fullest public series of any provider on earth:
+Chief executive's remarks on Alphabet results: [Q3 2025](https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2025/), [Q4 2025](https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q4-2025/), [Q1 2026](https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q1-2026/), [Q2 2026](https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q2-2026/) and [Q3 2026](https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/).
 
-| Date | Tokens per day | Multiple of launch |
-|------|----------------|--------------------|
-| May 2024 (launch) | 120B | 1x |
-| Dec 2024 | 4T | 33x |
-| Mar 2025 | 12.7T | 106x |
-| Sep 2025 | 30T | 250x |
-| Dec 2025 | 50T | 417x |
-| Mar 2026 | 120T | 1,000x |
-| **Jun 2026** | **180T** | **1,500x** |
-
-Tan Dai also confirmed the crucial caveat himself: the figure **"includes both internal and external use, as well as usage within the Doubao App itself."** It is a company-wide inference meter, not a sales figure.
-
-That makes it comparable to exactly one Western number. Google disclosed about **107 trillion tokens per day** at I/O 2026 — also all-surfaces, spanning Search, YouTube, Workspace and Gemini — up almost 7x from roughly 16 trillion a day a year earlier. OpenAI and Anthropic disclose nothing at all; OpenAI's only public throughput figure is about **22 trillion API tokens per day** as of March 2026 (OpenAI quotes the meter per minute).
-
-Doubao's claim exceeding Google's, on a far smaller user base, should not be read as a clean result. ByteDance credits AI **video generation** for much of the growth, and video tokenizes into enormous counts. The company has not published its counting rules.
-
-## What the market actually pays for
-
-Set the headline claims aside and look at what customers buy. IDC measures public-cloud model services sold to **external customers only**, explicitly excluding first-party calls from Douyin, the Doubao app and Jimeng. On that basis China averaged about **5.3 trillion tokens a day** across 2025, against headline claims 10 to 20 times larger.
-
-The revenue attached to that volume is the most striking number in the dataset. China's entire public-cloud model market earned **RMB 3.07 billion (~$430 million)** in 2025. That works out to roughly **22 cents per million tokens**, blended nationwide.
-
-A useful rule of thumb: **divide Chinese headline figures by five to ten** to approximate commercially-served tokens.
-
-## Why Chinese volume runs so high
-
-Price helped Chinese labs win developers, but that edge is eroding.
-
-**But the "China is cheap" story is inverting, and almost nobody has written it.** Zhipu raised API prices **83%** cumulatively and still reports customers queuing. Alibaba told analysts its "ability to supply this demand is not able to keep up" and expects to **raise** prices while costs fall. Kimi K3 launched in July 2026 at premium pricing rather than undercutting. Alibaba Cloud raised AI compute prices up to 34% in March 2026. The 2024–25 price war is over; the binding constraint has moved from demand to supply.
-
-Two structural factors still amplify Chinese volume. **Open weights** mean DeepSeek, Qwen and GLM run on hardware their authors do not own and cannot meter — Qwen passed **1 billion cumulative Hugging Face downloads** in January 2026, overtaking Llama, with 200,000+ derivative models. Every Chinese token figure is therefore a floor. And **agentic workloads** multiply consumption: the open-source agent framework OpenClaw, which spread across every Chinese cloud in weeks from February 2026, can burn 200,000 tokens in a single session.
-
-## The official Chinese numbers
-
-China is the only country publishing an official national series:
-
-- **Early 2024:** ~100 billion tokens/day
-- **June 2025:** over 30 trillion/day
-- **End 2025:** 100 trillion/day
-- **March 2026:** over 140 trillion/day
-- **Mid-2026:** over 500 trillion/day (reported as of June by state media; Tencent Cloud's Dowson Tong later dated it to July)
-
-Frost & Sullivan's enterprise study — which includes private and on-premises deployment — found corporate calls rising from 10.2T/day in H1 2025 to **37.0T/day in H2 2025**, with Alibaba Qwen at 32.1% share, Doubao at 21.3% and DeepSeek at 18.4%.
-
-Note that IDC and Frost & Sullivan rank different leaders and **both are correct**. IDC covers external public cloud only and puts Volcano Engine first at 49.5%. Frost & Sullivan includes private deployment, where open-weight Qwen dominates. The two share tables must never be combined.
-
-## Read these numbers carefully
-
-1. **Headline figures are company-wide meters, not sales.** ByteDance's own executives say so. Only ByteDance and Google publish on a comparable all-surfaces basis.
-2. **Summing providers no longer matches the national total in either direction.** Against March's 140 trillion a day the provider stack overshot, partly because open weights get re-served by third-party clouds and counted twice; against the 500 trillion a day reported for mid-2026 it falls about 24% short.
-3. **Chinese tokenization is a red herring.** Measured on identical meaning, Chinese needs only 8–12% more tokens on Chinese-native tokenizers. It explains almost none of the volume gap.
-4. **The unit itself is unstable.** Reasoning models emit far more tokens per answer than 2023-era chat, and agentic requests use roughly 15x more tokens than human chat. A meaningful part of the "1,000x growth" is redefinition, not usage.
-5. **A brief lead, then a durable one.** DeepSeek's R1 moment briefly put Chinese providers ahead in early 2025 before US providers regained the lead; the durable crossover in this dataset is January 2026.
-
-## What to watch
-
-- **Whether US labs start disclosing** — Google publishes throughput every quarter (about 46 trillion API tokens a day at Q3 2026); OpenAI and Anthropic still do not
-- **Huawei's memory supply** — DeepSeek has said further price cuts depend on Ascend 950 supernodes scaling. The real ceiling is CXMT's HBM stacking yield, not logic dies, which makes Chinese token prices a function of Chinese memory yield
-- **Whether rising prices slow adoption** — the switching argument weakens if the 30x spread compresses
-- **DeepSeek's shape** — its curve is non-monotonic, and charts drawing it as smooth exponential growth are wrong
-- **A standardized metric** — an audited "tokens served" definition would resolve most of the ambiguity here
-- **A definition for China's 500 trillion a day** — until the national count says what a "call" is, it cannot be reconciled with provider meters
-- **ByteDance's next disclosure** — its newest figure is still June's 180 trillion a day`,
+**Rewritten December 23, 2026:** an earlier version compared companies and countries using mostly estimated figures.`,
     category: "Technology",
-    imageUrl: "/images/technology-major-ai-brands-token-consumption-2022-2026-hero.png",
+    imageUrl: "/images/technology-major-ai-brands-token-consumption-2022-2026-v2-hero.png",
     imageAlt:
-      "Global AI token consumption 2022–2026 — Chinese providers led by ByteDance Doubao overtake US providers in token volume",
+      "Bar chart of tokens per minute through Google's model APIs by quarter",
     publishedAt: "2026-07-10T18:00:00Z",
     updatedAt: "2026-11-16T18:00:00Z",
     featured: true,
-    visualization: "ai-token-consumption",
-    layout: "canvas",
+    visualization: "ai-token-consumption",
   },
   {
     id: "deflationary-growth-2025",
@@ -12048,17 +11755,18 @@ Here is the punchline textbooks skip: in 2025, **deflation was not the villain �
   {
     id: "brokerage-bonuses",
     slug: "us-brokerage-fintech-investing-bonuses",
-    title: "US Finance Referral Programs — Master Table",
-    excerpt:
-      "663 referral programs across banks, credit cards, investing, crypto, lending, and more — who pays what, payout tiers, requirements, and annual cost.",
+    title: "Withdrawn: US finance referral programs",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
     content: "",
     category: "Finance",
-    imageUrl: "/images/finance-referral-programs-hero.png",
-    imageAlt: "663 US finance referral programs — who pays you to refer friends",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-07-05T22:30:00Z",
-    featured: true,
-    visualization: "brokerage-bonuses",
-    layout: "fullscreen",
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "The table of 663 referral offers gave no source for any row, offers change often, and at least one we checked was wrong.",
+    },
   },
   {
     id: "subsidies-tariffs",
@@ -12133,127 +11841,110 @@ Three dynamics will define the next chapter:
   {
     id: "gdp-analysis",
     slug: "china-us-india-gdp-30-years",
-    title: "Charted: 30 Years of GDP — China, the US & India",
+    title: "Charted: China's Economy Went From 10% to 63% of U.S. Size Since 1995",
     excerpt:
-      "From $738B to $20T: how China closed the gap with America, why India is rising, and what per-capita income reveals about the real story.",
-    content: `## The great divergence
+      "China peaked at 76.7% of U.S. GDP in 2021. In 2025 the figure was 63.4%.",
+    content: `China's economy was **9.7%** the size of the U.S. economy in 1995 and **63.4%** in 2025. The ratio was highest in 2021, at 76.7%.
 
-The line chart above tells a story of two speeds. America's economy grew steadily — tech booms, housing busts, pandemic stimulus — but never at the breakneck pace of an industrializing China. From WTO accession in 2001 through the 2008 stimulus and the 2010s property boom, China repeatedly posted double-digit real growth that translated into massive USD gains.
+## GDP in current U.S. dollars
 
-India's arc is quieter but unmistakable. Liberalization in the 1990s, the IT services revolution, and a young demographic profile pushed GDP from $760B to $4T. In several recent years, India has actually outpaced China in growth rate — a shift visible in the growth-gap charts.
+| Year | United States, US$ trillion | China, US$ trillion | India, US$ trillion |
+| --- | ---: | ---: | ---: |
+| 1995 | 7.64 | 0.74 | 0.36 |
+| 2000 | 10.25 | 1.22 | 0.47 |
+| 2005 | 13.04 | 2.32 | 0.82 |
+| 2010 | 15.05 | 6.19 | 1.68 |
+| 2015 | 18.3 | 11.28 | 2.1 |
+| 2020 | 21.38 | 15.0 | 2.67 |
+| 2021 | 23.73 | 18.2 | 3.17 |
+| 2025 | 30.77 | 19.5 | 3.91 |
 
-## China closing the gap
+These figures are not adjusted for inflation, and they move with exchange rates. A country can fall relative to the United States because its currency weakened, even while it produces more.
 
-Perhaps the most striking single metric is China's GDP as a percentage of America's. It crossed the halfway mark around 2011–2012, peaked near 70% in 2020, and has moderated slightly as China's property sector cooled and the yuan softened.
+## Per person, 2025
 
-Absolute convergence does not mean parity. American GDP per capita remains roughly **6× higher** than China's and **8× higher** than India's. Population is the denominator that changes everything: China peaked at 1.41 billion and is now declining; India surpassed China as the world's most populous nation in 2023.
+| Country | GDP per person, US$ |
+| --- | ---: |
+| United States | 90,027 |
+| China | 13,862 |
+| India | 2,670 |
 
-## Growth rate face-off
+U.S. output per person was about 6.5 times China's and 34 times India's.
 
-Who outgrew whom, year by year? Over the full 30-year window, China beat US growth by an average of **+5.8 percentage points** per year. India beat the US by **+3.2 pp**. China beat India by **+2.6 pp** — but that gap has narrowed dramatically in the 2020s.
+## Sources
 
-### Pivotal years
+World Bank, [GDP in current U.S. dollars](https://api.worldbank.org/v2/country/CHN;USA;IND/indicator/NY.GDP.MKTP.CD?date=1995:2025&format=json&per_page=200) and [population](https://api.worldbank.org/v2/country/CHN;USA;IND/indicator/SP.POP.TOTL?date=1995:2025&format=json&per_page=200), as updated in December 2026.
 
-- **2001:** China joins the WTO — locks in lower tariffs and becomes the anchor of global manufacturing supply chains
-- **2008:** Financial crisis — China launches a $586B stimulus; USD GDP spikes 25% YoY while the US contracts
-- **2020:** COVID — China is the only major economy with positive growth; China reaches 70% of US GDP
-- **2023:** India overtakes the UK as fifth-largest economy; China reopens after zero-COVID but consumer confidence stays weak
-- **2026 (est.):** IMF projects China at $20.9T, US at $32.4T, India at $4.2T — together representing roughly half of world GDP
-
-## Per-capita: the human scale
-
-Aggregate GDP dazzles, but per-capita income tells you how ordinary people live. In 2026 (est.):
-
-- **United States:** ~$91,000 per person
-- **China:** ~$14,400 per person
-- **India:** ~$2,700 per person
-
-China's middle class is real and growing — hundreds of millions lifted out of poverty since 1995. But the average Chinese citizen still earns a fraction of their American counterpart. India's challenge is scale: enormous growth potential, but starting from a much lower base.
-
-## What to watch next
-
-Three forces will shape the next decade of this rivalry:
-
-- **Demographics:** China's shrinking workforce vs India's youth bulge
-- **Technology:** AI, semiconductors, and export controls reshaping who captures value
-- **Property & debt:** China's real estate slump and local-government debt remain unresolved headwinds
-
-Absolute GDP parity between China and the US could arrive by the 2030s if current trajectories hold. Per-capita parity is a story for mid-century — if it happens at all.
-
-## Methodology
-
-All GDP figures are rebased to constant 2025 US dollars using the US CPI (World Bank FPCPITOTLZGUSA). Year-over-year growth rates are computed from those rebased levels. Population data from World Bank WDI; 2025–2026 GDP from IMF WEO April 2026. Exchange-rate movements still affect how foreign economies appear in USD, but inflation is stripped out for apples-to-apples comparison.`,
+**Corrected December 23, 2026:** an earlier version mixed inflation-adjusted and unadjusted dollars, misdated the peak of China's size relative to the United States, and badly understated the per-person gap with India.`,
     category: "Economics",
-    imageUrl: "/images/economics-gdp-china-us-india-hero.png",
-    imageAlt: "China, US, and India GDP race over 30 years — who wins next",
+    imageUrl: "/images/economics-china-us-india-gdp-30-years-v2-hero.png",
+    imageAlt: "Line chart of U.S., Chinese and Indian GDP from 1995 to 2025",
     publishedAt: "2026-07-05T17:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "gdp-analysis",
   },
   {
     id: "electricity-generation-mix",
     slug: "global-electricity-generation-mix-2024",
-    title: "Mapped: How Every Major Economy Powers Its Grid in 2024",
+    title: "Charted: Fossil Fuels Made 57% of the World's Electricity in 2025",
     excerpt:
-      "Coal still supplies a third of world electricity — but France runs on nuclear, Brazil on hydro, and the US on gas. Compare generation mix across 21 economies totaling 30.9 PWh.",
-    content: `## The global split
+      "Coal supplied 33.0% of world electricity in 2025 and low-carbon sources 42.6%. Compare 18 large producers.",
+    content: `Fossil fuels produced **57.4%** of the world's electricity in 2025. Coal alone produced **33.0%**.
 
-In 2024 the world generated **30.9 PWh** of electricity. Fossil fuels still account for **59.1%** of that total — coal alone delivers **34.3%**, more than hydro, nuclear, solar, and wind combined. Yet the picture varies wildly by country: Norway and Sweden exceed **98% low-carbon** generation, while India and South Africa remain above **75% fossil**.
+## The world in 2025
 
-The interactive chart above compares **21 major economies** plus the world aggregate. Filter by region, sort by total generation or coal share, and inspect source-by-source breakdowns for each grid.
+| Source | Share of generation, % |
+| --- | ---: |
+| Coal | 33.0 |
+| Gas | 21.8 |
+| Oil | 2.6 |
+| Nuclear | 8.8 |
+| Hydro | 14.0 |
+| Wind | 8.5 |
+| Solar | 8.7 |
+| Other renewables | 2.6 |
 
-## Coal's last strongholds
+The world generated 31,772 terawatt-hours (TWh). Low-carbon sources, which include nuclear power as well as renewables, supplied 42.6%.
 
-Coal remains the dominant fuel in **China (58%)**, **India (75%)**, **Indonesia (61%)**, **Poland (54%)**, and **South Africa (82%)**. China alone produced **10.1 PWh** in 2024 — roughly one-third of global output — and still relies on coal for nearly three-fifths of its mix despite record solar and wind installations.
+## Eighteen countries
 
-The US has moved faster: coal fell to **14.9%** of American generation in 2024, displaced by **42.5% gas** and rising wind and solar. The UK is effectively off coal (**0.8%**), leaning on **30% wind**, **30% gas**, and **14.5% nuclear**.
+| Country | Generation, TWh | Coal, % | Gas, % | Solar and wind, % | Low-carbon, % |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| China | 10,583 | 54.3 | 3.2 | 21.8 | 41.7 |
+| United States | 4,520 | 16.3 | 40.0 | 18.9 | 43.0 |
+| India | 2,082 | 70.8 | 2.3 | 14.4 | 26.7 |
+| Russia | 1,193 | 18.4 | 44.7 | 0.5 | 35.7 |
+| Japan | 1,030 | 32.1 | 32.8 | 11.1 | 32.7 |
+| Brazil | 751 | 2.3 | 7.3 | 27.5 | 88.7 |
+| Canada | 652 | 4.1 | 17.8 | 9.4 | 77.0 |
+| South Korea | 625 | 31.1 | 27.9 | 6.6 | 40.0 |
+| France | 570 | 0.3 | 3.0 | 13.7 | 94.9 |
+| Germany | 500 | 20.6 | 16.5 | 45.1 | 59.1 |
+| Mexico | 357 | 3.0 | 61.6 | 13.4 | 25.9 |
+| Vietnam | 310 | 48.1 | 6.2 | 12.1 | 45.4 |
+| United Kingdom | 292 | 0.1 | 31.1 | 36.0 | 64.4 |
+| Australia | 286 | 42.7 | 16.4 | 33.3 | 38.6 |
+| South Africa | 243 | 81.4 | 0.0 | 12.7 | 17.8 |
+| Poland | 173 | 50.4 | 14.3 | 25.5 | 31.5 |
+| Sweden | 171 | 0.0 | 0.1 | 25.4 | 98.8 |
+| Norway | 161 | 0.0 | 0.6 | 8.8 | 99.0 |
 
-## Gas, hydro, and nuclear anchors
+Of these, Norway had the highest low-carbon share and South Africa relied most on coal. The list is a selection of large electricity producers, not every country. Indonesia and Saudi Arabia are left out because the file had no complete 2025 data for them.
 
-Natural gas is the backbone of several large grids:
+## Source
 
-- **Mexico:** 60.8% gas — cheap US pipeline imports and peaker plants
-- **Russia:** 44.4% gas — domestic reserves feed both export and home demand
-- **Saudi Arabia:** 63.3% gas plus **34.5% oil** — almost entirely fossil
-- **United States:** 42.5% gas — the shale revolution reshaped the fuel mix this century
+[Our World in Data energy dataset](https://raw.githubusercontent.com/owid/energy-data/master/owid-energy-data.csv), which draws on Ember and the Energy Institute. Recent years are revised often.
 
-Hydro defines **Brazil (55.7%)**, **Canada (55.3%)**, **Norway (88.7%)**, and **Vietnam (31.3%)**. Nuclear anchors **France (68%)** and **South Korea (30.3%)**, while Germany exited nuclear entirely in 2023 and replaced capacity with **28% wind** and **15% solar**.
-
-## Renewables acceleration
-
-Solar and wind are no longer niche. **Germany** gets **43%** of generation from wind and solar combined. **Australia** reaches **29.5%**. Even **China** — often framed as a coal story — generated more absolute wind and solar TWh than any other country in 2024 because of scale.
-
-Globally, solar reached **6.9%** and wind **8.1%** of generation. Add hydro and the low-carbon share crosses **40.9%** — a milestone, but still short of what IPCC pathways require for a 1.5°C-aligned power sector by mid-century.
-
-## Why the mix matters
-
-Electricity is the lever for decarbonizing transport, buildings, and industry. A grid dominated by coal — as in India or South Africa — means every new EV or heat pump inherits a carbon-intensive upstream fuel. Conversely, France and Sweden offer near-zero-carbon power for electrification.
-
-For investors and policymakers, generation mix signals:
-
-- **Energy security:** gas-importing Europe vs. resource-rich North America and Middle East
-- **Transition speed:** UK and Germany retiring coal; Asia-Pacific still building coal capacity
-- **AI and data centers:** hyperscale siting decisions increasingly hinge on available clean power and interconnection queues
-
-## What to watch in 2025–2026
-
-- **China's coal plateau:** whether absolute coal TWh peaks as renewable additions accelerate
-- **India's solar surge:** 280 GW target and rising share from 6.5% solar in 2024
-- **US IRA effects:** tax credits pushing solar/wind share above 25% nationally
-- **European gas displacement:** LNG dependence vs. offshore wind build-out in the North Sea
-- **Nuclear restarts:** Japan and South Korea extending reactor lifetimes; SMR pilots in the US
-
-## Methodology
-
-Country-level data from **Our World in Data** (Ember & Energy Institute energy mix dataset), year **2024**. Generation totals in terawatt-hours; source shares as percent of national generation. Renewables aggregate includes hydro, solar, wind, and biofuels per OWID definitions. Regions assigned for dashboard grouping. World total is the OWID global aggregate row, not a sum of listed countries.`,
+**Updated and corrected December 23, 2026:** we moved to 2025 data and removed two errors about how many countries were covered and what makes up the low-carbon share.`,
     category: "Economics",
-    imageUrl: "/images/economics-electricity-generation-mix-hero.png",
+    imageUrl: "/images/economics-global-electricity-generation-mix-2024-v2-hero.png",
     imageAlt:
-      "Stacked bar chart of 2024 electricity generation mix across 21 major economies — coal, gas, nuclear, hydro, solar, and wind shares on a dark navy data-viz background",
+      "Bar chart of the world's electricity by source in 2025",
     publishedAt: "2026-07-10T22:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
-    visualization: "electricity-generation-mix",
-    layout: "canvas",
+    visualization: "electricity-generation-mix",
   },
   {
     id: "refugee-hosting-burden",

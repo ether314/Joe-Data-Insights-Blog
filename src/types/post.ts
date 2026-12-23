@@ -40,8 +40,6 @@ export interface Post {
     | `lane-${string}`
     | "gdp-analysis"
     | "subsidies-tariffs"
-    | "brokerage-bonuses"
-    | "ai-data-centers"
     | "ccp-nomenklatura"
     | "china-fiscal-revenue"
     | "electricity-generation-mix"
