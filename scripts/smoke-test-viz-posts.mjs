@@ -65,7 +65,7 @@ const POSTS = [
   },
   {
     slug: "domestic-passenger-yield-versus-load-factor-2026",
-    marker: "Yield vs load factor",
+    marker: "How full domestic flights are",
     forbidden: "Loading interactive charts",
   },
   {
@@ -140,7 +140,7 @@ const POSTS = [
   },
   {
     slug: "food-at-home-cpi-versus-typical-worker-wages-2026",
-    marker: "Food-at-home index vs wages",
+    marker: "Grocery prices and pay",
     forbidden: "Loading interactive charts",
   },
   {
@@ -166,11 +166,6 @@ const POSTS = [
   {
     slug: "airline-fares-cpi-versus-jet-fuel-prices-2026",
     marker: "Airfare index vs jet fuel",
-    forbidden: "Loading interactive charts",
-  },
-  {
-    slug: "motor-vehicle-insurance-cpi-versus-median-weekly-earnings-2026",
-    marker: "Auto-insurance index vs wage index",
     forbidden: "Loading interactive charts",
   },
   {
@@ -286,7 +281,7 @@ const POSTS = [
   },
   {
     slug: "library-operating-revenue-per-capita-by-state-2026",
-    marker: "Revenue per capita spread",
+    marker: "Library revenue per person by state",
     forbidden: "Loading interactive charts",
   },
   {
@@ -341,7 +336,7 @@ const POSTS = [
   },
   {
     slug: "high-propensity-applications-vs-employer-firms-2026",
-    marker: "Business formation applications",
+    marker: "Business applications and new employers",
     forbidden: "Loading interactive charts",
   },
   {
@@ -591,7 +586,7 @@ const POSTS = [
   },
   {
     slug: "fao-capture-vs-aquaculture-tonnage-2026",
-    marker: "FAO capture vs aquaculture tonnage",
+    marker: "Wild catch and fish farming",
     forbidden: "Loading interactive charts",
   },
   {
