@@ -721,6 +721,19 @@ Fourteenth round (older posts):
 | ransomware-payments-vs-uninsured-losses-2026 | fabricated central claim | withdrawn (files kept) |
 | alliance-capacity-share-on-transpacific-2026 | fixable, unsupported carrier and coast figures | rebuilt from Alphaliner (via The Loadstar) and Sea-Intelligence |
 
+Fifteenth round (older posts):
+
+| Post | Verdict | Action |
+| --- | --- | --- |
+| us-foreign-aid-obligations-fy1946-fy2025 | fixable, a top-four recipient was missing | rebuilt from ForeignAssistance.gov country data |
+| cement-clinker-process-emissions-by-country-2026 | fixable, reconstructed country values | rebuilt from the Global Carbon Project dataset |
+| investor-home-purchases-vs-first-time-buyers-2026 | fabricated metro shares | withdrawn (files kept) |
+| survival-curves-of-pandemic-era-startups-2026 | fixable, modeled ages and sectors | rebuilt from Census Business Dynamics Statistics |
+| small-system-pfas-detections-versus-large-utilities-2026 | fixable, superseded edition and unsupported series | rebuilt from EPA July 2026 summary |
+| admitted-homeowners-insurers-exiting-coastal-states-2026 | fixable, overstated shares | rebuilt from Citizens and California reports |
+
+Also rewrote the key takeaways on seven earlier corrected posts, which still showed the old figures.
+
 132 near-duplicate sequel posts were redirected (301, firebase.json) into the 20 main articles, with the owner's approval.
 
 Still to do: audit the rest of the archive; pre-correction hero images of rewritten articles are no longer referenced and can be deleted from public/images.

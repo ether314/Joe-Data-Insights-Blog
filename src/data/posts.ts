@@ -34,16 +34,17 @@ export const samplePosts: Post[] = [
     id: "us-foreign-aid-obligations-fy1946-fy2025",
     slug: "us-foreign-aid-obligations-fy1946-fy2025",
     title:
-      "Charted: Four Countries Took 25% of All US Foreign Aid Since 1946 — FY2025 Obligations Halved",
+      "Charted: Four Countries Received a Fifth of All U.S. Foreign Aid Since 1946",
     excerpt:
-      "ForeignAssistance.gov obligations in constant FY2025 dollars: $3.76 trillion all-time across 204 country recipients — 68.5% economic / 31.5% military. Israel (~$373B), Egypt (~$229B), Afghanistan (~$204B), and Ukraine (~$155B) dominate the ledger; FY2025 fell to $48.3B from a $105.3B FY2023 peak.",
+      "Israel, Egypt, Afghanistan and the former South Vietnam received the most. Yearly obligations fell from $105.3 billion in 2023 to $48.3 billion in 2025.",
     category: "Politics",
     themeId: "us-foreign-aid-obligations",
     imageUrl:
-      "/images/politics-us-foreign-aid-obligations-fy1946-fy2025-hero.png",
+      "/images/politics-us-foreign-aid-obligations-fy1946-fy2025-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic data visualization showing concentrated US foreign aid flows funneling toward Israel, Egypt, Afghanistan, and Ukraine with stacked economic and military obligation bars",
+      "Bar chart of the largest recipients of U.S. foreign aid since 1946",
     publishedAt: "2026-09-03T14:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: false,
     visualization: "us-foreign-aid-obligations-fy1946-fy2025",
     layout: "canvas",
@@ -51,17 +52,67 @@ export const samplePosts: Post[] = [
     tags: [
       "foreign aid",
       "ForeignAssistance.gov",
-      "Greenbook",
       "obligations",
-      "military assistance",
     ],
     keyPoints: [
-      "All-time US foreign assistance obligations total $3.76 trillion in constant FY2025 dollars (FY1946–FY2025) — 68.5% economic, 31.5% military.",
-      "Four recipients — Israel, Egypt, Afghanistan, and Ukraine — account for roughly one quarter of every inflation-adjusted dollar obligated since 1946.",
-      "FY2023 peaked near $105.3B (Ukraine surge + legacy programs); FY2025 obligations fell to $48.3B — a post-peak retrenchment visible in the annual stacked chart.",
-      "World and regional aid pots are allocated to countries proportionally so country rankings include unallocated spend; this is obligations, not disbursements.",
+      "About $3.92 trillion in obligations since 1946, in fiscal 2025 dollars",
+      "Israel ($325 billion), Egypt ($184B), Afghanistan ($175B) and former South Vietnam ($158B) received the most",
+      "Obligations hit a record $105.3 billion in 2023 and fell to $48.3 billion in 2025",
     ],
-    content: "US foreign assistance is often debated one budget year at a time — a supplemental here, a drawdown there, an USAID reorganization headline. The **ForeignAssistance.gov** obligation ledger tells a longer story: **$3.76 trillion** in constant **FY2025 dollars** across **FY1946–FY2025**, split **68.5%** economic and **31.5%** military. That is not a single crisis spike; it is eight decades of concentrated partnership, occupation, reconstruction, and security cooperation compressed into one inflation-adjusted series.\n\nThe interactive dashboard above is the full canvas cut: decade pills, economic/military filters, region and country search, an annual stacked obligations line, economic-vs-military pie, top-12 recipient bars, regional bars, a bubble map, and a sortable country table. The punchline is **concentration over time** — and a sharp **FY2025** downshift after the **FY2023** peak.\n\n## The all-time ledger in four numbers\n\n| Recipient | All-time obligations (FY2025$) | Share of total |\n| --- | ---: | ---: |\n| Israel | **~$373B** | **9.9%** |\n| Egypt | **~$229B** | **6.1%** |\n| Afghanistan | **~$204B** | **5.4%** |\n| Ukraine | **~$155B** | **4.1%** |\n\nThose four countries alone account for roughly **one quarter** of every inflation-adjusted obligation dollar since **1946**. Israel and Egypt are Cold War and Camp David legacies — decades of security assistance compounding in constant dollars. Afghanistan is two decades of wartime reconstruction and security force funding. Ukraine is the fastest-rising line on the chart: negligible before **2022**, then among the largest annual recipients within three fiscal years.\n\nBelow the top four, the long tail is real — **204** country-level recipients appear in the table — but the distribution is steep. A handful of treaty allies, frontline states, and post-conflict theaters absorb most of the cumulative total.\n\n## FY2023 peak, FY2025 retrenchment\n\nThe annual stacked chart is where the recent politics show up in the data. **FY2023** obligations reached about **$105.3B** — the high-water mark in the modern series, driven by Ukraine supplemental flows layered on existing Middle East and global health lines. **FY2024** stepped down to roughly **$88.0B**. **FY2025** fell further to about **$48.3B** — less than half the FY2023 peak.\n\nThat sequence matters for two reasons. First, it confirms that the post-2022 aid surge was **level**, not **stock** — the all-time concentration table still belongs to Israel and Egypt, but Ukraine's row moves fast. Second, FY2025's print is a useful anchor for forward debates: the dashboard includes FY2025 as a complete fiscal year but **excludes partial FY2026** rows from ForeignAssistance.gov, which would distort any \"current year\" read.\n\nToggle the **2020s** decade chip to isolate this downshift without losing the long-run context.\n\n## Economic vs military: one-third of the pile is security assistance\n\nThe pie panel splits obligations in view between **economic** and **military** objectives using the official Greenbook / funding-account taxonomy. All-time, roughly **68.5%** is economic (development, health, humanitarian, governance) and **31.5%** is military (FMF, IMET, drawdowns, security-force assistance).\n\nThat split is not uniform by recipient. Click **Israel** or **Egypt** on the bubble map and the military share dominates the country line. Click **Afghanistan** during the 2000s–2010s window and economic reconstruction lanes widen. Ukraine post-2022 shows both large economic/state-building lines and security assistance stacked together — which is why the bubble map uses fill opacity to encode military share.\n\n## How to read the dashboard\n\nStart with **All years** and **Economic + military** to see the full **$3.76T** perimeter. Use decade pills to compare the **Marshall Plan 1950s**, **Vietnam/Cold War 1960s–70s**, **post-Cold War 1990s**, **War on Terror 2000s**, and **Ukraine era 2020s** — the same country names recur, but the era mix changes.\n\nFilter **Military only** to see security-assistance concentration; filter **Middle East and North Africa** to see how regional bars collapse toward a few treaty partners. Search **Ukraine** or **Israel** to jump the table. Click any table row or map bubble to isolate that country in the annual chart. Sort the table by **% all-time** to see how thin the long tail is below the top dozen.\n\nThe **region bars** answer a different question than the **country bars**: Middle East and North Africa, Europe and Eurasia, and South and Central Asia dominate regional totals — but the country table shows that dominance is often **two or three names**, not broad diffusion.\n\n## US obligations vs DAC ODA — a deliberate contrast\n\nThis post measures **US foreign assistance obligations** from ForeignAssistance.gov — American outlays on a Greenbook-consistent basis, inflation-adjusted to FY2025 dollars, including military assistance and bilateral programs. It is **not** the same perimeter as [OECD DAC official development assistance](/blog/oecd-dac-oda-first-drop-2024), which tracks **grant-equivalent ODA** from all rich-country donors on a multilateral reporting standard.\n\nThe contrast is useful: DAC ODA fell **7.1%** in **2024** to **$212.1B** across all DAC members, with only four countries hitting the **0.7% of GNI** target. The US alone obligated **~$48.3B** in **FY2025** on this ledger — a different fiscal year, definition, and unit. Analysts comparing \"US aid cuts\" headlines to \"global ODA decline\" should align perimeter first; this dashboard is the American obligations side.\n\n## Methodology\n\n**Unit:** Obligations in **million FY2025 USD** (USAID GDP deflator; FY2025 = 1.00).\n\n**Coverage:** FY1946–FY2025 from ForeignAssistance.gov, August **2026** extract. FY2026 partial rows excluded.\n\n**Economic vs military:** Greenbook objective categories through FY2019; funding-account classification FY2020–FY2025. INCLE and NADR remain economic; FMF, IMET, and drawdowns are military.\n\n**World and regional pots:** Unallocated World and regional accounts are spread to countries in proportion to each country's attributed aid that fiscal year (regional pots stay in-region; World pots go to all countries). All-time totals are unchanged; country shares include this allocation.\n\n**Not included:** Disbursements, appropriations, loan face values without grant-equivalent adjustment, or pre-1946 flows. Historical entities (e.g., South Vietnam) remain separate rows.\n\n**Source:** [ForeignAssistance.gov](https://foreignassistance.gov/data) · [Greenbook reports](https://foreignassistance.gov/reports).",
+    content: `The United States has committed about **$3.92 trillion** in foreign aid since 1946, measured in fiscal year 2025 dollars. **Israel** has received the most, **$325.0 billion**, followed by Egypt, Afghanistan and the former South Vietnam. Those four account for **22%** of the total.
+
+## The largest recipients since 1946
+
+| Recipient | Obligations, billions of FY2025 dollars | Share of all aid |
+| --- | ---: | ---: |
+| Israel | $325.0 | 8.3% |
+| Egypt | $184.5 | 4.7% |
+| Afghanistan | $174.8 | 4.5% |
+| Vietnam (former South) | $158.2 | 4.0% |
+| Ukraine | $129.9 | 3.3% |
+| Iraq | $108.6 | 2.8% |
+| Korea, Republic of | $104.2 | 2.7% |
+| United Kingdom | $95.9 | 2.4% |
+| India | $90.7 | 2.3% |
+| Turkey | $88.6 | 2.3% |
+| France | $85.8 | 2.2% |
+| Pakistan | $84.9 | 2.2% |
+| Greece | $59.7 | 1.5% |
+| Taiwan | $59.5 | 1.5% |
+| Italy | $59.2 | 1.5% |
+
+A further **$786.9 billion**, 20% of the total, is recorded for a region or for the world as a whole rather than for one country. We have not divided it up, so country figures are only the money recorded against that country.
+
+## The last ten fiscal years
+
+| Recipient | Obligations, FY2016 to FY2025 |
+| --- | ---: |
+| Ukraine | $122.0 billion |
+| Israel | $41.7 billion |
+| Afghanistan | $37.3 billion |
+| Jordan | $19.4 billion |
+| Iraq | $15.9 billion |
+| Ethiopia | $14.6 billion |
+| Egypt | $12.8 billion |
+| Kenya | $10.5 billion |
+| Nigeria | $10.4 billion |
+| South Sudan | $9.3 billion |
+| Democratic Republic of the Congo | $9.3 billion |
+| Syria | $8.6 billion |
+
+## A record, then a sharp fall
+
+Obligations reached **$105.3 billion** in fiscal 2023, the most of any year in the series. They were $88.0 billion in 2024 and **$48.3 billion** in 2025, less than half the 2023 figure.
+
+## What is counted
+
+These are obligations, meaning money the government committed to spend, which can differ from what was paid out in the same year. The totals include both military and economic aid. The file we used does not separate the two. The 1976 transition quarter is added to 1976.
+
+## Source
+
+ForeignAssistance.gov, [country-level data download](https://s3.amazonaws.com/files.explorer.devtechlab.com/us_foreign_aid_country.csv), downloaded December 23, 2026.
+
+**Corrected December 23, 2026:** an earlier version left out the former South Vietnam, the fourth-largest recipient. It gave a total of $3.76 trillion, added a share of worldwide and regional money to each country's figure, understated many years between 1954 and 1975, and showed a military share we could not reproduce.`,
   },
   {
     id: "world-currency-pegs",
@@ -306,11 +357,9 @@ These are FBI estimates of offenses known to police. The FBI estimates for agenc
 **Rewritten December 23, 2026:** an earlier version showed state and regional figures that did not match FBI data, including one state whose trend was reversed. All figures now come from the FBI file.`,
     format: "data-story",
     keyPoints: [
-      "MV theft index hit 144.9 in 2023 vs violent 99.2 (2019=100)",
-      "Peak divergence gap: 45.7 index points",
-      "2024 MV theft volume −18.6%; rate still above 2019",
-      "Burglary fell while MV theft rose inside property crime",
-      "NCVS: ~80% of completed vehicle thefts reported to police",
+      "Vehicle theft per resident rose 46% from 2019 to 2023, while violent crime changed by -0.3%",
+      "Theft fell 19% in 2024 but stayed above its 2019 level",
+      "The theft rate rose in 37 of 51 places, counting the states and the District of Columbia",
     ],
   },
   {
@@ -1882,11 +1931,9 @@ These are deaths classed as heat-related. They are not an estimate of all the ad
     ],
     format: "data-story",
     keyPoints: [
-      "CDC-coded heat deaths rose from 1,069 (1999) to 2,325 (2023), a 117% increase",
-      "Post-2016 mean annual deaths (~1,242) nearly double the 1999–2015 mean (~681)",
-      "Mean CONUS area with unusually hot summer highs rose from ~16% to ~26% across those eras",
-      "Hot summer nights widened faster than hot daytime highs in several recent years",
-      "NWS Storm Data fatalities track directionally but remain far below CDC multiple-cause counts",
+      "2,325 U.S. deaths were classed as heat-related in 2023, the most in a series from 1999",
+      "The yearly average was 652 from 1999 to 2015 and 1,305 from 2016 to 2023",
+      "These counts are not an estimate of all the additional deaths that hot weather causes",
     ],
   },
   {
@@ -2339,10 +2386,9 @@ U.S. Census Bureau, [Table MS-2, median age at first marriage](https://www2.cens
 **Rewritten December 23, 2026:** an earlier version showed never-married shares that were too low, wrong figures for most states and a breakdown by education with no source. These have been replaced or removed.`,
     format: "data-story",
     keyPoints: [
-      "MS-2 2025: men 30.8 (record), women 28.4 — ~+8 years vs 1956 trough",
-      "Never-married ages 25–34: ~12% in 1960 → ~53% latest composite",
-      "Pew 2010 anchor: 52% of men and 42% of women ages 25–34 never married",
-      "ACS 2024 state medians: Northeast ~32+, Utah/Arkansas near 27 for men",
+      "58.2% of people aged 25 to 34 had never married in 2025, against 12% in 1960",
+      "The median age at first marriage was 30.5 for men and 28.6 for women in 2026",
+      "In 1960 the medians were 22.8 for men and 20.3 for women",
     ],
   },
   {
@@ -3184,95 +3230,58 @@ Primary sources are EPA’s Combined Sewer Overflows program pages and National 
     id: "small-system-pfas-detections-versus-large-utilities-2026",
     slug: "small-system-pfas-detections-versus-large-utilities-2026",
     title:
-      "Large Utilities Lead PFAS MCL Rates — Small Systems Still Face the Treatment Gap",
+      "Charted: Large Water Systems Topped PFAS Limits Twice as Often as Small Ones",
     excerpt:
-      "EPA’s January 2026 UCMR 5 cut puts 15.3% of large systems over a PFAS MCL versus 7.3% in the small-system sample. Detections cluster with industrial watersheds and big retail populations — not only with towns that lack GAC or RO.",
+      "15.5% of systems serving more than 10,000 people had results above a federal limit, against 7.1% of those serving fewer than 3,300.",
     category: "Global Systems",
     themeId: "pfas-public-water",
     imageUrl:
-      "/images/global-systems-small-system-pfas-detections-versus-large-utilities-2026-hero.png",
+      "/images/global-systems-small-system-pfas-detections-versus-large-utilities-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic split scene: small rural water tower versus large utility plant on an industrial river, amber PFAS particle trails denser toward the large plant, Visual Capitalist-style editorial",
+      "Bar chart of the share of water systems above PFAS limits by system size",
     publishedAt: "2026-08-26T16:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "small-system-pfas-detections-versus-large-utilities-2026",
     layout: "default",
-    content: `A durable story about forever chemicals in tap water says the problem is concentrated in small systems — towns without granular activated carbon (GAC), ion exchange, or reverse osmosis, and without the capital stacks that big utilities can float. That story has a grain of truth about **treatment readiness**. It is a weaker guide to where **EPA’s Fifth Unregulated Contaminant Monitoring Rule (UCMR 5)** is actually finding sampling-location averages above the April 2024 PFAS Maximum Contaminant Levels (MCLs).
+    content: `In the Environmental Protection Agency's final round of national testing, **15.5%** of large water systems, those serving more than 10,000 people, had at least one location averaging above a federal limit for the "forever chemicals" known as PFAS. For systems serving fewer than 3,300 people the figure was **7.1%**.
 
-The January 2026 UCMR 5 Data Summary compares location averages to those MCLs for technical assistance (not as compliance determinations). Among systems that have reported a full set of results at least at one location, **15.3% of large public water systems** (more than 10,000 people served) sit over at least one PFAS NPDWR MCL or the Hazard Index. The medium tier (3,300–10,000) lands at **8.6%**. The nationally representative **small-system sample** (fewer than 3,300) lands at **7.3%**. EPA’s size-weighted national estimate is **8.0%**.
+## By system size
 
-In other words: on the national occurrence cut that matters for rule implementation, **detections that breach the new federal lines are more common among large utilities** — the systems most likely to sit on mixed surface supplies and industrialized watersheds — than among the small systems that lack advanced organics treatment. The dashboard above walks size-tier MCL shares, contaminant-specific rates, an estimated treatment-readiness overlay, a watershed-pressure scatter, and a people-versus-systems frame.
-
-## What UCMR 5 actually measures by size
-
-UCMR 5 required community and non-transient non-community water systems serving **3,300 or more** people to monitor 29 PFAS (plus lithium) during 2023–2025, and drew a **nationally representative sample** of systems serving fewer than 3,300. Size labels follow Safe Drinking Water Information System (SDWIS/Fed) retail population as of 1 February 2021. Large systems have always been in the UCMR census; America’s Water Infrastructure Act expanded the medium tier when appropriations and lab capacity allow.
-
-That design matters for interpretation. The small-system percentage is a **sample rate**, not a complete census of the roughly 60,000-plus very small community and non-transient systems nationwide. Medium and large percentages are closer to a near-census of their tiers as results finish arriving. EPA therefore publishes a **weighted** national estimate so the large-system footprint is not over-counted relative to the SDWIS universe. The 8.0% figure is that reweighting — not a simple average of the three tier percentages.
-
-UCMR results also sit **upstream of compliance**. Averages in the Data Finder and Data Summary do not equal running annual averages under the National Primary Drinking Water Regulation, and published compliance clocks for PFOA and PFOS still point past the monitoring years. Treat the size-tier shares as the best public preview of where exceedance pressure is clustering, not as a finished enforcement map.
-
-## The size ladder: 7.3% → 8.6% → 15.3%
-
-| Size tier (people served) | Systems with full results | Systems with ≥1 avg > MCL | Share |
+| People served | Systems with full results | Above a limit | Share |
 | --- | ---: | ---: | ---: |
-| Small (<3,300) | 684 | 50 | 7.3% |
-| Medium (3,300–10,000) | 4,427 | 382 | 8.6% |
-| Large (>10,000) | 4,129 | 632 | 15.3% |
-| Weighted national estimate | — | — | 8.0% |
+| More than 10,000 | 4,277 | 662 | 15.5% |
+| 3,300 to 10,000 | 5,077 | 419 | 8.3% |
+| Fewer than 3,300 (a sample) | 775 | 55 | 7.1% |
 
-Source: EPA UCMR 5 Data Summary, January 2026 (Table 4 and footer). Counts are unique systems with a full set of results at ≥1 location; a system is counted once if any regulated PFAS average or the Hazard Index clears the MCL comparison.
+Every system serving 3,300 or more people was meant to test. Smaller ones were tested as a representative sample. Weighting each size group by how many such systems exist, the agency estimates that **7.8%** of all systems covered by the rule were above a limit.
 
-The step from medium to large is the striking one. Large systems are not merely a little higher — they are roughly **double** the small-sample rate and nearly **80% higher** than the medium tier. PFOS and PFOA dominate that gap: about **12.0%** and **10.9%** of large systems, respectively, show averages above those individual MCLs, versus roughly half those rates in the medium tier and still lower shares in the small sample. PFHxS, HFPO-DA (GenX), and PFNA remain far rarer across all three tiers.
+## By chemical
 
-## Industrial watersheds beat the “no GAC” story for occurrence
+| Chemical | Large | 3,300 to 10,000 | Under 3,300 |
+| --- | ---: | ---: | ---: |
+| PFOS | 12.2% | 6.0% | 5.8% |
+| PFOA | 11.0% | 5.4% | 4.4% |
+| Hazard Index | 1.1% | 0.6% | 0.5% |
+| PFHxS | 0.9% | 0.4% | 0.5% |
+| PFNA | 0.1% | 0.1% | 0.0% |
+| HFPO-DA | 0.1% | 0.1% | 0.0% |
 
-Why would large utilities post higher MCL-exceeding shares if they are more likely to already run advanced treatment? Two forces pull in opposite directions.
+PFOS and PFOA account for most of it. Of sampling locations that found at least one PFAS, 66% found more than one.
 
-**Source pressure.** Larger retail systems more often draw from surface or mixed supplies that integrate municipal wastewater, airports, military installations, fluoropolymer manufacturing, and firefighting-foam residuals across big basins. USGS PFAS science and mapping programs keep showing that these chemicals move with hydrology and land use — not only with treatment plant age. Small systems are disproportionately groundwater systems. Groundwater can still be badly contaminated (especially near point sources), but the **average** large utility sits closer to the industrial and urban mass that generates PFAS mass flux.
+## What this does and does not show
 
-**Treatment readiness.** GAC, ion exchange, and reverse osmosis capable of meaningful PFAS removal are still uneven. Larger utilities are more likely to have some advanced organics capacity already installed or under design; many small systems still run disinfection-and-distribution packages with little adsorption or membrane capacity. That readiness gap is real for **compliance cost and schedule**. It is a weaker explanation for **where UCMR averages already sit above MCLs**, because the occurrence rates rise with size even as estimated advanced-treatment prevalence also rises.
+The test results do not decide whether a system complies with the limits. Compliance will be judged on a running annual average of quarterly samples taken for that purpose. In May 2026 the agency proposed keeping the limits for PFOA and PFOS, with an option of two more years to comply, and rescinding those for PFHxS, PFNA, HFPO-DA and the combined Hazard Index.
 
-The dashboard’s dual panel makes that tension visible: MCL share climbs from 7.3% to 15.3% across the size ladder while an editorial GAC/IX/RO readiness curve climbs from the high single digits toward roughly one-third of large systems. Treatment rises; occurrence rises faster. The residual “treatment-gap index” (MCL share × share without advanced treatment) is therefore **not** a simple story that small towns own the problem — large systems still dominate the absolute count of systems over an MCL in this cut (632 large versus 50 small), even after giving large systems credit for more existing treatment.
+## Source
 
-## People served versus systems counted
+U.S. Environmental Protection Agency, [UCMR 5 Data Summary, July 2026](https://www.epa.gov/system/files/documents/2023-08/ucmr5-data-summary_0.pdf) (EPA 815-S-26-007), Table 4.
 
-System rates and people rates are different objects. Small systems are numerous in the SDWIS universe; they serve a thin slice of the U.S. population on community water. Large systems are fewer in count but deliver most of the gallons. In the January 2026 full-results cut, large systems are roughly **45%** of the systems with complete location sets, yet they serve on the order of **four-fifths** of people on community supplies in a typical SDWIS framing.
-
-Combine that with the 15.3% large-system MCL share and the public-health attention correctly shifts toward **big retail utilities on pressurized watersheds**, not only toward towns that lack a carbon contactor. A household on a large-system tap is more likely, in this national cut, to be attached to a utility that has already posted an average above a federal PFAS MCL than a household on a sampled small system — even though that small system may have fewer engineering options if it does exceed.
-
-That does **not** mean small-system exceedances are unimportant. Fifty systems in a 684-system sample already imply a non-trivial national count once the sample is reweighted to the full small-system universe. Those systems often face higher unit costs for treatment, thinner rate bases, and longer procurement cycles. The policy mistake is collapsing “harder to treat” into “where detections cluster.”
-
-## What the contaminant mix says about source chemistry
-
-Looking across contaminants reinforces a source-chemistry reading. PFOS and PFOA — the long-chain workhorses of historical AFFF, coatings, and industrial use — drive almost all of the size gap. HFPO-DA and PFNA barely move the tiers. That pattern fits a world where legacy long-chain residuals and ongoing precursor pathways load larger mixed watersheds more often than they load every groundwater wellfield equally.
-
-Co-occurrence also matters for the Hazard Index and for treatment design. EPA notes that a large majority of sampling locations with any PFAS at or above a UCMR minimum reporting level show **multiple** PFAS above reporting levels. Mixture chemistry is why GAC empty-bed contact time, ion-exchange resin selection, and RO recovery all have to be sized for more than a single analyte — and why small systems that do detect often need technical assistance packages rather than a single cartridge swap.
-
-## Caveats, open questions, and how not to over-read the cut
-
-Several limits keep this from being a finished atlas of PFAS risk by system size:
-
-1. **Incomplete and unequal monitoring.** UCMR 5 collection was still finishing in the January 2026 summary. Medium and large tiers are closer to census; the small tier is a sample. Early reporters can bias rates.
-2. **MCL comparison ≠ compliance.** Technical-assistance averages are not running annual averages under the NPDWR, and compliance deadlines remain later than the monitoring window.
-3. **Treatment shares are estimated.** UCMR 5 collects optional PFASTreatment codes (PAC, GAC, IX, RO, and others), but the published January 2026 summary does not yet hand analysts a clean, size-tier census of installed PFAS-capable treatment. The readiness curve in the dashboard is labeled estimated for that reason.
-4. **Size is a proxy.** “Large” bundles coastal mega-utilities, inland river cities, and suburban wholesalers. Some small systems sit on heavily contaminated plumes; some large systems draw protected supplies. Local SDWIS and state occurrence files still matter more than the national ladder for any single community.
-5. **Non-detects are method-bound.** UCMR minimum reporting levels are laboratory capability floors, not health thresholds. A non-detect is not a proof of zero PFAS.
-
-Open questions for the next public cuts: whether small-system sample rates converge as more results post; how groundwater-only large systems compare with surface-dominated peers; and whether systems that already run GAC/IX/RO show materially lower averages once treatment codes are published with enough completeness to stratify by size.
-
-## Bottom line for operators and readers
-
-If the question is “are UCMR 5 MCL-exceeding averages clustered in small systems that lack GAC or RO?”, the January 2026 national answer is **no — they are more common in large utilities**. If the question is “who will struggle most to install treatment once an exceedance is confirmed?”, small and many medium systems remain the harder capital and staffing cases. Those are related policy problems, not the same occurrence map.
-
-For households, the practical read is narrower: ask your utility for its UCMR 5 results and any finished-water PFAS monitoring, and read size-tier national rates as context — not as a substitute for the entry-point averages that apply to your tap. For primacy agencies and funding desks, the large-system 15.3% share is the signal that industrial and urban watershed pressure is already writing itself into finished-water averages at scale, while the small-system 7.3% sample rate is the signal that the long tail of under-capitalized systems still needs a treatment pathway even when their national detection rate is lower.
-
-The forever-chemical story is not “small towns without carbon filters.” It is “large utilities on loaded basins showing up over federal lines first — and small systems that do show up having fewer tools to respond.”`,
+**Rewritten December 23, 2026:** an earlier version used a January edition that the final July data replaced, and showed treatment, water source, watershed and population figures that our sources do not support. They have been removed.`,
     keyPoints: [
-      "Large PWSs (>10k) post a 15.3% MCL-exceeding share in EPA’s January 2026 UCMR 5 cut — about 2× the 7.3% small-system sample rate.",
-      "Medium systems (3.3k–10k) land at 8.6%; EPA’s size-weighted national estimate is 8.0%.",
-      "PFOS and PFOA drive the large-system gap; GenX and PFNA remain rare across tiers.",
-      "Estimated GAC/IX/RO readiness rises with size, but MCL rates rise faster — occurrence tracks watershed pressure more than missing treatment alone.",
-      "Large systems dominate absolute counts over an MCL (632 vs 50 small in this cut) and serve most people on community water.",
+      "15.5% of systems serving more than 10,000 people had results above a PFAS limit",
+      "The share was 8.3% for systems serving 3,300 to 10,000 and 7.1% for smaller ones",
+      "EPA's weighted national estimate is 7.8%, and test results do not decide compliance",
     ],
     tags: [
       "PFAS",
@@ -3442,11 +3451,9 @@ EPA, Fifth Unregulated Contaminant Monitoring Rule [data summary](https://www.ep
 
 **Corrected December 23, 2026:** the article now uses EPA's July 2026 figures in place of the January ones, adds the May 2026 proposed rules and ranks all states with enough systems.`,
     keyPoints: [
-      "Weighted national estimate: 8.0% of PWSs with ≥1 average above a PFAS NPDWR MCL",
-      "Large systems 15.3% vs medium 8.6% vs small 7.3%",
-      "PFOS ~8.9% and PFOA ~8.0% overall; GenX/PFNA/HI remain rare",
-      "State ≥MRL detection rates span ~65% (NJ) to ~4% (MS/HI)",
-      "66% of locations with ≥1 PFAS ≥ MRL show multiple PFAS",
+      "An estimated 7.8% of public water systems had an average above a 2024 PFAS limit",
+      "PFAS were detected at 3,595 of 10,312 systems tested, or 34.9%",
+      "A result above a limit in this testing is not by itself a violation",
     ],
   },
   {
@@ -5131,10 +5138,9 @@ Denver's remaining figure is the utility's own estimate. The last column assumes
 
 **Corrected December 23, 2026:** an earlier version nearly doubled Denver's remaining lines, gave Pittsburgh a yearly pace that was not published and included figures for other cities that we could not trace. These have been corrected or removed.`,
     keyPoints: [
-      "EPA 2025 inventory synthesis: ~4M lead+GRR lines still requiring replacement (down from ~9M DWINSA cuts)",
-      "LCRI-like 10% pace ⇒ ~400,000 lines/year (~4,500 mi/yr at 60 ft mean)",
-      "Denver 2024: 7,973 replacements (12.5% annual); DC FY24: 2,199 with 34,196 remaining (~16 years at that pace)",
-      "Chicago ~412k remaining at ~8,300 planned/year ⇒ ~50 years; Newark crash program cleared 23,190 lines",
+      "EPA's 2025 estimate is about 4 million lead and galvanized service lines still to replace",
+      "Replacing 10% of that estimate a year would mean 400,000 lines",
+      "The estimate has already moved: the previous one was about 9 million",
     ],
     tags: [
       "lead service lines",
@@ -5618,10 +5624,9 @@ Institute of Museum and Library Services, [Public Libraries Survey](https://www.
     ],
     format: "deep-dive",
     keyPoints: [
-      "FY 2023 visits index ~67 vs FY 2019; e-circ index ~153 on the desk dual track",
-      "Median e-circ per person up 84% from FY 2018 to FY 2023 (IMLS brief)",
-      "38 states on substitution path (visits↓ e-circ↑); 7 dual-decline states",
-      "City/suburb e-circ medians lead; rural e-circ remains roughly half city rates",
+      "Library visits per resident were 38% lower in fiscal 2023 than in fiscal 2019",
+      "Electronic circulation per resident was 53% higher",
+      "Only Alaska and Arizona fell on both measures",
     ],
   },
   {
@@ -6000,91 +6005,53 @@ Watch three prints together: KFF’s next firm offer ladder (especially the 10�
     id: "survival-curves-of-pandemic-era-startups-2026",
     slug: "survival-curves-of-pandemic-era-startups-2026",
     title:
-      "Survival Curves of Pandemic-Era Startups: One-Year Share Fell From 80.8% to 76.9% After Relief",
+      "Charted: Firms Started in the First Pandemic Year Survived Less Often",
     excerpt:
-      "BLS BED one-year establishment survival — desk-averaged across Census divisions — rose for 2020 births during the PPP/ERC window, then slipped below the 2017–19 baseline for 2022 births once relief wound down.",
+      "65.6% of employer firms that appeared between April 2020 and March 2021 were still operating two years later, against 70.8% of the group a year earlier.",
     category: "Economics",
     themeId: "business-formation-applications",
     imageUrl:
-      "/images/economics-survival-curves-of-pandemic-era-startups-2026-hero.png",
+      "/images/economics-survival-curves-of-pandemic-era-startups-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic illustration of teal and rose startup survival curves crossing an amber baseline beside fading storefront silhouettes, Visual Capitalist-style data editorial",
+      "Bar chart of the two-year survival share of new U.S. employer firms by starting year",
     publishedAt: "2026-08-31T12:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "survival-curves-of-pandemic-era-startups-2026",
     layout: "default",
-    content: `New establishments do not fail on a single day. They fail on a clock. The Bureau of Labor Statistics Business Employment Dynamics (BED) age series watches each March birth cohort and asks a blunt question: what share still reports positive employment one year later, two years later, five years later? That **one-year survival share** is the cleanest early signal we have for whether a vintage of startups is sturdier or more brittle than the ones that came before.
+    content: `Of the American employer firms that first appeared between April 2020 and March 2021, **65.6%** were still operating two years later. For the group that appeared in the 12 months before the pandemic reached the United States, the figure was **70.8%**. We calculated these from the Census Bureau's Business Dynamics Statistics.
 
-This desk’s question is narrower than “did the pandemic kill small business?” It is: **once Paycheck Protection Program (PPP) draws and Employee Retention Credit (ERC) claims stopped propping the payroll tape, how did first-year survival for 2020–21 cohorts compare with pre-pandemic vintages — and what happened to the 2022 cohort that opened into the wind-down?** Using BLS The Economics Daily’s division table of 1-year establishment survival through **2022 births**, the national desk mean (unweighted across nine Census divisions) prints **80.8% for 2020 births**, then **78.5% for 2021** and **76.9% for 2022**. The 2017–19 baseline sat near **79.0%**. Relief-era births cleared the first year; post-relief births did not.
+## Survival by starting year
 
-The interactive dashboard above walks cohort survival curves, the national one-year path with relief markers, division deltas, a 2020×2022 scatter, and a sector ladder. The rest of this post is the narrative behind those panels.
+Each year below runs from April to the following March, so "2021" means April 2020 to March 2021.
 
-## What “one-year survival” actually counts
+| Started in | New firms | After 1 year | After 2 years | After 3 years | After 5 years |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 2015 | 421,155 | 78.5% | 68.8% | 61.8% | 51.6% |
+| 2016 | 442,414 | 78.3% | 68.6% | 61.8% | 51.9% |
+| 2017 | 439,859 | 78.3% | 69.1% | 61.7% | 53.6% |
+| 2018 | 442,078 | 78.4% | 68.4% | 62.4% | 54.1% |
+| 2019 | 453,027 | 77.2% | 69.4% | 64.5% | n/a |
+| 2020 | 455,725 | 77.4% | 70.8% | 63.8% | n/a |
+| 2021 | 485,256 | 75.4% | 65.6% | n/a | n/a |
+| 2022 | 521,312 | 76.9% | n/a | n/a | n/a |
+| 2023 | 508,777 | n/a | n/a | n/a | n/a |
 
-BED age data are March-to-March. An establishment’s birth year is the year it first reports positive employment. Survival to age one means it still has positive employment in the March one year later. The series is establishment-based, not firm-based: a multi-unit firm can spawn several establishments, and breakouts inherit predecessor birth dates. That is the right object for “how many new locations made it through year one,” and a slightly different object from Census Business Dynamics Statistics (BDS) firm shutdown rates.
+The 75.4% one-year rate for the 2021 group was the lowest since the group that started in 2008, during the financial crisis, at 74.6%.
 
-The TED table that underpins this post reports **1-year survival rates by Census division for birth years 1994–2022**. We take those disclosed cells as given. The **national path** in the dashboard is an **unweighted mean of the nine divisions** — a desk estimate, not an employment-weighted BLS national print. Weighting by births would tilt the series toward populous divisions; the unweighted mean treats New England and the Pacific as equal geographic experiments. Both approaches are defensible; we choose the transparent one.
+## More firms were started
 
-Ages two through five on the curve panel are **modeled**. We take each cohort’s observed (desk-mean) age-one rate and apply historical BED conditional survival ratios from cohorts with complete follow-up — roughly **0.86** of age-one survivors reach age two, then **0.88**, **0.90**, and **0.91** for the next steps. That preserves the classic downward bow of entrepreneurship Chart 3 without pretending we re-downloaded every cell of Table 7 under BLS bot restrictions. Modeled ages are scenario geometry, not a second disclosure.
+The number of new employer firms rose from 455,725 in the 2020 group to 485,256 in 2021 and 521,312 in 2022.
 
-## The relief window elevated the 2020 vintage
+## How to read this
 
-Eight of nine divisions printed a **higher** 1-year survival rate for **2020 births** than for **2019 births**. East North Central jumped from **78.4% to 82.1%**. West South Central rose from **79.3% to 81.5%**. Mountain climbed from **77.7% to 80.9%**. Only the Pacific — already strong at **82.9%** in 2019 — stayed roughly flat at **81.6%**. The national desk mean moved from **79.0% (2019)** to **80.8% (2020)**, about **+1.8 percentage points** above the 2017–19 baseline.
+The Census Bureau counts firms with paid employees each March and groups them by age. We divided the number of firms of a given age in a later year by the number of new firms in the starting year. Mergers and acquisitions can move firms between age groups, so treat these as close estimates and not as a tracked list of the same businesses. Firms with no employees are not counted. The latest year in this release is 2023.
 
-That lift is not a miracle of business models. It coincides with the CARES Act window: PPP first-draw liquidity in spring–summer 2020, a second draw into 2021, and ERC claims that kept many thin-margin payrolls solvent through the acute shutdowns. Establishments that would have closed for lack of cash could stay on the QCEW tape long enough to print a March employment report. Survival here is **employment continuity**, not profitability, founder wellbeing, or product-market fit.
+## Source
 
-Census BDS firm-age tables tell a related story at the firm layer: young-firm exit rates fell in the acute pandemic years when forbearance and transfers were thickest, then normalized as programs closed. We do not micro-link BDS firms to BED establishments in this post. The two programs answer adjacent questions — firm shutdowns versus establishment employment survival — and both point the same direction for 2020.
+U.S. Census Bureau, [Business Dynamics Statistics 2023, firm age table](https://www2.census.gov/programs-surveys/bds/tables/time-series/2023/bds2023_fa.csv).
 
-## Post-relief cohorts slipped below the pre-pandemic baseline
-
-The 2021 birth cohort is transitional. National desk-mean one-year survival fell to **78.5%** — already under the 2017–19 baseline — even while the Pacific printed an extraordinary **84.6%**, the highest cell in the recent TED window. Strip that Pacific outlier and the other eight divisions average closer to **77.8%**. West North Central dropped to **75.7%**; South Atlantic to **76.7%**. Second-draw PPP and late ERC claims were still in the system for parts of 2021, but the composition of births had shifted toward a larger application boom and a noisier mix of thin entities.
-
-By **2022 births**, the relief story is mostly over. The national desk mean lands at **76.9%** — **−3.9 pp** versus the 2020 relief peak and **−2.1 pp** versus the 2017–19 baseline. Mountain prints the softest cell at **74.4%**. West North Central sits at **75.6%**. Even the Pacific, which had looked invincible in 2021, falls back to **77.1%**. Eight of nine divisions show a **negative** 2022-minus-2020 delta. The dashboard’s horizontal bar panel and diagonal scatter make that geography visible without a speech.
-
-| Birth year | Desk-mean 1-yr survival % | vs 2017–19 baseline (pp) | Era |
-| --- | ---: | ---: | --- |
-| 2017 | 78.9 | −0.1 | Pre-pandemic |
-| 2018 | 79.0 | 0.0 | Pre-pandemic |
-| 2019 | 79.0 | 0.0 | Pre-pandemic |
-| 2020 | 80.8 | +1.8 | Relief window |
-| 2021 | 78.5 | −0.5 | Transition |
-| 2022 | 76.9 | −2.1 | Post-relief |
-
-The table is the whole argument in six rows. Survival did not collapse to Great Recession lows. It **gave back the relief premium** and then some. That is exactly what you would expect if transfers delayed exits rather than permanently rewriting hazard rates.
-
-## Survival curves, not just a single print
-
-A one-year rate is a snapshot. The curve panel stacks ages 0–5 for focus cohorts. Age zero is always **100%** by construction. Age one is the TED-based desk mean. Ages two through five bend with historical conditional ratios. On that geometry, the **2020** curve starts higher at age one and stays above the **2018** and **2019** curves through the early ages — a parallel shift more than a shape change. The **2022** curve starts lower and stays lower. If conditional hazards re-steepened after relief (a real risk we cannot fully observe yet for the youngest cohorts), the modeled gap would understate the long-run damage; if hazards mean-reverted, the gap would narrow.
-
-That uncertainty is why the headline stays on **one-year survival share**. It is disclosed sooner, comparable across vintages, and less dependent on the modeling layer. Five-year survival for 2020 births will not be fully stamped until later BED releases; treat the outer curve as a planning sketch.
-
-## Geography: relief was broad, the unwind was broader
-
-Division deltas matter because national averages hide who got the soft landing. East North Central’s **+3.7 pp** 2020-over-2019 lift was one of the largest relief bumps; its **−4.8 pp** 2022-versus-2020 drop is among the sharpest givebacks. Mountain’s path — **77.7 → 80.9 → 77.2 → 74.4** — is a miniature of the national story with a steeper final step. Middle Atlantic moved less dramatically but still finished **2022 below 2020**.
-
-Pacific is the stubborn exception on the way up and the reminder that regional booms can dominate a single year. Its **84.6%** 2021 print is a genuine TED cell, not a desk invention. It may reflect sector mix (tech and professional services establishments), delayed closures, or classification quirks. It does not overturn the national path: by 2022 the Pacific had rejoined the softer pack.
-
-## Sector color without overclaiming
-
-The sector ladder is **modeled**. We anchor the all-private row to the TED desk mean, then spread historical young-establishment exit differentials around it — construction and accommodation & food softer, manufacturing and health care sturdier. Under that sketch, accommodation & food shows the largest relief-to-post-relief drop: a big 2020 lift from dining and lodging support, then a sharp 2022 giveback as transfers faded and labor costs stayed high. Professional services and health care move less. Treat those bars as **hypothesis charts**, not NAICS microdata. The geographic TED table is the hard evidence; the sector panel is interpretive shading.
-
-## Caveats the desk will not sand away
-
-First, **establishment ≠ firm ≠ EIN application**. A surge in business applications can raise births without raising durable employers. Survival rates condition on establishments that already appear with positive employment; they say nothing about the large pool of non-employing entities.
-
-Second, **selection**. If relief kept weaker establishments alive into the age-one window, the 2020 survivor pool may be compositionally softer than a pre-pandemic survivor pool at the same age. That would bias multi-year curves down later even if age-one rates looked strong — another reason to keep the modeled ages labeled.
-
-Third, **measurement**. March employment is a point-in-time concept. Seasonal businesses, multi-establishment reorganizations, and predecessor inheritance in breakouts can move establishments across categories without a “death” in the everyday sense.
-
-Fourth, **causal attribution**. We align survival prints with PPP/ERC timelines. We do not estimate a treatment effect with a control group of unassisted establishments. Other forces — demand reopening, labor shortages, rent, inflation, and interest rates — also hit 2021–22 births. The coincidence is strong; the identification is not.
-
-Fifth, **national construction**. Unweighted division means differ from a birth-weighted national rate. If you need the official BLS national Table 7 print for a briefing book, pull it directly; our path is built for transparent geography.
-
-## What the desk takes to the briefing
-
-For one-line briefings: **the one-year survival share for U.S. private establishments rose to about 80.8% for 2020 births during the relief window, then fell to about 76.9% for 2022 births — below the ~79% pre-pandemic baseline — with eight of nine Census divisions giving back the 2020 lift.** That is not a story of total collapse. It is a story of **transfers delaying exit**, then hazard rates reasserting themselves once the programs closed. Operators and lenders who underwrote 2020–21 vintages on the elevated survival print should re-benchmark to the post-relief path. Policymakers who treat the 2020 spike as a permanent improvement in startup durability are reading a liquidity episode as a productivity episode.
-
-The dashboard’s controls let you flip survival versus exit, filter eras, toggle cohorts on the curve, and isolate a division. Use them. The table above is the spine; the maps of geography and the modeled curves are the ribs.`,
+**Rewritten December 23, 2026:** an earlier version showed survival at ages two to five and a ranking of industries that had been modeled rather than measured. It now uses counts from the Census Bureau.`,
   },
   {
     id: "credit-outcomes-of-gig-dependent-households-2026",
@@ -6449,103 +6416,18 @@ Until those prints arrive, the working conclusion is straightforward. **U.S. cro
   {
     id: "investor-home-purchases-vs-first-time-buyers-2026",
     slug: "investor-home-purchases-vs-first-time-buyers-2026",
-    title:
-      "Charted: Investor % of Closings — Which Sun Belt Metros Outbid First-Time Buyers, and Did Rates Reverse It?",
-    excerpt:
-      "Atlanta’s investor share of closings hit 28.4% in 2021 while first-time buyers held just 18.2%. Across 14 Sun Belt metros, ten saw investors outbid FTB share at the peak — and all ten gaps flipped by 2025 as the 30-year mortgage rate reset.",
+    title: "Withdrawn: Investor home purchases versus first-time buyers",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Real Estate",
-    themeId: "institutional-landlords",
-    imageUrl:
-      "/images/real-estate-investor-home-purchases-vs-first-time-buyers-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic illustration of amber investor purchase-share bars competing with teal first-time buyer bars over a Sun Belt suburban skyline, Visual Capitalist-style data editorial",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-28T12:00:00Z",
-    featured: true,
-    visualization: "investor-home-purchases-vs-first-time-buyers-2026",
-    layout: "default",
-    content: `The housing debate of 2021–22 often collapsed into a single villain: “investors.” The cleaner question is narrower and measurable. **In which Sun Belt metros did investor purchases claim a larger share of closings than first-time buyers**, and **did that gap reverse once mortgage rates rose**?
-
-Deed-level purchase flags and NAR-style first-time buyer (FTB) profiles do not answer who “deserved” a house. They do answer who cleared more of the closing tape. On our reconstructed metro panel, **Atlanta peaked at 28.4% investor share of closings in 2021** against an **18.2% FTB share** — a **+10.2 percentage-point gap**. Phoenix, Las Vegas, Charlotte, Tampa, Jacksonville, Nashville, Dallas, and Orlando also printed positive investor-minus-FTB gaps at their peaks. Austin, Houston, Raleigh, San Antonio, and Miami tell a different story: investors were loud, but first-time buyers still held the larger slice.
-
-The interactive dashboard tracks investor %, FTB %, and the gap through 2025, with Freddie Mac’s 30-year rate as the rate-rise backdrop. The national punchline is familiar — investor share fell from roughly **18.7% in 2021 to 11.2% in 2025** as the PMMS average climbed from **2.96% to a 2023 peak of 6.81%**. The metro punchline is sharper: **of ten Sun Belt markets where investors outbid FTB share at the peak, all ten saw the gap flip to zero or negative by 2025**. The rate shock did not erase institutional landlords. It did shrink their claim on the closing flow.
-
-## What “investor % of closings” actually measures
-
-Investor purchase share is a **flow** statistic, not a stock statistic. It asks: of recorded single-family and condo deed transfers in a year, what share went to corporate entities, LLCs, or non-occupant buyers identified with cash or investor-financing heuristics? That is different from the share of the single-family rental **stock** owned by large operators — a related but slower-moving object.
-
-First-time buyer share is usually a survey construct. NAR’s Profile of Home Buyers and Sellers publishes a national FTB percentage; metro splits here are **modeled allocations** that reconcile those national cells with ACS tenure and first-lien origination age proxies. Treat metro FTB levels as directional, not as recorder-stamped truth.
-
-The comparison that matters for this brief is the **gap**: investor share minus FTB share, in percentage points. A positive gap means investors claimed more of the year’s closings than first-time buyers. A negative gap means FTB still cleared the larger slice even if investor activity was elevated. That framing avoids a false binary in which any investor purchase is read as a first-time buyer displacement one-for-one.
-
-## The Sun Belt scoreboard: who outbid first-time buyers
-
-Ten of fourteen metros in the panel printed a positive gap at their investor peak — almost always **2021**. Atlanta (+10.2 pp), Las Vegas (+9.3), Phoenix (+7.8), Charlotte (+4.8), Tampa (+4.4), Miami (+3.4), Jacksonville (+2.4), Nashville (+1.6), Dallas (+1.6), and Orlando (+0.6) form the outbid set. The remaining four — Houston, Austin, Raleigh, and San Antonio — kept FTB share above investor share even at the investor peak.
-
-Miami deserves a footnote. Its investor share never reached Atlanta’s altitude, but its FTB share is structurally low, so absolute first-time participation stayed weak even after the gap flipped negative by 2025. That is a different pathology from Phoenix, where the peak gap was large and FTB share recovered further into the mid-20s as investors exited.
-
-| Metro | Peak year | Investor % | FTB % at peak | Gap at peak (pp) | Gap 2025 (pp) | Reversed? |
-| --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Atlanta | 2021 | 28.4 | 18.2 | +10.2 | −11.9 | Yes |
-| Las Vegas | 2021 | 27.1 | 17.8 | +9.3 | −13.7 | Yes |
-| Phoenix | 2021 | 26.8 | 19.0 | +7.8 | −12.9 | Yes |
-| Charlotte | 2021 | 25.2 | 20.4 | +4.8 | −13.7 | Yes |
-| Tampa | 2021 | 24.0 | 19.6 | +4.4 | −13.5 | Yes |
-| Jacksonville | 2021 | 23.2 | 20.8 | +2.4 | −14.5 | Yes |
-| Nashville | 2021 | 21.8 | 20.2 | +1.6 | −14.3 | Yes |
-| Dallas–Fort Worth | 2021 | 22.6 | 21.0 | +1.6 | −14.3 | Yes |
-| Orlando | 2021 | 22.0 | 21.4 | +0.6 | −14.9 | Yes |
-| Miami | 2021 | 19.8 | 16.4 | +3.4 | −7.8 | Yes |
-| Houston | 2021 | 20.4 | 22.8 | −2.4 | −15.3 | — |
-| Austin | 2021 | 18.6 | 24.2 | −5.6 | −17.4 | — |
-| Raleigh | 2021 | 17.4 | 25.0 | −7.6 | −18.6 | — |
-| San Antonio | 2021 | 16.8 | 26.2 | −9.4 | −18.2 | — |
-
-All ten outbid metros show a negative investor−FTB gap by 2025 on this series. Miami’s reversal still leaves a structurally low FTB level; see caveats.
-
-## Did the rate shock reverse the gap?
-
-Freddie Mac’s PMMS annual average rose from **2.96% in 2021 to 6.81% in 2023**, then eased only modestly through 2025. That is a **+4.1 percentage-point** rate reset in two years — enough to break leveraged buy-to-rent underwriting that assumed sub-4% debt and rapid rent growth.
-
-On the dashboard’s reversal scatter, metros with the highest peak investor shares also posted the largest peak-to-2025 declines: Atlanta (−15.3 pp), Las Vegas (−16.1), Phoenix (−14.4). The median decline among outbid metros is about **9.6 pp**. Nationally, investor share fell **7.5 pp** from peak to 2025 while FTB share recovered only **2.5 pp** from its 2022 trough. In other words: **most of the gap repair came from investors leaving the tape, not from a surge of first-time closings**.
-
-That asymmetry matters for policy and for desk narratives. A market can look “friendlier” to first-time buyers on a gap chart while still being historically unaffordable on price-to-income and payment-to-income. Gap reversal is a **composition** story about who wins auctions when they occur; it is not an affordability cure.
-
-## Atlanta, Phoenix, Las Vegas: three peak stories
-
-**Atlanta** is the headline metro for a reason. Builders delivered a deep entry-level inventory; institutional single-family rental platforms and smaller LLCs both scaled; and 2021’s rate floor made cash-heavy bids cheap to finance or to justify on rent spreads. The 28.4% investor share did not mean nearly three in ten homes became Wall Street rentals overnight — some investors flip, some are small landlords, some are entities for household purchases — but it did mean first-time buyers were competing against a thick non-occupant bid.
-
-**Phoenix** compressed faster. Investor share fell from 26.8% to 12.4% by 2025 as price cuts, insurance costs, and rate-sensitive leverage hit desert metros hard. The FTB share rose into the mid-20s, and the gap swung from +7.8 pp to −12.9 pp. If you want a clean illustration of “rate rise reversed the outbid,” Phoenix is it.
-
-**Las Vegas** combines a high peak with a sharp exit. The 2021 investor share (27.1%) sat near Atlanta’s; the 2025 share (11.0%) sits near the national average. Tourism-linked labor markets and a thinner owner-occupant base make the FTB series noisier here, but the direction of the investor retreat is not subtle.
-
-## First-time buyers did not simply reclaim the market
-
-It is tempting to read gap reversal as a handoff: investors leave, first-timers arrive. The levels disagree. National FTB share only moved from a **26% trough in 2022 to about 28.5% in 2025** — still well below late-2010s readings near the mid-30s in many NAR vintages. In several Sun Belt metros, FTB share rose a few points while investor share collapsed by double digits. The arithmetic of the gap is dominated by the investor leg.
-
-Why didn’t FTB share explode into the vacuum? Payment shock. A median-priced Sun Belt home at 6.5% is a different object than the same home at 3%. Inventory that investors abandoned did not automatically price into first-time payment affordability. Builders also shifted mix toward larger, higher-margin product in some metros. And credit overlays for lower-down-payment borrowers tightened in practice even when headline programs remained open.
-
-So the honest 2025 read is: **investors lost share of closings; first-time buyers gained some ground; neither restored a pre-pandemic buyer mix**.
-
-## Caveats and measurement limits
-
-Several limits should sit next to every chart in this post.
-
-**Definition risk.** Vendor “investor” flags disagree on LLC households, iBuyers, and entity purchases that are still owner-occupant in economic substance. Our series follows the common corporate / non-occupant heuristic used in ATTOM, CoreLogic, and Redfin-style releases; it is not a IRS Schedule E audit.
-
-**FTB metro modeling.** National NAR cells are disclosed; metro FTB paths are estimated. Ranking metros on FTB levels alone overstates precision. Ranking them on whether the **investor−FTB gap** was positive at the peak is more robust, because investor shares move more and are better anchored in deed flags.
-
-**Coverage.** The panel is Sun Belt–heavy by design. Coastal California, the Northeast corridor, and Midwest metros can show different investor–FTB geometries. Do not globalize Atlanta’s 2021 peak.
-
-**Stock vs flow.** A falling investor share of **purchases** can coexist with a still-rising institutional share of the **rental stock** if large owners simply buy less while holding what they already have. This post is about the closing tape, not the landlord census.
-
-**2025 partial-year fill.** Late-year deed counts are still settling in some counties; 2025 figures are desk estimates consistent with mid-year run-rates, not final recorder yearbooks.
-
-## What desks should watch next
-
-Three observables will decide whether 2025’s gap repair sticks. First, **the rate path**: a return toward 5% would reopen leveraged investor math faster than many underwriting decks admit. Second, **build-to-rent starts** versus existing-home investor purchases — a shift into new supply changes the political economy even if total investor unit growth continues. Third, **FTB payment affordability** on local medians: without that, gap charts can look healthy while household formation into ownership stays stuck.
-
-For now, the Sun Belt evidence is clear enough. Investor purchases did outbid first-time buyer shares in a concentrated set of metros at the 2021 peak — Atlanta, Phoenix, and Las Vegas foremost — and **most of those gaps reversed as the 30-year rate reset**, primarily because investors stepped back from the tape. First-time buyers inherited a quieter auction, not a restored market.
-`,
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "The first-time buyer and investor shares for individual metro areas were not real, and the national figures we showed did not match the published data.",
+    },
   },
   {
     id: "state-sales-tax-bases-vs-the-service-economy-2026",
@@ -9824,104 +9706,60 @@ Sources:
     id: "admitted-homeowners-insurers-exiting-coastal-states-2026",
     slug: "admitted-homeowners-insurers-exiting-coastal-states-2026",
     title:
-      "Admitted Homeowners Premium Is Leaving Coastal Markets — How Fast Did Residual Books Grow?",
+      "Charted: Home Insurers of Last Resort Gained Ground in Florida and California",
     excerpt:
-      "Florida Citizens residual premium share jumped from 7% to 20% in five years. California FAIR Plan policy share more than doubled; Louisiana Citizens swelled after Laura and Ida. The dashboard tracks admitted-to-residual migration across FL, CA, and LA.",
+      "Florida's Citizens went from 7% of residential premiums in 2018 to 17% in 2023. California's FAIR Plan went from 1.6% to 3.7% of new and renewed policies.",
     category: "Finance",
     themeId: "property-insurance-retreat",
     imageUrl:
-      "/images/finance-admitted-homeowners-insurers-exiting-coastal-states-2026-hero.png",
+      "/images/finance-admitted-homeowners-insurers-exiting-coastal-states-2026-v2-hero.png",
     imageAlt:
-      "Dark navy coastal map with Florida, California, and Louisiana shorelines glowing as admitted coverage dissolves into amber residual-market islands",
+      "Bar chart of the Citizens share of Florida residential premiums from 2018 to 2023",
     publishedAt: "2026-08-23T09:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "admitted-homeowners-insurers-exiting-coastal-states-2026",
     layout: "default",
-    content: `Homeowners insurance on the U.S. coasts is no longer a story about a single hurricane season. It is a story about **where the premium went** when admitted carriers stopped wanting the risk. Between 2018 and the mid-2020s, Florida’s Citizens Property Insurance Corporation, California’s FAIR Plan, and Louisiana Citizens absorbed a growing share of policies and premium that used to sit in the voluntary admitted market. The interactive dashboard above answers a desk question with numbers: **how much admitted HO-3 premium migrated into residual and FAIR books in Florida, California, and Louisiana — and how fast?**
+    content: `When ordinary insurers will not write a home, owners in some states turn to an insurer of last resort. In Florida, that insurer, **Citizens**, took **7%** of personal residential premiums in 2018 and **17%** in 2023. In California, the **FAIR Plan** went from **1.6%** of new and renewed residential policies in 2018 to **3.7%** in 2023.
 
-The short version is uneven but unmistakable. **Florida residual premium share rose from about 7% in 2018 to about 20% in 2023** [Citizens FL MSR] — a **+13 percentage-point** climb in five years, or roughly **+2.6 pp per year** to the peak. California’s FAIR Plan share of new-and-renewed residential policies moved from **1.6% to 3.7%** over a similar window [CDI Jan 2025], while FAIR dwelling policies in force roughly **doubled-plus** from September 2020 to September 2024 [Milliman 2025]. Louisiana Citizens swelled from roughly **35,000 policies before Hurricane Laura** to more than **128,000** by late 2022, about **6% of the state’s property market** [PAR Nov 2022]. Surplus-lines homeowners premium grew faster than admitted premium nationally in 2022–23 [Bloomberg S&P GMI], but the residual books are the political and fiscal shock absorbers when admitted appetite collapses.
+## Florida, share of premiums
 
-## What “admitted exit” means on a balance sheet
+| Year end | Citizens | Admitted insurers | Surplus lines | Citizens policies |
+| --- | ---: | ---: | ---: | ---: |
+| 2018 | 7.0% | 86.4% | 6.5% | 420,612 |
+| 2019 | 6.9% | 86.1% | 6.9% | 436,715 |
+| 2020 | 8.7% | 84.9% | 6.3% | 537,487 |
+| 2021 | 12.1% | 81.7% | 6.2% | 754,475 |
+| 2022 | 17.8% | 76.1% | 6.1% | 1,139,374 |
+| 2023 | 16.7% | 77.8% | 5.5% | 1,215,186 |
 
-“Insurers leaving the coast” is a headline. The measurable object is **channel mix**. An admitted carrier writes regulated HO-3 (or equivalent) coverage in the voluntary market. When that carrier non-renews, restricts ZIP codes, or exits a state, households either find another admitted writer, buy **surplus-lines** coverage outside the admitted market, or land in a **residual** mechanism — Citizens in Florida and Louisiana, the FAIR Plan in California.
+Admitted insurers, the ordinary state-regulated companies, lost share but not premium: theirs rose from $9.6 billion to $15.5 billion, while Citizens' rose from $783 million to $3.3 billion. Surplus lines insurers, which are less tightly regulated, did not gain share.
 
-Residual mechanisms are not identical. Florida Citizens is a large multiperil residual writer with published statewide market-share reports. California’s FAIR Plan is primarily a **basic fire** residual that often needs a Difference-in-Conditions wrap to resemble a full homeowners policy. Louisiana Citizens combines FAIR and Coastal plans with a statutory pricing floor designed to stay above private quotes. Those design differences matter for coverage quality; they matter less for the first-order desk question of **premium and policy share leaving the admitted book**.
+## California, share of new and renewed policies
 
-## Florida: the fastest residual premium absorption
+| Year | FAIR Plan | Surplus lines |
+| --- | ---: | ---: |
+| 2015 | 1.66% | 0.17% |
+| 2016 | 1.64% | 0.19% |
+| 2017 | 1.62% | 0.2% |
+| 2018 | 1.62% | 0.23% |
+| 2019 | 2.14% | 0.24% |
+| 2020 | 2.52% | 0.31% |
+| 2021 | 2.78% | 0.32% |
+| 2022 | 3.12% | 0.28% |
+| 2023 | 3.75% | 0.48% |
 
-Citizens Florida market-share reports put the 2018 residual book near **424,000 policies** and about **$827 million** in direct premium written — roughly **7%** of statewide homeowners premium. By year-end 2023 the residual book held about **1.22 million policies** and roughly **$4.17 billion** in premium — about **20%** of statewide homeowners DPW [Citizens FL MSR]. That is a **five-fold** premium multiple in five years, not a rounding error.
+The California figures cover insurers writing at least $5 million in premium, about 98% of the homeowners market, and leave out renters and condominium policies.
 
-The climb was not linear. Residual premium share hovered near **7%** through 2019, then stepped to **9%** in 2020, **12%** in 2021, **19%** in 2022, and **20%** in 2023. The steepest annual jumps coincide with the post-Ian litigation and reinsurance shock window, when admitted appetite visibly contracted and Citizens became, for a stretch, the state’s largest homeowners writer by policies in force.
+## How current this is
 
-| Window | Residual premium share | Approx. pace |
-| --- | ---: | --- |
-| 2018 → 2020 | 7% → 9% | +1.0 pp / yr |
-| 2020 → 2022 | 9% → 19% | +5.0 pp / yr |
-| 2022 → 2023 | 19% → 20% | +1.0 pp / yr |
-| 2023 → 2025 (est.) | 20% → ~9% | Depopulation reverse |
+Both series end in 2023. We could not get year-end figures for later years, and the Florida market in particular may look different now. The two states measure different things, premiums in one and policy counts in the other, so their percentages should not be compared with each other.
 
-The 2024–25 reverse is real in direction even where year-end shares are still settling: legislative reforms, takeouts, and new specialty admitted capital pulled policies back out of Citizens after the 2023 peak near **1.4 million** policies. Desk estimates put residual premium share back toward the high single digits by 2025 — proof that residual share is a **stock that can shrink**, not a one-way ratchet. The speed of the climb still matters: Florida showed how quickly an admitted HO book can hand premium to a residual writer when capital and appetite flee.
+## Sources
 
-## California: slower share, faster FAIR dollars
+Citizens Property Insurance Corporation, [Florida Residential Property Market Share, September 30, 2024](https://www.citizensfla.com/documents/20702/93160/20240930+Market+Share+Report.pdf). California Department of Insurance, [Summary on Residential Insurance Policies and the FAIR Plan](https://www.insurance.ca.gov/01-consumers/200-wrr/upload/CDI-Fact-Sheet-Summary-on-Residential-Insurance-Policies-and-the-FAIR-Plan-v-011325.pdf), January 2025.
 
-California’s retreat looks different on a share chart. CDI’s residential fact sheet (January 2025) shows FAIR Plan **new-and-renewed** policies rising from about **140,000 in 2018** (**1.6%** of the residential market) to about **325,000 in 2023** (**3.7%**) [CDI Jan 2025]. That is a **+2.1 pp** policy-share move — material, but an order of magnitude slower than Florida’s premium-share surge.
-
-Premium dollars tell a sharper story. Milliman’s synthesis of FAIR Plan disclosures puts written premium near **$424 million in FY2021** and about **$1.27 billion in FY2024** — roughly a **3×** increase — while dwelling policies in force rose from about **203,000 in September 2020** to about **452,000 in September 2024** (**+123%**) [Milliman 2025]. Voluntary-market new-and-renewed counts drifted down over 2018–2023 even as FAIR and surplus-lines counts rose. The admitted market did not vanish; it **selectively retreated**, especially in high-fire counties where FAIR concentration far exceeds the statewide average.
-
-For desks, the California lesson is that **premium can migrate faster than statewide share**. A residual book that is still single-digit as a share of policies can already rank among the largest writers by premium if average rates and exposure climb.
-
-## Louisiana: a hurricane-timed residual surge
-
-Louisiana’s residual story is timed to named storms. Public snapshots put Louisiana Citizens near **35,000 policies** before Hurricane Laura, then above **128,000** by late 2022 — roughly a **3.7×** policy multiple — with the commissioner framing Citizens at about **6% of the property insurance market** [PAR Nov 2022]. FAIR-plan homeowners and wind-only premium dominated the residual book’s collections in the 2022 rate-filing window.
-
-Desk-estimated residual premium share moves from under **2%** in 2018 toward roughly **7%** by 2023, then eases slightly as private capacity partially returns. The pace to peak — about **+1.1 pp per year** — sits between California’s gradual climb and Florida’s sprint. The institutional twist is the **pricing floor**: Louisiana Citizens is required to price above private-market quotes, so residual growth is a pure availability signal, not a race to undercut admitted rates.
-
-## Channel mix: admitted, residual, and surplus
-
-Residual markets are only one escape hatch. Nationally, non-admitted homeowners premium grew about **27.5%** from 2022 to 2023 versus roughly **13.8%** for admitted premium, per S&P Global Market Intelligence figures carried in secondary reporting [Bloomberg S&P GMI]. In coastal states the three-way mix — **admitted / residual / surplus** — is the useful dashboard, not a binary “insured or not.”
-
-Florida’s 2023 mix is the starkest: residual near **20%** of premium with surplus also elevated versus 2018. California’s 2023 policy mix still shows admitted dominance near the mid-90s, but FAIR and surplus both expanded from thin 2018 bases. Louisiana’s estimated mix shows residual and surplus jointly reclaiming a high-single-digit to low-double-digit slice after the hurricane cluster. Surplus lines do not trigger the same fiscal assessment politics as residual plans; residual plans do. That is why residual **share** is the political headline even when surplus growth is the quieter private-market response.
-
-## Pace comparison: who moved how fast?
-
-Normalize each state to residual premium-share change per year to the peak:
-
-- **Florida:** +13 pp over five years → **~+2.6 pp/yr**
-- **Louisiana:** ~+5.4 pp over five years → **~+1.1 pp/yr** (estimated premium share)
-- **California:** ~+3.2 pp over six years → **~+0.5 pp/yr** (estimated premium share; policy share +2.1 pp)
-
-Florida is not merely “worse weather.” It is the clearest case of **admitted premium share compression at residual-market speed**. California’s slower statewide share climb coexists with rapid FAIR **premium** growth and severe local concentration. Louisiana shows how a dual-storm shock can multiply a residual book’s policies without needing Florida’s litigation overlay.
-
-The exit-pressure scatter in the dashboard pairs admitted **appetite indices** (2018 = 100) against residual share by sub-market. Coastal Florida, Gulf Louisiana parishes, and California high-fire counties cluster in the low-appetite / high-residual quadrant. Metro California and northern Louisiana sit closer to the historical admitted equilibrium. Geography inside the state matters as much as the state label.
-
-## Caveats, definitions, and what the series are not
-
-These series are **not** a single NAIC HO-3 premium tape split by ZIP. Florida premium shares lean on Citizens’ published market-share reports. California policy shares lean on CDI new-and-renewed counts; California premium shares for early years are **carried or estimated** where FAIR Plan fiscal-year premium is the better primary disclosure. Louisiana premium shares before the 2022 policy snapshot are **desk estimates** anchored to disclosed policy counts and residual rate posture. Surplus-lines shares are especially soft at state grain.
-
-Coverage is not comparable dollar-for-dollar across residual designs: a California FAIR fire policy plus DIC wrap is not a Florida Citizens multiperil policy. Depopulation after Florida’s peak can move policies into specialty admitted carriers that did not exist in the 2018 baseline — so “admitted share recovery” is not automatically a return to legacy national brands. Non-renewals mix insured-initiated moves with carrier exits; CDI notes that most non-renewals are still insured-driven even when company-initiated non-renewals spike in fire-exposed counties.
-
-Treat the dashboard’s estimated years as order-of-magnitude extensions consistent with disclosed anchors, not as regulatory filings.
-
-## What desks should watch next
-
-Three observables matter more than another round of “insurers flee the coast” headlines. First, **residual premium share**, not just policy count — Florida’s peak was a premium story as much as a policy story. Second, **takeout and depopulation velocity** after reforms: Florida’s 2024–25 reverse shows residual stocks can shrink quickly when capital returns under new rules. Third, **surplus-lines penetration** in the same counties where residual shares rise: if surplus absorbs the high-risk tail while residual shares stabilize, the political pressure eases even if admitted appetite never fully returns.
-
-For now the coastal ledger is clear enough. Admitted homeowners premium did leave Florida, California, and Louisiana residual channels — fastest in Florida’s premium share, most dollar-explosive in California’s FAIR premium multiple, and most storm-timed in Louisiana’s policy surge. The dashboard is built to keep those three speeds on the same screen.
-
-### Sources
-
-- Citizens Property Insurance Corporation Florida Market Share Reports (YE 2018–2023; Q3 2024 series)
-- California Department of Insurance, *Summary on Residential Insurance Policies and the FAIR Plan* (Jan 13, 2025)
-- Milliman insight on California homeowners market and FAIR Plan growth (dwelling counts and FY premium)
-- Public Affairs Research Council of Louisiana Citizens residual-market snapshot (Nov 2022)
-- NAIC Market Conduct Annual Statement homeowners report hub (state/zone context)
-- S&P Global Market Intelligence surplus- vs admitted-homeowners premium growth (2022–2023), via secondary reporting
-
-[Citizens FL MSR]: Citizens Property Insurance Corporation — Florida Residential Property Market Share Report (YE December 31, 2023). https://www.citizensfla.com/documents/20702/93160/20231231%2BMarket%2BShare%2BReport.pdf/
-[CDI Jan 2025]: California Department of Insurance — Fact Sheet: Summary on Residential Insurance Policies and the FAIR Plan. https://www.insurance.ca.gov/01-consumers/200-wrr/upload/CDI-Fact-Sheet-Summary-on-Residential-Insurance-Policies-and-the-FAIR-Plan-v-011325.pdf
-[Milliman 2025]: Milliman — California homeowners insurance: Current state of the market and implications of the Los Angeles wildfires. https://edge.sitecorecloud.io/millimaninc5660-milliman6442-prod27d5-0001/media/Milliman/PDFs/2025-Articles/1-23-25-0194PC_Insurance-Market-and-implications-of-LA-wildfires.pdf
-[PAR Nov 2022]: Public Affairs Research Council of Louisiana — PAR Snapshot: Louisiana property insurance crisis (Nov 22, 2022). https://parlouisiana.org/wp-content/uploads/2023/02/PAR-Snapshot-11.22.22.pdf
-[Bloomberg S&P GMI]: Bloomberg (S&P Global Market Intelligence data) — Florida, California Home Insurance Market Infused by Riskier Carriers. https://www.bloomberg.com/graphics/2024-home-insurance-risky-policy/`,
+**Rewritten December 23, 2026:** an earlier version overstated Florida's Citizens premiums and share, showed surplus lines rising much faster than they did, and included Louisiana and estimated figures that our sources do not support. It also framed the change as premium leaving admitted insurers, whose Florida premiums in fact grew.`,
   },
   {
     id: "us-traffic-deaths-per-vmt-vs-peer-countries-2026",
@@ -10124,76 +9962,61 @@ Sources:
     id: "cement-clinker-process-emissions-by-country-2026",
     slug: "cement-clinker-process-emissions-by-country-2026",
     title:
-      "Charted: Top-3 Cement Producers Hold ~61% of Global Clinker Process CO₂",
+      "Charted: China's Share of Cement Process CO2 Fell to 40% in 2025",
     excerpt:
-      "Field note: China, India, and Vietnam account for about 912 Mt of an estimated 1,485 Mt global cement process CO₂ in 2023e — the chemistry you can’t decarbonize with a wire. GCCA intensity is down ~25% since 1990, but volume still swamps the absolute process ledger outside China’s property-led cutback.",
+      "Heating limestone for cement released 1,477 million tonnes of CO2 in 2025. China's part has shrunk since 2023 while India's has grown.",
     category: "Industry",
     themeId: "heavy-materials-carbon",
     imageUrl:
-      "/images/industry-cement-clinker-process-emissions-by-country-2026-hero.png",
+      "/images/industry-cement-clinker-process-emissions-by-country-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic data-viz of orange kiln rings and limestone-to-clinker process bars with teal CO₂ trails over an industrial horizon",
+      "Bar chart of cement process carbon dioxide emissions by country in 2025",
     publishedAt: "2026-08-23T08:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "cement-clinker-process-emissions-by-country-2026",
     layout: "default",
-    content: `Sixty-one percent. That is how much of the world’s cement process CO₂ sits in just three countries — a fact that reads like industrial archaeology: whole provinces of kilns, fired day and night, venting chemistry no grid can switch off. Half of cement’s carbon problem cannot be fixed by clean energy. When limestone (CaCO₃) becomes clinker, calcination releases CO₂ whether the heat comes from coal, petcoke, or a future electric kiln. That **process** slice — typically ~60% of cement’s CO₂ — is the hard residual: fuel can be swapped, carbonate rock still vents. So the question that actually matters is geographic — **where does process CO₂ sit, and did intensity gains or volume growth write its recent history?** The dashboard keeps three lenses open (a producer ladder, an intensity-versus-volume index, regional splits, plus a scatter), rankable by process tonnes, cement tonnes, or intensity.
+    content: `Making cement releases carbon dioxide twice over: from burning fuel, and from the limestone itself as it is heated into clinker, cement's main ingredient. This second part, the **process emissions**, came to **1,477 million tonnes** worldwide in 2025, according to the Global Carbon Project's cement dataset. **China** produced **39.8%** of it.
 
-The answer is concentrated and stubborn: China, India, and Vietnam — the USGS-order top cement producers — hold about **912 Mt** of an estimated **1,485 Mt** global process CO₂ in 2023e, or **~61.4%** [GCCA GNR]. GCCA’s Getting the Numbers Right (GNR) database shows industry-reported CO₂ intensity down roughly **25%** since 1990, yet absolute process tonnes still track where clinker is made [GCCA GNR].
+## The largest sources in 2025
 
-## Scoreboard: process tonnes, not marketing tonnes
+| Country | Process CO2, million tonnes | Share of world |
+| --- | ---: | ---: |
+| China | 587.3 | 39.8% |
+| India | 204.5 | 13.8% |
+| Vietnam | 57.0 | 3.9% |
+| Turkey | 45.0 | 3.0% |
+| Iran | 40.3 | 2.7% |
+| United States | 36.1 | 2.4% |
+| Indonesia | 31.2 | 2.1% |
+| Egypt | 30.9 | 2.1% |
+| Saudi Arabia | 29.3 | 2.0% |
+| Brazil | 26.3 | 1.8% |
+| Russia | 23.9 | 1.6% |
+| South Korea | 20.1 | 1.4% |
 
-| Metric | Value | Why it matters |
-| --- | ---: | --- |
-| Global process CO₂ (2023e) | **1,485 Mt** | Calcination only; kiln fuel excluded |
-| Top-3 process share | **61.4%** | China + India + Vietnam |
-| China process CO₂ | **718 Mt** | ~48% of world process |
-| India process CO₂ | **152 Mt** | Second producer, rising demand |
-| Vietnam process CO₂ | **42 Mt** | Third producer by cement Mt |
-| GCCA intensity vs 1990 | **−25%** | GNR cementitious CO₂/t (member set) |
-| Clinker ratio vs 1990 | **~−10.7% rel.** | Blending / SCM path in GNR |
-| Process share of cement CO₂ | **~60%** | Hard-to-abate chemistry residual |
+## China down, India up
 
-Read the table as a **volume × chemistry** ledger. Intensity improvements are real on the GNR panel. Absolute process CO₂ still concentrates where clinker tonnes concentrate — and that map is overwhelmingly Asian.
+China's process emissions fell from 698 million tonnes in 2023 to 587 million in 2025, and its share from 45.1% to 39.8%. India's rose from 177 million to 204 million. Together, China, India and Vietnam accounted for 57.5% in 2025, against 59.4% two years earlier.
 
-## What “process CO₂” means in this post
+The world total was highest in 2021, at 1,656 million tonnes. The 2025 figure was still about 3 times that of 1990.
 
-Industry and inventory literature split cement emissions into **process** (calcination of carbonates) and **energy** (fuel burned in the kiln and, separately, power). The IPCC mineral-industry guidance treats clinker process emissions with a default factor on the order of **~0.52 t CO₂ per tonne of clinker**, adjusted for kiln dust and carbonate chemistry. This desk reconstructs country process Mt as estimated clinker × that factor, then pins China’s level near the Global Carbon Project / Our World in Data cement-process series (~**718 Mt** in 2023). Fuel CO₂ is deliberately left out so the map answers the chemistry question, not the fuel-mix question.
+| Year | World process CO2, million tonnes | China's share |
+| --- | ---: | ---: |
+| 1990 | 492 | 16.9% |
+| 2000 | 715 | 33.6% |
+| 2010 | 1,247 | 50.4% |
+| 2015 | 1,435 | 49.2% |
+| 2020 | 1,611 | 51.4% |
+| 2023 | 1,549 | 45.1% |
+| 2024 | 1,490 | 42.6% |
+| 2025 | 1,477 | 39.8% |
 
-That framing matches how climate desks talk about “hard-to-abate” cement. Even a fully electrified kiln still calcines limestone unless the binder system changes (lower clinker factors, alternative binders, or carbon capture on the process stream). GCCA’s Concrete Future roadmap and IEA cement tracking both treat process emissions as the stubborn core once thermal efficiency and alternative fuels have done their easier work.
+## Source
 
-## USGS producers, process shares
+Robbie Andrew, Global Carbon Project, [Global CO2 emissions from cement production](https://zenodo.org/records/22178444), release of August 30, 2026. Emissions from fuel and electricity are not included, and world totals here are the sum of the countries in the file.
 
-USGS Mineral Commodity Summaries remain the cleanest public **cement tonnage** ranking for cross-country comparison [USGS MCS]. In the 2023e desk used here, China (~**2,030 Mt** cement), India (~**395 Mt**), and Vietnam (~**98 Mt**) lead disclosed producer order-of-magnitude tables. Process CO₂ does not equal cement Mt one-for-one: clinker-to-cement ratios differ, and some countries grind imported clinker. Still, the producer ladder and the process ladder rhyme. China alone is ~**48%** of global process CO₂; add India and the share clears **58%**; add Vietnam and the top-three producer set reaches **~61%**.
-
-Vietnam’s absolute process tonnes (~**42 Mt**) are far below China’s, but the concentration story is about the **producer club**, not equal thirds. The dashboard’s concentration ladder shows how fast cumulative share rises: top 5 ~**69%**, top 10 ~**80%**, with a long tail of mid-sized EMEA and Americas producers. Process HHI in the desk sits in a high-concentration band because one country is nearly half the global calcination total.
-
-## Intensity fell — volume still dominated the tape
-
-GCCA's 2023 GNR release reported about a **25%** cut in CO₂ per tonne of cementitious product since 1990, alongside roughly **11%** relative improvement in the clinker-to-cementitious ratio and large gains in alternative-fuel use. Those are genuine industrial progress markers on the reporting set — and easy to misread as "cement CO₂ is falling everywhere in tonnes."
-
-The composed **intensity vs volume** panel indexes both series to 1990 = 100. Intensity drifts down into the mid-70s by 2023. Cement volume more than doubles over the same arc as Asia’s build-out scales. The product — a process-Mt index — rises for decades even as intensity improves, then softens only when China’s property-led cement cutback pulls absolute tonnes down after the late-2010s peak. IEA’s industry notes on 2022 already flagged how China’s cement and steel process declines pulled global industry CO₂ lower even while other regions kept building. **Intensity fell; volume still wrote most of the absolute history** — until China’s volume broke the other way.
-
-## Regions: Asia holds the calcination map
-
-Asia-Pacific accounts for roughly **two-thirds** of desk process CO₂. That is not a narrative preference; it is where clinker capacity and cement demand sit. EMEA’s named producers (Türkiye, Iran, Egypt, Saudi Arabia, Russia in the carried set) matter for trade and standards but do not move the global process needle the way East and South Asia do. The Americas — led by the United States at ~**42 Mt** process — are visible on intensity scatter charts and nearly invisible on the global share ladder.
-
-For policy and offtake desks, the geographic implication is blunt. Clinker-factor regulation, SCMs, LC3-style blends, and process-side CCS pilots create the most tonnes of avoided process CO₂ where the kilns already are. A European intensity win that does not travel into Asian clinker lines is a local decarbonization story, not a global process story.
-
-## Caveats, coverage gaps, and what this is not
-
-Several limits are load-bearing. **First**, GCCA GNR coverage is strong in Europe, Latin America, and North America and historically thin in China — the association itself has flagged Chinese coverage near single-digit percentages of plants in older commentary. Intensity trends from GNR are therefore best read as the **reporting cohort’s** progress, not a perfect census of every Chinese kiln. **Second**, country process Mt here are **analytical reconstructions**, not UNFCCC inventory line items; carbonate factors, CKD corrections, and clinker trade can move national totals. **Third**, USGS cement tonnage and process CO₂ can diverge when grinding capacity and kiln capacity sit in different countries. **Fourth**, 2023e figures will revise as MCS tables and GCP updates land. **Fifth**, this post excludes fuel CO₂, electricity, and downstream concrete — on purpose — so it should not be cited as “all cement emissions.”
-
-None of those caveats erase the headline geometry. Roughly three producers hold about three-fifths of global calcination CO₂; one producer holds nearly half; intensity improvements since 1990 are real and still smaller, in absolute tonnes, than the Asian volume wave that defined the last three decades.
-
-## What the share question answers
-
-If the question is "where does process CO₂ live?", the answer is a short list headed by China, with India and Vietnam completing the USGS top-three producer set at **~61%** combined. If the question is "are we winning on intensity?", GNR says yes on a per-tonne basis. If the question is "did intensity alone bend the absolute process curve?", the volume index says not until China's cement tonnes rolled over. Conflating those three questions mis-prices both abatement technology and demand risk. The dashboard keeps them on separate views for a reason: **share, intensity, and volume are three clocks**, and only recently have two of them ticked in the same direction on the global process ledger. The kilns, meanwhile, keep their own time — and it is written in stone.
-
-Sources:
-[GCCA GNR]: Global Cement and Concrete Association — Getting the Numbers Right (GNR) database / Concrete Future roadmap. https://gccassociation.org/gnr/
-[USGS MCS]: USGS — Mineral Commodity Summaries, Cement. https://www.usgs.gov/centers/national-minerals-information-center/cement-statistics-and-information
-[IPCC 2019 Refinement]: IPCC — 2019 Refinement to the 2006 IPCC Guidelines, Vol. 3 Ch. 2 (Mineral Industry, clinker production emission factor). https://www.ipcc-nggip.iges.or.jp/public/2019rf/index.html`,
+**Rewritten December 23, 2026:** an earlier version showed country values, a regional split, clinker ratios and an emissions index that had been reconstructed rather than taken from data. The index, for example, was given as 214 for 2023 with 1990 as 100; the dataset gives 315.`,
   },
   {
     id: "colorado-river-compact-vs-actual-flows-2026",
