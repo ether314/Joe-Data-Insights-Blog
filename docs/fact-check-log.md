@@ -943,3 +943,11 @@ Thirty-third round (research roundups, first six):
 | macro-growth-trade-research-2026 | stale | rebuilt on the WTO October 2026 outlook |
 | ai-power-grid-research-2026 | tried, unverifiable | removed a caveat that contradicted the chart |
 | ai-capex-spend-research-2026 | sound | left as is |
+
+Thirty-fourth round (research roundups, next three):
+
+| Post | Verdict | Action |
+| --- | --- | --- |
+| consumer-finance-markets-research-2026 | sound | left as is |
+| chokepoint-commodities-research-2026 | fixable | corrected the import reliance column and noted which totals leave out US output |
+| ai-compute-demand-research-2026 | sound | renamed one chart series so the two meanings of Everyone else differ |

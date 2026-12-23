@@ -9193,7 +9193,7 @@ For a set of US projects approved between 2010 and 2022 that published a benefit
       "USGS estimates for 2025 put China first in 16 of 29 mineral and metal stages, with at least half of world output in 11. The full table shows each leader and how much the US relies on imports.",
     content: `China is the largest producer in **16 of 29** mineral and metal stages that we ranked from the US Geological Survey's 2026 data. In **11** of them it makes at least half of the world's supply.
 
-The shares below are for 2025, which USGS still labels as estimates. Each one is a country's output divided by world output at that stage. Mining and refining are counted separately where USGS reports both.
+The shares below are for 2025, which USGS still labels as estimates. Each one is a country's output divided by the USGS world total for that stage. Mining and refining are counted separately where USGS reports both.
 
 ## Where China dominates
 
@@ -9207,7 +9207,7 @@ Other countries hold at least half of world output in several stages: Brazil in 
 
 ## The full table
 
-"US reliance" is the USGS net import reliance: the share of American consumption met by net imports. "E" means the US is a net exporter, and "NA" means no figure is published.
+"US reliance" is the USGS net import reliance: the share of American consumption met by net imports. "E" means the US is a net exporter, and "NA" means no figure is published. An asterisk marks a figure for the refined metal, not the ore. For mined zinc and rare earths the United States is a net exporter of the ore or concentrate, but relies on imports for 73% of its refined zinc and 67% of its rare-earth compounds and metals.
 
 | Stage | Largest producer | Its share | Top three | US reliance (%) |
 | --- | --- | ---: | ---: | ---: |
@@ -9223,7 +9223,7 @@ Other countries hold at least half of world output in several stages: Brazil in 
 | Platinum | South Africa | 71% | 93% | 89 |
 | Titanium sponge | China | 70% | 91% | 100 |
 | Indium (refined) | China | 69% | 91% | 100 |
-| Rare earths (mined) | China | 69% | 90% | 67 |
+| Rare earths (mined) | China | 69% | 90% | E |
 | Nickel (mined) | Indonesia | 67% | 79% | 41 |
 | Fluorspar | China | 60% | 90% | 100 |
 | Tantalum | DR Congo | 52% | 84% | 100 |
@@ -9236,10 +9236,10 @@ Other countries hold at least half of world output in several stages: Brazil in 
 | Antimony | China | 36% | 85% | 91 |
 | Bauxite | Guinea | 34% | 76% | >75 |
 | Lithium (mined) | Australia | 32% | 72% | >50 |
-| Zinc (mined) | China | 32% | 52% | 73 |
+| Zinc (mined) | China | 32% | 52% | E |
 | Potash | Canada | 31% | 64% | 92 |
-| Tin (mined) | China | 24% | 57% | 77 |
-| Copper (mined) | Chile | 23% | 49% | 57 |
+| Tin (mined) | China | 24% | 57% | 77* |
+| Copper (mined) | Chile | 23% | 49% | 57* |
 
 The US relies on net imports for all of its consumption of gallium (primary), niobium, graphite (natural), titanium sponge, indium (refined), fluorspar, tantalum, manganese.
 
@@ -9247,7 +9247,7 @@ The US relies on net imports for all of its consumption of gallium (primary), ni
 
 - **Reserves and capacity.** These are production shares, not what could be mined or built.
 - **Later processing.** Battery anodes, rare-earth separation, magnets and chemicals are not in this table because USGS does not publish comparable country totals for them here.
-- **Withheld data.** USGS withholds some US output to protect individual companies, including lithium and antimony, so the US cannot be ranked for those.
+- **Withheld data.** USGS withholds some US output to protect individual companies. For antimony, bauxite, lithium and silicon metal the world totals leave it out, so those shares are of output outside the US.
 - **Where imports come from.** A country can depend heavily on imports and still buy them from several suppliers.
 - **Rounding.** World totals are rounded. For gallium the rounded total equals China's own figure, so we summed the country figures instead.
 

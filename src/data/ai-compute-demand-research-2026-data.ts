@@ -67,7 +67,7 @@ export const HISTORY = [
     "Amazon": 8.3,
     "Meta": 10.4,
     "Oracle": 3.8,
-    "Everyone else": 38.2
+    "All other owners": 38.2
   },
   {
     "quarter": "2024 Q2",
@@ -77,7 +77,7 @@ export const HISTORY = [
     "Amazon": 8.9,
     "Meta": 10.9,
     "Oracle": 4.2,
-    "Everyone else": 37.2
+    "All other owners": 37.2
   },
   {
     "quarter": "2024 Q3",
@@ -87,7 +87,7 @@ export const HISTORY = [
     "Amazon": 9.4,
     "Meta": 10.8,
     "Oracle": 4.2,
-    "Everyone else": 38.2
+    "All other owners": 38.2
   },
   {
     "quarter": "2024 Q4",
@@ -97,7 +97,7 @@ export const HISTORY = [
     "Amazon": 11.3,
     "Meta": 11.4,
     "Oracle": 4.6,
-    "Everyone else": 34.1
+    "All other owners": 34.1
   },
   {
     "quarter": "2025 Q1",
@@ -107,7 +107,7 @@ export const HISTORY = [
     "Amazon": 11.9,
     "Meta": 11.7,
     "Oracle": 5.1,
-    "Everyone else": 31.9
+    "All other owners": 31.9
   },
   {
     "quarter": "2025 Q2",
@@ -117,7 +117,7 @@ export const HISTORY = [
     "Amazon": 12.3,
     "Meta": 11.5,
     "Oracle": 5.4,
-    "Everyone else": 30.3
+    "All other owners": 30.3
   },
   {
     "quarter": "2025 Q3",
@@ -127,7 +127,7 @@ export const HISTORY = [
     "Amazon": 11.9,
     "Meta": 11.1,
     "Oracle": 5.4,
-    "Everyone else": 31.4
+    "All other owners": 31.4
   },
   {
     "quarter": "2025 Q4",
@@ -137,7 +137,7 @@ export const HISTORY = [
     "Amazon": 11.7,
     "Meta": 11.0,
     "Oracle": 5.5,
-    "Everyone else": 31.4
+    "All other owners": 31.4
   }
 ];
 
