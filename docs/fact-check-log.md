@@ -655,6 +655,17 @@ Eighth round (older posts):
 | spot-container-freight-vs-blank-sailings-2026 | fabricated | withdrawn (files kept) |
 | credit-outcomes-of-gig-dependent-households-2026 | fabricated | withdrawn (files kept) |
 
+Ninth round (older posts):
+
+| Post | Verdict | Action |
+|---|---|---|
+| freight-rail-velocity-versus-shipper-rates-2026 | fabricated series | rebuilt from STB data |
+| kidney-wait-time-versus-dsa-transplant-rates-2026 | fabricated charts, wrong study link | rebuilt from the two studies and SRTR |
+| local-police-fire-plan-underfunding-2026 | fixable, median gap wrong | rebuilt from PPD and Equable |
+| electrician-and-plumber-age-cohorts-2026 | fabricated state shares | rebuilt from ACS microdata |
+| epa-pm2-5-smoke-days-versus-population-2026 | fabricated | withdrawn (files kept) |
+| global-5g-auction-proceeds-vs-coverage-2026 | fabricated | withdrawn (files kept) |
+
 132 near-duplicate sequel posts were redirected (301, firebase.json) into the 20 main articles, with the owner's approval.
 
 Still to do: audit the rest of the archive; pre-correction hero images of rewritten articles are no longer referenced and can be deleted from public/images.

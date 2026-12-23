@@ -266,7 +266,7 @@ const POSTS = [
   },
   {
     slug: "kidney-wait-time-versus-dsa-transplant-rates-2026",
-    marker: "Median wait 61→58 months after KAS250",
+    marker: "Kidney waiting time before and after the 2021 rule",
     forbidden: "Loading interactive charts",
   },
   {
@@ -327,11 +327,6 @@ const POSTS = [
   {
     slug: "usace-lock-unavailability-versus-barge-tonnage-2026",
     marker: "USACE LPMS · lock hours vs barge tons",
-    forbidden: "Loading interactive charts",
-  },
-  {
-    slug: "epa-pm2-5-smoke-days-versus-population-2026",
-    marker: "Person-days unhealthy AQI",
     forbidden: "Loading interactive charts",
   },
   {
@@ -441,7 +436,7 @@ const POSTS = [
   },
   {
     slug: "local-police-fire-plan-underfunding-2026",
-    marker: "Local police / fire · funded-ratio gap",
+    marker: "How funded are police and fire pensions",
     forbidden: "Loading interactive charts",
   },
   {
@@ -486,7 +481,7 @@ const POSTS = [
   },
   {
     slug: "electrician-and-plumber-age-cohorts-2026",
-    marker: "Near-retirement share by state",
+    marker: "Electricians and plumbers aged 55 and over",
     forbidden: "Loading interactive charts",
   },
   {
@@ -502,11 +497,6 @@ const POSTS = [
   {
     slug: "rare-disease-trial-desert-map-2026",
     marker: "Rare-disease trials per million",
-    forbidden: "Loading interactive charts",
-  },
-  {
-    slug: "global-5g-auction-proceeds-vs-coverage-2026",
-    marker: "$ per MHz-pop vs coverage",
     forbidden: "Loading interactive charts",
   },
   {
@@ -586,7 +576,7 @@ const POSTS = [
   },
   {
     slug: "freight-rail-velocity-versus-shipper-rates-2026",
-    marker: "Velocity vs revenue per carload",
+    marker: "Freight rail speed and yard dwell",
     forbidden: "Loading interactive charts",
   },
   {

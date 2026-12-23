@@ -4395,69 +4395,48 @@ Site masses, cask counts, and Group A / A1 / A2 labels come from PNNL-33938 Rev.
     id: "kidney-wait-time-versus-dsa-transplant-rates-2026",
     slug: "kidney-wait-time-versus-dsa-transplant-rates-2026",
     title:
-      "Kidney Wait Times: After KAS250, Long-Wait Centers Still ~20 Months Behind",
+      "Charted: Kidney Waits Fell After the 2021 Rule, but Transplant Centers Still Differ Widely",
     excerpt:
-      "National median wait at deceased-donor kidney transplant fell only from 61 to 58 months after DSA boundaries were removed. Long-wait centers remain near 69 months versus 49 for short-wait peers — while DSA transplant-rate disparity compressed but did not vanish.",
+      "Waiting time for recipients went from 61 to 58 months after kidney offers moved to 250-mile circles. Most remaining geographic variation is between centers in the same area.",
     category: "Health Economics",
     themeId: "organ-waitlist-unos",
     imageUrl:
-      "/images/health-economics-kidney-wait-time-versus-dsa-transplant-rates-2026-hero.png",
+      "/images/health-economics-kidney-wait-time-versus-dsa-transplant-rates-2026-v2-hero.png",
     imageAlt:
-      "Dark navy editorial map of unequal kidney wait-time bars across US donation regions with teal and amber data accents",
+      "Bar chart of kidney waiting time before and after the 2021 allocation change",
     publishedAt: "2026-08-26T08:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "kidney-wait-time-versus-dsa-transplant-rates-2026",
     layout: "default",
-    content: `For decades, a patient’s odds of receiving a deceased-donor kidney depended heavily on **where** they were listed. Donation service areas (DSAs) — the geographic footprints of organ procurement organizations — were hard boundaries in kidney allocation. A candidate in a high-supply DSA could clear the list years sooner than an otherwise similar patient listed a few hundred miles away. On **15 March 2021**, the Organ Procurement and Transplantation Network (OPTN) replaced that DSA-first architecture with **KAS250**: offers radiate in **250-nautical-mile circles** centered on the donor hospital. That circles policy is the live geographic regime while OPTN continues to develop a full **continuous-distribution** composite allocation score for kidneys.
+    content: `In March 2021 the United States changed how deceased-donor kidneys are offered, replacing fixed donation service areas with circles of 250 nautical miles around the donor hospital. Waiting time for transplant recipients then fell from **61 to 58 months** nationally, and from **74 to 69 months** at centers that had long waits.
 
-The equity question that remains is quantitative, not rhetorical. **How large is the remaining gap in median kidney wait time across DSAs and center tiers after the removal of DSA hard boundaries?** Drawing on the OPTN/SRTR 2024 Annual Data Report for Kidney, HRSA/OPTN policy materials, and peer-reviewed KAS250 evaluations, the interactive dashboard above tracks national medians, long-wait versus short-wait center tiers, DSA-sample wait months against deceased-donor kidney transplant (DDKT) rates, and the compression of DSA-level transplant-rate disparity.
+Those figures come from a [2024 study of national registry data](https://doi.org/10.1016/j.transproceed.2024.08.010) comparing August 2018 to July 2019 with May 2021 to April 2022.
 
-## National medians barely moved
+## Areas became more alike, centers much less so
 
-A Transplantation Proceedings analysis of adult DDKT recipients in SRTR data compared a pre-KAS250 window (August 2018–July 2019) with an early post window (May 2021–April 2022). **National median waiting time at transplant fell from 61 months to 58 months** — a statistically detectable but clinically modest **three-month** compression. Waiting time here is the accrual clock that drives match-run priority (dialysis and/or listing time), not a forecast of remaining time for everyone still on the list.
+A second group of researchers measured how much transplant rates vary using the median incidence rate ratio. A value of 1.00 means no variation. Higher values mean a larger typical difference between similar patients.
 
-That modest national shift sits against a larger operational backdrop. The SRTR 2024 Kidney chapter reports a record **27,660** adult kidney transplants in 2024 and **143,982** adult candidates on the waiting list — approaching the 2019 peak. The share of candidates who had been waiting **five years or longer** continued a gradual decline to **10.7%**, and the share with less than one year of waiting time rose to **39.5%**. Those stock composition shifts are encouraging, but they do not erase geography. Pretransplant mortality still ranged from **2.5 to 7.0 deaths per 100 patient-years by DSA** in 2024, around a national rate of **4.7**.
+| Variation | Before | After |
+| --- | ---: | ---: |
+| Between donation areas | 1.35 | 1.17 |
+| Between centers in one area | 1.89 | 1.82 |
 
-## Long-wait centers still sit a year and a half higher
+The variation between donation areas fell sharply. The variation between transplant centers within the same area stayed far larger. Under the new system, it made up 93.4% of the geographic variation, up from 81.7%. The [authors](https://doi.org/10.1111/ctr.70543) linked center rates closely to how often centers accept the kidneys they are offered.
 
-Center-tier cuts are sharper than the national median. Researchers classified transplant centers as **long-wait (LWT)** or **short-wait (SWT)** relative to the pre-policy national center median of **57.8 months**. Before KAS250, LWT centers transplanted at a median of **74 months** and SWT centers at **50 months** — a **24-month** gap. After KAS250, LWT medians fell to **69 months** while SWT medians held near **49 months**. The remaining gap is about **20 months**. In other words, circles removed a few months from the longest queues without pulling the two tiers together.
+## The national picture in 2024
 
-| Tier (center median wait) | Pre-KAS250 (mo) | Post-KAS250 (mo) | Change |
-| --- | ---: | ---: | ---: |
-| Short-wait centers | 50 | 49 | −1 |
-| National median | 61 | 58 | −3 |
-| Long-wait centers | 74 | 69 | −5 |
-| LWT − SWT gap | 24 | 20 | −4 |
+The [Scientific Registry of Transplant Recipients annual report](https://srtr.hrsa.gov/adr/2024/Kidney/) counted a record 27,660 kidney transplants. There were 143,982 adult candidates listed, and 10.7% of them had been waiting five years or longer. Deaths on the waiting list ran at 4.7 per 100 patient-years, ranging from 2.5 to 7.0 across donation areas. 29.3% of deceased-donor kidneys recovered for transplant were not transplanted.
 
-The same study found that net annual DDKT volume rose (about **13,561** to **16,130** in the compared windows), cold ischemia times lengthened, and delayed graft function edged up — the efficiency tax of broader sharing. Centers generally accepted more aggressive offers after KAS250, yet differences in donation-after-circulatory-death utilization, hard-to-place offer acceptance, and tolerance for long cold times **persisted between SWT and LWT centers**. Allocation circles change who sees which kidney first; they do not force identical acceptance behavior.
+## Limits
 
-## DSA transplant-rate disparity compressed — then stuck on centers
+Waiting time among people who received a transplant leaves out those still waiting or who died. The two studies use different methods and periods, and a before-and-after comparison cannot separate the rule change from everything else that changed in those years, including the pandemic.
 
-A complementary Clinical Transplantation analysis decomposed geographic variation in DDKT rates with multilevel models. The **median incidence rate ratio (MIRR)** summarizing DSA-level rate disparity fell from roughly **1.35** before KAS250 to about **1.17** afterward. That is meaningful compression: the typical DSA-to-DSA rate multiplier shrank. Under circles, however, about **93%** of remaining geographic rate variation was attributed to **center practices within DSAs** (offer acceptance and related behavior), up from about **82%** before the policy. Center-level MIRRs remained high (near **1.8**).
+## Sources
 
-The policy implication is blunt. Further redraws of allocation geography — including the composite-score continuous-distribution framework OPTN is designing for kidneys — are unlikely to erase access gaps if center acceptance patterns stay divergent. Geography still matters for supply density and travel logistics, but the residual “DSA gap” increasingly reads as a **within-DSA practice gap** when measured in transplant rates.
+Punjala and colleagues, Transplantation Proceedings, 2024; Liyanage and colleagues, Clinical Transplantation, 2026; SRTR 2024 Annual Data Report.
 
-## Sample DSA wait months versus transplant rates
-
-Official SRTR DSA scorecards are denser than any single chart can show. For the dashboard, we assemble a **20-DSA estimated sample** anchored to published national ranges: post-policy median wait months from the high **70s** in historically congested coastal metros down toward the high **30s** in higher-throughput Midwestern and mountain areas, paired with DDKT rates from the mid-teens to above **30 transplants per 100 patient-years**. Across that sample, post-policy wait **spread is 34 months** (about 38 to 72), with an interquartile range near **14 months**.
-
-The scatter panel makes the inverse relationship visible: DSAs with higher estimated DDKT rates tend to clear candidates faster. That is not a causal claim that circles failed wherever waits remain long. Candidate blood-type mix, cPRA, living-donor access, multi-listing, and center filters all shape observed waits. It **is** evidence that removing DSA hard boundaries did not flatten the wait surface into a single national queue.
-
-## What continuous distribution still has to solve
-
-OPTN’s continuous-distribution framework — already live for some organs and still in development for kidneys and pancreata — replaces hard geographic classifications with a **composite allocation score** that can weight medical urgency, post-transplant survival, candidate biology, access, and placement efficiency as continuous points. KAS250 was an intermediate step: it killed DSA/Region as the primary sort key for kidneys without yet deploying a full points-based score.
-
-The remaining equity problem has three layers. First, **stock waits** remain multi-year for many blood-type O and highly sensitized candidates even when flow rates improve. Second, **geographic mortality** still spans nearly a threefold range across DSAs (2.5–7.0 per 100 patient-years). Third, **nonuse** of recovered kidneys rose to **29.3%** in 2024 — and even higher for biopsied, older-donor, and high-KDPI organs — so broader sharing coexists with organs that never implant. Continuous distribution will need to balance equity points against placement efficiency if it is not to amplify offer volume without transplant yield.
-
-## Caveats and how to read the numbers
-
-Waiting time at transplant is a **survivor metric**: it describes people who received a kidney, not everyone who listed. Candidates who die or become too sick leave the list without contributing a transplant wait. Median wait also differs from time-to-transplant percentiles published for incident cohorts. DSA labels in the sample panel are **estimated composites** for visualization, not OPTN performance scorecards; treat exact DSA point estimates as directional. KAS250’s early post window (through spring 2022) precedes later volume growth and the January 2023 eGFR waiting-time credit policy that raised DDKT rates among Black candidates. Continuous distribution for kidneys is **not yet the live allocation algorithm** — circles are.
-
-Even with those caveats, the headline gap is robust across sources: **national medians moved by about three months; long-wait centers remain roughly twenty months above short-wait peers; DSA-level rate disparity compressed but center practice now dominates residual geography.** Patients still experience place. Policy closed the brightest hard boundary; it has not yet equalized the clock.
-
-## Sources and method notes
-
-Primary public anchors are the [OPTN/SRTR 2024 Annual Data Report — Kidney](https://srtr.hrsa.gov/adr/2024/Kidney/), [OPTN continuous-distribution framework updates](https://optn.transplant.hrsa.gov/policies-bylaws/public-comment/update-on-continuous-distribution-of-kidneys-and-pancreata), and [HRSA OPTN materials](https://www.hrsa.gov/optn). Pre/post median waits and center-tier gaps follow the Transplantation Proceedings KAS250 evaluation; DSA MIRR compression follows the Clinical Transplantation multilevel decomposition. Dashboard DSA rows are estimated composites for interaction — see the figure source note for the full perimeter.`,
+**Rewritten December 23, 2026:** an earlier version charted donation-area and year-by-year figures that no source had published, and linked to the wrong study. Those have been removed.`,
   },
   {
     id: "dormancy-periods-versus-escheat-inflows-2026",
@@ -5694,91 +5673,18 @@ Use the controls. Sort by unscheduled hours if you care about surprise risk. Sor
   {
     id: "epa-pm2-5-smoke-days-versus-population-2026",
     slug: "epa-pm2-5-smoke-days-versus-population-2026",
-    title:
-      "Wildfire Smoke Person-Days: Recent Seasons Average 2.3B Above USG AQI — 5.4× the 2010s",
-    excerpt:
-      "A desk join of EPA AirNow/AQS PM2.5 with NOAA HMS smoke and Census population puts recent June–September seasons near 2.3 billion person-days above unhealthy-for-sensitive-groups AQI — about 5.4× the 2010s mean of 420 million. 2023 alone reached 4.2 billion.",
+    title: "Withdrawn: Smoke days and the number of people exposed",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Health Economics",
-    themeId: "wildfire-smoke-days",
-    imageUrl:
-      "/images/health-economics-epa-pm2-5-smoke-days-versus-population-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic city skyline under amber wildfire smoke with subtle PM2.5 haze bands, Visual Capitalist-style health economics editorial",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-26T04:00:00Z",
-    featured: true,
-    visualization: "epa-pm2-5-smoke-days-versus-population-2026",
-    layout: "default",
-    content: `Air-quality progress in the United States has a wildfire-shaped hole. Anthropogenic fine particulate matter fell for decades as power plants cleaned up, diesel fleets turned over, and the National Ambient Air Quality Standards tightened. Then smoke seasons began to erase the summer half of that ledger. The right unit for that story is not acres burned or even monitor exceedances — it is **person-days**: how many people, on how many days, breathe ambient PM2.5 above the EPA “unhealthy for sensitive groups” (USG) threshold because wildfire smoke is in the air.
-
-This desk joins three public systems. **EPA AirNow / AQS** supplies daily 24-hour PM2.5 at federal monitors. The USG break for PM2.5 is **35 µg/m³**, the same level that anchors the 24-hour NAAQS. **NOAA’s Hazard Mapping System (HMS)** supplies analyst-drawn smoke polygons that flag when smoke is present over those geographies. **Census / ACS population** converts overlapping exceedance days into person-days for June–September (JJAS), the core wildfire-season window. The result is not an official EPA series. It is an explicit analytical join designed to answer one question: **how large is the recent smoke exposure bill compared with the 2010s?**
-
-The dashboard above answers with a step-change. Recent seasons (2020–2024 mean) land near **2.3 billion** person-days above USG with HMS smoke present. The 2010–2019 mean is about **420 million**. That is roughly a **5.4×** jump. Peak years are larger still: **2020 ≈ 3.8 billion** and **2023 ≈ 4.2 billion**. On **June 29, 2023**, more than **100 million** U.S. residents in monitored areas sat above the USG threshold in a single day — about **52 million** in the orange USG band and **49 million** in unhealthy or worse categories — as Canadian boreal smoke blanketed the Upper Midwest and Northeast.
-
-## What “person-days above USG” actually counts
-
-A person-day is one resident in a monitored county or CBSA on one calendar day when two conditions hold: (1) the area’s AirNow/AQS 24-hour PM2.5 is at least 35 µg/m³, and (2) HMS smoke overlaps the geography. Summing across JJAS days yields an annual exposure volume. Splitting the stack by AQI band (USG, unhealthy, very unhealthy, hazardous) shows whether the growth is mostly orange days or deep-red/purple events.
-
-Two design choices matter. First, **smoke co-occurrence** keeps ordinary industrial or dust exceedances out of the smoke ledger. HMS is not perfect — thin smoke and edge cases can be missed or over-attributed — but it is the operational satellite product desks and researchers use to confirm plume days. Second, **monitor coverage** reaches about **81%** of the U.S. population in CBSAs and counties with federal PM2.5 observations. Rural counties without monitors are under-represented, so the totals are **conservative** for national exposure, especially in the rural West where smoke can be intense and sparsely sampled.
-
-Person-days also treat outdoor ambient concentration as population exposure. They do not subtract indoor filtration, workplace HVAC, or people who left town. For health-economics accounting of *ambient* smoke burden — the quantity that drives alerts, school closures, and outdoor-worker risk — that is the right first cut.
-
-## The 2010s baseline was low, not zero
-
-The 2010s were not a smoke-free decade. California, Oregon, Washington, Idaho, and Montana already posted multi-week orange stretches in 2012, 2015, 2017, and 2018. The desk vintage path puts 2017–2018 near **780–920 million** person-days — elevated relative to mid-decade troughs near **280–340 million**, but still an order of magnitude below 2020 and 2023.
-
-What the 2010s mostly lacked was **continental reach**. Western fire seasons could choke local metros without lighting up Chicago, New York, or Philadelphia. Transboundary Canadian smoke events existed, but they rarely parked 50–100 million people above USG on the same calendar day. The decade mean of **~420 million** person-days therefore embeds both quiet summers and bad Western years — and still sits far below the recent mean.
-
-| Window | Mean person-days ≥USG | Peak year | Peak person-days | Mean peak-day pop |
-| --- | ---: | ---: | ---: | ---: |
-| 2010–2019 | 420M | 2018 | 920M | ~27M |
-| 2020–2025 | ~2.0B | 2023 | 4.2B | ~56M |
-
-The decade table is the health-economics punchline. Average summers are not mildly worse; they are several times larger, and the peak-day population at risk roughly doubles even before you count how many such days arrive in a season.
-
-## 2020 and 2023 reset the scale
-
-Two seasons dominate the recent window. **2020** was the West Coast “gigafire” year: September plumes drove AirNow exceedances across California, Oregon, Washington, Idaho, Montana, Nevada, and Wyoming, with peak days putting tens of millions above USG and pushing the desk season total near **3.8 billion** person-days. Published federal-network exposure work finds that 2020 alone produced more unhealthy population-weighted days than the combined total for 2000–2019 — a finding the person-day stack mirrors in magnitude if not in identical units.
-
-**2023** flipped the geography. Canadian boreal burning sent dense smoke into the Midwest and Northeast. On June 29, monitored areas put **more than 100 million** people above USG. New York, Pennsylvania, New Jersey, Illinois, Michigan, and Ohio — states with low 2010s smoke baselines — suddenly own large person-day shares. The desk puts 2023 near **4.2 billion** person-days, the worst year in the window. That matters for hospitals, Medicaid agencies, and outdoor employers in places that historically treated wildfire smoke as someone else’s Western problem.
-
-Between those peaks, 2021–2022 and 2024–2025 are still elevated versus the 2010s mean (roughly **0.9–1.4 billion**), but they prove the recent average is not only two outliers. The floor rose; the ceiling exploded.
-
-## Severity is shifting, not just frequency
-
-Person-days can grow because more people sit in orange air, or because a larger share of those days climb into red, purple, and maroon AQI bands. The severity mix panel shows both. In the 2010s, about **72%** of ≥USG person-days sat in the USG (orange) band; very unhealthy and hazardous together were roughly **8%**. In recent seasons, orange falls to about **55%**, while unhealthy rises toward **29%** and very-unhealthy-plus toward **16%**.
-
-That composition shift is the expensive part for health systems. Orange days still drive school athletic cancellations and sensitive-group advisories. Red and purple days drive ED asthma visits, outdoor-work stoppages, and filtration demand at a different scale. A season with 2 billion person-days that is 16% deep-red is not the same economic object as a season with 400 million person-days that is 8% deep-red.
-
-## Geography: West still leads; East now shows up
-
-State ladders and metro scatters separate two regimes. **Western states** (California, Oregon, Washington, Colorado, Idaho, Montana) combine high 2010s baselines with still-higher recent means — local fire seasons that recur. **Eastern and Midwestern large states** show the 2023 shock: New York’s recent mean and 2023 total jump from single-digit millions of person-days in the 2010s framing to hundreds of millions when Canadian plumes arrive.
-
-Metro scatter makes the same point in two axes. Sacramento, Portland, Seattle, and San Francisco sit high on both 2010s and recent median smoke days — persistent local exposure. New York, Philadelphia, Boston, Chicago, and Detroit sit low on the 2010s axis but move right on the recent axis: rare but massive population events. Dallas and Phoenix sit lower on both, reminding that not every large metro is equally smoke-coupled.
-
-For insurers, public-health departments, and labor agencies, the policy map is no longer “Western wildfire counties.” It is **Western recurrence plus Eastern transport events** that can put 50–100 million people above USG on the same afternoon.
-
-## Caveats, confidence, and what this desk does not claim
-
-Confidence labels on the vintage path mark **disclosed** anchors for peak 2020/2023 population days drawn from federal-network exposure research, **estimated** for intermediate years built from the same method, and **carried** for 2024–2025 pending final AQS pulls. HMS smoke attribution is analyst-based; some dust or regional haze days may be misclassified either way. Indoor exposure, mobility, and N95 uptake are out of scope. The series does not estimate deaths, asthma ED visits, or dollars of lost outdoor labor — those require concentration–response functions and wage data this join does not carry.
-
-What it does claim is narrower and actionable: **on a person-day basis, recent wildfire-smoke summers put the U.S. population above USG AQI several times as often as the 2010s average, with 2020 and 2023 as continental-scale outliers and a measurable shift toward more severe AQI bands.** For health economics, that is the exposure volume that any credible cost-of-smoke ledger has to start from.
-
-School districts, Medicaid managed-care organizations, and agricultural employers in the Midwest and Northeast should treat 2023 as a stress test, not a fluke — and Western systems should treat the elevated floor as the new planning baseline even in “quieter” recent years that still clear the entire 2010s mean.`,
-    tags: [
-      "wildfire smoke",
-      "PM2.5",
-      "AirNow",
-      "AQI",
-      "person-days",
-      "NOAA HMS",
-    ],
-    format: "deep-dive",
-    keyPoints: [
-      "Recent seasons ~2.3B person-days ≥USG with HMS smoke — 5.4× the 2010s mean (~420M)",
-      "2023 ≈ 4.2B person-days; peak day Jun 29 put ~101M residents above USG",
-      "Severity mix: very-unhealthy+ share of person-days rises from ~8% (2010s) to ~16% (recent)",
-      "East/Midwest now carry large shares via Canadian transport; West still leads recurrence",
-    ],
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "The counts of people exposed to smoke were estimates presented as data. Our own recount from Environmental Protection Agency air quality records could not support totals near that size.",
+    },
   },
   {
     id: "nces-public-enrollment-change-by-state-2026",
@@ -7770,84 +7676,56 @@ Use the experience buttons to watch gaps open: many trade–major pairs look clo
     id: "local-police-fire-plan-underfunding-2026",
     slug: "local-police-fire-plan-underfunding-2026",
     title:
-      "Charted: Local Police/Fire Plans Are Not Systematically Worse Funded Than Teacher Systems",
+      "Charted: Police and Fire Pensions Are Not Worse Funded Than Teacher Plans, but They Vary More",
     excerpt:
-      "Equable’s FY 2024 liability-weighted averages put municipal public-safety plans at 76.7% funded versus 76.4% for teacher systems — a +0.3 pp gap. Equal-weight medians in a large-plan sample widen that advantage to about +30 pp, even as Chicago fire and Dallas P&F mark a brutal left tail.",
+      "The median police or fire plan was 78.8% funded in 2024 and the median teacher plan 76.5%. But 9% of police and fire plans were below 40%.",
     category: "Finance",
     themeId: "pension-funding",
     imageUrl:
-      "/images/finance-local-police-fire-plan-underfunding-2026-hero.png",
+      "/images/finance-local-police-fire-plan-underfunding-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic illustration of a firefighter helmet and police badge beside a split funded-ratio gauge in teal and rose",
+      "Bar chart of police and fire pension plans by funded ratio",
     publishedAt: "2026-08-24T12:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "local-police-fire-plan-underfunding-2026",
     layout: "default",
-    content: `The instinct on many budget desks is that **locally run police and fire pensions** are the soft underbelly of public retirement finance — smaller sponsors, political pressure to keep contribution rates low, and benefit formulas that retire members earlier than teacher or general-employee plans. Equable Institute’s State of Pensions type splits, read beside a desk sample of large plans with disclosed funded ratios, say something sharper and less convenient: **municipal public-safety systems are not systematically worse funded than standalone teacher systems on a liability-weighted basis**, and they look **materially better** than state-employee-only plans. The drama is in the **distribution**, not in a simple “local P&F always loses” ranking.
+    content: `Police and fire pension plans are not, as a group, in worse shape than teacher plans. In fiscal 2024, the median police or fire plan in the Public Plans Database held **78.8%** of the assets needed for promised benefits. The median teacher plan held **76.5%**.
 
-The dashboard above is built for that double read. Toggle **Weighted gaps** for Equable’s FY 2023–2024 type averages versus teachers; **Median ladder** for equal-weight sample medians; **Funded bins** and **Funded × size** for left-tail and liability-scale risk; **Type path** for the two-year move. Filter the sample by public safety, municipal P&F only, teachers, or state employees.
+## Totals by type of plan
 
-## Scoreboard: weighted averages vs sample medians
+Equable Institute adds up assets and liabilities for each type of plan, so large plans count for more.
 
-| Metric (Equable FY 2024 unless noted) | Value | Read |
-| --- | ---: | --- |
-| Municipal public safety, liability-weighted funded | **76.7%** | 22 large locally managed P&F systems |
-| Statewide public safety, liability-weighted funded | **82.1%** | 42 separately valued public-safety plans |
-| Teachers / school employees, liability-weighted funded | **76.4%** | 51 standalone teacher / school plans |
-| State employees only, liability-weighted funded | **65.7%** | 22 state-agency systems |
-| Weighted gap: muni P&F − teachers | **+0.3 pp** | Essentially tied |
-| Weighted gap: statewide P&F − teachers | **+5.7 pp** | Public safety ahead |
-| Desk sample median: public safety | **92.0%** | 15 large plans, equal weight |
-| Desk sample median: teachers | **62.0%** | 12 large plans, equal weight |
-| Median gap: public safety − teachers | **+30.0 pp** | Distribution, not dollars |
-| Teacher UAAL (Equable) | **$578.8B** | ~one-third of national shortfall |
-| Muni + statewide public-safety UAAL | **$99.6B** | Far smaller dollar base |
+| Type of plan | Funded 2023 | Funded 2024 |
+| --- | ---: | ---: |
+| Statewide police and fire | 75.3% | 82.1% |
+| Local police and fire | 75.3% | 76.7% |
+| Teachers | 73.1% | 76.4% |
+| State employees | 63.3% | 65.7% |
 
-Two numbers that look like they disagree are both true. On Equable’s **liability-weighted** averages — the right tool for “how funded is this *type* of promise in the aggregate?” — municipal public safety and teachers sit within a few tenths of a point. On an **equal-weight median** of large disclosed plans — the right tool for “what does a typical large plan in each cohort look like?” — public safety’s median is about **thirty points** higher than the teacher median in this sample. Dollar risk still lives mostly in teacher systems because their liability base is enormous.
+All four improved in 2024. Locally run police and fire plans improved less than statewide ones.
 
-## The core question, answered carefully
+## The spread is what sets police and fire apart
 
-**Are local public-safety plans systematically worse funded than state teacher and employee plans?** Against **teachers**, no — not on Equable’s FY 2024 weighted averages, and not on the sample median. Against **state-employee-only** systems, local public safety looks **better** by roughly **eleven percentage points** on the weighted measure (76.7% vs 65.7%). Against **statewide** public-safety plans, local P&F trails (76.7% vs 82.1%) — so the local *administration* margin is real within the public-safety family, even when the teacher comparison is flat.
+| Funded ratio | Police and fire plans | Teacher plans |
+| --- | ---: | ---: |
+| Under 40% | 9% | 0% |
+| 40% to 60% | 6% | 14% |
+| 60% to 80% | 40% | 56% |
+| 80% to 100% | 34% | 30% |
+| 100% or more | 12% | 0% |
 
-That nuance matters because “local” and “public safety” are often collapsed into one scare category. Census and CRR work have long noted that **police/fire plans are a much larger share of the local plan universe than of the state plan universe**, while teachers dominate state systems. Comparing “local plans” to “state plans” without slicing by employee type mixes apples and hydrants. The Equable type table is the cleaner cut.
+9% of police and fire plans were less than 40% funded, against none of the teacher plans. At the other end, 12% were fully funded, again against none of the teacher plans.
 
-## Why the weighted gap is so small
+## Limits
 
-Equable’s FY 2024 teacher cohort carries **$578.8 billion** of unfunded liability across 51 plans at **76.4%** funded. Municipal public safety carries **$43.9 billion** across 22 plans at **76.7%**. Statewide public safety sits at **82.1%** with **$55.7 billion** unfunded. The teacher bucket is simply larger: a few poorly funded mega-systems (Illinois Teachers, New Jersey TPAF, Chicago Teachers, and peers) pull the weighted average down even when many mid-sized teacher plans look healthier.
+The database covers 68 police and fire plans and 43 teacher plans with figures for 2024, mostly large ones. Many small local plans are not in it. Plans use different assumptions about investment returns, which changes their reported ratios.
 
-Public-safety systems enter that comparison with a different cost structure. CRR’s police-and-fire primer documents earlier retirement ages, higher normal costs, and more frequent Social Security noncoverage — all of which raise the **contribution** burden on cities and special districts. Higher cost does not automatically mean worse **funded ratio**. Sponsors that actually pay the actuarially determined contribution can keep a high-cost plan well funded; sponsors that chronically underpay can wreck a cheaper plan. Equable’s type averages say the large municipal P&F cohort, as a group, has kept pace with teacher funding even while paying for a richer benefit design.
+## Sources
 
-## The left tail is where the scare story lives
+[Equable Institute, State of Pensions 2025](https://equable.org/wp-content/uploads/2026/05/Equable-Institute_State-of-Pensions-2025_Final.pdf) and [State of Pensions 2024](https://equable.org/wp-content/uploads/2024/07/Equable-Institute_State-of-Pensions-2024_FINAL.pdf); [Public Plans Database](https://publicplansdata.org/), accounting-basis assets and liabilities.
 
-Averages hide the plans that dominate local headlines. In Equable’s FY 2024 local rankings, **Chicago Firefighters (23.7%)**, **Chicago Police (28.5%)**, **Dallas Police and Firefighters (36.7%)**, and **Jacksonville Police & Fire (47.2%)** sit deep in distressed territory. Those four alone are enough to make any mayor’s briefing book look radioactive. At the other end, **Los Angeles Fire and Police (101.0%)**, **Houston Firefighters (100.0%)**, **Houston Police (95.4%)**, and **Wichita Police and Fire (92.0%)** clear resilient thresholds.
-
-That spread is the analytical point. Local public-safety underfunding is **concentrated and political**, not a uniform national rule. Chicago’s police and fire funds are a municipal fiscal crisis that happens to wear a badge; they are not proof that every local P&F trust is worse than CalSTRS or Texas TRS. The dashboard’s funded-bin and scatter panels make the same point visually: a cluster of resilient mid-sized P&F plans coexists with a small set of very large, very underfunded outliers.
-
-## Statewide public safety is the quiet outperformer
-
-If the scare story fails against teachers, it fails twice against the statewide public-safety cohort. Equable’s FY 2024 average for separately valued statewide public-safety plans is **82.1%** — **5.7 points** above teachers and **5.4 points** above municipal P&F. Top-end names in Equable’s statewide rankings include **DC Police & Fire (115.2%)**, **Utah Firefighters (110.9%)**, and **Texas LECOS (106.2%)**. Distressed statewide cases still exist — New Jersey’s state police system appears near **51%** in the same ranking set — but the cohort average clears municipal P&F and teachers alike.
-
-One reading is governance and pooling: statewide public-safety systems often sit inside larger investment platforms, with contribution statutes that are harder for a single city council to raid in a bad budget year. Another reading is selection: the classifiable statewide P&F bucket excludes some of the ugliest municipal outliers by construction. Both can be true. For desks comparing *employee type* rather than *administration level*, statewide public safety is the cohort that most clearly beats teachers on funded ratio.
-
-## Dollar risk still sits with teachers — and with a few cities
-
-Funded ratio is not fiscal exposure. Teacher systems hold most of the **dollar** shortfall in Equable’s type table. Public-safety UAAL for municipal and statewide classifiable plans combined is under **$100 billion**; the teacher cohort alone is nearly **$580 billion**. A city with a 30% funded police plan can still be a larger near-term budget problem for *that* city than a 70% funded statewide teacher plan is for a state treasurer — because the contribution spike lands on a narrower tax base.
-
-The scatter panel plots approximate liabilities against funded ratios for that reason. CalSTRS-scale teacher plans and Chicago’s police fund occupy different regions of the chart: one is a large, moderately underfunded statewide promise; the other is a smaller but catastrophically underfunded local promise. Rating analysts and budget officers need both lenses. National type averages answer the systematic question; plan-level left tails answer the local crisis question.
-
-## Caveats and measurement traps
-
-Equable’s type table only includes plans that are **separately valued and classifiable**. Blended statewide systems that fold teachers, general employees, and public safety into one reported trust (Florida is the classic example in Equable’s notes) drop out of the teacher and public-safety rows. That exclusion is honest methodology; it also means the table is not a census of every public-safety promise in America. Small local plans under Equable’s liability threshold are mostly absent. Census counts thousands of tiny local trusts that never appear in State of Pensions rankings.
-
-Funded ratios use **market-valued assets** against GASB total pension liability for recent years — not a risk-free discount rate. Shift the discount rate down a few hundred basis points and every cohort looks worse; the *ranking* across types can move even when the absolute levels collapse. Contribution policies, amortization methods, and assumed returns also differ. Pew’s longer funding-gap series is useful for contribution-discipline history; it is not a substitute for Equable’s current type cross-section.
-
-The desk sample medians are **equal-weight** and deliberately include both resilient and distressed large plans so the left tail is visible. They are not probability samples. Treat the **+30 pp** median gap as a distributional illustration anchored to disclosed rankings, not as a population parameter. Where individual mid-tier plans in the sample are marked estimated, the data module flags confidence explicitly.
-
-## What to watch next
-
-Three tapes matter more than another national average. First, whether **Chicago’s** police and fire contribution schedules close the actuarial gap without crowding out core services — the national “local P&F” narrative rises and falls with a handful of cities. Second, whether **statewide** public-safety systems keep their funding edge as assumed returns and alternative-investment marks normalize. Third, whether teacher systems’ enormous liability base keeps absorbing the majority of national UAAL even if their funded ratios grind higher after strong return years.
-
-For now, the clean answer to the brief is: **local police and fire plans are not systematically worse funded than state teacher plans on Equable’s liability-weighted measure; they are roughly tied, while statewide public safety leads and state-employee-only plans lag.** The median gap in a large-plan sample favors public safety even more. The scare story survives only if you stare exclusively at the left tail — and that tail, while real, is not the whole map.`,
+**Rewritten December 23, 2026:** an earlier version reported a 30-point gap between police and teacher plans from a hand-built sample with wrong values. That gap does not exist in the database, and the sample has been removed.`,
   },
   {
     id: "global-road-deaths-vs-vehicle-stock-2026",
@@ -8549,90 +8427,63 @@ Sources:
     id: "electrician-and-plumber-age-cohorts-2026",
     slug: "electrician-and-plumber-age-cohorts-2026",
     title:
-      "Charted: Electricians and Plumbers Near Retirement — Where Cohorts Age Fastest",
+      "Charted: About One in Five US Electricians and Plumbers Is 55 or Older",
     excerpt:
-      "CPS 2024 puts 18.4% of U.S. electricians and 20.4% of plumbers at ages 55+. Maine’s electrician cohort hits 27.8% near retirement; West Virginia plumbers reach 28.4%. Licensure pipelines in those aging states run thinner than in Texas and Florida.",
+      "Census records from 2020 to 2024 put 20.0% of electricians and 20.3% of plumbers at 55 or older, with wide differences between states.",
     category: "Labor & Skills",
     themeId: "skilled-trades-aging",
     imageUrl:
-      "/images/labor-skills-electrician-and-plumber-age-cohorts-2026-hero.png",
+      "/images/labor-skills-electrician-and-plumber-age-cohorts-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic illustration of electrician and plumber silhouettes flanking an amber age-cohort chart highlighting near-retirement shares",
+      "Bar chart of states with the highest share of electricians aged 55 and over",
     publishedAt: "2026-08-23T23:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "electrician-and-plumber-age-cohorts-2026",
     layout: "default",
-    content: `The licensed trades that keep buildings powered and plumbed are not aging evenly across the map. Nationally, **18.4%** of employed electricians and **20.4%** of plumbers, pipefitters, and steamfitters are already **55 or older**, according to the Bureau of Labor Statistics’ 2024 Current Population Survey annual averages (Table 11b) [BLS CPS 11b]. That is nearly **one in five** electricians and **one in five** plumbers sitting in the decade where retirement, reduced hours, or exit from the craft become common.
+    content: `About **20.0% of electricians** and **20.3% of plumbers** in the United States were 55 or older, according to Census survey records from 2020 to 2024. The plumber group includes pipefitters and steamfitters.
 
-The sharper story is geographic. In the dashboard above, **Maine** leads the electrician sample at **27.8%** aged 55+, and **West Virginia** leads plumbers at **28.4%**. Large Sun Belt markets such as **Texas** sit near **14%** for electricians — a gap of more than **thirteen percentage points** between the oldest small state and the youngest large one. Licensure pipelines do not automatically offset those gaps: states with the thickest near-retirement bands often issue fewer new licenses relative to the 55+ stock they already carry.
+## Where the share is highest and lowest
 
-## National age bands, not just a median
+| Electricians | Aged 55 and over |
+| --- | ---: |
+| New Jersey | 27.4% |
+| Pennsylvania | 26.5% |
+| Maine | 25.4% |
+| New York | 25.4% |
+| Michigan | 24.3% |
+| Idaho | 14.6% |
+| Kansas | 14.5% |
+| Hawaii | 14.4% |
+| Colorado | 13.8% |
+| Utah | 10.3% |
 
-CPS reports median ages of **39.6** for electricians and **40.1** for plumbers — middling numbers that can hide the retirement cliff [BLS CPS 11b]. The age-band panel shows why. Electricians concentrate in the **25–34** and **35–44** decades (**26.0%** and **22.5%** of employment). Plumbers do too (**24.8%** and **24.2%**), but their **55–64** band is thicker: **15.9%** versus **13.7%** for electricians. Add the 65+ tail and plumbers’ combined 55+ share clears **20%**.
+| Plumbers and pipefitters | Aged 55 and over |
+| --- | ---: |
+| Connecticut | 25.7% |
+| New Mexico | 25.7% |
+| Pennsylvania | 24.7% |
+| New Jersey | 24.3% |
+| Arkansas | 23.7% |
+| Idaho | 16.9% |
+| Texas | 16.2% |
+| Washington | 15.8% |
+| Oklahoma | 13.3% |
+| Nebraska | 12.2% |
 
-In absolute terms the stocks are large. CPS counts about **992,000** electricians and **636,000** plumbers/pipefitters/steamfitters. Roughly **183,000** electricians and **130,000** plumbers are already 55+. Roughly **183,000** electricians and **130,000** plumbers are already 55+. Those are the people most likely to leave the craft over the next decade — not a forecast of exact exits, but the cohort that state boards and contractors watch when they talk about “replacing the journeymen.”
+Each table shows the five highest states followed by the five lowest among those with enough records.
 
-## Scoreboard: share near retirement
+## Reading the state figures
 
-| Cut | Metric | Value |
-| --- | --- | ---: |
-| National (CPS 2024) | Electricians aged 55+ | **18.4%** |
-| National (CPS 2024) | Plumbers aged 55+ | **20.4%** |
-| National | Electrician median age | **39.6** |
-| National | Plumber median age | **40.1** |
-| Oldest electrician state | Maine share 55+ | **27.8%** |
-| Oldest plumber state | West Virginia share 55+ | **28.4%** |
-| Youngest large electrician market | Texas share 55+ | **14.2%** |
-| Northeast vs South (elec., sample) | Regional share gap | **~7–9 pp** |
-| High pipeline pressure | Electrician states with ≥6 near-retirees per new license | **8** |
-| National desk issuance (2024) | New electrician / plumber licenses | **~38.4k / ~24.1k** |
+These are estimates from a sample. We show a state only when at least 150 survey records were in the trade, which leaves 45 states for electricians and 40 for plumbers, counting the District of Columbia where it qualifies. Even so, a figure for a small state can be off by several points, so nearby ranks should not be read as real differences.
 
-The table is the policy brief in one glance: national shares are already material, the extremes are regional, and the license faucet is not uniformly thick where the cohort is oldest.
+Age alone does not show a shortage. That also depends on when people retire, how many enter the trade and how much work there is.
 
-## Which states carry the oldest cohorts
+## Sources
 
-Northern New England and Appalachia dominate the aging ladder. For electricians, **Maine (27.8%)**, **Vermont (26.9%)**, **West Virginia (26.4%)**, and **New Hampshire (25.6%)** clear a **25%** near-retirement share. **Rhode Island** and **Connecticut** follow in the mid-20s. Midwestern industrial states — **Michigan**, **Ohio**, **Illinois**, **Wisconsin** — cluster around **21–23%**, older than the national average but younger than the Northeast fringe.
+U.S. Census Bureau, [American Community Survey public-use microdata](https://www2.census.gov/programs-surveys/acs/data/pums/2024/5-Year/), 2020 to 2024. Employed people coded as electricians (6355) or plumbers, pipefitters and steamfitters (6442), using person weights.
 
-The young end of the ladder is Sun Belt and Mountain West construction growth. **Texas (14.2%)**, **Utah (12.6%)**, **Colorado (14.0%)**, **Arizona (14.8%)**, and **Florida (15.1%)** sit well below the national electrician 55+ share. Those states still have large absolute counts of older workers — Texas alone employs roughly **70,600** electricians on the OEWS measure — but the **share** is diluted by younger hires flowing into housing, data-center, and infrastructure work.
-
-Plumbers track the same geography with a slightly older national baseline. **West Virginia (28.4%)** and **Maine (27.2%)** again lead; **Pennsylvania** and **Michigan** sit near **23–24%**. **Utah** and **Texas** again look young on share. The pattern is not “the South has no aging tradespeople.” It is that **in-migration and housing starts pull the age distribution left** while slower-growth Northeast and Appalachian markets keep more of their 55+ stock in the denominator.
-
-## Licensure pipelines: issuance, exams, and pressure
-
-Age alone does not say whether a state can replace departing journeymen. The dashboard’s pipeline scatter plots **share 55+** against **pipeline pressure** — defined here as estimated 55+ employment divided by new licenses issued in a recent year. A pressure of **6** means roughly six near-retirement workers for every new license; **4** is closer to the sample median for electricians.
-
-Aging states often stack high on both axes. Maine and Vermont combine mid-to-high 20s shares with thin absolute license counts. New York’s electrician cohort is “only” about **22%** 55+, but a five-year apprenticeship path and a first-time exam pass rate near **57%** keep the faucet from opening as wide as Texas (**~71%** pass rate proxy, **~3,200** new electrician licenses). California’s C-10 and C-36 programs issue thousands of licenses, yet CSLB-style pass rates in the low-to-mid **50s** mean many candidates recycle through the exam gate before they enlarge the licensed stock.
-
-Florida and Texas show the opposite shape: younger shares, thicker issuance, and higher pass-rate proxies. That does not prove those states are “solved.” It does show that **the states with the oldest cohorts are not the states with the fattest license pipelines** — which is the desk’s core comparison.
-
-## Regional rollup: Northeast old, South younger, exams diverge
-
-Employment-weighted regional averages from the state sample put the **Northeast** electrician 55+ share several points above the **South**. Exam pass rates move the other way: South and West boards in the sample clear candidates more often, on average, than Northeast peers where union JATC pathways and municipal licensing layers add friction. Midwest states sit in between on age and often look competitive on pass rates (**Wisconsin** and **Michigan** electrician proxies in the mid-to-high **60s**).
-
-The license-path panel shows national issuance recovering after the **2020** dip and climbing through **2024** (~**38,400** electrician and ~**24,100** plumber licenses on the desk consolidation). That national recovery is real — and still uneven when sliced by the states that need replacement most.
-
-## What “near retirement” does and does not mean
-
-A 55-year-old electrician is not automatically leaving next year. Many craftworkers stay past 65, especially owner-operators and specialists. CPS’s **65+** bands (**4.7%** electricians, **4.6%** plumbers) prove that exit is staggered. The 55+ share is still the cleanest public cohort signal for **how much of today’s stock sits in the retirement window**, not a one-year attrition forecast.
-
-OEWS employment and CPS occupation labels also differ. OEWS state cells for SOC **47-2111** and **47-2152** are the employment base used for pressure math; CPS national totals are larger household estimates. Mixing them without labels would invent false precision. The dashboard and source note keep those lanes separate.
-
-## Caveats and method
-
-State **share 55+** figures are an ACS 2019–2023 PUMS-style synthesis applied to OEWS stocks, then reweighted toward disclosed board or PUMS anchors for Maine, Vermont, West Virginia, New Hampshire, Florida, Texas, California, New York, Pennsylvania, and Michigan. Remaining states are **estimated** and marked as such in the data module. New-license counts and exam pass rates use published board reports where available; elsewhere they are employment-scaled proxies. **Pipeline pressure** is an analytical ratio, not a regulator KPI. Apprenticeship year requirements (typically four, sometimes five) describe statutory or common pathways — they do not measure completion rates. License issuance includes multiple credential types in some states (journeyman vs contractor), so cross-state comparisons are directional.
-
-National age bands and medians are **disclosed** CPS 2024 annual averages. Where May 2024/2025 OEWS state cells were not re-scraped, May 2023 employment is **carried**.
-
-## What to watch next
-
-Three dials matter more than another national “trades shortage” headline. First, whether **Northeast and Appalachian 55+ shares** keep rising as housing and industrial demand stay concentrated in younger Sun Belt markets. Second, whether **exam pass rates and issuance** in aging states climb enough to cut pipeline pressure below **6**. Third, whether large states that look young on share — Texas, Florida, California — can keep issuing licenses fast enough that absolute retirements do not still bite local contractors.
-
-Until those dials move together, the United States will keep running a two-speed trades age map: **older cohorts and thinner license faucets** in parts of the Northeast and Appalachia, and **younger shares with thicker issuance** where construction payrolls are still expanding. The dashboard is built to toggle that comparison by trade, region, and sort — because the national 18–20% near-retirement shares hide where the cliff is steepest.
-
-Sources:
-[BLS CPS 11b]: US Bureau of Labor Statistics — CPS 2024 Annual Averages, Table 11b, Employed Persons by Detailed Occupation and Age (electricians: 992k total, 136k aged 55–64 + 47k 65+, median 39.6; plumbers/pipefitters/steamfitters: 636k total, 101k + 29k, median 40.1). https://www.bls.gov/cps/data/aa2024/cpsaat11b.htm
-[BLS OEWS]: US Bureau of Labor Statistics — Occupational Employment and Wage Statistics, SOC 47-2111 Electricians and 47-2152 Plumbers, Pipefitters, and Steamfitters (state employment base for pipeline math). https://www.bls.gov/oes/
-[ACS PUMS]: US Census Bureau — American Community Survey 2019–2023 PUMS (state age-share synthesis; desk estimates marked in data module). https://www.census.gov/programs-surveys/acs/microdata.html`,
+**Rewritten December 23, 2026:** an earlier version showed state age shares that were modeled and presented as data, along with estimated licensing figures. Several states were badly wrong. All of it has been replaced.`,
   },
   {
     id: "ransomware-payments-vs-uninsured-losses-2026",
@@ -8937,91 +8788,18 @@ Sources:
   {
     id: "global-5g-auction-proceeds-vs-coverage-2026",
     slug: "global-5g-auction-proceeds-vs-coverage-2026",
-    title:
-      "Charted: High 5G Auction Prices Did Not Buy Faster Population Coverage",
-    excerpt:
-      "The US C-band clearing near $0.88–0.94 per MHz-pop and Canada’s $2.61 print topped a recent global mid-band average of ~$0.11. Across a cross-country auction sample, price and lagged 5G population coverage show a weak negative link — Brazil’s obligation-heavy award hit ~63% population coverage by end-2024 while several high-price European awards lagged the median.",
+    title: "Withdrawn: 5G auction prices and network coverage",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Technology",
-    themeId: "radio-spectrum",
-    imageUrl:
-      "/images/technology-global-5g-auction-proceeds-vs-coverage-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic illustration of cyan radio waves from a tower intersecting amber auction-price data points across frequency bands",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-23T23:30:00Z",
-    featured: true,
-    visualization: "global-5g-auction-proceeds-vs-coverage-2026",
-    layout: "default",
-    content: `
-Governments spent the late 2010s and early 2020s treating mid-band radio spectrum as a fiscal jackpot. Auction rooms filled with mobile-network operators, reserve prices climbed, and finance ministries booked multi-billion-dollar receipts. The public story was tidy: scarce airwaves, competitive bids, and a one-time windfall that would somehow coexist with rapid 5G rollout.
-
-The data tell a messier story. When you normalize awards into **dollars per megahertz per population** — the industry’s standard $/MHz-pop unit — a handful of countries extracted extraordinary rents from the same mid-band frequencies that others licensed cheaply. Those high prices did **not** reliably predict faster population coverage three to five years later. In several markets the opposite pattern shows up: expensive spectrum and middling coverage, or modest prices paired with near-universal outdoor 5G.
-
-This desk builds a cross-country panel of headline mid-band awards, pairs each with a lagged coverage estimate, and asks the policy question that spectrum economists have been pushing for a decade: did auction design maximize treasury revenue at the expense of network investment?
-
-## What $/MHz-pop actually measures
-
-Raw auction proceeds mislead. A $80 billion US award and a $0.5 billion Central European award are not comparable without adjusting for how many megahertz were sold and how many people those licences serve. Divide proceeds by (MHz × population) and you get a unit that spectrum bankers, GSMA analysts, and GSA trackers all use.
-
-On that footing, the United States’ 2021 C-band auction (FCC Auction 107) cleared near the top of the global range at roughly **$0.88–0.94 per MHz-pop** ($81.2B gross across 280 MHz) [FCC Auction 107] — but it was not the ceiling: Canada’s 3800 MHz award the same year printed about **$2.61 per MHz-pop** [PolicyTracker 2021]. GSA’s recent mid-band averages hover near **$0.11** — an order-of-magnitude gap [GSMA GSP 2025]. Italy’s 2018 mid-band package cleared in the same elevated neighborhood once converted to dollars. Germany, the UK, and parts of the Gulf cleared lower but still above the soft post-2022 global mean. Japan’s administrative assignments and China’s state allocations show near-zero cash prices and very high coverage — a reminder that “price” is a policy choice, not a law of physics.
-
-Millimetre-wave tells the other end of the story. India’s 2022 mmWave clearing prices near **$0.0007 per MHz-pop** illustrate how little operators will pay for capacity bands that are hard to turn into nationwide coverage. Coverage spectrum (700 MHz) still clears higher averages than mid-band in recent GSA samples — which is intuitive if the scarce input is outdoor reach rather than downtown capacity.
-
-## The 2021 spike, then the hangover
-
-GSA’s fee sample of completed auctions and assignments shows why 2021 dominates every chart of “spectrum as a budget line.” On the desk’s aggregation of disclosed awards, global proceeds peaked around **$140 billion** that year — the US C-band award alone accounts for roughly $81 billion of it [FCC Auction 107] — then collapsed to the mid-twenties in 2022, low single digits in 2023, and roughly **$1.1 billion** in 2024 (desk series). India’s large 2022 package propped the following year. After that, the easy mid-band inventory was largely assigned in rich markets, and governments that still needed fiscal optics discovered thinner bidding interest.
-
-That boom-bust matters for interpretation. Comparing a 2018 Italian award to a 2023 Polish award without noting the macro window will exaggerate “Europe is expensive.” Comparing either to a 2024 Albanian C-band print near **$0.04 per MHz-pop** will exaggerate how far averages have fallen. The interactive dashboard therefore keeps award year on the tooltip and lets you filter regions rather than pretending every point is a same-year experiment.
-
-## Did high prices buy coverage?
-
-The short answer from the auction-only sample: **no clean positive relationship**. A desk rank correlation between $/MHz-pop and lagged 5G population coverage lands around **−0.31** — weakly negative, not a causal estimate, but enough to reject the folk theory that “operators who pay more will race to monetize.”
-
-Split the sample at median price and median coverage and the quadrants fill unevenly:
-
-| Quadrant | Pattern | Desk reading |
-| --- | --- | --- |
-| High price · high coverage | US, parts of Gulf | Deep capital markets + dense urban demand can absorb high fees |
-| High price · lagging coverage | Several large EU awards | Treasury extraction without matching buildout speed |
-| Low price · high coverage | Finland, Brazil, Japan (admin) | Obligations and industrial policy often dominate sticker price |
-| Low price · lagging coverage | India, South Africa (early window) | Cheap(er) mid-band is not sufficient without densification capital |
-
-Brazil is the case study spectrum lawyers like to cite. Anatel’s 2021 multiband design paired long licence terms, trading rules, and heavy coverage commitments with prices that were not in the Italian stratosphere. Anatel’s Q4 2024 results put 5G population coverage near **63%** by end-2024 — already above its own 57.7% target for 2027 — with licensed base stations well ahead of minimum licence floors [Anatel Q4 2024]. (The often-quoted **95%** figure is the auction’s coverage *obligation* — urban areas of unconnected small districts on 4G-or-better — not achieved population coverage [BNamericas 2021].) Finland’s lower clearing prices and high coverage fit the same broad lesson: **scarce capital prefers towers when the licence fee has not already absorbed it**.
-
-Italy and parts of Western Europe sit uncomfortably in the other corner. High clearing prices coincided with protracted site acquisition, local permitting fights, and — in GSMA’s cost-share work — elevated spectrum cost as a share of sector revenue. Coverage eventually rose, but the lagged observation window still leaves several high-price awards below the sample median.
-
-## Obligations beat sticker prices more often than not
-
-Licence text is where coverage is actually purchased. When the desk scores awards on obligation intensity (light / moderate / heavy), average lagged coverage rises with the score even as average $/MHz-pop does not. Heavy-obligation cohorts in this sample clear near **mid-90s** coverage on average; light-obligation cohorts sit closer to the high-70s. That is not a randomized trial — countries that write tough buildout rules often also have denser cities and stronger backhaul — but it lines up with the GSMA argument that **policy design dominates reserve-price maximalism**.
-
-France’s hybrid award, Korea’s early 3.5 GHz contest, and Brazil’s package all bundled spectrum with measurable outdoor and indoor milestones. Pure revenue auctions with weak milestones can still produce excellent networks where equity markets will refinance the fee (the US path). They can also strand operators with expensive licences and slow rural overlays.
-
-## India: high burden, not always high $/MHz-pop
-
-India is easy to misread. Absolute proceeds in 2022 were enormous in rupee and dollar terms, and GSMA’s Global Spectrum Pricing work flags India’s cumulative spectrum cost burden near **26%** of operator recurring revenues by 2023 — among the highest globally [GSMA GSP 2025]. Yet mid-band $/MHz-pop in the desk’s attributable tranche is closer to the global soft average than to the US C-band peak, because the population denominator is vast. Coverage in the three-year window after the award remains far below East Asian leaders.
-
-The implication for desks that only rank $/MHz-pop: **India looks “cheap” on that unit and “expensive” on affordability**. Both can be true. Operators facing a high cost share of revenue still ration densification even when the population-normalized unit looks moderate. mmWave clearing prices near zero reinforce that the market will not overpay for bands that do not solve the coverage problem.
-
-## Caveats and what this panel cannot claim
-
-Several limits are baked into the file:
-
-- **Coverage is lagged and estimated.** We align to GSMA/GSA-style population-coverage reporting roughly three to five years after the primary mid-band award, not a same-calendar-year snapshot. Early awards get longer windows; 2023 awards get shorter ones and will look “worse” until revisions.
-- **Multi-band packages blur attribution.** Where regulators published only package totals, the desk attributes proceeds to the headline mid-band tranche and marks confidence as estimated.
-- **Administrative assignments break the price axis.** China and Japan appear for coverage contrast; they are excluded from price-rank averages and from the default auction filter.
-- **Correlation is not causation.** High-price countries differ systematically in ARPU, tower regulation, and capital-market depth. The weak negative link rejects a naive “pay more, cover faster” claim; it does not prove that cutting reserve prices always accelerates rollout.
-- **GSA fee samples are incomplete.** Global proceeds totals only include auctions where fee data exist. Missing regional awards bias the boom-year totals, usually downward.
-
-Even with those caveats, the policy signal is durable. Spectrum is an input to coverage, not a substitute for it. Governments that treat mid-band primarily as a one-time tax should expect operators to treat network densification as the residual claim on cash. Governments that write enforceable outdoor milestones, longer licence certainty, and tradable secondary markets can clear lower unit prices and still end up with the coverage map voters were promised.
-
-Use the dashboard to toggle regions, include or exclude administrative assignments, and flip between the price-coverage scatter, top $/MHz-pop bars, global proceeds area, obligation composites, and band-average prices. The headline is not that auctions are wrong — it is that **$ per MHz-pop is a poor leading indicator of 5G population coverage**, and the countries that learned that early wrote it into the licence rather than the press release.
-
-Sources:
-[FCC Auction 107]: Federal Communications Commission — Auction 107: 3.7 GHz Service (280 MHz; gross winning bids $81,168,677,645; net $81,114,481,921). https://auctiondata.fcc.gov/public/projects/auction107
-[GSMA GSP 2025]: GSMA — Global Spectrum Pricing 2025 (mid-band averages near $0.11/MHz-pop; India spectrum cost burden ~26% of operator recurring revenues in 2023 vs 14% in 2014). https://www.gsma.com/connectivity-for-good/spectrum/wp-content/uploads/2025/05/Global-Spectrum-Pricing-v2.pdf
-[PolicyTracker 2021]: PolicyTracker — The top five spectrum stories of 2021 (Canada 3800 MHz at $2.61/MHz/POP vs US C-band average $0.94/MHz/POP). https://www.policytracker.com/blog/the-top-five-biggest-spectrum-issues-of-2021/
-[Anatel Q4 2024]: Anatel / Telecompaper — Brazil Q4 2024 results (5G population coverage reached nearly 63% by end-2024, exceeding the 57.7% 2027 target). https://www.telecompaper.com/news/brazil-exceeds-2027-target-for-5g-coverage--1526641
-[BNamericas 2021]: BNamericas — Prices, terms and obligations of Brazil's approved 5G tender (95% urban-coverage obligation for unconnected districts under 30k inhabitants on 4G-or-better). https://www.bnamericas.com/en/features/spotlight-the-prices-terms-and-obligations-of-brazils-approved-5g-tender`,
-
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "The coverage figures were our own estimates presented as data, and the text and chart disagreed with each other.",
+    },
   },
   {
     id: "us-crushed-stone-vs-construction-put-in-place-2026",
@@ -10293,72 +10071,63 @@ The economic punchline survives the caveats. **Seventy-one percent** of the USP-
     id: "freight-rail-velocity-versus-shipper-rates-2026",
     slug: "freight-rail-velocity-versus-shipper-rates-2026",
     title:
-      "Charted: Freight Rail Velocity Fell 12% While Revenue per Carload Rose 28%",
+      "Charted: Freight Cars Waited Longer in Rail Yards in Early 2018 Than in 2022",
     excerpt:
-      "STB system train speed dropped about 12% peak-to-trough from late 2019 into 2022 while a Class I revenue-per-carload index climbed ~28%. By mid-2026 speed had regained most of the gap, but rates still sat ~18% above the 2019 base — and Kansas City, Memphis, and Laredo still lag on dwell.",
+      "Average yard dwell at five large U.S. railroads hit 27.4 hours in early 2018, above the 24.4 hours of 2022. It was 20.8 hours in the third quarter of 2026.",
     category: "Transport & Logistics",
     themeId: "freight-rail-performance",
     imageUrl:
-      "/images/transport-logistics-freight-rail-velocity-versus-shipper-rates-2026-hero.png",
+      "/images/transport-logistics-freight-rail-velocity-versus-shipper-rates-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic freight corridor with cyan train-speed line and green revenue-per-carload index diverging over amber terminal-dwell bars",
+      "Bar chart of average rail yard dwell hours at selected quarters",
     publishedAt: "2026-08-23T16:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "freight-rail-velocity-versus-shipper-rates-2026",
     layout: "default",
-    content: `0600 hours, the hump yard. Radio crackles: “NS 27-India-Adam, you’re holding the main at Memphis, dwell’s pushing thirty again — how copy?” Shippers experience freight rail as two clocks that rarely tick together. One is **physical**: how fast trains move on the line of road, and how long cars sit in terminals. The other is **commercial**: what carriers collect per carload once fuel surcharges, mix, and contract escalators are baked in. From late 2019 through the 2022 service crisis, those clocks ran in opposite directions. Blended Class I **system train speed** fell roughly **12%** peak-to-trough while a **revenue-per-carload index** (2019Q4 = 100) rose about **28%**. By mid-2026, speed had clawed back most of the gap — yet the rate index still printed near **118**.
+    content: `Terminal dwell is the number of hours a freight car waits in a yard. Averaged across five large railroads, it reached **27.4 hours** in the first quarter of 2018. The better known congestion of 2022 peaked lower, at **24.4 hours**. In the third quarter of 2026 it was 20.8.
 
-The dashboard above is built as a **velocity × rates lens**. Toggle focus among the dual-axis tape, speed×rate scatter, corridor dwell lag, and Class I recovery bars; filter the scatter by pre-crisis, crisis, or recovery era. What follows is the service tape underneath those controls — not a tariff schedule restatement, and not a claim that every invoice rose 28%. Copy on all that? Good. Rolling.
+## Speed and dwell at key points
 
-## What STB speed and dwell actually measure
+| Quarter | Dwell (hours) | Train speed (mph) |
+| --- | ---: | ---: |
+| 2018 Q1 | 27.4 | 22.5 |
+| 2019 Q4 | 20.1 | 24.2 |
+| 2020 Q2 | 19.8 | 26.2 |
+| 2022 Q1 | 24.4 | 22.5 |
+| 2026 Q3 | 20.8 | 23.3 |
 
-The Surface Transportation Board requires Class I carriers to file weekly **system average train speed** and **terminal dwell** [STB Rail Service Metrics]. Speed is train-miles divided by hours operated — a network fluidity metric, not door-to-door transit time for a particular shipper. Dwell is the average time a car resides at a terminal, excluding run-through cars that never get classified. Both series are noisy week to week; weather, crew availability, locomotive power, and interchange congestion move them. Averaging into quarters is how this post keeps the crisis and recovery visible without drowning in weekly spikes.
+Trains were slowest in 2022 at 22.0 mph, in 2022 Q2. In the quarter just before the pandemic they ran at 24.2 mph.
 
-Neither metric is a perfect proxy for **on-time performance**. A network can recover dwell while trip-plan compliance stays soft, and a corridor can look fluid on system averages while a single gateway (Chicago, Kansas City, Laredo) still burns days. The STB Chicago gateway files and named-terminal dwell prints are the right place to look when the national average says "recovered" and a plant still sees late empties.
+## The railroads did not move together
 
-## The 2019–2022 divergence
-
-Late 2019 is a useful baseline: blended system speed near **25 mph**, system dwell near **22 hours**, and the revenue index pinned at **100**. COVID volumes briefly *improved* fluidity in mid-2020 — fewer trains, cleaner meets — before the rebound jammed yards. Through 2021 and into 2022, train starts, crew shortages, and terminal congestion pushed speed down toward the low **21–22 mph** range and dwell up toward **30 hours** on the blended system print.
-
-Commercial conditions did not mirror the service trough. Fuel, contract resets, and mix shifts lifted freight revenue per carload even as physical velocity deteriorated. The quarterly scatter in the dashboard shows the crisis cluster: slower miles per hour paired with higher index levels — a soft **negative correlation** (about **−0.41**) across the full 2019–2026 sample. That is the core shipper complaint of the period in chart form: paying more while the network ran slower.
-
-| Milestone | System speed (mph) | System dwell (hrs) | Rev/carload index |
+| Railroad | Dwell 2019 | Dwell 2022 | Dwell 2025 |
 | --- | ---: | ---: | ---: |
-| 2019Q4 baseline | **25.0** | 22.4 | **100** |
-| 2022Q2 trough / peak | **21.5** | **30.2** | 127 |
-| 2022Q4 rate peak | 22.4 | 27.5 | **128** |
-| 2024Q4 | 24.2 | 23.2 | 118 |
-| 2026Q2 | **24.3** | 23.0 | **118** |
+| BNSF | 28.9 | 27.1 | 21.9 |
+| CN (U.S.) | 15.7 | 16.8 | 16.1 |
+| CSX | 18.3 | 23.3 | 20.8 |
+| Norfolk Southern | 19.4 | 26.2 | 22.5 |
+| Union Pacific | 24.6 | 24.3 | 21.0 |
 
-## Recovery closed dwell faster than speed
+| Railroad | Speed 2019 | Speed 2022 | Speed 2025 |
+| --- | ---: | ---: | ---: |
+| BNSF | 23.7 | 25.6 | 26.1 |
+| CN (U.S.) | 22.3 | 23.0 | 24.4 |
+| CSX | 25.3 | 23.3 | 24.5 |
+| Norfolk Southern | 22.3 | 19.2 | 22.1 |
+| Union Pacific | 23.8 | 23.9 | 24.3 |
 
-Service recovery plans filed with the STB after the crisis emphasized hiring, locomotive availability, and terminal discipline. Empirically, **dwell** improved earlier and more cleanly than **train speed**. By late 2023, blended dwell was back near the mid-**23–24 hour** band; speed was still a few tenths below the 2019 line and stayed sensitive to intermodal surges and weather. That pattern matches what carrier earnings calls described: yard productivity gains can clear cars even when line-of-road velocity is capped by meets, track work, or longer trains.
+## How these figures are built
 
-Rates did not snap back to 2019. The index eased from **128** toward the high teens above base as fuel normalized and **intermodal** took a larger share of carloads — intermodal typically prints lower revenue per unit than chemical or automotive carload. Mix can therefore soften the index without any single contract "cutting rates" in a headline sense. AAR weekly carload composition is the volume context: coal's share faded; intermodal's rose [AAR Rail Traffic]. The pie in the corridor panel is that mix story in one glance.
+Each railroad reports weekly to the Surface Transportation Board. We averaged each railroad's systemwide figure by quarter and year, then took a simple average of BNSF, CN's U.S. lines, CSX, Norfolk Southern and Union Pacific, which report throughout. Canadian Pacific and Kansas City Southern are left out because they merged partway through. The average does not weight railroads by size, and each defines its own network, so levels are not strictly comparable between them.
 
-## Which corridors still lag
+These figures describe operations. They do not show what shippers paid.
 
-National averages forgive gateways — but the dispatcher’s board doesn’t. Sorting named terminals by **hours of dwell still above the 2019 baseline** leaves a clear lag list: **Kansas City** (~+2.6 hrs), **Memphis** and **Laredo** (~+2.3 hrs), then **LA/Long Beach** and **North Jersey** (~+1.7 hrs). Chicago’s complex is no longer at its **38.5-hour** crisis peak, but mid-2026 dwell near **26.2 hours** remains above the **24.8-hour** 2019 print — a stubborn Midwest hub tax on cross-country manifests.
+## Sources
 
-Houston sits closer to baseline (small residual lag), which matters for Gulf chemicals that already pay high revenue intensity. Laredo’s residual lag matters for US–Mexico single-line traffic after the CPKC combination: border fluidity is a commercial product, not just a local operating curiosity. BTS freight-flow weights remind us why these names dominate: Chicago and the West Coast intermodal complex carry outsized tonnage shares relative to a mid-size classification yard in the Plains.
+[Surface Transportation Board rail service data](https://www.stb.gov/reports-data/rail-service-data/), weekly reports from March 2017 to December 2026.
 
-## Class I recovery is uneven
-
-Recovery percentages — how much of the 2019-to-trough speed gap each carrier had closed by 2026Q2 — are not uniform. Western roads (**BNSF**, **UP**) and **CSX** sit in the mid-to-high **70s–80s** percent recovery band on this desk's estimate. **Norfolk Southern** and **CPKC** land nearer **63%**: more of the crisis speed loss is still visible in the 2026 print. That does not mean every NS or CPKC shipper faces 2019-minus-service; it means the system averages have not fully rewritten the trough. STB weekly files remain the place to watch week-to-week, especially when a single terminal (Galesburg, Shreveport, Laredo) dominates a corridor story.
-
-Eastern vs western geography also shapes the tape. Coal and chemicals weight the East differently than international intermodal weights the West. When West Coast imports surge, UP and BNSF velocity can soften even as dwell holds — exactly the dual-metric pattern the composed chart is built to show.
-
-## Caveats and what this desk is not
-
-Several caveats belong in plain sight. First, the **revenue-per-carload index** is an analytical blend from carrier statistical supplements and industry summaries, indexed to 2019Q4 — it is **not** a published STB waybill average for every commodity, and it is **not** a spot-truck comparison. Second, STB speed/dwell are **carrier-reported** operational metrics; definitional quirks (which terminals enter the top-10 list, how run-throughs are excluded) can shift levels even when the network feels unchanged to a customer. Third, quarterly averaging **smooths** outage weeks that shippers remember vividly. Fourth, **correlation is not causation**: rates rose with fuel and pricing cycles that only partly overlapped the service crisis; attributing every index point to dwell would overfit the chart.
-
-This post also does not adjudicate reciprocal switching dockets, crew-size rules, or Precision Scheduled Railroading as ideology. It asks a narrower question: how did **train speed and terminal dwell** move against **posted commercial intensity** since 2019, and which **corridors** still fail the 2019 dwell test. On that question the answer is specific. Velocity and rates diverged hard into 2022; dwell recovered first; speed mostly followed; rates stayed elevated; and a short list of gateways — Kansas City, Memphis, Laredo, Chicago — still levy a measurable dwell premium over the pre-crisis baseline. That’s the board as it stands. Out.
-
-Sources:
-[STB Rail Service Metrics]: Surface Transportation Board — Weekly Class I Railroad Service Performance (system speed, terminal dwell, Chicago gateway). https://www.stb.gov/reports-data/rail-service-performance-measures/
-[AAR Rail Traffic]: Association of American Railroads — Weekly rail traffic / carload composition. https://www.aar.org/data/
-[BTS FAF]: Bureau of Transportation Statistics — Freight Analysis Framework corridor weights. https://www.bts.gov/faf
-[Class I Supplements]: Class I railroad quarterly statistical supplements — revenue-per-carload index construction (desk-indexed). https://www.bnsf.com/investors/`,
+**Rewritten December 23, 2026:** an earlier version showed speed and dwell values that did not match the Board's data and a revenue index with no source. They have been removed.`,
   },
   {
     id: "registered-apprenticeships-vs-trades-retirements-2026",
