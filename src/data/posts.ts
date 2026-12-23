@@ -9599,7 +9599,7 @@ From 2019 to 2025 the wholesale value of Choice beef rose 61% and the all-fresh 
 
 [USDA National Agricultural Statistics Service, Cattle report](https://esmis.nal.usda.gov/sites/default/release-files/795748/catl0126.txt), January 2026; [USDA Foreign Agricultural Service database](https://apps.fas.usda.gov/psdonline/downloads/psd_livestock_csv.zip) for the herd since 1960; USDA Economic Research Service [retail price history](https://www.ers.usda.gov/media/5028/historical-monthly-price-spread-data-for-beef-pork-broilers.csv?v=42616) and [wholesale prices](https://www.ers.usda.gov/media/5538/wholesale-prices.xlsx?v=43346); annual retail prices are averages of the monthly figures.
 
-**Corrected December 23, 2026:** an earlier version had the wholesale price wrong in every year, understated recent retail prices and state shares, and showed drought figures with no source. Those have been corrected or removed.`,
+**Corrected December 23, 2026:** an earlier version had the wholesale price wrong in most years, by about $31 per 100 pounds in 2025, understated recent retail prices and state shares, and showed drought figures with no source. Those have been corrected or removed.`,
   },
   {
     id: "us-generic-sterile-injectable-shortages-2026",
