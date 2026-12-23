@@ -1,0 +1,573 @@
+# Archive fact-check log (lane 3)
+
+18 posts picked by risk signals in their data files, plus the hospital charity-care post that prompted the audit.
+The sample was chosen for risk, so its failure rate does not estimate the rate for the rest of the archive.
+
+Checker verdicts come from a separate agent per batch. Before a post was withdrawn, its decisive claim was
+checked again (against the cited source or the post's own data); the notice on each page states only that.
+
+| Post | Checker verdict | Action | Rewrite candidate |
+|---|---|---|---|
+| hospital-charity-care-versus-collection-suits-2026 | invented data | withdrawn | no |
+| rural-hospital-closures-and-drive-times-2026 | fabricated | withdrawn | no |
+| uninsurance-by-state-after-medicaid-unwinding-2026 | fabricated | withdrawn | no |
+| dormancy-periods-versus-escheat-inflows-2026 | fabricated | withdrawn | no |
+| contract-renewal-season-vs-spot-divergence-2026 | fabricated | withdrawn | no |
+| hospital-system-clout-vs-commercial-prices-2026 | fabricated | withdrawn | no |
+| endowment-payout-vs-tuition-dependence-2026 | fabricated | withdrawn | yes |
+| medical-collections-on-consumer-credit-reports-2026 | fabricated | withdrawn | yes |
+| nurse-aide-turnover-versus-five-star-staffing-ratings-2026 | fabricated | withdrawn | no |
+| cms-pbj-hours-per-resident-day-versus-the-federal-floor-2026 | fabricated | withdrawn | yes |
+| deceased-donor-kidney-discard-versus-offer-filters-2026 | fabricated | withdrawn | yes |
+| newspaper-employment-vs-hedge-fund-ownership-2026 | fabricated | withdrawn | no |
+| emma-defaulted-municipal-par-by-sector-2026 | fabricated | withdrawn | no |
+| homeschool-and-private-share-of-school-age-kids-2026 | fabricated | withdrawn | no |
+| north-america-battery-recycling-capacity-versus-ev-sales-2026 | fabricated | withdrawn | no |
+| us-tax-expenditure-catalog-2026 | fixable | needs correction | no |
+| cso-communities-versus-remaining-overflow-volume-2026 | fixable | needs correction | no |
+| state-sales-tax-base-erosion-2026 | fabricated | withdrawn | yes |
+| job-switcher-premium-across-cohorts-2026 | fabricated | withdrawn | yes |
+
+## Evidence
+
+Sources and findings as recorded by the checkers. Not every row was re-checked a second time.
+
+### rural-hospital-closures-and-drive-times-2026
+
+- Claim: 197 closures/conversions since 2005 (109 complete + 88 converted), 37 states
+  - Found: 198 (110 + 88) today, 37 states. Removing the one Oct 2026 closure (after publication) gives 197 (109 + 88)
+  - Source: https://www.shepscenter.unc.edu/programs-projects/rural-health/rural-hospital-closures/
+- Claim: Annual vintage path, rows marked 'disclosed' as Sheps tally: 2005=6, 2006=3, 2010=7, 2016=14, 2021=9, 2025=1; cumulative 25 at end of 2009
+  - Found: 2005=8, 2006=9, 2010=3, 2016=10, 2021=2, 2025=6; cumulative 43 at end of 2009
+  - Source: https://www.shepscenter.unc.edu/download/11619/ (spreadsheet marked updated 11/06/2026)
+- Claim: State ladder marked 'disclosed': Texas 14 complete / 11 converted; New York 2/3; Maine 3/1; Pennsylvania 6 total
+  - Found: Texas 20/5; New York 0/5; Maine 1/3; Pennsylvania 8 total (7 before Oct 2026). State totals for TX, TN, NC, CA, MO, OK, AL, KS, GA do match
+  - Source: https://www.shepscenter.unc.edu/download/11619/ (spreadsheet marked updated 11/06/2026)
+- Claim: Payment-class mix: CAH 78, PPS 72, MDH 18, REH/other 29
+  - Found: CAH 71, PPS 78, MDH 31, all other 18
+  - Source: https://www.shepscenter.unc.edu/download/11619/ (spreadsheet marked updated 11/06/2026)
+- Claim: Northern Light Inland Hospital is in Penobscot County; losing it took the drive to an ED from 16 to 49 minutes (+33)
+  - Found: Sheps places it in Waterville, Kennebec County. Bangor Daily News: Waterville still has a hospital and emergency room (MaineGeneral Thayer Center) in the same city
+  - Source: https://bangordailynews.com/2025/03/13/central-maine/central-maine-health/northern-light-waterville-hospital-closing/
+- Claim: Claremore Indian Hospital conversion added 18 minutes to the nearest ED
+  - Found: Sheps lists remaining services at the site as 'Emergency Care, Outpatient Services'
+  - Source: https://www.shepscenter.unc.edu/download/11619/ (spreadsheet marked updated 11/06/2026)
+- Claim: St. Mark's Medical Center is in Gonzales County, TX
+  - Found: La Grange, Fayette County
+  - Source: https://www.shepscenter.unc.edu/download/11619/ (spreadsheet marked updated 11/06/2026)
+- Claim: Named hospitals 'Rural GA CAH (desk)', 'Delta MS hospital (desk)', 'N. CA rural facility (desk)', 'Bootheel MO hospital (desk)', 'Coalfield WV hospital (desk)' with closure years and drive times
+  - Found: No matching closure in Sheps for Early GA 2020, Quitman MS 2015, Siskiyou CA 2025, Pemiscot MO 2022 or McDowell WV 2020
+  - Source: https://www.shepscenter.unc.edu/download/11619/ (spreadsheet marked updated 11/06/2026)
+- Claim: Headline median +22 minutes; 18% of counties at +45 or more; 22% under 15
+  - Found: Median of the 18 rows is 30.5; no row reaches 45 and none is below 18
+  - Source: (recomputed from the post's own 18 county rows)
+
+### uninsurance-by-state-after-medicaid-unwinding-2026
+
+- Claim: National under-65 uninsured 8.0% (2022) to 8.7% (2024), +0.7 pp
+  - Found: ACS B27001 under 65: 9.5% to 9.8%, +0.3 pp (8.0% is the all-ages 2022 figure)
+  - Source: https://www2.census.gov/programs-surveys/acs/summary_file/2022/table-based-SF/data/1YRData/acsdt1y2022-b27001.dat ; https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b27001.dat
+- Claim: Mississippi 10.9% to 12.2% (+1.3 pp)
+  - Found: Under 65: 13.1% to 11.7% (-1.4). Census brief all ages 2023 to 2024: 10.3% to 9.7%
+  - Source: https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b27001.dat
+- Claim: Alabama +1.2 pp; Florida +1.3 pp
+  - Found: Under 65: Alabama 10.6 to 10.0 (-0.6); Florida 13.9 to 13.6 (-0.3)
+  - Source: https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b27001.dat
+- Claim: Texas leads at +1.6 pp (16.8% to 18.4%)
+  - Found: Under 65: 18.9% to 19.2%, +0.3
+  - Source: https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b27001.dat
+- Claim: Coverage-gap states averaged +1.14 pp vs +0.48 for expansion states
+  - Found: Using the post's own state groupings: coverage-gap -0.26 pp, expansion +0.25 pp. The central finding is reversed
+  - Source: https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b27001.dat
+- Claim: Fourteen panel states rose at least 1.0 pp
+  - Found: Post's own rows: 7. ACS under 65: 2 (Arkansas, Ohio); 9 of 25 fell
+  - Source: (post's own table) and https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b27001.dat
+- Claim: Medicaid/CHIP fell from ~93M to ~75M (Q4 2024), net -18.4M
+  - Found: 94.4M (Mar 2023) to 79.2M (Dec 2024), -15.2M
+  - Source: https://download.medicaid.gov/data/pi-dataset-november-2026-release.csv
+- Claim: Marketplace change: Texas +780k, Florida +620k, Mississippi +55k
+  - Found: Plan selections 2022 to 2024: Texas +1,644k, Florida +1,489k, Mississippi +143k
+  - Source: https://www.cms.gov/files/document/health-insurance-exchanges-2024-open-enrollment-report-final.pdf
+- Claim: California Medicaid change -1,680k
+  - Found: Peak-to-trough -975k
+  - Source: https://download.medicaid.gov/data/pi-dataset-november-2026-release.csv
+- Claim: Procedural share of disenrollments 69%
+  - Found: 69% as of Sept 12, 2024
+  - Source: https://www.kff.org/medicaid/medicaid-enrollment-and-unwinding-tracker/
+
+### dormancy-periods-versus-escheat-inflows-2026
+
+- Claim: Ohio cut banking dormancy from 5 to 3 years in 2019
+  - Found: Current law (effective 2022) and the state's dormancy table: checking and savings are 5 years
+  - Source: https://codes.ohio.gov/ohio-revised-code/section-169.02 ; https://dam.assets.ohio.gov/image/upload/com.ohio.gov/documents/UNFD/Reporting%20Forms%204-2-24/UNCF_OhioDormancyTable.pdf
+- Claim: Florida latest remittances $235M, owner returns $155M
+  - Found: FY2023-24 receipts $766.6M, claim payments $428.7M
+  - Source: https://edr.state.fl.us/Content/conferences/stateschooltrustfund/archives/240716stateschooltrustfund.pdf
+- Claim: Delaware latest owner returns $95M
+  - Found: Over $155M returned in FY2024
+  - Source: https://news.delaware.gov/2025/01/30/national-unclaimed-property-day-is-february-1st/
+- Claim: Washington latest inflows $160M, returns $92M
+  - Found: FY24: $365M received, $154M returned
+  - Source: https://dor.wa.gov/sites/default/files/2024-12/UCPAnnualReport2024.pdf
+- Claim: Missouri latest owner returns $46M
+  - Found: $56.4M in 2024 and $57.8M in FY25
+  - Source: https://www.newstribune.com/news/2025/aug/06/missouri-treasurer-says-578m-in-unclaimed/
+- Claim: Texas latest owner returns $422M
+  - Found: $422.4M
+  - Source: https://comptroller.texas.gov/about/media-center/news/20240905-texas-comptroller-glenn-hegar-announces-record-422-million-in-unclaimed-property-returned-in-fiscal-2024-1725464185918
+- Claim: National owner returns $4.49B (FY2024); 17 jurisdictions cut dormancy 2004-2020; ~$70B float
+  - Found: All three stated in the letter (signed by the Ranking Member)
+  - Source: https://www.banking.senate.gov/imo/media/doc/20260415lettertonaupaonescheatment.pdf
+- Claim: Shorteners median inflow +34%, median reunification +0.4 pp; holdouts +9% and +0.6
+  - Found: +35% and 0.0 pp; holdouts +8% and +1.0 pp. +0.4 is impossible as a median of 11 whole numbers
+  - Source: (recomputed from the post's own 18 rows)
+- Claim: Eight of eleven shorteners had inflow up 20%+ with reunification flat or down
+  - Found: 6 of 11 flat or down; 10 of 11 at +1 pp or less
+  - Source: (recomputed from the post's own rows)
+- Claim: California shortened in 2007
+  - Found: Primary history not fetched; a search summary of a secondary source dates the 3-year rule to 1990
+  - Source: https://www.sco.ca.gov/Files-UPD/outreach_rptg_hol_dormancy.pdf
+
+### contract-renewal-season-vs-spot-divergence-2026
+
+- Claim: Charts and dashboard banner: Jul 2022 van spot $2.68 vs contract $1.94, spread peaked at +$0.74
+  - Found: Spot $2.63, contract $3.21: spot was 58 cents BELOW contract
+  - Source: https://www.dat.com/company/news-events/news-releases/dat-truckload-rates-crested-in-july-as-volumes-eased
+- Claim: Chart rows Jul 2022 reefer $3.05/$2.32, flatbed $2.88/$2.22 (spot above)
+  - Found: Reefer $2.99/$3.50, flatbed $3.29/$3.83 (spot below)
+  - Source: https://www.dat.com/company/news-events/news-releases/dat-truckload-rates-crested-in-july-as-volumes-eased
+- Claim: Chart row Oct 2022 van $2.35 spot vs $2.05 contract
+  - Found: $2.43 spot vs $3.09 contract
+  - Source: https://www.dat.com/company/news-events/news-releases/spot-freight-volumes-rates-fell-in-october
+- Claim: Text: Jan 2022 $3.11 spot vs $2.98 contract
+  - Found: $3.11 / $2.98 (chart row says $2.72 / $2.00)
+  - Source: https://www.fleetowner.com/news/rates/article/21233847/while-january-spot-truckload-volumes-dipped-rates-hit-new-highs
+- Claim: Title and text: van spot's LAST month above contract was January 2022
+  - Found: February 2022: spot $3.10 vs contract $3.09, so spot was still above
+  - Source: https://www.dat.com/company/news-events/news-releases/dat-fuel-prices-keep-truckload-rates-elevated-in-february
+- Claim: Cass expenditures index ~1.45 in Jul 2022
+  - Found: Expenditures 4.499, shipments 1.182
+  - Source: https://cassinfo.com/freight-audit-payment/cass-transportation-indexes/july-2022
+- Claim: Fall 2022 bid lifts by sector (food & beverage +19%, auto parts +16%, etc.)
+  - Found: No public source found or cited for sector-level award lifts; the post calls them 'desk-restated'
+  - Source: 
+
+### hospital-system-clout-vs-commercial-prices-2026
+
+- Claim: Employers pay 254% of Medicare nationally (2022)
+  - Found: 254%
+  - Source: https://www.rand.org/health/projects/hospital-pricing/round5.html
+- Claim: Inpatient 247% and outpatient 268%, marked 'disclosed' from RAND
+  - Found: Inpatient facility 254%, outpatient facility 279%
+  - Source: https://www.rand.org/health/projects/hospital-pricing/round5.html
+- Claim: FTC/DOJ still treats HHI above 2,500 as highly concentrated
+  - Found: Above 1,800 under the 2023 Merger Guidelines
+  - Source: https://www.justice.gov/atr/merger-guidelines/applying-merger-guidelines/guideline-1
+- Claim: 48-CBSA panel; unconcentrated markets average 218%, high 278%, very high 312%
+  - Found: Only 30 metros exist; their means are unconcentrated 283.5%, moderate 264%, high 277%, very high 301%
+  - Source: (recomputed from the post's own metro rows)
+- Claim: 312% very high vs 218% unconcentrated is a 71 pp gap
+  - Found: 312 - 218 = 94; 71 is 289 - 218
+  - Source: (arithmetic)
+- Claim: Boston 268% and Detroit 251% (metro 'RAND price prints')
+  - Found: Massachusetts and Michigan statewide were both under 200%; no metro figure fetched
+  - Source: https://www.rand.org/news/press/2024/05/13.html
+- Claim: System admission shares (UPMC 52%, Atrium 54%, Ochsner 51%, Intermountain 58%, INTEGRIS/Mercy 56%, etc.) from AHA data
+  - Found: No extract or method; AHA Annual Survey microdata is licensed and no sign it was obtained
+  - Source: https://www.aha.org/statistics/annual-survey
+
+### endowment-payout-vs-tuition-dependence-2026
+
+- Claim: 657 institutions, $33.4B withdrawals, 4.9% effective spend rate, 47.4% to student aid
+  - Found: All match
+  - Source: https://edge.sitecorecloud.io/nacubo1-nacubo-prd-dc8b/media/Nacubo/Documents/EndowmentFiles/2025-NCSE---Summary-and-Key-Insights-from-the-2025-NCSE-FINAL.pdf
+- Claim: Average 15.2% of budget, median 6.1%
+  - Found: 15.2% and 6.1%
+  - Source: https://assets.aon.com/-/media/files/aon/reports/2026/reflections-on-recent-performance-drivers-for-endowments.pdf
+- Claim: Size bands: $1B-5B 20.1%, over $5B 18.1%, $101-250M 12.1%, under $100M 14.8%
+  - Found: Matches Commonfund. Aon's NCSE table differs: 19.7%, 18.3%, 12.2%, under $50M 13.8%
+  - Source: https://www.commonfund.org/blog/endowment-spending-the-increasing-role-in-college-budgets
+- Claim: $501M-1B 14.2% and $251-500M 13.4%
+  - Found: 14.8% and 15.1%
+  - Source: https://assets.aon.com/-/media/files/aon/reports/2026/reflections-on-recent-performance-drivers-for-endowments.pdf
+- Claim: Public institutions 8.4% to 13.1%; foundations 19.4% to 24.7%
+  - Found: Matches
+  - Source: https://www.commonfund.org/blog/endowment-spending-the-increasing-role-in-college-budgets
+- Claim: Harvard endowment 37% of operating revenue
+  - Found: 37% (net student income 22%; post says 21%)
+  - Source: https://www.harvardmagazine.com/university-finances/harvard-endowment-financial-report-fiscal-year-2025
+- Claim: Yale 34%; Princeton 67%
+  - Found: Yale 'more than one-third'; Princeton 'roughly two-thirds'. Yale's 8% net tuition not checked
+  - Source: https://news.yale.edu/2025/10/24/yale-reports-investment-return-fiscal-2025 ; https://princo.princeton.edu/impact/supporting-the-university
+- Claim: UT System net tuition 22% of operations
+  - Found: Tuition and fees $2.1B of $35.1B = 5.9% (FY2026 budget; FY2025 net is about 6-7%)
+  - Source: https://www.utsystem.edu/sites/default/files/documents/report-state/2025/operating-budget-system-fy-2026/2026-operating-budget-summaries-final-8-2-2025.pdf
+- Claim: Michigan net tuition 26%, endowment 9%
+  - Found: Net tuition $1,791M is 12% of operating-activity revenue (32% excluding the health system); investment distributions 5% (10% excluding health)
+  - Source: https://2025.annualreport.umich.edu/uploads/fy25-complete-financial-statements.pdf
+- Claim: Columbia net tuition 28%, endowment 16%
+  - Found: Net tuition $1,577M of $6,706M = 23.5%. Endowment payout $664M (search summary) is about 10%
+  - Source: https://www.finance.columbia.edu/sites/www.finance.columbia.edu/files/content/Finance%20Documents/Financial%20Reports/Columbia%20University%20FY25%20Financial%20Statements_signed%2010.23.2025.pdf
+- Claim: Decile profile: net tuition 16% (top) rising in steps to 55% (bottom)
+  - Found: NCSE publishes no tuition-by-decile data; the data file itself calls the profile 'Synthetic'
+  - Source: https://edge.sitecorecloud.io/nacubo1-nacubo-prd-dc8b/media/Nacubo/Documents/EndowmentFiles/2025-NCSE---Summary-and-Key-Insights-from-the-2025-NCSE-FINAL.pdf
+
+### medical-collections-on-consumer-credit-reports-2026
+
+- Claim: Medical share of third-party collections tradelines 57% in Q1 2022
+  - Found: 57 percent
+  - Source: https://files.consumerfinance.gov/f/documents/cfpb_market-snapshot-third-party-debt-collections-tradelines-reporting_2023-02.pdf
+- Claim: That share was 36% in Q1 2023
+  - Found: 36 percent, a decrease from 2022, when 57 percent
+  - Source: https://files.consumerfinance.gov/f/documents/cfpb_fdcpa-2024-annual-report_2024-09.pdf
+- Claim: Remaining holders: mean score 598.2 to 582.0; average balance $2,090.9 to $3,148.7; consumers 14% to 5%
+  - Found: Same values
+  - Source: https://files.consumerfinance.gov/f/documents/cfpb_recent-changes-medical-collections-on-consumer-credit-reports_2024-03.pdf
+- Claim: National prevalence 4.1% (~9.7M), ~27M in Aug 2022; Oklahoma high at 8.8%; CO/NY 0; median $1,465
+  - Found: Same values
+  - Source: https://www.urban.org/research/publication/how-many-consumers-would-be-affected-potential-ban-medical-debt-credit-reports
+- Claim: State prevalence for 38 states is desk-estimated because not published in the Urban brief
+  - Found: Urban's appendix publishes every state. Of 38 'estimated' rows none matches; 25 are off by more than 0.5 pt, 17 by more than 1 pt; mean abs error 1.05, max 3.8 (WY blog 4.7 vs 8.5)
+  - Source: https://www.urban.org/sites/default/files/additional-materials/Appendix_How-Many-Consumers-Would-Be-Affected-by-a-Potential-Ban-on-Medical-Debt-in-Credit-Reports.pdf
+- Claim: Mississippi ranks second (8.1%) and MS/LA/TX/AL/AR form a high-single-digit band
+  - Found: MS 5.7, LA 6.8, TX 7.7, AL 5.9, AR 5.7; Tennessee (blog 6.7) is 8.2
+  - Source: https://www.urban.org/sites/default/files/additional-materials/Appendix_How-Many-Consumers-Would-Be-Affected-by-a-Potential-Ban-on-Medical-Debt-in-Credit-Reports.pdf
+- Claim: Age-band prevalence (only 62+ 8.4 to 2.7 marked disclosed; others estimated 12.8 to 5.1, 16.2 to 6.4, 15.5 to 5.8)
+  - Found: Figure 2 prints all bands: 12.7 to 5.6, 17.1 to 7.8, 15.9 to 6.5, 8.4 to 2.7
+  - Source: https://files.consumerfinance.gov/f/documents/cfpb_recent-changes-medical-collections-on-consumer-credit-reports_2024-03.pdf
+- Claim: About 65% of medical collections balances were under $500
+  - Found: 65.2% is the share of medical debts by count, not of balances
+  - Source: https://files.consumerfinance.gov/f/documents/cfpb_recent-changes-medical-collections-on-consumer-credit-reports_2024-03.pdf
+- Claim: Medicaid expansion flags: OK not expanded, SC and WI expanded
+  - Found: Seen in search summary: OK expanded July 2021; SC and WI have not adopted (flags apparently not displayed)
+  - Source: https://www.kff.org/status-of-state-medicaid-expansion-decisions/
+
+### nurse-aide-turnover-versus-five-star-staffing-ratings-2026
+
+- Claim: National nursing turnover 45.8%, RN turnover 42.9%, 13,543 homes
+  - Found: Same (CMS Provider Information, July 2026)
+  - Source: https://data.cms.gov/provider-data/sites/default/files/dataset-archives/theme/nursing-homes/nursing-homes_2026-08-06.zip
+- Claim: 1-star overall homes 54.7% turnover vs 5-star 37.5%
+  - Found: Same
+  - Source: https://data.cms.gov/provider-data/sites/default/files/dataset-archives/theme/nursing-homes/nursing-homes_2026-08-06.zip
+- Claim: State-level correlation of turnover with staffing stars r = -0.74
+  - Found: r = -0.31 from CMS state means (July 2026; -0.39 Nov 2026). The blog's own panel gives r = -0.94
+  - Source: https://data.cms.gov/provider-data/sites/default/files/dataset-archives/theme/nursing-homes/nursing-homes_2026-08-06.zip
+- Claim: State staffing-star means (e.g. MT 2.35, WY 2.42, DE 3.12, HI 3.58, MN 3.18, AK 3.55)
+  - Found: MT 3.59, WY 3.56, DE 4.05, HI 4.51, MN 4.17, AK 4.50; mean abs error 0.46, max 1.24; 35 of 51 off by more than 0.25
+  - Source: https://data.cms.gov/provider-data/sites/default/files/dataset-archives/theme/nursing-homes/nursing-homes_2026-08-06.zip
+- Claim: RN turnover in rows marked 'disclosed' (e.g. VT 52.0, UT 48.2, ID 48.0)
+  - Found: VT 39.9, UT 40.6, ID 41.0; 17 of 21 off by more than 1 pt
+  - Source: https://data.cms.gov/provider-data/sites/default/files/dataset-archives/theme/nursing-homes/nursing-homes_2026-08-06.zip
+- Claim: 'Estimated' state turnover (e.g. WV 49.0, ND 43.0, OR 42.0, IL 48.9)
+  - Found: Published values: WV 44.1, ND 48.8, OR 47.4, IL 44.4; 21 of 30 off by more than 1 pt
+  - Source: https://data.cms.gov/provider-data/sites/default/files/dataset-archives/theme/nursing-homes/nursing-homes_2026-08-06.zip
+- Claim: A handful of homes report turnover above 100%
+  - Found: Maximum is 100.0 (28 homes exactly 100)
+  - Source: https://data.cms.gov/provider-data/sites/default/files/dataset-archives/theme/nursing-homes/nursing-homes_2026-08-06.zip
+- Claim: Oregon: 3.4-star staffing with mid-40s turnover
+  - Found: 3.84 stars, 47.4%
+  - Source: https://data.cms.gov/provider-data/sites/default/files/dataset-archives/theme/nursing-homes/nursing-homes_2026-08-06.zip
+- Claim: CareLens turnover page is a real source
+  - Found: Exists and matches national figures
+  - Source: https://carelens.io/nursing-home-staff-turnover
+
+### cms-pbj-hours-per-resident-day-versus-the-federal-floor-2026
+
+- Claim: Q4 2024: 14,573 homes, 3.75 HPRD, RN 0.61, 64.4% at or above 3.48, 28.3% at or above 4.1
+  - Found: Same; 35.6% below 3.48 recomputed from the facility file (5,187 homes)
+  - Source: https://nursinghome411.org/data/staffing/staffing-q4-2024/
+- Claim: ASPE: 59% would miss total, 50% RN, 30% aide, 78% 24-hour RN requirements
+  - Found: Same
+  - Source: https://aspe.hhs.gov/sites/default/files/documents/8e343af705b07063ad7effcc84ba370a/nurse-staffing-estimates-us-nhs.pdf
+- Claim: State shares below 3.48 (e.g. TX 55%, DE 21%, CA 18%, ME 16%, HI 12%)
+  - Found: Facility file: TX 72.4, DE 0, CA 2.4, ME 2.6, HI 0; mean abs error 5.5 pts; only 23 of 50 within 3 pts
+  - Source: https://nursinghome411.org/data/staffing/staffing-q4-2024/
+- Claim: Gap-band histogram: 1,195 homes (8.2%) below 2.80 HPRD
+  - Found: 576 homes (4.0%); other bands also differ (e.g. 3.20-3.47: 2,186 vs 2,641)
+  - Source: https://nursinghome411.org/data/staffing/staffing-q4-2024/
+- Claim: Size-band staffing means labeled disclosed (0-49: total 4.35, RN 0.92, aide 2.55)
+  - Found: Figure 2: 4.64, 1.17, 2.60; other bands also wrong
+  - Source: https://aspe.hhs.gov/sites/default/files/documents/8e343af705b07063ad7effcc84ba370a/nurse-staffing-estimates-us-nhs.pdf
+- Claim: Government-owned homes: aide compliance 38%, total 66%
+  - Found: 52% and 72%
+  - Source: https://aspe.hhs.gov/sites/default/files/documents/8e343af705b07063ad7effcc84ba370a/nurse-staffing-estimates-us-nhs.pdf
+- Claim: Urban/rural compliance labeled disclosed (urban aide 28/total 61; rural 34/55)
+  - Found: Urban 29/60; rural 32/56
+  - Source: https://aspe.hhs.gov/sites/default/files/documents/8e343af705b07063ad7effcc84ba370a/nurse-staffing-estimates-us-nhs.pdf
+- Claim: Q4 2024 is the latest clean national PBJ print
+  - Found: LTCCC publishes Q1 2025 through Q1 2026 (Q1 2026: 3.75 HPRD, 64.0% at or above 3.48)
+  - Source: https://nursinghome411.org/data/staffing/staffing-q4-2024/
+- Claim: 2024 minimum staffing standard repealed December 2025
+  - Found: Confirmed via search result
+  - Source: https://www.federalregister.gov/documents/2025/12/03/2025-21792/
+
+### deceased-donor-kidney-discard-versus-offer-filters-2026
+
+- Claim: Kidney nonuse 29.3% in 2024 vs 18.2% in 2013
+  - Found: Same
+  - Source: https://srtr.hrsa.gov/adr/2024/Kidney/
+- Claim: KDPI 85+ nonuse 69.5%, biopsied 40.8 vs 6.4, age 65+ 68.9, DCD 36.4
+  - Found: Same
+  - Source: https://srtr.hrsa.gov/adr/2024/Kidney/
+- Claim: 2023: 27.9%; 2022: 26.6%; KDPI 85+ 72.5% in 2023
+  - Found: Same
+  - Source: https://srtr.hrsa.gov/adr/2023/Kidney/
+- Claim: Discard rose 21% to 25% after KAS250; low KDPI 3% vs 3%, medium 18 to 22, high 64 to 68
+  - Found: Same
+  - Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC10166727/
+- Claim: Discard reason shift attributed to Mohan et al.: list exhausted 18% to 28%, biopsy 42 to 36, other 40 to 36
+  - Found: Figure 1d: no recipient located 47.5 to 58.5, biopsy findings 23.2 to 13.7, other 12.0 to 14.3
+  - Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC10166727/
+- Claim: KDPI 20-34 nonuse rising 8.5% to 12% (estimated)
+  - Found: Figure KI 106 (read from figure, approximate): about 5.5% to 6%, flat
+  - Source: https://srtr.hrsa.gov/adr/2024/Kidney/
+- Claim: Offer willingness ages 18-34 / 35-49: 18% / 28% in 2024
+  - Found: Figure KI 13 (read from figure): about 15% / 24.5%
+  - Source: https://srtr.hrsa.gov/adr/2024/Kidney/
+- Claim: About 60% of programs using filters in late 2024
+  - Found: Could not check: URL returns 404. Search results suggest about 55% by April 2023, so the date looks wrong
+  - Source: https://unos.org/media-resources/releases/new-policy-aims-to-speed-kidney-acceptance-rates-increase-transplants/
+
+### newspaper-employment-vs-hedge-fund-ownership-2026
+
+- Claim: 91,550 newspaper jobs in 2024 (-7%); >270,000 lost since 2005; 212 news-desert counties
+  - Found: Same; 1,525 one-source counties (equals the sum of the blog's modeled cohort n). No county employment by owner published
+  - Source: https://localnewsinitiative.northwestern.edu/projects/state-of-local-news/2025/report/
+- Claim: New Castle DE last paper is Alden/MediaNews-owned (jobs 112 to 23, -79%)
+  - Found: The News Journal is owned by Gannett (USA Today Co.)
+  - Source: https://en.wikipedia.org/wiki/The_News_Journal
+- Claim: St. Louis remnant is hedge/PE-owned ('Alden path')
+  - Found: Lee Enterprises owns the Post-Dispatch and rejected Alden's bid (Wikipedia page also shows Lee)
+  - Source: https://www.stlpr.org/economy-business/2021-12-09/post-dispatch-owner-rejects-hedge-fund-aldens-takeover-offer
+- Claim: Baltimore is Alden-owned
+  - Found: Alden owned it 2021 to Jan 2024; sold to David D. Smith on January 15, 2024
+  - Source: https://en.wikipedia.org/wiki/The_Baltimore_Sun
+- Claim: Buncombe NC is 'Local / nonprofit hybrid' independent
+  - Found: Owned by Gannett (USA Today Co.) since 1995
+  - Source: https://en.wikipedia.org/wiki/Asheville_Citizen-Times
+- Claim: Ada ID is 'Local ownership' independent
+  - Found: Owned by McClatchy, itself owned by hedge fund Chatham Asset Management
+  - Source: https://en.wikipedia.org/wiki/Idaho_Statesman
+- Claim: Pima AZ is 'Local ownership' independent
+  - Found: Lee/Gannett joint venture during the period; wholly USA Today Co. since Sept 2026
+  - Source: https://en.wikipedia.org/wiki/Arizona_Daily_Star
+- Claim: Chittenden VT is 'Local / nonprofit' independent
+  - Found: Owned by Gannett (USA Today Co.)
+  - Source: https://en.wikipedia.org/wiki/The_Burlington_Free_Press
+- Claim: McClatchy and Lee Enterprises are 'private chain', not hedge-linked or public
+  - Found: McClatchy owned by Chatham Asset Management (hedge fund) since 2020; Lee trades on Nasdaq as LEE (en.wikipedia.org/wiki/Lee_Enterprises)
+  - Source: https://en.wikipedia.org/wiki/The_McClatchy_Company
+- Claim: County newspaper jobs 2012 and 2024 from BLS QCEW (e.g. Denver 184 to 58; Sacramento 210 to 105; Ada 85 to 52)
+  - Found: QCEW private employment 2012 to 2024 (2024 file: https://data.bls.gov/cew/data/api/2024/a/industry/513110.csv): Denver 1,252 to 212; Sacramento 914 to 227; Ada 250 to 56. None of the county figures match
+  - Source: https://data.bls.gov/cew/data/files/2012/csv/2012_annual_by_industry.zip
+- Claim: Independent-owned counties declined about 35-40% (Pima 38, Chittenden 35, Deschutes 40, Ada 39)
+  - Found: QCEW: Pima -77%, Chittenden -57%, Deschutes -70%, Ada -78%; median of the six 'independent' counties about -64%, not -39%
+  - Source: https://data.bls.gov/cew/data/api/2024/a/industry/513110.csv
+- Claim: Panel counties are single-paper or remnant counties
+  - Found: Denver has 27 newspaper establishments, Los Angeles 108, Maricopa 38
+  - Source: https://data.bls.gov/cew/data/api/2024/a/industry/513110.csv
+- Claim: Investment ownership is associated with about a 14% relative cut in newsroom staff
+  - Found: Peterson & Dunaway abstract: 14 percent of the average newspaper's staff
+  - Source: https://api.openalex.org/works/doi:10.1177/00027162231211426
+- Claim: Related NBER research supports the same figure
+  - Found: Could not check: full text returned 403
+  - Source: https://www.nber.org/papers/w29743
+
+### emma-defaulted-municipal-par-by-sector-2026
+
+- Claim: Puerto Rico has exited the defaulted stock; total unresolved defaulted par at YE2025 is $4.85B
+  - Found: Case study 95: PREPA power revenue bonds, $8.96B outstanding, defaulted July 3 2017, recovery pending. This one issuer is 1.8 times the blog's total for all sectors
+  - Source: https://www.fidelity.com/bin-public/060_www_fidelity_com/documents/fixed-income/moodys-investors-service-data-report-us-municipal-bond.pdf
+- Claim: PREPA still unresolved in 2026
+  - Found: PREPA's restructuring remains unresolved in 2026
+  - Source: https://www.everycrsreport.com/reports/R49489.html
+- Claim: Healthcare + land-secured hold 62% of defaulted par
+  - Found: Adding PREPA's $8.96B to the blog's own stock gives about 22% (derived figure)
+  - Source: https://www.fidelity.com/bin-public/060_www_fidelity_com/documents/fixed-income/moodys-investors-service-data-report-us-municipal-bond.pdf
+- Claim: Moody's long-sample count vs par: housing 28%/4%, healthcare 22/8, land-secured 18/6, GO 14/72
+  - Found: Exhibit 5: housing 40.0/1.2, hospitals 20.0/3.4, special district 2.6/0.1, general governments 25.4/73.9
+  - Source: https://www.fidelity.com/bin-public/060_www_fidelity_com/documents/fixed-income/moodys-investors-service-data-report-us-municipal-bond.pdf
+- Claim: Competitive enterprises produce most rated default events; general governments most volume
+  - Found: 67.8% of defaults; 73.9% of volume
+  - Source: https://www.fidelity.com/bin-public/060_www_fidelity_com/documents/fixed-income/moodys-investors-service-data-report-us-municipal-bond.pdf
+- Claim: Special-district delinquencies include sales-tax bonds tied to one shopping center
+  - Found: Same wording in the report
+  - Source: https://www.fidelity.com/bin-public/060_www_fidelity_com/documents/fixed-income/moodys-investors-service-data-report-us-municipal-bond.pdf
+- Claim: 186 new default events 2020-2025
+  - Found: The blog's own rows sum to 276 (healthcare+land-secured 68% of events, not 71; GO 2.5%, not 4%). Moody's also reports 191 missed payments in 2022 alone, a possibly different unit
+  - Source: src/data/emma-defaulted-municipal-par-by-sector-2026-data.ts (internal arithmetic)
+- Claim: YE2019 stock by sector (enterprise sectors total $17.1B vs $7.7B in 2018)
+  - Found: Enterprise stock rises $9.44B in 2019 while the blog's own new defaults that year are $1.38B: impossible
+  - Source: src/data/emma-defaulted-municipal-par-by-sector-2026-data.ts (internal arithmetic)
+- Claim: Sector stock table can be derived from EMMA notices plus Moody's/S&P studies
+  - Found: Could not check EMMA directly; no method, issuer list or CUSIP count is given, and the post says MSRB publishes no such table
+  - Source: https://emma.msrb.org/
+
+### homeschool-and-private-share-of-school-age-kids-2026
+
+- Claim: 2022-23 home share of ages 5-17 is about 5.2%, presented as homeschool; NHES 'has not yet republished a full national rate'
+  - Found: NCES released NHES 2022-23 results on 2024-09-17: homeschooled 3.4%. 5.2% is 'instruction at home' INCLUDING full-time virtual students (2.5% virtual, overlapping), up from 3.7% in 2018-19
+  - Source: https://ies.ed.gov/learn/press-release/higher-percentage-k-12-students-are-receiving-academic-instruction-home
+- Claim: Household Pulse 2020-21 put student-level homeschool near 5.4%
+  - Found: 5.4% is the share of HOUSEHOLDS with school-age children, April 23-May 5 2020; the fall 2020 figure was 11.1%
+  - Source: https://www.census.gov/library/stories/2021/03/homeschooling-on-the-rise-during-covid-19-pandemic.html
+- Claim: Public enrollment 50.8M (fall 2019) to 49.5M (fall 2023), -2.5%
+  - Found: 50,796,445 to 49,516,361 (-2.5%)
+  - Source: https://nces.ed.gov/programs/digest/d24/tables/dt24_203.20.asp
+- Claim: Private K-12 4.7M in fall 2019 and fall 2021
+  - Found: 4.7M in both years
+  - Source: https://nces.ed.gov/programs/coe/indicator/cgc/private-school-enrollment
+- Claim: School-age (5-17) population 54.12M (2019) and 53.64M (2023), a 0.48M decline
+  - Found: 2023 = 54.64M (Vintage 2024), 1.0M above the article; 2019 = 53.52M in Vintage 2020 (https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/national/asrh/nc-est2020-agesex-res.csv). No fetched series shows 54.12 or a 0.48M drop (the two vintages are not directly comparable)
+  - Source: https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/national/asrh/nc-est2024-agesex-res.csv
+- Claim: Florida public enrollment change 2019-23 = -1.8%
+  - Found: +0.5% (wrong sign)
+  - Source: https://nces.ed.gov/programs/digest/d24/tables/dt24_203.20.asp
+- Claim: Idaho = -2.2%
+  - Found: +1.7% (wrong sign)
+  - Source: https://nces.ed.gov/programs/digest/d24/tables/dt24_203.20.asp
+- Claim: Texas = -0.6%
+  - Found: +0.7% (wrong sign)
+  - Source: https://nces.ed.gov/programs/digest/d24/tables/dt24_203.20.asp
+- Claim: 20-state ladder of public enrollment changes
+  - Found: 18 of 20 differ by more than 0.25 pp (e.g. NC -3.1 vs -1.0, Ohio -2.9 vs -0.9, Wisconsin -2.7 vs -4.8); only Washington and Colorado match
+  - Source: https://nces.ed.gov/programs/digest/d24/tables/dt24_203.20.asp
+
+### north-america-battery-recycling-capacity-versus-ev-sales-2026
+
+- Claim: US domestic recovery capacity about 35 kt (2023), 76 kt planned; ~175 kt intermediate processing
+  - Found: 35,500 t; 76,000 t; nearly 175,000 t
+  - Source: https://www.energy.gov/cmei/vehicles/articles/fotw-1350-july-8-2024-2023-united-states-had-battery-recycling-facilities
+- Claim: Operating book lists Cirba Solutions Trail BC (8 kt) AND Retriev Technologies Trail BC (5 kt)
+  - Found: Retriev's operations include Trail, BC; Retriev is the company that became Cirba Solutions (rename seen in search result for the June 2022 BusinessWire release, which would not load). One site counted twice as two operators
+  - Source: https://www.cirbasolutions.com/retriev-technologies-acquires-battery-solutions/
+- Claim: Ascend Elements Covington Base 1 is ~30 kt hydromet / hydro-to-cathode recovery
+  - Found: 30,000 t input, but it is pre-processing (shredding/sieving to black mass, plus lithium carbonate extraction); hydro-to-cathode is the separate Kentucky plant
+  - Source: https://www.canarymedia.com/articles/recycling-renewables/the-biggest-ev-battery-recycling-plant-in-the-us-is-open-for-business
+- Claim: Ascend Apex 1 Kentucky: 50 kt under construction (article dated 2026-08-30)
+  - Found: Ascend filed Chapter 11 in April 2026; its $316M grant for the plant had been canceled. Search results (not opened) also report the plant was sold and stalled
+  - Source: https://techcrunch.com/2026/04/10/battery-recycler-ascend-elements-files-for-bankruptcy/
+- Claim: Four Li-Cycle/Glencore spokes (ON, AZ, AL, NY; 45 kt) are operating
+  - Found: Aug 8 2025: 'Today, the spoke facilities are idle.' (New York spoke not named individually in what I saw)
+  - Source: https://www.manufacturingdive.com/news/glencore-completes-takeover-of-li-cycle-battery-recycling-assets/757222/
+- Claim: Cirba South Carolina plant: 15 kt under construction
+  - Found: As of March 2024 construction had not begun; no later status found
+  - Source: https://scdailygazette.com/2024/03/18/major-electric-vehicle-lithium-project-paused-other-sc-battery-recycling-investments-continue/
+- Claim: Canada 2024 EV sales 0.17M (0.18M used for 2025)
+  - Found: Over 264,000 ZEVs sold in Canada in 2024
+  - Source: https://statcan.gc.ca/o1/en/plus/7915-2024-one-seven-new-vehicles-sold-canada-were-zero-emission
+- Claim: US electric car sales 1.6M in 2024
+  - Found: IEA page returned 403; search summary shows 1.6M
+  - Source: https://www.iea.org/reports/global-ev-outlook-2025/trends-in-electric-car-markets-2
+- Claim: Cited DOE source URL
+  - Found: HTTP 404
+  - Source: https://www.energy.gov/eere/vehicles/articles/securing-materials-us-electric-vehicle-industry
+
+### us-tax-expenditure-catalog-2026
+
+- Claim: JCT via CRFB: $2.3T FY2026, $2.2T FY2025, $11.7T 2025-29, top ten >$1.4T
+  - Found: All match
+  - Source: https://www.crfb.org/blogs/jct-projects-tax-expenditures-will-be-23t-2026
+- Claim: Top-10 rows: 355, 252, 240, 128, 105, 78, 76, 73, 67, 60 $B
+  - Found: All ten match (sum 1,434)
+  - Source: https://www.crfb.org/blogs/jct-projects-tax-expenditures-will-be-23t-2026
+- Claim: Treasury FY2026: medical $296B, imputed rent $157B, DC plans $156B, capital gains $135B
+  - Found: 295,660 / 157,410 / 156,480 / 135,340 ($M). Source is the FY2027 budget tables; the current Treasury web page has since moved to newer values
+  - Source: https://home.treasury.gov/system/files/131/Tax-Expenditures-FY2027.pdf
+- Claim: Urban: 8.5% of GDP FY2017, 6% FY2024-25, 7.6% by 2029
+  - Found: Matches, but this is an April 2021 projection that assumes TCJA individual provisions expire
+  - Source: https://www.taxpolicycenter.org/sites/default/files/publication/161905/trends-in-tax-expenditures-an-update.pdf
+- Claim: Urban path FY2019 (article chart: 6.8%, 2018: 7.4%)
+  - Found: Urban reports 6.6% for FY2019
+  - Source: https://www.taxpolicycenter.org/sites/default/files/publication/161905/trends-in-tax-expenditures-an-update.pdf
+- Claim: FY2026 GDP about $30.1T, so $2.3T = 7.6% of GDP
+  - Found: CBO Feb 2026 FY2026: outlays $7.4T = 23.3% of GDP, revenue $5.6T = 17.5%, implying GDP about $31.8-32.0T, so about 7.2% (derived)
+  - Source: https://budget.house.gov/imo/media/doc/cbo_baseline_february_2026.pdf
+- Claim: FY2025: $2.2T is about 7.6% of GDP ($29.0T)
+  - Found: FY2025 spending $7.0T = 23.1% of GDP, implying about $30.3T, so about 7.3% (derived)
+  - Source: https://www.crfb.org/papers/cbos-february-2026-budget-and-economic-outlook
+- Claim: Radar: all discretionary about $1.7T
+  - Found: $1.9T in FY2026
+  - Source: https://budget.house.gov/imo/media/doc/cbo_baseline_february_2026.pdf
+
+### cso-communities-versus-remaining-overflow-volume-2026
+
+- Claim: About 700 CSO communities; ~90% of outfalls verified (Sept 2023)
+  - Found: Exact match
+  - Source: https://www.epa.gov/npdes/where-combined-sewer-overflow-outfalls-are-located
+- Claim: Great Lakes: 166 permits, 158 communities; Ohio 42 and Indiana 22 permits
+  - Found: Match (state tabs fetched)
+  - Source: https://www.epa.gov/npdes/combined-sewer-overflows-great-lakes-basin
+- Claim: CWNS 2022: $36.5B CSO correction of $630.1B, plus the seven other category values
+  - Found: All match
+  - Source: https://www.epa.gov/system/files/documents/2024-05/2022-cwns-report-to-congress.pdf
+- Claim: Maine: 532.5 MG in 2024 vs 6.2 BG in 1989; 128 to 11.0 MG per inch
+  - Found: Match
+  - Source: https://www.maine.gov/dep/publications/documents/archive/legislative%20reports/2025/Maine%20CSO%202024%20Status%20Report.pdf
+- Claim: New York: 42 communities, 799 outfalls, four metros 74%
+  - Found: Match
+  - Source: https://dec.ny.gov/sites/default/files/2025-10/cso2024annual.pdf
+- Claim: 850 BG national estimate from 2004; no newer national volume (GAO-23-105285)
+  - Found: GAO page returned 403; search result text of the report confirms both
+  - Source: https://www.gao.gov/products/gao-23-105285
+- Claim: Historical 859 permits / 9,471 outfalls / 772 communities
+  - Found: Seen in search result text only; NY DEC report cites 859 permits
+  - Source: https://www.epa.gov/sites/default/files/2015-10/documents/csortc1_4.pdf
+- Claim: Maine scatter point: 35 communities
+  - Found: Report shows 30 dischargers in 2024
+  - Source: https://www.maine.gov/dep/publications/documents/archive/legislative%20reports/2025/Maine%20CSO%202024%20Status%20Report.pdf
+- Claim: CWNS CSO need as a sign of unpaid backlog; 'what would change the headline' = Category V collapsing
+  - Found: Report shows Category V fell from $59.5B (2012) to $36.5B (-39%), not mentioned
+  - Source: https://www.epa.gov/system/files/documents/2024-05/2022-cwns-report-to-congress.pdf
+
+### state-sales-tax-base-erosion-2026
+
+- Claim: FTA 2017 services taxed by state (24-row panel)
+  - Found: 19 of 24 rows wrong; only HI, NM, SD, CA, GA match
+  - Source: https://taxadmin.org/state-taxation-of-services-by-category-2017/
+- Claim: North Carolina taxes 30 services
+  - Found: 62 (up from 36 in 2007)
+  - Source: https://taxadmin.org/wp-content/uploads/resources/sales-taxation-of-services/by_the_numbers_newsletter_july_august_2017.pdf
+- Claim: Washington 158; Illinois 17; Ohio 68; Pennsylvania 55
+  - Found: 167; 29; 86; 67
+  - Source: https://taxadmin.org/state-taxation-of-services-by-category-2017/
+- Claim: Median GST state taxes about 40 services
+  - Found: Median is about 62-63 across GST states (computed from the table)
+  - Source: https://taxadmin.org/state-taxation-of-services-by-category-2017/
+- Claim: Sales share of state tax from Census STC: NM 41.6, SD 52.1, WA 44.8
+  - Found: 28.0, 63.8, 60.0 (FY2023 T09 / all taxes); 17 of 24 rows off by more than 2 pp
+  - Source: https://www2.census.gov/programs-surveys/stc/datasets/2023/FY2023-Flat-File.txt
+- Claim: Services share of PCE 52.1% in 1970, 67.8% in 2024
+  - Found: 50.7% and 68.4% (with https://fred.stlouisfed.org/data/PCECA.txt); 2010 is 67.7% vs article 66.2%
+  - Source: https://fred.stlouisfed.org/data/PCESVA.txt
+- Claim: ITEP: only HI, SD, NM have relatively comprehensive service coverage
+  - Found: Matches ITEP wording
+  - Source: https://itep.org/whats-exempt-from-state-and-local-sales-taxes/
+- Claim: HI 167, NM 164, SD 152
+  - Found: Match
+  - Source: https://taxadmin.org/state-taxation-of-services-by-category-2017/
+
+### job-switcher-premium-across-cohorts-2026
+
+- Claim: Premium peaked +2.6 pp in March 2022 (switcher 6.4, stayer 3.8), tagged disclosed
+  - Found: March 2022: 5.4 vs 4.1 = +1.3. Actual peak +2.2 pp, Nov 2022
+  - Source: https://www.atlantafed.org/-/media/Project/Atlanta/FRBA/Documents/research-and-data/data/wage-growth-tracker/wage-growth-data.xlsx
+- Claim: Dec 2021: 5.9 / 3.7, tagged disclosed
+  - Found: 4.6 / 3.5
+  - Source: https://www.atlantafed.org/-/media/Project/Atlanta/FRBA/Documents/research-and-data/data/wage-growth-tracker/wage-growth-data.xlsx
+- Claim: National path, 16 points
+  - Found: 13 of 16 differ by more than 0.15 pp (e.g. 2023-06 article 5.8/4.6, actual 7.2/5.5; 2020-06 article switcher 3.2, actual 4.4)
+  - Source: https://www.atlantafed.org/-/media/Project/Atlanta/FRBA/Documents/research-and-data/data/wage-growth-tracker/wage-growth-data.xlsx
+- Claim: Zero premium May 2025; latest about +0.8 pp mid-2026
+  - Found: May 2025 -0.1; July 2026 +0.9
+  - Source: https://www.atlantafed.org/-/media/Project/Atlanta/FRBA/Documents/research-and-data/data/wage-growth-tracker/wage-growth-data.xlsx
+- Claim: ADP industry pay growth low-to-mid 2-3% (finance 3.1, information 2.6, prof. services 3.0)
+  - Found: Page returned 403; search result text shows job-stayer pay of 5.2% finance (highest), 4.0% information, 4.1% professional services
+  - Source: https://mediacenter.adp.com/2026-08-05-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-44,000-Jobs-in-July-Annual-Pay-was-Up-4-4?asPDF
+- Claim: Industry switcher premiums: four industries at or below zero
+  - Found: The tracker workbook publishes no switcher-by-industry series; values are the blog's allocation with no formula
+  - Source: https://www.atlantafed.org/-/media/Project/Atlanta/FRBA/Documents/research-and-data/data/wage-growth-tracker/wage-growth-data.xlsx
+- Claim: JOLTS quits about 3.0% at peak, 1.9% latest
+  - Found: 2.9 (Dec 2021, Mar 2022); 1.9 (Jul 2026)
+  - Source: https://fred.stlouisfed.org/data/JTSQUR.txt

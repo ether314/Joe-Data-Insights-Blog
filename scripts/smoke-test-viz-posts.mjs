@@ -235,16 +235,6 @@ const POSTS = [
     forbidden: "Loading interactive charts",
   },
   {
-    slug: "nurse-aide-turnover-versus-five-star-staffing-ratings-2026",
-    marker: "Turnover vs staffing stars",
-    forbidden: "Loading interactive charts",
-  },
-  {
-    slug: "deceased-donor-kidney-discard-versus-offer-filters-2026",
-    marker: "Headline — overall nonuse 29.3% in 2024; KDPI ≥85% still ~69.5%",
-    forbidden: "Loading interactive charts",
-  },
-  {
     slug: "state-prison-population-versus-violent-crime-rates-2026",
     marker: "Prisoners per 100k vs violent rate",
     forbidden: "Loading interactive charts",
@@ -252,16 +242,6 @@ const POSTS = [
   {
     slug: "afcars-exit-reasons-versus-median-time-in-care-2026",
     marker: "Exit mix vs median months",
-    forbidden: "Loading interactive charts",
-  },
-  {
-    slug: "emma-defaulted-municipal-par-by-sector-2026",
-    marker: "Defaulted par share by sector",
-    forbidden: "Loading interactive charts",
-  },
-  {
-    slug: "cms-pbj-hours-per-resident-day-versus-the-federal-floor-2026",
-    marker: "Share below HPRD floor",
     forbidden: "Loading interactive charts",
   },
   {
@@ -370,11 +350,6 @@ const POSTS = [
     forbidden: "Loading interactive charts",
   },
   {
-    slug: "medical-collections-on-consumer-credit-reports-2026",
-    marker: "Medical share of collections — 57%→36%",
-    forbidden: "Loading interactive charts",
-  },
-  {
     slug: "us-farmland-values-usda-nass-2026",
     marker: "USDA NASS Land Values · regional cropland & pasture",
     forbidden: "Loading interactive charts",
@@ -442,11 +417,6 @@ const POSTS = [
   {
     slug: "rent-burden-share-of-renter-income-2026",
     marker: "Renters above 30% of income",
-    forbidden: "Loading interactive charts",
-  },
-  {
-    slug: "newspaper-employment-vs-hedge-fund-ownership-2026",
-    marker: "Newsroom jobs vs ownership",
     forbidden: "Loading interactive charts",
   },
   {

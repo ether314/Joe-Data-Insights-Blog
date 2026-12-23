@@ -3543,21 +3543,6 @@ const SubsidyCostPerConvertedApartment2026Dashboard = dynamic(
   },
 );
 
-const NewspaperEmploymentVsHedgeFundOwnership2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/NewspaperEmploymentVsHedgeFundOwnership2026Dashboard"
-    ).then((m) => m.NewspaperEmploymentVsHedgeFundOwnership2026Dashboard),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
 const RentBurdenShareOfRenterIncome2026Dashboard = dynamic(
   () =>
     import(
@@ -3758,21 +3743,6 @@ const UsFarmlandValuesUsdaNass2026Dashboard = dynamic(
     import(
       "@/components/visualizations/UsFarmlandValuesUsdaNass2026Dashboard"
     ).then((m) => m.UsFarmlandValuesUsdaNass2026Dashboard),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
-const MedicalCollectionsOnConsumerCreditReports2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/MedicalCollectionsOnConsumerCreditReports2026Dashboard"
-    ).then((m) => m.MedicalCollectionsOnConsumerCreditReports2026Dashboard),
   {
     ssr: false,
     loading: () => (
@@ -4106,36 +4076,6 @@ const StrandedSpentFuelAtShutdownReactorSites2026Dashboard = dynamic(
   },
 );
 
-const CmsPbjHoursPerResidentDayVersusTheFederalFloor2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/CmsPbjHoursPerResidentDayVersusTheFederalFloor2026Dashboard"
-    ).then((m) => m.CmsPbjHoursPerResidentDayVersusTheFederalFloor2026Dashboard),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
-const EmmaDefaultedMunicipalParBySector2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/EmmaDefaultedMunicipalParBySector2026Dashboard"
-    ).then((m) => m.EmmaDefaultedMunicipalParBySector2026Dashboard),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
 const AfcarsExitReasonsVersusMedianTimeInCare2026Dashboard = dynamic(
   () =>
     import(
@@ -4156,36 +4096,6 @@ const StatePrisonPopulationVersusViolentCrimeRates2026Dashboard = dynamic(
     import(
       "@/components/visualizations/StatePrisonPopulationVersusViolentCrimeRates2026Dashboard"
     ).then((m) => m.StatePrisonPopulationVersusViolentCrimeRates2026Dashboard),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
-const DeceasedDonorKidneyDiscardVersusOfferFilters2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/DeceasedDonorKidneyDiscardVersusOfferFilters2026Dashboard"
-    ).then((m) => m.DeceasedDonorKidneyDiscardVersusOfferFilters2026Dashboard),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
-const NurseAideTurnoverVersusFiveStarStaffingRatings2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/NurseAideTurnoverVersusFiveStarStaffingRatings2026Dashboard"
-    ).then((m) => m.NurseAideTurnoverVersusFiveStarStaffingRatings2026Dashboard),
   {
     ssr: false,
     loading: () => (
@@ -5856,10 +5766,6 @@ export function PostVisualization({
     return <SubsidyCostPerConvertedApartment2026Dashboard />;
   }
 
-  if (type === "newspaper-employment-vs-hedge-fund-ownership-2026") {
-    return <NewspaperEmploymentVsHedgeFundOwnership2026Dashboard />;
-  }
-
   if (type === "rent-burden-share-of-renter-income-2026") {
     return <RentBurdenShareOfRenterIncome2026Dashboard />;
   }
@@ -5914,10 +5820,6 @@ export function PostVisualization({
 
   if (type === "us-farmland-values-usda-nass-2026") {
     return <UsFarmlandValuesUsdaNass2026Dashboard />;
-  }
-
-  if (type === "medical-collections-on-consumer-credit-reports-2026") {
-    return <MedicalCollectionsOnConsumerCreditReports2026Dashboard />;
   }
 
   if (type === "cheap-metro-rent-convergence-2026") {
@@ -6004,28 +5906,12 @@ export function PostVisualization({
     return <StrandedSpentFuelAtShutdownReactorSites2026Dashboard />;
   }
 
-  if (type === "cms-pbj-hours-per-resident-day-versus-the-federal-floor-2026") {
-    return <CmsPbjHoursPerResidentDayVersusTheFederalFloor2026Dashboard />;
-  }
-
-  if (type === "emma-defaulted-municipal-par-by-sector-2026") {
-    return <EmmaDefaultedMunicipalParBySector2026Dashboard />;
-  }
-
   if (type === "afcars-exit-reasons-versus-median-time-in-care-2026") {
     return <AfcarsExitReasonsVersusMedianTimeInCare2026Dashboard />;
   }
 
   if (type === "state-prison-population-versus-violent-crime-rates-2026") {
     return <StatePrisonPopulationVersusViolentCrimeRates2026Dashboard />;
-  }
-
-  if (type === "deceased-donor-kidney-discard-versus-offer-filters-2026") {
-    return <DeceasedDonorKidneyDiscardVersusOfferFilters2026Dashboard />;
-  }
-
-  if (type === "nurse-aide-turnover-versus-five-star-staffing-ratings-2026") {
-    return <NurseAideTurnoverVersusFiveStarStaffingRatings2026Dashboard />;
   }
 
   if (type === "average-school-bus-age-versus-epa-clean-school-bus-awards-2026") {
