@@ -25,7 +25,7 @@ for name in ("title", "excerpt", "imageUrl", "imageAlt"):
 content = spec["content"]
 assert "`" not in content and "${" not in content
 template = "`" + content.replace("\n", newline) + "`"
-found = re.search(r'(\n\s*content:\s*)(?:`[^`]*`|"(?:[^"\\]|\\.)*")', entry)
+found = re.search(r'(\n\s*content:\s*)(?:`(?:[^`\\]|\\.)*`|"(?:[^"\\]|\\.)*")', entry)
 assert found, "content"
 entry = entry[:found.start()] + found.group(1) + template + entry[found.end():]
 points = re.compile(r'(\n(\s*)keyPoints:\s*)\[(?:\s*"(?:[^"\\]|\\.)*",?)*\s*\]')

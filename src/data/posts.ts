@@ -160,28 +160,71 @@ ForeignAssistance.gov, [country-level data download](https://s3.amazonaws.com/fi
     id: "pit-homelessness-versus-rental-vacancy-in-large-cocs-2026",
     slug: "pit-homelessness-versus-rental-vacancy-in-large-cocs-2026",
     title:
-      "Largest PIT CoCs Do Not Always Print the Tightest Rental Vacancy",
+      "Charted: Where the Most Homeless People Were Counted in 2025",
     excerpt:
-      "New York City's January 2025 PIT hit 125,683 while New York state's HVS rental vacancy sat at 5.3%. California CoCs stack high counts against a 4.8% state vacancy; Texas metros sit lower on the PIT ladder with ~11% vacancy.",
+      "New York City and the Los Angeles area held 26% of the national count on one night in January 2025.",
     category: "Politics",
     themeId: "hud-pit-homelessness",
     imageUrl:
-      "/images/politics-pit-homelessness-versus-rental-vacancy-in-large-cocs-2026-hero.png",
+      "/images/politics-pit-homelessness-versus-rental-vacancy-in-large-cocs-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic skyline with glowing scatter points mapping Point-in-Time homelessness counts against rental vacancy tightness",
+      "Bar chart of the largest local homelessness counts in 2025",
     publishedAt: "2026-09-02T16:30:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization:
       "pit-homelessness-versus-rental-vacancy-in-large-cocs-2026",
     layout: "default",
-    content: "Homelessness policy debates often collapse two different housing facts into one slogan: *the places with the most people counted outdoors must also have the tightest rental markets*. Continuum of Care (CoC) Point-in-Time (PIT) counts and Census Housing Vacancy Survey (HVS) rental vacancy rates are the two series that desks reach for when that claim shows up in hearings. They do not always move together.\r\n\r\nThis cut asks a narrower question. Among the Continuums with the largest January 2025 PIT totals, do the biggest counts sit in the jurisdictions that also print the lowest rental vacancy rates? The interactive dashboard pairs HUD CoC PIT totals with each Continuum's **primary-state** HVS rental vacancy rate — the disclosed annual series available for every state — and layers national vacancy trend and HUD Picture of Subsidized Households framing for the assisted stock that sits between empty units and the street count.\r\n\r\n## What the January 2025 PIT actually shows\r\n\r\nHUD's 2025 Annual Homelessness Assessment Report (AHAR) Part 1 places the national PIT near **745,652** people on a single January night. Roughly half of that population lives in Continuums that contain one of the fifty largest U.S. cities. Absolute scale is brutally uneven. **New York City** alone reports **125,683** people — about one in six of the national total. **Los Angeles City & County** reports **67,777**. After those two megacontinuums, the ladder drops into the mid-teens of thousands: Seattle/King County (**16,936**), Metropolitan Denver (**10,774**), San Jose/Santa Clara (**10,711**), and Portland/Multnomah (**10,526**).\r\n\r\nSeventeen urban or suburban Continuums still clear **5,000** people. That concentration matters politically because federal CoC grants, local shelter capacity, and mayoral accountability all track *counts*, not per-capita rates. A Continuum can look \"smaller\" on a rate basis and still dominate the national ledger in people.\r\n\r\n## How rental vacancy enters the frame\r\n\r\nCensus HVS rental vacancy is the share of rental units that are vacant and available. Nationally, the quarterly series (FRED RRVRUSQ156N) climbed from the mid-5% range in 2022 into the **mid-7%** range by early 2026 — a clear loosening of the national rental market after the pandemic squeeze. State annual rates for **2025** still span a wide band: **Massachusetts** prints **3.4%**, **California** **4.8%**, **New York** **5.3%**, **Washington** **6.6%**, **Arizona** **8.4%**, **Florida** **10.2%**, and **Texas** **11.0%**.\r\n\r\nThat dispersion is the analytical hinge. If the largest PIT Continuums simply lived inside the tightest vacancy states, the scatter would slope down and to the left: bigger counts, lower vacancy. The panel does not draw that neat line.\r\n\r\n## The discordant ranks: size is not tightness\r\n\r\nNew York City owns the PIT crown, yet New York state's HVS rental vacancy (**5.3%**) sits in the middle of the large-CoC pack — looser than Massachusetts or California, tighter than Florida or Texas. Boston's Continuum is an order of magnitude smaller than New York's (**5,540** versus **125,683**) while Massachusetts prints the **tightest** vacancy among states that host a top-panel Continuum (**3.4%**). California hosts a stack of high-PIT Continuums — Los Angeles, San Jose, San Diego, Oakland, San Francisco, Orange County, Sacramento, Fresno, Stockton — against a **4.8%** state vacancy that is tight by national standards but not uniquely paired with any single Continuum's size.\r\n\r\nAt the other end, Houston and Austin sit near **3,300** people in the PIT panel while Texas vacancy runs near **11%**. Phoenix clears almost **10,000** people with Arizona vacancy at **8.4%**. Honolulu prints a mid-panel PIT (**4,920**) against Hawaii's **8.7%** vacancy. Large absolute homelessness and loose statewide rental markets can coexist; so can modest Continuum counts and extremely tight statewide vacancy.\r\n\r\n| CoC (short) | PIT (Jan 2025) | Home-state vacancy % | PIT / vacancy point |\r\n| --- | ---: | ---: | ---: |\r\n| New York City | 125,683 | 5.3 | 23,714 |\r\n| Los Angeles | 67,777 | 4.8 | 14,120 |\r\n| Seattle | 16,936 | 6.6 | 2,566 |\r\n| Denver | 10,774 | 5.8 | 1,858 |\r\n| San Jose | 10,711 | 4.8 | 2,231 |\r\n| Boston | 5,540 | 3.4 | 1,629 |\r\n| Miami | 3,615 | 10.2 | 354 |\r\n| Houston | 3,325 | 11.0 | 302 |\r\n\r\nThe **PIT per vacancy point** ratio is a desk shorthand, not a causal model. It simply shows how many counted people sit behind each percentage point of home-state vacancy. New York and Los Angeles dominate that ratio because their numerators are enormous, not because their vacancy readings are the lowest on the table.\r\n\r\n## California's stack versus the Sun Belt's slack\r\n\r\nFilter the dashboard to the West and the pattern sharpens. California Continuums occupy much of the upper PIT ladder while sharing the same **4.8%** state vacancy proxy. That is a political geography story as much as a housing-market story: multiple large Continuums inherit the same statewide vacancy reading even though Bay Area, Southern California, and Central Valley rental markets differ on the ground. The HVS state series cannot resolve those intra-state gaps; it can only show that California's large Continuums operate inside a relatively tight statewide envelope compared with Texas or Florida.\r\n\r\nSun Belt Continuums in the panel — Miami, Houston, Austin, and to a lesser extent Phoenix and Las Vegas — combine lower absolute PIT totals with looser vacancy. That does not prove that empty apartments absorb street homelessness. It does undercut the slogan that *every* large PIT Continuum is simultaneously living through a historically tight rental market. Some of the largest counts sit in tight states; some of the loosest vacancy readings sit under mid-sized Continuums.\r\n\r\n## Shelter systems and the Picture of Subsidized Households\r\n\r\nPIT totals mix sheltered and unsheltered people. New York City shelters about **96%** of its counted population; Boston about **98%**. Los Angeles shelters about **35%**; several other California Continuums print unsheltered majorities above **55%**. Vacancy tightness and shelter policy are different dials. A Continuum can run a high sheltered share inside a middling vacancy state (New York) or a low sheltered share inside a tight vacancy state (Los Angeles). Treating vacancy alone as the homelessness explanation erases that institutional layer.\r\n\r\nHUD's **Picture of Subsidized Households** describes the assisted stock that sits between market vacancy and the PIT: Housing Choice Vouchers (roughly half of assisted households nationally), project-based multifamily contracts, and public housing. Vouchers only house people when private landlords accept them and when units clear inspection against payment standards — a friction that rises when vacancy is low and landlords can choose unassisted tenants. Project-based and public housing turn on unit availability and waitlists rather than market vacancy per se. The dashboard's assisted-mix panel is national framing, not invented CoC microdata: it reminds readers that federal assistance is a third market, not a residual of HVS vacancy.\r\n\r\n## National vacancy loosened while PIT stayed historically high\r\n\r\nFrom 2022 through early 2026, national rental vacancy drifted upward into the **7.0–7.3%** band. Over the same multi-year window, HUD PIT totals remained near record levels after the 2024 surge. The national cycle therefore weakens any claim that *contemporaneous* national vacancy alone explains Continuum-level PIT ranks. Local Continuum counts reflect migration into shelter systems, eviction timing, street outreach capacity, weather on count night, and one-night methodology limits — none of which appear in a quarterly vacancy percentage.\r\n\r\nThe politics still bind the two series together because both feed the same hearing rooms. Mayors cite vacancy when asking for production subsidies; Continuums cite PIT when asking for emergency shelter and CoC renewals. Putting them on one scatterplot is useful precisely because the ranks disagree.\r\n\r\n## Caveats and geography limits\r\n\r\nSeveral limits should stay on the page. First, **CoC ≠ state**. Pairing a Continuum with its primary-state HVS rate is a disclosed proxy, not a metro-matched ACS or HVS MSA table. Los Angeles and Fresno inherit the same California vacancy reading even though their rental markets differ. Second, **PIT is a one-night estimate** with known undercount risk for unsheltered people and sensitivity to weather and survey design. Third, **vacancy is not affordability**: a 7% vacancy rate can still leave extremely low-income renters with no units they can pay for. Fourth, **Picture of Subsidized Households** program shares here are national structure, not Continuum-level unit inventories. Fifth, correlation across twenty-four large Continuums is descriptive; it is not an identification strategy for \"vacancy causes homelessness\" or the reverse.\r\n\r\n## What the desk should take away\r\n\r\nThe largest Continuums do **not** automatically print the tightest vacancy. New York leads the count without leading tightness. California stacks multiple high-PIT Continuums inside a tight statewide vacancy envelope. Texas and Florida Continuums in the panel sit lower on absolute PIT while printing double-digit vacancy. National vacancy has loosened into the mid-7% range even as Continuum counts remain elevated. For legislative staff and city budget offices, the operational implication is blunt: production and vacancy policy, shelter capacity, and voucher utilization are related but not interchangeable levers — and Continuum size alone is a poor ranking of market tightness.",
+    content: `HUD's count for one night in January 2025 found **125,683** homeless people in New York City and **67,777** in the Los Angeles area. Together that was **26%** of the national total of 745,652.
+
+## The 24 largest local counts
+
+These areas are HUD's "Continuums of Care," local groups that run the count. Some cover all the parts of a state that have no group of their own.
+
+| Area | People | Unsheltered, % | State rental vacancy, % |
+| --- | ---: | ---: | ---: |
+| New York City | 125,683 | 3.7 | 5.4 |
+| Los Angeles area | 67,777 | 65.5 | 4.8 |
+| Seattle area | 16,936 | 57.9 | 6.6 |
+| Metro Denver | 10,774 | 19.9 | 5.8 |
+| San Jose area | 10,711 | 69.8 | 4.8 |
+| Rest of Massachusetts | 10,539 | 4.8 | 3.4 |
+| Portland area | 10,526 | 65.7 | 7.3 |
+| San Diego area | 9,905 | 57.7 | 4.8 |
+| Phoenix area | 9,734 | 53.5 | 8.4 |
+| Oakland area | 9,262 | 68.5 | 4.8 |
+| Rest of Texas | 9,234 | 57.9 | 11.1 |
+| San Francisco | 8,671 | 50.2 | 4.8 |
+| Las Vegas area | 7,741 | 54.3 | 6.4 |
+| Orange County, CA | 7,710 | 54.1 | 4.8 |
+| Chicago | 7,452 | 17.7 | 5.7 |
+| Rest of Washington | 7,353 | 53.0 | 6.6 |
+| Sacramento area | 6,995 | 56.4 | 4.8 |
+| Rest of North Carolina | 6,746 | 33.0 | 6.5 |
+| Rest of Georgia | 6,643 | 66.3 | 6.6 |
+| Rest of Oregon | 6,255 | 66.7 | 7.3 |
+| Boston | 5,540 | 2.4 | 3.4 |
+| Philadelphia | 5,516 | 21.4 | 6.5 |
+| District of Columbia | 5,138 | 15.5 | 8.1 |
+| Honolulu | 4,920 | 56.2 | 8.5 |
+
+## What the vacancy column can and can't show
+
+The states holding these areas had 2025 rental vacancy rates from 3.4% (Massachusetts) to 11.1% (Texas). Large counts appear at both low and high rates.
+
+This is a rough match, not a test. A state's rate is not the rate in one city, the survey has wide margins of error, and a large count partly reflects a large population.
+
+## Sources
+
+U.S. Department of Housing and Urban Development, [Point-in-Time counts by Continuum of Care, 2007 to 2025](https://www.huduser.gov/portal/sites/default/files/xls/2007-2025-PIT-Counts-by-CoC.xlsb). U.S. Census Bureau, [Housing Vacancy Survey, rental vacancy by state](https://www.census.gov/housing/hvs/data/rates/tab1_state05_2026_rvr.xlsx); the 2025 figure is our average of the four quarters.
+
+**Corrected December 23, 2026:** an earlier version left out several of the largest areas and had wrong vacancy rates for some states.`,
     format: "data-story",
     keyPoints: [
-      "NYC leads the January 2025 PIT at 125,683; LA is second at 67,777",
-      "Home-state HVS vacancy for large CoCs spans 3.4% (MA) to 11.0% (TX)",
-      "California CoCs combine high PIT totals with a 4.8% state vacancy",
-      "National rental vacancy eased into the mid-7% range by early 2026",
-      "PIT rank and vacancy rank are discordant — size is not tightness",
+      "New York City: 125,683 people",
+      "Los Angeles area: 67,777",
+      "Together, 26% of the national total of 745,652",
+      "State rental vacancy rates alone do not explain where counts are large",
     ],
   },
   {
@@ -312,108 +355,18 @@ These are FBI estimates of offenses known to police. The FBI estimates for agenc
   {
     id: "bead-allocations-versus-fcc-unserved-locations-2026",
     slug: "bead-allocations-versus-fcc-unserved-locations-2026",
-    title:
-      "$614K per Unserved Address in DC, $4.3K in Texas: BEAD Allocations Versus the FCC Fabric",
-    excerpt:
-      "NTIA’s $42.45B BEAD program splits each state’s check across a $100M floor, a high-cost unserved pool, and remaining unserved shares on the FCC National Broadband Map. Dividing those allocations by Version 2 fabric unserved counts shows a 140× spread — from District of Columbia floor effects above $600K per location to roughly $4,263 in Texas.",
+    title: "Withdrawn: broadband funding per unserved location",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Technology",
-    themeId: "ntia-bead-broadband",
-    imageUrl:
-      "/images/technology-bead-allocations-versus-fcc-unserved-locations-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic US map with glowing unserved broadband dots and amber BEAD dollar flow, teal and rose bars comparing dollars per unserved location by state, Visual Capitalist-style editorial thumbnail",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-31T02:00:00Z",
-    featured: true,
-    visualization: "bead-allocations-versus-fcc-unserved-locations-2026",
-    layout: "default",
-    content: `When NTIA announced **$42.45 billion** in Broadband Equity, Access, and Deployment (BEAD) allocations on **June 26, 2023**, the headline numbers were state totals: **$3.31 billion** for Texas, **$1.86 billion** for California, **$1.74 billion** for Missouri. Those figures answer “how much money?” They do not, by themselves, answer “how much money **per remaining gap location** on the FCC’s location fabric?” That second question is what state broadband offices, ISPs, and fiscal watchdogs actually trade when they stress-test whether BEAD can close the digital divide or merely subsidize expensive geographies.
-
-This brief divides each jurisdiction’s disclosed BEAD allocation by unserved Broadband Serviceable Locations (BSLs) on the **FCC National Broadband Map Version 2** (May 2023 release) — the map vintage NTIA used for the statutory formula. The result is a ranking of **BEAD dollars per unserved location**. At the top sits the **District of Columbia** at roughly **$614,000** per unserved BSL; among large states, **Texas** sits near the bottom at about **$4,263** per unserved location despite receiving the largest single allocation. The spread is not a coding error. It is the mechanical output of a three-part formula written into the Infrastructure Investment and Jobs Act (IIJA).
-
-The interactive dashboard above lets you rank jurisdictions, scatter unserved counts against allocation size, decompose the statutory **$100 million** baseline from variable shares, compare census regions, and inspect the distribution of $/unserved bands.
-
-## What BEAD is buying — and what “unserved” means
-
-BEAD is the largest single federal broadband infrastructure program in U.S. history. Congress gave NTIA **$42.45 billion** to pass through to states, the District of Columbia, and five territories, which then run competitive subgrantee selection processes. Eligible project locations are **unserved** (no 25/3 Mbps reliable service) and **underserved** (below 100/20 Mbps) BSLs on the FCC fabric, minus locations with enforceable federal deployment commitments.
-
-For **allocation**, however, the IIJA tells NTIA to use only **unserved** counts — plus a separate high-cost unserved component — not underserved locations. That distinction matters: a state can have millions of underserved suburban locations that will eventually be eligible for subgrants but **did not** drive its initial BEAD check. NTIA’s public materials describe roughly **eight million** unserved locations nationally on the Version 2 map, against **113 million** total fabric locations — on the order of **7%** unserved at the snapshot used for allocation.
-
-Underserved locations enter later, when states run challenge processes and publish final eligible lists. GAO’s BEAD implementation work emphasizes that those lists will diverge from the allocation vintage as providers file corrections, states adjudicate challenges, and other federal programs (RDOF, ARPA, ReConnect) remove overlapping locations.
-
-## The three-bucket allocation formula
-
-Congress did not allocate BEAD as a flat per-location grant. NTIA’s published methodology describes three components:
-
-| Component | Statutory pool | What it rewards |
-| --- | --- | --- |
-| Baseline | **$100M** per state, DC, and Puerto Rico; **$25M** per smaller territory | Presence in the program — every eligible entity gets a floor |
-| High-cost unserved | **$4.245B** (10% of program) | Share of unserved locations in NTIA-defined high-cost areas (80%+ unserved block groups with above-average build costs) |
-| Remaining unserved | **~$32.9B** | Share of all unserved locations nationally |
-
-The baseline alone consumes about **$5.3 billion** of the **$42.45 billion** envelope. That is why small unserved counts produce extreme **$/unserved** ratios: **Delaware**, **Rhode Island**, and **North Dakota** show six-figure dollars per unserved location not because NTIA overshot rural fiber costs, but because **$100 million** divided by a few thousand (or fewer) unserved BSLs is arithmetic.
-
-High-cost unserved is the second wrinkle. NTIA published a list of qualifying census block groups — only **702** block groups nationwide met the statutory filters in the methodology file — and directed **10%** of BEAD through that lens. States with sparse populations and expensive terrain (think **Alaska**, **Montana**, **Missouri**’s high-cost geographies) can receive variable dollars disproportionate to a simple unserved headcount. Industry analysts noted early that the high-cost definition favors block groups that are almost entirely unserved, which can under-weight states whose unserved locations are scattered in lower-density patterns.
-
-Everything left flows through the **remaining unserved** pool, proportional to each state’s share of national unserved locations on the map. That is why **Texas** can lead in total dollars yet look “cheap” on a per-unserved basis: **777,115** disclosed unserved BSLs on the June 2023 map vintage spread the **$3.31 billion** allocation thin.
-
-## Reading the ranking: floor states versus volume states
-
-Our jurisdiction table merges **disclosed** NTIA allocation dollars with unserved counts. **Alabama** (**191,164** unserved; **$1.40 billion** allocation) and **Texas** (**777,115** unserved; **$3.31 billion**) use unserved totals documented in state and industry filings tied to the same map generation. Other states use unserved counts **estimated** by apportioning the national **~8.35 million** unserved total according to each jurisdiction’s variable allocation share, calibrated to those anchors — transparently an modeling step, not a second FCC bulk download.
-
-Even with estimation noise, the rank order is stable:
-
-- **Floor-dominated jurisdictions** — **DC**, **Delaware**, **Rhode Island**, **North Dakota** — cluster above **$15,000–$600,000** per unserved location because unserved numerators are tiny relative to the **$100M** (or near-floor) checks.
-- **Large southern and midwestern states** — **Texas**, **California**, **North Carolina**, **Georgia** — land near **$4,000–$5,000** per unserved location because unserved numerators are six figures.
-- **Western rural states** — **Montana**, **Wyoming**, **Idaho** — sit mid-pack (**$5,000–$7,000**) reflecting moderate unserved counts plus meaningful variable and high-cost shares.
-
-The **median** among the 50 states and DC in this snapshot is about **$5,271** per unserved location — a useful “typical intensity” line when comparing a given state’s plan to the national middle.
-
-## Why the FCC fabric denominator matters
-
-BEAD is often discussed as if money follows people. It follows **locations** — specific latitude/longitude points in CostQuest’s Broadband Serviceable Location Fabric that the FCC treats as the unit of account for provider filings. A miscounted apartment building, a challenged fixed-wireless polygon, or a carrier correction can shift a state’s unserved count by tens of thousands without changing a single household’s lived experience overnight.
-
-NTIA locked allocations to **Version 2** of the National Broadband Map after months of challenge activity, but **subgrantee eligibility** continues to update as new map vintages publish and state challenge processes run. Alabama’s BEAD planning documents, for example, moved from May 2023 counts to later fabric releases when building challenge lists. That means **$/unserved at allocation** is a fiscal snapshot, not a guarantee of **$/location at construction**.
-
-Map vintage also explains why two analysts can both claim to use “FCC data” yet produce different unserved totals: licensed versus unlicensed fixed wireless, low-latency thresholds, and treatment of satellite offerings all affect bucket assignment. NTIA’s NOFO defines “reliable broadband” narrowly; debates over technology codes materially moved states like **Michigan** and **Missouri** between map releases.
-
-## Regional patterns — not a simple rural/urban story
-
-Grouping states into census regions shows **Northeast** and **South** averages near **$5,000–$6,000** per unserved location, with **West** and **Midwest** close behind — the spread within regions is wider than the spread between regional means. Rural character alone does not predict intensity: **Mississippi** and **West Virginia** carry large unserved inventories relative to allocation and therefore look more like **Texas** than like **Alaska** on $/unserved.
-
-Territories (**Puerto Rico**, **Guam**, **American Samoa**, etc.) receive **$25M–$334M** checks with small unserved denominators in public summaries, producing high implied $/unserved if naively divided — but territorial fabric licensing and deployment cost structures differ from the contiguous states. The dashboard defaults to excluding territories for rank charts precisely because the baseline **$25M** floor dominates.
-
-## Implementation reality: GAO and the moving target
-
-GAO’s BEAD implementation reviews highlight delays between allocation, Initial Proposal approval, challenge processes, and subgrantee selection — a multi-year pipeline during which unserved counts fall as other programs build and as the map refreshes. NTIA’s **Internet for All** timeline envisioned Initial Proposals within **180 days** of formal allocation notice; states moved at different speeds, and NTIA approval rolls on a case-by-case basis before entities may draw down the first **20%** of funds.
-
-For policymakers, the practical implication of our **$/unserved** metric is twofold:
-
-1. **Affordability of universal service** — States with low $/unserved and large unserved inventories must stretch BEAD across many locations; cost models (fiber preference, extremely high-cost thresholds, match requirements) dominate whether the formula dollars suffice.
-2. **Equity of the formula itself** — States with high $/unserved because of the baseline may finish BEAD builds with substantial balances for adoption and equity programs; states with low $/unserved may face tighter capital accounts even with larger headline allocations.
-
-Neither outcome was hidden in the IIJA text. It was visible the moment analysts divided **June 2023** allocations by **Version 2** unserved counts.
-
-## Caveats and data limits
-
-**Allocation dollars are disclosed; many state unserved counts are estimated here** except where cited from Alabama and Texas primary filings. A full FCC location-level aggregation was not re-run for this brief; estimates apportion the national unserved total using variable allocation shares calibrated to those anchors.
-
-**Underserved locations are excluded from the denominator** even though they are BEAD-eligible for projects. A state-heavy in underserved suburban fringe may look better on $/unserved than its true cost-to-100/20 challenge implies.
-
-**High-cost unserved locations are proxied in NTIA’s block-group list**, not re-counted location-by-location in this analysis.
-
-**Post-allocation map updates** (December 2023, 2024, and beyond vintages) reduced national unserved totals but **did not change** NTIA’s announced BEAD splits.
-
-**Territories and DC** are included in NTIA’s 56-entity allocation table but behave differently in rank views because of baseline floors and small denominators.
-
-## What to watch next
-
-Three indicators will stress-test whether this allocation snapshot aged well:
-
-- **State challenge-process outcomes** — final unserved lists versus Version 2 denominators used here.
-- **Subgrantee award per location** — obligated dollars divided by locations actually built, which introduces technology choice and match waivers.
-- **FCC map vintage drift** — continued declines in unserved counts from incremental RDOF/BEAD-adjacent builds before shovel-ready projects start.
-
-BEAD was always a formula-driven program tied to a map snapshot. Measuring **dollars per unserved location** makes that dependency visible — and shows why **Texas** and **DC** can share the same program yet inhabit different fiscal planets.`,
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "Nearly all the unserved location counts were worked backwards from each state's funding, so the ranking meant nothing.",
+    },
   },
   {
     id: "federal-firefighting-contract-aviation-hours-2026",
@@ -619,16 +572,17 @@ SWRAU itself requires construction complete plus institutional controls and clea
     id: "auto-insurance-cpi-versus-used-car-and-repair-prices-2026",
     slug: "auto-insurance-cpi-versus-used-car-and-repair-prices-2026",
     title:
-      "Auto Insurance CPI vs Used-Car and Repair Prices: Did Premiums Keep Climbing After Input Costs Cooled?",
+      "Charted: Car Insurance Prices Fell in the Year to July 2026",
     excerpt:
-      "On a 2019 = 100 scale, July 2026 motor-vehicle insurance CPI sits at 149.9 while used cars print 132.1 — a 17.8-point wedge even as repair inflation moderates.",
+      "The price index for car insurance dropped 4.5%, though it was still 50% above July 2019.",
     category: "Economics",
     themeId: "auto-insurance-cpi-wages",
     imageUrl:
-      "/images/economics-auto-insurance-cpi-versus-used-car-and-repair-prices-2026-hero.png",
+      "/images/economics-auto-insurance-cpi-versus-used-car-and-repair-prices-2026-v2-hero.png",
     imageAlt:
-      "Dark navy editorial graphic with orange insurance, sky-blue used-car, and purple body-repair trend lines diverging above a car silhouette",
+      "Line chart of car insurance and used car price indexes since 2019",
     publishedAt: "2026-08-31T12:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "auto-insurance-cpi-versus-used-car-and-repair-prices-2026",
     format: "data-story",
@@ -642,97 +596,45 @@ SWRAU itself requires construction complete plus institutional controls and clea
       "decoupling",
     ],
     keyPoints: [
-      "July 2026: insurance CPI index 149.9 vs used-car index 132.1 (2019 = 100) — a 17.8 pp gap.",
-      "Used-car CPI peaked near index 150 in 2022; insurance kept climbing to roughly 150 by mid-2026.",
-      "Motor-vehicle body-work CPI prints 144.5 — closer to insurance than used cars but still 5.4 pp below.",
-      "Peak insurance YoY hit 22.6% in April 2024; used-car YoY turned negative through much of 2023–24.",
-      "Same-month Pearson correlation between insurance and used-car indexes is 0.55; a six-month used-car lead lifts it to 0.63.",
+      "Car insurance prices fell 4.5% in the 12 months to July 2026",
+      "They were still 50% higher than in July 2019",
+      "Used cars and trucks were 4.9% cheaper in November 2026 than a year earlier",
+      "Body work prices rose 3.6% in the 12 months to July 2026",
     ],
-    content: `When used-vehicle prices exploded in 2021 and 2022, analysts treated motor-vehicle **insurance** CPI as the next shoe to drop. Replacement-cost inflation, longer repair times, and rising claim severity all feed actuarial models with a lag. The question in 2026 is whether that lag has finally closed — or whether premiums kept climbing even after the **used cars and trucks** and **body-work** price indexes cooled.
+    content: `U.S. car insurance prices in July 2026 were **4.5% lower** than a year earlier, according to the consumer price index. They were still **50% higher** than in July 2019.
 
-The Bureau of Labor Statistics publishes all three as separate CPI-U strata. We rebase **CUUR0000SETE** (motor-vehicle insurance), **CUUR0000SETA02** (used cars and trucks), and **CUUR0000SETD01** (motor-vehicle body work) to their **2019** calendar-year averages (= 100) and race them on the same chart. The answer is blunt: **yes**, insurance kept climbing after the input-cost shock faded.
+## Each July since 2019
 
-As of **July 2026**, motor-vehicle insurance sits at **149.9** on that scale — up roughly **50%** versus 2019. Used cars and trucks print **132.1**, only **32%** above the pre-pandemic base. Body work lands at **144.5**. The insurance-minus-used-car wedge is **17.8** index points and has widened steadily since 2023 even as year-over-year used-car inflation turned negative.
+| July | Car insurance, 2019 = 100 | Used cars and trucks, 2019 = 100 |
+| --- | ---: | ---: |
+| 2019 | 100.0 | 100.0 |
+| 2020 | 98.1 | 99.1 |
+| 2021 | 99.7 | 140.4 |
+| 2022 | 107.1 | 149.7 |
+| 2023 | 126.1 | 141.2 |
+| 2024 | 149.6 | 125.8 |
+| 2025 | 157.5 | 131.8 |
+| 2026 | 150.5 | 129.4 |
 
-The dashboard above opens seven panels: a triple-track index race, decoupling and repair-wedge ribbons, a used-car scatter, lag-correlation bars, epoch averages, and a year-over-year pulse. What follows is the narrative behind those lines.
+Used car prices jumped in 2021. Insurance prices followed later, with their biggest rises in 2023 and 2024.
 
-## What the three indexes actually measure
+## The latest changes
 
-These are not interchangeable “car cost” gauges. **Motor-vehicle insurance** CPI tracks the price consumers pay for private-passenger auto policies — premiums, fees, and policy charges as sampled in the BLS expenditure survey. It is a **cash outflow** index, not a claims-cost index.
+| 12 months to | Car insurance | Used cars and trucks | Body work |
+| --- | ---: | ---: | ---: |
+| July 2025 | +5.3% | +4.8% | +5.7% |
+| July 2026 | -4.5% | -1.9% | +3.6% |
+| November 2026 | not published | -4.9% | not published |
 
-**Used cars and trucks** CPI measures transaction prices for pre-owned vehicles in the retail market. It spiked when semiconductor shortages choked new-car supply and dealers marked up trade-ins. It fell when inventory normalized and credit conditions tightened.
+So in July 2026 repair prices were still rising while insurance and used car prices were falling.
 
-**Motor-vehicle body work** CPI isolates collision-repair labor and parts at body shops — a closer cousin to claim severity than the used-car sticker, but still only one piece of the loss triangle. Towing, rental cars, medical payouts, litigation, and fraud sit outside this line item.
+A price index tracks what comparable coverage costs. It is not the change in any one driver's premium.
 
-Rebasing all three to 2019 = 100 puts them on a common ruler without pretending they share the same basket weights. A household’s budget share for insurance is not the same as its share for used vehicles or repair bills.
+## Sources
 
-## The 2021–22 used-car shock and the insurance lag
+U.S. Bureau of Labor Statistics consumer price index, series for [insurance](https://db.nomics.world/BLS/cu/CUUR0000SETE) and [used cars](https://db.nomics.world/BLS/cu/CUUR0000SETA02) through DBnomics, and the CPI releases for [July 2025](https://fedprimerate.com/docs/CPI/Fed-Prime-Rate--Inflation--Consumer-Price-Index-CPI--JULY--2025.pdf), [July 2026](https://fedprimerate.com/docs/CPI/Fed-Prime-Rate--Inflation--Consumer-Price-Index-CPI--JULY--2026.pdf) and [November 2026](https://fedprimerate.com/docs/CPI/Fed-Prime-Rate--Inflation--Consumer-Price-Index-CPI--NOVEMBER--2026.pdf), in copies hosted by fedprimerate.com.
 
-The used-car index blew past insurance during the reopening surge. By **July 2022**, used cars peaked near **index 152.9** (roughly **53%** above 2019) while insurance was still near **106**. At that moment, insurers were digesting prior-year loss experience, court reopenings, and rising repair bills — but statutory rate-filing calendars meant many premium increases had not yet reached policy renewals.
-
-Correlation analysis on monthly rebased indexes shows a **0.55** same-month Pearson coefficient between insurance and used cars across the 2019–2026 sample. Shift used cars **six months ahead** of insurance and the correlation rises to **0.63** — consistent with actuarial pass-through on a lagged basis, not a mechanical month-by-month link.
-
-The **epoch bars** in the dashboard collapse the story into eras. During the **2021–22 spike**, average insurance readings near **103** trailed used cars near **139**. In the **2023–24 cool-down**, used-car averages hovered near **133** while insurance averages pushed into the **137** range. By **2026 year-to-date**, insurance averages near **154** against used-car averages near **128** — the widest sustained gap of the post-2019 period.
-
-## July 2026: premiums still climbing
-
-The latest overlapping month is **July 2026**. Insurance CPI raw level prints **856.08** (1982–84 = 100 base) versus a 2019 average near **571** — the **149.9** rebased index. Used cars at **184.66** raw compare with a 2019 average near **140** for the **132.1** index reading.
-
-Year-over-year momentum has diverged sharply. Insurance YoY remains positive in 2026 even as used-car YoY hovers in low single digits. The **peak insurance YoY** observation in this window is **22.6%** in **April 2024** — months after used-car YoY had already turned negative for stretches of 2023.
-
-That pattern matters for household budgets. A driver who bought a used truck in 2021 at an inflated sticker may have seen trade-in values soften by 2024, but the renewal notice kept rising. The CPI strata capture population-average prices, not any one garage or carrier, yet the direction matches consumer complaints: **premiums did not retreat when wholesale used-vehicle indexes did**.
-
-The decoupling ribbon — insurance minus used cars in percentage points — hit a sample peak near **31.6 pp** in **February 2026** before easing slightly to **17.8 pp** by July. Even the easing month leaves insurance far above its 2019 pace while used cars sit only modestly higher.
-
-## Body-work repair costs: closer, but not identical
-
-Collision repair inflation followed a different path than used-car stickers. Body-work CPI lacks a clean monthly run — BLS publication has gaps, including the **October 2025** appropriations lapse that suppressed several CPI cells — so quarterly averages smooth the noise.
-
-Where observations exist, body work climbed with insurance through 2022–24 but has not kept the same **2025–26** acceleration. On the July 2026 print, body work at **144.5** sits **5.4** index points **below** insurance. The repair wedge panel shows that gap widening after 2023: insurers repriced for severity and frequency factors beyond body-shop line items alone.
-
-Labor shortages at collision centers, higher paint and parts costs, and more complex vehicle electronics all pushed repair bills up — but those forces moderated before insurance CPI peaked. Regulatory approval delays, reinsurance costs, and geographic catastrophe loads do not appear in the body-work stratum yet still land in premiums.
-
-## Why insurance does not track sticker prices month to month
-
-Actuarial pricing works on **experience periods** and **rate filings**, not spot wholesale auctions. A carrier sets 2026 premiums using loss data from 2024–25, regulatory allowed margins, and forward reinsurance quotes. Used-car CPI can fall 10% year over year while filed rates still climb because:
-
-- **Severity trends** can worsen even when parts inflation slows — total-loss thresholds interact with used-car levels nonlinearly.
-- **Frequency** (miles driven, accident counts) moved independently of vehicle prices post-pandemic.
-- **Uninsured motorist** and **personal injury** social inflation do not appear in motor-vehicle goods indexes.
-- **State regulatory lag** means approved increases hit renewals in waves, smoothing spikes into multi-year stair steps.
-
-The scatter plot of monthly insurance versus used-car indexes shows positive slope but wide vertical dispersion after 2023 — months where used cars fell modestly while insurance jumped. That is the visual signature of **decoupling**, not measurement error.
-
-## Annual snapshot
-
-| Year | Insurance idx | Used cars idx | Body work idx | Ins − used (pp) | Ins − body (pp) |
-|------|--------------|---------------|---------------|-----------------|-----------------|
-| 2019 | 100.0 | 100.0 | 100.0 | 0.0 | 0.0 |
-| 2020 | 95.4 | 103.2 | 103.6 | −7.8 | −8.2 |
-| 2021 | 99.0 | 130.7 | 109.4 | −31.7 | −10.4 |
-| 2022 | 106.8 | 147.3 | 123.1 | −40.5 | −16.3 |
-| 2023 | 125.4 | 136.8 | 131.2 | −11.5 | −5.2 |
-| 2024 | 147.7 | 128.7 | 133.2 | 19.0 | 14.6 |
-| 2025 | 156.4 | 132.1 | 136.9 | 24.3 | 19.5 |
-| 2026* | 154.4 | 128.4 | 144.1 | 26.1 | 9.1 |
-
-*2026 figures are year-to-date averages through July; 2025 includes an October CPI gap.
-
-The table makes the handoff explicit. Insurance **trailed** used cars during the spike years (negative gap columns in 2021–22), then **overtook** them in 2024 and 2025 as used-car inflation cooled. Body work sits between the two peers — more correlated with insurance than used cars are, but still below premium growth in 2025–26.
-
-## Reading the data: caveats and limits
-
-**CPI is not your renewal quote.** The insurance stratum is a national average across policy types, coverage limits, and discount programs. A teenage driver in a coastal metro can see double-digit increases while the national index rises high single digits.
-
-**Used-car CPI is not Kelley Blue Book.** BLS samples a specific basket of vehicle types and ages. Trade-in values for popular trucks can move differently than the index.
-
-**Body-work gaps reflect publication holes.** Missing months are excluded from quarterly averages; do not treat sparse months as zero inflation.
-
-**Correlation is not causation.** The six-month lead correlation supports a lag story but does not identify regulatory, weather, or litigation shocks.
-
-**October 2025** CPI cells are missing due to the federal appropriations lapse; year-over-year calculations that cross that window should be read cautiously.
-
-**No internal link chain** is needed to make the point: three public BLS series, one rebasing method, and a persistent 2024–26 wedge answer the headline question. **Did insurance keep climbing after used-car and repair CPIs cooled?** On the latest prints, **yes** — insurance remains near index **150** while used cars have retreated to the low **130s** and body work has stabilized in the mid-**140s**. Until loss experience, reinsurance, and regulatory filings turn decisively, that gap is the baseline, not the exception.`,
+**Corrected December 23, 2026:** an earlier version said insurance prices were still rising in 2026. They fell.`,
   },
   {
     id: "usda-honey-bee-colony-loss-versus-almond-pollination-acres-2026",
@@ -832,16 +734,17 @@ If winter loss had drifted back toward the long-run average near **29%** while a
     id: "domestic-passenger-yield-versus-load-factor-2026",
     slug: "domestic-passenger-yield-versus-load-factor-2026",
     title:
-      "Domestic Passenger Yield vs Load Factor: Did Cents-per-Mile Pricing Rise While Planes Stayed Full?",
+      "Charted: U.S. Domestic Flights Were Less Full in 2025",
     excerpt:
-      "April 2026 domestic yield prints 17.12¢/RPM — up 14% from 2019 — while load factor holds 79.6%, only five points below the pre-COVID baseline and within shouting distance of July 2024’s 87.5% record.",
+      "The domestic load factor fell to 81.7% from 83.71% in 2024. It was 85.11% in 2019.",
     category: "Transport & Logistics",
     themeId: "airline-fares-jet-fuel",
     imageUrl:
-      "/images/transport-logistics-domestic-passenger-yield-versus-load-factor-2026-hero.png",
+      "/images/transport-logistics-domestic-passenger-yield-versus-load-factor-2026-v2-hero.png",
     imageAlt:
-      "Dark navy editorial graphic with ascending sky-blue yield line and flat violet load-factor line beside a subtle aircraft wing silhouette",
+      "Bar chart of U.S. domestic airline load factor by year",
     publishedAt: "2026-08-31T04:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "domestic-passenger-yield-versus-load-factor-2026",
     format: "data-story",
@@ -856,89 +759,55 @@ If winter loss had drifted back toward the long-run average near **29%** while a
       "airline economics",
     ],
     keyPoints: [
-      "April 2026 domestic yield: 17.12¢/RPM (+14.4% vs 2019); load factor 79.6% (−5.0 pts vs 2019).",
-      "July 2024 domestic LF peaked at 87.48% — near the highest monthly print in the BTS series.",
-      "June 2022 yield peaked at 19.24¢/RPM while LF still ran 86.2% — pricing power with full cabins.",
-      "PRASM proxy (yield × LF ÷ 100) sits at 13.63¢/ASM in April 2026 vs 12.54¢ in 2019.",
-      "Post-2021 yield–LF correlation turns mildly positive (r ≈ 0.31) after the COVID trough inverted the relationship.",
+      "Domestic load factor was 81.7% in 2025, down from 83.71% in 2024",
+      "It was 85.11% in 2019",
+      "The fullest month in the series was June 2022, at 89.96%",
+      "Through September 2026 it was 81.79%",
     ],
-    content: `Airline desks often frame the recovery as a capacity story: did carriers refill the cabin after 2020, and did they get paid for it? The Bureau of Transportation Statistics publishes two lines that answer both halves. **Domestic passenger yield** — passenger transport revenue divided by domestic revenue passenger-miles (RPM), in cents per mile — is the unit-price lens. **Domestic load factor** — RPM divided by available seat-miles (ASM) for scheduled domestic service — is the fullness lens. Put them on the same calendar and the question becomes concrete: did yield rise while load factor stayed near record highs?
+    content: `U.S. airlines filled **81.7%** of their domestic seat miles with passengers in 2025, down from **83.71%** in 2024 and **85.11%** in 2019. This measure is called the **load factor**.
 
-As of **April 2026**, yes. Domestic yield prints **17.12¢/RPM**, up **14.4%** from the **2019** baseline (**14.98¢**). Load factor is **79.6%**, only **5.0** percentage points below the **2019** annual average (**84.0%**) and well above the COVID trough (**38.2%** in April 2020). July **2024** still holds the sample peak at **87.48%** LF — among the highest monthly domestic prints in the TranStats series. Yield has retreated from its **June 2022** spike (**19.24¢/RPM**) but remains materially above pre-pandemic norms. Planes are full by historical standards; tickets cost more per mile flown.
+## Year by year
 
-The dashboard above runs a dual-axis yield/LF track, a PRASM proxy bridge, a yield–LF scatter, major-carrier yield bars, epoch comparisons, and year-over-year swings. What follows is the accounting behind those panels.
+| Year | Domestic load factor, % |
+| --- | ---: |
+| 2015 | 84.98 |
+| 2016 | 84.59 |
+| 2017 | 84.57 |
+| 2018 | 84.46 |
+| 2019 | 85.11 |
+| 2020 | 58.63 |
+| 2021 | 77.68 |
+| 2022 | 84.32 |
+| 2023 | 83.53 |
+| 2024 | 83.71 |
+| 2025 | 81.7 |
 
-## Yield and load factor are different denominators
+## Month by month
 
-**Yield** is revenue per *flown* passenger-mile. It rises when average fares, ancillary bundles, or cabin mix shift toward higher-yield inventory — or when shorter stage lengths change the RPM denominator. BTS assembles it from DOT **Form 41 Schedule P-1.2** passenger transport revenues and **T-100 / T1** domestic RPM. It is not the same as BLS airline-fares CPI (a consumer price index) or BTS average itinerary fare (a ticket-level survey). Yield is an industry revenue intensity measure.
+| Month | 2019 | 2025 | 2026 |
+| --- | ---: | ---: | ---: |
+| Jan | 79.06 | 78.12 | 77.6 |
+| Feb | 81.84 | 78.41 | 79.28 |
+| Mar | 86.45 | 80.9 | 82.47 |
+| Apr | 85.64 | 80.44 | 79.59 |
+| May | 87.3 | 82.73 | 82.4 |
+| Jun | 89.29 | 84.98 | 85.45 |
+| Jul | 88.99 | 85.58 | 85.52 |
+| Aug | 86.27 | 84.09 | 82.04 |
+| Sep | 82.38 | 81.02 | 80.51 |
+| Oct | 84.54 | 82.44 |  |
+| Nov | 82.03 | 78.67 |  |
+| Dec | 85.74 | 81.51 |  |
 
-**Load factor** is RPM ÷ ASM — how much of the scheduled seat capacity actually carried paying passengers. It can rise because demand is strong, because carriers trim capacity, or because operational recovery fills seats left empty in 2020–21. BTS publishes monthly domestic scheduled LF in its Airline Traffic Data tables; values from **2024** onward in this desk copy are taken directly from TranStats prints.
+The fullest month in the series, which starts in late 2002, was **June 2022**, at 89.96%. The emptiest was April 2020, at 13.12%. Through September 2026, the year's load factor was 81.79%.
 
-**PRASM** (passenger revenue per available seat-mile) is yield × load factor ÷ 100 when expressed in compatible cents units. Our **PRASM proxy** uses that identity on the same monthly tape. It is a useful bridge metric: yield can fall while LF rises (more bodies, lower average price) or both can rise (the 2022 pricing window). The proxy peaked near **16.13¢/ASM** in **2022 Q2** and sits near **13.63¢** in April **2026** versus **12.54¢** in **2019**.
+A lower load factor means more empty seats on average. On its own it does not show why, or what tickets cost.
 
-## The 2019 yardstick and the COVID inversion
+## Source
 
-Calendar **2019** is the last “normal” year before the pandemic shock. Annual domestic yield averaged **14.93¢/RPM**; load factor averaged **84.0%**. Summer months routinely printed LF in the mid-**86%** range. That is the benchmark.
+Bureau of Transportation Statistics, [domestic load factor, all U.S. and foreign carriers](https://www.transtats.bts.gov/Data_Elements.aspx?Data=5).
 
-**2020** inverts every relationship. April **2020** is the nadir: yield **11.86¢**, LF **38.2%**. Revenue collapsed faster than ASM cuts could absorb; carriers flew nearly empty shells on skeleton schedules. Yield did not fall as far as LF in percentage terms — fixed cost recovery and refund policies kept some revenue on the books — but both series cratered. Annual **2020** averages land near **13.10¢** yield and **61.6%** LF.
-
-**2021** is the refill. Load factor climbs from the **60s** toward **80%** by year-end while yield recovers more slowly (**14.55¢** annual average). The scatter panel colors this era amber: high LF volatility with yield still below the 2022 peak.
-
-## 2022: pricing power with full cabins
-
-**2022** is the stress-test year for the brief’s core question. Jet fuel surged; labor markets tightened; leisure demand roared back. Domestic yield jumped **24.1%** year-over-year to an annual **18.05¢/RPM**. Load factor still averaged **83.3%** — only one point below **2019**. June **2022** combines the sample yield peak (**19.24¢**) with **86.2%** LF. Carriers were not discounting to fill seats; they were filling seats *and* raising unit revenue.
-
-The PRASM proxy annual average reaches **15.04¢/ASM** in **2022**, roughly **20%** above **2019**. That is the revenue outcome investors cared about: capacity discipline plus fare strength, not a return to 2010s fare wars.
-
-## 2023–2025: yield softens, LF stays elevated
-
-**2023** sees yield ease **1.4%** to **17.79¢** while LF slips only **0.2** points to **83.1%**. The post-spike normalization is real on price, marginal on fullness. **2024** is the load-factor banner year: the annual domestic LF average is **83.6%**, with July at **87.48%**. Yield drifts down **2.4%** to **17.36¢** — still **16%** above **2019** in level terms.
-
-**2025** continues the pattern: yield **17.01¢** (−**2.0%** YoY), LF **81.6%** (−**2.4** pts). Softer than **2024**’s summer peaks, but nowhere near the **70s** that would signal a demand air pocket. The industry is running hot on occupancy by pre-COVID standards even as unit revenue inches down from the **2022** apex.
-
-## 2026 year-to-date: yield sticky, LF seasonally soft
-
-Through **April 2026**, yield averages **17.09¢** (+**0.5%** vs **2025** YTD pace) while LF averages **79.7%**. January–April is seasonally weaker than summer; **79.6%** in April is consistent with early-year troughs in **2024** and **2025** (January prints in the high **77–78%** range). The answer to the headline question remains yes: yield is up double digits versus **2019**; LF is down only single-digit points from baseline and touched record monthly highs within the last two years.
-
-| Year | Yield (¢/RPM) | LF (%) | PRASM proxy (¢/ASM) | Yield YoY % | LF YoY (pts) |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| 2019 | 14.93 | 84.0 | 12.54 | — | — |
-| 2020 | 13.10 | 61.6 | 8.07 | −12.3 | −26.7 |
-| 2021 | 14.55 | 77.9 | 11.33 | +11.1 | +16.3 |
-| 2022 | 18.05 | 83.3 | 15.04 | +24.1 | +5.4 |
-| 2023 | 17.79 | 83.1 | 14.78 | −1.4 | −0.2 |
-| 2024 | 17.36 | 83.6 | 14.51 | −2.4 | +0.5 |
-| 2025 | 17.01 | 81.6 | 13.88 | −2.0 | −2.0 |
-| 2026 YTD | 17.09 | 79.7 | 13.62 | +0.5 | −1.9 |
-
-The table is the brief in eight rows: yield stepped up after **2022** and held; LF recovered to the low-to-mid **80s** and printed record summer months.
-
-## Major-carrier dispersion
-
-Form 41 entity filings show the same directional story with carrier-specific levels. **American**, **Delta**, and **United** domestic yields in **2026 YTD** cluster in the **17–18¢** range versus **14.7–15.4¢** in **2019** — roughly **+16%** each. **Southwest** runs lower absolute yield (**15.42¢** vs **13.28¢** in **2019**, +**16%**) with LF near **78.6%**. **Alaska** posts the largest yield lift (+**19.5%**) with LF still above **84%**. The carrier bars are not a ranking of “best” airline economics; they show that the yield lift is broad-based, not a single-network artifact.
-
-## What yield × LF does not tell you
-
-These series are system domestic scheduled aggregates. They mix first-class and basic-economy inventory, mainline and regional operators, and stage-length shifts. A longer average stage length mechanically lowers yield (same ticket dollars spread over more miles) while LF can look healthier on dense trunk routes. Form 41 reporting lags real time by weeks; **2026** monthly yield splits here are interpolated between quarter filings.
-
-Load factor ignores cargo belly revenue, loyalty-program economics, and credit-card partnerships — the other half of airline P&L. High LF with rising yield is consistent with pricing power; it is also consistent with capacity that never fully returned on some markets. BTS traffic data and Form 41 financials can disagree slightly on RPM definitions at the margin; we use BTS-published LF and Form-41-derived yield throughout for consistency with the agency’s own profile tables.
-
-Yield is not consumer out-of-pocket fare. Taxes, fees, and bag charges sit inside passenger transport revenue accounts but the CPI shopper experience can diverge. No causality claim is made between yield and LF in this piece — the post-**2021** correlation (**r ≈ 0.31**) is descriptive, not structural.
-
-## Caveats and confidence
-
-- **Scheduled domestic only.** Charter, all-cargo, and international entities are outside this tape.
-- **2024–2026 LF** monthly values are BTS TranStats disclosed prints; earlier months are desk-interpolated between quarterly Form 41 yield anchors.
-- **Carrier bars** use entity-level Form 41 domestic yields for six large carriers; they are illustrative, not a weighted system average.
-- **PRASM proxy** is yield × LF ÷ 100, not a separately reported BTS field.
-- **2026** is partial-year through April; summer LF typically runs **3–5** points above spring.
-- **Revision risk:** Form 41 restatements can nudge yield a few tenths of a cent retroactively.
-
-Confidence is **high** on BTS load-factor levels for **2024–2026**, **medium-high** on system yield quarterly anchors, and **medium** on monthly yield interpolation and carrier-level splits.
-
-## Bottom line
-
-Domestic passenger yield has **risen** — **17.12¢/RPM** in April **2026**, **+14.4%** versus **2019** — while load factor has **stayed near record territory**: **79.6%** in that month, annual averages in the low **80s** since **2022**, and a July **2024** peak of **87.48%**. The COVID trough broke the pairing; the recovery restored full cabins and kept much of the unit-revenue gain. Cents per mile moved up; the seats stayed sold.`,
+**Rewritten December 23, 2026:** an earlier version compared ticket yield with how full planes were. Its monthly yield figures were interpolated and much of its older load data was wrong.`,
   },
   {
     id: "uscis-n-400-pending-forms-versus-completions-2026",
@@ -1228,7 +1097,7 @@ For households that revolve, the economic meaning is blunt. A **6-plus** point l
 
 ## New accounts: peak in 2022, cooler thereafter
 
-Y-14M new-account counts rebuilt quickly after the **2020 Q2** collapse (**9.2 million**). By **2021 Q4** they were **20.58 million**; **2022 Q2–Q4** printed **20.35**, **20.86**, and **20.57 million** — the cycle crest. **2023** stayed hot: four quarters between **18.17** and **19.95 million**, summing to **77.5 million** for the year. The break is **2024**. First-quarter openings fell to **16.80 million** (−**7.4%** year over year and −**17%** quarter over quarter, in line with the Philadelphia Fed’s own narrative), and the rest of **2024** never recovered the **19–21 million** band. Full-year **2024** openings were **68.9 million**, roughly **13%** below **2022**.
+Y-14M new-account counts rebuilt quickly after the **2020 Q2** collapse (**9.2 million**). By **2021 Q4** they were **20.58 million**; **2022 Q2–Q4** printed **20.35**, **20.86**, and **20.57 million** — the cycle crest. **2023** stayed hot: four quarters between **18.17** and **19.95 million**, summing to **77.5 million** for the year. The break is **2024**. First-quarter openings fell to **16.80 million** (−**7.4%** year over year and −**15.5%** quarter over quarter), and the rest of **2024** never recovered the **19–21 million** band. Full-year **2024** openings were **68.9 million**, roughly **13%** below **2022**.
 
 **2025** did not restore the prior pace. The year opened at a soft **15.40 million** in Q1 — the weakest post-2021 quarter — then recovered into the mid-to-high teens, finishing at **18.93 million** in Q4. The annual total (**69.6 million**) is essentially flat versus **2024** and still **about 12%** below the **2022** peak year. **2026 Q1** printed **17.12 million**, still **17.9%** under the **2022 Q3** high-water mark. Credit-limit dollars tell a parallel story: peak **$114.8 billion** in **2023 Q2**, softest recent print **$97.1 billion** in **2025 Q1**, latest **$105.5 billion** in **2026 Q1**.
 
@@ -1269,104 +1138,59 @@ This desk also does not equate slower openings with weaker household demand alon
 - FRED series TERMCBCCALLNS and TERMCBCCINTNS
 - Federal Reserve Bank of Philadelphia, Large Bank Credit Card and Mortgage Data (FR Y-14M); FRED RCCCONUMACT, RCCCOORG, RCCCOACTPCTSCORELT660
 - Federal Reserve Bank of New York, Quarterly Report on Household Debt and Credit (Consumer Credit Panel)
-- Consumer Financial Protection Bureau, The Consumer Credit Card Market (2025 report to Congress)`,
+- Consumer Financial Protection Bureau, The Consumer Credit Card Market (2025 report to Congress)
+
+**Corrected December 23, 2026:** the first quarter of 2024 fall from the previous quarter is 15.5%, not 17%.`,
   },
   {
     id: "pet-food-and-pet-care-inflation-versus-all-items-cpi-2026",
     slug: "pet-food-and-pet-care-inflation-versus-all-items-cpi-2026",
     title:
-      "Pet Food 141.2 and Pet Care 147.6 vs All-Items 132.7: CPI Since 2019",
+      "Charted: Pet Services Prices Rose Faster Than Pet Food and Inflation",
     excerpt:
-      "Rebased to January 2019 = 100, BLS pet-food CPI sits at 141.2 and other pet services (incl. veterinary) at 147.6 in July 2026 — both ahead of all-items CPI-U at 132.7. Pet care’s lead is 14.9 percentage points; pet food’s is 8.5.",
+      "From 2019 to 2024, pet services including vets rose 35.5%, pet food 23.1% and all consumer prices 22.7%.",
     category: "Economics",
     themeId: "companion-animal-economy",
     imageUrl:
-      "/images/economics-pet-food-and-pet-care-inflation-versus-all-items-cpi-2026-hero.png",
+      "/images/economics-pet-food-and-pet-care-inflation-versus-all-items-cpi-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic thumbnail with amber pet-food and teal pet-care index lines rising above a slate all-items CPI baseline on a January 2019 equals 100 scale, Visual Capitalist-style editorial art",
+      "Line chart of pet food, pet service and overall consumer prices since 2019",
     publishedAt: "2026-08-30T22:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "pet-food-and-pet-care-inflation-versus-all-items-cpi-2026",
     layout: "default",
-    content: `Pet ownership turns grocery and clinic receipts into a recurring household cost center. The Bureau of Labor Statistics (BLS) already prices those receipts inside the Consumer Price Index: **pet food** as its own item strip, and **other pet services including veterinary** as the care-side strip that covers clinic visits and related services. Put both beside **all-items CPI-U** on a shared **January 2019 = 100** scale and the core question is mechanical: **did pet-food and pet-care indexes rise faster than all-items CPI after 2019?**
+    content: `From 2019 to 2024, U.S. prices for pet services, including veterinary care, rose **35.5%**. Pet food rose **23.1%**, and consumer prices overall 22.7%.
 
-As of **July 2026**, the answer is yes on both counts. Pet food prints **141.2** (+**41.2%** from the January 2019 base). Other pet services including veterinary print **147.6** (+**47.6%**). All-items CPI-U prints **132.7** (+**32.7%**). That is an **8.5** percentage-point food lead and a **14.9** percentage-point care lead over the broad basket — not a rounding error, and not a one-month quirk. Pet food has sat above all-items in **83** of **90** sample months; pet care has led in **85**.
+## Price levels
 
-The dashboard above is built for that race: a triple-track index, dual gap ribbons, year-over-year pace, epoch bars, a scatter against the all-items diagonal, and a relative-burden ratio. The prose below walks the method, the food climb, the steeper care climb, the 2022 spike, the annual ledger, and the caveats that keep this from being a household budget calculator.
+| Year, 2019 = 100 | Pet food | Pet services, incl. vets | Vet services | All consumer prices |
+| --- | ---: | ---: | ---: | ---: |
+| 2019 | 100.0 | 100.0 | 100.0 | 100.0 |
+| 2020 | 100.1 | 103.4 | 103.7 | 101.2 |
+| 2021 | 100.8 | 108.1 | 108.1 | 106.0 |
+| 2022 | 111.1 | 117.5 | 117.6 | 114.5 |
+| 2023 | 122.9 | 127.9 | 128.7 | 119.2 |
+| 2024 | 123.1 | 135.5 | 138.2 | 122.7 |
 
-## How the 2019 = 100 scales are built
+## The latest 12-month changes
 
-Three not-seasonally-adjusted CPI-U series do almost all of the work.
+| 12 months to, % | July 2025 | July 2026 | November 2026 |
+| --- | ---: | ---: | ---: |
+| Pet food | 0.1 | 1.3 | 2.5 |
+| Pet services, incl. vets | 5.6 | 4.5 | 3.9 |
+| Vet services | 6.4 | 4.7 | 5.9 |
+| All consumer prices | 2.7 | 3.4 | 3.7 |
 
-**Pet food** is \`CUUR0000SEFV01\` — the published item index for pet food purchased for home use. **Other pet services including veterinary** is \`CUUR0000SEGD03\` — the care strip that includes veterinary and related pet services outside the food aisle. **All-items CPI-U** is \`CUUR0000SA0\` — the broad urban consumer basket. Each monthly level is divided by its **January 2019** level and multiplied by 100, so the series start together at 100 and later readings are cumulative percentage changes from that month.
+In all three of these months, pet food prices rose more slowly than prices overall, and vet services rose faster.
 
-Parent baskets appear in the data module for context: **pets and pet products** (\`CUUR0000SEFV\`) and the broader **pet services including veterinary** parent (\`CUUR0000SEGD\`). The headline comparison uses the more specific food and “other pet services” strips against all-items, because those are the series that map cleanly onto the grocery-bowl and clinic-bill story the brief asks about.
+These are price indexes. They do not show what a household spends on a pet.
 
-**Gap** = series index − all-items index, in percentage points on the rebased scale. **Burden** = series ÷ all-items × 100, so January 2019 equals 100 by construction and readings above 100 mean the pet series pulled ahead of the broad basket. Neither gap nor burden is a share of household spending; both are relative-pace meters.
+## Sources
 
-## The answer in one chart: both pet series outran all-items
+U.S. Bureau of Labor Statistics through [DBnomics](https://api.db.nomics.world/v22/series?series_ids=BLS/cu/CUUR0000SS61031,BLS/cu/CUUR0000SERB02,BLS/cu/CUUR0000SS62054,BLS/cu/CUUR0000SA0&observations=1). CPI releases for [July 2025](https://fedprimerate.com/docs/CPI/Fed-Prime-Rate--Inflation--Consumer-Price-Index-CPI--JULY--2025.pdf), [July 2026](https://fedprimerate.com/docs/CPI/Fed-Prime-Rate--Inflation--Consumer-Price-Index-CPI--JULY--2026.pdf) and [November 2026](https://fedprimerate.com/docs/CPI/Fed-Prime-Rate--Inflation--Consumer-Price-Index-CPI--NOVEMBER--2026.pdf), in copies hosted by fedprimerate.com. Index levels rebased to 2019 are our calculation.
 
-The triple-track panel is the simplest read. From the shared January 2019 origin, all three lines rise through the pandemic years, steepen in 2021–23, and then settle into a higher plateau. The ordering that matters for the brief is stable by mid-sample: **care above food above all-items**. By July 2026 the stack is **147.6 / 141.2 / 132.7**.
-
-That ordering is not an artifact of a single print. Across **90** months from January 2019 through July 2026 (one early observation dropped where a source cell was incomplete), pet food’s index exceeds all-items in **83** months and pet care’s in **85**. The maximum food lead in the sample is **+10.3** pp (**December 2025**). The maximum care lead is the latest reading itself — **+14.9** pp in **July 2026** — which means the care gap has not yet mean-reverted on this scale.
-
-Year-over-year, the latest month is less dramatic than the cumulative gap: pet food **+3.4%**, pet care **+5.4%**, all-items **+3.4%**. The stock of inflation since 2019 is the story; the latest flow still shows care running hotter than the broad basket.
-
-## Pet food's quieter climb
-
-Pet food did not need double-digit year-over-year prints every month to finish ahead of all-items. Its peak YoY in this sample is **+9.0%** in **August 2022** — almost matching all-items’ own sample peak of **+9.1%** in **June 2022** — but the food index kept a slightly higher path after the spike cooled. On the rebased scale that compounds into a mid–single-digit percentage-point lead that widened into late 2025 before settling near **+8.5** pp.
-
-Think of pet food as a grocery-adjacent item with its own supply chain: protein meals, specialty diets, wet and dry formats, and branded premiumization that CPI captures as quality-adjusted price change. When broad food-at-home inflation ran hot in 2022, pet food moved with it. When broad inflation cooled, pet food did not fully give back the relative gain versus all-items — which is why the July 2026 food index still sits near **141** while all-items sits near **133**.
-
-The gap ribbon for food is the cleanest way to see that stickiness: it lifts through 2022–23, holds a positive band through 2024–25, and remains clearly above zero in mid-2026. A household that buys the same bag every month felt the 2022 step-up as a higher baseline, not as a temporary surcharge.
-
-## Pet-care services pulled further ahead
-
-The care strip is steeper. Other pet services including veterinary reach **147.6** by July 2026 — a **47.6%** cumulative rise from January 2019 — against **32.7%** for all-items. The **14.9** pp lead is the widest care gap in the sample and arrives at the end of the window, not in the middle of the 2022 spike. Peak care YoY was **+10.3%** in **April 2022**, but the cumulative index kept grinding higher even after YoY rates normalized.
-
-That pattern fits a services story more than a commodity story. Clinic labor, pharmaceuticals, diagnostics, and visit complexity do not reverse as quickly as a bag of kibble on promotion. CPI’s veterinary-inclusive strip is not a vet-invoice database, and it is not a claim about utilization — more visits would raise household outlays even if prices were flat — but it is the official price path for the services category the brief names. On that path, care has outrun both pet food and the all-items basket for most of the post-2019 window.
-
-Epoch averages underline the handoff. Pre-pandemic months sit near parity. The pandemic block lifts all three series. The 2022–23 spike lifts care and food together above all-items. The 2024–July 2026 block leaves care with the largest average lead of any epoch in the dashboard.
-
-## What the 2022 inflation spike did to the gaps
-
-The spike years matter because they permanently reset the levels even after YoY rates came down. All-items YoY peaked near **9.1%** in mid-2022; pet food and pet care printed peaks in the same neighborhood. On a rebased cumulative chart, those months look like a steep shared ramp. The interesting part is what happened **after** the ramp: all-items decelerated, while the pet series retained more of the level gain relative to the 2019 origin.
-
-Gap ribbons make the asymmetry visible. Food’s lead over all-items expands through the spike and then plateaus in positive territory. Care’s lead expands and then keeps expanding into 2025–26. That is why a reader who only watches year-over-year headlines can miss the stock: a 3–5% YoY print on top of an already elevated index still leaves the series far above the 2019 base — and still above all-items on the shared scale.
-
-The scatter panel is a second view of the same fact. Points above the 45-degree diagonal are months when the pet index exceeded all-items from the same January 2019 origin. Both food and care clouds sit mostly above that diagonal after the early sample; care sits further above.
-
-## Annual ledger since 2019
-
-Calendar-year averages (partial years noted) put the cumulative race in a table:
-
-| Year | Pet food idx | Pet care idx | All-items idx | Food−all (pp) | Care−all (pp) | Months |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2019 | 101.6 | 102.1 | 101.6 | +0.0 | +0.5 | 12 |
-| 2020 | 104.5 | 104.6 | 102.8 | +1.7 | +1.8 | 12 |
-| 2021 | 109.3 | 109.3 | 107.7 | +1.6 | +1.7 | 12 |
-| 2022 | 118.6 | 119.0 | 116.3 | +2.3 | +2.7 | 12 |
-| 2023 | 125.8 | 126.3 | 121.1 | +4.7 | +5.3 | 12 |
-| 2024 | 130.4 | 133.0 | 124.6 | +5.8 | +8.4 | 12 |
-| 2025 | 135.8 | 138.8 | 127.9 | +7.9 | +11.0 | 11 |
-| 2026 YTD | 140.1 | 145.6 | 131.6 | +8.5 | +14.0 | 7 |
-
-The table’s message is monotonic on the care side after 2021: the care−all gap widens almost every year. Food’s gap also widens after 2021, with a smaller slope. Neither series falls back to the all-items path once the 2022–23 inflation wave passes. July 2026’s monthly print (**141.2 / 147.6 / 132.7**) sits in line with the 2026 year-to-date averages, so the latest month is not an outlier relative to the partial year.
-
-## Caveats and what these indexes do not measure
-
-These are **price indexes**, not household expenditure totals. A clinic that raises fees while a household skips wellness visits can print higher CPI and lower out-of-pocket spending at the same time. Conversely, more pets per household or more specialty diets raise spending even if prices are flat. The rebased chart only answers the relative-pace question in the brief.
-
-The series are **not seasonally adjusted**. Seasonal patterns in veterinary demand or promotional pet-food pricing can wobble month-to-month readings; that is why the dashboard also shows annual averages and epoch blocks. January 2019 is a convenient common origin for a post-2019 comparison; it is not a claim that 2019 was a “normal” equilibrium year for pet markets.
-
-Item definitions matter. **Other pet services including veterinary** is not identical to every dollar a household spends on boarding, grooming, insurance, or pet-sitting. **Pet food** is not a brand-level scanner dataset. Substitution inside the CPI basket can mute some of what a single-SKU shopper feels at checkout. Weighting inside all-items CPI-U means pet categories are a small slice of the broad index even when they outrun it — a large lead on a small weight still moves a household’s pet budget more than it moves headline inflation.
-
-Finally, this is a **United States CPI-U** story. Local clinic markets, rural versus urban feed prices, and currency effects for imported specialty foods are outside the national index. Treat the July 2026 stack — **141.2 / 147.6 / 132.7** — as a national relative-pace scoreboard, not a receipt for any one address.
-
-## Takeaway for the companion-animal bill
-
-Did BLS pet-food and pet-care indexes rise faster than all-items CPI after 2019? **Yes.** On a January 2019 = 100 scale, July 2026 leaves pet food about **eight and a half** points above all-items and pet care about **fifteen** points above — with care still widening. The 2022 inflation spike raised all three series; the years since then left the companion-animal strips on a higher plateau relative to the broad basket. For anyone tracking the cost of keeping animals fed and treated, the official price path has been running ahead of headline CPI for most of the post-2019 sample, and the care side remains the steeper of the two.
-`,
+**Rewritten December 23, 2026:** an earlier version used the price series for restaurant meals and laundry in place of pet food and pet care. Its pet figures were wrong.`,
   },
   {
     id: "streaming-video-cpi-versus-cable-and-satellite-tv-cpi-2026",
@@ -2048,7 +1872,7 @@ Selected months against the December 2023 USBP peak:
 | Sep 2023 | 218,763 | ~269,735 | 87.6% |
 | Jul 2022 | 181,834 | ~200,162 | 72.8% |
 | Jul 2023 | 132,642 | ~183,479 | 53.1% |
-| Jul 2026 (latest) | 9,295 | n/a on FY2026 USBP table | 3.7% |
+| Jul 2026 (latest) | 9,295 | 12,732 | 3.7% |
 
 Same-month matching is the cleanest way to strip seasonality out of the narrative. July 2026 is not merely lower than an arbitrary peak month; it is about **5%** of July 2022 and about **7%** of July 2023 on the USBP series. The same-month ladder in the dashboard extends that logic across the calendar.
 
@@ -2081,7 +1905,9 @@ None of those caveats restore a 200k-per-month reading to July 2026. On the publ
 ## What the peak comparison is for
 
 Peak ratios are a briefing tool, not a policy verdict. They tell operations and politics desks whether the current month is in the same statistical neighborhood as the last crisis window. On that narrow question, the answer is no: July 2026’s **9,295** USBP southwest encounters are **3.7%** of December 2023’s **249,740**, and the calendar overlay shows 2026 months lying almost flat against the 2022 and 2023 seasonal curves. Use the dashboard’s window and metric toggles to hold the peak era, the post-January 2024 descent, or FY2026 alone — and keep USBP and full-encounter claims labeled separately when OFO is in the numerator.
-`,
+
+
+**Updated December 23, 2026:** fiscal 2026 has since ended with 98,705 Border Patrol encounters on the southwest border, or 139,983 counting ports of entry. November 2026 had 8,867 Border Patrol encounters. The July 2026 total including ports, listed as unavailable before, was 12,732. [CBP data file](https://www.cbp.gov/sites/default/files/2026-12/nationwide-encounters-fy24-fy27-nov-aor.csv).`,
     format: "data-story",
     keyPoints: [
       "Jul 2026 USBP SW encounters: 9,295 — 3.7% of Dec 2023 peak (249,740)",
@@ -2094,99 +1920,61 @@ Peak ratios are a briefing tool, not a policy verdict. They tell operations and 
     id: "food-at-home-cpi-versus-typical-worker-wages-2026",
     slug: "food-at-home-cpi-versus-typical-worker-wages-2026",
     title:
-      "Food 132.8 vs Wages 137.2: Grocery CPI Versus Typical Pay Since 2019",
+      "Charted: Grocery Prices Rose About as Much as Typical Pay From 2019 to 2024",
     excerpt:
-      "Rebased to 2019 = 100, BLS food-at-home CPI sat at 132.8 in 2026Q2 while CPS median usual weekly earnings reached 137.2. Groceries briefly led pay by +5.6 pp in late 2022 — then wages closed the gap.",
+      "Food at home rose 26.8% and median weekly pay 26.5%. By 2026, meat and nonalcoholic drinks stood furthest above 2019.",
     category: "Economics",
     themeId: "grocery-at-home-cpi",
     imageUrl:
-      "/images/economics-food-at-home-cpi-versus-typical-worker-wages-2026-hero.png",
+      "/images/economics-food-at-home-cpi-versus-typical-worker-wages-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic chart thumbnail with orange food-at-home CPI line at 132.8 and teal wage index at 137.2 on a 2019 equals 100 scale, Visual Capitalist-style editorial art",
+      "Line chart of grocery prices against median weekly pay since 2019",
     publishedAt: "2026-08-30T18:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "food-at-home-cpi-versus-typical-worker-wages-2026",
     layout: "default",
-    content: `The grocery receipt and the paycheck do not share a calendar. Food-at-home prices print monthly in the Consumer Price Index; median usual weekly earnings arrive as a quarterly Bureau of Labor Statistics (BLS) Current Population Survey (CPS) release. Put both on the same scale — **2019 calendar averages = 100** — and the core question becomes mechanical: **how far has food-at-home CPI run ahead of typical worker wages since 2019?**
+    content: `From 2019 to 2024, U.S. grocery prices rose **26.8%**. Median weekly pay for full-time workers rose **26.5%**, and consumer prices overall 22.7%.
 
-As of **2026Q2**, the answer is no longer “ahead.” The food-at-home index sits at **132.8**. Median usual weekly earnings of full-time wage and salary workers sit at **137.2**. That is a **4.3 percentage-point wage lead** on the rebased scale, with the median paycheck at **$1,258** per week. Groceries did briefly outrun pay during the 2022–23 inflation spike — peaking at a **+5.6 pp** food lead in **2022Q4** — but the catch-up since then is the story the dual-track chart tells most clearly.
+## Groceries and pay
 
-The interactive dashboard above holds the indexes, the gap ribbon, shelf sub-categories, average-price cartons, food-away comparison, epoch averages, and a wage scatter. The prose below walks the method, the spike, the shelf composition, and the caveats that keep this from being a household budget calculator.
+| Year | Groceries | All consumer prices | Median weekly pay |
+| --- | ---: | ---: | ---: |
+| 2019 | 100.0 | 100.0 | 100.0 |
+| 2020 | 103.5 | 101.2 | 107.3 |
+| 2021 | 107.1 | 106.0 | 108.8 |
+| 2022 | 119.3 | 114.5 | 115.4 |
+| 2023 | 125.3 | 119.2 | 121.7 |
+| 2024 | 126.8 | 122.7 | 126.5 |
 
-## How the 2019 = 100 scales are built
+These are annual averages with 2019 set to 100. Grocery prices jumped in 2022, and pay had not caught up that year or the next.
 
-Three BLS CPI-U series and one CPS earnings series do almost all the work.
+## Where grocery prices stood in 2026
 
-**Food at home** is \\\`CUUR0000SAF11\\\` — the not-seasonally-adjusted CPI-U for grocery-store food. **Food away from home** (\\\`CUUR0000SEFV\\\`) covers restaurants and related meals. **All-items CPI-U** (\\\`CUUR0000SA0\\\`) is the broad consumer basket. Each series is divided by its **2019 monthly average** and multiplied by 100.
+| Group, 2019 average = 100 | July 2026 | November 2026 |
+| --- | ---: | ---: |
+| Meat, poultry, fish and eggs | 140.4 | 140.5 |
+| Nonalcoholic drinks | 139.0 | 140.0 |
+| Other food at home | 134.4 | 135.1 |
+| Cereals and bakery | 133.7 | 133.8 |
+| Dairy | 124.1 | 123.2 |
+| Fruits and vegetables | 122.8 | 125.9 |
+| All groceries | 133.0 | 133.8 |
 
-**Wages** are \\\`LES1252881500\\\` — seasonally adjusted **median usual weekly earnings** of full-time wage and salary workers. The 2019 quarterly average was **$917**. Each later quarter is rebased the same way. Gap = food index − wage index (percentage points). Burden = food ÷ wages × 100, so 2019 equals 100 by construction.
+We did not compare these months with pay, because we had no official pay series after 2024.
 
-Average price (APU) series for **Grade A eggs (dozen)**, **milk (gallon)**, and **white bread (pound)** are rebased the same way for shelf color — they are not CPI weights, and a carton spike can dwarf the all-food-at-home index without rewriting the basket.
+## Sources
 
-This is a **relative-pace** comparison, not a claim about the share of paychecks spent on groceries. A household that already devoted a large slice of income to food felt 2022 differently than a household that did not. The indexes only say which series moved faster from a common starting year.
+U.S. Bureau of Labor Statistics through DBnomics: [food at home prices](https://db.nomics.world/BLS/cu/CUUR0000SAF11) and [median weekly earnings](https://db.nomics.world/BLS/le/LEU0252881500). CPI releases for [July 2026](https://fedprimerate.com/docs/CPI/Fed-Prime-Rate--Inflation--Consumer-Price-Index-CPI--JULY--2026.pdf) and [November 2026](https://fedprimerate.com/docs/CPI/Fed-Prime-Rate--Inflation--Consumer-Price-Index-CPI--NOVEMBER--2026.pdf), in copies hosted by fedprimerate.com.
 
-## The spike years when groceries led pay
-
-From 2019 through early 2021, wages usually sat slightly ahead of food-at-home on this scale. The pandemic wage print jumped in 2020 as lower-wage hours fell out of the full-time median — a composition effect that briefly **widened** the wage lead (trough gap **−5.1 pp** in **2020Q2**). That is not a story about cheaper milk; it is a story about who remained in the full-time earnings sample.
-
-Then grocery inflation accelerated. Year-over-year food-at-home CPI peaked near **13.5%** in **August 2022**. On the rebased quarterly panel, food crossed above wages in **2022** and stayed ahead through much of **2023**. The annual averages make the handoff plain:
-
-| Year | Food-at-home idx | Wage idx | Away idx | All-items idx | Gap (food−wage) | Median $/week |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2019 | 100.0 | 100.0 | 100.0 | 100.0 | 0.0 | 917 |
-| 2020 | 103.5 | 107.3 | 103.4 | 101.2 | −3.8 | 984 |
-| 2021 | 107.1 | 108.8 | 108.0 | 106.0 | −1.7 | 998 |
-| 2022 | 119.3 | 115.4 | 116.3 | 114.5 | +3.9 | 1,058 |
-| 2023 | 125.3 | 121.6 | 124.6 | 119.2 | +3.7 | 1,116 |
-| 2024 | 126.8 | 126.5 | 129.7 | 122.7 | +0.3 | 1,160 |
-| 2025 | 129.6 | 131.3 | 134.4 | 125.9 | −1.7 | 1,204 |
-| 2026 YTD | 132.4 | 135.8 | 138.4 | 129.5 | −3.4 | 1,246 |
-
-By **2024** the annual gap had already collapsed toward zero. By **2025–26** wages were ahead again. The 2022Q4 peak lead of **+5.6 pp** was real — and temporary on this metric.
-
-## What the shelf ladder shows inside “food at home”
-
-“Food at home” is a basket, not a single aisle. Rebased to 2019, the July 2026 sub-indexes sort roughly as:
-
-- **Meats, poultry, fish, and eggs** — **140.4**
-- **Fruits and vegetables** — **139.0**
-- **Nonalcoholic beverages** — **134.4**
-- **Cereals and bakery products** — **133.7**
-- **Dairy and related products** — **122.8**
-- **Other food at home** — **119.3**
-
-Protein and produce did more of the climbing than dairy or the residual “other” category. That composition matters for any claim about “the grocery bill”: a household heavy on eggs and fresh produce lived a different inflation path than one heavy on shelf-stable staples.
-
-Average price data sharpen the point without pretending to be the CPI. Grade A eggs averaged about **$1.40/dozen** in 2019, spiked to **$6.23** in **March 2025** during the avian-influenza wave, and printed **$2.19** in **July 2026**. Milk and bread indexes sit nearer **140–142** on the same 2019 = 100 scale — elevated, but not egg-cartouche chaos. The carton-path panel is there to show **amplitude**, not to redefine the food-at-home index.
-
-## Food away from home kept climbing after groceries cooled
-
-Restaurant meals are a different labor-and-rent story. On the same 2019 = 100 scale, **food away from home** reached **138.8** by **2026Q2** — ahead of both groceries (**132.8**) and wages (**137.2**). Monthly July 2026 prints put food-at-home near **133.0** and food-away near **139.5**, while all-items CPI-U sits near **130.6**.
-
-That ordering is the quiet sequel to the grocery spike: grocery YoY rates cooled after 2022, but dining-out prices kept a stickier climb. Households that substituted restaurants for home cooking after 2019 did not escape food inflation — they often paid the faster track.
-
-## Why wages closed the gap without erasing the memory of 2022
-
-Median usual weekly earnings rose from the **$917** 2019 average to **$1,258** in **2026Q2** — a **37.2%** nominal gain on the rebased index (**137.2**). Food-at-home rose **32.8%** on the same scale. Arithmetic favors wages over the full window even though the **2022–23** interval favored groceries.
-
-Three forces sit under that catch-up. First, **nominal wage growth** remained firm after the CPI peak as labor markets stayed tight. Second, **grocery inflation decelerated** — the YoY food-at-home rate fell from double digits to low single digits. Third, the **2020 composition bump** in the median reminds us that CPS earnings are not a fixed worker’s paycheck; they are a survey median of whoever is full-time that quarter.
-
-None of those forces refund the 2022 overpayment in the cart. An index catch-up is a statement about **relative levels versus 2019**, not about cumulative dollars already spent at elevated prices. Households that bought eggs at $6 still paid $6.
-
-## Caveats, confidence, and what this chart is not
-
-**Caveats.** Food-at-home CPI is a **national urban** price index, not a rural market basket and not a scanner receipt for any one retailer. Median usual weekly earnings cover **full-time wage and salary workers** — not the self-employed, not part-time-only schedules, and not benefits. Rebasing to 2019 is a desk choice; a 2015 or 2021 base would change the visual gap without changing the underlying levels. October 2025 CPI cells were disrupted by the federal appropriations lapse in the broader CPI program; this build uses disclosed prints through **July 2026** for monthly food and **2026Q2** for wages. APU egg, milk, and bread series are **city average prices**, not CPI elementary indexes, and egg spikes dominate the visual scale.
-
-**Confidence.** Levels are disclosed BLS series. Indexes, gaps, and burden ratios are **derived**. Treat them as transparent arithmetic on public data, not as a BLS-published “food versus wages” official product.
-
-**What this is not.** It is not a food-insecurity measure, not a SNAP adequacy test, and not a claim that groceries are “cheap” because wages lead on a 2019 = 100 chart. It is a pace race between two official series. On that race, groceries won a loud mid-stretch — and typical pay has since retaken the lead.
-`,
+**Corrected December 23, 2026:** an earlier version attached several 2026 figures to the wrong food groups.`,
     tags: ["CPI", "food at home", "wages", "BLS", "grocery inflation"],
     format: "data-story",
     keyPoints: [
-      "2026Q2 food-at-home index 132.8 vs wage index 137.2 (2019 = 100)",
-      "Peak grocery lead +5.6 pp in 2022Q4; wages ahead by 4.3 pp by 2026Q2",
-      "Food-away-from-home (138.8) outran groceries; meats/eggs category leads shelf",
+      "Grocery prices rose 26.8% from 2019 to 2024",
+      "Median weekly pay rose 26.5%",
+      "By November 2026 groceries stood 33.8% above their 2019 average",
+      "Meat, poultry, fish and eggs were up the most, at 40.5%",
     ],
   },
   {
@@ -2642,108 +2430,63 @@ Has BLS airline fares CPI followed EIA Gulf Coast jet fuel closely since 2019? *
   {
     id: "motor-vehicle-insurance-cpi-versus-median-weekly-earnings-2026",
     slug: "motor-vehicle-insurance-cpi-versus-median-weekly-earnings-2026",
-    title:
-      "Auto Insurance CPI Runs 16 Points Ahead of Median Weekly Earnings",
-    excerpt:
-      "On a 2019=100 scale, BLS motor-vehicle insurance sits at 153.5 in 2026Q2 while median usual weekly earnings print 137.2 — a +16.3 index-point premium wedge after a 26-point peak in early 2025.",
+    title: "Merged: car insurance prices and weekly pay",
+    excerpt: "This article was merged into our article on car insurance prices.",
+    content: "",
     category: "Economics",
-    themeId: "auto-insurance-cpi-wages",
-    imageUrl:
-      "/images/economics-motor-vehicle-insurance-cpi-versus-median-weekly-earnings-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic hero with silver car silhouette, orange insurance ribbon, teal wage trail, and bold 153 versus 137 callouts on a 2019=100 scale",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-30T16:00:00Z",
-    featured: true,
-    visualization: "motor-vehicle-insurance-cpi-versus-median-weekly-earnings-2026",
-    layout: "default",
-    content: "As of **2026Q2**, BLS motor-vehicle insurance CPI sits at **153.5** on a 2019 = 100 scale, while seasonally adjusted median usual weekly earnings of full-time wage and salary workers sit at **137.2**. That is a **+16.3** index-point gap: the insurance item has outrun the typical paycheck by roughly sixteen points since the pre-pandemic base year. Broad all-items CPI-U lands at **130.7** on the same rebase, so auto insurance has also outrun *average* inflation, not only wages. Motor-vehicle maintenance and repair — the natural twin in the transportation goods-and-services strip — prints **153.0**, nearly matching insurance on the multi-year climb.\n\nThe dashboard above races those series, then opens a premium-wedge gap chart, a monthly year-over-year pulse, calendar-year gap bars, a wage-burden path, and a 45° scatter of quarterly insurance versus wage indexes. The story is not that households suddenly discovered car insurance. It is that **this CPI stratum accelerated hard from 2023 through early 2025**, while the median weekly check rose more steadily — leaving a persistent premium wedge even after a modest 2026Q2 cooldown.\n\n## How the indexes are built\n\nEvery series is rebased to its **2019 calendar-year average = 100**. Motor-vehicle insurance uses CPI-U item **CUUR0000SETE** (U.S. city average, not seasonally adjusted). Maintenance and repair uses **CUUR0000SETD**. All-items CPI-U uses **CUUR0000SA0**. Wages use CPS **LES1252881500** — median usual weekly earnings for full-time wage and salary workers, seasonally adjusted, published as quarterly dollars and then indexed. The 2019 wage base is **$917** per week; **2026Q2** prints **$1,258**.\n\nAn insurance reading of 153.5 means the insurance item basket costs about **53.5%** more than in 2019 on average. A wage reading of 137.2 means the median full-time weekly check is about **37.2%** higher. The **gap** is insurance index minus wage index in percentage points. The **burden** index is insurance ÷ wages × 100, still anchored at 2019 = 100 — a compact way to ask whether a typical paycheck covers more or less of the insurance price path than it did at the starting line.\n\nIndexing is a storytelling choice, not a claim that every household buys the CPI basket, that every state prices liability coverage the same way, or that median earnings represent every driver’s take-home pay. It does put a volatile insurance stratum and a labor-market median on a common language so the relative race is readable at a glance.\n\n## The 2019–2026 race\n\nCalendar-year averages tell the arc cleanly. In **2019**, all four rebases sit at **100** by construction. In **2020**, insurance *fell* to an average index near **95** while wages rose to about **107** — a pandemic-year mix of lower miles, competitive rate filings, and a wage series that jumped with composition effects. **2021** and **2022** kept insurance below or only slightly above the wage path: annual gaps of roughly **−10** and **−9** points. The crossover arrives in **2023**, when insurance averages **125** against wages near **122**. By **2024**, insurance averages **148** while wages are near **126** — a **+21** point annual gap. **2025** (three published wage quarters) stretches the wedge further, with insurance near **156** and wages near **131**. Partial **2026** averages still show insurance around **155** versus wages near **136**.\n\nMonthly year-over-year pulses in the dashboard make the acceleration visceral. Insurance YoY peaked near **22.6%** in **April 2024** — far above all-items inflation — as repair costs, parts, medical severity, and prior underwriting losses fed into renewal pricing. The 2026 first-half print softens from the 2025Q1 peak gap of **26.1** points, but the index level remains well above both wages and the all-items path.\n\n## When the premium wedge opened\n\nThe gap series is the article’s core answer. Through mid-2022, the insurance − wage gap is mostly **negative**: wages were ahead. The waterline crosses into positive territory in **2023Q2** (+1.0 pp) and then climbs almost without interruption: **+10.5** by 2023Q4, **+17.9** by 2024Q1, **+22.7** by 2024Q3, and a crest of **+26.1** in **2025Q1**. Even after wages firm in 2026Q1–Q2, the gap is still **+16.3** points — narrower than the peak, still historically wide for this window.\n\nThat sequence matters for interpretation. A household that renewed a policy in 2021 was not yet living in the “insurance outran pay” regime on this index. A household that renewed through 2024–early 2025 was. The wedge is a *phase* of the post-2019 path, not a constant feature of the decade — but it is the phase desks are still sitting in as of mid-2026.\n\n## Maintenance as a twin series\n\nMotor-vehicle maintenance and repair is not a substitute for premiums, but it is the closest real-economy twin in the CPI transportation strip. On the 2019 = 100 scale, maintenance tracks a similar long climb and lands at **153.0** in 2026Q2 — within a point of insurance. Its gap versus wages is about **+15.8** pp in the same quarter. Where the series diverge is timing: maintenance rose earlier and more steadily through 2021–2022, while insurance lagged then *overtook* with a steeper 2023–2025 slope.\n\nReading the two together guards against a narrow “pricing greed” narrative. Parts, body-shop labor, glass, and complexity in modern vehicles show up in SETD; claim severity feeds SETE. When both strata sit near 153 while wages sit near 137, the cost of *keeping a car on the road and covered* has outrun the median weekly check by a similar margin — even if the contractual objects (a repair invoice versus an insurance premium) differ.\n\n## What the burden index says\n\nThe burden index (insurance ÷ wages × 100) starts at **100** in 2019, dips into the high-80s / low-90s during 2020–2022, then climbs above **116** on a 2024 annual average and prints **111.9** in 2026Q2. A reading above 100 means the insurance price path has grown faster than the median weekly check since the base year. It is **not** a share-of-income estimate: CPI item indexes and CPS medians are not household budget accounts. It *is* a clean relative-price signal for desks that want one number answering “did the premium path outrun typical pay?”\n\nOn that metric, the answer flipped from “no” (2020–2022) to “yes, and then some” (2023 onward). The 2026Q2 cooldown from the 2025 crest is real — burden eased from the high teens above 100 — but the index has not returned to parity.\n\n## Reading the quarterly table\n\nSelected quarters with published wage observations:\n\n| Period | Insurance idx | Maint. idx | Wage idx | All-items | Gap (pp) | Burden | Wage $/wk |\n|--------|---------------|------------|----------|-----------|----------|--------|-----------|\n| 2019Q2 | 99.7 | 99.7 | 99.7 | 100.1 | 0.0 | 100.0 | 914 |\n| 2020Q2 | 89.5 | 103.1 | 109.9 | 100.5 | −20.4 | 81.4 | 1008 |\n| 2022Q4 | 112.7 | 122.6 | 117.9 | 116.4 | −5.2 | 95.6 | 1081 |\n| 2023Q4 | 134.7 | 132.8 | 124.2 | 120.1 | +10.5 | 108.5 | 1139 |\n| 2024Q4 | 151.8 | 140.7 | 129.2 | 123.4 | +22.6 | 117.5 | 1185 |\n| 2025Q1 | 156.1 | 142.3 | 130.0 | 124.7 | +26.1 | 120.1 | 1192 |\n| 2026Q1 | 156.9 | 150.2 | 134.5 | 128.1 | +22.4 | 116.7 | 1233 |\n| 2026Q2 | 153.5 | 153.0 | 137.2 | 130.7 | +16.3 | 111.9 | 1258 |\n\nThe table’s trough gap (−20.4 pp in 2020Q2) and peak gap (+26.1 pp in 2025Q1) bookend the cycle. Mid-2026 is neither extreme, but it remains firmly on the insurance-ahead side of the ledger.\n\n## Caveats and measurement limits\n\nSeveral limits belong in the same frame as the headline. First, **CUUR0000SETE** is a national CPI item index, not a quote sheet for a specific ZIP code, vehicle, credit tier, or coverage stack. State regulation, competition, and catastrophe experience can move local premiums differently. Second, **LES1252881500** is a median for *full-time* wage and salary workers; it excludes many part-time, self-employed, and non-earner households who still buy insurance. Third, CPI insurance reflects a mix of premiums and quality adjustments in the BLS methodology — it is not identical to an insurer’s written-premium growth or a consumer’s renewal bill. Fourth, **October 2025** CPI cells are missing after the appropriations lapse, and **November 2025** motor-vehicle insurance is unpublished; quarterly averages that span those months use available months only. Fifth, **2025Q4** median weekly earnings are unpublished in the extract used here, so late-2025 wage comparisons skip that quarter. Sixth, rebasing to 2019 = 100 magnifies relative differences; it does not convert indexes into dollars of household burden.\n\nNone of those caveats erase the core pattern: from 2023 through mid-2026, the motor-vehicle insurance index has run ahead of both median weekly earnings and all-items CPI on a common 2019 base.\n\n## What desks should take away\n\nFor macro and consumer-finance desks, the operative fact is the **+16.3** point insurance − wage gap in **2026Q2**, down from a **+26.1** peak in **2025Q1** but still wide. Insurance is up about **54%** versus 2019 averages; median weekly earnings are up about **37%**; all-items CPI is up about **31%**. Maintenance and repair have climbed in parallel to insurance, which argues that the pressure sits in the broader cost of operating a vehicle, not only in underwriting cycles.\n\nThe dashboard’s overlay and window controls let you isolate insurance-versus-wages, insurance-versus-maintenance, or the full four-series race, and to zoom from the full 2019–2026 span into the post-2022 acceleration. Use the gap panel for the headline answer, the YoY pulse for timing, and the burden path for a single relative-price summary. Treat local renewal anecdotes as color, not as substitutes for the national indexes — and treat the indexes as relative-price instruments, not as personal budget math.\n\nSources: [BLS CPI motor vehicle insurance](https://data.bls.gov/timeseries/CUUR0000SETE), [BLS CPI motor vehicle maintenance and repair](https://data.bls.gov/timeseries/CUUR0000SETD), [BLS CPS median usual weekly earnings](https://data.bls.gov/timeseries/LES1252881500), [BLS CPI all items](https://data.bls.gov/timeseries/CUUR0000SA0).",
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "This article covered the same subject as our car insurance price article, which has the current figures.",
+    },
   },
   {
     id: "sports-admissions-cpi-versus-median-weekly-earnings-2026",
     slug: "sports-admissions-cpi-versus-median-weekly-earnings-2026",
     title:
-      "Sports Ticket Prices Trail Median Wages by 27 Index Points",
+      "Charted: Typical Pay Rose Faster Than Sports Ticket Prices From 2019 to 2024",
     excerpt:
-      "On a 2019=100 scale, BLS admissions to sporting events sit at 110 in 2026Q2 while median usual weekly earnings print 137. Gate CPI has not outrun the typical paycheck — it lags by 27 points.",
+      "Admission to sporting events rose 13.7% while median weekly pay rose 26.4%.",
     category: "Economics",
     themeId: "sports-admissions-cpi",
     imageUrl:
-      "/images/economics-sports-admissions-cpi-versus-median-weekly-earnings-2026-hero.png",
+      "/images/economics-sports-admissions-cpi-versus-median-weekly-earnings-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic hero with amber ticket stub and teal wage trail, sports index at 110 trailing wages at 137 on a 2019=100 scale",
+      "Line chart of sports admission prices against consumer prices and weekly pay",
     publishedAt: "2026-08-26T21:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "sports-admissions-cpi-versus-median-weekly-earnings-2026",
     layout: "default",
-    content: `The brief that opens this file asks whether sports-admissions CPI has run *ahead* of median usual weekly earnings since 2019. The Bureau of Labor Statistics answer, as of **2026Q2**, is the opposite: admissions to sporting events sit at **109.9** on a 2019 = 100 scale, while seasonally adjusted median usual weekly earnings of full-time wage and salary workers sit at **137.2**. That is a **−27.3** index-point gap. Broad all-items CPI-U lands at **130.7** on the same rebase — so gate prices have also trailed *average* inflation, not only paychecks.
+    content: `From 2019 to 2024, the price of admission to U.S. sporting events rose **13.7%**. Median weekly pay for full-time workers rose **26.4%**.
 
-The dashboard above races those three series, then opens a gap waterline, a ticket-burden path, a seasonal radar, a wage-versus-sports scatter, and a two-point slope from 2019 averages to the latest quarter. The story is not that tickets feel cheap in cash terms. It is that **paychecks and the overall price level have outrun this particular CPI stratum** for most of the post-2019 window.
+## Tickets, prices and pay
 
-## How the race is scored
+| Year, 2019 = 100 | Sports admissions | All consumer prices | Typical weekly pay |
+| --- | ---: | ---: | ---: |
+| 2019 | 100.0 | 100.0 | 100.0 |
+| 2020 | 104.3 | 101.2 | 107.3 |
+| 2021 | 98.1 | 106.0 | 108.8 |
+| 2022 | 95.8 | 114.5 | 115.4 |
+| 2023 | 103.7 | 119.2 | 121.7 |
+| 2024 | 113.7 | 122.7 | 126.4 |
 
-Every series is rebased to its **2019 calendar-year average = 100**. Sports admissions use CPI-U item **CUUR0000SS62032** (admission to sporting events, U.S. city average, not seasonally adjusted). All-items CPI-U uses **CUUR0000SA0**. Wages use CPS **LES1252881500** — median usual weekly earnings for full-time wage and salary workers, seasonally adjusted, published as quarterly dollars and then indexed. The 2019 wage base is **$917** per week; **2026Q2** prints **$1,258**.
+The 2020 ticket figure covers January to June only. Prices for the second half of that year were not published.
 
-A sports reading of 110 means the admissions item basket costs about **10%** more than in 2019 on average. A wage reading of 137 means the median full-time weekly check is about **37%** higher. The **gap** is sports index minus wage index in percentage points. The **ticket-burden** index is sports ÷ wages × 100, still anchored at 2019 = 100 — a compact way to ask whether a typical paycheck buys more or less gate access than it did at the starting line.
+## Since 2024
 
-Indexing is a storytelling choice, not a claim that households buy only tickets or that every metro prices baseball and hockey the same way. It does put a volatile entertainment stratum and a labor-market median on a common language.
+Admission prices fell 1.1% in the 12 months to July 2025 and rose 2.1% in the 12 months to July 2026. Applying both changes to July 2024 puts July 2026 about **11%** above the 2019 average. That is our estimate, and this price series swings widely from month to month. We had no official pay figure after 2024 to set beside it.
 
-## Venue shutdowns, then a soft reopen
+The index covers admission prices as the Bureau of Labor Statistics samples them. It is not the price of a seat at any particular team's games.
 
-Sports admissions are not a smooth series. **July–December 2020** months are unpublished for CUUR0000SS62032 as stadiums and arenas closed or operated without normal paid attendance — so 2020 annual averages here use **first-half months only**. Through those H1 prints the sports index was still near **104**, roughly in line with wages near **107**.
+## Sources
 
-**2021** and **2022** tell a quieter story than headline inflation. Annual sports admissions averaged **98.1** and **95.8** respectively — *below* the 2019 starting line — while wages climbed to **108.8** and **115.4** and all-items CPI pushed to **106** and **114.5**. Dynamic pricing, empty-seat promotions, and composition of which events BLS sampled can all pull an item index down even when a playoff ticket in a sold-out building feels dear. The measured national admissions stratum simply did not track the 2021–22 CPI spike the way food, energy, and shelter did.
+U.S. Bureau of Labor Statistics through [DBnomics](https://api.db.nomics.world/v22/series?series_ids=BLS/cu/CUUR0000SS62032,BLS/cu/CUUR0000SA0,BLS/le/LES1252881500&observations=1). CPI releases for [July 2025](https://fedprimerate.com/docs/CPI/Fed-Prime-Rate--Inflation--Consumer-Price-Index-CPI--JULY--2025.pdf) and [July 2026](https://fedprimerate.com/docs/CPI/Fed-Prime-Rate--Inflation--Consumer-Price-Index-CPI--JULY--2026.pdf), in copies hosted by fedprimerate.com.
 
-By **2023** sports recovered to **103.7** annual average — back above 100 — but wages were already at **121.7**. The quarterly gap trough sits near **−27.5** points in **2023Q2**. That is the deepest “tickets behind paychecks” reading in the sample before the 2026 soft patch.
-
-## The 2024–26 rebound that still lost the race
-
-**2024** is the best year for sports admissions on this rebase: annual average **113.7**, with autumn months pushing the raw index into the high 260s and low 270s (December 1997 = 100 on BLS’s native scale). Wages averaged **126.4**. The gap narrowed to about **−13** points on annual averages — still negative, but less lopsided than 2022.
-
-**2025** opened with a sharp seasonal spike. March 2025 sports YoY hit roughly **+26%**, and the monthly index briefly cleared **130** on the 2019 scale. That print is real in the CPI file; it is also the kind of within-year pulse a radar chart is built for. By mid-year the index cooled, and the October 2025 cell is missing because of the federal appropriations lapse. Using the published months, 2025 still averages only about **116** for sports against wages near **132**.
-
-**2026Q1** briefly lifted sports to **116.3** while wages sat at **134.5**. **2026Q2** then slipped to **109.9** against wages at **137.2** — reopening a **−27.3** point gap, essentially matching the 2023 trough. Year-to-date 2026 (sports through July, wages through Q2) averages near **113** for tickets and **136** for pay. The headline is stable across windows: **admissions have not led wages**.
-
-## What admissions to sporting events actually counts
-
-CPI item indexes are **price indexes**, not posted face values for a specific seat. BLS field staff sample admission prices across the sporting-events stratum in the CPI market basket — professional and amateur events as the survey design captures them — and construct an index with a December 1997 = 100 native base. Rebasing to 2019 does not change month-to-month percent changes; it only resets the storytelling zero.
-
-That means the series can move when the mix of sampled events changes, when fees are bundled differently, or when promotions dominate a collection period. It is **not** a futures curve for NFL secondary-market seats, not an arena-naming-rights index, and not a measure of concession or parking inflation (those live elsewhere in CPI). Treat CUUR0000SS62032 as the Bureau’s best national read on *getting through the gate*, not on the full night-out bill.
-
-Median usual weekly earnings are likewise a specific object. CPS asks full-time wage and salary workers for usual weekly pay before taxes; BLS publishes the median. Composition shifts — who holds full-time jobs — can move the median even when no individual’s pay changes. Self-employed workers and many part-timers are out of scope. For a typical-paycheck-versus-typical-gate story, it remains a cleaner anchor than average hourly earnings of production workers, but it is still not household income.
-
-## Ticket minutes — burden math
-
-Define **ticket burden** as sports index ÷ wage index × 100. At 2019 the ratio is 100 by construction. By **2026Q2** it prints **80.1**: covering the admissions stratum takes about **20% fewer** wage-index units than at the starting line. Annual burden bottoms near **83** in 2022 and again in the 2026 YTD window, with a partial recovery toward **90** in 2024 when gate prices firmed faster than pay for a stretch.
-
-One useful translation: if a median worker’s paycheck and the admissions basket both started at 100 tokens in 2019, the worker now has 137 tokens of pay and faces a 110-token gate. The *relative* price of admission fell even though the *absolute* index rose. Households that buy many tickets in expensive metros may still feel squeezed; the national relative-price race says wages won.
-
-## Annual path — indexes at a glance
-
-| Year | Sports | Wages | All-items | Sports−wages | Burden |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| 2019 | 100.0 | 100.0 | 100.0 | 0.0 | 100.0 |
-| 2020* | 104.3 | 107.3 | 101.2 | −3.0 | 97.2 |
-| 2021 | 98.1 | 108.8 | 106.0 | −10.6 | 90.2 |
-| 2022 | 95.8 | 115.4 | 114.5 | −19.6 | 83.0 |
-| 2023 | 103.7 | 121.7 | 119.2 | −18.0 | 85.2 |
-| 2024 | 113.7 | 126.4 | 122.7 | −12.7 | 89.9 |
-| 2025† | 116.2 | 131.9 | 125.9 | −15.7 | 88.1 |
-| 2026‡ | 112.8 | 135.8 | 129.5 | −23.0 | 83.1 |
-
-\*2020 sports average uses January–June only (later months unpublished). †2025 omits the missing October CPI cell. ‡2026 sports through July; wages through Q2. Gaps and burdens use annual averages of the underlying quarterly or monthly constructs described above.
-
-## Caveats — what this gap is not
-
-Several limits keep the print honest. **First**, CPI admissions are a national urban average; a single city’s playoff premium can diverge sharply from the U.S. city average. **Second**, mid-2020 holes and the October 2025 missing cell thin the sample — quarterly CPI averages use whatever months BLS published. **Third**, median weekly earnings embed labor-force composition; pandemic employment shifts inflated the median in 2020 even as many workers lost hours. **Fourth**, seasonal spikes (early 2025) can dominate a monthly YoY without rewriting the multi-year gap. **Fifth**, 2019 is a convenient base, not a structural equilibrium — choosing 2015 or 2021 would change levels but not the fact that wages and all-items have outpaced this stratum since the reopen. **Sixth**, this is not a welfare score for fans, teams, or cities; it is a relative-price race between one CPI item and one CPS earnings median.
-
-None of those caveats flip the sign. On the shared 2019 = 100 scale, **sports-admissions CPI has run behind median weekly earnings — by roughly twenty-seven points at the latest quarter**.
-
-## What to watch next
-
-Three checkpoints keep the dashboard current. Watch whether autumn 2026 admissions months revisit the 2024 high-260s on BLS’s native scale — that would lift the sports index without requiring wage growth to stall. Watch the next CPS usual-weekly-earnings release for whether the wage index keeps clearing 137. And watch whether all-items CPI continues to sit between the two: a world where tickets stay soft while broad inflation and pay climb is a different relative-price regime than 2022’s across-the-board spike.
-
-For a one-line desk note: **sports admissions at 110, wages at 137, all-items at 131 — same 2019 starting line, and the gate is the laggard.**
-`,
+**Corrected December 23, 2026:** an earlier version led with 2026 figures that we could not trace to a source.`,
   },
   {
     id: "us-caffeine-drink-disappearance-versus-beverage-cpi-2026",
@@ -2847,88 +2590,50 @@ If the mental model is “Americans drank ever more caffeine drinks while prices
     id: "coffee-and-carbonated-drink-cpi-versus-typical-wages-2026",
     slug: "coffee-and-carbonated-drink-cpi-versus-typical-wages-2026",
     title:
-      "Coffee Ran 19 Points Ahead of Median Wages — Soda Still Trails Them",
+      "Charted: Soft Drink Prices Rose Faster Than Typical Pay From 2019 to 2024",
     excerpt:
-      "Since 2019, BLS coffee CPI has climbed to 156 on a wage index of 137 (2019=100). Carbonated drinks sit at 124 — cheaper relative to paychecks even after the inflation spike.",
+      "Carbonated drinks rose 35% and median weekly pay 26%. Coffee was behind pay in 2024, then jumped in 2025.",
     category: "Food & Agriculture",
     themeId: "caffeine-beverage-cpi",
     imageUrl:
-      "/images/food-and-agriculture-coffee-and-carbonated-drink-cpi-versus-typical-wages-2026-hero.png",
+      "/images/food-agriculture-coffee-and-carbonated-drink-cpi-versus-typical-wages-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic hero with coffee cup and soda glass silhouettes, amber coffee index line racing above a green wage trail, bold COFFEE 156 and WAGES 137 callouts",
+      "Line chart of soft drink and coffee prices against median weekly pay",
     publishedAt: "2026-08-26T20:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "coffee-and-carbonated-drink-cpi-versus-typical-wages-2026",
     layout: "default",
-    content: `Grocery aisles have two caffeine stories that stopped moving together. On a 2019 = 100 scale, the Bureau of Labor Statistics **coffee** item index sits at **156.3** in 2026Q2. The same quarter's **median usual weekly earnings** for full-time wage and salary workers land at **137.2**. That is a **+19.1** index-point gap — coffee prices have outrun the typical paycheck by nearly a fifth of the 2019 baseline. **Carbonated drinks**, by contrast, print **123.9**: still up almost a quarter since 2019, but **13.3** points *behind* wages. The dashboard above races those series together, then switches to wage gaps, wage-burden ratios, YoY heat, and annual bars.
+    content: `From 2019 to 2024, U.S. prices for carbonated soft drinks rose **35%**. Median weekly pay for full-time workers rose **26%**, and coffee prices **22%**.
 
-The headline is not that everything got expensive. All-items CPI-U is only at **130.7** on the same rebase. Coffee alone cleared both the wage line and the broad inflation line — and it did most of the relative damage in **2025–26**, after years of tracking pay more closely.
+## Prices and pay, 2019 to 2024
 
-## The race in one picture
+| Year | Soft drinks | Coffee | All consumer prices | Median weekly pay |
+| --- | ---: | ---: | ---: | ---: |
+| 2019 | 100.0 | 100.0 | 100.0 | 100.0 |
+| 2020 | 105.6 | 100.5 | 101.2 | 107.3 |
+| 2021 | 109.7 | 103.1 | 106.0 | 108.8 |
+| 2022 | 121.3 | 117.9 | 114.5 | 115.4 |
+| 2023 | 130.7 | 122.8 | 119.2 | 121.7 |
+| 2024 | 134.8 | 121.7 | 122.7 | 126.5 |
 
-Rebase every series to its **2019 calendar-year average**. Coffee uses CPI-U series **CUUR0000SEFP01**. Carbonated drinks use **CUUR0000SEFW01**. Wages use CPS **LES1252881500** (median usual weekly earnings, full-time wage and salary workers). All-items CPI-U (**CUUR0000SA0**) is the background rhythm, not the punchline.
+All columns are annual averages with 2019 set to 100. Pay is the average of the four quarterly medians, not seasonally adjusted.
 
-Through **2021**, coffee and soda both trailed wages on that scale — pandemic-era composition effects pushed the median paycheck index up even while beverage shelves looked relatively calm. **2022** briefly put coffee above wages as commodity and retail prices jumped, then **2023–24** cooled: coffee's annual average even dipped slightly in 2024 while wages kept grinding higher. The split reopened hard in **2025**, when coffee's twelve-month change peaked near **+21%** in August, and widened further into **2026Q2**.
+## What happened next
 
-Soda never staged that second act. Its path is a slow grind under the wage line — higher than 2019, lower than pay growth, and quieter than the coffee scare that dominated food-price headlines.
+| 12 months to | Soft drinks | Coffee | All consumer prices |
+| --- | ---: | ---: | ---: |
+| July 2025 | +1.4% | +14.5% | +2.7% |
+| July 2026 | +3.0% | +10.3% | +3.4% |
+| November 2026 | +5.4% | +2.5% | +3.7% |
 
-## What the indexes actually measure
+Coffee, which was behind pay in 2024, rose quickly in 2025 and slowed by late 2026. We did not compare pay for 2025 or 2026.
 
-CPI item indexes are **price indexes**, not sticker prices for a particular bag or can. Coffee covers the coffee item stratum in the CPI market basket (ground, whole bean, and related retail coffee as BLS samples it). Carbonated drinks cover soft drinks in the same survey design. Neither series is a futures price, an import unit value, or a café latte ticket — though bean markets and retail promotions feed into what field staff observe.
+## Sources
 
-Median usual weekly earnings are also not a wage bill. CPS asks full-time wage and salary workers for their usual weekly pay before taxes; BLS publishes the median. That is a better “typical paycheck” than average hourly earnings for this story, but it still excludes the self-employed, many part-timers, and non-wage income. Composition shifts — who holds full-time jobs — can move the median even when no individual's pay changes.
+U.S. Bureau of Labor Statistics through DBnomics: price series for [carbonated drinks](https://db.nomics.world/BLS/cu/CUUR0000SEFN01) and [coffee](https://db.nomics.world/BLS/cu/CUUR0000SEFP01), and [median weekly earnings](https://db.nomics.world/BLS/le/LEU0252881500). CPI releases for [July 2025](https://fedprimerate.com/docs/CPI/Fed-Prime-Rate--Inflation--Consumer-Price-Index-CPI--JULY--2025.pdf), [July 2026](https://fedprimerate.com/docs/CPI/Fed-Prime-Rate--Inflation--Consumer-Price-Index-CPI--JULY--2026.pdf) and [November 2026](https://fedprimerate.com/docs/CPI/Fed-Prime-Rate--Inflation--Consumer-Price-Index-CPI--NOVEMBER--2026.pdf), in copies hosted by fedprimerate.com.
 
-Indexing both sides to 2019 puts them on a common percentage-point language. A coffee reading of 156 means the coffee item basket costs about **56%** more than in 2019 on average. A wage reading of 137 means the median full-time weekly check is about **37%** higher. The **gap** is arithmetic, not a claim that households buy only coffee.
-
-## Coffee's late surge
-
-Annual averages tell the pacing story cleanly. Coffee hovered near **100–103** in 2019–21, jumped to roughly **118** in 2022, plateaued near **122–123** in 2023, and actually eased toward **122** in 2024 while wages pushed toward **127**. That 2024 window is easy to miss in a single scary YoY print: coffee was briefly *cheaper relative to wages* than it had been at the 2022 peak.
-
-Then 2025–26 flipped the script. Incomplete 2025 quarters already average near **135** for coffee against wages near **131**; the first half of 2026 averages near **154** against wages near **136**. Monthly YoY for coffee hit **+20.8%** in **2025-08** and was still **+10.3%** in **2026-07**. All-items YoY in those months stayed near **3%**. The coffee move is a **relative-price** event, not a replay of 2022's broad inflation spike.
-
-Supply desks will cite weather in key origins, freight, and retail pass-through. This post does not adjudicate those channels. It only measures how far the BLS coffee stratum has run ahead of the CPS median check — and the answer, as of 2026Q2, is **nineteen index points**.
-
-## Why soda looks different
-
-Carbonated drinks rose too: from 100 in 2019 to about **111** in 2022, **116** in 2023, **120** in 2024, and **124** by 2026Q2. That is real money on the shelf. Relative to wages, though, the soda **gap stays negative** every year in the sample after 2019 — soda's index sits below the wage index. The wage-burden ratio (soda ÷ wages × 100) falls from 100 toward roughly **90** by 2026Q2: the same median worker needs about **10% fewer** wage-index units to cover the soda stratum than in 2019.
-
-That does not mean soda is “cheap” in cash terms. It means **paychecks outpaced soda CPI** over this window. Promotional intensity, private-label share, and packaging shifts can all dampen the measured index even when brand-name six-packs feel dear. Treat the soda line as a contrast case, not a lifestyle verdict.
-
-## Wage-burden arithmetic
-
-Define **wage burden** as beverage index ÷ wage index × 100, still anchored at 2019 = 100. Coffee burden ends 2026Q2 at **113.9**; soda burden at **90.3**. One way to read that: covering the coffee item basket takes about **14% more** of a median weekly check's growth path than it did in 2019, while soda takes about **10% less**.
-
-The burden series also shows *when* coffee hurt. Burden stayed near or below 100 through much of 2020–21 and again in 2024, then climbed through 2025 into 2026. Gap charts (beverage − wages) make the same point in index points: coffee's gap is **+19.1**; soda's is **−13.3**.
-
-Median weekly earnings themselves print **$1,258** in 2026Q2 versus a **$917** 2019 average — useful dollars for scale, but the index comparison remains the fair race because both sides move over time.
-
-## Annual path — indexes at a glance
-
-| Year | Coffee | Soda | Wages | All-items | Coffee−wages |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| 2019 | 100.0 | 100.0 | 100.0 | 100.0 | 0.0 |
-| 2020 | 100.5 | 103.5 | 107.3 | 101.2 | −6.9 |
-| 2021 | 103.1 | 105.3 | 108.8 | 106.0 | −5.7 |
-| 2022 | 117.9 | 110.5 | 115.4 | 114.4 | +2.5 |
-| 2023 | 122.8 | 116.3 | 121.6 | 119.2 | +1.1 |
-| 2024 | 121.7 | 119.7 | 126.5 | 122.7 | −4.8 |
-| 2025* | 135.2 | 120.8 | 131.3 | 125.7 | +3.9 |
-| 2026* | 153.9 | 123.3 | 135.8 | 129.4 | +18.1 |
-
-\\*2025 uses three published quarters (Q4 earnings and some CPI months disrupted by the 2025 appropriations lapse); 2026 uses H1 only. Gaps are annual averages of quarterly gaps.
-
-## Caveats — what this gap is not
-
-Several limits matter. **First**, CPI item indexes are national averages; local coffee and soda prices differ by metro, format, and brand. **Second**, median weekly earnings embed composition: when lower-paid workers exit full-time employment, the median can rise without a raise for those who remain. **Third**, October 2025 CPI cells are missing for these series; quarterly averages use remaining months, and 2025Q4 wages are unpublished in the extract used here. **Fourth**, indexing to 2019 is a storytelling choice — a 2015 or 2021 base would change levels but not the recent coffee–wage divergence. **Fifth**, this is not a welfare measure of caffeine consumption, café spending, or sugar taxes; it is a relative-price race between two BLS beverage strata and one CPS earnings median.
-
-None of those caveats erase the core print: **coffee CPI has run ahead of typical wages; carbonated-drink CPI has not.**
-
-## What to watch next
-
-Three releases keep the story honest. Watch whether coffee's YoY cools below high-single digits while the wage index keeps its recent pace — that would shrink the gap without requiring a coffee *deflation*. Watch whether soda's burden stays near 90 or mean-reverts if promo intensity fades. And watch the next full quarter of CPS medians after any remaining 2025 data gaps close, so the wage side of the race is not carrying a thin 2026 sample alone.
-
-For now the split is sharp enough for a one-line desk note: **coffee at 156, wages at 137, soda at 124 — same 2019 starting line, three different finishes.**
-`,
+**Corrected December 23, 2026:** an earlier version used the price series for beer and labeled it carbonated drinks. It said soft drink prices trailed pay. They rose faster.`,
   },
   {
     id: "nfip-repetitive-loss-properties-versus-policies-in-force-2026",
@@ -4081,121 +3786,68 @@ For readers scanning one headline: as of the last full GC-859 / PNNL commercial 
     id: "ntd-unlinked-trips-versus-2019-by-agency-size-2026",
     slug: "ntd-unlinked-trips-versus-2019-by-agency-size-2026",
     title:
-      "Transit UPT Index vs 2019: Mid-Size Agencies Near 88, Mega Urban Stuck Near 74",
+      "Charted: U.S. Transit Ridership Was 81% of Its 2019 Level in 2025",
     excerpt:
-      "U.S. unlinked passenger trips closed 2024 at about 79% of 2019. Bus leads rail by roughly 14 index points (86 vs 72), mid-size reporters median near 88, and only about 7% of the largest 150 agencies have fully recovered.",
+      "Buses recovered more than rail, 83.5% against 79.2%. Only 19 of the 150 largest agencies passed their 2019 ridership.",
     category: "Transport & Logistics",
     themeId: "transit-ridership-ntd",
     imageUrl:
-      "/images/transport-logistics-ntd-unlinked-trips-versus-2019-by-agency-size-2026-hero.png",
+      "/images/transport-logistics-ntd-unlinked-trips-versus-2019-by-agency-size-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic city corridor with illuminated metro train and bus, teal ridership recovery curve accents, Visual Capitalist-style transit editorial thumbnail",
+      "Bar chart of U.S. transit ridership by year as a share of 2019",
     publishedAt: "2026-08-26T07:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "ntd-unlinked-trips-versus-2019-by-agency-size-2026",
     layout: "default",
-    content: `Unlinked passenger trips — every boarding counted once, transfers counted again — are the Federal Transit Administration's workhorse ridership unit. When boards ask "are we back?", they almost always mean: how does calendar-year UPT compare with **2019**, the last full pre-pandemic year in the National Transit Database (NTD).
+    content: `U.S. transit agencies reported **81.3%** as many rides in 2025 as in 2019. Buses were at 83.5% and rail at 79.2%.
 
-The answer at the industry level is now stable enough to parse by **agency size** and **mode**. Drawing on FTA NTD annual and monthly ridership through **CY2024**, APTA's December 2024 mode recovery snapshot, and Census ACS commute shares for context, this desk finds a national UPT index near **79** (2019 = 100), a **bus–rail gap of about 14 points** (86 vs 72 as of December), and a size gradient that puts **mid-size and small urban** reporters closer to the baseline than **mega and large** systems that still dominate national totals.
+A ride here is an unlinked trip: one boarding. A journey with a transfer counts twice.
 
-The interactive dashboard above traces the national index path, median recovery by size band, a mode radar, an agency scatter of 2019 UPT against 2024 index, and ACS commute-share deltas for selected metros.
+## By mode
 
-## National UPT is near four-fifths of 2019 — not full recovery
+| Year, 2019 = 100 | All modes | Bus | Rail |
+| --- | ---: | ---: | ---: |
+| 2019 | 100.0 | 100.0 | 100.0 |
+| 2020 | 46.5 | 54.4 | 39.0 |
+| 2021 | 48.3 | 53.7 | 42.9 |
+| 2022 | 62.5 | 64.9 | 60.0 |
+| 2023 | 72.0 | 75.4 | 68.5 |
+| 2024 | 78.6 | 82.7 | 74.8 |
+| 2025 | 81.3 | 83.5 | 79.2 |
 
-FTA's 2024 National Transit Summaries and Trends put public-transit UPT near **7.6–7.7 billion** trips for the year — roughly a **10%** gain over 2023, and still short of the ~**9.9 billion** trips that anchored 2019. APTA's Ridership Trends dashboard framed year-end 2024 ridership around **79%** of the comparable 2019 period. Those two readings — annual NTD totals and APTA's same-period index — are close enough to treat **~79** as the working national UPT index for this piece.
+## By agency size
 
-Service did not shrink as much as ridership. Agencies operated on the order of **93–95%** of 2019 vehicle revenue miles while carrying closer to four-fifths of the trips. That wedge is the empty-seat problem in one chart: operators restored schedules faster than passengers returned to seats, especially on peak-oriented rail.
+| Agency size by 2019 rides | Agencies | Median 2025 level, 2019 = 100 |
+| --- | ---: | ---: |
+| Under 10 million trips | 396 | 80.8 |
+| 10 to 50 million | 60 | 80.3 |
+| 50 to 500 million | 27 | 75.2 |
 
-| Year | All-modes index | Bus index | Rail index | Demand-response index | UPT (approx. billions) |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| 2019 | 100 | 100 | 100 | 100 | 9.9 |
-| 2020 | 47 | 52 | 38 | 55 | 4.6 |
-| 2022 | 65 | 69 | 62 | 74 | 6.4 |
-| 2023 | 72 | 81 | 70 | 86 | 7.1 |
-| 2024 | 79 | 86 | 72 | 93 | 7.7 |
+New York City Transit, the only agency above 500 million rides in 2019, was at 87.1. Of the 150 largest agencies in 2019, 19 had more rides in 2025 than in 2019.
 
-The path is a classic pandemic V with a long right shoulder. The trough in 2020 cut rail harder than bus. The 2022–2024 climb favored bus and demand response; rail closed the year still near **70–72** of its 2019 level.
+## The ten largest agencies
 
-## Size bands matter more than the national average
+| Agency | 2019 rides, millions | 2025 level, 2019 = 100 |
+| --- | ---: | ---: |
+| New York City Transit | 3463 | 87.1 |
+| Chicago Transit Authority | 456 | 74.2 |
+| Los Angeles County Metropolitan Transportation Authority  | 374 | 82.6 |
+| Massachusetts Bay Transportation Authority | 366 | 76.5 |
+| Washington Metropolitan Area Transit Authority | 365 | 84.6 |
+| Southeastern Pennsylvania Transportation Authority | 310 | 70.5 |
+| New Jersey Transit Corporation | 268 | 83.8 |
+| City and County of San Francisco | 219 | 78.1 |
+| MTA Bus Company | 135 | 99.4 |
+| King County | 129 | 73.4 |
 
-National averages are pulled by a handful of very large urban reporters. Group full reporters by **2019 total UPT** and the recovery story splits:
+Size groups cover agencies with rides reported in both 2019 and 2025. The data include the Federal Transit Administration's adjustments and estimates.
 
-- **Mega urban (≥500M trips in 2019):** desk median index near **74**. These systems — New York City Transit foremost — still carry a large share of national UPT, so their incomplete recovery anchors the industry total.
-- **Large urban (50–500M):** median near **78**, with a wide band from rail-heavy underperformers (BART-style indices in the mid-50s) to bus-leaning Sun Belt agencies in the mid-80s.
-- **Mid-size (10–50M):** median near **88** — closer to the baseline, and often bus-dominated.
-- **Small urban (<10M):** median near **92**, with a visible right tail of agencies that **exceeded** 2019 after fare-free experiments or route redesigns.
+## Source
 
-Put differently: the agencies closest to "back" are not the ones that move the national total. Mid-size and small systems can post 90–100+ indices while mega and large reporters still leave a **20–30 point** hole relative to 2019. That is why boardrooms in mid-size cities hear a different recovery story than congressional staffers reading the national NTD headline.
+Federal Transit Administration, [National Transit Database, monthly ridership](https://data.transportation.gov/resource/8bui-9xvu.json). Totals, groups and medians are our calculations.
 
-Among the largest ~150 agencies by 2019 UPT, only about **7%** have returned to or surpassed their pre-pandemic trip counts. The median change in that universe is on the order of **−22%**. Recovery is real; full restoration is rare.
-
-## Bus recovered faster than rail — not the other way around
-
-A common intuition after every downtown revival story is that "rail is coming back first." The NTD/APTA mode cut says the opposite for the national stack.
-
-As of **December 2024** versus December 2019 (APTA Policy Brief, May 2025):
-
-- **Demand response:** ~**93**
-- **Bus (all):** ~**86**
-- **Light rail / streetcar:** ~**76**
-- **Heavy rail:** ~**71**
-- **Commuter rail:** ~**70**
-- **All rail (aggregate):** ~**72**
-
-Bus leads the all-rail aggregate by roughly **14 index points**. Heavy and commuter rail — the modes most tied to central-business-district office peaks — remain the softest. Light rail sits in between. Demand response, which never depended on five-day office towers, is nearest to full recovery.
-
-Agency-level mode splits echo the national pattern. In the curated panel, **bus-heavy** systems (bus ≥70% of 2019 UPT) cluster higher on the scatter than **rail-heavy** peers at similar size. CTA, WMATA, MBTA, SEPTA, and BART all show rail indices below their bus indices where both are separable. LA Metro, Houston METRO, and Miami-Dade — more bus-weighted — sit closer to the mid-80s overall.
-
-Local exceptions exist. APTA notes that MBTA **commuter rail** has, at times, led heavy/light rail recovery in Boston. Those exceptions do not overturn the national ordering: for the United States as a whole, **bus recovered faster than rail**.
-
-## Hybrid work shows up in ACS commute shares
-
-UPT counts every trip — errands, school, weekends, tourists. ACS **means of transportation to work** isolates the commute. Comparing 2019 and 2023 ACS public-transportation commute shares for selected metros shows where the office-peak hole is largest:
-
-- **San Francisco–Oakland:** roughly **−5.8** percentage points
-- **New York–Newark:** about **−4.8** points (still the highest absolute transit-commute share)
-- **Washington and Chicago:** around **−3.3** points each
-- **Houston and Phoenix:** small absolute drops on already thin baselines
-- **Tucson:** a rare flat-to-up tick alongside fare-free bus ridership above 2019
-
-Commute-share declines do not map one-for-one onto UPT indices — non-work trips returned faster in many networks — but they help explain why rail-heavy mega systems lag. When Tuesday–Thursday office occupancy stays below 2019, peak rail loads stay soft even if weekend and midday bus ridership looks healthier.
-
-## What the curated agency panel shows
-
-The dashboard's 24-agency panel is a desk sample spanning size bands, not a census of every NTD reporter. Rounded UPT totals are aligned to published annual agency figures and urban-area summaries.
-
-Illustrative anchors:
-
-- **NYCT** near **79** — large enough to set the national tone, with bus ahead of subway.
-- **CTA** near **66**, with rail weaker than bus — a Midwest rail-commute story.
-- **LA Metro** near **83** on a bus-weighted network.
-- **BART** near **55** — almost pure heavy rail into soft office peaks.
-- **MARTA** near **57**; **Valley Metro** near **60** — large systems still far from baseline.
-- **Houston METRO** and **Miami-Dade** in the mid-**80s** — Sun Belt bus networks closer to 2019.
-- **GRTC (Richmond)**, **Sun Tran (Tucson)**, **DASH (Alexandria)**, and **CDTA (Albany)** at or above **100** — small and mid systems that crossed the line, often with fare policy or bus-only networks.
-
-Filter the scatter to **rail-heavy** and the cloud drops; filter to **bus-heavy** and it lifts. Filter to **small** and the recovered dots (green) appear. The national 79 is an average of very different recoveries.
-
-## Caveats and how to read the index
-
-Several measurement cautions apply:
-
-1. **Unlinked trips double-count transfers.** A bus-to-rail journey is two UPT. Networks that redesign for more transfers can raise UPT without raising linked journeys. Linked-trip series (where available) are a useful cross-check but are not the NTD headline.
-2. **Agency boundaries and purchased transportation** can shift year to year. Mergers, new modes, and reporting changes move UPT even when passenger behavior is flat.
-3. **Fare-free periods** (Richmond, Tucson, and others) boost measured trips; treat those indices as policy-affected, not pure demand recovery.
-4. **Size bands are desk constructs** based on 2019 UPT thresholds. FTA does not publish an official "mega / large / mid / small" recovery product; medians here are derived from public agency totals.
-5. **2024 annuals and APTA monthly indices** are close but not identical windows. This piece uses ~79 for the national story and APTA's December mode cut for bus-vs-rail.
-6. **ACS commute shares** lag (2023 vs 2019 here) and cover workers only — not students, tourists, or off-peak riders.
-
-None of those caveats erase the central pattern: **large urban reporters remain furthest from 2019**, **bus leads rail**, and **national recovery is still a fifth short of the pre-pandemic trip count**.
-
-## What boards and funders should take from the size split
-
-If capital and operating decisions are framed only against the national 79, mega and large systems look "almost there" when many are actually in the **mid-60s to mid-70s**, while mid-size systems near **88** can look average when they are already closer to replacement levels. Mode mix compounds the error: a rail-heavy large agency at 70 and a bus-heavy mid-size agency at 90 are not in the same recovery regime.
-
-For service planning, the empty-seat wedge (VRM restored faster than UPT) argues for **peak restructuring** on CBD rail before blanket headway restoration. For equity and essential-worker service, the bus lead is a reminder that midday and coverage routes carried more of the pandemic floor — and more of the rebound.
-
-The UPT index versus 2019 is not a verdict on transit's usefulness. It is a size-and-mode map of how far demand has come back. On that map, mid-size America is nearer home than the largest urban reporters — and the bus, not the train, has been the faster vehicle.`,
+**Rewritten December 23, 2026:** an earlier version gave wrong figures for the size groups and for many individual agencies.`,
     tags: [
       "NTD",
       "transit ridership",
@@ -4206,9 +3858,10 @@ The UPT index versus 2019 is not a verdict on transit's usefulness. It is a size
     ],
     format: "data-story",
     keyPoints: [
-      "National UPT ~79% of 2019 in 2024; ~7.7B trips vs ~9.9B baseline",
-      "Bus index ~86 vs rail ~72 (Dec 2024) — bus leads by ~14 points",
-      "Mid-size median ~88; mega urban median ~74; only ~7% of top 150 fully recovered",
+      "Transit rides in 2025 were 81.3% of the 2019 level",
+      "Bus: 83.5%. Rail: 79.2%",
+      "The median agency with 50 to 500 million rides was at 75.2",
+      "19 of the 150 largest agencies had more rides than in 2019",
     ],
   },
   {
@@ -4492,93 +4145,71 @@ U.S. Environmental Protection Agency, [AirData daily Air Quality Index files by 
     id: "library-operating-revenue-per-capita-by-state-2026",
     slug: "library-operating-revenue-per-capita-by-state-2026",
     title:
-      "Library Revenue Per Capita: 6.1× Gap From DC ($110) to Mississippi ($18) — Wider After 2020",
+      "Charted: Library Revenue per Person Differs Sixfold Between States",
     excerpt:
-      "IMLS PLS Table 8 puts FY 2022 operating revenue at $110.47 per person in D.C. versus $18.16 in Mississippi (6.08×). The dollar range widened from $69 in FY 2019 to $92 in FY 2022 even as the state mean rose to $48.95.",
+      "Colorado's public libraries took in $113.59 per person in fiscal 2024 and Mississippi's $18.36.",
     category: "Economics",
     themeId: "public-library-use",
     imageUrl:
-      "/images/economics-library-operating-revenue-per-capita-by-state-2026-hero.png",
+      "/images/economics-library-operating-revenue-per-capita-by-state-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic library stacks with a glowing teal unequal funding ladder hovering over a desk, Visual Capitalist-style data editorial",
+      "Bar chart of public library revenue per person by state",
     publishedAt: "2026-08-26T03:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "library-operating-revenue-per-capita-by-state-2026",
     layout: "default",
-    content: `Public libraries do not run on goodwill alone. They run on **operating revenue** — the annual stream of local, state, federal, and other dollars that pays for staff, hours, collections, and connectivity. The Institute of Museum and Library Services (IMLS) Public Libraries Survey (PLS) publishes that stream as **dollars per person** in the unduplicated legal service area. The question for this desk is not whether libraries are "funded." It is how wide the **per-capita operating-revenue gap** is across states, and whether that gap **widened after 2020**.
+    content: `Public libraries in **Colorado** took in **$113.59** of operating revenue per person served in fiscal 2024. In **Mississippi** the figure was **$18.36**. That is a **6.19-fold** difference.
 
-The interactive dashboard above reads IMLS Benchmarking **Table 8** for FY 2018–FY 2022. In FY 2022 the top jurisdiction (the District of Columbia) collected **$110.47** per person. Mississippi collected **$18.16**. That is a **6.08×** max/min ratio and a **$92.31** dollar range — both wider than FY 2019's **5.02×** and **$69.01**. The state mean rose from **$45.22** to **$48.95**, so the average library system had more money per resident. The tails moved farther apart at the same time.
+## Highest
 
-## What Table 8 actually counts
+| State | Fiscal 2024, US$ per person | Fiscal 2022 |
+| --- | ---: | ---: |
+| Colorado | 113.59 | 78.89 |
+| District of Columbia | 110.62 | 110.47 |
+| Ohio | 96.28 | 90.44 |
+| Illinois | 90.46 | 81.48 |
+| New York | 86.01 | 77.98 |
+| Oregon | 81.83 | 75.33 |
+| Indiana | 77.53 | 68.19 |
+| Kansas | 76.65 | 65.09 |
+| Washington | 76.1 | 70.73 |
+| Louisiana | 71.71 | 66.08 |
+| New Jersey | 70.96 | 62.54 |
+| Alaska | 68.36 | 56.99 |
 
-Table 8 is a state roll-up of public library **operating revenue**, not capital campaigns and not endowment corpus. Per-capita rates divide total operating income by the **unduplicated population of legal service areas** (IMLS element POPU_UND). State library agencies construct that unduplicated figure from the most recent jurisdiction population estimates they accept — typically Census-based counts for cities, counties, and districts that libraries legally serve. Territories are excluded from this desk's 51-jurisdiction panel (50 states + D.C.).
+## Lowest
 
-Revenue is split four ways in the table: **federal** (notably LSTA pass-through that arrives as income to local systems), **state**, **local**, and **other** (gifts, fines, fees, interest, grants booked as other). Local revenue dominates almost everywhere; Ohio is the structural exception, with state and local nearly co-equal. Hawaii's statewide system is almost entirely state-funded. Those mix differences matter when someone proposes a "national" library funding fix: most of the dollars are still municipal and county decisions.
+| State | Fiscal 2024, US$ per person | Fiscal 2022 |
+| --- | ---: | ---: |
+| Mississippi | 18.36 | 18.16 |
+| Georgia | 23.21 | 20.77 |
+| Tennessee | 24.74 | 22.5 |
+| Texas | 26.83 | 24.1 |
+| West Virginia | 27.08 | 24.28 |
+| Alabama | 27.36 | 24.75 |
+| Hawaii | 29.24 | 26.47 |
+| North Carolina | 29.82 | 27.1 |
+| Maryland | 31.48 | 52.94 |
+| Arizona | 35.03 | 31.87 |
+| Delaware | 36.06 | 35.27 |
+| Pennsylvania | 36.38 | 32.23 |
 
-Caveat: fiscal years are not calendar years. A library whose FY closed in June 2020 sits in a different PLS vintage than one that closed in December. Pandemic relief, delayed local settlements, and temporary closures can shift income across adjacent PLS years without a true permanent change in tax effort.
+Revenue per person rose in 50 of the 50 states and the District of Columbia between the two years, before adjusting for inflation.
 
-## The national mean rose — the tails rose faster
+Colorado rose unusually fast. Much of the increase was reported by two library systems, Denver Public Library and High Plains Library District.
 
-From FY 2018 to FY 2022 the cross-state mean climbed from **$44.12** to **$48.95**. The median tracked that rise (**$42.90** → **$47.36**). If you only watched the center, you would tell a story of gradual recovery and modest real gains.
+## Source
 
-The extremes tell a sharper story. The maximum rose from **$86.67** (FY 2018) to **$110.47** (FY 2022), driven by D.C.'s climb and by high Midwestern and Western peers. The minimum barely moved: Mississippi stayed near **$17–$18** until FY 2022's **$18.16**. Georgia (**$20.77**), Tennessee (**$22.50**), Texas (**$24.11**), and West Virginia (**$24.28**) fill out the bottom of the FY 2022 ladder. Ohio (**$90.44**), Illinois (**$81.48**), Colorado (**$78.89**), and New York (**$78.01**) sit just under D.C. at the top.
+Institute of Museum and Library Services, [Public Libraries Survey, fiscal 2024](https://www.imls.gov/sites/default/files/2026-06/pls_fy2024_csv.zip), and the fiscal 2022 file. State figures are total revenue divided by total population served, calculated by us.
 
-Forty-five of fifty-one jurisdictions posted higher per-capita revenue in FY 2022 than in FY 2019. Six posted declines, led by Alaska (**−$10.06**, −16.3%) and smaller drops in Minnesota, Hawaii, New York, Maryland, and Oregon. Gains were not uniform: D.C. (+$24.28), Colorado (+$17.15), Ohio (+$10.60), and Pennsylvania (+$8.35) pulled the upper half of the distribution upward even as several Southern states barely budged.
-
-## Did the gap widen after 2020?
-
-Yes — on the measures that matter for "how far is the top from the bottom."
-
-| Fiscal year | Max/min ratio | Dollar range | P90–P10 spread | State mean |
-| --- | ---: | ---: | ---: | ---: |
-| 2018 | 5.06× | $69.55 | $42.85 | $44.12 |
-| 2019 | 5.02× | $69.01 | $43.59 | $45.22 |
-| 2020 | 5.48× | $77.52 | $51.14 | $46.68 |
-| 2021 | 5.81× | $81.38 | $45.62 | $47.25 |
-| 2022 | 6.08× | $92.31 | $49.86 | $48.95 |
-
-The **max/min ratio** stepped up every year after FY 2019. The **dollar range** jumped in FY 2020 and kept climbing through FY 2022 — a **$23** widening versus FY 2019. The **P90–P10** band spiked in FY 2020 (**$51.14**), eased in FY 2021, then settled higher than the pre-pandemic level by FY 2022. That pattern is consistent with a shock year that stretched the middle of the distribution, followed by a recovery in which high-revenue jurisdictions added more dollars per person than low-revenue ones.
-
-Exclude D.C. and the picture softens but does not reverse. The states-only max/min ratio rose from **4.65×** (FY 2019) to **5.10×** (FY 2021) before easing to **4.98×** (FY 2022). The states-only dollar range still widened from **$62.66** to **$72.28**. Ohio versus Mississippi alone is nearly a **5×** gap. The District amplifies the headline; it does not invent it.
-
-## Local money still dominates the mix
-
-Stack the FY 2022 source mix and a second map appears. In most high-revenue states, **local** dollars are 80–95% of the total. Colorado's **$78.89** per person is almost entirely local (**$73.51**). Illinois looks similar. Ohio's **$90.44** is the policy counterexample: **$43.07** state and **$41.41** local — a deliberate state public-library fund architecture that places Ohio near the top without relying on local property wealth alone.
-
-At the bottom of the ladder, low totals are not usually "missing federal money." Federal per-capita lines are small everywhere (often under **$1–$2**). Mississippi's **$18.16** still has a local core; it is simply a thin core. Pennsylvania's large percentage gain (+35% from a low FY 2019 base) shows that states can move, but starting from **$23.88** still leaves PA mid-pack at **$32.23** in FY 2022.
-
-For equity debates, the mix panel is a warning label. Federal stimulus and LSTA can smooth edges. They do not erase a **$70+** local-and-state gap between the top and bottom of the state ladder.
-
-## Regional texture: South vs Midwest
-
-Regional means in FY 2022 put the **Midwest** and **Northeast** above the **West**, with the **South** lowest on average. That ranking is not destiny for every state — Maryland and Florida sit well above Mississippi and Georgia — but the within-South stretch is large, and the South's floor is the national floor. The Midwest's ceiling (Ohio, Illinois) and the West's climbers (Colorado, Oregon) pull the other regions' means up.
-
-Within-region max/min ratios also shifted. Regions that already contained both high and low peers saw those internal gaps persist or widen as high-revenue systems added dollars faster. The dashboard's region view pairs 2019 and 2022 means with those internal ratios so you can see whether a region's "average" is a cluster or a canyon.
-
-## Caveats and measurement edges
-
-Several limits belong next to every chart:
-
-1. **Legal service area ≠ state resident population.** People outside library districts, overlapping districts, and unduplication methods can move the denominator. Cross-state comparisons are best treated as ordered magnitudes, not precise welfare weights.
-2. **Operating revenue ≠ service quality.** Hours, wages, facility age, and digital licensing costs differ. A high per-capita state can still underfund rural branches; a low per-capita state can still run lean, high-use systems.
-3. **Nominal dollars.** Table 8 is not inflation-adjusted in the published benchmarking files used here. Part of the 2019–2022 mean increase is price level, not real purchasing power.
-4. **Closures and nonresponse.** IMLS notes that closed or temporarily closed libraries and nonresponding outlying areas are handled with documented exclusions and imputation rules; small states can move more from a few systems.
-5. **D.C. is a city-state.** Including it is correct for the published table; excluding it is useful for a states-only equity read. The dashboard toggle exists for that reason.
-
-## What the ladder implies for equity debates
-
-If the policy question is "did pandemic-era budgets compress state differences," the PLS answer through FY 2022 is **no**. The center rose. The top rose faster. The bottom barely moved. A resident of Mississippi's legal service areas still sees roughly **one-sixth** the operating revenue per person of a D.C. resident, and about **one-fifth** of an Ohio resident's.
-
-That does not prescribe a single remedy. Local tax bases, millage caps, state aid formulas, and collective-bargaining wage floors all sit underneath Table 8. It does prescribe honesty about the scale. A **$92** per-person range is not a rounding error, and the post-2020 path widened that range even while national averages looked healthier.
-
-Use the dashboard's gap-over-time view for the widening claim, the ladder for who sits where, the 2019→2022 scatter for who broke above the no-change diagonal, the source mix for who pays, and the delta board for who moved. The numbers are disclosed IMLS state rows; the spread metrics are desk math on those rows — transparent, and large enough that small methodological quibbles do not erase the gap.
-`,
+**Corrected December 23, 2026:** an earlier version used fiscal 2022 as the latest year although newer files were out.`,
     format: "data-story",
     keyPoints: [
-      "FY 2022 max/min ratio 6.08× ($110.47 DC vs $18.16 MS); range $92.31",
-      "Dollar range widened from $69 (FY 2019) to $92 (FY 2022) after 2020",
-      "State mean $45.22 → $48.95; 45 jurisdictions up, 6 down vs FY 2019",
-      "Ohio $90.44 leads states; local revenue dominates most high-revenue peers",
+      "Colorado: $113.59 per person in fiscal 2024",
+      "Mississippi: $18.36 per person",
+      "The gap is 6.19-fold",
+      "Revenue per person rose in 50 of 51 states and DC since fiscal 2022",
     ],
   },
   {
@@ -4699,91 +4330,75 @@ Denver's remaining figure is the utility's own estimate. The last column assumes
     id: "nces-public-enrollment-change-by-state-2026",
     slug: "nces-public-enrollment-change-by-state-2026",
     title:
-      "Public K–12 Enrollment Fell 2.8% Since 2019 — West Virginia Lost 8.1%",
+      "Charted: Public School Enrollment Fell 2.8% From 2019 to 2024",
     excerpt:
-      "NCES CCD fall 2024 totals show U.S. public enrollment 2.8% below fall 2019. Twenty-one states fell more than 4%; West Virginia (−8.1%), Hawaii (−7.7%), and New Hampshire (−7.4%) lead the losses. The West region is down 4.8%.",
+      "Almost all of the net drop came in fall 2020. West Virginia had the steepest decline, 8.1%.",
     category: "Economics",
     themeId: "k12-enrollment-shift",
     imageUrl:
-      "/images/economics-nces-public-enrollment-change-by-state-2026-hero.png",
+      "/images/economics-nces-public-enrollment-change-by-state-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic U.S. map silhouette with descending amber and rose enrollment arrows and soft teal percent-change curves, Visual Capitalist-style education data editorial",
+      "Bar chart of the largest state declines in public school enrollment",
     publishedAt: "2026-08-26T04:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "nces-public-enrollment-change-by-state-2026",
     layout: "default",
-    content: `Fall 2019 was the last full pre-pandemic count of U.S. public elementary and secondary enrollment. Fall 2024 is the latest Common Core of Data (CCD) year published in the Digest of Education Statistics. Between those two Septembers, the national headcount moved from **50.80 million** to **49.39 million** — a **−2.8%** decline that looks modest until you open the state ladder.
+    content: `U.S. public schools had **49,387,403** students in fall 2024, **2.8% fewer** than in fall 2019. Almost all of that net drop happened in one year: enrollment fell 2.8% in fall 2020 and was about the same in fall 2024.
 
-The interactive dashboard above ranks states by percent change, traces the national path year by year, compares enrollment losses with Census school-age (5–17) population, and groups jurisdictions into loss bands. The core question is simple: **which states lost the largest share of public K–12 enrollment from 2019 to the latest NCES year?** The answer is not a single coastal story. It is a stack of Appalachian, Mountain West, Northeast, and Deep South declines that outran the national average by several percentage points.
+## The national count
 
-## What CCD enrollment actually counts
+| Fall | Students, millions |
+| --- | ---: |
+| 2019 | 50.8 |
+| 2020 | 49.37 |
+| 2021 | 49.43 |
+| 2022 | 49.62 |
+| 2023 | 49.52 |
+| 2024 | 49.39 |
 
-The NCES Common Core of Data State Nonfiscal Survey tallies students enrolled in public elementary and secondary schools — including public charter schools — in the 50 states and the District of Columbia. Digest Table 203.20 republishes those fall counts for selected years through fall 2024 (table prepared March 2026). Region rows follow Census 2020 region definitions.
+## Largest declines, 2019 to 2024
 
-Two measurement details matter for percent-change work. First, some years carry footnotes for **imputed prekindergarten** where states did not report PK; those imputations keep national and large-state totals comparable but can nudge small shares. Second, CCD is a **public-system census**, not a full accounting of where children learn. Private-school enrollment and homeschooling sit outside these totals. A state can lose public seats because families leave the jurisdiction, because birth cohorts shrink, or because children remain in-state but exit the public sector. Percent change in CCD counts alone cannot separate those channels.
+| State | Change, % |
+| --- | ---: |
+| West Virginia | -8.1 |
+| Hawaii | -7.7 |
+| New Hampshire | -7.4 |
+| Mississippi | -7.3 |
+| New Mexico | -7.3 |
+| Maine | -7.2 |
+| Oregon | -6.6 |
+| Vermont | -6.2 |
+| Louisiana | -6.1 |
+| New York | -6.1 |
+| Wisconsin | -5.8 |
+| California | -5.6 |
 
-Caveat: year-over-year noise is real in small states. A one-year swing of a few hundred students can move Vermont or Wyoming's percentage more than the same absolute change would move Texas. Multi-year spans (2019–24) dampen that noise; the 2023–24 column in the Digest is useful for spotting fresh acceleration, not for ranking long-run loss.
+## Largest gains
 
-## The national path: a cliff, a partial rebound, then drift
+| State | Change, % |
+| --- | ---: |
+| District of Columbia | 4.8 |
+| North Dakota | 3.1 |
+| Delaware | 1.6 |
+| Idaho | 1.5 |
+| South Carolina | 1.3 |
+| Texas | 0.9 |
+| Alabama | 0.9 |
+| South Dakota | 0.8 |
+| Nebraska | 0.2 |
 
-Index fall 2019 enrollment at 100. Fall 2020 lands near **97.2** — the sharp pandemic drop. Fall 2021 and 2022 claw back slightly (97.3, then 97.7). Fall 2023 and 2024 ease again to **97.5** and **97.2**. In headcount terms: **49.37M → 49.43M → 49.62M → 49.52M → 49.39M**. The country never recovered the 2019 level. The latest year is essentially back at the 2020 trough on an index basis, even though the intervening years looked like a rebound narrative.
+Of the 50 states and the District of Columbia, 40 had fewer students than in 2019 and 9 had more.
 
-That path is why a 2019 baseline still matters in 2026 reporting. Measuring only from the pandemic bottom flatters recovery. Measuring from the last full pre-COVID fall asks whether public systems have restored their prior footprint. They have not.
+## Is it just fewer children?
 
-## Which states lost the largest share?
+From 2020 to 2024, the Census Bureau's estimate of children aged 5 to 17 fell 0.8%, while public enrollment was flat. We can't make the same comparison from 2019, because the population estimates before and after 2020 are built on different bases.
 
-Sorted by fall 2019–24 percent change, the steepest losses among the 50 states and D.C. are:
+## Sources
 
-| Rank | State | Fall 2019 | Fall 2024 | % change |
-| --- | --- | ---: | ---: | ---: |
-| 1 | West Virginia | 263,486 | 242,155 | −8.1% |
-| 2 | Hawaii | 181,088 | 167,071 | −7.7% |
-| 3 | New Hampshire | 177,351 | 164,153 | −7.4% |
-| 4 | Mississippi | 466,002 | 431,864 | −7.3% |
-| 4 | New Mexico | 331,206 | 307,110 | −7.3% |
-| 6 | Maine | 180,291 | 167,309 | −7.2% |
-| 7 | Oregon | 610,648 | 570,233 | −6.6% |
-| 8 | Vermont | 86,759 | 81,398 | −6.2% |
-| 9 | Louisiana | 710,439 | 666,840 | −6.1% |
-| 9 | New York | 2,692,589 | 2,527,258 | −6.1% |
+National Center for Education Statistics, [Digest of Education Statistics, table 203.20](https://nces.ed.gov/programs/digest/d25/tables/dt25_203.20.asp). U.S. Census Bureau, [population by single year of age, vintage 2024](https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/state/asrh/sc-est2024-agesex-civ.csv), civilian population. Changes are our calculations.
 
-**Twenty-one** jurisdictions fell more than 4%. **Seventeen** sit in the deep-loss band (≤ −5%). California (−5.6%), Illinois (−5.2%), Colorado (−5.3%), Wisconsin (−5.8%), and Rhode Island (−5.3%) join the list with much larger absolute seats at risk. New York's −6.1% is roughly **165,000** fewer public students than in 2019 — a district-scale loss wrapped inside a single state percentage.
-
-Only **nine** jurisdictions posted positive percent change over the span. Just two cleared a clean +2% gain: the **District of Columbia (+4.8%)** and **North Dakota (+3.1%)**. Delaware, Idaho, South Carolina, Alabama, Texas, South Dakota, and Nebraska fill out the thin gain list at smaller margins. Florida and Utah round to **0.0%** in the Digest's published percent-change column — flat in percentage terms despite enormous absolute bases.
-
-## Regions tell different stories
-
-Digest region aggregates compress fifty-one local markets into four Census regions:
-
-- **West: −4.8%** (12.45M → 11.85M)
-- **Northeast: −4.1%** (7.91M → 7.59M)
-- **Midwest: −3.1%** (10.44M → 10.12M)
-- **South: −0.8%** (20.00M → 19.83M)
-
-The South still holds the largest public enrollment pile and the shallowest multi-year percent decline. That does not mean Southern states were immune — Mississippi, Louisiana, West Virginia (Census South), and Kentucky all post deep losses — but Texas (+0.9%), Florida (~0%), and several Sun Belt peers offset enough of the drag to keep the region near flat. The West's −4.8% combines California's large absolute drop with Oregon, Hawaii, New Mexico, Colorado, and Arizona (−4.2%).
-
-The latest year-over-year column (2023–24) is quieter nationally (−0.3%) but loud in a few places. Louisiana's **−5.8%** single-year move is an outlier that deserves local reading of reporting changes, disasters, and sector shifts rather than a smooth demographic story. Maine (−3.0%) and West Virginia (−1.9%) also show fresh erosion on top of already deep multi-year losses.
-
-## Enrollment versus school-age population
-
-Public enrollment can fall because there are fewer school-age children, or because a smaller share of those children enroll in public schools. Census Bureau estimates of the resident population ages 5–17, republished in Digest Table 101.40, give a blunt second series through 2022 (in thousands). Nationally, school-age population moved from about **53.5 million** in 2019 to **53.9 million** in 2022 — a slight **+0.7%** — while public enrollment over a longer 2019–24 window fell **2.8%**. The levels are not synchronized to the same end year, so the comparison is directional: demography alone does not explain the CCD decline.
-
-The dashboard's scatter plots each state's enrollment percent change (2019–24) against its school-age percent change (2019–22). Points below the horizontal axis lost public seats; points left of the vertical axis lost school-age population. The **gap** series subtracts school-age percent change from enrollment percent change. Large negative gaps — West Virginia, Hawaii, New Hampshire, Oregon, Mississippi, Maine — mark places where public headcount fell faster than the nearby school-age estimate. Positive or small gaps (Idaho, North Dakota, D.C., South Carolina) mark places where enrollment held up relative to the child population signal.
-
-Caveat: school-age population is not identical to the public-school catchment. Private schools, homeschooling, cross-border commuting, and grade-span differences all sit between Census ages 5–17 and CCD PK–12. Treat the gap as a screening tool for **enrollment intensity**, not as a causal decomposition.
-
-## Why the losses matter for budgets and capacity
-
-State aid formulas, local property-tax bases, and facility plans still assume enrollment is either growing or mean-reverting. A persistent −5% to −8% public footprint changes the arithmetic of per-pupil allocations, bond capacity, and teacher pipelines even when total state population is stable. Large absolute losers (California, New York, Illinois) reshape urban district finances; high-percentage losers in smaller states (West Virginia, Hawaii, New Hampshire, Vermont, Maine) reshape the viability of sparse rural networks.
-
-The band mix in the dashboard is the policy map in one chart: **17** deep-loss states, **12** moderate-loss, **20** near-flat, and only **2** clear gainers at the ≥ +2% threshold. Most of America is not "recovering to 2019." Most of America is either still down or barely even — with a thin set of gainers that cannot offset the national −1.4 million student gap.
-
-## Reading the latest year without rewriting the decade
-
-Fall 2023 to fall 2024 was nearly flat nationally (−0.3%). That fact is true and incomplete. Stabilization after a cliff is not restoration. States that continue to print −1% to −3% annual declines on top of deep multi-year losses are compounding. States that bounce year to year around zero may be finished adjusting — or may simply be between demographic waves.
-
-For analysts, the durable frame remains the **2019–24 percent change** ladder, checked against region aggregates and against school-age population where the Census series overlaps. For operators, the durable frame is headcount: how many seats, how many teachers, how many buildings relative to the last pre-pandemic fall. The CCD table answers both frames with the same numbers. The dashboard is how those numbers stop looking like a single national average.
-`,
+**Corrected December 23, 2026:** an earlier version compared enrollment with population estimates on two different bases and drew a conclusion the figures do not support.`,
   },
   {
     id: "usps-first-class-decline-versus-shipping-packages-2026",
@@ -5503,93 +5118,70 @@ U.S. Census Bureau, [Health Insurance Coverage by State: 2025](https://www2.cens
     id: "high-propensity-applications-vs-employer-firms-2026",
     slug: "high-propensity-applications-vs-employer-firms-2026",
     title:
-      "High-Propensity Applications vs Employer Firms: 4.4 Apps Per New Employer",
+      "Charted: Likely-Employer Business Applications Outnumbered New Employers 4.5 to 1",
     excerpt:
-      "For 2020–2022 application months, the U.S. filed 4.4 high-propensity EIN applications for every employer firm that formed within eight quarters — and the state map runs from 2.6 in South Dakota to 7.5 in Mississippi.",
+      "The ratio for 2020 to 2022 ranged from 2.87 in Idaho to 7.74 in Mississippi among 40 states.",
     category: "Economics",
     themeId: "business-formation-applications",
     imageUrl:
-      "/images/economics-high-propensity-applications-vs-employer-firms-2026-hero.png",
+      "/images/economics-high-propensity-applications-vs-employer-firms-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic illustration of amber business-application forms funneling into a smaller teal skyline of employer firms",
+      "Bar chart of business applications per new employer by state",
     publishedAt: "2026-08-25T15:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "high-propensity-applications-vs-employer-firms-2026",
     layout: "default",
-    content: `The EIN stampede after 2020 looked like a entrepreneurship renaissance. Census Business Formation Statistics (BFS) recorded a multi-year surge in business applications — including the high-propensity subset that historically turns into payroll employers at meaningful rates. The harder question is conversion: **how many of those “likely employer” filings became employing firms within the BFS eight-quarter window, and how does that intensity vary by state?**
+    content: `From 2020 through 2022, Americans filed **5,070,913** business applications that the Census Bureau rates as likely to lead to a payroll. **1,130,127** new employer businesses formed within two years of filing, counting all applications from those years. That is **4.49 likely-employer applications for each new employer**.
 
-This desk’s answer, using seasonally adjusted high-propensity applications (HBA) and spliced eight-quarter formations (BF8Q) for application months **2020–2022**, is blunt. Nationally, the United States filed about **4.4 high-propensity applications for every employer formation** attributed to those months — a **22.8%** BF8Q/HBA intensity proxy. That is softer than the ~**27%** HBA→employer transition Census CES research documented on pre-pandemic vintages. The state ladder is not a tight cluster around 4.4: it stretches from **2.6** apps per employer in South Dakota to **7.5** in Mississippi.
+This is a ratio, not a success rate. The new employers can come from any application, not only the likely ones.
 
-The interactive dashboard above walks the state ladder, the conversion proxy, the national dual path of HBA versus BF8Q, a volume scatter, Census-region bars, and the annual path of apps-per-employer against HBA’s share of all business applications. Toggle region filters and sort keys to stress-test the same cohort.
+## Where the ratio is highest
 
-## What “high-propensity” actually means
+| State | Likely-employer applications per new employer |
+| --- | ---: |
+| Mississippi | 7.74 |
+| Delaware | 6.72 |
+| Louisiana | 6.67 |
+| Georgia | 6.35 |
+| Maryland | 6.02 |
+| Florida | 5.96 |
+| Illinois | 5.64 |
+| Michigan | 5.13 |
+| New York | 5.08 |
+| Ohio | 5.07 |
+| Alabama | 4.7 |
+| Tennessee | 4.64 |
 
-BFS does not treat every EIN application as an employer-in-waiting. **Business Applications (BA)** are the broad pool of filings with business intent. Inside BA, **High-Propensity Business Applications (HBA)** flag characteristics on IRS Form SS-4 that historically correlate with payroll formation: corporate form, planned wages or hiring intent, and selected industry codes. Related cuts — applications with planned wages (WBA) and from corporations (CBA) — sit even closer to the employer margin.
+## Where it is lowest
 
-Census Center for Economic Studies work places the historical HBA transition near **27% within eight quarters**, versus roughly **4%** for non-HBA filings. That is why HBA is the right numerator for a “likely employer” story — and why raw BA counts alone overstate the entrepreneurship pulse.
+| State | Likely-employer applications per new employer |
+| --- | ---: |
+| Idaho | 2.87 |
+| Nebraska | 2.91 |
+| Oregon | 2.95 |
+| Montana | 2.98 |
+| Washington | 3.0 |
+| Utah | 3.16 |
+| Iowa | 3.23 |
+| Kansas | 3.52 |
+| Massachusetts | 3.59 |
+| California | 3.74 |
+| Minnesota | 3.82 |
+| Missouri | 3.83 |
 
-Two definitional updates matter for 2026 readers. The January 2026 BFS annual update restated HBA after excluding internet-sales-associated applications from the high-propensity and corporation series, and it refreshed formation splices against Business Dynamics Statistics. The series on FRED that power this dashboard already reflect that restatement. Always pin the vintage when you quote a ratio.
+The median of the 40 states we could calculate is 4.27. The other states and the District of Columbia have months withheld in the Census file, so we left them out.
 
-## The national ratio: applications per new employer
+## Source
 
-For application months **January 2020 through December 2022**, seasonally adjusted HBA sums to about **5.10 million** filings. Spliced BF8Q for the same months sums to about **1.16 million** employer formations within eight quarters of application. Divide and you get **4.38** high-propensity applications per eventual employer — the headline “apps per new employer” statistic.
+U.S. Census Bureau, [Business Formation Statistics, monthly data](https://www.census.gov/econ/bfs/csv/bfs_monthly.csv). Figures are not seasonally adjusted, and the ratios are our calculation.
 
-Invert it and you get the desk’s **conversion proxy**: BF8Q / HBA ≈ **22.8%**. That is *not* a microdata HBA transition probability. BF8Q counts employer births from the **full** application pool, including a thin contribution from non-HBA filings. In a world where nearly all formations came from HBA, BF8Q/HBA would overstate true HBA conversion. The pandemic cohort prints **below** the historical ~27% CES benchmark anyway — so the qualitative story (softer conversion than the pre-2020 research constant) survives the caveat.
-
-Why eight quarters rather than “three years”? BFS publishes formation windows at four and eight quarters. Eight quarters is two years; it is the longest standard window with a continuous spliced series. By mid-2026, the 2020–2022 application months have fully cleared that window (recent months still mix projected formations into the splice). The brief’s three-year language maps onto this fully observed eight-quarter cohort, not a custom twelve-quarter micro follow-up.
-
-## State by state: a wide intensity map
-
-State HBA and BF8Q series on FRED let the desk compute the same apps-per-employer ratio for all fifty states plus D.C. The distribution is skewed:
-
-| State | HBA 2020–22 | BF8Q 2020–22 | Apps / employer | BF8Q / HBA |
-| --- | ---: | ---: | ---: | ---: |
-| Mississippi | 54,150 | 7,265 | **7.45** | **13.4%** |
-| Louisiana | 76,232 | 11,563 | **6.59** | **15.2%** |
-| Delaware | 40,882 | 6,251 | **6.54** | **15.3%** |
-| Georgia | 256,323 | 41,333 | **6.20** | **16.1%** |
-| Florida | 636,745 | 110,613 | **5.76** | **17.4%** |
-| U.S. | **5.10M** | **1.16M** | **4.38** | **22.8%** |
-| Median state | — | — | **4.06** | — |
-| Oregon | 49,412 | 17,052 | **2.90** | **34.5%** |
-| Rhode Island | 11,022 | 3,867 | **2.85** | **35.1%** |
-| Idaho | 29,083 | 10,565 | **2.75** | **36.3%** |
-| South Dakota | 9,791 | 3,746 | **2.61** | **38.3%** |
-
-Twenty-eight states clear **4.0** apps per employer; ten print below **3.0**. The South dominates the high-ratio tail (Mississippi, Louisiana, Georgia, Florida, Maryland, D.C.). The low-ratio tail clusters in the Plains and northern New England (South Dakota, North Dakota, Nebraska, Maine, New Hampshire, Idaho, Rhode Island, Oregon).
-
-A high apps-per-employer print can mean many things at once: a thicker layer of “high-propensity” filings that never hire, a sector mix that BFS labels as high-propensity but that converts slowly, multi-state EIN behavior that credits applications to one geography and payroll births to another, or simply a larger non-employer / sole-prop residue riding alongside true employer intent. The dashboard does not claim causal identification. It ranks formation intensity relative to the HBA stampede.
-
-## Region bars and the volume scatter
-
-Aggregating the same cohort by Census region, the **South** posts the highest apps-per-employer intensity (**4.95**). The **Midwest** (**4.41**) and **Northeast** (**4.38**) sit near the national line. The **West** converts denser relative to its HBA stampede (**3.59** apps per employer — closer to the historical CES constant when inverted). Absolute volume still concentrates in large states: California, Florida, Texas, and New York dominate HBA counts even when their ratios differ. The scatter panel plots HBA volume against apps-per-employer with bubble size scaled to BF8Q — large states can sit near the national line while small states occupy the extremes.
-
-That split matters for briefing books. A national “startup boom” narrative that cites BA or HBA alone will overweight paperwork in high-ratio states. A national “employer birth” narrative that cites BF8Q alone will underweight how much high-propensity filing was required upstream. The ratio joins the two tapes.
-
-## The annual path: surge, then partial normalization
-
-Annual national sums show the mechanics. HBA and BA both jumped in 2020–2021. Apps-per-employer rose as application volume outran eight-quarter formations. HBA’s share of BA compressed in the same window — more of the surge was in the broad BA residual, not only in the high-propensity cut. Later years pull the apps-per-employer ratio partially back as formation splices catch application cohorts and as the restated HBA definition removes some internet-sales filings from the high-propensity count.
-
-The quarterly dual panel makes the same point visually: amber HBA bars spike while the teal BF8Q line rises more modestly and with lag. Formation is not a same-month echo of application. It is a delayed payroll event.
-
-## Caveats the dashboard will not hide
-
-1. **Window mismatch with the colloquial “three years.”** BF8Q is eight quarters. Longer follow-ups would raise cumulative conversion; they are not in the standard monthly BFS release.
-2. **BF8Q is not HBA-only.** Treating BF8Q/HBA as an HBA micro transition overstates HBA conversion when non-HBA filings also become employers — and understates the historical CES constant when pandemic cohorts convert more weakly.
-3. **Seasonal adjustment asymmetry.** HBA series used here are seasonally adjusted; BF8Q spliced series are not. Over a three-year sum the distortion is smaller than in a single month, but it is not zero.
-4. **Geography of the EIN.** Applications are credited to the state on the SS-4; payroll activity can migrate. Multi-entity holding structures and remote-first firms blur state ratios.
-5. **Definition restatement.** The January 2026 HBA/CBA internet-sales exclusion and BDS-linked formation refresh revise history. Ratios from older PDFs will not match this FRED vintage.
-6. **Projected formations in the splice.** Recent application months embed projected BF8Q cells. That is why the primary cohort stops at 2022-12.
-
-## What the ratio is for
-
-The useful briefing line is not “entrepreneurship died” or “everyone hired.” It is: **the post-2020 high-propensity application wave produced employer firms at roughly one birth per 4.4 HBA filings nationally, with state intensity ranging from about 2.6 to 7.5.** Policymakers comparing application dashboards to payroll employment should expect a two-year lag and a large state residual. Lenders and economic developers who treat HBA as a near-term jobs forecast will over-predict hiring in high-ratio states unless they haircut by something close to this desk’s conversion proxy — or, better, by CES-style HBA transition rates updated for the pandemic cohorts.
-
-For one-line briefings: **4.4 high-propensity applications per eight-quarter employer formation in the 2020–2022 cohort; 22.8% BF8Q/HBA intensity versus ~27% historical CES HBA transition; Mississippi near 7.5 apps per employer, South Dakota near 2.6.**`,
+**Corrected December 23, 2026:** an earlier version used older figures, included a year of projections and ranked a state whose value cannot be reproduced.`,
     keyPoints: [
-      "2020–2022 HBA cohort: 4.38 high-propensity apps per BF8Q employer formation (US)",
-      "BF8Q/HBA intensity proxy 22.8% vs ~27% historical CES HBA transition",
-      "State range 2.61 (SD) to 7.45 (MS); 28 states at or above 4.0 apps/employer",
+      "5,070,913 likely-employer applications and 1,130,127 new employers, 2020 to 2022",
+      "That is 4.49 applications for each new employer",
+      "Mississippi had the highest ratio, 7.74; Idaho the lowest, 2.87",
+      "40 states have complete data",
     ],
     tags: [
       "business-formation",
@@ -9123,86 +8715,70 @@ World Health Organization, [Global antibiotic resistance surveillance report 202
     id: "fao-capture-vs-aquaculture-tonnage-2026",
     slug: "fao-capture-vs-aquaculture-tonnage-2026",
     title:
-      "Charted: Aquaculture Is 51% of World Aquatic Animals — but Only Asia Has Crossed Majority",
+      "Charted: Fish Farming Supplied 53% of the World's Seafood Animals in 2024",
     excerpt:
-      "FAO SOFIA 2024: farmed aquatic animals hit 94.4 Mt (51%) vs 91.0 Mt wild capture in 2022. Asia’s aqua share is 64%; Northern America still sits at 11%. Where capture still dominates edible supply — and where it does not.",
+      "Farms produced 102.66 million tonnes and wild fisheries 91.92 million. In 1980 the farmed share was 6.7%.",
     category: "Global Systems",
     themeId: "capture-fisheries",
     imageUrl:
-      "/images/global-systems-fao-capture-vs-aquaculture-tonnage-2026-hero.png",
+      "/images/global-systems-fao-capture-vs-aquaculture-tonnage-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic split scene: wild capture trawlers and fish schools on the left, glowing cyan aquaculture pens on the right",
+      "Bar chart of the farmed share of world aquatic animal production",
     publishedAt: "2026-08-23T06:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "fao-capture-vs-aquaculture-tonnage-2026",
     layout: "default",
-    content: `In 2022, for the first time in the FAO record, aquaculture produced more aquatic animals than capture fisheries: **94.4 million tonnes** farmed against **91.0 million tonnes** wild, or **51%** versus **49%** of a **185.4 Mt** world total. That headline sounds like a clean handoff from ocean to pond. It is not. Open the regional ledger and the story fractures. **Asia** already runs an aquaculture-majority system at **64%** farm share. **Northern America** remains stuck near **11%** — the lowest aquaculture share among major regions — and FAO’s outlook holds that floor through **2032**. Five of six continents still draw most of their aquatic-animal tonnage from the wild.
+    content: `Fish farms produced **102.66 million tonnes** of fish, shellfish and other aquatic animals in 2024, against **91.92 million** caught from the wild. That made farming **52.8%** of the total. In 1980 it was 6.7%.
 
-The interactive dashboard above is built as a **regime map**, not a single world pie. Toggle **Regions**, **Share paths**, **Habitat**, and **Producers**. Switch units between **Million tonnes** and **Aqua share %**, and compare 2022 against the FAO 2032 projection. The operational question for food-system desks is narrow: *in which regions does wild capture still dominate edible aquatic supply, and where has aquaculture already taken the majority?*
+## The farmed share over time
 
-## The world crossed 50% — the continents mostly did not
+| Year | Farmed share of world production, % |
+| --- | ---: |
+| 1950 | 3.2 |
+| 1960 | 4.8 |
+| 1970 | 4.0 |
+| 1980 | 6.7 |
+| 1990 | 13.5 |
+| 2000 | 25.8 |
+| 2010 | 39.9 |
+| 2022 | 51.2 |
+| 2024 | 52.8 |
 
-World aquaculture’s climb is old news in the narrative sense and new in the arithmetic sense. SOFIA places the aquaculture share of aquatic-animal production around **4–5%** in the 1950–1970 window, near **20%** by the 1990s, about **44%** across the 2010s, and **51%** in **2022**. The 2032 FAO outlook nudges the world share only to **54%**. The crossover year matters for speeches; the slope after the crossover matters for planning. A three-point rise over a decade is not a stampede.
+## By region, 2024
 
-Volume context matters as much as share. Capture fisheries of aquatic animals produced **91.0 Mt** in 2022 (plus **1.3 Mt** of algae in the broader capture ledger). Marine capture alone still supplied about **80 Mt** of aquatic animals — roughly **43%** of the entire world animal total by itself. Inland capture added **11.3 Mt**, concentrated in Asia and Africa, and remains hard to measure completely. Aquaculture did not replace the ocean; it outgrew a flat wild baseline.
+| Region | Farmed share, % |
+| --- | ---: |
+| Asia | 65.5 |
+| World | 52.8 |
+| Latin America and the Caribbean | 24.9 |
+| Europe | 20.9 |
+| Africa | 18.4 |
+| Northern America | 11.9 |
+| Oceania | 11.2 |
 
-For food desks, the edible cut is sharper than the production cut. Of aquatic-animal production destined for human consumption, aquaculture’s share reached a record **57%** in 2022. Non-food uses — fishmeal and fish oil especially — still pull a larger relative slice from capture streams. Saying “half the fish are farmed” is true for production and understates the farm share of what people actually eat.
+## The largest producers, 2024
 
-## Asia is the only aquaculture-majority continent
+| Country | Million tonnes | Farmed share, % |
+| --- | ---: | ---: |
+| China | 70.5 | 81.6 |
+| India | 18.37 | 65.8 |
+| Indonesia | 13.64 | 43.2 |
+| Viet Nam | 9.07 | 62.1 |
+| Peru | 5.86 | 2.0 |
+| Russia | 5.33 | 6.0 |
+| Bangladesh | 5.02 | 59.3 |
+| United States | 4.22 | 11.1 |
+| Norway | 3.82 | 43.6 |
+| Chile | 3.51 | 40.1 |
 
-Asia produced about **70%** of world aquatic animals in 2022 and contributed the overwhelming bulk of farmed volume. At a **64%** aquaculture share, Asia is the only continent where farmed animals already exceed half of regional output. Derived tonnages put Asia near **83 Mt** farmed and **47 Mt** captured inside a ~**130 Mt** regional total. Remove China from the Asian frame and the aquaculture share falls to roughly **47%** — still high by global standards, no longer a comfortable majority. The continent’s majority is real; it is also China-weighted.
+The figures are live weight and leave out seaweed. Production is not the same as food: part of the catch goes to other uses.
 
-That weighting shows up in producer space. China alone accounts for about **36%** of world aquatic-animal production and runs a deeply aquaculture-skewed national mix. India, Indonesia, and Viet Nam join the farm-majority club among top producers. Peru, by contrast, remains a capture giant on anchoveta and related pelagics, with aquaculture a thin slice of national tonnage. The scatter in the dashboard — world share on one axis, national aquaculture share on the other — separates “large and farmed” from “large and wild” without pretending every coastal state is on the same path.
+## Source
 
-FAO also notes that ten countries (China, Indonesia, India, Viet Nam, Bangladesh, Philippines, Republic of Korea, Norway, Egypt, and Chile) produced about **90%** of world aquaculture. The farm boom is geographically wide in rhetoric and concentrated in practice. Regions can remain capture-majority even while hosting a few world-class farming champions.
+Food and Agriculture Organization of the United Nations, [FishStat global production data, 1950 to 2024](https://www.fao.org/fishery/static/Data/GlobalProduction_2026.1.0.zip). Shares are our calculation.
 
-## Where capture still dominates the ledger
-
-Outside Asia, the 2022 aquaculture shares are unambiguous:
-
-| Region | Aqua share 2022 | Aqua share 2032 (FAO) | Regime |
-| --- | ---: | ---: | --- |
-| Asia | **64%** | **67%** | Aquaculture majority |
-| Latin America & Caribbean | **25%** | **26%** | Capture majority |
-| Europe | **20%** | **21%** | Capture majority |
-| Africa | **18%** | **22%** | Capture majority |
-| Oceania | **13%** | **15%** | Capture majority |
-| Northern America | **11%** | **11%** | Capture majority |
-| **World** | **51%** | **54%** | Aquaculture majority |
-
-**Latin America and the Caribbean** sit at **25%** farm share. Chile’s salmon and Ecuador’s shrimp are commercially loud; the continental volume ledger still leans on marine capture, including Peru’s industrial fisheries. **Europe** is near **20%**: Norway’s salmon industry is a value and technology leader, yet the continent-wide tonnage mix remains capture-heavy once you include North Atlantic and other wild fleets. **Africa** is near **18%**, with Egypt carrying much of the farmed weight while inland and marine capture still feed large populations. **Oceania** is near **13%**. **Northern America** is the floor at **11%**, and FAO’s projection does not lift it.
-
-These are not moral rankings. They are supply-regime labels. A capture-majority region can still import farmed fillets, and an aquaculture-majority region still depends on wild fish for fishmeal, broodstock genetics, and culinary niches the ponds do not fill. The table answers the desk question: *who already lives in a farm-first volume world?* Only Asia, at continental scale.
-
-## Marine water is still a capture ocean; inland water is already a farm ditch
-
-Split the same 185.4 Mt by habitat and the regime map flips again. About **62%** of aquatic animals came from marine areas in 2022, and within that marine ledger capture still supplied **69%** of the tonnage (aquaculture **31%**). Inland waters were only **38%** of world aquatic animals — but **84%** of that inland ledger was farmed. Inland aquaculture alone contributed about **62.6%** of all farmed aquatic animals; marine and coastal farming supplied the other **37.4%**.
-
-That habitat split explains why “aquaculture surpassed capture” and “the ocean is still mostly wild” can both be true. The farm majority was won in ponds, cages, and inland systems faster than in open marine ranching. Policy that treats aquaculture as a simple substitute for marine capture mismaps where the tonnes actually moved.
-
-Species composition of the recent farm surge reinforces the point. Of the 2020–2022 increase in farmed aquatic animals, finfish contributed about **58%**, crustaceans **25%**, and molluscs **16%**. Growth is not evenly a salmon story or a shrimp story; it is a finfish-led expansion with crustacean and mollusc legs, heavily Asian in location.
-
-## The 2032 outlook: more farm share, same geographic hierarchy
-
-FAO’s FishStat outlook to **2032** lifts world aquaculture’s share of aquatic animals from **51%** to **54%**. Continentally, Asia edges from **64%** to **67%**, Africa from **18%** to **22%**, Europe from **20%** to **21%**, Latin America and the Caribbean from **25%** to **26%**, Oceania from **13%** to **15%**, and Northern America stays near **11%**. Absolute farm growth is expected on every continent except a slight European decline in one projection cut; Africa’s percentage growth looks fast from a small base and still leaves continental output modest next to Asia.
-
-Excluding China, the world aquaculture share rises from about **35%** in 2022 to **38%** in 2032 — a reminder that the global majority is fragile to one country’s weight. Asian aquaculture excluding China climbs from roughly **47%** to **52%** of that sub-regional mix. The hierarchy does not invert: Asia deepens its farm majority; Northern America remains the capture-heavy outlier among large regions; Africa and Latin America gain farm share without flipping the majority flag.
-
-## What the regime map means for food and trade desks
-
-Treat the dashboard as a **majority test**, not a virtue score. For import planning, a capture-majority region can still be a farmed-product customer, and an aquaculture-majority region can still export wild fish and fishmeal. For climate and biodiversity screens, inland farm growth and marine capture pressure are different risk books even when both appear under “seafood.” For development finance, Africa’s projected farm growth matters because the base is small and food-security demand is large — not because the continent is about to look like coastal China on a share chart.
-
-Three practical reads follow from the 2022 ledger:
-
-1. **If your exposure is Asian farmed finfish, shrimp, and molluscs**, you are already inside the majority regime that defines the world headline.
-2. **If your exposure is Northern American or broad European wild landings**, you are still in a capture-majority volume world even while farmed imports fill retail cases.
-3. **If your model assumes a smooth global substitution of capture by aquaculture**, rewrite it. Substitution is regional, habitat-specific, and China-weighted.
-
-## Caveats and how to read the tonnes
-
-SOFIA 2024 is the spine of this post: reference year **2022**, aquatic animals in live-weight million tonnes unless noted. Regional capture and aquaculture tonnages in the data module are **derived** from disclosed world totals, regional shares, and aquaculture shares; they can miss the world total by a few tenths of a Mt after rounding. Algae are excluded from the animal majority test even though algae loom large in total aquaculture mass. Inland capture is widely believed to be undercounted. National aquaculture shares for the producer scatter are FishStat-informed estimates for illustration, not a substitute for country yearbooks. The 2032 points are FAO projections, not commitments. Edible / human-consumption shares (**57%** aquaculture) differ from raw production shares (**51%**) because non-food uses are uneven across subsectors.
-
-None of those caveats erase the regional regime split. The world average crossed into aquaculture majority in 2022. **Asia** did so decisively. **Northern America, Europe, Africa, Latin America and the Caribbean, and Oceania** still feed their volume ledgers primarily from the wild — and under FAO’s outlook, most of them still will in 2032.`,
+**Corrected December 23, 2026:** an earlier version stopped at 2022 and had wrong figures for earlier years, some regions and several producers.`,
   },
   {
     id: "pivotal-trial-sites-by-country-2026",

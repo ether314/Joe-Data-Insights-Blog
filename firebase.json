@@ -10,6 +10,11 @@
     "trailingSlash": false,
     "redirects": [
       {
+        "source": "/blog/motor-vehicle-insurance-cpi-versus-median-weekly-earnings-2026",
+        "destination": "/blog/auto-insurance-cpi-versus-used-car-and-repair-prices-2026",
+        "type": 301
+      },
+      {
         "source": "/politics/global-refugee-hosting-burden-2024",
         "destination": "/blog/global-refugee-hosting-burden-2024",
         "type": 301

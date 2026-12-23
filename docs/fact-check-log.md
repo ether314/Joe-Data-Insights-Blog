@@ -831,6 +831,38 @@ Twenty-fourth round (older posts):
 | us-work-stoppage-idleness-versus-union-density-2026 | national series checked, industry chart not checkable | left as is; port strike row worth checking |
 | airline-fares-cpi-versus-jet-fuel-prices-2026 | sound, latest fare months unchecked | left as is |
 
+Twenty-fifth round (older posts):
+
+| Post | Verdict | Action |
+| --- | --- | --- |
+| auto-insurance-cpi-versus-used-car-and-repair-prices-2026 | fixable, 2026 direction backwards | rebuilt from BLS consumer price data |
+| bead-allocations-versus-fcc-unserved-locations-2026 | fabricated, location counts worked back from funding | withdrawn (files kept) |
+| cbp-southwest-land-border-encounters-versus-prior-peaks-2026 | sound | added the completed fiscal 2026 |
+| coffee-and-carbonated-drink-cpi-versus-typical-wages-2026 | fixable, beer series used as soft drinks | rebuilt from BLS data |
+| credit-card-90-day-delinquency-versus-revolving-balances-2026 | sound | left as is |
+| credit-card-interest-rates-versus-new-account-openings-2026 | rates checked, account openings not checked | one percentage fixed |
+
+Twenty-sixth round (older posts):
+
+| Post | Verdict | Action |
+| --- | --- | --- |
+| domestic-passenger-yield-versus-load-factor-2026 | fabricated history, interpolated yields | rewritten as load factor story from BTS |
+| fao-capture-vs-aquaculture-tonnage-2026 | fixable, wrong history and producers | rebuilt from FAO FishStat 2024 |
+| food-at-home-cpi-versus-typical-worker-wages-2026 | fixable, food groups mislabeled | rebuilt from BLS data |
+| high-propensity-applications-vs-employer-firms-2026 | fixable, projections and a suppressed state | rebuilt from Census monthly file |
+| library-operating-revenue-per-capita-by-state-2026 | fixable, outdated | rebuilt from IMLS fiscal 2024 |
+| motor-vehicle-insurance-cpi-versus-median-weekly-earnings-2026 | numbers sound, duplicate subject | merged into the car insurance post with a 301 |
+
+Twenty-seventh round (older posts):
+
+| Post | Verdict | Action |
+| --- | --- | --- |
+| nces-public-enrollment-change-by-state-2026 | fixable, mixed population bases | rebuilt from NCES and Census |
+| ntd-unlinked-trips-versus-2019-by-agency-size-2026 | fabricated size bands and agency figures | rewritten from FTA monthly data |
+| pet-food-and-pet-care-inflation-versus-all-items-cpi-2026 | fabricated, wrong price series | rewritten with the pet series |
+| pit-homelessness-versus-rental-vacancy-in-large-cocs-2026 | fixable, incomplete panel and vacancy rates | rebuilt from HUD and Census |
+| sports-admissions-cpi-versus-median-weekly-earnings-2026 | history sound, headline quarter not traceable | rebuilt on 2019 to 2024 |
+
 Also rewrote the key takeaways on seven earlier corrected posts, which still showed the old figures.
 
 132 near-duplicate sequel posts were redirected (301, firebase.json) into the 20 main articles, with the owner's approval.

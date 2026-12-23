@@ -2012,23 +2012,6 @@ const SportsAdmissionsCpiVersusMedianWeeklyEarnings2026Dashboard = dynamic(
   },
 );
 
-const MotorVehicleInsuranceCpiVersusMedianWeeklyEarnings2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/MotorVehicleInsuranceCpiVersusMedianWeeklyEarnings2026Dashboard"
-    ).then(
-      (m) => m.MotorVehicleInsuranceCpiVersusMedianWeeklyEarnings2026Dashboard,
-    ),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
 const AirlineFaresCpiVersusJetFuelPrices2026Dashboard = dynamic(
   () =>
     import(
@@ -2412,23 +2395,6 @@ const FederalFirefightingContractAviationHours2026Dashboard = dynamic(
     import(
       "@/components/visualizations/FederalFirefightingContractAviationHours2026Dashboard"
     ).then((m) => m.FederalFirefightingContractAviationHours2026Dashboard),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
-const BeadAllocationsVersusFccUnservedLocations2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/BeadAllocationsVersusFccUnservedLocations2026Dashboard"
-    ).then(
-      (m) => m.BeadAllocationsVersusFccUnservedLocations2026Dashboard,
-    ),
   {
     ssr: false,
     loading: () => (
@@ -3030,10 +2996,6 @@ export function PostVisualization({
     return <SportsAdmissionsCpiVersusMedianWeeklyEarnings2026Dashboard />;
   }
 
-  if (type === "motor-vehicle-insurance-cpi-versus-median-weekly-earnings-2026") {
-    return <MotorVehicleInsuranceCpiVersusMedianWeeklyEarnings2026Dashboard />;
-  }
-
   if (type === "airline-fares-cpi-versus-jet-fuel-prices-2026") {
     return <AirlineFaresCpiVersusJetFuelPrices2026Dashboard />;
   }
@@ -3128,10 +3090,6 @@ export function PostVisualization({
 
   if (type === "federal-firefighting-contract-aviation-hours-2026") {
     return <FederalFirefightingContractAviationHours2026Dashboard />;
-  }
-
-  if (type === "bead-allocations-versus-fcc-unserved-locations-2026") {
-    return <BeadAllocationsVersusFccUnservedLocations2026Dashboard />;
   }
 
   if (type === "motor-vehicle-theft-rates-versus-violent-crime-rates-2026") {
