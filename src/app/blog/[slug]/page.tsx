@@ -43,8 +43,12 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     return { title: post.title, description: post.excerpt, robots: { index: false, follow: true } };
   }
 
+  // Search results cut titles off at about 60 characters, so the " | Theta Scribe"
+  // ending is only added where it fits.
+  const fitsSiteName = `${post.title} | ${SITE_NAME}`.length <= 60;
+
   return {
-    title: post.title,
+    title: fitsSiteName ? post.title : { absolute: post.title },
     description: post.excerpt,
     authors: [{ name: SITE_NAME }],
     publisher: SITE_NAME,
