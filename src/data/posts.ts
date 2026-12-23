@@ -312,108 +312,18 @@ These are FBI estimates of offenses known to police. The FBI estimates for agenc
   {
     id: "bead-allocations-versus-fcc-unserved-locations-2026",
     slug: "bead-allocations-versus-fcc-unserved-locations-2026",
-    title:
-      "$614K per Unserved Address in DC, $4.3K in Texas: BEAD Allocations Versus the FCC Fabric",
-    excerpt:
-      "NTIA’s $42.45B BEAD program splits each state’s check across a $100M floor, a high-cost unserved pool, and remaining unserved shares on the FCC National Broadband Map. Dividing those allocations by Version 2 fabric unserved counts shows a 140× spread — from District of Columbia floor effects above $600K per location to roughly $4,263 in Texas.",
+    title: "Withdrawn: broadband funding per unserved location",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Technology",
-    themeId: "ntia-bead-broadband",
-    imageUrl:
-      "/images/technology-bead-allocations-versus-fcc-unserved-locations-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic US map with glowing unserved broadband dots and amber BEAD dollar flow, teal and rose bars comparing dollars per unserved location by state, Visual Capitalist-style editorial thumbnail",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-31T02:00:00Z",
-    featured: true,
-    visualization: "bead-allocations-versus-fcc-unserved-locations-2026",
-    layout: "default",
-    content: `When NTIA announced **$42.45 billion** in Broadband Equity, Access, and Deployment (BEAD) allocations on **June 26, 2023**, the headline numbers were state totals: **$3.31 billion** for Texas, **$1.86 billion** for California, **$1.74 billion** for Missouri. Those figures answer “how much money?” They do not, by themselves, answer “how much money **per remaining gap location** on the FCC’s location fabric?” That second question is what state broadband offices, ISPs, and fiscal watchdogs actually trade when they stress-test whether BEAD can close the digital divide or merely subsidize expensive geographies.
-
-This brief divides each jurisdiction’s disclosed BEAD allocation by unserved Broadband Serviceable Locations (BSLs) on the **FCC National Broadband Map Version 2** (May 2023 release) — the map vintage NTIA used for the statutory formula. The result is a ranking of **BEAD dollars per unserved location**. At the top sits the **District of Columbia** at roughly **$614,000** per unserved BSL; among large states, **Texas** sits near the bottom at about **$4,263** per unserved location despite receiving the largest single allocation. The spread is not a coding error. It is the mechanical output of a three-part formula written into the Infrastructure Investment and Jobs Act (IIJA).
-
-The interactive dashboard above lets you rank jurisdictions, scatter unserved counts against allocation size, decompose the statutory **$100 million** baseline from variable shares, compare census regions, and inspect the distribution of $/unserved bands.
-
-## What BEAD is buying — and what “unserved” means
-
-BEAD is the largest single federal broadband infrastructure program in U.S. history. Congress gave NTIA **$42.45 billion** to pass through to states, the District of Columbia, and five territories, which then run competitive subgrantee selection processes. Eligible project locations are **unserved** (no 25/3 Mbps reliable service) and **underserved** (below 100/20 Mbps) BSLs on the FCC fabric, minus locations with enforceable federal deployment commitments.
-
-For **allocation**, however, the IIJA tells NTIA to use only **unserved** counts — plus a separate high-cost unserved component — not underserved locations. That distinction matters: a state can have millions of underserved suburban locations that will eventually be eligible for subgrants but **did not** drive its initial BEAD check. NTIA’s public materials describe roughly **eight million** unserved locations nationally on the Version 2 map, against **113 million** total fabric locations — on the order of **7%** unserved at the snapshot used for allocation.
-
-Underserved locations enter later, when states run challenge processes and publish final eligible lists. GAO’s BEAD implementation work emphasizes that those lists will diverge from the allocation vintage as providers file corrections, states adjudicate challenges, and other federal programs (RDOF, ARPA, ReConnect) remove overlapping locations.
-
-## The three-bucket allocation formula
-
-Congress did not allocate BEAD as a flat per-location grant. NTIA’s published methodology describes three components:
-
-| Component | Statutory pool | What it rewards |
-| --- | --- | --- |
-| Baseline | **$100M** per state, DC, and Puerto Rico; **$25M** per smaller territory | Presence in the program — every eligible entity gets a floor |
-| High-cost unserved | **$4.245B** (10% of program) | Share of unserved locations in NTIA-defined high-cost areas (80%+ unserved block groups with above-average build costs) |
-| Remaining unserved | **~$32.9B** | Share of all unserved locations nationally |
-
-The baseline alone consumes about **$5.3 billion** of the **$42.45 billion** envelope. That is why small unserved counts produce extreme **$/unserved** ratios: **Delaware**, **Rhode Island**, and **North Dakota** show six-figure dollars per unserved location not because NTIA overshot rural fiber costs, but because **$100 million** divided by a few thousand (or fewer) unserved BSLs is arithmetic.
-
-High-cost unserved is the second wrinkle. NTIA published a list of qualifying census block groups — only **702** block groups nationwide met the statutory filters in the methodology file — and directed **10%** of BEAD through that lens. States with sparse populations and expensive terrain (think **Alaska**, **Montana**, **Missouri**’s high-cost geographies) can receive variable dollars disproportionate to a simple unserved headcount. Industry analysts noted early that the high-cost definition favors block groups that are almost entirely unserved, which can under-weight states whose unserved locations are scattered in lower-density patterns.
-
-Everything left flows through the **remaining unserved** pool, proportional to each state’s share of national unserved locations on the map. That is why **Texas** can lead in total dollars yet look “cheap” on a per-unserved basis: **777,115** disclosed unserved BSLs on the June 2023 map vintage spread the **$3.31 billion** allocation thin.
-
-## Reading the ranking: floor states versus volume states
-
-Our jurisdiction table merges **disclosed** NTIA allocation dollars with unserved counts. **Alabama** (**191,164** unserved; **$1.40 billion** allocation) and **Texas** (**777,115** unserved; **$3.31 billion**) use unserved totals documented in state and industry filings tied to the same map generation. Other states use unserved counts **estimated** by apportioning the national **~8.35 million** unserved total according to each jurisdiction’s variable allocation share, calibrated to those anchors — transparently an modeling step, not a second FCC bulk download.
-
-Even with estimation noise, the rank order is stable:
-
-- **Floor-dominated jurisdictions** — **DC**, **Delaware**, **Rhode Island**, **North Dakota** — cluster above **$15,000–$600,000** per unserved location because unserved numerators are tiny relative to the **$100M** (or near-floor) checks.
-- **Large southern and midwestern states** — **Texas**, **California**, **North Carolina**, **Georgia** — land near **$4,000–$5,000** per unserved location because unserved numerators are six figures.
-- **Western rural states** — **Montana**, **Wyoming**, **Idaho** — sit mid-pack (**$5,000–$7,000**) reflecting moderate unserved counts plus meaningful variable and high-cost shares.
-
-The **median** among the 50 states and DC in this snapshot is about **$5,271** per unserved location — a useful “typical intensity” line when comparing a given state’s plan to the national middle.
-
-## Why the FCC fabric denominator matters
-
-BEAD is often discussed as if money follows people. It follows **locations** — specific latitude/longitude points in CostQuest’s Broadband Serviceable Location Fabric that the FCC treats as the unit of account for provider filings. A miscounted apartment building, a challenged fixed-wireless polygon, or a carrier correction can shift a state’s unserved count by tens of thousands without changing a single household’s lived experience overnight.
-
-NTIA locked allocations to **Version 2** of the National Broadband Map after months of challenge activity, but **subgrantee eligibility** continues to update as new map vintages publish and state challenge processes run. Alabama’s BEAD planning documents, for example, moved from May 2023 counts to later fabric releases when building challenge lists. That means **$/unserved at allocation** is a fiscal snapshot, not a guarantee of **$/location at construction**.
-
-Map vintage also explains why two analysts can both claim to use “FCC data” yet produce different unserved totals: licensed versus unlicensed fixed wireless, low-latency thresholds, and treatment of satellite offerings all affect bucket assignment. NTIA’s NOFO defines “reliable broadband” narrowly; debates over technology codes materially moved states like **Michigan** and **Missouri** between map releases.
-
-## Regional patterns — not a simple rural/urban story
-
-Grouping states into census regions shows **Northeast** and **South** averages near **$5,000–$6,000** per unserved location, with **West** and **Midwest** close behind — the spread within regions is wider than the spread between regional means. Rural character alone does not predict intensity: **Mississippi** and **West Virginia** carry large unserved inventories relative to allocation and therefore look more like **Texas** than like **Alaska** on $/unserved.
-
-Territories (**Puerto Rico**, **Guam**, **American Samoa**, etc.) receive **$25M–$334M** checks with small unserved denominators in public summaries, producing high implied $/unserved if naively divided — but territorial fabric licensing and deployment cost structures differ from the contiguous states. The dashboard defaults to excluding territories for rank charts precisely because the baseline **$25M** floor dominates.
-
-## Implementation reality: GAO and the moving target
-
-GAO’s BEAD implementation reviews highlight delays between allocation, Initial Proposal approval, challenge processes, and subgrantee selection — a multi-year pipeline during which unserved counts fall as other programs build and as the map refreshes. NTIA’s **Internet for All** timeline envisioned Initial Proposals within **180 days** of formal allocation notice; states moved at different speeds, and NTIA approval rolls on a case-by-case basis before entities may draw down the first **20%** of funds.
-
-For policymakers, the practical implication of our **$/unserved** metric is twofold:
-
-1. **Affordability of universal service** — States with low $/unserved and large unserved inventories must stretch BEAD across many locations; cost models (fiber preference, extremely high-cost thresholds, match requirements) dominate whether the formula dollars suffice.
-2. **Equity of the formula itself** — States with high $/unserved because of the baseline may finish BEAD builds with substantial balances for adoption and equity programs; states with low $/unserved may face tighter capital accounts even with larger headline allocations.
-
-Neither outcome was hidden in the IIJA text. It was visible the moment analysts divided **June 2023** allocations by **Version 2** unserved counts.
-
-## Caveats and data limits
-
-**Allocation dollars are disclosed; many state unserved counts are estimated here** except where cited from Alabama and Texas primary filings. A full FCC location-level aggregation was not re-run for this brief; estimates apportion the national unserved total using variable allocation shares calibrated to those anchors.
-
-**Underserved locations are excluded from the denominator** even though they are BEAD-eligible for projects. A state-heavy in underserved suburban fringe may look better on $/unserved than its true cost-to-100/20 challenge implies.
-
-**High-cost unserved locations are proxied in NTIA’s block-group list**, not re-counted location-by-location in this analysis.
-
-**Post-allocation map updates** (December 2023, 2024, and beyond vintages) reduced national unserved totals but **did not change** NTIA’s announced BEAD splits.
-
-**Territories and DC** are included in NTIA’s 56-entity allocation table but behave differently in rank views because of baseline floors and small denominators.
-
-## What to watch next
-
-Three indicators will stress-test whether this allocation snapshot aged well:
-
-- **State challenge-process outcomes** — final unserved lists versus Version 2 denominators used here.
-- **Subgrantee award per location** — obligated dollars divided by locations actually built, which introduces technology choice and match waivers.
-- **FCC map vintage drift** — continued declines in unserved counts from incremental RDOF/BEAD-adjacent builds before shovel-ready projects start.
-
-BEAD was always a formula-driven program tied to a map snapshot. Measuring **dollars per unserved location** makes that dependency visible — and shows why **Texas** and **DC** can share the same program yet inhabit different fiscal planets.`,
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "Nearly all the unserved location counts were worked backwards from each state's funding, so the ranking meant nothing.",
+    },
   },
   {
     id: "federal-firefighting-contract-aviation-hours-2026",
@@ -619,16 +529,17 @@ SWRAU itself requires construction complete plus institutional controls and clea
     id: "auto-insurance-cpi-versus-used-car-and-repair-prices-2026",
     slug: "auto-insurance-cpi-versus-used-car-and-repair-prices-2026",
     title:
-      "Auto Insurance CPI vs Used-Car and Repair Prices: Did Premiums Keep Climbing After Input Costs Cooled?",
+      "Charted: Car Insurance Prices Fell in the Year to July 2026",
     excerpt:
-      "On a 2019 = 100 scale, July 2026 motor-vehicle insurance CPI sits at 149.9 while used cars print 132.1 — a 17.8-point wedge even as repair inflation moderates.",
+      "The price index for car insurance dropped 4.5%, though it was still 50% above July 2019.",
     category: "Economics",
     themeId: "auto-insurance-cpi-wages",
     imageUrl:
-      "/images/economics-auto-insurance-cpi-versus-used-car-and-repair-prices-2026-hero.png",
+      "/images/economics-auto-insurance-cpi-versus-used-car-and-repair-prices-2026-v2-hero.png",
     imageAlt:
-      "Dark navy editorial graphic with orange insurance, sky-blue used-car, and purple body-repair trend lines diverging above a car silhouette",
+      "Line chart of car insurance and used car price indexes since 2019",
     publishedAt: "2026-08-31T12:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "auto-insurance-cpi-versus-used-car-and-repair-prices-2026",
     format: "data-story",
@@ -642,97 +553,45 @@ SWRAU itself requires construction complete plus institutional controls and clea
       "decoupling",
     ],
     keyPoints: [
-      "July 2026: insurance CPI index 149.9 vs used-car index 132.1 (2019 = 100) — a 17.8 pp gap.",
-      "Used-car CPI peaked near index 150 in 2022; insurance kept climbing to roughly 150 by mid-2026.",
-      "Motor-vehicle body-work CPI prints 144.5 — closer to insurance than used cars but still 5.4 pp below.",
-      "Peak insurance YoY hit 22.6% in April 2024; used-car YoY turned negative through much of 2023–24.",
-      "Same-month Pearson correlation between insurance and used-car indexes is 0.55; a six-month used-car lead lifts it to 0.63.",
+      "Car insurance prices fell 4.5% in the 12 months to July 2026",
+      "They were still 50% higher than in July 2019",
+      "Used cars and trucks were 4.9% cheaper in November 2026 than a year earlier",
+      "Body work prices rose 3.6% in the 12 months to July 2026",
     ],
-    content: `When used-vehicle prices exploded in 2021 and 2022, analysts treated motor-vehicle **insurance** CPI as the next shoe to drop. Replacement-cost inflation, longer repair times, and rising claim severity all feed actuarial models with a lag. The question in 2026 is whether that lag has finally closed — or whether premiums kept climbing even after the **used cars and trucks** and **body-work** price indexes cooled.
+    content: `U.S. car insurance prices in July 2026 were **4.5% lower** than a year earlier, according to the consumer price index. They were still **50% higher** than in July 2019.
 
-The Bureau of Labor Statistics publishes all three as separate CPI-U strata. We rebase **CUUR0000SETE** (motor-vehicle insurance), **CUUR0000SETA02** (used cars and trucks), and **CUUR0000SETD01** (motor-vehicle body work) to their **2019** calendar-year averages (= 100) and race them on the same chart. The answer is blunt: **yes**, insurance kept climbing after the input-cost shock faded.
+## Each July since 2019
 
-As of **July 2026**, motor-vehicle insurance sits at **149.9** on that scale — up roughly **50%** versus 2019. Used cars and trucks print **132.1**, only **32%** above the pre-pandemic base. Body work lands at **144.5**. The insurance-minus-used-car wedge is **17.8** index points and has widened steadily since 2023 even as year-over-year used-car inflation turned negative.
+| July | Car insurance, 2019 = 100 | Used cars and trucks, 2019 = 100 |
+| --- | ---: | ---: |
+| 2019 | 100.0 | 100.0 |
+| 2020 | 98.1 | 99.1 |
+| 2021 | 99.7 | 140.4 |
+| 2022 | 107.1 | 149.7 |
+| 2023 | 126.1 | 141.2 |
+| 2024 | 149.6 | 125.8 |
+| 2025 | 157.5 | 131.8 |
+| 2026 | 150.5 | 129.4 |
 
-The dashboard above opens seven panels: a triple-track index race, decoupling and repair-wedge ribbons, a used-car scatter, lag-correlation bars, epoch averages, and a year-over-year pulse. What follows is the narrative behind those lines.
+Used car prices jumped in 2021. Insurance prices followed later, with their biggest rises in 2023 and 2024.
 
-## What the three indexes actually measure
+## The latest changes
 
-These are not interchangeable “car cost” gauges. **Motor-vehicle insurance** CPI tracks the price consumers pay for private-passenger auto policies — premiums, fees, and policy charges as sampled in the BLS expenditure survey. It is a **cash outflow** index, not a claims-cost index.
+| 12 months to | Car insurance | Used cars and trucks | Body work |
+| --- | ---: | ---: | ---: |
+| July 2025 | +5.3% | +4.8% | +5.7% |
+| July 2026 | -4.5% | -1.9% | +3.6% |
+| November 2026 | not published | -4.9% | not published |
 
-**Used cars and trucks** CPI measures transaction prices for pre-owned vehicles in the retail market. It spiked when semiconductor shortages choked new-car supply and dealers marked up trade-ins. It fell when inventory normalized and credit conditions tightened.
+So in July 2026 repair prices were still rising while insurance and used car prices were falling.
 
-**Motor-vehicle body work** CPI isolates collision-repair labor and parts at body shops — a closer cousin to claim severity than the used-car sticker, but still only one piece of the loss triangle. Towing, rental cars, medical payouts, litigation, and fraud sit outside this line item.
+A price index tracks what comparable coverage costs. It is not the change in any one driver's premium.
 
-Rebasing all three to 2019 = 100 puts them on a common ruler without pretending they share the same basket weights. A household’s budget share for insurance is not the same as its share for used vehicles or repair bills.
+## Sources
 
-## The 2021–22 used-car shock and the insurance lag
+U.S. Bureau of Labor Statistics consumer price index, series for [insurance](https://db.nomics.world/BLS/cu/CUUR0000SETE) and [used cars](https://db.nomics.world/BLS/cu/CUUR0000SETA02) through DBnomics, and the CPI releases for [July 2025](https://fedprimerate.com/docs/CPI/Fed-Prime-Rate--Inflation--Consumer-Price-Index-CPI--JULY--2025.pdf), [July 2026](https://fedprimerate.com/docs/CPI/Fed-Prime-Rate--Inflation--Consumer-Price-Index-CPI--JULY--2026.pdf) and [November 2026](https://fedprimerate.com/docs/CPI/Fed-Prime-Rate--Inflation--Consumer-Price-Index-CPI--NOVEMBER--2026.pdf), in copies hosted by fedprimerate.com.
 
-The used-car index blew past insurance during the reopening surge. By **July 2022**, used cars peaked near **index 152.9** (roughly **53%** above 2019) while insurance was still near **106**. At that moment, insurers were digesting prior-year loss experience, court reopenings, and rising repair bills — but statutory rate-filing calendars meant many premium increases had not yet reached policy renewals.
-
-Correlation analysis on monthly rebased indexes shows a **0.55** same-month Pearson coefficient between insurance and used cars across the 2019–2026 sample. Shift used cars **six months ahead** of insurance and the correlation rises to **0.63** — consistent with actuarial pass-through on a lagged basis, not a mechanical month-by-month link.
-
-The **epoch bars** in the dashboard collapse the story into eras. During the **2021–22 spike**, average insurance readings near **103** trailed used cars near **139**. In the **2023–24 cool-down**, used-car averages hovered near **133** while insurance averages pushed into the **137** range. By **2026 year-to-date**, insurance averages near **154** against used-car averages near **128** — the widest sustained gap of the post-2019 period.
-
-## July 2026: premiums still climbing
-
-The latest overlapping month is **July 2026**. Insurance CPI raw level prints **856.08** (1982–84 = 100 base) versus a 2019 average near **571** — the **149.9** rebased index. Used cars at **184.66** raw compare with a 2019 average near **140** for the **132.1** index reading.
-
-Year-over-year momentum has diverged sharply. Insurance YoY remains positive in 2026 even as used-car YoY hovers in low single digits. The **peak insurance YoY** observation in this window is **22.6%** in **April 2024** — months after used-car YoY had already turned negative for stretches of 2023.
-
-That pattern matters for household budgets. A driver who bought a used truck in 2021 at an inflated sticker may have seen trade-in values soften by 2024, but the renewal notice kept rising. The CPI strata capture population-average prices, not any one garage or carrier, yet the direction matches consumer complaints: **premiums did not retreat when wholesale used-vehicle indexes did**.
-
-The decoupling ribbon — insurance minus used cars in percentage points — hit a sample peak near **31.6 pp** in **February 2026** before easing slightly to **17.8 pp** by July. Even the easing month leaves insurance far above its 2019 pace while used cars sit only modestly higher.
-
-## Body-work repair costs: closer, but not identical
-
-Collision repair inflation followed a different path than used-car stickers. Body-work CPI lacks a clean monthly run — BLS publication has gaps, including the **October 2025** appropriations lapse that suppressed several CPI cells — so quarterly averages smooth the noise.
-
-Where observations exist, body work climbed with insurance through 2022–24 but has not kept the same **2025–26** acceleration. On the July 2026 print, body work at **144.5** sits **5.4** index points **below** insurance. The repair wedge panel shows that gap widening after 2023: insurers repriced for severity and frequency factors beyond body-shop line items alone.
-
-Labor shortages at collision centers, higher paint and parts costs, and more complex vehicle electronics all pushed repair bills up — but those forces moderated before insurance CPI peaked. Regulatory approval delays, reinsurance costs, and geographic catastrophe loads do not appear in the body-work stratum yet still land in premiums.
-
-## Why insurance does not track sticker prices month to month
-
-Actuarial pricing works on **experience periods** and **rate filings**, not spot wholesale auctions. A carrier sets 2026 premiums using loss data from 2024–25, regulatory allowed margins, and forward reinsurance quotes. Used-car CPI can fall 10% year over year while filed rates still climb because:
-
-- **Severity trends** can worsen even when parts inflation slows — total-loss thresholds interact with used-car levels nonlinearly.
-- **Frequency** (miles driven, accident counts) moved independently of vehicle prices post-pandemic.
-- **Uninsured motorist** and **personal injury** social inflation do not appear in motor-vehicle goods indexes.
-- **State regulatory lag** means approved increases hit renewals in waves, smoothing spikes into multi-year stair steps.
-
-The scatter plot of monthly insurance versus used-car indexes shows positive slope but wide vertical dispersion after 2023 — months where used cars fell modestly while insurance jumped. That is the visual signature of **decoupling**, not measurement error.
-
-## Annual snapshot
-
-| Year | Insurance idx | Used cars idx | Body work idx | Ins − used (pp) | Ins − body (pp) |
-|------|--------------|---------------|---------------|-----------------|-----------------|
-| 2019 | 100.0 | 100.0 | 100.0 | 0.0 | 0.0 |
-| 2020 | 95.4 | 103.2 | 103.6 | −7.8 | −8.2 |
-| 2021 | 99.0 | 130.7 | 109.4 | −31.7 | −10.4 |
-| 2022 | 106.8 | 147.3 | 123.1 | −40.5 | −16.3 |
-| 2023 | 125.4 | 136.8 | 131.2 | −11.5 | −5.2 |
-| 2024 | 147.7 | 128.7 | 133.2 | 19.0 | 14.6 |
-| 2025 | 156.4 | 132.1 | 136.9 | 24.3 | 19.5 |
-| 2026* | 154.4 | 128.4 | 144.1 | 26.1 | 9.1 |
-
-*2026 figures are year-to-date averages through July; 2025 includes an October CPI gap.
-
-The table makes the handoff explicit. Insurance **trailed** used cars during the spike years (negative gap columns in 2021–22), then **overtook** them in 2024 and 2025 as used-car inflation cooled. Body work sits between the two peers — more correlated with insurance than used cars are, but still below premium growth in 2025–26.
-
-## Reading the data: caveats and limits
-
-**CPI is not your renewal quote.** The insurance stratum is a national average across policy types, coverage limits, and discount programs. A teenage driver in a coastal metro can see double-digit increases while the national index rises high single digits.
-
-**Used-car CPI is not Kelley Blue Book.** BLS samples a specific basket of vehicle types and ages. Trade-in values for popular trucks can move differently than the index.
-
-**Body-work gaps reflect publication holes.** Missing months are excluded from quarterly averages; do not treat sparse months as zero inflation.
-
-**Correlation is not causation.** The six-month lead correlation supports a lag story but does not identify regulatory, weather, or litigation shocks.
-
-**October 2025** CPI cells are missing due to the federal appropriations lapse; year-over-year calculations that cross that window should be read cautiously.
-
-**No internal link chain** is needed to make the point: three public BLS series, one rebasing method, and a persistent 2024–26 wedge answer the headline question. **Did insurance keep climbing after used-car and repair CPIs cooled?** On the latest prints, **yes** — insurance remains near index **150** while used cars have retreated to the low **130s** and body work has stabilized in the mid-**140s**. Until loss experience, reinsurance, and regulatory filings turn decisively, that gap is the baseline, not the exception.`,
+**Corrected December 23, 2026:** an earlier version said insurance prices were still rising in 2026. They fell.`,
   },
   {
     id: "usda-honey-bee-colony-loss-versus-almond-pollination-acres-2026",
@@ -1228,7 +1087,7 @@ For households that revolve, the economic meaning is blunt. A **6-plus** point l
 
 ## New accounts: peak in 2022, cooler thereafter
 
-Y-14M new-account counts rebuilt quickly after the **2020 Q2** collapse (**9.2 million**). By **2021 Q4** they were **20.58 million**; **2022 Q2–Q4** printed **20.35**, **20.86**, and **20.57 million** — the cycle crest. **2023** stayed hot: four quarters between **18.17** and **19.95 million**, summing to **77.5 million** for the year. The break is **2024**. First-quarter openings fell to **16.80 million** (−**7.4%** year over year and −**17%** quarter over quarter, in line with the Philadelphia Fed’s own narrative), and the rest of **2024** never recovered the **19–21 million** band. Full-year **2024** openings were **68.9 million**, roughly **13%** below **2022**.
+Y-14M new-account counts rebuilt quickly after the **2020 Q2** collapse (**9.2 million**). By **2021 Q4** they were **20.58 million**; **2022 Q2–Q4** printed **20.35**, **20.86**, and **20.57 million** — the cycle crest. **2023** stayed hot: four quarters between **18.17** and **19.95 million**, summing to **77.5 million** for the year. The break is **2024**. First-quarter openings fell to **16.80 million** (−**7.4%** year over year and −**15.5%** quarter over quarter), and the rest of **2024** never recovered the **19–21 million** band. Full-year **2024** openings were **68.9 million**, roughly **13%** below **2022**.
 
 **2025** did not restore the prior pace. The year opened at a soft **15.40 million** in Q1 — the weakest post-2021 quarter — then recovered into the mid-to-high teens, finishing at **18.93 million** in Q4. The annual total (**69.6 million**) is essentially flat versus **2024** and still **about 12%** below the **2022** peak year. **2026 Q1** printed **17.12 million**, still **17.9%** under the **2022 Q3** high-water mark. Credit-limit dollars tell a parallel story: peak **$114.8 billion** in **2023 Q2**, softest recent print **$97.1 billion** in **2025 Q1**, latest **$105.5 billion** in **2026 Q1**.
 
@@ -1269,7 +1128,9 @@ This desk also does not equate slower openings with weaker household demand alon
 - FRED series TERMCBCCALLNS and TERMCBCCINTNS
 - Federal Reserve Bank of Philadelphia, Large Bank Credit Card and Mortgage Data (FR Y-14M); FRED RCCCONUMACT, RCCCOORG, RCCCOACTPCTSCORELT660
 - Federal Reserve Bank of New York, Quarterly Report on Household Debt and Credit (Consumer Credit Panel)
-- Consumer Financial Protection Bureau, The Consumer Credit Card Market (2025 report to Congress)`,
+- Consumer Financial Protection Bureau, The Consumer Credit Card Market (2025 report to Congress)
+
+**Corrected December 23, 2026:** the first quarter of 2024 fall from the previous quarter is 15.5%, not 17%.`,
   },
   {
     id: "pet-food-and-pet-care-inflation-versus-all-items-cpi-2026",
@@ -2048,7 +1909,7 @@ Selected months against the December 2023 USBP peak:
 | Sep 2023 | 218,763 | ~269,735 | 87.6% |
 | Jul 2022 | 181,834 | ~200,162 | 72.8% |
 | Jul 2023 | 132,642 | ~183,479 | 53.1% |
-| Jul 2026 (latest) | 9,295 | n/a on FY2026 USBP table | 3.7% |
+| Jul 2026 (latest) | 9,295 | 12,732 | 3.7% |
 
 Same-month matching is the cleanest way to strip seasonality out of the narrative. July 2026 is not merely lower than an arbitrary peak month; it is about **5%** of July 2022 and about **7%** of July 2023 on the USBP series. The same-month ladder in the dashboard extends that logic across the calendar.
 
@@ -2081,7 +1942,9 @@ None of those caveats restore a 200k-per-month reading to July 2026. On the publ
 ## What the peak comparison is for
 
 Peak ratios are a briefing tool, not a policy verdict. They tell operations and politics desks whether the current month is in the same statistical neighborhood as the last crisis window. On that narrow question, the answer is no: July 2026’s **9,295** USBP southwest encounters are **3.7%** of December 2023’s **249,740**, and the calendar overlay shows 2026 months lying almost flat against the 2022 and 2023 seasonal curves. Use the dashboard’s window and metric toggles to hold the peak era, the post-January 2024 descent, or FY2026 alone — and keep USBP and full-encounter claims labeled separately when OFO is in the numerator.
-`,
+
+
+**Updated December 23, 2026:** fiscal 2026 has since ended with 98,705 Border Patrol encounters on the southwest border, or 139,983 counting ports of entry. November 2026 had 8,867 Border Patrol encounters. The July 2026 total including ports, listed as unavailable before, was 12,732. [CBP data file](https://www.cbp.gov/sites/default/files/2026-12/nationwide-encounters-fy24-fy27-nov-aor.csv).`,
     format: "data-story",
     keyPoints: [
       "Jul 2026 USBP SW encounters: 9,295 — 3.7% of Dec 2023 peak (249,740)",
@@ -2847,88 +2710,50 @@ If the mental model is “Americans drank ever more caffeine drinks while prices
     id: "coffee-and-carbonated-drink-cpi-versus-typical-wages-2026",
     slug: "coffee-and-carbonated-drink-cpi-versus-typical-wages-2026",
     title:
-      "Coffee Ran 19 Points Ahead of Median Wages — Soda Still Trails Them",
+      "Charted: Soft Drink Prices Rose Faster Than Typical Pay From 2019 to 2024",
     excerpt:
-      "Since 2019, BLS coffee CPI has climbed to 156 on a wage index of 137 (2019=100). Carbonated drinks sit at 124 — cheaper relative to paychecks even after the inflation spike.",
+      "Carbonated drinks rose 35% and median weekly pay 26%. Coffee was behind pay in 2024, then jumped in 2025.",
     category: "Food & Agriculture",
     themeId: "caffeine-beverage-cpi",
     imageUrl:
-      "/images/food-and-agriculture-coffee-and-carbonated-drink-cpi-versus-typical-wages-2026-hero.png",
+      "/images/food-agriculture-coffee-and-carbonated-drink-cpi-versus-typical-wages-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic hero with coffee cup and soda glass silhouettes, amber coffee index line racing above a green wage trail, bold COFFEE 156 and WAGES 137 callouts",
+      "Line chart of soft drink and coffee prices against median weekly pay",
     publishedAt: "2026-08-26T20:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "coffee-and-carbonated-drink-cpi-versus-typical-wages-2026",
     layout: "default",
-    content: `Grocery aisles have two caffeine stories that stopped moving together. On a 2019 = 100 scale, the Bureau of Labor Statistics **coffee** item index sits at **156.3** in 2026Q2. The same quarter's **median usual weekly earnings** for full-time wage and salary workers land at **137.2**. That is a **+19.1** index-point gap — coffee prices have outrun the typical paycheck by nearly a fifth of the 2019 baseline. **Carbonated drinks**, by contrast, print **123.9**: still up almost a quarter since 2019, but **13.3** points *behind* wages. The dashboard above races those series together, then switches to wage gaps, wage-burden ratios, YoY heat, and annual bars.
+    content: `From 2019 to 2024, U.S. prices for carbonated soft drinks rose **35%**. Median weekly pay for full-time workers rose **26%**, and coffee prices **22%**.
 
-The headline is not that everything got expensive. All-items CPI-U is only at **130.7** on the same rebase. Coffee alone cleared both the wage line and the broad inflation line — and it did most of the relative damage in **2025–26**, after years of tracking pay more closely.
+## Prices and pay, 2019 to 2024
 
-## The race in one picture
+| Year | Soft drinks | Coffee | All consumer prices | Median weekly pay |
+| --- | ---: | ---: | ---: | ---: |
+| 2019 | 100.0 | 100.0 | 100.0 | 100.0 |
+| 2020 | 105.6 | 100.5 | 101.2 | 107.3 |
+| 2021 | 109.7 | 103.1 | 106.0 | 108.8 |
+| 2022 | 121.3 | 117.9 | 114.5 | 115.4 |
+| 2023 | 130.7 | 122.8 | 119.2 | 121.7 |
+| 2024 | 134.8 | 121.7 | 122.7 | 126.5 |
 
-Rebase every series to its **2019 calendar-year average**. Coffee uses CPI-U series **CUUR0000SEFP01**. Carbonated drinks use **CUUR0000SEFW01**. Wages use CPS **LES1252881500** (median usual weekly earnings, full-time wage and salary workers). All-items CPI-U (**CUUR0000SA0**) is the background rhythm, not the punchline.
+All columns are annual averages with 2019 set to 100. Pay is the average of the four quarterly medians, not seasonally adjusted.
 
-Through **2021**, coffee and soda both trailed wages on that scale — pandemic-era composition effects pushed the median paycheck index up even while beverage shelves looked relatively calm. **2022** briefly put coffee above wages as commodity and retail prices jumped, then **2023–24** cooled: coffee's annual average even dipped slightly in 2024 while wages kept grinding higher. The split reopened hard in **2025**, when coffee's twelve-month change peaked near **+21%** in August, and widened further into **2026Q2**.
+## What happened next
 
-Soda never staged that second act. Its path is a slow grind under the wage line — higher than 2019, lower than pay growth, and quieter than the coffee scare that dominated food-price headlines.
+| 12 months to | Soft drinks | Coffee | All consumer prices |
+| --- | ---: | ---: | ---: |
+| July 2025 | +1.4% | +14.5% | +2.7% |
+| July 2026 | +3.0% | +10.3% | +3.4% |
+| November 2026 | +5.4% | +2.5% | +3.7% |
 
-## What the indexes actually measure
+Coffee, which was behind pay in 2024, rose quickly in 2025 and slowed by late 2026. We did not compare pay for 2025 or 2026.
 
-CPI item indexes are **price indexes**, not sticker prices for a particular bag or can. Coffee covers the coffee item stratum in the CPI market basket (ground, whole bean, and related retail coffee as BLS samples it). Carbonated drinks cover soft drinks in the same survey design. Neither series is a futures price, an import unit value, or a café latte ticket — though bean markets and retail promotions feed into what field staff observe.
+## Sources
 
-Median usual weekly earnings are also not a wage bill. CPS asks full-time wage and salary workers for their usual weekly pay before taxes; BLS publishes the median. That is a better “typical paycheck” than average hourly earnings for this story, but it still excludes the self-employed, many part-timers, and non-wage income. Composition shifts — who holds full-time jobs — can move the median even when no individual's pay changes.
+U.S. Bureau of Labor Statistics through DBnomics: price series for [carbonated drinks](https://db.nomics.world/BLS/cu/CUUR0000SEFN01) and [coffee](https://db.nomics.world/BLS/cu/CUUR0000SEFP01), and [median weekly earnings](https://db.nomics.world/BLS/le/LEU0252881500). CPI releases for [July 2025](https://fedprimerate.com/docs/CPI/Fed-Prime-Rate--Inflation--Consumer-Price-Index-CPI--JULY--2025.pdf), [July 2026](https://fedprimerate.com/docs/CPI/Fed-Prime-Rate--Inflation--Consumer-Price-Index-CPI--JULY--2026.pdf) and [November 2026](https://fedprimerate.com/docs/CPI/Fed-Prime-Rate--Inflation--Consumer-Price-Index-CPI--NOVEMBER--2026.pdf), in copies hosted by fedprimerate.com.
 
-Indexing both sides to 2019 puts them on a common percentage-point language. A coffee reading of 156 means the coffee item basket costs about **56%** more than in 2019 on average. A wage reading of 137 means the median full-time weekly check is about **37%** higher. The **gap** is arithmetic, not a claim that households buy only coffee.
-
-## Coffee's late surge
-
-Annual averages tell the pacing story cleanly. Coffee hovered near **100–103** in 2019–21, jumped to roughly **118** in 2022, plateaued near **122–123** in 2023, and actually eased toward **122** in 2024 while wages pushed toward **127**. That 2024 window is easy to miss in a single scary YoY print: coffee was briefly *cheaper relative to wages* than it had been at the 2022 peak.
-
-Then 2025–26 flipped the script. Incomplete 2025 quarters already average near **135** for coffee against wages near **131**; the first half of 2026 averages near **154** against wages near **136**. Monthly YoY for coffee hit **+20.8%** in **2025-08** and was still **+10.3%** in **2026-07**. All-items YoY in those months stayed near **3%**. The coffee move is a **relative-price** event, not a replay of 2022's broad inflation spike.
-
-Supply desks will cite weather in key origins, freight, and retail pass-through. This post does not adjudicate those channels. It only measures how far the BLS coffee stratum has run ahead of the CPS median check — and the answer, as of 2026Q2, is **nineteen index points**.
-
-## Why soda looks different
-
-Carbonated drinks rose too: from 100 in 2019 to about **111** in 2022, **116** in 2023, **120** in 2024, and **124** by 2026Q2. That is real money on the shelf. Relative to wages, though, the soda **gap stays negative** every year in the sample after 2019 — soda's index sits below the wage index. The wage-burden ratio (soda ÷ wages × 100) falls from 100 toward roughly **90** by 2026Q2: the same median worker needs about **10% fewer** wage-index units to cover the soda stratum than in 2019.
-
-That does not mean soda is “cheap” in cash terms. It means **paychecks outpaced soda CPI** over this window. Promotional intensity, private-label share, and packaging shifts can all dampen the measured index even when brand-name six-packs feel dear. Treat the soda line as a contrast case, not a lifestyle verdict.
-
-## Wage-burden arithmetic
-
-Define **wage burden** as beverage index ÷ wage index × 100, still anchored at 2019 = 100. Coffee burden ends 2026Q2 at **113.9**; soda burden at **90.3**. One way to read that: covering the coffee item basket takes about **14% more** of a median weekly check's growth path than it did in 2019, while soda takes about **10% less**.
-
-The burden series also shows *when* coffee hurt. Burden stayed near or below 100 through much of 2020–21 and again in 2024, then climbed through 2025 into 2026. Gap charts (beverage − wages) make the same point in index points: coffee's gap is **+19.1**; soda's is **−13.3**.
-
-Median weekly earnings themselves print **$1,258** in 2026Q2 versus a **$917** 2019 average — useful dollars for scale, but the index comparison remains the fair race because both sides move over time.
-
-## Annual path — indexes at a glance
-
-| Year | Coffee | Soda | Wages | All-items | Coffee−wages |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| 2019 | 100.0 | 100.0 | 100.0 | 100.0 | 0.0 |
-| 2020 | 100.5 | 103.5 | 107.3 | 101.2 | −6.9 |
-| 2021 | 103.1 | 105.3 | 108.8 | 106.0 | −5.7 |
-| 2022 | 117.9 | 110.5 | 115.4 | 114.4 | +2.5 |
-| 2023 | 122.8 | 116.3 | 121.6 | 119.2 | +1.1 |
-| 2024 | 121.7 | 119.7 | 126.5 | 122.7 | −4.8 |
-| 2025* | 135.2 | 120.8 | 131.3 | 125.7 | +3.9 |
-| 2026* | 153.9 | 123.3 | 135.8 | 129.4 | +18.1 |
-
-\\*2025 uses three published quarters (Q4 earnings and some CPI months disrupted by the 2025 appropriations lapse); 2026 uses H1 only. Gaps are annual averages of quarterly gaps.
-
-## Caveats — what this gap is not
-
-Several limits matter. **First**, CPI item indexes are national averages; local coffee and soda prices differ by metro, format, and brand. **Second**, median weekly earnings embed composition: when lower-paid workers exit full-time employment, the median can rise without a raise for those who remain. **Third**, October 2025 CPI cells are missing for these series; quarterly averages use remaining months, and 2025Q4 wages are unpublished in the extract used here. **Fourth**, indexing to 2019 is a storytelling choice — a 2015 or 2021 base would change levels but not the recent coffee–wage divergence. **Fifth**, this is not a welfare measure of caffeine consumption, café spending, or sugar taxes; it is a relative-price race between two BLS beverage strata and one CPS earnings median.
-
-None of those caveats erase the core print: **coffee CPI has run ahead of typical wages; carbonated-drink CPI has not.**
-
-## What to watch next
-
-Three releases keep the story honest. Watch whether coffee's YoY cools below high-single digits while the wage index keeps its recent pace — that would shrink the gap without requiring a coffee *deflation*. Watch whether soda's burden stays near 90 or mean-reverts if promo intensity fades. And watch the next full quarter of CPS medians after any remaining 2025 data gaps close, so the wage side of the race is not carrying a thin 2026 sample alone.
-
-For now the split is sharp enough for a one-line desk note: **coffee at 156, wages at 137, soda at 124 — same 2019 starting line, three different finishes.**
-`,
+**Corrected December 23, 2026:** an earlier version used the price series for beer and labeled it carbonated drinks. It said soft drink prices trailed pay. They rose faster.`,
   },
   {
     id: "nfip-repetitive-loss-properties-versus-policies-in-force-2026",

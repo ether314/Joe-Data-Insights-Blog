@@ -196,7 +196,6 @@ export interface Post {
     | "auto-insurance-cpi-versus-used-car-and-repair-prices-2026"
     | "npl-sites-with-construction-complete-versus-remaining-construction-2026"
     | "federal-firefighting-contract-aviation-hours-2026"
-    | "bead-allocations-versus-fcc-unserved-locations-2026"
     | "motor-vehicle-theft-rates-versus-violent-crime-rates-2026"
     | "first-time-buyer-share-versus-30-year-mortgage-rates-2026"
     | "pit-homelessness-versus-rental-vacancy-in-large-cocs-2026"

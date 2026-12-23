@@ -49,18 +49,13 @@ const POSTS = [
     forbidden: "Loading interactive charts",
   },
   {
-    slug: "bead-allocations-versus-fcc-unserved-locations-2026",
-    marker: "BEAD dollars per unserved location by state",
-    forbidden: "Loading interactive charts",
-  },
-  {
     slug: "federal-firefighting-contract-aviation-hours-2026",
     marker: "Exclusive-use vs CWN hours",
     forbidden: "Loading interactive charts",
   },
   {
     slug: "auto-insurance-cpi-versus-used-car-and-repair-prices-2026",
-    marker: "Insurance vs used-car and repair indexes",
+    marker: "Car insurance and used car prices",
     forbidden: "Loading interactive charts",
   },
   {
@@ -190,7 +185,7 @@ const POSTS = [
   },
   {
     slug: "coffee-and-carbonated-drink-cpi-versus-typical-wages-2026",
-    marker: "Coffee vs wage index race",
+    marker: "Coffee, soft drinks and pay",
     forbidden: "Loading interactive charts",
   },
   {
