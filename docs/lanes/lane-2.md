@@ -1,0 +1,68 @@
+# Lane 2: new posts
+
+## Split (chosen by the owner, 2026-12-23)
+
+| Lane | Job |
+|---|---|
+| 1 | Site code, speed, SEO |
+| 2 | New posts |
+| 3 | Fact-check and clean up old posts |
+
+Lane 1 reported on 2026-12-23 that the owner confirmed this split: new posts are
+lane 2's alone.
+
+## Shipping
+
+- One pull request per batch into `master`. The owner merges and deploys.
+- Lane 2 never merges and never deploys.
+- **Do not deploy from git** until `humanoid-robot-platforms-compared-2026` is
+  committed: it is on the live site but not in this repository.
+
+## Rules for every new post
+
+1. Every number comes from an official file fetched by `scripts/lane2/fetch-*.mjs`
+   into `src/data/lane2/*.data.ts`. Article text interpolates those values.
+2. No invented organizations, people or places; no "desk" tallies; no estimate
+   without a stated method.
+3. A fresh agent checks the claims against the sources before the pull request.
+4. Standalone topic, never a sequel. At least 1,200 words, 6 H2s, a table and
+   caveats; at least 3 chart types, 4 panels and 2 controls; 0 or 1 internal links.
+
+## Files lane 2 owns
+
+`src/data/lane2/**`, `src/components/visualizations/lane2/**`, `scripts/lane2/**`,
+this file, and hero images for its own slugs. Shared files get small additive hooks
+only. `src/data/posts.ts` mixes CRLF and LF line endings: edit it byte-preserving.
+
+## Running it
+
+```bash
+node scripts/lane2/fetch-asteroid-passes.mjs
+```
+
+```bash
+npm run build
+```
+
+In a cloud container whose Chromium is newer than the pinned Playwright:
+
+```bash
+NODE_OPTIONS="--import $PWD/scripts/lane2/use-system-chromium.mjs" node scripts/smoke-test-viz-posts.mjs
+```
+
+## State
+
+- 2026-12-23: batch 1 (asteroid passes, earthquake counts, IRS state migration)
+  submitted for review. The "nonstop" wake-up was switched off after a usage
+  limit hit; all lanes share one limit, so run light.
+- 2026-12-23: batch 2 (overdose deaths by state, tariff collections and refunds,
+  New York noise complaints) added after the owner asked for the next batch.
+- Noise data: count and group addresses, never store or publish one.
+- CDC reports New York City apart from New York state; add them together.
+- 2026-12-23: batch 3 (tide-gauge flood days, vehicle recall concentration,
+  exoplanet discovery methods). The owner asked in the manager session that lanes
+  never idle; the hourly wake-up is on again and switches off on a usage limit.
+- NOAA flood counts are nested (`minCount` includes the moderate and major days).
+  Pacific island gauges use lowered thresholds; do not rank them with the rest.
+- Exoplanet sizes: count only transiting planets with a value, not a limit.
+- Before each batch: merge `master` and read `docs/fact-check-log.md` (lane 3).

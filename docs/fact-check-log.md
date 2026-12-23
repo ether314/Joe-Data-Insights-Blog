@@ -595,9 +595,16 @@ Second round of main articles:
 | energy-systems | fixable, hand-rounded mix values off by a few points; trade shares unchecked | rewritten from OWID, Eurostat and World Bank; trade shares removed |
 | ai-power-grid | fixable, unsourced in-between scenario years | those points removed |
 
-The other 9 main articles are unchecked: heavy-industrial-capacity, fiscal-plumbing, adaptation-economics,
-geopolitics-institutions, migration-humanitarian, ai-financing, industrial-robotics, ai-supply-chain,
-ai-capex-intensity.
+Third round of main articles:
+
+| Post (-research-2026) | Verdict | Action |
+|---|---|---|
+| heavy-industrial-capacity | fabricated (forging count, dry dock shares, aircraft site split) | rewritten from UNCTADstat and World Steel; unsupported parts removed |
+| adaptation-economics | fabricated chart series; headline figures sound but old | rewritten from UNEP 2026, CPI 2026 and Swiss Re |
+| fiscal-plumbing | fixable, stale dates and outlays, unsourced paths and scores | rewritten from current Treasury and agency figures |
+
+The other 6 main articles are unchecked: geopolitics-institutions, migration-humanitarian, ai-financing,
+industrial-robotics, ai-supply-chain, ai-capex-intensity.
 
 132 near-duplicate sequel posts were redirected (301, firebase.json) into the 20 main articles, with the owner's approval.
 

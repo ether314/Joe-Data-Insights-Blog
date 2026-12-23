@@ -8,6 +8,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { chromium } from "playwright";
 import { startStaticServer, stopStaticServer } from "./lib/static-server.mjs";
+import { LANE2_SMOKE_POSTS } from "./lane2/smoke-posts.mjs";
 
 const root = process.cwd();
 const live = process.argv.includes("--live");
@@ -16,6 +17,7 @@ const baseUrl = live
   : `http://127.0.0.1:${process.env.SMOKE_PORT || 4173}`;
 
 const POSTS = [
+  ...LANE2_SMOKE_POSTS,
   {
     slug: "pit-homelessness-versus-rental-vacancy-in-large-cocs-2026",
     marker: "PIT count vs home-state rental vacancy",
@@ -714,7 +716,7 @@ const POSTS = [
   },
   {
     slug: "heavy-industrial-capacity-research-2026",
-    marker: "Yards, dry docks, and the forge base",
+    marker: "Ships, steel and who owns the fleet",
     forbidden: "Loading interactive charts",
   },
   {

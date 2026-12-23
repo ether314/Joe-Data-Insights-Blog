@@ -1,0 +1,24 @@
+"use client";
+
+import dynamic from "next/dynamic";
+import type { ComponentType } from "react";
+
+/** Lane 2 charts, keyed by `Post.visualization`. Keys start with "l2-". */
+
+const loading = () => (
+  <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
+    <p className="text-sm text-slate-500">Loading interactive charts…</p>
+  </div>
+);
+
+export const LANE2_VISUALIZATIONS: Record<string, ComponentType> = {
+  "l2-asteroid-passes": dynamic(() => import("./AsteroidPassesDashboard"), { ssr: false, loading }),
+  "l2-earthquake-records": dynamic(() => import("./EarthquakeRecordsDashboard"), { ssr: false, loading }),
+  "l2-irs-migration": dynamic(() => import("./IrsMigrationDashboard"), { ssr: false, loading }),
+  "l2-overdose-deaths": dynamic(() => import("./OverdoseDeathsDashboard"), { ssr: false, loading }),
+  "l2-customs-duties": dynamic(() => import("./CustomsDutiesDashboard"), { ssr: false, loading }),
+  "l2-noise-complaints": dynamic(() => import("./NoiseComplaintsDashboard"), { ssr: false, loading }),
+  "l2-flood-days": dynamic(() => import("./FloodDaysDashboard"), { ssr: false, loading }),
+  "l2-vehicle-recalls": dynamic(() => import("./VehicleRecallsDashboard"), { ssr: false, loading }),
+  "l2-exoplanets": dynamic(() => import("./ExoplanetsDashboard"), { ssr: false, loading }),
+};

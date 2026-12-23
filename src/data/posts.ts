@@ -1,6 +1,8 @@
 import type { Post } from "@/types/post";
+import { lane2Posts } from "./lane2/posts";
 
 export const samplePosts: Post[] = [
+  ...lane2Posts,
   {
     id: "ai-voice-video-music-price-vs-quality-2026",
     slug: "ai-voice-video-music-price-vs-quality-2026",
@@ -12868,89 +12870,89 @@ For desks that underwrite healthcare supply chains, the operational sentence is 
     id: "heavy-industrial-capacity-research-2026",
     slug: "heavy-industrial-capacity-research-2026",
     title:
-      "Charted: China Builds 55% of Merchant Ships — but Only 6 Shops Forge Nuclear-Class Heavy Metal",
+      "Charted: China Delivers 54% of the World's New Ship Tonnage",
     excerpt:
-      "Who still has the yards, dry docks, and ultra-heavy forges to build physical capital stock? China delivers 54.6% of merchant GT and ~62% of tracked VLCC docks; Renton alone finishes 31.7% of large jets; RPV-class forging sits in a six-shop club with zero US members.",
+      "China, South Korea and Japan built 94% of new merchant ship tonnage in 2025. Ownership is a different map: Greece builds almost none but owns 16% of world capacity.",
     themeId: "heavy-industrial-capacity",
-    content: `Software scales on racks. Physical capital stock still scales on **yards, dry docks, final-assembly lines, and ultra-heavy forges**. The core industrial question for 2026 is not “who announced a factory,” but **who can still cut, weld, float, and forge the things that take decades to replace**: merchant hulls, large jets, reactor-class pressure vessels, and the dock capacity that keeps those fleets alive.
+    content: `China delivered **53.8%** of the world's new merchant ship tonnage in 2025, South Korea **27.3%** and Japan **13.1%**. Together that is **94%**. All of Europe built 3.0%.
 
-This research cross-walks five builder bases that rarely share a slide: **merchant shipbuilding GT deliveries**, **VLCC-capable dry docks**, **large-jet final-assembly sites**, **ultra-heavy nuclear-class forges**, and **crude steel**. Companion deep-dives already map the ship and aircraft slices in detail — [global shipbuilding GT delivery concentration](/blog/global-shipbuilding-gt-delivery-concentration-2026) and [commercial aircraft final-assembly geography](/blog/commercial-aircraft-final-assembly-geography-2026). Here the point is the **cross-sector pattern**: East Asia dominates floatable steel; North America still dominates large-jet handovers; ultra-heavy forging is a six-shop oligopoly; and **owning demand is not the same as owning the builder base**.
+Ships, steel and reactor vessels all depend on plant that takes years and large sums to build, so where that plant sits changes slowly.
 
-## The cross-sector scoreboard
+## Who builds the ships
 
-| Builder base | Primary metric | Leader | Leader share | Binding geography |
-| --- | --- | --- | ---: | --- |
-| Merchant shipbuilding | 2024 GT deliveries (UNCTAD) | China | **54.6%** | China + Korea + Japan = **95.2%** |
-| VLCC-capable dry docks | Tracked large-dock inventory | China | **~62%** | Korea ~18%, Japan ~8% |
-| Large-jet FALs | 2025 attributed handovers | Renton (Boeing) | **31.7%** | Top 3 sites **66%**; US campuses **54.5%** |
-| Ultra-heavy forges | RPV-class shop count | Japan / China (tied on shops) | **2 of 6 each** | Only **6** tracked shops worldwide |
-| Crude steel | 2024 production (World Steel) | China | **53.8%** | Broad regional tail after China |
+Share of gross tonnage delivered, by where the ship was built.
 
-Toggle the dashboard’s **Sector shares** panel across those five lenses. The leader **changes**. That is the whole thesis: “industrial capacity” is not one HHI. A country can own steel and shipyards and still lack an RPV-class forge — or host half of jet handovers while building almost no merchant GT.
+| Year | China | South Korea | Japan | Everyone else |
+| --- | ---: | ---: | ---: | ---: |
+| 2014 | 35.9% | 34.4% | 21.0% | 8.7% |
+| 2015 | 37.2% | 35.0% | 19.0% | 8.8% |
+| 2016 | 33.5% | 38.1% | 20.0% | 8.4% |
+| 2017 | 36.0% | 34.4% | 20.0% | 9.6% |
+| 2018 | 40.1% | 25.2% | 24.9% | 9.8% |
+| 2019 | 35.0% | 32.9% | 24.6% | 7.5% |
+| 2020 | 40.3% | 31.5% | 22.2% | 6.1% |
+| 2021 | 44.2% | 32.4% | 17.6% | 5.8% |
+| 2022 | 46.6% | 29.2% | 17.2% | 6.9% |
+| 2023 | 50.7% | 28.3% | 15.4% | 5.6% |
+| 2024 | 54.6% | 28.0% | 12.6% | 4.9% |
+| 2025 | 53.8% | 27.3% | 13.1% | 5.7% |
 
-## Shipyards: the Asia trio is the world
+China's share rose from 35.9% in 2014 to 53.8% in 2025. South Korea and Japan both lost ground over the same period.
 
-UNCTAD’s Review of Maritime Transport 2025 puts China at **54.6%** of 2024 merchant GT deliveries, Korea at **28.0%**, Japan at **12.6%**. The Asia trio clears **95.2%**. Europe’s aggregate merchant print is under **1%**; the United States is a rounding error at **~0.04%**. That is not a cyclical soft patch. It is a multi-decade migration of the yard map, shown in the dashboard’s **Ship share path** from Japan’s 1980s peak-era dominance through Korea’s ascent to China’s >50% milestone in 2023–24.
+## Who owns them
 
-Dry docks tell the same story in concrete. On a tracked inventory of **VLCC-capable** docks, China holds roughly **three-fifths**, Korea nearly a fifth, Japan high single digits. Repair and naval-specialist yards in Europe and the US still matter for cruise ships, carriers, and submarines — Newport News, Fincantieri, Meyer — but they are **not** the merchant float machine. Sort the **Yard / dock map** by large dry docks and the merchant complexes in China and Korea sit at the top of the relative capacity index.
+Building a ship and owning it are different things. The second column shows each economy's share of world fleet carrying capacity by beneficial owner at the start of 2026.
 
-## Aircraft FALs: a different continent wins
+| Economy | Share of ships built, 2025 | Share of fleet owned, 2026 |
+| --- | ---: | ---: |
+| China | 53.8% | 15.0% |
+| South Korea | 27.3% | 4.0% |
+| Japan | 13.1% | 9.7% |
+| Greece | 0.0% | 15.8% |
+| United States | 0.0% | 1.8% |
 
-Open **Aircraft FALs**. The same physical-capital question applied to large jets flips the map. Attributed 2025 handovers concentrate on a handful of campuses: **Renton 31.7%**, Hamburg 19.0%, Toulouse 15.2%. The **top three sites hold 66%**; **US final-assembly campuses still clear 54.5%** of the large-jet pool even though Airbus spreads A320 family volume across Europe, China, and Alabama.
+Greece builds almost no ships yet owns 15.8% of world capacity. The United States owns 1.8% and builds well under 1%.
 
-That is why industrial-policy talk that treats “shipyards and jet factories” as interchangeable East Asian stories is wrong. Merchant GT is an East Asian production network. Large-jet handovers remain a **US + Northwest Europe** hangar story, with Tianjin and Shanghai as growing but still minority nodes. Our geography companion post walks the site ladder in more depth; the research takeaway here is simpler: **builder power in aviation is site-concentrated and Atlantic-heavy**, not a mirror of UNCTAD’s ship table.
+## Steel
 
-## Build vs own: Greece floats fleets China welds
+| Country | Crude steel 2025, million tonnes | World share |
+| --- | ---: | ---: |
+| China | 960.8 | 52.0% |
+| India | 164.9 | 8.9% |
+| United States | 81.9 | 4.4% |
+| Japan | 80.7 | 4.4% |
+| Russia | 67.9 | 3.7% |
+| South Korea | 62.2 | 3.4% |
 
-Switch to **Build vs own**. Beneficial ownership of the merchant fleet and the geography of deliveries diverge sharply. Greece owns on the order of **16%** of world tonnage while building almost none of it. China builds **~55%** of new GT while owning closer to **14%**. Korea builds far more than it owns. The United States owns a modest fleet share and builds essentially none of the commercial merchant pipeline.
+China made more steel in 2025 than the rest of the world combined, although its output fell from 1,005.1 million tonnes in 2024.
 
-Aviation and steel land closer to the 1:1 line — US FALs and US airline demand are not as mismatched as US shipyards and US cargo ownership — but the shipping scatter is the cleanest illustration of the theme’s meta-question. **Capital stock can be owned in Piraeus and fabricated in Jiangsu.** Policy that only tracks fleet flags or airline registries will misread where the scarce welding capacity sits.
+## The largest forgings
 
-## Ultra-heavy forges: six shops, zero US RPV-class members
+The biggest reactor pressure vessels need forging presses of about 14,000 to 15,000 tonnes. The World Nuclear Association lists these firms as having very heavy forging capacity in operation:
 
-The **Heavy forges** panel is the scarcest layer. Reactor-pressure-vessel-class and comparable ultra-heavy components still depend on a tiny set of shops: Japan Steel Works (Muroran), Doosan Enerbility (Changwon), China First Heavy Industries, Shanghai Electric’s heavy forge complex, Framatome / Le Creusot, and Sheffield Forgemasters as a heavy-vessel peer. Equal-weight across that tracked six-shop set, Japan and China each take about a third of shop count; Korea and Europe split the rest. **North America has no shop in this RPV-class inventory.**
+| Country | Firms |
+| --- | --- |
+| Russia | OMZ Izhora, Atommash, Petrozavodskmash, ZiO-Podolsk |
+| China | China First Heavy Industries, China Erzhong, Shanghai Electric |
+| South Korea | Doosan, Taewoong |
+| Japan | Japan Steel Works |
+| France | Le Creusot |
 
-That matters for nuclear new-build timelines, naval propulsion, and any industrial strategy that assumes “steel capacity” implies “forging capacity.” Crude steel at **53.8%** Chinese production share is abundant relative to ultra-heavy forging. The bottleneck is **ingot size, heat-treatment bays, and certified nuclear-quality process control**, not blast furnaces.
+No US company is on that list. The list is about capability: it does not say how many large forgings each firm can turn out in a year, or how much of its press time goes to other work.
 
-## What the sector toggles reveal about risk
+## Aircraft, for scale
 
-Put the five sector bars side by side in your head:
+Airbus delivered 793 commercial aircraft in 2025 and Boeing 600. Those are company totals. The Airbus release breaks deliveries down by aircraft family, not by assembly site, so this article no longer assigns them to particular plants.
 
-1. **Ship / dock shock** hits East Asia first — a Chinese yard slowdown or Korean LNG-carrier slot squeeze moves global floatable capital stock immediately.
-2. **Jet shock** hits Renton, Hamburg, and Toulouse — one campus can be a third of world large-jet handovers.
-3. **Forge shock** hits a six-address phone book — lead times measured in years, not quarters.
-4. **Steel shock** is broader but still China-weighted; the rest-of-Asia and Europe/NA tails are thicker than in shipbuilding.
-5. **Own-vs-build mismatch** means financial claims on fleets and aircraft can be geographically far from the welders and riveters that replace them.
+## Sources
 
-Fiscal and industrial-policy packages that subsidize “manufacturing” without distinguishing these layers will buy the wrong bottleneck. Pair this map with [fiscal-industrial policy](/blog/fiscal-industrial-policy-research-2026) when the question is which incentives actually touch yards and FALs rather than generic plant investment.
+[UNCTADstat](https://unctadstat.unctad.org/) (shipbuilding and fleet ownership); [World Steel in Figures 2026](https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2026.pdf); [World Nuclear Association on heavy manufacturing](https://world-nuclear.org/information-library/nuclear-fuel-cycle/nuclear-power-reactors/heavy-manufacturing-of-power-plants); [Airbus 2025 deliveries](https://www.airbus.com/en/newsroom/press-releases/2026-01-airbus-reports-793-commercial-aircraft-deliveries-in-2025); [Boeing 2025 deliveries, reported by AIAA](https://aiaa.org/2026/01/14/boeing-delivers-600-jets-in-2025-marking-strongest-year-since-2018/).
 
-## Who is exposed — and who still has optionality
-
-**Exposed:** shippers and energy traders who assume dry-dock and newbuild slots are fungible outside China/Korea; airlines and lessors whose delivery slots cluster on one FAL campus; nuclear and naval programs that treat RPV-class forging as a competitive market; US merchant-marine ambitions that confront a **0.04%** commercial GT delivery share.
-
-**Relative optionality:** Airbus’s multi-continent FAL network as a hedge inside aviation; Korea’s high-value LNG and complex hull niches inside a China-led GT world; Europe’s cruise/naval specialists and Le Creusot forge as narrow but real capability islands; Japan’s remaining yard and JSW forge footprint as a quality-and-certification hedge even as GT share fades.
-
-**What would rewrite the map:** a sustained US or European merchant newbuild renaissance large enough to move GT shares out of the noise; a COMAC ramp that lifts Shanghai well above ~1% of large-jet handovers; a new Western RPV-class forge or certified expansion that breaks the six-shop club; or a Chinese dock/yard consolidation shock that forces orderbooks toward Korea and Japan at scale.
-
-## Caveats and methodology
-
-- **Sectors are not additive.** Do not average ship GT share with FAL share into a fake “overall industrial capacity” index.
-- **Dry-dock and forge counts are tracked inventories**, not a complete global registry. Coverage favors large, disclosed complexes.
-- **Yard capacity index is relative** within the dashboard’s sample — not absolute GT or compensated CGT.
-- **Aircraft site shares for multi-FAL A320 volume are line-estimated** in the companion geography post; Renton’s lead is more robust than ranks 2–5.
-- **Aviation “own” shares** on the scatter are demand/fleet proxies, not UNCTAD-style beneficial-ownership statistics.
-- **Ultra-heavy forge list is capability-class**, not revenue-weighted; equal-weight shop shares overstate tiny peers and understate JSW/Doosan throughput.
-- **Steel production ≠ heavy fabrication.** Plate, sections, and forgings are different industrial systems.
-- **Naval and cruise yards** are strategically important but deliberately separated from the merchant GT leaderboard.
-
-## The shareable takeaway
-
-Physical capital stock is still built where the **yards, docks, hangars, and forges** are — and those maps disagree. **China delivers 54.6% of merchant GT** and anchors ~**62%** of tracked VLCC-capable docks; the Asia ship trio clears **95%**. **Renton alone finishes 31.7%** of large-jet handovers; US FALs still hold a majority. **Only six shops** sit in the tracked nuclear-class forge set, **none in the United States**. Owning fleets or airlines does not own the welder. Watch **sector-specific builder shares**, not a single “manufacturing” headline, to see who can still expand the physical capital stock.
-`,
+**Rewritten December 23, 2026:** an earlier version of this article said only six shops could make nuclear-class forgings, gave dry dock shares for which we found no source, and split aircraft deliveries among assembly sites as if the split were reported. Those claims have been removed or corrected.`,
     category: "Industry",
-    imageUrl: "/images/industry-heavy-industrial-capacity-research-2026-hero.png",
+    imageUrl: "/images/industry-heavy-industrial-capacity-research-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic shipyard dry dock with gantry cranes and glowing concentration bars — heavy industrial capacity builder base",
+      "Bar chart of shares of merchant ship tonnage delivered in 2025 by builder",
     publishedAt: "2026-08-20T23:45:00Z",
     updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
@@ -12961,96 +12963,72 @@ Physical capital stock is still built where the **yards, docks, hangars, and for
     id: "fiscal-plumbing-research-2026",
     slug: "fiscal-plumbing-research-2026",
     title:
-      "Charted: $2.3T Tax Expenditures, OASDI Empty by 2034, and $7.8T of GSE Credit",
+      "Charted: US Tax Breaks Are Worth About $2.3 Trillion, More Than Social Security",
     excerpt:
-      "The real fiscal levers sit outside the discretionary fight: JCT tax expenditures hit $2.3T in FY2026, OASDI reserves deplete ~2034, and Fannie/Freddie MBS still steers ~$7.8T of housing credit off-budget.",
+      "Tax breaks, trust funds and federal guarantees in one place. Tax expenditures are about $2.3 trillion in fiscal 2026, and Social Security's retirement fund is projected to use up its reserves in late 2032.",
     themeId: "fiscal-plumbing",
-    content: `Congress argues about appropriation titles. Markets and households live inside a different ledger. The interactive map above answers the theme’s core question — **which budget lines, trust funds, and off-balance vehicles move real levers?** — by putting three plumbing layers on one screen: the **tax-code shadow budget**, the **trust-fund entitlement spine**, and the **guarantee books** that steer housing, education, and deposit risk without annual floor fights.
+    content: `Federal tax breaks are estimated at about **$2.3 trillion** in fiscal year 2026. That is more than Social Security spent that year, which was **$1.67 trillion**. Much of what the US government does with money shows up outside the annual budget debate: in the tax code, in trust funds and in loans and guarantees.
 
-The shareable frame is narrow. **JCT projects about $2.3 trillion** of tax expenditures in FY2026 — larger than Social Security outlays on a like-for-like scale comparison. **Combined OASDI reserves** are on a mid-2020s Trustees path toward **depletion around 2034**. **Fannie Mae and Freddie Mac** still back roughly **$7.8 trillion** of mortgage-backed securities. Those three facts are not the same accounting identity. They are the same *political* identity: the fights that actually reprice retirement, health, and housing credit rarely show up as a single “nondefense discretionary” amendment.
+## Spending through the tax code
 
-## The discretionary mirage
+These are the ten largest tax expenditures for fiscal 2026 on the Joint Committee on Taxation's estimates, as reported by the Committee for a Responsible Federal Budget.
 
-| Lever class | Rough FY scale | Budget visibility | What it actually steers |
-| --- | ---: | --- | --- |
-| All discretionary (approx) | ~$1.7T | High — annual bills | Defense + agency ops |
-| JCT tax expenditures (FY2026) | **$2.3T** | Medium — tax score, not outlay | ESI, pensions, CG rates, credits |
-| SS + Medicare outlays (approx) | ~$2.2T | High on outlay side; trust-fund rules | Payroll taxes, COLAs, HI/SMI design |
-| Net interest (approx) | ~$0.97T | High, hard to cut | Debt service / first claim |
-| GSE MBS outstanding | **~$7.8T stock** | Low — guarantee, not appropriation | Mortgage rates & credit availability |
-| Federal Direct Student Loans | ~$1.6T stock | Medium — credit reform scoring | Tuition finance & borrower relief |
+| Tax break | FY2026 |
+| --- | ---: |
+| Retirement savings and pensions | $355B |
+| Lower rates on dividends and capital gains | $252B |
+| Employer health insurance | $240B |
+| Child and dependent credits | $128B |
+| ACA health subsidies | $105B |
+| Charitable deduction | $78B |
+| Pass-through business deduction | $76B |
+| Stepped-up basis at death | $73B |
+| Earned income tax credit | $67B |
+| State and local tax deduction | $60B |
 
-Read the table as a hierarchy of *leverage density*, not a sum. Discretionary is loud because it is annual. Tax expenditures and trust funds are quieter because they are permanent law. Off-balance credit is quietest of all: the stock can dwarf a year’s outlays while the appropriation line stays a footnote.
+The Treasury publishes its own estimates with different definitions. In its latest release, fiscal 2026 figures include $297 billion for employer health insurance, $192 billion for capital gains, $164 billion for defined contribution plans and $148 billion for untaxed imputed rent on owner-occupied homes. The two sets should not be mixed line by line, and neither shows what repeal would raise, because people would change what they do.
 
-Pair this map with our [tax-expenditure catalog](/blog/us-tax-expenditure-catalog-2026) for the line-item ranking, and with the [Social Security depletion path](/blog/us-social-security-trust-fund-depletion-path-2026) for the reserve clock. This research post is the *system diagram* those two pieces sit inside.
+## Where the cash goes
 
-## Tax expenditures are the shadow budget
+| Outlays, fiscal 2026 | Amount | Share of all outlays |
+| --- | ---: | ---: |
+| Social Security | $1,667B | 23% |
+| Medicare | $1,073B | 15% |
+| Net interest | $1,052B | 14% |
+| National defense | $965B | 13% |
 
-JCT’s FY2026 aggregate — **$2.3T**, after **$2.2T** in FY2025 and **$11.7T** over 2025–2029 in the CRFB summary — is the cleanest public meter of “spending through the Code.” The top ten lines alone are about **$1.43T**: pensions and retirement exclusions (**$355B**), preferential capital-gains and dividend rates (**$252B**), the employer-sponsored health exclusion (**$240B**), child/dependent credits (**$128B**), ACA subsidies (**$105B**), then charity, §199A, step-up at death, EITC, and SALT.
+Total outlays were about $7.4 trillion. Net interest passed $1 trillion and was larger than national defense.
 
-Toggle the dashboard’s **Tax-exp rank** and **By family** panels between JCT and Treasury. The ranking is not interchangeable. Treasury’s published FY2026 headlines put the employer medical exclusion at **$296B** — a **$56B packaging gap** versus JCT’s **$240B** ESI line — and surface **imputed rent ($157B)** and **DC employer plans ($156B)** that JCT folds into broader concepts. That is methodology, not a spreadsheet error. Analysts who cite only one office can cherry-pick a preferred giant.
+## Trust fund dates
 
-Two caveats travel with every tax-expenditure chart. **Do not sum line items** as the revenue from simultaneous repeal — interactions and behavior matter. And refundable credits blur revenue loss and outlays; the deficit impact is real either way. For industrial-policy credit growth on the tax side, see our [subsidies and industrial-policy series](/blog/fiscal-industrial-policy-research-2026).
+| Trust fund | Reserves projected to run out | Held at September 30, 2026 |
+| --- | --- | ---: |
+| Social Security retirement and survivors (OASI) | Late 2032 | $2.18 trillion |
+| Social Security disability (DI) | Not within the 75-year projection | $0.26 trillion |
+| Both combined | 2034 | $2.44 trillion |
+| Medicare hospital insurance (Part A) | 2033 | |
 
-## Trust funds are the entitlement spine
+Running out of reserves does not mean payments stop. Income keeps arriving: the trustees estimate it would cover 78% of retirement and survivor benefits at the OASI date, or 83% of scheduled benefits if the two Social Security funds were combined.
 
-Social Security and Medicare are not “discretionary plus a trust-fund sticker.” They are dedicated-revenue machines with legal claim on special-issue Treasuries until reserves hit zero. In the mid-2020s Trustees framing used here (rounded for the map):
+## Loans and guarantees
 
-- **OASI** — retirement and survivors — depletes around **2033**
-- **OASDI combined** — the headline meter markets quote — around **2034**
-- **Medicare HI (Part A)** — around **2036**
-- **SMI (Parts B+D)** — adequately financed via premiums and general revenue, not a classic exhaustion clock
-- **DI** alone remains solvent far longer; the political clock is OASI/OASDI
+The government also stands behind large amounts of borrowing that do not appear as annual spending in the same way.
 
-The dashboard’s **Trust funds** panel shows an illustrative reserve runoff: OASDI and HI balances declining toward those depletion years. At OASDI exhaustion, continuing payroll taxes still cover a large share of scheduled benefits — historically scored near **four-fifths** in recent Trustees prints — but the ability to redeem accumulated reserves ends. That is a *benefit cut by formula*, not a shutdown metaphor, unless Congress changes law.
+- **Fannie Mae and Freddie Mac**, in federal conservatorship, had a guaranty book and mortgage portfolio of about $4.1 trillion and $3.7 trillion at the end of September 2026.
+- **The Federal Housing Administration** had about $1.7 trillion of forward mortgage insurance in force in fiscal 2026.
+- **Federal Student Aid** held about $1.6 trillion of direct student loans at the end of September 2026.
 
-The plumbing point is sharper than the scare headline. **Payroll-tax rates, taxable-maximum design, COLA formulas, and HI financing** move more retirement and hospital cash than most appropriation riders. If you only watch the 302(b) allocations, you are watching the wrong valve.
+These measure different things. A guarantee is only a cost if borrowers default and recoveries fall short, so the amounts are exposure, not expected loss, and they should not be added to the national debt.
 
-## Off-balance vehicles steer credit without floor fights
+## Sources
 
-Guarantees and federal credit programs are where fiscal capacity becomes *private balance-sheet capacity*. The dashboard’s **Off-balance** scatter plots editorial scores for budget visibility against policy leverage, with bubble size equal to stock:
+[CRFB summary of Joint Committee on Taxation estimates](https://www.crfb.org/blogs/jct-projects-tax-expenditures-will-be-23t-2026); [Treasury tax expenditures, FY2028 release](https://home.treasury.gov/system/files/131/Tax-Expenditures-FY2028.pdf); [Monthly Treasury Statement](https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/); [2026 Social Security Trustees Report](https://www.ssa.gov/OACT/TR/2026/II_A_highlights.html); [KFF on the 2026 Medicare Trustees Report](https://www.kff.org/medicare/key-facts-about-medicare-spending-trends-and-projections-from-the-2026-medicare-trustees-report/); [Freddie Mac third quarter 2026 results](https://www.freddiemac.com/investors/financials/pdf/2026er-3q26_release.pdf); [FHA annual report 2026](https://www.hud.gov/sites/default/files/Housing/documents/2026FHAAnnualReportMMIFund.pdf); [Federal Student Aid portfolio](https://studentaid.gov/sites/default/files/fsawg/datacenter/library/PortfolioSummary.xls); Fannie Mae third quarter 2026 results.
 
-- **GSE MBS (~$7.8T)** — high leverage, low visibility; mortgage credit availability is a federal guarantee story dressed as a secondary-market utility
-- **FDIC-insured deposits (~$10.5T)** — the systemic backstop stock; almost never debated as “spending,” always present when banks wobble
-- **FHA/VA insurance (~$2.1T)** — housing credit for specific borrower channels
-- **Direct Student Loans (~$1.6T)** — more visible because credit-reform scoring and forgiveness fights put it on front pages
-- **PBGC** — smaller stock, real pension-guarantee optionality when plans fail
-
-Filter to housing credit and the thesis concentrates: **mortgage rates and underwriting standards** are fiscal-plumbing outcomes even when the unified deficit print barely moves. Student-loan forgiveness debates are the rare moment an off-balance stock becomes a partisan appropriation-style fight — which is why they look anomalous next to the quiet GSE book.
-
-## What moves when Congress actually turns a valve
-
-If the question is “what changes household cash and credit next year,” the ranked levers look nothing like a CBO discretionary baseline:
-
-1. **ESI exclusion and ACA subsidy design** — health compensation and Marketplace enrollment
-2. **Retirement exclusions and required distribution rules** — private retirement saving volume
-3. **Capital-gains / dividend rate structure and step-up** — realization timing and estate planning
-4. **OASDI payroll tax / benefit formula** — near-retiree cash flows after depletion risk becomes political
-5. **GSE guarantee fees and FHFA capital rules** — mortgage spreads without a new housing bill
-6. **Net interest path** — the rising first claim that crowds the rest of the unified budget
-
-Every item above can move **hundreds of billions** over a decade without a single popular “spending cut” headline — or can explode into one when the trust-fund date or a forgiveness score hits the news.
-
-## Caveats
-
-- **Tax-expenditure line items must not be summed** as a joint repeal score; packaging differs between JCT and Treasury
-- **Trust-fund depletion years and reserve paths are rounded mid-2020s Trustees framing** for the map — not a live SSA score sheet; see the dedicated SS post for report-vintage detail
-- **Plumbing-layer pie and visibility/leverage scores are editorial composition tools**, useful for exploration, not official CBO tables
-- **Off-balance stocks are public outstanding/exposure round numbers** (GSE MBS, Direct Loans, insured deposits, FHA/VA, PBGC) — definitions differ across FHFA, ED, FDIC, and PBGC releases
-- **Budget yardsticks (SS, Medicaid, discretionary, net interest)** are approximate FY-scale comparisons, not identical accounting concepts
-- **Payroll-tax effects on ESI** are excluded from the income-tax expenditure estimates shown in the rank panel
-
-## Methodology
-
-**JCT aggregates and top-10 FY2026 ranking** follow the Committee for a Responsible Federal Budget summary of JCT estimates (February 2026). **Treasury largest items** are from the Office of Tax Analysis Tax Expenditures FAQ (FY2026 estimates). **Trust-fund depletion years and reserves** are rounded from recent SSA / Medicare Trustees intermediate assumptions for dashboard scale. **Off-balance stocks** use public FHFA / Education Department / FDIC / related release round numbers for outstanding guarantees and loan books. The pie of plumbing layers is an editorial map that juxtaposes annual flows with guarantee stocks — deliberately *not* a single official identity.
-
-**Unlike the tax-expenditure catalog alone, this piece is the system diagram:** tax code + trust funds + off-balance credit as one fiscal-plumbing stack. **Unlike the Social Security depletion post alone, it asks which other valves sit beside OASDI** when households and markets actually reprice.
-
-Related reading: [US tax expenditure catalog 2026](/blog/us-tax-expenditure-catalog-2026) and [Social Security trust-fund depletion path](/blog/us-social-security-trust-fund-depletion-path-2026).`,
+**Rewritten December 23, 2026:** an earlier version of this article gave out-of-date trust fund dates, understated Social Security and Medicare spending by about half a trillion dollars, and charted depletion paths and policy scores that no source had published. Those have been corrected or removed.`,
     category: "Global Systems",
-    imageUrl: "/images/global-systems-fiscal-plumbing-research-2026-hero.png",
+    imageUrl: "/images/global-systems-fiscal-plumbing-research-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic visualization of fiscal plumbing pipes feeding tax-code channels, trust-fund reservoirs, and off-balance credit valves",
+      "Bar chart comparing the largest US tax breaks in fiscal year 2026",
     publishedAt: "2026-08-20T22:00:00Z",
     updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
