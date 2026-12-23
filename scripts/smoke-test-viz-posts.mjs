@@ -251,7 +251,7 @@ const POSTS = [
   },
   {
     slug: "afcars-exit-reasons-versus-median-time-in-care-2026",
-    marker: "Exit mix vs median months",
+    marker: "How children leave foster care",
     forbidden: "Loading interactive charts",
   },
   {
@@ -311,7 +311,7 @@ const POSTS = [
   },
   {
     slug: "epa-lead-service-line-unknown-share-by-state-2026",
-    marker: "EPA LCRR inventories · unknown-material share",
+    marker: "Lead service lines by state",
     forbidden: "Loading interactive charts",
   },
   {
@@ -327,11 +327,6 @@ const POSTS = [
   {
     slug: "us-farmland-values-usda-nass-2026",
     marker: "Farmland values by region",
-    forbidden: "Loading interactive charts",
-  },
-  {
-    slug: "cash-rents-versus-land-prices-by-state-2026",
-    marker: "Headline — U.S. cropland yield",
     forbidden: "Loading interactive charts",
   },
   {

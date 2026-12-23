@@ -809,6 +809,17 @@ Twenty-second round (older posts):
 | rare-disease-trial-desert-map-2026 | unreproducible, constructed shares | withdrawn (files kept) |
 | who-glass-bloodstream-resistance-2026 | fixable, mixed sources and wrong drugs | rebuilt from WHO GLASS 2025 Table A5.1 |
 
+Twenty-third round (older posts):
+
+| Post | Verdict | Action |
+| --- | --- | --- |
+| afcars-exit-reasons-versus-median-time-in-care-2026 | fixable, outdated, estimate shown as data | rebuilt through fiscal 2025 |
+| cash-rents-versus-land-prices-by-state-2026 | unverified state rents | withdrawn (files kept) |
+| epa-lead-service-line-unknown-share-by-state-2026 | fixable, most state values unsupported | rewritten from EPA 2025 projections |
+| federal-firefighting-contract-aviation-hours-2026 | not checked, source site refused the request | left as is |
+| forest-service-suppression-spend-versus-fuels-acres-treated-2026 | sound, two era averages wrong in text | fixed |
+| hud-point-in-time-sheltered-versus-unsheltered-counts-2026 | sound, Hawaii split and small values wrong | fixed |
+
 Also rewrote the key takeaways on seven earlier corrected posts, which still showed the old figures.
 
 132 near-duplicate sequel posts were redirected (301, firebase.json) into the 20 main articles, with the owner's approval.
