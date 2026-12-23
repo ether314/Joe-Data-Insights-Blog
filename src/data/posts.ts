@@ -14505,111 +14505,67 @@ By computing power at the end of 2025: Nvidia 67.4%, Google 18.2%, AMD 5.9%, Ama
     id: "industrial-robotics-research-2026",
     slug: "industrial-robotics-research-2026",
     title:
-      "Charted: Asia Installs 74% of Factory Robots — Electronics Reclaims #1 at 542,000 Units",
+      "Charted: A Record 603,000 Industrial Robots Were Installed in 2025, 59% of Them in China",
     excerpt:
-      "IFR World Robotics 2025: global installations held at 542,076 in 2024 while Asia took three-quarters of new deployments. China alone is 54% of demand; electronics edged past auto; the path points to 575k in 2025 and 700k+ by 2028.",
-    content: `Factory automation headlines bounce between “robot apocalypse” labor stories and shiny cobot demos. The IFR’s **World Robotics 2025** ledger is quieter and sharper: **where new industrial robots actually land**, which customer industries pull them, and whether the post-2021 plateau is a pause or a peak.
+      "Global robot installations rose 11% in 2025 as Asia and the Americas grew and Europe fell 14%. South Korea still has by far the most robots per factory worker.",
+    content: `Factories installed **603,307 industrial robots** in 2025, according to the International Federation of Robotics (IFR). That is 11% more than in 2024 and 9% above the previous record, set in 2022. China alone took **354,226**, or 59% of the total.
 
-In **2024**, factories installed **542,076** industrial robots — virtually flat versus 2023’s 541,302 and only **2%** below the 2022 record of 552,946. That is the **fourth consecutive year above 500,000** units, and more than **double** the mid-2010s pace. The interactive dashboard above maps the **flow** (annual installations), the **regional stack**, the **industry duel** between electronics and automotive, and the **flow × stock** scatter that shows why China is not just another large market.
+## Where the robots went
 
-This is not a density ranking (robots per 10,000 manufacturing workers) and not a sidewalk-delivery fleet race. Those stories live elsewhere — including our [last-mile delivery robotics](/blog/global-last-mile-delivery-robotics-2026) chart and the heavy-industry geography of [commercial aircraft final assembly](/blog/commercial-aircraft-final-assembly-2025). Here the question is industrial: **where is physical factory automation still scaling?**
-
-## The plateau is real — and still historically high
-
-| Year | Global installations | Note |
-| --- | ---: | --- |
-| 2018 | 422,271 | First year above 400k |
-| 2020 | 383,545 | Pandemic trough (still strong vs 2010s) |
-| 2021 | 517,385 | +31% rebound |
-| 2022 | 552,946 | All-time high |
-| 2023 | 541,302 | −2% |
-| 2024 | 542,076 | Sideways; 2nd-highest year |
-| 2025f | 575,000 | IFR +6% outlook |
-| 2028f | ~710,000 | Path past 700k (IFR narrative) |
-
-The narrative trap is to read “flat” as “done.” Relative to the decade, the industry is operating on a **new floor**. Annual installations doubled over ten years. Operational stock reached **4.66 million** units worldwide in 2024 (+9%). China alone crossed **2.03 million** robots in factories — roughly **43.5%** of world stock — after doubling its stock in about three years from the 2021 million-unit milestone.
-
-What flattened in 2023–24 was **Western and Japanese automotive capex cadence**, not the long automation curve. Electronics demand ticked up just enough to offset auto’s decline. Metal and machinery raised its share to **16%**. IFR’s forward path still climbs: **575,000** in 2025, then a trajectory that **surpasses 700,000 by 2028** if the ~10% average growth narrative holds.
-
-## Asia’s 74% — concentration, not “globalization”
-
-Regional shares for **2024** installations:
-
-- **Asia: 401,665 units (74%)**
-- **Europe: 85,006 (−8%)**
-- **Americas: 50,077 (−10%)**
-
-Europe’s print is still the **second-best** European year on record even after the drop — a reminder that absolute levels and growth rates tell different stories. The Americas stayed above **50,000** for a fourth straight year while contracting from the 2023 peak. North America, in IFR’s near-term color, looks **broadly stable** into 2025 even as tariff politics may reshuffle *which* North American plants pull robots.
-
-The five-country club — **China, Japan, United States, Korea, Germany** — absorbed **80%** of world installations (**431,240** units). That concentration has *risen* versus the late 2010s, when the same five were closer to the mid-70s. Automation scaling is not evenly sprinkled across the manufacturing world; it is a **narrow set of industrial systems** absorbing the fleet.
-
-## China is the demand center — and now the supplier story
-
-China installed a record **295,000** robots in 2024 (**+7%**), **54%** of global demand. That is not a one-year spike: China has been the largest market since 2013, and the stock milestone (2M+) locks in a multi-year replacement-and-expansion cycle.
-
-The supplier twist matters for strategy decks. For the first time, **Chinese manufacturers sold more than foreign brands inside China** — domestic share **57%**, up from roughly **28%** a decade earlier and **47%** in 2023. Foreign OEMs still matter enormously in automotive and high-end applications, but the home market is no longer a default export destination for Japanese and European makers.
-
-China’s industry mix inside that 295k:
-
-- **Electronics: 83,000 (+7%)** — about **64%** of *global* electronics robot installations
-- **Automotive: 57,200 (−12%)** — still ~**45%** of global auto robot installs
-- **Metal products:** ~**40,000** at a record level
-
-So China’s slowdown in auto robotics is a *global* auto story as much as a China story. Its electronics pull is the stabilizer for world totals.
-
-## Electronics reclaims #1 from automotive
-
-Globally in 2024:
-
-| Customer industry | Installations | Share | YoY |
+| Year | Asia | Europe | Americas |
 | --- | ---: | ---: | ---: |
-| Electrical / electronics | 128,899 | 24% | +2.5% |
-| Automotive | 126,088 | 23% | −6.9% |
-| Metal & machinery | ~87,000 | 16% | — |
-| Plastic & chemicals | ~27,000 | 5% | — |
-| Food & beverage | ~22,000 | 4% | — |
-| Unspecified / other | ~76,000 | 14% | — |
+| 2015 | 160k | 50k | 38k |
+| 2016 | 199k | 56k | 41k |
+| 2017 | 280k | 67k | 46k |
+| 2018 | 284k | 76k | 55k |
+| 2019 | 254k | 74k | 47k |
+| 2020 | 273k | 66k | 39k |
+| 2021 | 384k | 82k | 52k |
+| 2022 | 404k | 85k | 56k |
+| 2023 | 381k | 92k | 55k |
+| 2024 | 401k | 85k | 50k |
+| 2025 | 457k | 73k | 57k |
 
-Automotive no longer sets the global investment metronome the way it did for decades. In China, Japan, and Korea, **electronics is often already the largest customer**. Globally the two sectors have swapped leadership several times since 2020; 2024’s print puts electronics back on top by a thin **2,800-unit** margin.
+Asia received 76% of new robots in 2025. Europe went the other way, falling 14% to 73,054, which the IFR links partly to weak demand from carmakers. The Americas rose 14% to a record 57,044, of which the United States took 38,428.
 
-That thinness is the caveat: a single strong EV platform year in Europe or a semiconductor capex pause in East Asia can flip the ranking again. The durable point is **bimodality** — two giant customer industries, each ~¼ of the market, with metal/machinery as the rising third rail of “general industry” automation.
+Chinese suppliers held around 30% of their home market from 2019 to 2021. Their share then climbed quickly, and they have supplied more than half of China's installations since 2024.
 
-## Flow versus stock: why density charts alone mislead
+## Who buys them
 
-Annual installations are **flow**. Operational stock is **fleet**. Korea can lead the world in **robot density** (1,220 robots per 10,000 manufacturing employees) while installing “only” **~30,600** units in 2024 — a sideways market near 31k since 2019. Japan installs **~44,500** into a **450k** stock. The United States installs **~34,200 (−9%)** into a stock near **390k**, importing most robots from Japan and Europe while relying on domestic **integrators**.
+Electrical and electronics makers bought **142,235** robots in 2025, just ahead of carmakers at **138,429**. Metal and machinery firms were third at **108,571**, after growing 22% in a year.
 
-China is the outlier on both axes: **largest flow and largest stock**, with density figures that depend on which labor denominator you trust (IFR manufacturing-based density around **567** in one WR 2025 framing; NBS-based updates can push China much further down international density rankings even as absolute fleets soar). Policy debates that cite density without flow miss the investment impulse; debates that cite flow without stock miss the installed base that still needs maintenance, software, and replacement cycles.
+## Robots per worker
 
-India’s **9,100** installations (**+7%**, sixth worldwide, auto ~45% of its mix) is the clearest “next large market” signal in the IFR tables — still an order of magnitude below China, but compounding from a low base while Europe’s large markets cool.
+Robot density counts the robots in use for every 10,000 people employed in manufacturing. It measures something different from annual sales: China buys the most robots but is far down this ranking.
 
-## What would rewrite the 2025–28 path
+| Country, 2025 | Robots per 10,000 workers |
+| --- | ---: |
+| South Korea | 1,066 |
+| Singapore | 873 |
+| Germany | 469 |
+| Japan | 452 |
+| United States | 323 |
+| Canada | 242 |
+| China | 193 |
+| World average | 152 |
+| Mexico | 64 |
 
-IFR’s central optimism — **575k in 2025**, **700k+ by 2028** — is not a guarantee. Observables that would force a rewrite:
+China ranks 19th. The IFR's China figure now uses employment data from that country's National Economic Census, so it should not be compared with the much higher figure published a year earlier.
 
-1. **European auto restructuring** deepens beyond 2024’s −8% regional print, cutting metal and plastic follow-through.
-2. **US general-industry weakness** persists (IFR flagged soft non-auto demand behind the −9% US print) even if reshoring rhetoric stays loud.
-3. **China’s electronics cycle** rolls over — given China’s 64% share of global electronics robot installs, a China electronics pause *is* a global pause.
-4. **Trade and tariff regimes** scramble North American deployment timing without raising the aggregate Americas total.
-5. **Service robots / AMRs** cannibalize some “industrial” budgets in warehouses — a related but distinct IFR ledger that should not be double-counted into factory articulated-arm totals.
+## What comes next
 
-Until those break, the shareable framing is narrow: **factory robot demand has plateaued at a historically elevated level, Asia absorbs three-quarters of new units, China is both the demand sink and an ascending supplier base, and electronics has retaken a slim lead over automotive while the IFR still sees a climb toward 700k annual installations by 2028.**
+There were about **5.08 million** industrial robots in operation in 2025. The IFR forecasts 655,000 installations in 2026 and 806,000 in 2029. These are forecasts, not orders. The IFR also says most humanoid robots are still prototypes or pilots.
 
-## Caveats and methodology
+## Sources
 
-- **Industrial robots only.** IFR’s industrial series excludes most professional service robots and consumer robots; warehouse AMR growth can be large without appearing fully in these factory counts.
-- **Unspecified industries (~14%).** Customer-industry shares understate true sector totals where reporters cannot classify the end user.
-- **Forecast cells after 2025** in the dashboard interpolate IFR’s published 2025 outlook and the “surpass 700k by 2028” narrative; they are **not** official year-by-year IFR point forecasts for 2026–27.
-- **Mexico 2024 units** are marked **estimated** from regional residual math; top-five and named IFR country prints are **disclosed**.
-- **Density** uses IFR manufacturing employment denominators where cited; alternative labor-force bases (e.g., broader Chinese NBS employment) change ranks without changing absolute stocks.
-- **Domestic supplier share** for China counts Chinese manufacturers’ share of installations *in China*; foreign brands produced in China typically remain classified as foreign supply in IFR’s framing.
-- Year-to-year revisions happen when national associations restatement; always prefer the latest WR edition over secondary roundings.
+[World Robotics 2026 executive summary](https://ifr.org/img/worldrobotics/Executive_Summary_WR_2026_-_Industrial_Robots.pdf); [IFR robot density release](https://ifr.org/ifr-press-releases/news/robot-density-highest-in-south-korea-singapore-and-germany).
 
-Sources: [IFR World Robotics 2025 global release](https://ifr.org/ifr-press-releases/news/global-robot-demand-in-factories-doubles-over-10-years), [WR 2025 Executive Summary](https://ifr.org/img/worldrobotics/Executive_Summary_WR_2025_Industrial_Robots.pdf), [IFR China release](https://ifr.org/downloads/press_docs/2025-09-25-IFR_press_release_China_in_English.pdf).`,
+**Rewritten December 23, 2026:** an earlier version of this article treated 2025 as a forecast of 575,000 after the actual figure had been published. It also had wrong industry shares for 2022, gave Mexico another economy's installation figure and reversed the forecast direction for Europe. It has been rebuilt from the IFR's 2026 publications.`,
     category: "Industry",
     themeId: "industrial-robotics",
-    imageUrl: "/images/industry-industrial-robotics-research-2026-hero.png",
+    imageUrl: "/images/industry-industrial-robotics-research-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic visualization of factory robot arms and Asia-weighted installation bars for industrial automation scaling",
+      "Bar chart of industrial robot installations in Asia by year",
     publishedAt: "2026-07-31T21:00:00Z",
     updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
@@ -14620,94 +14576,54 @@ Sources: [IFR World Robotics 2025 global release](https://ifr.org/ifr-press-rele
     id: "ai-supply-chain-research-2026",
     slug: "ai-supply-chain-research-2026",
     title:
-      "Charted: Semiconductor Equipment Hits $166B in 2026 — While CoWoS Still Gates AI GPUs",
+      "Charted: Chipmaking Equipment Sales Are Forecast to Hit $182 Billion in 2026",
     excerpt:
-      "SEMI puts total equipment at $165.9B in 2026 (+23%) after Taiwan’s +90% 2025 surge. DRAM tools jump 39%, but the binding AI constraint remains packaging and HBM — not another front-end wafer line.",
+      "The industry group SEMI expects equipment sales to rise 35% this year and reach $279 billion in 2028, with memory and chip testing growing fastest.",
     themeId: "ai-supply-chain",
-    content: `## The chip stack has two clocks
+    content: `Sales of chipmaking equipment are forecast to reach **$182 billion** in 2026, up 35.1% from 2025, according to the industry group SEMI. Its December forecast has sales rising to $240 billion in 2027 and $279 billion in 2028.
 
-Semiconductor **equipment dollars** and **AI GPU shipments** are both booming — but they are not the same clock. SEMI’s Mid-Year OEM Forecast (July 2026) puts **total manufacturing equipment sales at $165.9 billion in 2026**, up **23.2%** from the record **$135.1 billion** billed in 2025. Wafer fab equipment (WFE) alone is projected at **$143.9 billion**. By **2028**, SEMI sees the total equipment market near **$229.5 billion**.
+## The forecast
 
-That is the **upstream investment** clock: etch, deposition, lithography, test, and assembly tools ordered years before wafers leave the fab. The **downstream shipping** clock is still paced by **HBM allocations** and **CoWoS** slots. Our earlier [HBM & CoWoS bottleneck map](/blog/ai-gpu-packaging-memory-bottleneck-2025) showed packaging sold out into 2026; this research post zooms out to the **full equipment cycle and regional concentration** that fund — and still fail to fully relieve — those bottlenecks.
+| Year | Wafer fab equipment | Test | Assembly and packaging |
+| --- | ---: | ---: | ---: |
+| 2025 | $116.9B | $11.7B | $6.1B |
+| 2026 forecast | $156.7B | $17.7B | $7.7B |
+| 2027 forecast | $206.8B | $23.5B | $9.6B |
+| 2028 forecast | $239.6B | $27.9B | $11.2B |
 
-The dashboard above toggles five panels: the equipment cycle, regional billings, segment growth, a multi-layer bottleneck scatter, and CoWoS capacity vs demand.
+Wafer fab equipment, the machines that build circuits on silicon, is most of the money. The back end, where chips are tested and packaged, is smaller, and testing in particular is growing fast: SEMI expects a 50.8% rise in 2026.
 
-## $135B became $166B — five years of growth, not a one-year spike
+Memory is the fastest-growing part. SEMI forecasts DRAM equipment sales up 65% to $46.1 billion in 2026, supported by high-bandwidth memory for AI chips. These are forecasts, and SEMI has revised them sharply: in July it expected $165.9 billion for 2026.
 
-SEMI’s April 2026 billings print confirmed **$135.1 billion** of global equipment sales in **2025**, up **15%** from **$117.1 billion** in 2024. That was already a record. The July mid-year forecast then lifted the **2026** outlook to **$165.9 billion** — a further **+23.2%** — and extended the runway through **2028 at $229.5 billion**, implying **five consecutive growth years** as AI demand reshapes capital plans.
+## Where the machines went
 
-| Year | Total equipment (SEMI) | WFE | Status |
-|------|------------------------|-----|--------|
-| **2024** | **$117.1B** | ~$95B (est.) | Actual |
-| **2025** | **$135.1B** | **$116.9B** | Actual |
-| **2026** | **$165.9B** | **$143.9B** | Forecast |
-| **2027** | ~$197B | ~$175B | Forecast path |
-| **2028** | **$229.5B** | **~$200B** | Forecast |
+Billings for 2025, the latest full year, were $135.1 billion.
 
-WFE growth is not evenly distributed across process modules. SEMI explicitly ties the upward revision to **advanced memory — especially HBM-related DRAM** — and **leading-edge logic**. DRAM equipment sales are projected to rise **39% to $38.8 billion in 2026**, then keep climbing toward **$56.9 billion by 2028**. NAND tools grow **30.7% to $13.9 billion** in 2026 on 3D layer migration. Front-end tools fund the wafers; they do not automatically create CoWoS interposers or HBM stacks.
+| Region | 2024 | 2025 |
+| --- | ---: | ---: |
+| China | $49.5B | $49.3B |
+| Taiwan | $16.6B | $31.5B |
+| Korea | $20.5B | $25.8B |
+| North America | $13.7B | $10.9B |
+| Japan | $7.8B | $9.5B |
+| Rest of world | $4.2B | $5.2B |
+| Europe | $4.9B | $2.9B |
 
-## Taiwan’s +90% is the AI signature in the regional ledger
+China, Taiwan and Korea took 79% of the 2025 total, up from 74% in 2024. Taiwan's spending rose 90%. Europe's fell 41% and North America's 20%.
 
-The 2025 regional billings table is the cleanest public fingerprint of where AI capacity is being installed:
+## Packaging is still tight
 
-| Region | 2025 billings | YoY |
-|--------|---------------|-----|
-| **China** | **$49.3B** | **−0.5%** |
-| **Taiwan** | **$31.5B** | **+90%** |
-| **Korea** | **$25.8B** | **+26%** |
-| **N. America** | **$10.9B** | **−20%** |
-| **Japan** | **$9.5B** | **+22%** |
-| **Europe** | **$2.9B** | **−41%** |
-| **Rest of World** | **$5.2B** | **+25%** |
+Advanced packaging joins AI processors to their memory. In June, [TrendForce reported](https://www.trendforce.com/news/2026/06/15/news-tsmc-cowos-supply-demand-gap-reportedly-seen-narrowing-from-20-to-10-by-end-2026-as-capacity-expands/) an estimate from institutional investors that demand for TSMC's version, known as CoWoS, exceeded supply by about 20%, with the gap expected to narrow to about 10% by the end of 2026. TSMC has not published those figures.
 
-**China remains the largest single market** near its prior record, but growth has stalled. **Taiwan nearly doubled** as TSMC ramped **2nm** and **CoWoS**. **Korea** advanced on **HBM/DRAM** programs at Samsung and SK hynix. North America and Europe cooled after earlier CHIPS-era and automotive cycles. East Asia (China + Taiwan + Korea + Japan) still accounts for roughly **four-fifths** of 2025 equipment dollars — the geographic concentration that makes export controls, earthquake risk, and single-island packaging capacity macro variables rather than supply-chain footnotes.
+## Sources
 
-Toggle the dashboard’s **Regions** panel between 2024, 2025, and a directional 2026 share view scaled to SEMI’s **$165.9B** total. Treat 2026 regional bars as **illustrative**, not an official SEMI regional release.
+[SEMI year-end forecast, December 2026](https://aapnews.aap.com.au/aapreleases/cision20261208AE14413); [SEMI 2025 billings release](https://aap.com.au/aapreleases/cision20260407ae27726/); [SEMI mid-year forecast, July 2026](https://www.semiconductor-digest.com/global-semiconductor-equipment-sales-forecast-to-reach-a-record-229-billion-in-2028-semi-reports/). The first two are syndicated copies of SEMI's releases.
 
-## Back-end intensity: test +55%, assembly +21%
-
-SEMI’s 2025 billings detail matters for the AI thesis. **Test equipment surged 55%** as AI devices and HBM raised performance and burn-in intensity. **Assembly and packaging equipment rose 21%** as advanced packaging adoption accelerated. Those are the tool categories closest to the shipping constraint: more EUV scanners help logic density; more handlers, probe cards, and bonding tools help when every Blackwell-class accelerator needs a package that actually exists.
-
-This is why equipment-cycle bullishness and packaging tightness can coexist. Tool billings are **orders and installations**. GPU revenue is **finished modules**. Between them sit substrates, HBM stacks, CoWoS interposers, and final test capacity — layers that are smaller in dollar terms than WFE but higher in **tightness**.
-
-## Where the stack still binds
-
-The bottleneck panel scores seven layers on **tightness (1–10)**, **lead time (weeks)**, and **supplier concentration**:
-
-1. **CoWoS packaging** — tightness 10; ~52-week lead times; TSMC still the production-proven gate for most AI GPUs.
-2. **HBM / advanced DRAM** — tightness 9; SK hynix near **52%** share; sold-out narratives into 2026.
-3. **EUV lithography** — tightness 8; ASML remains the sole HVM EUV supplier as High-NA ramps.
-4. **Final test / burn-in** — tightness 8; consistent with SEMI’s **+55%** test billings print.
-5. **OSAT advanced package** and **ABF/substrates** — tightness ~7; overflow and materials buffers, not full substitutes for CoWoS.
-6. **Leading-edge logic fab** — tightness ~6; still concentrated, but less binding than packaging for 2025–26 AI shipments.
-
-CoWoS capacity trackers (aligned with our packaging research) show roughly **37.5k → 75k → 125k wafers per month** from end-2024 through the 2026 target, while annualized demand estimates still run ahead of installed capacity. Dollars authorized for front-end tools do not erase that gap on the same schedule — a theme that also shows up when hyperscaler [AI capex guidance](/blog/ai-capex-spend-research-2026) races ahead of energized megawatts.
-
-## How to read equipment headlines without mixing scopes
-
-Use this checklist when a slide claims “the chip shortage is over” or “semicap is the AI trade”:
-
-1. **Equipment vs accelerators.** $166B is OEM tool sales — not NVIDIA revenue, not CoWoS slots.
-2. **WFE vs back-end.** WFE is ~87% of the 2026 total in SEMI’s split; the binding AI constraint often sits in the other ~13% plus memory specialty tools.
-3. **Region vs company.** Taiwan’s +90% is a TSMC-centric AI build signature; China’s flat $49B is a different industrial policy story.
-4. **Forecast vs billings.** 2025 figures are WWSEMS billings; 2026–28 are OEM forecast perspectives and can revise.
-5. **Tightness vs spend.** Rising DRAM equipment (+39%) is the industry’s attempt to relieve HBM; it is not proof the bottleneck has cleared.
-
-## Caveats and methodology
-
-- **SEMI totals** are OEM semiconductor manufacturing equipment sales (billings / forecasts). They exclude used tools and many materials.
-- **2024 WFE (~$95B)** in the cycle chart is an estimate consistent with the 2025 WFE print; treat it as softer than SEMI’s disclosed 2025–28 WFE path.
-- **2026 regional bars** are editorial shares scaled to the $165.9B total for interaction — not a SEMI regional forecast table.
-- **Test / assembly index series** use SEMI’s 2025 growth rates as anchors; forward years are illustrative continuations for the dashboard.
-- **Bottleneck scores** are editorial composites for visualization, informed by public lead-time and concentration reporting — not SEMI statistics.
-- CoWoS capacity/demand figures are industry-tracker midpoints (TrendForce / TSMC disclosure synthesis) and may revise.
-- This post is explanatory data journalism, **not investment advice**.
-
-**Primary sources:** SEMI, [Mid-Year Total Semiconductor Equipment Forecast – OEM Perspective](https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-sales-forecast-to-reach-a-record-229-billion-dollars-in-2028-semi-reports) (July 14, 2026); SEMI, [2025 Equipment Billings $135.1B](https://www.semi.org/en/SEMI-Reports-Global-Semiconductor-Equipment-Billings-Reached-135-Billion-in-2025) (April 7, 2026); TrendForce / TSMC packaging disclosures for CoWoS & HBM context.`,
+**Rewritten December 23, 2026:** an earlier version of this article used a forecast that SEMI had replaced, charted test and packaging series and 2026 regional values that no source had published, and scored supply bottlenecks without a method. Its chart also did not appear on the page. All of this has been corrected or removed.`,
     category: "Industry",
-    imageUrl: "/images/industry-ai-supply-chain-research-2026-hero.png",
+    imageUrl: "/images/industry-ai-supply-chain-research-2026-v2-hero.png",
     imageAlt:
-      "Dark navy data-viz hero of a layered semiconductor stack with amber packaging bottleneck glow and rising equipment-spend bars",
+      "Bar chart of chipmaking equipment sales, 2025 to 2028",
     publishedAt: "2026-07-31T18:00:00Z",
     updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
@@ -15449,82 +15365,48 @@ Related reading: [Global shipbuilding concentration](/blog/global-shipbuilding-g
   {
     id: "ai-capex-intensity-research-2026",
     slug: "ai-capex-intensity-research-2026",
-    title: "Charted: Meta Reinvests 35% of Revenue — Is Hyperscaler Capex Intensity Sustainable?",
+    title: "Charted: Oracle's Capital Spending Is Now Bigger Than Its Revenue",
     excerpt:
-      "Five hyperscalers now push 18–37% of revenue into capex. Map the ratios against free-cash-flow coverage, telecom history, and foundry extremes — and ask what fraction of sales can stay in the build-out.",
-    content: `## The question that dollar totals skip
+      "In the latest twelve months, capital spending reached 121% of revenue at Oracle and 43% at Meta. Five companies compared with fiscal 2020.",
+    content: `Oracle spent **$94 billion** on property and equipment in the year to November 2026 and took in **$78 billion** of revenue. Its capital spending was **121%** of sales. In fiscal 2020 it was 4%.
 
-Headline AI infrastructure numbers — Goldman’s [Tracking Trillions](/blog/goldman-sachs-ai-capex-chips-data-centers-2027-2028) scenarios, campus megawatts, GPU backlogs — answer *how much* capital is flowing. They do not answer the sharper capital-markets question: **what fraction of each dollar of revenue is being plowed back into property, plant, and equipment**, and can that reinvestment rate persist without crushing free cash flow?
+## The latest twelve months
 
-Capex intensity — gross purchases of PP&E divided by total revenue — is the cleanest public proxy. It is unitless, comparable across fiscal calendars, and brutal when it spikes. The interactive dashboard above tracks five public builders (Microsoft, Amazon, Alphabet, Meta, Oracle) from FY20 through FY25, overlays free-cash-flow margins, and places the ratios against wireline telecom, energy, SaaS, and leading-edge foundry benchmarks.
+Capital intensity is capital spending divided by revenue. The last column is what was left of operating cash flow after that spending, also as a share of revenue.
 
-## What the FY25 ratios actually say
+| Company | Capital spending | Revenue | Intensity | In fiscal 2020 | Free cash flow margin |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Oracle | $94B | $78B | 121% | 4% | -56% |
+| Meta | $104B | $242B | 43% | 18% | 12% |
+| Microsoft | $136B | $346B | 39% | 11% | 17% |
+| Alphabet | $160B | $471B | 34% | 12% | 4% |
+| Amazon | $215B | $798B | 27% | 10% | -6% |
 
-| Company | FY25 capex / revenue | Capex ($B) | Revenue ($B) | FCF margin |
-|---------|---------------------:|-----------:|-------------:|-----------:|
-| Oracle | **37.0%** | 21.2 | 57.4 | 8.9% |
-| Meta | **34.7%** | 69.7 | 201.0 | 18.2% |
-| Microsoft | **22.9%** | 64.6 | 281.7 | 25.4% |
-| Alphabet | **22.7%** | 91.4 | 403.0 | 14.8% |
-| Amazon | **18.4%** | 131.8 | 716.9 | 3.1% |
+The twelve months end on 30 September 2026, except Oracle's, which end on 30 November. The other four spent between 27 and 43 cents of every revenue dollar on property and equipment. Microsoft kept the widest free cash flow margin, at 17%. Alphabet's was 4%, and Amazon and Oracle spent more than their operations brought in.
 
-Oracle and Meta sit inside the **dot-com telecom peak band** (~30–40%) that carriers briefly sustained around 2000. Microsoft and Alphabet have roughly **doubled** their mid-decade teens intensities. Amazon’s percentage looks “moderate” only because retail revenue is enormous — absolute FY25 capex still leads the set at **$132B**.
+## How it got here
 
-Revenue-weighted across the big four (ex-Oracle), intensity lands near **22%** — roughly double the pre-AI hyperscale cloud norm (~11%) and aligned with the long-run **wireline telecom** capital intensity that FCC ARMIS large-ILEC data put around **20%** before the late-1990s surge.
+| Company | FY2020 | FY2021 | FY2022 | FY2023 | FY2024 | FY2025 | FY2026 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Microsoft | 11% | 12% | 12% | 13% | 18% | 23% | 35% |
+| Alphabet | 12% | 10% | 11% | 10% | 15% | 23% | not yet filed |
+| Amazon | 10% | 13% | 12% | 9% | 13% | 18% | not yet filed |
+| Meta | 18% | 16% | 27% | 20% | 23% | 35% | not yet filed |
+| Oracle | 4% | 5% | 11% | 17% | 13% | 37% | 83% |
 
-## Intensity is not the same as dollars
+These are each company's own fiscal years, which do not line up: Microsoft's ends in June, Oracle's in May and the others in December. These figures cover all capital spending, not only AI. Amazon's includes warehouses and logistics.
 
-Dollar capex and intensity can diverge. Amazon’s FY23 intensity **fell** to 9.2% even while absolute spending stayed above $50B, because revenue growth outran the build. Meta’s FY22 spike to **27.9%** came with a compressed FCF margin; the FY23–24 “Year of Efficiency” pulled intensity back before the FY25 AI surge pushed it to a new high.
+A ratio this far above its own history does not show whether the spending will pay off. It shows how much new revenue would be needed to bring the ratio back down at the same level of spending. The dollar amounts are charted in [quarterly capital spending for the same five companies](/blog/ai-capex-spend-research-2026).
 
-Toggle companies in the chart to see the stack of absolute dollars: the same fiscal years that look like a smooth intensity climb for Microsoft become a **step-change** in cash leaving the firm once Amazon and Alphabet accelerate. For site-level context on where those dollars land physically, see the [global AI data center build tracker](/blog/global-ai-data-center-build-tracker).
+## Sources
 
-## Free cash flow is the sustainability hinge
+SEC EDGAR filings of [Microsoft](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=789019), [Alphabet](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1652044), [Amazon](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1018724), [Meta](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1326801) and [Oracle](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1341439); [Oracle revenue history](https://stockanalysis.com/stocks/orcl/revenue/) from stockanalysis.com.
 
-A firm can run high intensity indefinitely if operating cash flow still covers capex with room for buybacks, dividends, and debt service. The scatter panel pairs **intensity (x)** with **FCF margin (y)** for the selected fiscal year.
-
-- **Microsoft** remains the textbook “high intensity, still cash-rich” case: FY25 intensity 22.9% with FCF margin still above **25%**.
-- **Meta** funds a 35% intensity ratio while keeping FCF near **18%** — uncomfortable versus its own history, survivable versus most industrials.
-- **Alphabet**’s FCF margin compressed from the mid-20s toward **~15%** as intensity crossed 20%.
-- **Amazon** is the fragile edge: intensity 18% with FCF margin only **~3%**, leaving little buffer if AWS monetization lags GPU depreciation.
-- **Oracle**’s estimated FY25 jump to 37% coincides with FCF margin falling into single digits — the classic “build now, harvest later” posture of a capacity land-grab.
-
-Sustainability, then, is not a single threshold. It is whether **cash conversion survives the reinvestment rate** long enough for utilization and pricing to catch the depreciation wave.
-
-## Historical bands that still matter
-
-Three reference bands help investors read the time series without treating every spike as a bubble:
-
-1. **Historical cloud range (0–15%)** — the 2015–19 hyperscale pattern when capacity followed contracted cloud demand.
-2. **Elevated reinvestment (15–25%)** — where Microsoft, Alphabet, and Amazon now cluster; comparable to integrated energy peers (~16%) and below classic telecom norms.
-3. **Telecom / foundry territory (25%+)** — Meta and Oracle today; overlapping the 1999–2000 carrier peak mid (~35%) and approaching leading-edge foundry cycles (~45%) that TSMC-class manufacturers run when node transitions dominate.
-
-The ranked bar chart marks the **20% telecom norm** and the **35% dot-com mid**. Crossing into the third band does not prove a bubble — foundries live there for years — but it does mean the equity story must look more like **industrial capacity** than **asset-light software**.
-
-## Why the comparison to 2000 is imperfect — and still useful
-
-Dot-com carriers levered balance sheets to lay dark fiber ahead of demand that never arrived on schedule. Today’s hyperscalers fund most AI capex from **operating cash flow**, not speculative project finance, and they sit on demand queues for compute that carriers never enjoyed. That is the bull case for sustainability.
-
-The bear case is timing: GPU useful lives are short, power and packaging bottlenecks (see [AI GPU packaging and memory constraints](/blog/ai-gpu-packaging-memory-bottleneck-2025)) can idle expensive halls, and advertising or cloud pricing may not rise fast enough to amortize the wave. Intensity can stay “affordable” on an FCF basis for two years and still destroy equity value if returns on invested capital disappoint. Equity analysts who stop at “they can afford it” miss the harder test: whether incremental ROIC on AI PP&E clears the cost of capital after utilization, power, and model-price compression.
-
-Use the sector benchmark panel to keep perspective: mature SaaS at ~4% intensity is not the peer set anymore. The relevant comps are **telecom infrastructure, energy upstream, and foundries** — businesses judged on utilization, not ARR multiples alone.
-
-## Caveats and methodology
-
-1. **Gross PP&E purchases ≠ AI-only spend.** Filings do not cleanly split AI accelerators from warehouses, offices, or network gear. Amazon’s ratio mixes retail fulfillment with AWS; treat company-level intensity as an upper-bound proxy for “AI intensity.”
-2. **Fiscal calendars differ.** Microsoft ends in June, Oracle in May, the others in December. “FY25” is not a single calendar window — trajectory charts align labels, not months.
-3. **Lease accounting and cloud capacity purchases** can shift economics off the PP&E line. Some GPU capacity is rented; some is on partner balance sheets. Intensity understates total compute committed where operating leases dominate.
-4. **Oracle FY25** includes estimated elements where trailing guidance and partial-year disclosures were spliced; flag confidence in the data module.
-5. **FCF margin** here is (operating cash flow − capex) ÷ revenue. Definitions that add back stock-based compensation or exclude working-capital swings will differ.
-
-Primary sources: company Form 10-K / 10-Q cash-flow statements (purchases of property and equipment; cash from operations), FCC ARMIS / TIA historical telecom capital-intensity aggregates, and industry peer medians for energy and foundry benchmarks as labeled in the dashboard.
-
-## What to watch next
-
-Watch three coincident signals, not intensity alone: (1) **FCF margin** by company — especially Amazon and Oracle; (2) **revenue growth in AI-exposed segments** (Azure, AWS, Google Cloud, Meta ads + AI products) relative to depreciation step-ups; (3) **guidance language** that converts “multi-year build” into explicit intensity ceilings. If weighted intensity holds above 20% while FCF margins stabilize, the market will treat the AI build as a new steady state — a capital-markets regime shift from software to infrastructure. If intensity stays high and FCF keeps compressing, the sustainability debate stops being academic. Either path, the ratio — not the headline dollar — is the signal that forces the re-rating.`,
+**Rewritten December 23, 2026:** an earlier version of this article had many wrong figures, including free cash flow margins that did not follow from any filing and a positive margin for Oracle in a year when it was negative. It also compared the companies with industry benchmarks we could not source. It has been rebuilt from filings.`,
     category: "Finance",
-    imageUrl: "/images/finance-ai-capex-intensity-research-2026-hero.png",
+    imageUrl: "/images/finance-ai-capex-intensity-research-2026-v2-hero.png",
     imageAlt:
-      "Hyperscaler capex intensity research 2026 — dark navy chart of Meta and peers reinvesting rising shares of revenue into AI infrastructure",
+      "Bar chart of capital spending as a share of revenue at five technology companies",
     publishedAt: "2026-07-31T11:00:00Z",
     updatedAt: "2026-12-23T00:00:00Z",
     featured: true,

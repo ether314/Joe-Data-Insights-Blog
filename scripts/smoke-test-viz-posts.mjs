@@ -19,6 +19,16 @@ const baseUrl = live
 const POSTS = [
   ...LANE2_SMOKE_POSTS,
   {
+    slug: "ai-supply-chain-research-2026",
+    marker: "Chipmaking equipment sales",
+    forbidden: "Loading interactive charts",
+  },
+  {
+    slug: "industrial-robotics-research-2026",
+    marker: "installed in 2025",
+    forbidden: "Loading interactive charts",
+  },
+  {
     slug: "pit-homelessness-versus-rental-vacancy-in-large-cocs-2026",
     marker: "PIT count vs home-state rental vacancy",
     forbidden: "Loading interactive charts",
@@ -876,7 +886,7 @@ const POSTS = [
   },
   {
     slug: "ai-capex-intensity-research-2026",
-    marker: "Capex intensity trajectory",
+    marker: "Capital spending as a share of revenue",
     forbidden: "Loading interactive charts",
   },
   {
