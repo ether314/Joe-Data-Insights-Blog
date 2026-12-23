@@ -80,7 +80,7 @@ const POSTS = [
   },
   {
     slug: "structurally-deficient-bridges-versus-daily-traffic-2026",
-    marker: "Structurally deficient bridges versus daily traffic",
+    marker: "Poor bridges and the traffic on them",
     forbidden: "Loading interactive charts",
   },
   {
@@ -130,7 +130,7 @@ const POSTS = [
   },
   {
     slug: "federal-student-loan-balances-versus-borrowers-in-repayment-2026",
-    marker: "39% of ED-managed dollars in repayment",
+    marker: "Federal student loans by status",
     forbidden: "Loading interactive charts",
   },
   {
@@ -160,7 +160,7 @@ const POSTS = [
   },
   {
     slug: "ev-electricity-cost-per-mile-versus-gasoline-cost-per-mile-2026",
-    marker: "EV vs gasoline cents per mile",
+    marker: "Energy cost of driving a mile",
     forbidden: "Loading interactive charts",
   },
   {
@@ -230,7 +230,7 @@ const POSTS = [
   },
   {
     slug: "jail-adp-versus-property-crime-after-2019-2026",
-    marker: "Headline — ADP still 10.4% below 2019; property ~4.5% below",
+    marker: "Jail population and property crime",
     forbidden: "Loading interactive charts",
   },
   {
@@ -265,11 +265,6 @@ const POSTS = [
     forbidden: "Loading interactive charts",
   },
   {
-    slug: "hearing-level-allowance-rates-versus-initial-denials-2026",
-    marker: "Headline — cohort gap 29.7 pp → 13.3 pp trough",
-    forbidden: "Loading interactive charts",
-  },
-  {
     slug: "us-spent-fuel-in-wet-pools-versus-dry-cask-inventory-2026",
     marker: "Pool 42,037 vs dry 48,926 MTiHM",
     forbidden: "Loading interactive charts",
@@ -291,7 +286,7 @@ const POSTS = [
   },
   {
     slug: "school-age-smoke-days-in-western-metros-2026",
-    marker: "School-year USG+ days by metro",
+    marker: "Unhealthy particle days in the school year",
     forbidden: "Loading interactive charts",
   },
   {
@@ -307,11 +302,6 @@ const POSTS = [
   {
     slug: "lead-pipe-replacement-pace-versus-inventory-2026",
     marker: "Lead service lines left to replace",
-    forbidden: "Loading interactive charts",
-  },
-  {
-    slug: "usace-lock-unavailability-versus-barge-tonnage-2026",
-    marker: "USACE LPMS · lock hours vs barge tons",
     forbidden: "Loading interactive charts",
   },
   {
@@ -341,7 +331,7 @@ const POSTS = [
   },
   {
     slug: "us-farmland-values-usda-nass-2026",
-    marker: "USDA NASS Land Values · regional cropland & pasture",
+    marker: "Farmland values by region",
     forbidden: "Loading interactive charts",
   },
   {
@@ -361,7 +351,7 @@ const POSTS = [
   },
   {
     slug: "health-insurance-coverage-gaps-census-2026",
-    marker: "Working-age uninsured — Texas 21.6%",
+    marker: "Uninsured working-age adults by state",
     forbidden: "Loading interactive charts",
   },
   {
@@ -376,7 +366,7 @@ const POSTS = [
   },
   {
     slug: "state-sales-tax-bases-vs-the-service-economy-2026",
-    marker: "Headline — Taxable share of consumption",
+    marker: "How many services states tax",
     forbidden: "Loading interactive charts",
   },
   {
@@ -396,7 +386,7 @@ const POSTS = [
   },
   {
     slug: "subsidy-cost-per-converted-apartment-2026",
-    marker: "Public $ per converted unit",
+    marker: "Public support for office conversions",
     forbidden: "Loading interactive charts",
   },
   {
@@ -406,7 +396,7 @@ const POSTS = [
   },
   {
     slug: "oecd-strike-days-per-1-000-employees-2026",
-    marker: "Days not worked per 1,000",
+    marker: "Working days lost to strikes",
     forbidden: "Loading interactive charts",
   },
   {
@@ -450,13 +440,8 @@ const POSTS = [
     forbidden: "Loading interactive charts",
   },
   {
-    slug: "us-nevi-corridor-gaps-2026",
-    marker: "Unqualified AFC miles",
-    forbidden: "Loading interactive charts",
-  },
-  {
     slug: "us-childcare-price-vs-women-s-prime-age-lfp-2026",
-    marker: "CPI childcare vs LFP",
+    marker: "Child care prices and women at work",
     forbidden: "Loading interactive charts",
   },
   {
@@ -491,7 +476,7 @@ const POSTS = [
   },
   {
     slug: "us-cyber-insurance-premiums-vs-incurred-losses-2026",
-    marker: "Premium raced ahead of losses",
+    marker: "Cyber insurance premiums and loss ratio",
     forbidden: "Loading interactive charts",
   },
   {
@@ -521,7 +506,7 @@ const POSTS = [
   },
   {
     slug: "institutional-share-of-single-family-rentals-2026",
-    marker: "Atlanta · 27.9% of SFR stock",
+    marker: "Who owns rented houses",
     forbidden: "Loading interactive charts",
   },
   {
@@ -556,12 +541,12 @@ const POSTS = [
   },
   {
     slug: "ogallala-aquifer-saturated-thickness-decline-2026",
-    marker: "High Plains · saturated-thickness change",
+    marker: "High Plains aquifer since about 1950",
     forbidden: "Loading interactive charts",
   },
   {
     slug: "veterinary-antibiotic-sales-vs-human-use-2026",
-    marker: "Metric clash · mg/PCU vs DDD",
+    marker: "Antibiotics in people and farm animals",
     forbidden: "Loading interactive charts",
   },
   {

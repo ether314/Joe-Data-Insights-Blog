@@ -1062,89 +1062,84 @@ For applicants, the practical read is unchanged: eligibility does not guarantee 
     id: "structurally-deficient-bridges-versus-daily-traffic-2026",
     slug: "structurally-deficient-bridges-versus-daily-traffic-2026",
     title:
-      "6.8% Poor Spans, 168.6M ADT: Structurally Deficient Bridges Versus Daily Traffic",
+      "Charted: 6.7% of U.S. Bridges Are Rated Poor, and They Carry 164 Million Crossings a Day",
     excerpt:
-      "FHWA’s 2024 National Bridge Inventory still lists 42,080 Poor bridges — 6.8% of the stock — yet those spans carry 168.6 million average daily traffic, about 3.4% of inventory ADT.",
+      "Most Poor bridges by number are on rural local roads, but urban interstates carry far more of the traffic. California leads in daily crossings on Poor bridges.",
     category: "Transport & Logistics",
     themeId: "nbi-deficient-bridges",
     imageUrl:
-      "/images/transport-logistics-structurally-deficient-bridges-versus-daily-traffic-2026-hero.png",
+      "/images/transport-logistics-structurally-deficient-bridges-versus-daily-traffic-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic bridge silhouette with rose-highlighted deficient spans and amber traffic light streams crossing the deck, Visual Capitalist-style editorial thumbnail",
+      "Bar chart of daily traffic on poor bridges by state",
     publishedAt: "2026-08-30T20:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization:
       "structurally-deficient-bridges-versus-daily-traffic-2026",
     layout: "default",
     format: "data-story",
     keyPoints: [
-      "42,080 of 623,218 NBI bridges (6.8%) are Poor — the post-2018 successor to structurally deficient",
-      "Those Poor spans still carry 168.6 million ADT, or 3.4% of inventory average daily traffic",
-      "NHS Poor share is 3.0%; non-NHS is 7.9% — traffic-critical corridors look cleaner on count share",
-      "Urban spans account for ~80% of Poor ADT even though most Poor bridges sit in rural counties",
+      "41,685 bridges, 6.68% of the inventory, were rated Poor as of June 2025",
+      "About 164 million vehicle crossings a day use Poor bridges, 3.27% of bridge traffic",
+      "Rural local roads have 20,716 Poor bridges carrying 4.0 million daily crossings; urban interstates have 976 carrying 51.0 million",
     ],
-    content: `Ask how many U.S. highway bridges are “structurally deficient” and you will get a vocabulary fight before you get a number. The Federal Highway Administration retired that label after the 2017 Pavement and Bridge Condition Performance Measures rule. Beginning with the 2018 National Bridge Inventory (NBI) archive, the summary condition is **Good**, **Fair**, or **Poor**. Poor means any of deck, superstructure, substructure, or culvert is rated **4 or lower** on the NBI condition scale. News desks and state DOTs still say structurally deficient in plain language; this desk treats **Poor** as the operational successor and keeps both phrases in view so readers are not lost in the rename.
+    content: `**41,685** of 624,193 bridges in the National Bridge Inventory were rated **Poor** in the June 2025 data, **6.68%** of the total. About **164 million** vehicle crossings a day use them, 3.27% of all traffic over bridges.
 
-The 2024 final inventory is unambiguous on the count. Of **623,218** public highway bridges, **42,080** are Poor — **6.8%** of the stock. That is the share of *spans*. The harder question in the brief is traffic: how much average daily traffic (ADT) still crosses those spans? Summing FHWA’s Bridge Condition by Functional Classification ADT tables for 2024 puts **168.6 million** ADT on Poor bridges — about **3.4%** of the inventory’s ADT total near **4.94 billion**. The mismatch is the story. Poor bridges are a larger slice of the *count* than of *traffic*, yet the residual ADT is still enormous in absolute terms: more than a hundred million vehicle-days of exposure every day on structures the inventory itself flags as Poor.
+## By count, traffic and deck area
 
-The interactive dashboard above keeps that pairing open. **Count vs ADT** stacks Poor against Good+Fair for bridge count, inventory ADT, and deck area. **Condition mix** shows the national Good/Fair/Poor donut and splits Poor ADT into rural versus urban. **Functional class** ranks Interstate-to-local intensity with toggles for setting and metric. **Decade path** traces Poor count share down from roughly **9.8%** in 2010 toward **6.8%** in 2024 alongside a softer ADT-share line. **NHS vs non-NHS** contrasts the National Highway System’s **3.0%** Poor share with **7.9%** off the NHS. **State scatter** plots Poor share against ADT still riding Poor spans.
+| Condition | % of bridges | % of daily traffic | % of deck area |
+| --- | ---: | ---: | ---: |
+| Good | 43.7 | 42.41 | 41.6 |
+| Fair | 49.62 | 54.32 | 53.54 |
+| Poor | 6.68 | 3.27 | 4.86 |
 
-## Poor is not closed — and ADT is not unique trips
+A bridge is **Poor** when its deck, superstructure, substructure or culvert is rated 4 or lower on a scale of 0 to 9. Poor does not by itself mean unsafe to use.
 
-A Poor rating is not an automatic closure order. When officials determine a bridge is unsafe, they close it or post weight limits; CRS notes that roughly **43,600** bridges carried a weight restriction in a recent national cut, a related but separate ledger from the Poor count. Most Poor bridges remain open. ADT in the NBI is the average daily traffic *on that structure*, not a national unique-trip census. Summing ADT across bridges double-counts vehicles that cross multiple spans in a day. That is exactly how FHWA and BTS publish the tables, and it is the right unit for an inventory exposure question: how much traffic loading sits on Poor decks.
+## Count and traffic tell different stories
 
-The national ADT sum on all bridges is about **4.94 billion**. The Poor subset is **168.6 million**, or **3.4%**. Deck area tells a middle story: Poor bridges account for about **4.9%** of inventory deck area (**19.8 million** of **407 million** square meters). Count share (**6.8%**) exceeds deck share, which exceeds ADT share — consistent with a stock where many Poor bridges are smaller, lower-volume rural structures, while a minority of larger urban Poor bridges pull traffic and area upward.
+| Road type | Poor bridges | Daily traffic on them, millions |
+| --- | ---: | ---: |
+| Urban interstate | 976 | 51.0 |
+| Urban principal arterial | 1,356 | 27.3 |
+| Urban freeway or expressway | 528 | 21.0 |
+| Urban minor arterial | 1,838 | 19.0 |
+| Rural interstate | 645 | 10.0 |
+| Urban collector | 1,583 | 7.4 |
+| Rural major collector | 5,657 | 6.7 |
+| Rural principal arterial | 835 | 5.6 |
+| Urban local | 2,488 | 5.3 |
+| Rural minor arterial | 1,449 | 4.8 |
+| Rural local | 20,716 | 4.0 |
+| Rural minor collector | 3,614 | 1.9 |
 
-## The decade path: fewer Poor spans, stubborn residual traffic
+Rural local roads have 20,716 Poor bridges, carrying 4.0 million crossings a day. Urban interstates have only 976, carrying 51.0 million.
 
-CRS highway-bridge briefs that cite the NBI put the national Poor share near **9.8%** in **2010**, **9.4%** in **2012** (**57,049** Poor bridges), **8.3%** in **2015**, **7.5%** in **2019**, and **6.7%** in the **2025** print (**41,685** Poor). The 2024 FHWA final used here sits at **6.8%** with **42,080** Poor bridges. The count has fallen by roughly **15,000** Poor spans since 2012 even as the total inventory grew. That is real progress on the rehabilitation and replacement ledger.
+## States
 
-It is not the same as eliminating traffic exposure. Desk-bridged ADT shares that track published count shares fall from roughly **5%** of inventory ADT early in the 2010s toward the **3.4%** FHWA 2024 print. The slope is down; the floor is not zero. Every percentage point of national ADT still represents tens of millions of vehicle-days on Poor structures. Policymakers who celebrate the count decline without watching the ADT residual are reading only half the meter.
+| State | Daily traffic on Poor bridges, millions | % of the state's bridges rated Poor |
+| --- | ---: | ---: |
+| California | 21.9 | 4.9 |
+| New York | 15.2 | 9.9 |
+| Illinois | 11.7 | 9.5 |
+| Pennsylvania | 10.4 | 12.1 |
+| Massachusetts | 10.3 | 9.4 |
+| New Jersey | 7.1 | 5.7 |
+| Tennessee | 6.4 | 4.4 |
+| Michigan | 6.1 | 11.0 |
+| North Carolina | 5.4 | 7.1 |
+| Louisiana | 5.4 | 11.2 |
+| Missouri | 4.5 | 8.8 |
+| Ohio | 4.5 | 4.7 |
 
-| Vintage | Poor bridges | Poor share of count | Poor share of ADT | Source frame |
-| --- | ---: | ---: | ---: | --- |
-| 2012 | 57,049 | 9.4% | ~4.9% (bridged) | CRS R47194 / desk ADT bridge |
-| 2015 | — | 8.3% | ~4.4% (bridged) | CRS R44459 |
-| 2019 | — | 7.5% | ~3.9% (bridged) | CRS R44459 |
-| 2024 | 42,080 | 6.8% | 3.4% | FHWA condition24 + fcadt24 |
-| 2025 | 41,685 | 6.7% | — | CRS R47194 |
+By share of bridges, Iowa (18.6%) and West Virginia (17.8%) ranked highest among the states.
 
-## NHS corridors look cleaner; local systems carry the count
+Traffic counts in the inventory are estimates that can be several years old, and one vehicle crossing several bridges is counted each time.
 
-On the National Highway System — the backbone Congress and FHWA watch for freight and interstate mobility — **4,389** of **147,439** bridges are Poor (**3.0%**). Off the NHS, **37,691** of **475,779** bridges are Poor (**7.9%**). Almost **90%** of Poor bridges by count sit outside the NHS. That split explains why national headlines can sound alarming while Interstate travelers see fewer posted distress signals: the inventory’s worst *count* concentration is on lower-order roads.
+## Sources
 
-Traffic cuts the other way on absolute volume. Urban Poor ADT is about **135.5 million**; rural Poor ADT is about **33.1 million**. Roughly **80%** of ADT on Poor bridges is urban even though CRS and FHWA repeatedly note that about **80%** of *Poor bridges* are rural. Rural America owns the count problem; metro corridors own most of the traffic still rolling on Poor decks. Replacement dollars follow that asymmetry — urban Poor spans are larger, more expensive, and more disruptive to stage — which is why deck-area and ADT metrics matter alongside simple bridge counts.
+U.S. Department of Transportation, [National Transportation Atlas Database, National Bridge Inventory](https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_National_Bridge_Inventory/FeatureServer/0), data as of June 20, 2025.
 
-## Functional class: collectors punch above Interstates on Poor intensity
-
-BTS’s Transportation Statistics Annual Report figure on bridges in Poor condition versus ADT (built from FHWA functional-classification tables) makes the class ladder visible. Rural major collectors show Poor *count* shares near **10.5%**, with Poor ADT shares near **5.6%**. Rural Interstates sit near **2.6%** Poor by count and about **2.3%** by ADT. Urban Interstates are similar on ADT share (~**2.9%**) even though their absolute Poor ADT — **53.0 million** — dominates every other class because urban Interstate volumes are enormous.
-
-Toggle the dashboard’s functional-class panel to **Poor ADT volume** and urban Interstates leap to the top. Toggle to **Poor count share** and rural collectors and locals climb. That is not a contradiction; it is two valid prioritization lenses. A state DOT chasing *how many* Poor bridges it owns will land in rural collector country. A freight desk chasing *how much traffic* still loads Poor decks will land on urban Interstate and principal arterial spans.
-
-## States: Iowa leads share; California leads Poor ADT
-
-State panels rearrange the ranking again. **Iowa** prints **4,544** Poor bridges on a **23,719**-bridge inventory — a **19.2%** Poor share, among the highest in the 2024 table — yet its summed Poor ADT is only about **1.2 million**. **California**’s Poor share is a comparatively modest **5.9%** (**1,527** of **25,848**), but Poor ADT sums to about **28.7 million**, the largest volume in the illustrative state set. **New York**, **Illinois**, **Pennsylvania**, and **Massachusetts** also combine mid-to-high Poor shares with multi-million Poor ADT totals. **Texas** and **Georgia** show the opposite corner: large inventories with Poor shares near **1–2%** and moderate Poor ADT.
-
-**West Virginia** (**18.6%** Poor share) and **Rhode Island** (**15.2%**) illustrate small-inventory, high-share systems where almost one in five or one in six spans is Poor. **Puerto Rico** prints a **13.9%** Poor share with about **4.4 million** Poor ADT — a territory-scale reminder that the inventory is not only a 50-state story. The scatter panel encodes the trade: horizontal axis is Poor share, vertical is Poor ADT in millions, bubble size tracks Poor bridge count.
-
-## What the meters do not say
-
-Poor is a *condition* summary, not a failure prediction. Two bridges rated 4 can differ sharply in load posting, fracture-critical details, scour risk, and inspection frequency. ADT is an average; peak-hour and truck shares are not in these national rollups. The 2018 definitional cut from “structurally deficient” to “Poor” is close but not identical to the pre-2018 SD flag — long time series should be read as a family of related meters, not a single unbroken series. Mid-decade ADT shares in the trend table are desk bridges where FHWA did not republish a matched ADT-on-Poor national percentage; the **2024** ADT share is the hard FHWA print.
-
-Funding is another ledger. IIJA and state programs move billions into bridge repair, but obligation rates, local match capacity, and design-bid-build timelines mean the inventory turns slowly. A falling Poor count with a stubborn ADT residual is exactly what a system looks like when the easiest rural replacements clear first and the high-traffic urban Poor spans take longer to stage.
-
-## Reading the 2026 desk in one line
-
-**6.8%** of NBI spans are Poor — the modern “structurally deficient” stock. They still carry **168.6 million** ADT, **3.4%** of inventory traffic and **4.9%** of deck area. NHS corridors are cleaner on count share (**3.0%**) than non-NHS roads (**7.9%**). Urban decks absorb most of the remaining traffic exposure. The national count is better than a decade ago; the residual vehicle loading on Poor structures is still a daily operations and capital-planning fact, not a historical footnote.
-
-### Sources
-
-- [FHWA — Bridge Condition by Highway System 2024](https://www.fhwa.dot.gov/bridge/nbi/no10/condition24.cfm)
-- [FHWA — Bridge Condition by Functional Classification ADT 2024](https://www.fhwa.dot.gov/bridge/nbi/no10/fcadt24.cfm)
-- [FHWA — Tables of Frequently Requested NBI Information](https://www.fhwa.dot.gov/bridge/britab.cfm)
-- [BTS — Bridges in Poor Condition and Avg Daily Traffic on Bridges 2024](https://www.bts.gov/browse-statistical-products-and-data/info-gallery/bridges-poor-condition-and-avg-daily-traffic-0)
-- [CRS — Highway Bridges: Conditions, Funding Programs, and Issues (R47194)](https://www.everycrsreport.com/reports/R47194.html)
-`,
+**Corrected December 23, 2026:** an earlier version put road type labels against the wrong figures, had wrong values for most states and included a long-term traffic trend and a repair cost we could not check. Those have been removed.`,
   },
   {
     id: "va-disability-claims-pending-versus-average-days-to-complete-2026",
@@ -1920,95 +1915,50 @@ These are deaths classed as heat-related. They are not an estimate of all the ad
     id: "federal-student-loan-balances-versus-borrowers-in-repayment-2026",
     slug: "federal-student-loan-balances-versus-borrowers-in-repayment-2026",
     title:
-      "39% of Federal Student Loan Dollars Sit With Borrowers in Repayment",
+      "Charted: 41% of Federal Student Loan Dollars Are With Borrowers in Repayment",
     excerpt:
-      "As of March 31, 2026, only $633B of the $1.64T ED-managed book is in current repayment or delinquency. Forbearance, deferment, default, and in-school statuses still hold the majority of outstanding balances.",
+      "That was $687 billion of $1.67 trillion in September 2026. Balances in default more than doubled in 15 months, to over $250 billion.",
     category: "Consumer Finance",
     themeId: "federal-student-loans",
     imageUrl:
-      "/images/consumer-finance-federal-student-loan-balances-versus-borrowers-in-repayment-2026-hero.png",
+      "/images/consumer-finance-federal-student-loan-balances-versus-borrowers-in-repayment-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic abstract bars comparing federal student loan dollars in repayment versus forbearance and default, Visual Capitalist-style editorial",
+      "Bar chart of federal student loan balances by repayment status",
     publishedAt: "2026-08-30T17:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization:
       "federal-student-loan-balances-versus-borrowers-in-repayment-2026",
     layout: "default",
-    content: `Headline debt figures treat the federal student loan book as if every outstanding dollar is “owed and being paid.” Federal Student Aid’s March 31, 2026 portfolio print says otherwise. Of the **$1.64 trillion** Education Department–managed stock — Direct Loans plus ED-held FFEL and Perkins — only about **$633 billion, or 39%**, sits with recipients who have at least one loan in **current repayment or delinquency**. The rest of the book is parked in forbearance, deferment, default, in-school, grace, or other nonpayment statuses that do not require a monthly bill.
+    content: `At the end of September 2026, **$687 billion** of the $1.67 trillion federally managed student loan portfolio was with borrowers in repayment or delinquency. That is **41%** of the dollars.
 
-That split is the question this piece answers. Not “how big is student debt,” and not “who should get forgiveness,” but **what share of outstanding Direct Loan and ED-managed dollars is actually with borrowers expected to pay right now**. The dashboard above walks the status mix over recent quarters, the forbearance path from the pandemic peak, the recipient-versus-dollar ladder, active-repayment delinquency inside the paying cohort, and income-driven repayment concentration.
+## Where the balances sat in September 2026
 
-## The book that is not in repayment
+| Loan status | US$ billions |
+| --- | ---: |
+| Repayment or delinquency | 687 |
+| Forbearance | 414 |
+| Default (more than) | 250 |
+| Deferment | 154 |
 
-FSA’s GENERAL-26-38 refresh puts the full outstanding federal portfolio at **$1.7 trillion** across **42.6 million** recipients. Direct Loans are more than **90%** of that stock; FFEL is about **9%**; Perkins is a rounding error. The **federally managed** slice — the piece ED services and reports by loan status — is **$1.64 trillion** across **40.9 million** recipient accounts, more than **95%** of the total portfolio.
+About 17.4 million recipients had at least one loan in repayment or delinquency, 7.4 million had one in forbearance, 3.4 million had one in deferment and 9.8 million were in default. A borrower can appear in more than one group, and the statuses listed do not cover the whole portfolio.
 
-Inside that managed book, status is not a single label per person. FSA counts recipients at the **loan** level, so a borrower with one loan in deferment and another in forbearance appears in both buckets. Shares of recipients therefore can (and do) sum past 100%. Dollar shares are the cleaner book-level cut for the repayment question.
+## How it has changed
 
-| Status (Mar 31, 2026) | Balance | Share of $1.64T | Recipients with ≥1 loan in status |
-| --- | ---: | ---: | ---: |
-| Current repayment or delinquency | $633B | 39% | 17.2M (42%) |
-| Forbearance (incl. residual SAVE) | $485B | ~30% | 8.4M (~20%) |
-| Default (≥360 days) | $220B | >13% | ~9M |
-| Deferment | $157B | ~10% | 3.6M (9%) |
-| In-school + grace (balance share) | — | >8% | >14% in-school; 3% grace |
+| As of | Portfolio, US$ billions | In repayment | Forbearance | Default | Share in repayment |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Jun 2025 | 1,580 | 600 | 582 | 117 | 38% |
+| Dec 2025 | 1,610 | 647 | 504 | 180 | 40% |
+| Mar 2026 | 1,640 | 633 | 485 | 220 | 39% |
+| Sep 2026 | 1,670 | 687 | 414 | over 250 | 41% |
 
-Source: FSA GENERAL-26-38 (data through March 31, 2026). Recipient counts can double-count multi-status borrowers. In-school/grace dollar share is disclosed as a combined balance share; residual “other” statuses (bankruptcy, disability) fill the remaining managed stock.
+Default balances grew from $117 billion in June 2025 to more than $250 billion, about 15% of the portfolio. Forbearance fell as borrowers in the SAVE repayment plan began moving out of it.
 
-Read the table left to right: repayment is the largest **single** dollar bucket, but it is still a **minority** of the managed portfolio. Forbearance alone is almost three-tenths of outstanding dollars. Default is already more than one dollar in eight. Add deferment and school-related nonpayment, and a clear majority of the book is not in active monthly repayment.
+## Sources
 
-## Forbearance is shrinking — and still enormous
+Federal Student Aid, U.S. Department of Education, announcements of portfolio data: [June 2025](https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2025-08-21/federal-student-aid-posts-updated-reports-fsa-data-center), [December 2025](https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-03-13/federal-student-aid-posts-updated-reports-fsa-data-center), [March 2026](https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-06-23/federal-student-aid-posts-updated-reports-fsa-data-center) and [September 2026](https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-12-02/federal-student-aid-posts-updated-reports-fsa-data-center).
 
-Forbearance is the status that most confuses casual readers of the debt stock. During the pandemic payment pause it ballooned to **$1.14 trillion** in June 2023. Before the pause, in February 2020, forbearance held only about **$133 billion**. By June 2025 it was still **$582 billion** across **10.3 million** recipients, heavily inflated by litigation-driven **SAVE** plan forbearance. December 2025 cut that to **$504 billion** / **8.8 million** recipients. March 2026 prints **$485 billion** / **8.4 million** — a further decline as some SAVE borrowers begin exiting forbearance.
-
-That path matters for the repayment-share question. Every dollar that leaves forbearance does not automatically land in “current.” Some borrowers resume scheduled payments. Some land in income-driven plans with very low monthly amounts. Some slip into delinquency and, after 360 days, into default. The March 2026 print already shows the default wave: roughly **1.3 million** additional defaulted borrowers versus the prior quarter, taking the default stock to about **nine million** borrowers and **$220 billion**.
-
-Forbearance at nearly half a trillion dollars is still roughly **3.6×** the pre-pause baseline. The repayment share cannot rise much while that parked stock remains large — even if the headline portfolio keeps growing with new originations.
-
-## Recipients and dollars tell slightly different stories
-
-About **42%** of managed recipients have at least one loan in current repayment or delinquency, but those loans hold only **39%** of dollars. Default is the inverse skew: roughly **nine million** borrowers (a large recipient footprint once overlaps are considered) hold **$220 billion**, more than **13%** of the managed book. Forbearance sits in between: about one-fifth of recipients, nearly three-tenths of dollars — meaning the average forbearance balance is heavier than the average repayment balance.
-
-That recipient-versus-dollar gap is why desk charts that show only borrower counts understate the fiscal weight of pause statuses. A borrower with a large graduate balance in SAVE forbearance moves the dollar needle more than several small undergraduate balances in current repayment. The interactive scatter in the dashboard plots each status on both axes so the overweight and underweight buckets are visible at a glance.
-
-Average balance language is fragile here because of loan-level double counting, but the directional pattern is robust: **nonpayment statuses concentrate dollars**, while repayment concentrates people relative to dollars.
-
-## Inside the paying cohort, delinquency is still elevated
-
-Restrict the lens to **active repayment** — borrowers whose loans are in a repayment status and who are expected to make a monthly payment — and the picture sharpens. As of March 2026, more than **80%** of ED-serviced recipients in active repayment are current (on time or under 31 days delinquent). That leaves **20%**, about **3.5 million** recipients, more than 30 days late. Roughly **1.4 million** of those are in late-stage delinquency and at risk of defaulting within about six months.
-
-By dollars, the active-repayment **31+ day** delinquency rate is **15.5%**, versus **12.7%** in December 2019 — the last quarter before the payment pause, at the end of a multi-year decline in delinquency. The post-pause book is larger, the servicing stack has been rebuilt, and a cohort that spent years without required payments is being re-billed. Elevated delinquency inside the “paying” slice is therefore not a footnote; it is the early-warning series for the next default wave.
-
-FSA also publishes institutional **nonpayment rates** for borrowers who entered repayment between January 2020 and May 2025 and were more than 90 days delinquent. The May 2026 refresh shows about **2,000** institutions at or above a **25%** nonpayment rate — roughly **200** more schools than the February 2026 print. That metric is not the official cohort default rate, but it is a clearer near-term signal while CDR calculations are still distorted by pandemic flexibilities.
-
-## Income-driven plans hold most of the repayment-plan dollars
-
-Income-driven repayment (IDR) is not a loan status in the same sense as forbearance or default, but it reshapes what “in repayment” means for cash flow. As of March 2026, about **13 million** Direct Loan and ED-serviced FFEL borrowers in repayment, deferment, or forbearance are enrolled in an IDR plan — including SAVE borrowers still in nonpayment. That is **44%** of the ED-serviced repayment-plan population by unduplicated borrowers.
-
-By dollars the concentration is sharper: **$784 billion**, or **62%** of the ED-serviced repayment-plan universe, sits in IDR, up from **$728 billion** / **55%** a year earlier. Part of the rise is compositional — borrowers moving into default drop out of the repayment-plan denominator in ways that can lift IDR’s share among those who remain. Part of it is genuine enrollment and balance growth on income-driven menus.
-
-For budget readers, the implication is straightforward. Even among dollars that are notionally in a repayment plan, a majority are on schedules tied to income, not on fixed standard amortization. Cash collections per dollar of outstanding balance are therefore not a simple function of the 39% repayment-status share.
-
-## How NY Fed and CBO frames sit beside FSA status
-
-The New York Fed’s Consumer Credit Panel tracks household student-loan **balances** on credit reports — on the order of **$1.66 trillion** in recent quarters — but it does not partition that stock into FSA’s administrative statuses. Private loans are in the CCP total; ED’s forbearance-versus-repayment cut is not. Use the Fed series for household leverage and delinquency transitions on the credit file; use FSA for the federal program’s operational mix.
-
-CBO’s student-loan baseline and budget options speak to subsidy costs, income-driven plan design, and long-run federal outlays. Those projections embed assumptions about repayment, forgiveness, and default that are downstream of the status mix FSA publishes each quarter. When forbearance is half a trillion dollars and default is already past $200 billion, baseline cash flows and reestimate risk move even if the headline $1.7 trillion stock looks stable.
-
-## Caveats and reading rules
-
-A few limits should travel with every share cited here. **Loan-level recipient counts** double-count multi-status borrowers; do not sum recipient percentages across statuses and call the result a population share. **Active repayment** excludes grace, in-school, deferment, forbearance, bankruptcy, and disability — so delinquency rates inside that cohort are not delinquency rates for the whole $1.64 trillion book. **SAVE forbearance** is still unwinding; subsequent quarterly prints will shift the forbearance and repayment columns. **IDR enrollment** includes borrowers whose loans are in deferment or forbearance, so “IDR dollars” are not a subset of the $633 billion repayment-status bucket. **Vintage comparability** is weak across the payment-pause years; FSA itself warns that recent data are not cleanly comparable to pre-2020 prints. Desk-carried residuals in our dashboard (in-school/other) are labeled estimated where FSA discloses a balance share without a matching recipient cut that sums cleanly.
-
-None of those caveats erase the headline. On the latest FSA print, **most federally managed student-loan dollars are not with borrowers in current repayment**. Until forbearance keeps falling and the post-pause default wave stabilizes, the 39% repayment-dollar share is the clearest single window into how much of the book is actually on a monthly bill.
-
-### Sources
-
-- [FSA GENERAL-26-38 — Updated Reports to FSA Data Center (data through Mar 31, 2026)](https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-06-23/federal-student-aid-posts-updated-reports-fsa-data-center)
-- [FSA GENERAL-26-15 — Updated Reports (data through Dec 31, 2025)](https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-03-13/federal-student-aid-posts-updated-reports-fsa-data-center)
-- [FSA — Updated Reports (data through Jun 30, 2025)](https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2025-08-21/federal-student-aid-posts-updated-reports-fsa-data-center)
-- [FSA Data Center](https://studentaid.gov/data-center)
-- [NY Fed — Quarterly Report on Household Debt and Credit](https://www.newyorkfed.org/microeconomics/hhdc)
-- [CBO — Education / student loan topics](https://www.cbo.gov/topics/education)
-`,
+**Updated and corrected December 23, 2026:** the post now runs through September 2026. An earlier version had the June 2025 repayment and default figures wrong and showed September 2025 values we could not check.`,
   },
   {
     id: "homeownership-rate-under-thirty-five-versus-older-cohorts-2026",
@@ -2458,118 +2408,70 @@ Until those prints move, the headline remains a dual meter: **card serious-delin
     id: "ev-electricity-cost-per-mile-versus-gasoline-cost-per-mile-2026",
     slug: "ev-electricity-cost-per-mile-versus-gasoline-cost-per-mile-2026",
     title:
-      "5.2¢ vs 11.1¢: EV Electricity Cost per Mile Versus Gasoline in 2025",
+      "5.2¢ vs. 11.3¢: What a Mile Cost in an Electric and a Gasoline Car in 2025",
     excerpt:
-      "At EIA's 2025 residential electricity average and regular gasoline price, a typical EV at 0.30 kWh/mi costs about 5.2¢ per mile to fuel at home — while a 28 mpg gasoline car costs about 11.1¢. The gap survives regional power and pump swings, but efficiency still decides the margin.",
+      "At 17.30 cents per kWh and $3.16 a gallon, home charging cost less than half as much per mile under typical efficiency assumptions.",
     category: "Energy",
     themeId: "ev-vs-gasoline-operating-cost",
     imageUrl:
-      "/images/energy-ev-electricity-cost-per-mile-versus-gasoline-cost-per-mile-2026-hero.png",
+      "/images/energy-ev-electricity-cost-per-mile-versus-gasoline-cost-per-mile-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic dual cost-per-mile graphic with teal EV charging motif at 5.2 cents per mile and amber gasoline pump motif at 11.1 cents per mile, Visual Capitalist-style editorial thumbnail",
+      "Bar chart of energy cost per mile for electric and gasoline cars",
     publishedAt: "2026-08-26T20:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "ev-electricity-cost-per-mile-versus-gasoline-cost-per-mile-2026",
     layout: "default",
-    content: `The operating-cost debate for electric vehicles often collapses into slogans: electricity is “cheap,” gasoline is “expensive,” or the reverse after a bad summer at the pump. Those slogans hide the only comparison that travels cleanly across vehicles and years — **cents per mile**. Take the Energy Information Administration’s calendar-year 2025 residential electricity average of **17.30 cents per kilowatt-hour**, pair it with a midsize battery-electric vehicle that uses about **0.30 kWh per mile** at the wall, and home charging costs roughly **5.2¢ per mile**. Take EIA’s 2025 regular gasoline average of **$3.097 per gallon**, pair it with a **28 mpg** gasoline car, and the same mile costs about **11.1¢**. Gasoline is still a little more than **twice** as expensive per mile at those national anchors — even after three consecutive years of falling nominal pump prices.
+    content: `At 2025 average prices, charging a typical electric car at home cost about **5.2 cents a mile**, and fueling a gasoline car about **11.3 cents a mile**.
 
-That arithmetic is deliberately narrow. It ignores purchase price, insurance, tires, maintenance, and the time cost of charging. It also treats residential average revenue per kWh as a stand-in for what a household actually pays on an EV tariff, and it assumes Level-2 home charging rather than public DC fast charging. Those caveats matter. They do not erase the headline: on a pure fuel-and-electrons basis, the typical EV still undercuts the typical ICE car by about **six cents a mile**, or roughly **$700 a year** at 12,000 miles.
+## The calculation
 
-The interactive dashboard above holds efficiency fixed where useful, then lets you move residential power, gasoline, kWh/mi, and mpg. The national dual-line panel tracks how the gap evolved from 2016 through 2025. The sensitivity heatmap shows how quickly a high power rate or a thirsty EV can erase the advantage. The PADD scatter puts regional gasoline prints next to electricity proxies. The break-even curve asks a sharper question: **how many miles per gallon would a gasoline car need to match the EV’s electricity cost per mile?**
+- **Electricity:** the U.S. residential average was **17.30 cents per kilowatt-hour** in 2025. We assume the car uses 0.30 kWh per mile, including charging losses.
+- **Gasoline:** the average of four quarterly price reports in 2025 was **$3.16 a gallon**. We assume 28 miles per gallon.
 
-## How cents per mile is built
+The prices are published figures. The two efficiency numbers are our assumptions, and they matter.
 
-Two formulas do almost all the work.
+## A more or less efficient car
 
-**EV electricity cost per mile** = residential cents per kWh × kilowatt-hours per mile.
+| Electric car's use | Cents per mile |
+| --- | ---: |
+| 0.25 kWh per mile | 4.3 |
+| 0.30 kWh per mile | 5.2 |
+| 0.35 kWh per mile | 6.1 |
+| 0.45 kWh per mile | 7.8 |
 
-**Gasoline cost per mile** = (dollars per gallon × 100) ÷ miles per gallon.
+| Gasoline car's economy | Cents per mile |
+| --- | ---: |
+| 20 mpg | 15.8 |
+| 28 mpg | 11.3 |
+| 40 mpg | 7.9 |
+| 55 mpg | 5.7 |
 
-EIA’s residential series is average revenue per kWh sold to residential customers, including taxes — a national (or state) **revenue/sales proxy**, not a quoted residential tariff schedule. That is the right public series for a desk comparison, and it is also why a household on a time-of-use or EV-specific rate can beat or miss the national print. Gasoline prices are annual averages of EIA’s weekly retail regular-grade survey, all formulations, including taxes.
+A gasoline car would need to reach about **61 mpg** to match the electric car at these prices. Electricity would need to cost about 38 cents per kWh for the electric car to lose its advantage over a 28 mpg car.
 
-Efficiency is the other half of the story. The Department of Energy’s Fact of the Week #1373 (December 2024) notes that model-year 2024 EVs span roughly **1.49 to 4.17 miles per kWh** on the EPA combined cycle — about **0.67 to 0.24 kWh per mile**. Gasoline vehicles, including traditional hybrids, span roughly **9 to 57 mpg**. A “typical” midsize BEV near **3.3 mi/kWh (0.30 kWh/mi)** and a “typical” midsize ICE near **28 mpg** are mid-pack anchors, not claims about every driveway.
+## Gasoline has moved since
 
-MPGe — miles per gallon equivalent — is useful for energy-content comparisons because EPA treats **33.7 kWh** as the energy in one gallon of gasoline. It is **not** a price comparison. A 100 MPGe sticker does not mean the EV costs one-hundredth of a gallon of gasoline to drive a mile; it means the vehicle travels 100 miles on 33.7 kWh of electricity. Cents per mile converts that energy use into what households actually pay.
+| Price report | Gasoline, US$ per gallon |
+| --- | ---: |
+| Jan 2025 | $3.06 |
+| Apr 2025 | $3.23 |
+| Jul 2025 | $3.19 |
+| Oct 2025 | $3.14 |
+| Jan 2026 | $2.89 |
+| Apr 2026 | $4.09 |
+| Jul 2026 | $3.84 |
 
-## The 2025 national snapshot
+Higher gasoline prices in 2026 widen the gap, all else equal.
 
-Calendar 2025 is a useful stress test because the two price series moved in opposite directions for the third straight year on gasoline. EIA reports that regular gasoline averaged about **$3.10 per gallon** in 2025, down roughly **21 cents** from 2024 and well below the 2022 spike near **$3.95**. Residential electricity, meanwhile, continued its climb: **12.55¢/kWh** in 2016, **15.04¢** in 2022, **16.48¢** in 2024, and **17.30¢** in 2025.
+## What is left out
 
-Hold efficiency fixed at 0.30 kWh/mi and 28 mpg and the history is blunt:
+These are energy costs only. They exclude purchase price, insurance, maintenance, home charger installation and resale value. Public fast charging usually costs more than charging at home. Prices also differ a great deal from state to state.
 
-| Year | Residential ¢/kWh | Regular gas $/gal | EV ¢/mi | Gas ¢/mi | Gas ÷ EV |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| 2016 | 12.55 | 2.14 | 3.77 | 7.64 | 2.03× |
-| 2020 | 13.15 | 2.17 | 3.95 | 7.74 | 1.96× |
-| 2022 | 15.04 | 3.95 | 4.51 | 14.11 | 3.13× |
-| 2024 | 16.48 | 3.30 | 4.94 | 11.80 | 2.39× |
-| 2025 | 17.30 | 3.10 | 5.19 | 11.06 | 2.13× |
+## Sources
 
-The EV line drifts upward with power prices. The gasoline line spikes in 2022, then retreats. The **ratio** compresses from more than 3× at the 2022 peak toward roughly **2.1×** in 2025 — still a clear electricity advantage at these efficiencies, but a narrower one than the post-invasion gasoline spike suggested.
+U.S. Energy Information Administration, [average price of electricity, table 5.3](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_3). U.S. Department of Energy, Alternative Fuels Data Center, [average retail fuel prices](https://afdc.energy.gov/data/10326). Lawrence Berkeley National Laboratory, [retail electricity price trends, 2026 edition](https://eta-publications.lbl.gov/sites/default/files/2026-07/retail_price_trends_2026_edition_julyupdate.pdf).
 
-At 12,000 annual miles, the 2025 national pair is about **$623** of residential electricity versus **$1,327** of gasoline, a gap near **$704**. Change annual miles and the dollar gap scales linearly; the cents-per-mile gap does not.
-
-## Efficiency decides the margin more than the slogan
-
-National averages hide the vehicle you actually own. An efficient EV near **4.2 mi/kWh (0.24 kWh/mi)** at 17.30¢/kWh costs about **4.2¢/mi**. A large or truck-like EV near **2.4 mi/kWh (0.42 kWh/mi)** costs about **7.3¢/mi**. On the gasoline side, a **22 mpg** crossover at $3.10/gal costs about **14.1¢/mi**; a strong hybrid at **45 mpg** costs about **6.9¢/mi**.
-
-That last pairing is the uncomfortable one for EV advocates who argue from national averages alone: a thrifty hybrid can approach, and in some power markets beat, a thirsty EV on fuel-and-electrons cost. It does not overturn the midsize-to-midsize comparison. It does mean the honest sentence is conditional: **at typical midsize efficiencies and national 2025 prices, electricity still wins; at the extremes of the DOE/EPA ranges, the winner is a local calculation.**
-
-The break-even mpg question makes the same point without picking a rival vehicle. At 17.30¢/kWh and 0.30 kWh/mi, EV cost is 5.19¢/mi. The gasoline mpg that matches that cost is:
-
-mpg* = ($/gal × 100) ÷ 5.19 ≈ **59.7 mpg** at $3.10/gal.
-
-Very few non-hybrid gasoline cars live there. Many hybrids do. Plug-in hybrids complicate the picture further because their gasoline and electricity shares depend on how often the battery is charged — a behavioral variable this piece does not pretend to settle.
-
-## Where you live still moves the decimal
-
-EIA’s PADD regular gasoline averages for 2025 stretch from about **$2.68 on the Gulf Coast** to about **$4.09 on the West Coast**. Residential electricity is even more geographically uneven: New England and parts of the Pacific sit far above the national 17.30¢ print, while parts of the interior South and Mountain West sit below it.
-
-Pairing PADD gasoline with census-division electricity proxies (derived, not a perfect geographic match) shows the operating-cost map is not a single national story:
-
-| Region proxy | Gas $/gal | Power ¢/kWh | EV ¢/mi | Gas ¢/mi | Ratio |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| Gulf Coast | 2.68 | 14.2 | 4.26 | 9.56 | 2.24× |
-| Midwest | 2.94 | 16.8 | 5.04 | 10.51 | 2.09× |
-| East Coast | 2.98 | 20.5 | 6.15 | 10.64 | 1.73× |
-| New England | 2.99 | 28.5 | 8.55 | 10.67 | 1.25× |
-| Rocky Mountain | 3.02 | 14.8 | 4.44 | 10.79 | 2.43× |
-| West Coast | 4.09 | 24.8 | 7.44 | 14.62 | 1.96× |
-
-Two lessons jump out. First, **cheap gasoline does not automatically erase the EV advantage** if electricity is also relatively cheap — the Gulf pairing still shows gasoline roughly **2.2×** electricity per mile at our fixed efficiencies. Second, **expensive electricity can shrink the advantage dramatically** even when gasoline is only average: the New England proxy compresses the ratio toward **1.25×**. West Coast drivers face high numbers on both sides; the EV still wins on this narrow metric, but absolute cents per mile are elevated for everyone.
-
-Public DC fast charging sits outside this map. Retail DCFC prices often run well above residential averages on a per-kWh basis, and session fees can dominate short charges. Households that rarely charge at home will not experience the 5.2¢ national headline.
-
-## What the dashboard is for
-
-The interactive panels are built to keep the comparison honest under user assumptions rather than to crown a permanent winner.
-
-- **National trend** holds 0.30 kWh/mi and 28 mpg fixed so price history is visible without confounding efficiency mix shifts.
-- **EV sensitivity** is a heatmap of residential ¢/kWh against kWh/mi — the two levers that set electricity cents per mile.
-- **PADD regions** scatter EV versus gasoline cents per mile under the same efficiency anchors.
-- **Break-even mpg** redraws the gasoline mpg required to match your live electricity cost as you move the power and efficiency sliders.
-
-Use the scenario presets for a quick jump to national 2025, an efficient EV, a large EV versus hybrid ICE, New England-high power, Gulf cheap gas, or West Coast prices. Then nudge the sliders. If your utility bill shows 14¢/kWh off-peak and your car’s trip computer says 0.28 kWh/mi, the live readout is closer to your driveway than any national slogan.
-
-## Caveats and what this piece is not
-
-**Tariffs vs averages.** EIA residential cents per kWh are average revenue per unit sold. Inclining-block rates, fixed customer charges, demand charges, and EV time-of-use discounts all change the marginal cost of the next charging kWh.
-
-**Charging path.** Home Level-2 is the default. Workplace charging, condo access limits, and public DCFC can raise or lower effective ¢/kWh.
-
-**Vehicle class.** Comparing a compact EV to a three-row gasoline SUV is not the same analysis as midsize-to-midsize. Weight, aerodynamics, and four-wheel-drive packages move both kWh/mi and mpg.
-
-**Total cost of ownership.** Fuel-and-electrons is not TCO. Depreciation, insurance, maintenance, tires, and incentives can dominate for some buyers and some model years.
-
-**Taxes and externalities.** Both series include retail taxes as EIA measures them. Neither embeds carbon prices, congestion, or local air-quality damages.
-
-**Geography mismatch.** PADD gasoline districts and electricity census divisions do not share identical borders. Regional rows are illustrative pairings, marked derived on the electricity side.
-
-**Vintage.** Figures track published annual EIA prints through 2025 and DOE/EPA MY2024 efficiency ranges. Weekly gasoline and monthly electricity will continue to move.
-
-## Bottom line
-
-At EIA’s 2025 national residential electricity and regular gasoline averages, a typical EV at **0.30 kWh/mi** costs about **5.2¢ per mile** to charge at home, while a typical gasoline car at **28 mpg** costs about **11.1¢ per mile** to fuel. That is still roughly a **2.1×** gasoline premium on a cents-per-mile basis — narrower than the 2022 spike, wider than a New England-high-power pairing, and contingent on efficiency. The right operating-cost question is not whether electricity is “cheap.” It is **which price print and which efficiency you bring to the mile.**`,
+**Corrected December 23, 2026:** an earlier version included a regional chart built on estimated electricity prices with no source, and a multi-year series we could not check. Both have been removed. The gasoline price now comes from the Department of Energy's quarterly reports.`,
     tags: [
       "electric vehicles",
       "gasoline",
@@ -2580,10 +2482,9 @@ At EIA’s 2025 national residential electricity and regular gasoline averages, 
     ],
     format: "deep-dive",
     keyPoints: [
-      "2025 national averages: ~5.2¢/mi for a typical EV on residential power vs ~11.1¢/mi for a 28 mpg gasoline car",
-      "Gasoline still costs roughly 2.1× electricity per mile at those anchors",
-      "New England-high power rates compress the EV advantage; Gulf cheap gas compresses it from the other side",
-      "A gasoline car needs roughly 60 mpg to match the typical EV's electricity cents-per-mile at national 2025 prices",
+      "At 2025 prices, home charging cost about 5.2 cents a mile and gasoline about 11.3 cents",
+      "The comparison assumes 0.30 kWh per mile for the electric car and 28 mpg for the gasoline car",
+      "A gasoline car would need about 61 mpg to match the electric car at these prices",
     ],
   },
   {
@@ -3543,79 +3444,61 @@ Federal Transit Administration, [National Transit Database monthly ridership dat
     id: "jail-adp-versus-property-crime-after-2019-2026",
     slug: "jail-adp-versus-property-crime-after-2019-2026",
     title:
-      "Jail ADP Still ~10% Below 2019 While Property Crime Recovers Closer to Baseline",
+      "Charted: Jail Populations Have Recovered More Than Property Crime, 90% vs. 85% of 2019",
     excerpt:
-      "BJS average daily jail population hit 664,800 in 2023—about 10.4% under the 2019 mark—after a 2021 trough. National property-crime rates (SRS then NIBRS Estimation) sit nearer their pre-pandemic level. The dual index shows jail stock did not refill in lockstep with property reports.",
+      "New figures for 2024 show the average jail population about 10% below its pre-pandemic level and the property crime rate about 15% below.",
     category: "Politics",
     themeId: "incarceration-crime-gap",
     imageUrl:
-      "/images/politics-jail-adp-versus-property-crime-after-2019-2026-hero.png",
+      "/images/politics-jail-adp-versus-property-crime-after-2019-2026-v2-hero.png",
     imageAlt:
-      "Dark navy editorial graphic with a teal jail ADP area falling after 2019 beside an amber property-crime index line closer to a dashed baseline",
+      "Bar chart of jail population and property crime relative to 2019",
     publishedAt: "2026-08-26T14:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "jail-adp-versus-property-crime-after-2019-2026",
     layout: "default",
-    content: `Local jails are the churn layer of American incarceration: short stays, high admissions, and a stock that moves when arrest practices, bail rules, and court calendars move. When COVID-19 hit in 2020, that stock collapsed. The open question for 2022–2023 was whether **average daily population (ADP)** would climb back with reported property crime—or whether jails would stay on a structurally lower path even as offense indexes stabilized.
+    content: `In 2024 the average number of people held in U.S. local jails was **90%** of its 2019 level. The rate of reported property crime was **85%** of its 2019 level. Compared with before the pandemic, jail populations had recovered **more** than property crime.
 
-The Bureau of Justice Statistics (BJS) Annual Survey of Jails and Census of Jails give a census-grade answer for the stock. The FBI’s Summary Reporting System (SRS) and, later, the BJS/FBI National Incident-Based Reporting System (NIBRS) Estimation Program give the national property-crime rate path. Put on the same 2019=100 index, the two series **diverge after the pandemic cliff**: property rates recover closer to baseline; jail ADP does not.
+## Both series, 2019 = 100
 
-## What ADP measures that a midyear snapshot does not
+| Year | Jail average daily population | Property crime rate |
+| --- | ---: | ---: |
+| 2015 | 97.0 | 118.6 |
+| 2016 | 98.6 | 117.4 |
+| 2017 | 100.5 | 112.4 |
+| 2018 | 99.5 | 105.0 |
+| 2019 | 100.0 | 100.0 |
+| 2020 | 88.7 | 92.7 |
+| 2022 | 87.9 | 94.7 |
+| 2023 | 89.6 | 93.2 |
+| 2024 | 90.0 | 84.6 |
 
-**ADP** is the sum of persons in jail each day over a twelve-month window, divided by the number of days. It is not the same as the midyear confined count—the one-day stock on the last weekday in June that headlines many press releases. In 2020 the distinction mattered: midyear confined fell **25.2%** (734,500 → 549,100) while ADP fell **11.3%** (741,900 → 658,200). The midyear print caught the acute release-and-intake freeze; ADP averaged across a year that still included pre-shutdown months and a late-year partial refill.
+A year earlier the order was the other way round: property crime was at 93.2 and jails at 89.6. We leave out 2021, when too few police agencies reported for a reliable national estimate.
 
-By 2023, the two measures had almost reconverged: ADP **664,800**, midyear confined **664,200**. Both sat roughly **10% under** their 2019 levels. The dashboard’s “Jail metric” toggle lets you watch either path; the politics story is the same either way after 2021—the stock recovered from the trough but stalled short of the pre-pandemic plateau.
+## People in jail
 
-## The dual index after 2019
+Local jails held an average of **667,700** people a day in the year to June 2024, against 741,900 in 2019. There were 7.9 million admissions in 2024.
 
-Index both series to 2019=100 and the gap is visible without arguing about absolute scale:
+## Property crime by type
 
-| Year | Jail ADP | ADP index | Property rate /100k | Property index | Property source |
-| --- | ---: | ---: | ---: | ---: | --- |
-| 2019 | 741,900 | 100 | 2,109.9 | 100 | FBI SRS |
-| 2020 | 658,200 | 88.7 | 1,958.2 | 92.8 | FBI SRS |
-| 2021 | 618,600 | 83.4 | — | — | NIBRS gap year |
-| 2022 | 652,500 | 88.0 | 2,085.6 | 98.8 | NIBRS Estimation |
-| 2023 | 664,800 | 89.6 | 2,015.2 | 95.5 | NIBRS Estimation |
+| Offense, per 100,000 residents | 2019 | 2024 | 2025 |
+| --- | ---: | ---: | ---: |
+| Burglary | 331.1 | 231.0 | 193.6 |
+| Larceny-theft | 1,535.0 | 1,274.1 | 1,144.1 |
+| Motor vehicle theft | 216.0 | 256.0 | 197.0 |
 
-In 2023, ADP sits at **89.6%** of 2019 while the NIBRS-estimated property rate sits at **95.5%** of the 2019 SRS rate—a **recovery gap of about 5.9 index points**. That is the headline: property crime, imperfectly measured across a methodology handoff, is nearer its prior mark than the jail stock is.
+The property crime rate fell further in 2025, to 1,534.8. Jail figures for 2025 are not yet published.
 
-## Admissions fell harder than the stock
+## What the comparison cannot show
 
-Jail population is a flow identity: stock ≈ admissions × average length of stay. BJS admissions plunged from **10.3 million** in 2019 to **6.9 million** in 2021, then climbed only to **7.6 million** in 2023—still just **74%** of the 2019 flow. Meanwhile the ADP proxy for average days in custody lengthened (from roughly the mid-20s toward the low-30s in BJS’s published duration tables). Fewer people entered; those who stayed stayed longer. That combination can leave ADP only modestly below 2019 even while the admissions machine is still running a quarter cooler.
+Jails hold people for many reasons, not only property offenses, and reported crime is not all crime. The two lines moving apart or together does not show that one causes the other.
 
-The “Admissions vs ADP” panel plots both series and the days proxy together. If policy desks assume “crime is back, so bookings must be back,” the admissions series is the hard counterexample.
+## Sources
 
-## Property crime is not one offense
+Bureau of Justice Statistics, [Jail Inmates in 2024, statistical tables](https://bjs.ojp.gov/document/ji24st.pdf). Federal Bureau of Investigation, [Summary of Reported Crimes in the Nation, 2025](https://cde.ucr.cjis.gov/LATEST/resources/reports/UCR_Summary_of_Reported_Crimes_in_the_Nation_2025.pdf).
 
-Aggregate property rates hide composition. Burglary and larceny-theft rates kept drifting down relative to 2019. **Motor vehicle theft** did the opposite: the SRS rate rose from **219.9** per 100,000 in 2019 to about **246** in 2020, and NIBRS-era estimates put 2022–2023 near **283–284**—roughly a **29%** lift off the 2019 SRS baseline even as the total property index stayed flat-to-down. Council on Criminal Justice city samples show an even sharper MVT surge through 2023; national estimates are milder but point the same direction.
-
-That mix matters for jails. Vehicle theft and retail theft generate different arrest probabilities, hold practices, and charge severity than residential burglary. A property index that looks “almost recovered” can still coexist with a booking mix that does not refill every jail the same way—especially where prosecutors divert low-level theft or where courts move slowly enough to turn short ADP stays into longer ones.
-
-## Urban and rural jails did not refill alike
-
-National ADP is an average that conceals geography. Vera Institute spot collections through 2022–2024 found **rural and small-metro jails** closer to—or above—their mid-2019 peaks, while **large urban** systems more often remained below. The dashboard’s urban–rural panel is directional, not a substitute for the BJS census: Vera samples counties and state systems for timely signals. The qualitative pattern still fits the national shortfall: big-city decarceration and bail reforms compounded the pandemic drop; rural refill pulled the average up without restoring the 2019 national total.
-
-If your mental model is “jails track crime one-for-one,” the geography panel is the second counterexample. Property reports and jail capacity politics are local. The national dual index is a boundary condition, not a county forecast.
-
-## Caveats and measurement breaks
-
-Three caveats should sit next to any chart that overlays these series.
-
-First, **SRS versus NIBRS Estimation**. The FBI stopped publishing a full national SRS property estimate for 2021 when agency coverage fell during the mandatory NIBRS transition. The 2022–2023 property rates cited here come from the BJS/FBI NIBRS Estimation Program (*Crime Known to Law Enforcement, 2023*): **2,085.6** and **2,015.2** per 100,000. Indexing those to the 2019 SRS level of **2,109.9** is useful for order-of-magnitude storytelling and wrong for claiming a precise tenth-of-a-point recovery. Treat 2020→2022 as a soft join.
-
-Second, **jails are not prisons**. State and federal prison stocks follow different intake valves (sentenced commitments, parole returns). A jail ADP shortfall does not imply an identical prison story, and property crime is only one slice of the booking docket—violence, warrants, and supervision violations also move the count.
-
-Third, **rates are not clearances**. A rising MVT rate with falling clearance rates can mean more reported theft and fewer arrests per theft. ADP responds to arrests and holds, not to victimization surveys or unfounded reports. The National Crime Victimization Survey is a separate thermometer; this post stays with offenses known to law enforcement and jail custody counts.
-
-## What “structurally lower” means for 2024 desks
-
-“Structurally lower” here is descriptive, not a causal claim that crime no longer drives jail use. It means that by the latest matched BJS year (2023), the national jail stock had recovered only about **37%** of the distance from the 2021 ADP trough back to 2019, while the best available national property-rate index sat within about **5%** of its 2019 SRS mark. Admissions remained far below 2019. Urban systems lagged rural ones. Motor vehicle theft rose while burglary fell.
-
-For budget officers, that combination looks like a smaller, slower-turning jail system—not a simple rebound to the late-2010s equilibrium. For crime analysts, it is a warning against reading the property headline alone. For anyone tempted to treat 2020 as a temporary blip, the dual index says the blip in jail stock left a plateau: **ADP still ~10% short of 2019**, even after two years of partial refill.
-
-The interactive dashboard lets you switch windows (2015–2023, from 2019, recovery-only), toggle ADP versus midyear stock, flip index versus levels, overlay admissions, and inspect offense mix, flow proxies, geography, and the year-by-year gap cloud. The sources are BJS Jail Inmates tables, FBI SRS releases, BJS/FBI NIBRS Estimation, and Vera’s People in Jail series—linked in the chart footnote.
-`,
+**Corrected December 23, 2026:** an earlier version used wrong property crime rates, stopped at 2023 and showed a geographic chart with no source. The 2024 figures reverse its headline.`,
   },
   {
     id: "issuer-count-in-municipal-distress-versus-go-ratings-2026",
@@ -4156,97 +4039,18 @@ Punjala and colleagues, Transplantation Proceedings, 2024; Liyanage and colleagu
   {
     id: "hearing-level-allowance-rates-versus-initial-denials-2026",
     slug: "hearing-level-allowance-rates-versus-initial-denials-2026",
-    title:
-      "ALJ vs DDS Allowance Gap: Hearing Wins Still Clear Initial Rates by ~14–20 Points",
-    excerpt:
-      "SSA application-year data show the hearing-or-above medical allowance rate still sits well above initial DDS allowances. The gap compressed from 29.7 percentage points for the 2008 cohort to about 13 pp by 2017, then edged back toward 17–20 pp as ALJ rates rebounded while initial rates stayed near the mid-to-high 30s.",
+    title: "Withdrawn: hearing-level disability allowance rates",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Politics",
-    themeId: "ssa-hearing-backlog",
-    imageUrl:
-      "/images/politics-hearing-level-allowance-rates-versus-initial-denials-2026-hero.png",
-    imageAlt:
-      "Dark navy editorial graphic with a tall amber hearing-allowance bar beside a shorter blue initial-DDS bar and a rose gap wedge between them",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-26T08:00:00Z",
-    featured: true,
-    visualization: "hearing-level-allowance-rates-versus-initial-denials-2026",
-    layout: "default",
-    content: `Disability claims move through a stacked decision machine. State Disability Determination Services (DDS) make the first medical call. Most denials that keep climbing the ladder next hit reconsideration — another DDS look, usually colder than the first. Only then do claimants reach a hearing before an administrative law judge (ALJ) at the Social Security Administration’s Office of Hearings Operations (OHO), the successor to what advocates still shorthand as ODAR.
-
-For decades, that hearing rung has allowed a far larger share of medical decisions than the initial rung. The policy fight is not whether a gap exists — it does — but **how wide it remains** and **whether oversight, staffing, and caseload changes actually closed it**. The interactive dashboard above tracks application-year allowance rates from SSA’s Disability Insurance Annual Statistical Report (DI ASR), fiscal-year ALJ decisional rates from OIG and OHO public files, the FY2024 stage ladder, regional DDS initial rates, and program mix so readers can watch the gap compress, bottom out, and partially reopen.
-
-## What “allowance rate” means at each rung
-
-An **allowance rate** here is medical allowances divided by medical decisions at that adjudicative level — not the share of all filed applications that eventually win benefits. Technical denials (insufficient work credits, excess income for SSI, and similar nonmedical screens) sit outside the medical rate. That distinction matters: a rising share of technical denials can make the overall award rate look worse even when medical allowance rates barely move.
-
-At the hearing level, SSA’s DI ASR publishes **hearing level or above** rates by **year of application**. Those cohort rates are the cleanest apples-to-apples comparison with initial DDS medical rates in the same tables. Separately, OHO and oversight reports publish **fiscal-year ALJ decisional allowance rates** — allowances as a share of ALJ decisions in a given fiscal year. The two series rhyme but are not identical: one follows filing cohorts through the pipeline; the other snapshots the hearing office’s decision mix in a budget year.
-
-Reconsideration sits in the middle of the ladder and usually looks stingy. In FY2024, SSA’s State Agency Operations Report (SAOR) put the national initial medical allowance rate at **38.3%** and reconsideration at **15.9%**. The same year’s ALJ aggregate sat near **58%**. That is the operational stage picture: initial in the high 30s, reconsideration in the teens, hearing in the high 50s.
-
-## The gap compressed — then stopped falling
-
-DI ASR Tables 61 and 63 (all disabled beneficiaries) let us subtract initial medical allowance rates from hearing-or-above rates for the same application year. For the **2008** filing cohort, initial sat at **38.7%** while hearing-or-above cleared **68.4%** — a **29.7 percentage-point** gap. By **2017**, initial was **36.6%** and hearing-or-above **49.9%**, a **13.3-point** gap. That is a **16.4-point** compression from the late-2000s peak.
-
-| Application year | Initial DDS (%) | Reconsideration (%) | Hearing or above (%) | Gap (pp) |
-| --- | ---: | ---: | ---: | ---: |
-| 2008 | 38.7 | 10.8 | 68.4 | 29.7 |
-| 2010 | 36.9 | 9.0 | 59.6 | 22.7 |
-| 2014 | 35.2 | 8.7 | 49.4 | 14.2 |
-| 2017 | 36.6 | 10.0 | 49.9 | 13.3 |
-| 2018 | 37.0 | 10.8 | 50.5 | 13.5 |
-| 2020 | 35.9 | 12.9 | 53.1 | 17.2 |
-
-The trough is real. It is also not a collapse to zero. Even at the tightest mature cohorts in this window, hearing-or-above still cleared initial by roughly **13–14 points**. After 2017 the gap edged **wider** again: **15.3 pp** for 2019 and **17.2 pp** for 2020 as hearing-level rates drifted up while initial rates stayed near the mid-30s. Recent filing years remain incomplete — many 2021–2023 hearing decisions are still pending — so the dashboard’s mature-cohort filter is the honest view of the long compression.
-
-## Why fiscal-year ALJ rates tell a parallel story
-
-Fiscal-year ALJ decisional rates fell hard from the late-2000s peak. SSA’s Inspector General reported about **67%** for ALJs with substantial FY2010 dockets. Oversight write-ups of agency data put the path near **63%** in FY2008–FY2009 and down to about **45%** by FY2014. OIG later marked FY2015 at **53.5%** — the lowest national decisional average in more than two decades at the time — then OHO public-file aggregates and later OIG prints show the mid-50s through the late 2010s, a trough near **52%** in FY2021, and a rebound to about **57%** in FY2023 and **58%** in FY2024.
-
-Put that next to initial DDS rates that mostly lived between **35%** and **39%** over the same span, and the **operational gap** never vanished. It shrank toward roughly **10 pp** around the FY2014 ALJ trough, then rebuilt toward **~20 pp** once hearing rates recovered while DDS initial rates did not race upward in lockstep. FY2024’s **58%** versus **38.3%** is a **19.7-point** operational gap — wider than the 2016–2018 cohort trough, narrower than the 2008–2010 peaks.
-
-GAO’s hearings work (GAO-18-37) adds the consistency layer: even as average allowance rates fell, the **spread across judges** remained large. A typical claim’s estimated allowance chance could still swing by tens of points depending on which ALJ heard it. Closing the national gap is not the same as equalizing outcomes across hearing offices.
-
-## Initial denials still feed most of the hearing docket
-
-The brief’s second half — “versus initial denials” — is about selection, not just rates. Hearings are not a random redraw of the applicant pool. They are concentrated among people who already lost at DDS and chose to keep fighting. That selection alone would push hearing allowance rates above initial rates even if every adjudicator applied the same medical standard with the same evidence.
-
-In practice, evidence quality also changes. By the hearing date, months or years have passed. Impairments can worsen. Representatives assemble fuller longitudinal records. Vocational experts and medical experts appear. None of that proves every allowance is correct, and Appeals Council agree-rate monitoring exists precisely because quality risk cuts both ways. It does explain why a durable double-digit gap is not, by itself, evidence that ALJs ignore the statute while DDS examiners alone defend it.
-
-Reconsideration’s low teens rate sharpens the selection story. Many claimants who reach a hearing have already been denied twice on the written record. The hearing is the first time most of them testify in person. Measuring that stage against the first DDS medical decision without acknowledging the funnel is how political talking points get manufactured.
-
-## Regional DDS floors change how high the hearing rung looks
-
-FY2024 SAOR regional prints show initial allowance rates from the mid-30s to the mid-40s. Atlanta’s region sat near **35.9%**; Kansas City near **43.7%**; Boston near **42.4%**; Dallas near **37.5%**. Against a national ALJ average near **58%**, the implied gap versus a low-initial region exceeds **20 points**, while a high-initial region sits closer to **14–16 points**.
-
-That does not mean every southern hearing office allows more aggressively than every midwestern one. Hearing-office mixes, local labor markets, impairment distributions, and representation rates all intervene. It does mean the national “ALJ versus DDS” talking point is a blend of **level differences across adjudicative stages** and **geography inside the initial stage**. The dashboard’s region panel keeps the DDS floor visible so the gap is not treated as a single national constant.
-
-Program type matters too. In the mature **2018** DI ASR cohort, Social Security-only claims showed a smaller stage gap (**46.0%** initial versus **58.8%** hearing-or-above, **12.8 pp**) than concurrent DI/SSI claims (**24.2%** versus **41.7%**, **17.5 pp**). Concurrent claims start from a colder initial floor, so the hearing rung’s lift looks larger even when absolute hearing rates are lower.
-
-## Did oversight narrow the gap — and did the narrowing stick?
-
-The mid-2010s compression lines up with a management era: closer monitoring of outlier ALJs, quality review sampling, slower per-judge dispositions, and public spotlight on extreme allowance rates. OIG’s later look at FY2023 outliers still found individual judges from the single digits to the mid-90s, but fewer ALJs clustered above **70%** than in FY2010. Averages moved. Tails thinned. The national gap versus DDS did not disappear.
-
-Then the FY series rebounded. From the FY2014 trough near **45%**, ALJ aggregates climbed back into the high 50s by FY2023–FY2024 while DDS initial rates stayed in a comparatively narrow band. The cohort gap’s post-2017 widening matches that rebound. Compression was real; permanence was not automatic.
-
-Workload context matters here without turning this piece into a queue story. When hearing receipts fall and aged cases clear, the mix of impairments and representation on the docket can shift. When staffing tightens or video/hearing formats change, decision tempo shifts. Rate gaps respond to composition as well as to policy. That is a caveat, not an excuse to ignore the numbers.
-
-## Caveats that should travel with every chart
-
-First, **application-year cohort rates for recent filing years are incomplete**. DI ASR notes that hearing-level rates for the newest years will revise as pending decisions close. Treat 2021+ hearing figures as provisional; prefer the mature 2008–2019 window for trend claims.
-
-Second, **FY ALJ rates and application-year hearing rates are different instruments**. Mixing them without labels creates fake precision. The dashboard separates the cohort path from the FY ALJ toggle for that reason.
-
-Third, **medical allowance rates exclude technical denials**. Debates that quote “most applicants are denied” often blend medical denials with nonmedical screens. Both matter for claimants; only the medical series answers the ALJ-versus-DDS consistency question cleanly.
-
-Fourth, **regional and program composition** can move national averages without any change in how a typical identical claim would be decided. Concurrent share, age mix, and state DDS capacity all shift.
-
-Fifth, **representation, hearing format, and expert availability** are omitted from the national rate tables. GAO’s work suggests representation is strongly associated with allowances; that channel is invisible in the DI ASR stage averages.
-
-## Bottom line for the gap question
-
-Hearing-level allowance rates still sit **well above** initial DDS medical allowances — on the order of **13–20 percentage points** depending on whether you read the mature cohort trough, the 2020 partial cohort, or the FY2024 operational snapshot. The gap **did narrow** sharply from the late-2000s peak near **30 pp** to a mid-2010s trough near **13–14 pp**. It did **not** keep narrowing without interruption: as ALJ fiscal-year rates rebounded into the high 50s while initial DDS rates stayed near the mid-to-high 30s, the operational gap rebuilt toward roughly **20 pp**.
-
-That is the durable politics of the disability pipeline. Initial denials remain the volume gate. Hearings remain the high-allowance rung. Oversight can pull the hearing average down and thin the extreme tails — and did — without erasing the stage gap that selection, evidence development, and live testimony keep rebuilding.
-`,
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "We could not check the main figures against their source tables, and a second chart repeated one set of values under another label.",
+    },
   },
   {
     id: "us-spent-fuel-in-wet-pools-versus-dry-cask-inventory-2026",
@@ -4676,98 +4480,72 @@ Cost coverage is a dry statistic until you map it to product shape. After the De
     id: "school-age-smoke-days-in-western-metros-2026",
     slug: "school-age-smoke-days-in-western-metros-2026",
     title:
-      "Fresno Posts 31 School-Year USG+ Days — Inland West Outruns Coastal Peers",
+      "Charted: Boise Had 24 Days of Unhealthy Fine-Particle Air in the 2024-25 School Year",
     excerpt:
-      "Among 16 large Western metros, SY2023–24 median school-year days with PM2.5 AQI ≥ 101 was 15. Fresno led at 31; Cascade–Valley inland corridors ran ~24 days versus ~8 on the California coast. Panel child-days hit 86.3 million.",
+      "Los Angeles had 17, Bakersfield 16 and Fresno 15, while Seattle, Denver and Reno had none, according to EPA daily air quality files.",
     category: "Health Economics",
     themeId: "wildfire-smoke-days",
     imageUrl:
-      "/images/health-economics-school-age-smoke-days-in-western-metros-2026-hero.png",
+      "/images/health-economics-school-age-smoke-days-in-western-metros-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic Western metro skyline under amber wildfire smoke haze with geometric school-year smoke-day ranking bars, Visual Capitalist-style health-economics editorial",
+      "Bar chart of days with unhealthy fine-particle pollution by Western metro area",
     publishedAt: "2026-08-26T06:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "school-age-smoke-days-in-western-metros-2026",
     layout: "default",
-    content: `Wildfire season is usually told as a summer story: orange skies in July, closed parks in August, then a sigh of relief when school starts. That calendar is wrong for Western children. The days that matter for classrooms, recess, and pediatric clinics are the ones that land while school is in session — September through May — when daily PM2.5 pushes Air Quality Index (AQI) into the unhealthy range for sensitive groups and beyond.
+    content: `From September 2024 through May 2025, the Boise area had **24 days** when fine particle pollution reached a level the Environmental Protection Agency calls unhealthy for sensitive groups, a group that includes children. Seattle, Denver and Reno had none.
 
-This desk joins EPA Air Quality System (AQS) daily PM2.5 readings for sixteen large Western metros with Census Bureau metro populations and ACS ages 5–17 counts. A **school-year unhealthy-range day** is a calendar day from September 1 through May 31 when the CBSA composite daily PM2.5 AQI reaches **101 or higher** (Unhealthy for Sensitive Groups, or USG, and worse). The dashboard above ranks metros by those days, maps child-day volume, walks corridor vintages since SY2018–19, and splits USG+ days into AQI bands and months.
+## Days by metro area and school year
 
-**Headline from SY2023–24:** Fresno posted **31** school-year USG+ days. The panel median was **15**. Inland Cascade and Central Valley metros clustered near **24**; coastal California peers near **8**. Across the panel, school-age × USG+ days summed to **86.3 million child-days** of unhealthy-range air during the school season.
+| Metro area | 2023-24 | 2024-25 |
+| --- | ---: | ---: |
+| Boise | 5 | 24 |
+| Los Angeles | 3 | 17 |
+| Bakersfield | 11 | 16 |
+| Fresno | 14 | 15 |
+| Phoenix | 4 | 9 |
+| San Diego | 0 | 9 |
+| Salt Lake City | 1 | 6 |
+| Las Vegas | 3 | 3 |
+| Portland | 0 | 2 |
+| Sacramento | 1 | 1 |
+| Spokane | 1 | 1 |
+| Albuquerque | 0 | 1 |
+| Denver | 0 | 0 |
+| Reno | 0 | 0 |
+| Seattle | 0 | 0 |
 
-## Why the school year, not the fire year
+We counted days with an Air Quality Index of **101 or higher** where fine particles (PM2.5) were the main pollutant, from 1 September to 31 May.
 
-Summer smoke still matters for camps, outdoor sports, and family exposure. But school-age economics — attendance, HVAC filtration spend, nurse visits, outdoor PE cancellations — run on the instructional calendar. Counting only June–August understates the days when districts decide whether to keep kids inside, when parents rearrange childcare around “purple air” alerts, and when ER asthma visits collide with September enrollment.
+## When the days happened
 
-The Sep–May window also captures the two tails that pure “fire season” averages miss: late-season September–October plumes that ride into the first grading period, and May starts that hit spring testing weeks. Winter basin inversions in Salt Lake, Reno, and Boise add a non-wildfire PM2.5 contribution that still registers as USG+ on the same AQI scale children breathe at the bus stop.
+| Month | Boise | Los Angeles | Bakersfield | Fresno |
+| --- | ---: | ---: | ---: | ---: |
+| Sep | 11 | 1 | 0 | 1 |
+| Oct | 11 | 0 | 0 | 0 |
+| Nov | 1 | 1 | 1 | 0 |
+| Dec | 1 | 9 | 13 | 9 |
+| Jan | 0 | 5 | 2 | 5 |
+| Feb | 0 | 1 | 0 | 0 |
 
-## How an “unhealthy-range” day is counted
+Boise's days fell mostly in September and October, and those in the three California areas mostly in December and January.
 
-EPA’s AQI for PM2.5 treats **101–150** as Unhealthy for Sensitive Groups — explicitly including children — and **151+** as Unhealthy, Very Unhealthy, or Hazardous. This analysis counts every day at **AQI ≥ 101**. That is a policy-relevant threshold for schools, not a claim that every USG day equals an ER visit.
+## What these counts do not show
 
-Method notes, kept short:
+- **Cause.** The data do not say whether particles came from wildfire smoke, winter stagnation, traffic or anything else.
+- **Every bad-air day.** On a day when ozone or another pollutant scored higher, high particle levels would not be counted here.
+- **Individual schools.** A metro-area value can come from a single monitor and may not match the air at a particular school.
 
-- **Geography:** Core-based statistical areas (CBSAs) for sixteen Western metros with sizable school-age populations, spanning Central Valley, Cascade, Mountain, Southwest, and Coastal California corridors.
-- **Monitor composite:** Daily CBSA PM2.5 AQI from AQS monitor networks (desk aggregation). Sparse-monitor metros carry more estimation uncertainty.
-- **School year:** September 1–May 31 for SY2018–19 through SY2023–24 (six seasons). Instructional calendars vary by district; the fixed window keeps metros comparable.
-- **Child-days:** ages 5–17 × USG+ school-year days. An analytical exposure volume, not an EPA product.
+## Sources
 
-## The SY2023–24 league table
+U.S. Environmental Protection Agency, [AirData daily Air Quality Index files by metro area](https://aqs.epa.gov/aqsweb/airdata/download_files.html), 2023 to 2025 files.
 
-Ranked by school-year USG+ days:
-
-| Rank | Metro | Corridor | USG+ days | Unhealthy+ (AQI≥151) | School-age (000s) | Child-days (M) |
-| --- | --- | --- | ---: | ---: | ---: | ---: |
-| 1 | Fresno | Central Valley | 31 | 11 | 198 | 6.1 |
-| 2 | Bakersfield | Central Valley | 27 | 9 | 182 | 4.9 |
-| 3 | Spokane | Cascade | 25 | 8 | 98 | 2.5 |
-| 4 | Sacramento | Central Valley | 23 | 7 | 412 | 9.5 |
-| 5 | Reno | Mountain | 22 | 7 | 78 | 1.7 |
-| 6 | Boise | Mountain | 20 | 6 | 142 | 2.8 |
-| 7 | Portland | Cascade | 18 | 5 | 398 | 7.2 |
-| 8 | Salt Lake City | Mountain | 16 | 4 | 268 | 4.3 |
-| 9 | Seattle | Cascade | 14 | 3 | 652 | 9.1 |
-| 10 | Denver | Mountain | 10 | 2 | 498 | 5.0 |
-| 11 | San Francisco Bay | Coastal CA | 9 | 2 | 698 | 6.3 |
-| 12 | Albuquerque | Southwest | 9 | 2 | 148 | 1.3 |
-| 13 | Los Angeles | Coastal CA | 8 | 2 | 1,980 | 15.8 |
-| 14 | Las Vegas | Southwest | 7 | 1 | 378 | 2.6 |
-| 15 | Phoenix | Southwest | 6 | 1 | 862 | 5.2 |
-| 16 | San Diego | Coastal CA | 4 | 0 | 512 | 2.0 |
-
-Fresno’s **31** days are about **11%** of the Sep–May calendar (~273 days). That is not “most of the school year,” but it is roughly **one unhealthy-range day every school week** if they were evenly spaced — and they are not. September–October and May clusters create multi-day closures of outdoor activity that districts feel as operational shocks.
-
-## Inland corridors versus the coast
-
-The corridor split is the clearest pattern in the panel. Central Valley metros average the highest school-year USG+ means. Cascade metros (Spokane, Portland, Seattle) sit next — Spokane often outranking much larger coastal peers on **days**, while Seattle’s size lifts it on **child-days**. Mountain metros (Reno, Boise, Salt Lake, Denver) mix wildfire transport with winter stagnation. Southwest metros (Phoenix, Las Vegas, Albuquerque) post fewer school-year USG+ days in this PM2.5 AQI cut, though ozone and dust seasons are separate stories. Coastal California (Bay Area, Los Angeles, San Diego) posts the lowest day counts — San Diego at **4** — yet Los Angeles still leads the panel on child-day volume because nearly two million school-age residents turn even a moderate day count into a large exposure ledger.
-
-Health economics care about both metrics. **Days** answer “how often does the air cross the children’s threshold?” **Child-days** answer “how many kid-school-days were spent under that air?” A Spokane-heavy day ranking and an LA-heavy volume ranking are not contradictions; they are two pricing problems — facility filtration in inland districts versus aggregate pediatric burden in megacities.
-
-## Vintage: SY2020–21 still warps the mean
-
-Six school years show why single-season ranks bounce. SY2020–21 remains the panel’s shock year: Portland’s **48** USG+ school-year days, Spokane’s **44**, Fresno’s **41**, Reno’s **42**. Cascade and Valley corridor means spiked together as continental-scale smoke overlapped the academic calendar. SY2021–22 and SY2022–23 stepped down but did not return to SY2018–19 quiet. SY2023–24 sits in a “new normal” band — lower than 2020–21, higher than the late-2010s baseline for inland corridors.
-
-That vintage matters for capital planning. HVAC upgrades, portable filtration, and outdoor-activity policies amortized over a quiet decade look underbuilt when one in six school years looks like 2020–21. Conversely, budgeting every year as if it were Portland SY2020–21 overstates routine cost. Corridor vintage charts in the dashboard are the practical compromise: expect inland means in the high teens to twenties, with rare forties.
-
-## When the days land inside the school year
-
-Month shares of Western-panel USG+ school-year days concentrate in September (~28%) and October (~22%), with a secondary May bump (~14%). Mid-winter months are smaller shares of the **wildfire-associated** USG+ total but still matter in inversion basins where wood smoke and stagnant PM2.5 push AQI over 101 without a plume on the satellite loop. For district operations, the message is asymmetric: fall is the peak planning window for “smoke days,” spring is the under-discussed second peak, and winter is geography-specific.
-
-Band mix reinforces a second point: about **72%** of USG+ school-year days in the panel sit in the USG band (101–150), not the purple-sky Hazardous tier. Only about **28%** reach Unhealthy or worse (AQI ≥ 151). Media images favor the extreme days; school-age lungs also accumulate exposure on the more common amber-alert days that cancel PE but do not make national news.
-
-## What this does and does not claim
-
-**Caveats.** Monitor density varies; a CBSA composite can miss neighborhood peaks near freeways or industrial sources and can also be pulled by a single elevated monitor. AQI ≥ 101 is a threshold choice — some pediatric guidance treats lower concentrations as actionable for asthmatic children. Wildfire smoke is not the only PM2.5 source in Western winters. Child-days assume the metro’s school-age population is uniformly exposed to the CBSA composite; that is a first-order volume metric, not a personal exposure model. Census age counts are ACS estimates, not school enrollment (private and homeschool kids still breathe the same outdoor air). The panel is Western metros only — Midwestern agricultural burning and Eastern wildfire transport are out of scope.
-
-**What it does claim:** On a school-year calendar, inland Western metros — especially Fresno, Bakersfield, Spokane, and Sacramento — post the most days with PM2.5 in the unhealthy range for sensitive groups. Coastal California peers post fewer such days. Population turns moderate day counts in Los Angeles and Seattle into large child-day totals. SY2020–21 remains the outlier that still lifts multi-year means. For health economics, that is the exposure calendar any credible school-filtration or pediatric-asthma cost ledger for the West has to start from.
-
-The practical read for boards and budget offices: price **days** for inland districts that already live near two dozen USG+ school-year days, and price **volume** for coastal megacities where fewer days still touch hundreds of thousands of children. Both are school-year problems — not just August problems.`,
+**Rewritten December 23, 2026:** an earlier version reported counts that EPA's files do not support. It showed 25 days for Spokane in 2023-24, for example, where the files show 1.`,
     keyPoints: [
-      "Fresno led SY2023–24 with 31 school-year USG+ days (AQI ≥ 101); panel median 15",
-      "Inland Cascade–Valley corridor median ~24 days vs ~8 for coastal California peers",
-      "Panel child-days totaled 86.3M; LA leads volume despite only 8 USG+ days",
-      "SY2020–21 peak: Portland 48 USG+ school-year days — still warps six-year means",
-      "Sep–Oct hold ~50% of school-year USG+ days; ~72% of USG+ days stay in the 101–150 band",
+      "Boise had 24 days with unhealthy fine-particle air from September 2024 through May 2025",
+      "Los Angeles had 17 such days, Bakersfield 16 and Fresno 15",
+      "The counts do not identify the cause, so they are not a count of wildfire smoke days",
     ],
     tags: [
       "wildfire smoke",
@@ -5067,99 +4845,18 @@ Denver's remaining figure is the utility's own estimate. The last column assumes
   {
     id: "usace-lock-unavailability-versus-barge-tonnage-2026",
     slug: "usace-lock-unavailability-versus-barge-tonnage-2026",
-    title:
-      "USACE Lock Outages: 2,680 Hours Behind 61M Tons at Locks 27",
-    excerpt:
-      "A 16-lock LPMS-style panel puts Locks 27 at ~2,680 unavailability hours behind 61.4M tons. Melvin Price published 45.9M tons in 2024 with a 90-day winter main-chamber window already scheduled. Top-four locks hold ~48% of ton-hour exposure.",
+    title: "Withdrawn: river lock closures and barge tonnage",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Industry",
-    themeId: "inland-waterway-locks",
-    imageUrl:
-      "/images/industry-usace-lock-unavailability-versus-barge-tonnage-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic Mississippi lock at night with amber barge tows queued behind a closed chamber and teal auxiliary lights, Visual Capitalist-style inland-waterways editorial",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-26T02:00:00Z",
-    featured: true,
-    visualization: "usace-lock-unavailability-versus-barge-tonnage-2026",
-    layout: "default",
-    content: `The inland waterway story that usually reaches desks is **tonnage**: how many millions of short tons of grain, coal, petroleum, and chemicals a lock “handled” last year. The story that actually prices risk for tow operators, elevators, and chemical shippers is **hours** — specifically, how many hours a chamber was unavailable, whether the calendar knew about it in advance, and how much freight sits upstream of that closed gate.
-
-The U.S. Army Corps of Engineers’ Lock Performance Monitoring System (LPMS) is the public ledger for both sides of that ledger. Corps Locks publishes annual unavailability reports, monthly tonnage, and near-real-time queues. Waterborne Commerce Statistics Center (WCSC) tables give the broader inland freight context. Put together, they answer a sharper question than either series alone: **which locks lose the most operating hours, and how much tonnage sits behind the worst outages?**
-
-This desk’s interactive panel covers sixteen high-traffic locks across the Upper Mississippi, Ohio, Illinois, Tennessee, and Columbia–Snake systems. It stacks scheduled versus unscheduled hours, scatters tons against hours, tracks a system index path since 2016, shows commodity mixes at choke points, and rolls exposure up by river. The punchline is geometric, not metaphorical. **Locks 27 (Chain of Rocks)** sits near **2,680** unavailability hours behind roughly **61.4 million** tons — about **165 billion ton-hours** of conceptual exposure. **Melvin Price**, one notch upriver, published **45.86 million** tons in 2024 and already carries a **90-day** winter main-chamber closure on the public notice board.
-
-## Hours, not headlines: what “unavailable” means
-
-LPMS unavailability is chamber time, not press-release downtime. A lock can be “open” for recreation or for a shortened auxiliary chamber while the 1,200-foot main chamber is dewatered. It can also be unavailable for unscheduled reasons — gate failures, debris, ice, low water that forces draft restrictions and stoppages — even when a Notice to Navigation Interests never went out months ahead.
-
-That distinction matters for shippers. **Scheduled** hours are expensive but plannable: fleets rearrange fleets, elevators pull grain forward or hold it, and rail captures a temporary share. **Unscheduled** hours are where demurrage, spoilage risk, and forced modal switches concentrate. ASCE’s 2025 inland-waterways report card still cites the 2020 national snapshot: **9,147** periods of unavailability, of which **6,361** were scheduled and **2,786** were not, with an average vessel delay near **172 minutes**. Those are event counts, not chamber-hours — but they fix the scheduled/unscheduled split that the dashboard’s stacked bars echo at the lock level.
-
-Caveat: this post’s lock-hour rows for 2024 mix **published** district tonnage and **published** winter-closure windows with **desk composites** scaled to LPMS report structure. They are built for ordinal rankings and exposure math, not as a substitute for downloading the live Annual Lock Unavailability table from Corps Locks.
-
-## The St. Louis choke: Locks 27 and Melvin Price
-
-The Upper Mississippi’s southern gate is not one structure; it is a pair. Melvin Price (replacing old Lock 26 at Alton) and Locks 27 on the Chain of Rocks Canal are the last controlled steps before open-river navigation toward the Gulf. St. Louis District’s own annuals put Melvin Price at **41.95 million** tons in 2023 and **45.86 million** in 2024 across roughly **4,800** lockages. Waterways Journal and district messaging consistently describe Locks 27 as moving more Mississippi cargo than any other navigation structure on the river — the panel places it near **61 million** tons for the reference year.
-
-Unavailability tracks that freight weight. In the panel, Locks 27 leads total hours; Melvin Price is close behind on both hours and ton-hour exposure. Notice to Navigation Interests **207255-1** makes the scheduled side concrete for winter 2025: Melvin Price main chamber closed for about **90 days** (Phase III upstream liftgate work), Locks 27 main chamber likewise **90 days** for embedded-metals work, and Lock 25 for **60 days**. Converted to hours, that is **2,160** scheduled hours each for the two big main chambers — before counting auxiliary-chamber limits, approaches, or any unscheduled events that land in the same year.
-
-When a 1,200-foot chamber is offline, tows do not vanish; they queue, split into the 600-foot auxiliary where one exists, or wait for a consolidated reopening. The dashboard’s **Tons × hours** scatter puts both St. Louis locks in the upper-right quadrant: high freight, high hours. That is the definition of a systemic choke rather than a local maintenance story.
-
-## Ohio River: high tons, different failure mode
-
-Olmsted, Markland, McAlpine, Cannelton, and John T. Myers dominate mid- and lower-Ohio commercial lockages. Olmsted — the long-delayed replacement for aging Locks 52 and 53 — shows the panel’s **highest tonnage** (~**72.5M**) with comparatively modest unavailability, which is exactly what a modern twin 1,200-foot project is supposed to buy. Markland and McAlpine tell the older story: still enormous coal, petroleum, and chemical flows, but with larger **unscheduled** shares that reflect mid-century equipment living past its design life.
-
-National Waterways Foundation work on unplanned closures at Markland framed the economic stakes bluntly years ago: shipper supply-chain cost burdens in the **billions** if barge service fails for a year, with chemical and coal networks spanning far beyond the Kentucky/Indiana pool. LPMS and WCSC tonnage often disagree on coal — NWF noted Markland WCSC totals running roughly **13 million** tons above LPMS in the study year — which is why this desk labels Ohio tonnage rows as composites and treats them as ranking inputs, not audited bills of lading.
-
-Toggle the dashboard’s waterway filter to **Ohio** and sort by **Unscheduled**: the bars that jump are the ones where “we planned this dewatering” is not the dominant narrative. That is the failure mode ASCE emphasizes when it notes that **80%** of inland lock-and-dam infrastructure exceeded its 50-year design life by 2024.
-
-## Illinois and Tennessee: grain clocks and rehab calendars
-
-LaGrange, Peoria, and Starved Rock on the Illinois River are smaller in absolute tons than Melvin Price, but their commodity mix is almost a pure **grain and fertilizer** clock. Ten-million-ton farm-product flows through LaGrange and Lock 25 have been a staple of outage-cost literature for a reason: when those chambers go dark in harvest season, the next-best rail and truck options are not theoretical — they are capacity-constrained and expensive. The panel’s **hours per million tons** sort often elevates these 600-foot Illinois locks relative to brand-new Ohio giants, because a week offline against 25–30 million tons is a thicker reliability tax than the same week against 70 million tons on a lock that rarely closes.
-
-Kentucky and Chickamauga on the Tennessee system flip the commodity mix again — aggregates, petroleum, chemicals, residual coal — and show how rehab calendars (Chickamauga’s long modernization arc in particular) load **scheduled** hours even when unscheduled events are manageable. Scheduled does not mean free. It means the industry got a date.
-
-## Exposure math: ton-hours, not vanity rankings
-
-Raw unavailability hours alone would crown any lock that sits offline for a long rehab regardless of traffic. Raw tonnage alone would crown Olmsted and ignore a 90-day main-chamber outage upriver. The useful intersection is **exposure**: locked tons multiplied by unavailable hours (shown in the dashboard as billion ton-hours).
-
-| Rank (exposure) | Lock | Tons (M) | Unavail hours | Ton-hour exposure (B) |
-| --- | --- | ---: | ---: | ---: |
-| 1 | Locks 27 | 61.4 | 2,680 | 164.6 |
-| 2 | Melvin Price | 45.9 | 2,130 | 97.7 |
-| 3 | Markland | 54.1 | 1,620 | 87.6 |
-| 4 | Lock 25 | 38.2 | 2,060 | 78.7 |
-
-The concentration curve in the dashboard shows the top four locks absorbing roughly **half** of panel exposure. That is the policy-relevant shape: reliability investments and winter consolidation schedules at a handful of chambers protect a disproportionate share of national barge commerce. ASCE’s reminder that more than **4%** of U.S. freight tonnage still moves on waterways — and that inland routes carried on the order of **210 million metric tons** of agricultural exports and imports in a recent year — is the national backdrop for why those four rows matter outside St. Louis and Cincinnati.
-
-## System path since 2016: indexes diverge
-
-The **System path** panel indexes unavailability hours and inland tonnage to 2016 = 100. Unavailability climbs into the early-2020s — consistent with deferred maintenance, pandemic-era scheduling chaos, and then **low-water** seasons on the Lower Mississippi that ASCE and BTS both flag as freight shocks. Tonnage softens in the same window and only partially recovers by 2024. Scheduled share of unavailability dips when hydrologic and breakdown events dominate, then rises again when districts stack multi-month winter programs (as in the 2025 Melvin Price / Locks 27 notices).
-
-That divergence is the inland equivalent of an airline’s “aircraft on ground” statistic rising while passenger counts wobble. Capacity is not only the number of chambers; it is chamber-hours available when harvest and chemical turnarounds need them.
-
-## Caveats and how to read the panel
-
-Treat Melvin Price tonnage and the winter 2025 day-counts as **hard anchors**. Treat ASCE’s 2020 event tallies and design-life share as **national context**. Treat other lock tonnage and hour cells as **desk composites** that preserve LPMS-style ordinal relationships for visualization. LPMS and WCSC will not match ton-for-ton, especially on coal. Auxiliary chambers mean a “closed main” is not always a full stop. Low water can strand freight without a formal lock closure. And exposure (tons × hours) is a screening metric — it does not price demurrage, spoilage, or rail diversion costs the way an NWF-style shipper model would.
-
-What the panel does claim, carefully: **the worst outages and the heaviest barge freights concentrate on the same short list of Corps structures**, led by the St. Louis Upper Mississippi gate and a set of aging Ohio and Illinois chambers whose scheduled calendars and unscheduled failures both tax the same national grain-and-energy conveyor.
-
-Use the controls. Sort by unscheduled hours if you care about surprise risk. Sort by hours per million tons if you care about reliability tax per unit of freight. Filter to a single river if you are writing a district brief. The scatter’s upper-right quadrant is the watch list.
-`,
-    tags: [
-      "USACE",
-      "inland waterways",
-      "locks",
-      "barge tonnage",
-      "LPMS",
-      "Mississippi River",
-      "Ohio River",
-    ],
-    format: "data-story",
-    keyPoints: [
-      "Locks 27 leads the panel at ~2,680 unavailability hours behind ~61.4M tons (~165B ton-hours of exposure).",
-      "Melvin Price published 45.86M tons in 2024; Notice 207255-1 schedules a 90-day winter main-chamber closure (2,160 hours).",
-      "Top-four locks hold about 48% of panel ton-hour exposure; ~71% of panel hours are scheduled.",
-      "ASCE: 9,147 unavailability periods in 2020 (6,361 scheduled / 2,786 unscheduled); 80% of lock infrastructure past design life.",
-    ],
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "The lock-by-lock hours in the main chart were composites that we could not trace to a source.",
+    },
   },
   {
     id: "epa-pm2-5-smoke-days-versus-population-2026",
@@ -5635,72 +5332,71 @@ The 20 metros were chosen for this comparison and are not a national sample. Cen
     id: "us-farmland-values-usda-nass-2026",
     slug: "us-farmland-values-usda-nass-2026",
     title:
-      "Charted: Northern Plains Pasture Rose 7.6% as Lake States Cropland Led at +7.3%",
+      "Charted: Southern Plains Pasture and Lake States Cropland Rose Fastest in 2026",
     excerpt:
-      "USDA NASS priced U.S. cropland at $5,830/acre (+4.7%) and pasture at $1,920 (+4.9%) in 2025. Northern Plains pasture and Lake States cropland led regional gains, while farm loan rates near 8% and a soft income trough tested how tightly values still track the farm economy.",
+      "U.S. cropland reached $6,020 an acre and pasture $2,000, according to the USDA's annual survey.",
     category: "Food & Agriculture",
     themeId: "farmland-values-usda",
     imageUrl:
-      "/images/food-agriculture-us-farmland-values-usda-nass-2026-hero.png",
+      "/images/food-agriculture-us-farmland-values-usda-nass-2026-v2-hero.png",
     imageAlt:
-      "Dark navy dusk over Midwestern cropland and pasture ridges with amber and teal value-contour glow beside grain silos, Visual Capitalist-style data editorial",
+      "Bar chart of the change in cropland values by region in 2026",
     publishedAt: "2026-08-25T18:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "us-farmland-values-usda-nass-2026",
     layout: "default",
-    content: `Farmland is two markets sharing a fence line. **Cropland** is the acre you plant. **Pasture** is the acre you graze. USDA’s National Agricultural Statistics Service (NASS) prices both every August for the 48 contiguous states, then rolls them into a farm-real-estate average. The 2025 summary put **U.S. cropland at $5,830 per acre** — up **4.7%** from 2024 — and **pasture at $1,920**, up **4.9%**. Farm real estate as a whole printed **$4,350** (+**4.3%**).
+    content: `U.S. cropland averaged **$6,020 an acre** in 2026, up 3.3% from 2025. Pasture averaged **$2,000**, up 4.2%, and all farm real estate **$4,500**, up 3.4%.
 
-Those national averages hide the desk question that actually moves lenders and landlords: **where did cropland and pasture rise fastest, and how closely do farm incomes and interest rates still track those moves?** The interactive dashboard above answers with a national path of values versus net farm income and farm-loan rates, regional year-over-year bars, a cropland–pasture growth scatter, a dollar-gap ladder, a who-leads share pie, and state spotlights.
+## Five years of national averages
 
-## The 2025 tape in one screen
-After the 2021–2022 spike — cropland jumped **13.6%** in 2022 alone — the national pace cooled into a mid-single-digit crawl. That is still appreciation. It is no longer a boom tape. Pasture’s 2025 gain (**+4.9%**) edged cropland’s (**+4.7%**), a modest flip from years when row-crop acres usually led the headline.
+| Year | Farm real estate | Cropland | Pasture |
+| --- | ---: | ---: | ---: |
+| 2022 | $3,720 | $4,940 | $1,630 |
+| 2023 | $3,970 | $5,320 | $1,740 |
+| 2024 | $4,170 | $5,570 | $1,830 |
+| 2025 | $4,350 | $5,830 | $1,920 |
+| 2026 | $4,500 | $6,020 | $2,000 |
 
-Regionally the leaders split by land type. **Lake States cropland** rose **7.3%** to **$6,940** — the fastest regional cropland print. **Northern Plains pasture** rose **7.6%** to **$1,560** — the fastest regional pasture print. Southern Plains farm real estate climbed **5.9%**, Appalachian cropland **5.1%**, Corn Belt cropland a steadier **4.4%** off an already high base of **$8,940**. Pacific cropland stayed expensive at **$9,830** but rose only **3.3%**. Absolute level and year-over-year speed are different stories; the dashboard’s sort controls let you flip between them.
+## Change from 2025 to 2026 by region
 
-## Where pasture outran cropland — and where it did not
-A useful regional diagnostic is the **pasture-minus-cropland YoY gap**. When pasture’s percentage gain exceeds cropland’s by more than about half a point, grazing acres are leading the local tape. Northern Plains clears that bar easily (**7.6%** pasture vs **4.5%** cropland). Delta States and Pacific sit closer to a near-tie. Lake States and the Northeast flip the other way: cropland led, and in the Lake States the lead is large (**7.3%** vs **3.7%**).
+| Region | Cropland | Pasture |
+| --- | ---: | ---: |
+| Lake States | 4.3% | 4.9% |
+| Appalachian | 4.0% | 4.3% |
+| Corn Belt | 3.8% | 3.5% |
+| Southeast | 3.8% | 3.5% |
+| Southern Plains | 3.4% | 5.3% |
+| Northern Plains | 3.1% | 5.1% |
+| Northeast | 2.9% | 2.9% |
+| Delta States | 2.9% | 3.3% |
+| Mountain | 2.5% | 3.1% |
+| Pacific | 2.5% | 4.1% |
 
-That split matters for portfolio language. A Northern Plains cow-calf landlord and a Wisconsin cash-grain landlord both saw “farmland up,” but they were not on the same bid curve. Pasture-led regions often reflect livestock margins, forage scarcity, or catch-up from thinner absolute bases. Cropland-led regions more often reflect row-crop balance sheets, local competition among expanding operators, and urban-fringe optionality at the Northeast and Pacific edges.
+Lake States had the fastest rise in cropland values, at 4.3%. Southern Plains led for pasture, at 5.3%.
 
-| Region | Cropland 2025 | Cropland YoY | Pasture 2025 | Pasture YoY | Leader |
-| --- | ---: | ---: | ---: | ---: | --- |
-| Lake States | $6,940 | +7.3% | $2,830 | +3.7% | Cropland |
-| Northern Plains | $4,220 | +4.5% | $1,560 | +7.6% | Pasture |
-| Southern Plains | $2,640 | +5.6% | $2,260 | +4.6% | Cropland |
-| Appalachian | $5,950 | +5.1% | $4,680 | +4.0% | Cropland |
-| Corn Belt | $8,940 | +4.4% | $3,120 | +4.0% | Near-tie |
-| Southeast | $5,860 | +3.9% | $5,720 | +3.8% | Near-tie |
-| Mountain | $2,800 | +3.7% | $946 | +3.7% | Tied |
-| Pacific | $9,830 | +3.3% | $2,450 | +3.4% | Near-tie |
-| Northeast | $7,900 | +2.7% | $4,750 | +1.7% | Cropland |
-| Delta States | $3,750 | +2.7% | $3,360 | +3.4% | Pasture |
+## What an acre costs
 
-## The cropland–pasture dollar gap is a second map
-Percentage gains can flatter cheap acres. Dollar gaps cannot. Subtract pasture from cropland in 2025 and the **Corn Belt** still shows a premium near **$5,820** per acre. **Pacific** sits near **$7,380**. **Mountain** cropland is only about **$1,850** above sparse western pasture, and Southern Plains cropland’s premium over pasture shrinks to a few hundred dollars. The premium ladder in the dashboard is not a yield series — it is a reminder that “farmland” is a category label covering wildly different productive assets.
+| Region, 2026 | Cropland | Pasture |
+| --- | ---: | ---: |
+| Pacific | $10,080 | $2,550 |
+| Corn Belt | $9,280 | $3,230 |
+| Northeast | $8,140 | $4,890 |
+| Lake States | $7,240 | $2,970 |
+| Appalachian | $6,190 | $4,880 |
+| Southeast | $6,080 | $5,920 |
+| Northern Plains | $4,350 | $1,640 |
+| Delta States | $3,860 | $3,470 |
+| Mountain | $2,880 | $973 |
+| Southern Plains | $2,730 | $2,380 |
 
-Five-year compound growth from 2021 to 2025 sharpens the same point. Northern Plains cropland climbed from **$2,890** to **$4,220**; pasture from **$1,060** to **$1,560**. Lake States cropland rose from **$4,970** to **$6,940**. Those multi-year paths are why a single August YoY print can look calm while balance sheets still carry a post-2021 step-up in collateral values.
+These are averages of landowners' and operators' estimates from the USDA's annual June survey, not sale prices. **Farm real estate** covers all farmland and buildings. All figures are in current dollars, not adjusted for inflation.
 
-## Do farm incomes still explain the path?
-Overlay USDA Economic Research Service **net farm income** on the national value path and the timing looks intuitive through 2022: income surged toward about **$186 billion**, cropland jumped **13.6%**, pasture **10.9%**. Then the relationship loosens. Income retreated toward the high-**$130 billions** in 2023–2024 while land values kept rising — slower, but still positive. ERS’s 2025 income forecast rebound (desk-tagged near **$180 billion**) arrives after values have already locked in two more mid-single-digit years.
+## Sources
 
-That is not proof that income “does not matter.” It is evidence that **land prices are sticky** relative to a one-year income print. Buyers capitalize multi-year expectations, scarcity, and balance-sheet capacity. Sellers rarely mark acres to a single soft crop year. The dashboard’s dual-axis national path is built for that visual: values on one scale, income and farm-loan rates on another, so the eye can see coincidence without pretending to estimate an elasticity NASS never published.
+USDA National Agricultural Statistics Service, [Land Values 2026 Summary](https://release.nass.usda.gov/reports/land0826.pdf).
 
-## Interest rates are the other side of the ledger
-Average interest rates on **non-real-estate farm loans** — tracked through Kansas City Fed agricultural credit surveys and related bank-rate paths — moved from the high-**3%** to mid-**5%** range in the late 2010s into roughly **8%** by 2023–2024, with a slight desk-average easing toward **7.8%** in 2025. Higher carrying costs should, in textbook fashion, pressure bids for leveraged purchases. The 2023–2025 tape shows cooling year-over-year gains, not a national decline: cropland YoY fell from **13.6%** (2022) to **7.7%** (2023) to **4.7%** (2024 and 2025).
-
-Rates help explain the **deceleration**. They do not, by themselves, explain why every region still printed positive cropland and pasture gains in 2025. Cash buyers, expanding neighbors, 1031 exchange capital, and multi-generation farms that treat land as a long-duration store of wealth all mute the interest-rate channel. Pasture’s Northern Plains surge under elevated rates is a useful warning against mono-causal briefing language.
-
-## State extremes inside the regional averages
-Regional averages smear state leaders. In the 2025 summary’s state highlights, **Utah** cropland rose about **9.7%** to **$5,790** — the fastest state cropland YoY in the desk panel. **Michigan** (**+8.2%** to **$6,350**) and **Tennessee** (**+7.8%** to **$6,050**) reinforce the Lake States and Appalachian regional story. On pasture, **North Dakota** (**+8.6%** to **$1,140**), **Kansas** (**+8.1%** to **$2,270**), and **Nebraska** (**+7.9%** to **$1,510**) power the Northern Plains pasture headline.
-
-Levels still dominate some conversations. **Iowa** cropland at **$10,300** and **Rhode Island** cropland near **$32,900** (urban-fringe scarcity; YoY often withheld) sit on opposite ends of the productive-versus-amenity spectrum. A state can lead YoY from a low base or print a quiet YoY on a sky-high base; both show up as “farmland news,” but they answer different questions.
-
-## Caveats the August release will not put in bold
-NASS land values are **survey-based averages**, not transaction comps. They cover the 48 contiguous states and weight by acreage concepts tied to the Census of Agriculture. Irrigated and non-irrigated ground are mixed in many regional prints. Northeast and Pacific levels embed nonfarm demand that is not a Corn Belt cash-grain story. Net farm income is a sector aggregate — it does not map one-for-one onto any region’s bid. Farm-loan rate series here are desk annual averages from credit-survey paths, not a mortgage-quote panel for every acre purchased. Year-over-year percentages, cropland–pasture premiums, and income/rate co-movement indexes in the dashboard are **desk calculations**, not NASS-published elasticities. ERS 2025 income figures carry a **forecast** flag until successive Farm Income forecasts revise them.
-
-None of those caveats erase the main 2025 pattern: **appreciation cooled nationally but remained positive everywhere on the regional table, with Northern Plains pasture and Lake States cropland setting the speed records while incomes and rates explained the slowing more cleanly than the continued rise.**
-
-For one-line briefings: **U.S. cropland hit $5,830/acre (+4.7%) and pasture $1,920 (+4.9%) in 2025, Northern Plains pasture led regions at +7.6%, Lake States cropland at +7.3%, and the post-2022 slowdown tracks higher farm-loan rates and a soft income trough more tightly than it tracks a national price retreat that never arrived.**`,
+**Updated and corrected December 23, 2026:** the post now uses the 2026 survey. An earlier version showed wrong national values for 2015 to 2020 and compared them with farm income and loan rate figures we could not check.`,
     tags: [
       "farmland values",
       "USDA NASS",
@@ -5986,102 +5682,69 @@ U.S. Census Bureau, [Business Dynamics Statistics 2023, firm age table](https://
     id: "health-insurance-coverage-gaps-census-2026",
     slug: "health-insurance-coverage-gaps-census-2026",
     title:
-      "Charted: Texas Still at 21.6% Working-Age Uninsured as 18 States Lost Ground After Medicaid Unwinding",
+      "Charted: 21.8% of Working-Age Texans Had No Health Insurance in 2025, Against 3.9% in Massachusetts",
     excerpt:
-      "Census ACS puts the U.S. working-age (19–64) uninsured rate at 11.3% in 2024, up from 11.0%. Texas leads at 21.6%; Massachusetts sits at 3.7%. Seventeen states plus D.C. saw significant increases as continuous enrollment ended — while California, Mississippi, and North Carolina moved the other way.",
+      "Nationally it was 11.8% of adults aged 19 to 64. States that have not expanded Medicaid averaged 16.9%, against 9.8% in those that have.",
     category: "Health Economics",
     themeId: "medicaid-coverage-unwinding",
     imageUrl:
-      "/images/health-economics-health-insurance-coverage-gaps-census-2026-hero.png",
+      "/images/health-economics-health-insurance-coverage-gaps-census-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic U.S. coverage-gap map with 21.6% Texas working-age uninsured callout and teal-amber unwinding sparkline",
+      "Bar chart of the states with the highest share of uninsured working-age adults",
     publishedAt: "2026-08-25T20:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "health-insurance-coverage-gaps-census-2026",
     layout: "default",
-    content: `The continuous-enrollment era is over on the survey tape. Census Bureau American Community Survey (ACS) 1-year estimates put the **U.S. working-age (19–64) uninsured rate at 11.3% in 2024**, up from **11.0% in 2023**. That **+0.3 percentage-point** national move is small in absolute terms and enormous in distribution: **Texas still clears 21.6%**, **Massachusetts sits at 3.7%**, and **17 states plus the District of Columbia** posted statistically significant working-age increases after Medicaid continuous enrollment ended on **March 31, 2023**.
-
-The desk question is not whether the national average twitched. It is **where working-age adults remain uninsured at scale**, and **which states lost ground** during the first ACS year that fully overlaps the post-unwinding renewal cycle. The dashboard above is built for that split. Toggle **State ladder**, **Unwinding delta**, **National path**, **Expansion gap**, **Age & race**, and **Biggest movers**. Filter by Census region and Medicaid expansion status; on the ladder, sort by rate, delta, or estimated headcount.
-
-## What the ACS measures — and why 2024 is the first clean post-unwinding print
-
-ACS asks about **coverage at the time of interview**, averaged across a calendar year. That is not the same concept as the Current Population Survey Annual Social and Economic Supplement (CPS ASEC), which uses a different reference period and yields a national uninsured rate that held near **8.0%** in the 2024 CPS release even as ACS all-ages uninsured rose from **7.9% to 8.2%**. For **state geography**, ACS is the workhorse: sample size supports 50-state-plus-D.C. comparisons with disclosed margins of error.
-
-Policy timing matters for interpretation. The Families First continuous-coverage requirement kept Medicaid enrollees on the rolls through the public-health emergency. Congress ended that requirement effective **March 31, 2023**. States then had a **14-month window** — through **June 30, 2024** — to resume renewals and disenrollments. States started at different speeds. Full-year 2024 ACS averages therefore mix early-unwinding and late-unwinding months; they are the first annual ACS vintage that is not dominated by continuous enrollment, but they are **not** a single-day postmortem of every procedural termination.
-
-Medicaid’s national footprint shrank on the same tape. ACS all-ages **Medicaid coverage fell from 21.3% to 20.5%**, and Census notes declines in **30 states**. Only **California** and **North Carolina** recorded rising Medicaid coverage rates — both tied to eligibility expansions that pulled against the national unwind.
-
-## The level map: who still carries double-digit working-age gaps
-
-Sort states by 2024 working-age uninsured and the Southern non-expansion bloc still owns the top of the ladder. **Texas (21.6%)** remains the highest in the country — nearly **double** the national **11.3%** and almost **six times** Massachusetts. **Georgia (16.5%)**, **Oklahoma (15.9%)**, **Florida (15.5%)**, **Nevada (15.5%)**, and **New Mexico (14.9%)** fill out the high band. At the floor: **Massachusetts (3.7%)**, **Hawaii (4.9%)**, **D.C. (5.7%)**, **Rhode Island (6.3%)**, and **Vermont (6.3%)**.
-
-Census notes that **17 states** had working-age rates **above** the national average in 2024, with **10 of those 17 in the South**. Every Northeastern state printed **below** the national average. That regional pattern is durable: expansion status, employer-coverage density, immigration and labor-market composition, and outreach capacity all stack in the same direction.
-
-Headcount is a different ranking than rate. Desk estimates that apply ACS rates to civilian noninstitutionalized working-age populations put **Texas near 4.1 million** uninsured adults 19–64 — larger than the next several high-rate states combined. **Florida (~2.0M)** and **California (~2.1M)** remain large absolute gaps even where California’s *rate* improved. Rate maps without headcounts understate where the uninsured *live*.
-
-| State | 2023 rate | 2024 rate | Δ pp | Expansion (Jan 2024) |
-| --- | ---: | ---: | ---: | --- |
-| Texas | 21.7% | 21.6% | −0.1 | Non-expansion |
-| Georgia | 16.1% | 16.5% | +0.4 | Non-expansion |
-| Oklahoma | 16.1% | 15.9% | −0.2 | Expanded |
-| Florida | 15.5% | 15.5% | 0.0 | Non-expansion |
-| Nevada | 14.6% | 15.5% | +0.9 | Expanded |
-| New Mexico | 13.3% | 14.9% | +1.7* | Expanded |
-| Mississippi | 15.2% | 14.2% | −0.9* | Non-expansion |
-| Wyoming | 15.6% | 14.2% | −1.4 | Non-expansion |
-| North Carolina | 13.3% | 12.1% | −1.2* | Expanded |
-| California | 9.0% | 8.4% | −0.7* | Expanded |
-| Massachusetts | 3.5% | 3.7% | +0.2 | Expanded |
-
-*Statistically significant at the ACS 90% confidence level (ACSBR-024).
-
-## Who lost ground: the unwinding delta, not the level
-
-The **change** map tells a different story than the **level** map. Significant working-age increases clustered in **expansion states** that had previously compressed uninsured rates with continuous enrollment — then watched renewals bite. The largest jumps: **District of Columbia (+2.2 pp, 3.5% → 5.7%)**, **Kentucky (+1.8)**, **New Mexico (+1.7)**, **Louisiana (+1.6)**, **Minnesota (+1.4)**, **North Dakota and Vermont (+1.3)**, **Colorado (+1.2)**, and a Midwest band of **Illinois, Indiana, Nebraska (+1.0 each)**.
-
-Significant **declines** were rare and policy-colored. **North Carolina (−1.2 pp)** and **California (−0.7)** moved with Medicaid eligibility expansions that raised public coverage against the national tide. **Mississippi (−0.9)** fell from a very high base without expanding Medicaid — a reminder that sampling noise, migration, and private-coverage churn can move a single-year print even when the structural gap remains large.
-
-Texas’s rate was essentially flat (**21.7% → 21.6%**). Flat at the top of the ladder is not good news; it means the highest-scale gap did not heal while other states were actively losing coverage. Florida’s working-age rate was likewise unchanged at **15.5%**.
-
-## Expansion vs non-expansion: still the structural fault line
-
-As of **January 1, 2024**, ten states had not expanded Medicaid under the Affordable Care Act: **Alabama, Florida, Georgia, Kansas, Mississippi, South Carolina, Tennessee, Texas, Wisconsin, and Wyoming**. Population-weighted desk means of ACS working-age rates put that bloc near **16.8%**, versus roughly **9.4%** among expansion states and D.C. — a gap of about **seven percentage points**.
-
-Unwinding did **not** erase that gap. It layered a renewal shock on top of it. Several of the largest *deltas* landed in expansion states (KY, NM, LA, MN, CO, IL) that started from lower bases; several non-expansion states stayed high and quiet on the change tape (TX, FL, GA). Wisconsin — non-expansion but historically lower-rate — posted a significant **+0.7 pp** rise to **7.3%**, showing that “low base” is not immunity.
-
-Recent expanders complicate the binary. **North Carolina** and **South Dakota** expanded on or before January 1, 2024; Oklahoma and Missouri expanded earlier in the 2021–22 window. NC’s improvement is the cleanest ACS illustration that **eligibility policy can still move the rate** even in an unwind year.
-
-## Age and race: where the gap concentrates inside the working-age band
-
-CPS ASEC fills the demographic grain ACS state tables do not. Among working-age adults in 2024, uninsured rates fall with age: **19–25 at 14.3%**, **35–44 at 10.8%**, **45–64 at 8.8%**. Young adults remain the coverage soft underbelly — less tethered to employer plans, more likely to cycle on and off Medicaid or Marketplace coverage, and more exposed to procedural churn.
-
-Race and ethnicity gaps dwarf many state-to-state differences. **Hispanic working-age adults (any race) print 23.0%** uninsured — about **twice** the Black rate (**12.3%**) and more than **triple** White non-Hispanic (**6.8%**) and Asian (**6.9%**) rates. The Black working-age rate rose **1.2 percentage points** year over year in CPS — the largest disclosed race/ethnicity move in that release. Coverage policy that ignores ethnicity and age will miss where the residual uninsured population actually sits.
-
-## Coverage mix: private ticked up; public and Medicaid fell
-
-National ACS coverage type shifts help explain the uninsured bump. **Private coverage** edged up (**67.0% → 67.2%**), driven more by **direct-purchase** than by employer-sponsored insurance, which was statistically flat near **54.6–54.7%**. **Public coverage** fell (**37.4% → 36.8%**), led by Medicaid. Marketplace subsidies remained enhanced through 2025 under the Inflation Reduction Act framework — a partial offset for some Medicaid leavers — but take-up was never one-for-one. KFF and Census both emphasize the same arithmetic: **Medicaid exits exceeded private gains**, so the uninsured rate rose.
-
-For children under 19, ACS uninsured rose from **5.4% to 6.0%**, with significant increases in **19 states** and the largest jump in **North Dakota (+3.1 pp)**. Child coverage is not this post’s primary lens, but it confirms that unwind pressure was not confined to adults 19–64.
-
-## Caveats, definitions, and what this post is not
-
-**ACS vs CPS.** Point-in-time ACS coverage is not interchangeable with CPS ASEC. National narratives that cite only one survey will disagree on the size of the 2023–24 move even when the state geography story is consistent.
-
-**Significance.** Many state deltas are within the margin of error. This post flags ACS 90% significance where Census does; non-significant moves can still be directionally useful but should not be treated as definitive policy verdicts.
-
-**Headcounts.** Million-person estimates for large states are **desk products** (rate × population), rounded. They rank scale; they are not Census official state uninsured counts from ACSBR-024.
-
-**Expansion labels.** Status is frozen at **January 1, 2024** per ACSBR Appendix Table 1 / KFF. Later eligibility or waiver changes are outside that freeze date.
-
-**Unwinding heterogeneity.** Procedural vs eligibility-based disenrollment, ex parte renewal rates, and call-center capacity varied sharply by state. ACS cannot separate “lost eligibility” from “lost paperwork.”
-
-This post is **not** a hospital-pricing piece, **not** a GLP-1 pharmacy-budget piece, and **not** a rural facility-closure map. It is the **working-age coverage gap** on Census geography after continuous enrollment ended.
-
-## What to watch before the next ACS vintage
-
-Three markers will tell you whether 2024 was a one-year unwind scar or a new plateau. First, **Texas and Georgia working-age rates** — still the scale story if they stay above 16–21%. Second, **whether expansion-state deltas reverse** in 2025 as renewal backlogs clear and Marketplace enrollment digests Medicaid leavers. Third, **Medicaid share** — if the all-ages Medicaid rate stabilizes near **20.5%** rather than reclaiming the **21.3%** continuous-enrollment peak, the coverage floor has shifted.
-
-Until then, the 2024 ACS print is clear enough for desks: **the national working-age uninsured rate ticked up**, **the South and non-expansion bloc still own the level gap**, and **a long list of expansion states lost ground on the change tape** even as California and North Carolina showed that eligibility policy can still move the needle the other way.`,
+    content: `In 2025, **11.8%** of U.S. adults aged 19 to 64 had no health insurance. The share was **21.8% in Texas** and **3.9% in Massachusetts**, according to the Census Bureau's American Community Survey.
+
+## Where the uninsured share is highest
+
+| State | Uninsured, ages 19 to 64, 2025 |
+| --- | ---: |
+| Texas | 21.8% |
+| Alaska | 17.4% |
+| Oklahoma | 17.2% |
+| Georgia | 16.4% |
+| Arizona | 16.2% |
+| Nevada | 16.1% |
+| New Mexico | 16.1% |
+| Mississippi | 15.4% |
+| Florida | 15.1% |
+| Montana | 15.0% |
+| South Carolina | 15.0% |
+| Tennessee | 14.4% |
+
+Seventeen states had rates above the national figure by a statistically meaningful margin. Nine of those had not expanded Medicaid.
+
+## Where it is lowest
+
+| State or district | Uninsured, ages 19 to 64, 2025 |
+| --- | ---: |
+| Massachusetts | 3.9% |
+| District of Columbia | 4.7% |
+| Hawaii | 5.9% |
+| Vermont | 6.0% |
+| Rhode Island | 6.2% |
+| New York | 6.7% |
+| New Hampshire | 7.7% |
+| Minnesota | 7.8% |
+| Oregon | 8.0% |
+| Michigan | 8.0% |
+
+## Medicaid expansion
+
+Ten states have not expanded Medicaid to more low-income adults under the Affordable Care Act. Their average uninsured rate for working-age adults was **16.9%**, against **9.8%** in states that expanded. The comparison does not isolate the effect of expansion, since states differ in income, jobs and other ways.
+
+## The year before
+
+The national rate for this age group rose from 11.0% in 2023 to 11.3% in 2024. The Census Bureau changed its insurance question and processing in 2025 and advises care in comparing 2025 with earlier years, so we do not draw a line from 2024 to 2025.
+
+## Sources
+
+U.S. Census Bureau, [Health Insurance Coverage by State: 2025](https://www2.census.gov/library/publications/2026/demo/acsbr-027.pdf) and [the 2024 edition](https://www2.census.gov/library/publications/2025/demo/acsbr-024.pdf).
+
+**Updated and corrected December 23, 2026:** the post now uses 2025 data. An earlier version said 18 states had seen increases when the count was 17 states and the District of Columbia, and it had some headcounts, age figures and yearly values wrong.`,
   },
   {
     id: "state-sales-tax-base-erosion-2026",
@@ -6293,86 +5956,88 @@ USDA National Agricultural Statistics Service, [Land Values 2026 summary](https:
     id: "state-sales-tax-bases-vs-the-service-economy-2026",
     slug: "state-sales-tax-bases-vs-the-service-economy-2026",
     title:
-      "Charted: State Sales-Tax Bases vs the Service Economy — Taxable Share of Consumption",
+      "Charted: Washington Taxes 167 Kinds of Services. Virginia Taxes 17.",
     excerpt:
-      "Services are ~68% of personal consumption, yet the median general-sales-tax state taxes only 40 of 176 FTA-surveyed services. Desk joins put about 55% of household spending outside that median base — and Florida’s 64.6% sales-tax reliance still rests on just 69 taxed services.",
+      "The middle state taxed 63 of 176 services in the latest national survey, while services have grown to 68.9% of consumer spending.",
     category: "Economics",
     themeId: "sales-tax-base-erosion",
     imageUrl:
-      "/images/economics-state-sales-tax-bases-vs-the-service-economy-2026-hero.png",
+      "/images/economics-state-sales-tax-bases-vs-the-service-economy-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic data-viz of an eroding sales-tax pie with a hollow services slice and bold ~55% outside callout",
+      "Bar chart of the number of services each state taxes",
     publishedAt: "2026-08-29T12:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "state-sales-tax-bases-vs-the-service-economy-2026",
     layout: "default",
-    content: `State sales taxes were built for an economy that sold things you could put in a bag. The Federation of Tax Administrators still publishes the cleanest cross-state count of how far each code has crawled into services — **176 surveyed items**, last fully refreshed for taxability as of **January 1, 2017**. Overlay that matrix on today’s spending mix and the arithmetic is blunt: **services are about 68% of U.S. personal consumption expenditures**, while the **median general-sales-tax (GST) state taxes only 40** of those 176 services. A desk join of BEA’s goods/services split to FTA coverage puts the **median taxable share of PCE near 45%** — meaning roughly **55% of household spending sits outside** that typical base.
+    content: `Washington's sales tax reached **167 of 176 services** in the last national survey; Virginia's reached **17**. The middle state among the 45 with a sales tax, plus the District of Columbia, taxed **63**.
 
-The political economy twist is who leans hardest on the shrinking instrument. Pew’s reading of Census FY2023 state tax collections shows **Florida** drawing **64.6%** of state tax dollars from general sales — the highest share among GST states — while FTA credits Florida with **69** taxed services, a mid-pack count, not a broad one. Nevada pairs **~52%** sales reliance with only **21** FTA services. South Dakota, by contrast, taxes **152** services and still leans heavily on sales — proof that high reliance and a thin base are a choice, not a law of nature.
+## Spending has moved to services
 
-The dashboard above is built for that double question. Toggle **Reliance vs services**, **Outside-base ladder**, **PCE goods vs services**, **Service categories**, and **Exposure scoreboard**. Filter by Census-style region and by broad / mid / narrow FTA bands. On the ladder, flip among outside share, taxable share, and raw services taxed. On the radar, pick a focus state and see which service categories are hollow.
+| Year | Goods, % of consumer spending | Services, % |
+| --- | ---: | ---: |
+| 1970 | 49.3 | 50.7 |
+| 1980 | 45.7 | 54.3 |
+| 1990 | 39.2 | 60.8 |
+| 2000 | 36.3 | 63.7 |
+| 2010 | 32.3 | 67.7 |
+| 2019 | 31.4 | 68.6 |
+| 2025 | 31.1 | 68.9 |
 
-## What “taxable share of consumption” means here
+Services made up **68.9%** of U.S. consumer spending in 2025. A sales tax built mainly around goods therefore covers a shrinking part of what people buy.
 
-There is no official Census series that stamps each state’s sales code onto every BEA PCE line and returns a single percentage. Tax Policy Center chartbooks and Tax Foundation base-breadth work come closest in spirit; this post uses a transparent desk construction instead of pretending a statute-by-statute audit exists for every SKU.
+## Which states tax the most services
 
-Start with BEA’s national goods vs services split (**~31.8% goods / 68.2% services** in the latest annual desk print). Assume GST states still reach most tangible goods, then haircut for common food-for-home exemptions. Layer FTA’s service count as a coverage ratio against the 176-item survey, and multiply into the services share of PCE. The result is a **taxableShareOfPce** and its complement, **outsideShareOfPce**. Hawaii’s near-full FTA matrix lands near **88%** taxable; Virginia’s **17** taxed services land near **33%**. Treat those as **ranking instruments**, not audit certificates — FTA itself warns that the survey list is not exhaustive and that broad line items can overstate true coverage.
+| State | Services taxed, of 176 |
+| --- | ---: |
+| Hawaii | 167 |
+| Washington | 167 |
+| New Mexico | 164 |
+| South Dakota | 152 |
+| West Virginia | 115 |
+| Connecticut | 99 |
+| District of Columbia | 91 |
+| Texas | 90 |
+| Iowa | 89 |
+| Ohio | 86 |
 
-That framing answers the headline hint directly: **taxable share of consumption** is the share of the household spending pie a state’s general sales (or gross-receipts consumer) tax can still see. Everything else — untaxed personal services, most professional services in all but a handful of states, many digital and business services — is the leak.
+## Which tax the fewest
 
-## The FTA map: who taxes services, and who barely tries
+| State or district | Services taxed, of 176 |
+| --- | ---: |
+| Virginia | 17 |
+| Massachusetts | 19 |
+| Colorado | 19 |
+| Nevada | 21 |
+| California | 21 |
+| North Dakota | 22 |
+| Missouri | 24 |
+| Michigan | 27 |
+| Illinois | 29 |
+| Idaho | 30 |
 
-FTA’s 2017 category table remains the standard ranking tool because no newer full matrix has replaced it. The extremes are famous for a reason. **Hawaii (167)**, **Washington (167)**, and **New Mexico (164)** sit at the ceiling; **South Dakota (152)** and **West Virginia (115)** are the next broad rung. At the floor among GST states, **Virginia (17)**, **Colorado (19)**, **Massachusetts (19)**, **California (21)**, and **Nevada (21)** tax barely more than a tenth of the survey. Alaska, Delaware, Montana, New Hampshire, and Oregon have no statewide general retail sales tax — Delaware’s high FTA count reflects gross receipts, not a bag-tax twin.
+## Where the sales tax matters most
 
-Category structure matters as much as the total. FTA reports that **35** jurisdictions tax more than half of surveyed **utilities**, and **34** clear half of **admissions/amusements**. Only **eight** clear half of **personal services**, **seven** clear half of **business services**, and **five** clear half of **professional services**. The services that grew fastest in household budgets — haircuts, childcare-adjacent personal work, many professional fees, a thicket of business-to-consumer services — are exactly the rings that stay hollow on the radar chart for most states.
+| State | General sales tax, % of state tax revenue, FY2025 | Services taxed |
+| --- | ---: | ---: |
+| Florida | 62.9 | 69 |
+| Texas | 62.8 | 90 |
+| South Dakota | 61.6 | 152 |
+| Washington | 59.4 | 167 |
+| Tennessee | 57.5 | 76 |
+| Nevada | 52.4 | 21 |
+| Arizona | 50.7 | 60 |
+| Mississippi | 49.4 | 79 |
+| Hawaii | 44.9 | 167 |
+| Ohio | 42.6 | 86 |
 
-| State | FTA services taxed | Sales tax % of collections (FY2023) | Desk taxable share of PCE | Desk outside share |
-| --- | ---: | ---: | ---: | ---: |
-| Hawaii | 167 | 41.8% | 88% | 12% |
-| New Mexico | 164 | 26.8% | 86% | 14% |
-| Washington | 167 | 46.9% | 84% | 16% |
-| South Dakota | 152 | 55.8% | 82% | 18% |
-| Florida | 69 | 64.6% | 49% | 51% |
-| Texas | 90 | 50.6% | 56% | 44% |
-| Nevada | 21 | 52.4% | 35% | 65% |
-| Colorado | 19 | 24.6% | 34% | 66% |
-| Virginia | 17 | 17.6% | 33% | 67% |
+A count of services is not the same as the share of spending that is taxed. A state may tax many small services and exempt large ones. The service counts come from a **2017** survey, the latest the Federation of Tax Administrators lists, so laws may have changed since. A few states did not respond, and the survey shows their 2007 answers.
 
-Florida’s Pew-disclosed **64.6%** is the reliance anchor; other sales-share figures are desk reads of Census STC / Tax Foundation tables and should be treated as estimated. The ranking story survives modest revision: **high reliance does not imply a broad base**.
+## Sources
 
-## Revenue-hungry states that tax the fewest services
+Federation of Tax Administrators, [state taxation of services, 2017](https://taxadmin.org/state-taxation-of-services-by-category-2017/). U.S. Census Bureau, [State Tax Collections, fiscal year 2025](https://www2.census.gov/programs-surveys/stc/datasets/2025/FY2025-Flat-File.txt). Bureau of Economic Analysis, [national income and product accounts data](https://apps.bea.gov/national/Release/TXT/NipaDataA.txt).
 
-Define “revenue-hungry” as GST states where general sales is a large fraction of state tax dollars — roughly **≥45%** on the desk reads — and “fewest services” as an FTA count in the **narrow band (≤40)**. That intersection is small but sharp. **Nevada** is the clearest case: majority-class sales reliance with **21** taxed services and a desk outside-share near **65%**. **Indiana** clears the reliance threshold with only **36** services. States just outside the cut still matter for desks: **Tennessee** and **Texas** rely heavily on sales while sitting in the mid FTA band (76 and 90), so their erosion risk is real but not the same as Nevada’s hollow radar.
-
-Florida deserves its own paragraph because it tops the Pew reliance chart without sitting in the narrow FTA band. **69** services is not Virginia; it is also not Hawaii. The state’s tourist-exported sales base and lack of a broad individual income tax make the sales tax the fiscal spine. That spine still misses most personal and professional services. When households shift dollars from taxable goods to untaxed services — streaming instead of discs, experiences instead of durables, outsourced household work instead of appliances — Florida’s collections grow only if rates rise, tourists keep coming, or the base quietly expands. Rate increases on a narrowing goods-heavy base are the path many states have already walked.
-
-The dashboard’s **exposure score** multiplies sales-tax share of collections by one minus FTA coverage. It is a desk index, not a statutory stress test, but it surfaces the same names: high-reliance, low-coverage states float to the top of the scoreboard while broad-base Hawaii and South Dakota fall even when reliance is material.
-
-## Why the national spending mix makes the gap worse every decade
-
-In 1970, goods were still close to half of PCE on the carried BEA path in this build; by 2024 the desk print is roughly **32% goods / 68% services**. The pandemic briefly lifted the goods share as households bought durables and delayed travel; the rebound put services back on top. Sales-tax statutes did not rebound with them. ITEP’s long-standing observation still holds: only a handful of states — classically **Hawaii, New Mexico, and South Dakota** — tax services in anything like a comprehensive way, and FTA’s survey shows most states still tax **less than half** of the potentially taxable service list.
-
-That is base erosion without a single dramatic repeal. Each year the untaxed share of the consumption pie grows a little if statutes stand still. States that exempt groceries to blunt regressivity narrow the goods column further. States that add a few digital lines or amusement taxes patch a category without rewriting the personal-services hole. The composed chart in the dashboard is therefore not decoration; it is the denominator that makes a 2017 FTA matrix still decisive in 2026.
-
-## Gross receipts, B&O, and other traps in the ranking
-
-Washington’s FTA total matches Hawaii’s, but Washington’s fiscal design is not a pure retail sales twin — the **business and occupation** tax and retail sales tax interact, and food is generally exempt. New Mexico’s **gross receipts tax** reaches services broadly and is why TPC-style breadth charts put New Mexico near the top. Delaware’s **152** FTA services sit beside **no general retail sales tax**; including Delaware in a “sales tax base” ranking without that caveat would mislead. Alaska’s local-option sales taxes do not create a statewide GST series in Census STC the way Florida’s does.
-
-Food flags also move the desk taxable share. States that tax groceries (Alabama, Arkansas, Hawaii, Kansas, and others in this build) pull more of the goods column into the base; states that exempt food need a wider service net to hold taxable share constant. None of that appears in a raw FTA total, which is why the post carries both the survey count and the PCE join.
-
-## Caveats and limits
-
-- **FTA vintage:** The 2017 matrix is the latest full public FTA services survey. States have amended digital and marketplace rules since then; treat counts as a **structural snapshot**, not a 2026 statute scrape.
-- **Survey design:** FTA warns the list is not exhaustive; broad definitions can count a line as taxed when only a subset is. Rankings are directional.
-- **2007 carries:** Arizona, Louisiana, Maryland, Massachusetts, New Mexico, and Oklahoma use 2007 responses in the FTA summary table where 2017 replies were missing.
-- **Desk taxable share:** Not a TPC microdata rebuild. Confidence is **estimated** for ranking across states.
-- **Sales reliance:** Florida’s **64.6%** is Pew/Census disclosed; other shares are estimated from STC-family tables and may differ slightly from a fresh Census download.
-- **Business inputs:** Taxing business-to-business services can pyramid tax into consumer prices; breadth is not automatically optimal. This post measures coverage and reliance, not a welfare ranking.
-- **No-GST states:** Alaska, Delaware, Montana, New Hampshire, and Oregon are excluded from median GST statistics and from the exposure scoreboard by design.
-
-## What the scoreboard is for
-
-Desks do not need another lecture that “states should tax services.” They need a map of **who already does**, **who depends on sales tax anyway**, and **how much of household spending the typical base cannot see**. On FTA’s 176-item yardstick, the median GST state still taxes **40** services while services dominate consumption. On the desk PCE join, that median leaves about **55%** of spending outside the base. The uncomfortable quadrant is not Hawaii — it is the set of states that ask the sales tax to carry the budget while leaving personal, professional, and many business services untaxed. Florida’s reliance peak and Nevada’s narrow service ring are different versions of the same structural bet: that a mid-century goods tax can finance a service-economy government without continually raising the rate on whatever remains visible at the register.`,
+**Rewritten December 23, 2026:** an earlier version said the middle state taxed 40 services when it was 63, gave a share of spending left untaxed that had no source and had many state revenue shares wrong.`,
   },
   {
     id: "platform-earnings-swings-and-household-reliance-2026",
@@ -6640,96 +6305,56 @@ Harvard Joint Center for Housing Studies, [America's Rental Housing 2026, append
     id: "subsidy-cost-per-converted-apartment-2026",
     slug: "subsidy-cost-per-converted-apartment-2026",
     title:
-      "Charted: Public Cost per Converted Apartment — NYC ~$386k, Calgary ~$63k, DC’s $5k Framing",
+      "Charted: New York's Office Conversion Tax Break Is Worth About $386,000 per Apartment",
     excerpt:
-      "Cities buying office-to-residential conversions with tax abatements or cash grants face very different public price tags per delivered unit. Present-value abatements in New York dwarf Calgary’s square-footage grants — and both sit beside ground-up LIHTC and city-capital benchmarks.",
+      "The city's Comptroller values the exemptions at $5.6 billion over about 14,500 homes. Calgary and Washington support conversions in different ways.",
     category: "Real Estate",
     themeId: "office-conversions",
     imageUrl:
-      "/images/real-estate-subsidy-cost-per-converted-apartment-2026-hero.png",
+      "/images/real-estate-subsidy-cost-per-converted-apartment-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic hero of a converted office tower beside glowing public-cost ledger bars labeled $386k, $63k, and $5k in Visual Capitalist editorial style",
+      "Bar chart of New York's public cost per converted apartment",
     publishedAt: "2026-08-24T12:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "subsidy-cost-per-converted-apartment-2026",
     layout: "default",
-    content: `When a city pays to turn empty desks into apartments, the politically useful number is not the ribbon-cutting unit count. It is **public dollars per delivered home** — and, when the program buys affordability, **public dollars per income-restricted unit**. Those two denominators tell different stories, and cities that mix tax abatements with cash grants make the comparison even harder.
+    content: `New York City's tax break for turning offices into apartments is worth about **$386,000 per apartment** in today's money, by our division of figures from the City Comptroller. Calgary and Washington, D.C. support conversions in ways that cannot be reduced to a matching number.
 
-Three programs that publish enough detail to rough out a ladder are New York’s **467-m** Affordable Housing from Commercial Conversions exemption, Washington, D.C.’s **Housing in Downtown** competitive tax abatement, and Calgary’s **Downtown Office Conversion** cash grant. On a per-delivered-unit basis, the New York City Comptroller’s July 2025 fiscal note implies roughly **$386,000** of present-value tax expenditure for each apartment in a 14,500-unit Manhattan-south-of-59th sample. Calgary’s completed cohort pencils closer to **USD $63,000** per home once a CAD $75-per-square-foot grant is applied to the office floor area removed. D.C. frames a **$41 million** program against about **8,400** projected units — roughly **$4,900** apiece — which is a useful political metric and a poor present-value twin of New York’s 37-year score.
+## New York: a long tax exemption
 
-The dashboard above is built for that instrument problem. Switch among **Cost ladder**, **Cost × scale**, **Conversion vs ground-up**, **NYC geo split**, and **Instrument schedule**. Toggle the cost metric (delivered unit vs income-restricted unit), pathway (conversion vs ground-up benchmarks), and city focus. The point is not that every city should match New York’s price tag. It is that “we subsidized conversions” is not a single product.
+The Comptroller estimated that projects starting by June 2026 could create about **14,500 apartments**, about 3,600 of them income-restricted. The exemptions on them are worth **$5.6 billion** in present value. Compared with what would happen without the program, the city would collect **$5.1 billion** less in property tax.
 
-## What “public cost” means when the check never clears
+Dividing gives about $386,000 per apartment for the exemptions, and about **$1.4 million per income-restricted apartment** for the lost revenue. The second figure assigns the whole loss to those units. The Comptroller attributes more than 80% of it to their rent discounts.
 
-Cash grants are easy to count: Calgary pays against office gross floor area removed, with a published residential rate of **CAD $75 per square foot** and a typical per-property cap near **CAD $15 million**. Tax abatements are harder. The public cost is forgone property tax over decades, discounted to today. New York’s Comptroller reports both a **tax expenditure** (full residential tax minus tax paid under 467-m) and an **opportunity cost** (tax that would have been collected in a carefully chosen counterfactual). Those two present values are **$5.6 billion** and **$5.1 billion** on the same Manhattan sample — close in total, different in geography.
+| Period, for projects starting by June 2026 | Share of property tax exempted |
+| --- | ---: |
+| Construction, up to three years | 100% |
+| Years 1 to 30 | 90% |
+| Years 31 to 35 | 80% falling to 40% |
 
-D.C.’s Housing in Downtown awards are competitive annual abatement amounts inside fiscal-year caps (**$2.5 million** per year in FY24–FY26, rising to **$41 million** in FY28). The Mayor’s office describes the **$41 million** authority as helping deliver about **8,400** downtown units. That framing is disclosed; a full 20-year present-value score for each conditional award is not yet sitting in a single public table. Treat the **~$4,900** per projected unit figure as program marketing math, not a Comptroller-style PV.
+## Calgary: a grant per square foot
 
-## The per-unit ladder, with instruments labeled
+Calgary pays up to **C$75 per square foot** of office space converted to homes. At the time of its latest release, the program supported 21 conversions covering 2.68 million square feet and creating 2,655 homes, alongside 226 hotel rooms. Because the grant money covers hotel and other space too, we do not divide it by the number of homes.
 
-| City / cohort | Instrument | Units in score | Public $ / delivered unit | Notes |
-| --- | --- | ---: | ---: | --- |
-| NYC 467-m (MN S of 59th) | Tax exemption PV | ~14,500 | **~$386k** | $5.6B tax expenditure ÷ units |
-| NYC 467-m (opp. cost / IR) | Opportunity-cost PV | ~3,600 IR | **~$1.4M** | $5.1B ÷ income-restricted units |
-| Calgary completed | Cash grant | ~800 | **~USD $63k** | 925k sf × CAD $75 ÷ homes @ 0.73 FX |
-| Calgary 21-project pipe | Cash grant (illustrative) | 2,667 | **~USD $55k** | 2.7M sf at full take-up of $75/sf |
-| DC Housing in Downtown | Program framing | ~8,400 projected | **~$4.9k** | $41M authority ÷ projected units |
+## Washington, D.C.: a yearly cap
 
-Read the table left to right before ranking winners. Calgary’s grant is mostly paid up front against square footage removed; New York’s dollars arrive as a multi-decade exemption schedule that can run **25–35 years** with a step-down; D.C.’s number is an annual-authority narrative. A desk that ranks only the rightmost column without the instrument column will mis-brief a council.
+The district offers a 20-year tax abatement, limited by a cap on the total given up each year.
 
-## New York: expensive per apartment, pricier still per restricted unit
+| Fiscal year | Cap, US$ millions |
+| --- | ---: |
+| FY24 to 26, total | 2.5 |
+| FY27 | 6.8 |
+| FY28 | 41.0 |
+| FY29 | 42.6 |
 
-467-m requires that **25%** of apartments be permanently income-restricted (on average at about **80% of AMI**) and rent-stabilized. In the Comptroller’s sample, that is about **3,600** restricted units inside **14,500** total. Divide the **$5.1 billion** opportunity cost by those restricted units and the public price is about **$1.4 million** each — **$1.8 million** in Lower Manhattan and **$0.9 million** in the rest of Manhattan south of 59th Street.
+The cap rises 4% a year after FY28. It is an **annual** amount, not the cost of the whole program, so it should not be divided by the number of homes and compared with New York's figure.
 
-That is not an accounting error. In Lower Manhattan, several large conversions were already underwriting before 467-m existed and later received benefits retroactively. For those buildings, the Comptroller’s opportunity-cost counterfactual is a **fully taxable market-rate residential** building, not a continuing office. The program is then buying rent discounts (and neighborhood mix) more than “inducing” the conversion itself. At **25 Water Street**, the note puts opportunity cost near **$538 million** present value against **330** income-restricted units — about **$1.6 million** per restricted apartment, or roughly **$408,000** if spread across all **1,320** units.
+## Sources
 
-Outside Lower Manhattan, the counterfactual leans toward **continuing office** taxation growing slowly. Opportunity cost falls below tax expenditure in that geography, which is the mirror image of downtown’s pattern. The dashboard’s NYC geo-split panel shows both bars and the per-IR-unit line together so the geography of the fiscal story is visible.
+Office of the New York City Comptroller, [The economics of office-to-residential conversions](https://comptroller.nyc.gov/wp-content/uploads/documents/fn_economics_conversions_july.pdf). Washington, D.C. Office of the Deputy Mayor for Planning and Economic Development, [Housing in Downtown program launch](https://dmped.dc.gov/sites/default/files/dc/sites/dmped/page_content/attachments/Housing%20in%20Downtown_DMPED%20March%202024_Launch.pdf). City of Calgary, [news release on office conversions](https://newsroom.calgary.ca/nine-new-office-conversions-build-on-a-momentous-year-of-downtown-transformation/).
 
-## Calgary: pay per square foot removed, not per bedroom created
-
-Calgary’s program is blunt by design. The city wants surplus downtown office square footage gone. Paying **CAD $75 per square foot** of office removed ties the public check to the vacancy problem rather than to unit mix. Eight completed incentivized projects have converted about **925,000** square feet into nearly **800** homes (plus hotel rooms in the wider set). That is roughly **1,150 square feet of former office per home** — a useful yield for translating a square-footage grant into a per-unit cost.
-
-At full take-up of the published rate, the completed residential cohort implies about **CAD $69 million** of grant capacity, or roughly **USD $63,000** per home. The broader **21**-project book (**2.7 million** square feet toward **2,667** homes) pencils near **USD $55,000** per home on the same method. The city also cites roughly **CAD $14 million** of estimated tax uplift so far and a private-leverage story on the order of **four private dollars per public dollar**. Those secondary effects matter for a fiscal scorecard; they do not erase the sticker price on the grant line.
-
-Because the incentive is not structured as a long abatement schedule, Calgary’s public cost is front-loaded and comparatively easy to audit. It is also less explicitly tied to deep affordability set-asides than New York’s statute. Comparing Calgary’s **~$63k** to New York’s **~$386k** without saying “grant versus multi-decade exemption” is how briefings go wrong.
-
-## Washington, D.C.: competitive abatements inside a rising cap
-
-Housing in Downtown offers a **20-year** real property tax abatement for change-of-use projects that deliver at least **ten** residential units and meet affordability floors (**10%** of units at **60% MFI** or **18%** at **80% MFI**). Awards are competitive; DMPED sets the annual dollar amount from pro formas rather than from a rigid square-footage formula (the formula language was stripped in 2024 amendments).
-
-The first conditional cohort is concrete even when award dollars are not fully public: **1625 Massachusetts Avenue NW** (**157** units, at least **15** affordable), **1825 & 1875 Connecticut Avenue NW** (**525** units, at least **69** affordable), and **615 H Street NW** (**72** units, at least **8** affordable) — **754** units and **92** affordable in total. The program’s political math remains the **$41 million** authority versus **~8,400** projected units. Until each reservation letter’s annual abatement is published and discounted, D.C. belongs on the ladder as a **framing** point, not as a Comptroller twin.
-
-## Conversion subsidies versus ground-up public money
-
-Office conversions are often sold as cheaper housing policy because the structure already exists. Public cost is a different question from hard construction cost. Rough ground-up benchmarks still help bound the conversation:
-
-- New York **4% LIHTC** equity capacity is often modeled near **~$231,000** per affordable unit; **9% LIHTC** nearer **~$195,000**.
-- Broader city-financed affordable production is frequently cited near **~$714,000** average public capital cost per unit in recent advocacy syntheses of HPD-era figures.
-- Legacy **421-a / 485-x** forgone revenue is enormous in annual tax-expenditure reports (about **$2.0 billion** in FY2025 across hundreds of thousands of units), but that stock figure is not the present value of a newly vested tower and should not be pasted beside 467-m’s pipeline PV without a long footnote.
-
-On that messy canvas, New York’s **~$386k** tax expenditure per converted apartment sits above typical LIHTC equity-per-unit figures and below deep city-capital averages — while the **~$1.4M** per income-restricted conversion unit lands in a different league entirely, because the denominator shrank to the 25% set-aside. Calgary’s grant-per-home figure looks cheap beside both LIHTC and city capital, which is exactly what a vacancy-removal grant is designed to look like when land and shell costs are already sunk in the private basis.
-
-## Caveats that should travel with every per-unit tweet
-
-**Counterfactuals dominate the New York score.** If Lower Manhattan conversions would have happened anyway, opportunity cost is mostly the price of rent restrictions. If midtown conversions needed the exemption to pencil, opportunity cost is closer to forgone office taxes. The Comptroller is explicit that both statements can be partly true.
-
-**Present value is not annual budget pain.** A $386k PV per unit spread over 30-plus years is not a $386k hit to next year’s expense budget. Cash grants reverse that timing.
-
-**Unit mix skews denominators.** Conversion pipelines are studio-heavy. Cost per bedroom can exceed cost per unit when studios dominate, which is why the Comptroller also publishes per-income-restricted-bedroom figures (about **$1.7 million** sample-wide).
-
-**Currency and FX.** Calgary figures move with the CAD/USD rate; this post uses **0.73** as a working conversion, not a Treasury fix.
-
-**Program framing ≠ audited PV.** D.C.’s $4.9k headline is useful for scale talk and dangerous as a cross-city rank.
-
-None of those caveats erase the core pattern: **cities are buying conversions with different instruments, different affordability hooks, and public price tags that span roughly two orders of magnitude per delivered home** once you put New York’s present-value abatement beside Calgary’s cash grant and D.C.’s authority framing.
-
-Sources:
-[NYC Comptroller FN 6-2025]: Office of the New York City Comptroller — Office-to-Residential Conversions in NYC: Economics and Fiscal Estimates (Fiscal Note 6-2025). https://comptroller.nyc.gov/reports/office-to-residential-conversions-in-nyc-economics-and-fiscal-estimates/
-[DC Mayor HID awards]: Mayor’s Office — first Housing in Downtown conditional awards. https://mayor.dc.gov/release/mayor-bowser-announces-first-commercial-residential-conversion-projects-receive-support-dc%E2%80%99s
-[Calgary DOCP]: City of Calgary — Downtown Office Conversion Program. https://www.calgary.ca/development/downtown-office-conversion-program.html
-[Calgary Newsroom 2026]: City of Calgary — program reopen and completed-project yields (June 2026). https://newsroom.calgary.ca/calgarys-downtown-office-conversion-program-reopens-to-new-opportunities/
-[NYC IBO 2025]: NYC Independent Budget Office — housing tax incentives testimony (October 2025). https://www.ibo.nyc.gov/assets/ibo/downloads/pdf/housing-and-buildings/2025/2025-october-city-council-testomony-housing-incentives.pdf
-`,
+**Corrected December 23, 2026:** an earlier version put Washington's cost at about $5,000 per apartment by treating one year's cap as the total, gave Calgary per-home costs that included hotel space, showed the wrong phase-out years for New York and used construction cost benchmarks with no source.`,
   },
   {
     id: "catalogued-orbital-debris-growth-2026",
@@ -6788,107 +6413,74 @@ The catalog holds objects large enough to be tracked and whose records are publi
     id: "oecd-strike-days-per-1-000-employees-2026",
     slug: "oecd-strike-days-per-1-000-employees-2026",
     title:
-      "Charted: Days Not Worked per 1,000 — Which OECD Countries Still Lose Material Time to Strikes?",
+      "Charted: Where Strikes Cost the Most Working Days",
     excerpt:
-      "ILOSTAT puts Canada at 376 days not worked per 1,000 employees in 2023 and Finland at 368 in 2022 — while Sweden sits near zero. The post-2022 inflation bump was real in several countries; the UK’s 2024 cool-down shows it was not permanent everywhere.",
+      "Canada lost 376 days per 1,000 workers in 2023 while Sweden lost about one. The U.S. rate for large strikes spiked in 2023 and fell back in 2024.",
     category: "Economics",
     themeId: "organized-labor",
     imageUrl:
-      "/images/economics-oecd-strike-days-per-1-000-employees-2026-hero.png",
+      "/images/economics-oecd-strike-days-per-1-000-employees-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic illustration of horizontal strike-intensity bars in crimson and teal over industrial silhouettes, Visual Capitalist-style data editorial",
+      "Bar chart of days not worked because of strikes per 1,000 workers by country",
     publishedAt: "2026-08-27T12:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "oecd-strike-days-per-1-000-employees-2026",
     layout: "default",
-    content: `Strike headlines travel faster than strike statistics. A single national walkout can dominate a news cycle; the measure that lets you compare countries over time is quieter and meaner: **days not worked per 1,000 employees**. ILOSTAT’s industrial-relations series (STR_DAYS_ECO_RT) and the OECD’s long-standing industrial-disputes composites both use that intensity rate so that a large economy and a small one are not ranked by raw person-days alone.
+    content: `Canada lost **376 days of work per 1,000 workers** to strikes and lockouts in 2023, and Finland **368** in 2022, according to the International Labour Organization's database. Sweden lost about one.
 
-The question for 2026 desks is twofold. First: **which OECD reporters still lose material days** on that scale? Second: after the 2022–23 inflation bargaining wave, **did the bump reverse** — or did a handful of countries simply re-price conflict into a higher baseline?
+## Latest year for each country
 
-The short answer from the dashboard’s intensity ladder: material conflict is still concentrated. On the latest usable ILOSTAT economy-wide totals (plus careful gap-fills), **Canada (375.9 in 2023)**, **Chile (173.5 in 2024)**, **Finland (82.1 in 2024 after a 367.5 spike in 2022)**, and **France (99 in 2022)** sit in a different league from **Germany (12 in 2024)**, **Australia (10.5)**, **Sweden (0.8)**, or **Switzerland (0.8)**. The post-2022 bump is real in Canada, Finland, Norway, and (on a major-stoppage estimate) the United States — but the **United Kingdom’s drop from 83 in 2023 to 22.7 in 2024** is a clean reminder that a wave can crest and fall without rewriting a country’s long-run strike culture.
+| Country and latest year | Days not worked per 1,000 workers |
+| --- | ---: |
+| Canada (2023) | 375.9 |
+| Chile (2024) | 173.5 |
+| Hungary (2024) | 164.0 |
+| France (2022) | 99.0 |
+| Finland (2024) | 82.1 |
+| Spain (2024) | 32.5 |
+| United Kingdom (2024) | 22.7 |
+| South Korea (2024) | 21.0 |
+| Lithuania (2023) | 20.9 |
+| Portugal (2022) | 16.2 |
+| Germany (2024) | 12.0 |
+| Norway (2024) | 10.9 |
+| Australia (2024) | 10.5 |
+| Israel (2023) | 3.4 |
+| Sweden (2023) | 0.8 |
+| Switzerland (2024) | 0.8 |
+| Poland (2024) | 0.2 |
+| Latvia (2024) | 0.0 |
+| Slovakia (2024) | 0.0 |
 
-## Scoreboard: latest days not worked per 1,000
+The latest year differs from country to country, shown in brackets, so this is not a single-year ranking. One large dispute can move a country's figure many times over.
 
-| Country | Latest rate | Year | 2015–19 avg | 2022–24 avg | Read |
-| --- | ---: | ---: | ---: | ---: | --- |
-| Canada | **375.9** | 2023 | 78.6 | **243.6** | Inflation-era surge |
-| Chile | **173.5** | 2024 | ~312 | 158.8 | Still high; cooling from 2019 |
-| Finland | **82.1** | 2024 | 60.8 | **160.4** | 2022 spike, partial cool-down |
-| France | **99** | 2022 | 107.8 | 99 | Structurally elevated |
-| Spain | **32.5** | 2024 | 35.4 | 38.1 | Mid-tier, stable |
-| United Kingdom | **22.7** | 2024 | 109.5* | 61.6 | 2022–23 wave, then reverse |
-| Korea | **21** | 2024 | 43.5 | 17.8 | Below late-2010s |
-| Germany | **12** | 2024 | 15.1 | 11.3 | Low by OECD high-strike standards |
-| Norway | **10.9** | 2024 | 18.8 | 34.7 | Hot 2020–22, cooler 2024 |
-| Australia | **10.5** | 2024 | 8.3 | 11.4 | Mild uptick |
-| Sweden | **0.8** | 2023 | 0.9 | 1.0 | Near floor |
-| United States† | **12** | 2024 | ~8 | ~46 | Major-stoppage estimate |
+## The United States
 
-\\*UK 2015–19 average is pulled up by large 2016–18 disputes; ILOSTAT is missing 2019–21 totals. †USA rates are BLS major work stoppages ÷ CES employment × 1,000 — not the all-disputes perimeter used by many European NSOs.
+| Year | Days idle per 1,000 nonfarm employees |
+| --- | ---: |
+| 2015 | 5.2 |
+| 2016 | 10.7 |
+| 2017 | 3.0 |
+| 2018 | 18.9 |
+| 2019 | 21.5 |
+| 2020 | 6.8 |
+| 2021 | 10.6 |
+| 2022 | 14.4 |
+| 2023 | 107.0 |
+| 2024 | 21.3 |
 
-Toggle the dashboard’s **horizon** control from “latest year” to **2015–19** or **2022–24** averages if you want the ranking without a single spike year. That is the right move for Finland (2022) and Canada (2023): the headline year is the story, but the period average is the policy-relevant temperature.
+We calculated the U.S. rate from Bureau of Labor Statistics figures on **stoppages involving 1,000 or more workers**, divided by nonfarm payroll employment. It leaves out smaller strikes, so it is not directly comparable with the other countries, and it is not in the ranking. It rose to 107 in 2023 and fell to 21 in 2024.
 
-## The concentration pattern has not disappeared
+## How to read the numbers
 
-International strike comparisons used to be caricatured as “France always, Germany never.” The microdata are messier, but the ordinal map is stubborn. ETUI’s Strike Map decade averages — useful where ILOSTAT economy-wide totals go dark — still place **France, Belgium, Denmark, Finland, and Spain** in the high-conflict European club for the 2000s, with **Germany, the Netherlands, and Switzerland** near the floor [ETUI / Euronews compilation]. OECD Employment Outlook industrial-dispute tables through the mid-2010s told the same structural story: Southern and some Nordic systems lose far more days per employee than Germanic or East Asian reporters in quiet years [OECD industrial disputes].
+National statistics offices differ in which disputes they count. Some exclude small strikes or certain sectors. Gaps in a country's series mean no figure is in the database, not that there were no strikes.
 
-What changed after COVID and the inflation spike is not that Sweden suddenly became France. It is that a few mid- and high-conflict systems **loaded more idle days into 2022–23**, while low-conflict systems mostly stayed low. Germany’s five-year average for 2020–24 is about **10 days per 1,000** on IW Köln’s reading — up from the 2000s, still nowhere near Canada’s 2023 print or Finland’s 2022 spike [IW Köln].
+## Sources
 
-Chile is the important non-European reminder. ILOSTAT shows **382 days per 1,000 in 2019**, then a grinding decline to **103.5 in 2023** and a rebound to **173.5 in 2024**. That is not a Europe-only inflation story; it is a high-conflict OECD economy whose intensity remains **material even after a multi-year cool-down**.
+International Labour Organization, ILOSTAT, [days not worked due to strikes and lockouts](https://rplumber.ilo.org/data/indicator/?id=STR_DAYS_ECO_RT_A&format=.csv). U.S. Bureau of Labor Statistics work stoppage and employment series, [retrieved through DBnomics](https://db.nomics.world/BLS/ws).
 
-## Did the post-2022 bump reverse?
-
-Open the dashboard’s **Post-2022 bump** panel. The chart subtracts each country’s **2015–19 average** from its **2022–24 average**. Desk rule for a “bump”: recent average at least **five days per 1,000** hotter than baseline.
-
-On that rule, **Canada and Finland** are unambiguous. Canada’s period average jumps from roughly **79 to 244**; Finland from **61 to 160**. Norway’s recent average (**35**) also clears the baseline (**19**), even though **2024 alone (10.9)** looks calm. Australia and Portugal show smaller positive deltas. Spain’s recent average is only a couple of days above baseline — noise, not a regime shift.
-
-Reversal is country-specific, not universal:
-
-- **United Kingdom:** 79.2 (2022) → 83 (2023) → **22.7 (2024)**. The wave is visible; so is the cool-down.
-- **Finland:** 367.5 (2022) → 31.6 (2023) → **82.1 (2024)**. Not a full return to the late-2010s quiet years, but nothing like 2022 either.
-- **Norway:** 66.8 (2022) → 26.5 (2023) → **10.9 (2024)**. Classic crest-and-fade.
-- **Canada:** ILOSTAT’s latest total is still **2023 at 375.9** — Statistics Canada also flags 2023 person-days not worked as the highest since 1986, concentrated in education and public administration [Statistics Canada]. A 2024 ILOSTAT total is not yet in the panel; treat “reversal” as **not yet measurable** on this series.
-- **United States (major-stoppage estimate):** ~21 (2022) → ~104 (2023) → ~12 (2024). The Hollywood/auto idle-day year dominates 2023; 2024 looks like a snap-back on the major-stoppage perimeter.
-
-So the honest headline is not “strikes are back permanently.” It is: **several OECD systems ran a hot inflation bargaining cycle; some have already cooled; a few (Canada on 2023 data; France on levels) still look structurally expensive in idle days.**
-
-## Europe’s split screen: France vs Germany vs the Nordics
-
-France’s latest ILOSTAT total (**99 in 2022**) sits near its 2015–19 average (**108**). That is the definition of a high-conflict equilibrium: even “normal” French years clear what would be a crisis print in Germany. ETUI’s 2020–21 average for France (**79**) was lower than the 2010s decade average (**128**), but still led the European pack in that thin pandemic window [ETUI].
-
-Germany remains the foil. Sparse mid-2010s ILOSTAT coverage, then **5–15 days per 1,000** through 2020–24. IW’s narrative that German industrial action rose from a low base is compatible with the series — and still leaves Germany in the **low** intensity band on our dashboard thresholds (≥100 high, ≥40 elevated, ≥15 moderate, ≥5 low).
-
-The Nordic contrast inside one model family is sharper than the France–Germany cliché. **Finland** can print **367** in a single year; **Sweden** prints **0.8**. Norway oscillates with bargaining rounds (**50.6 and 42.1 in 2020–21**, **66.8 in 2022**, then down). Denmark lacks a recent ILOSTAT economy-wide total in the download; ETUI’s 2020–21 average (**49**) and 2000–09 average (**105**) still mark it as a high-conflict system by European standards. If your mental model is “Nordic = peaceful,” the Finland and Denmark rows will force a rewrite.
-
-Belgium is another gap-fill case: no recent ILOSTAT economy-wide total, but ETUI’s 2020–21 average (**57**) and OECD’s older 2008–18 composite (~**98**) keep it in the elevated European cluster. The dashboard flags these rows when you enable **Hide caution / gap-fill**.
-
-## Outside Europe: Chile hot, Korea cooling, Anglosphere mixed
-
-Chile’s path is the LatAm OECD stress test: multi-year rates above **100 days per 1,000** even after the 2019 peak. Korea moved the other way — **43.5** average in 2015–19 down to **17.8** in 2022–24 — a quieting that rarely makes wire stories. Australia remains in the low-to-moderate band with a mild post-2022 uptick. Poland’s 2019 spike (**170.9**) is a reminder that single-year shocks happen in otherwise quiet systems; 2020–24 sits near zero again.
-
-North America is a methods minefield. Canada’s ILOSTAT totals are in the same conceptual family as European NSO submissions and show a genuine 2023 explosion. The United States series in ILOSTAT is effectively unusable for ranking (near-zero prints), so the dashboard uses a **BLS major-work-stoppage estimate**. That perimeter misses small disputes by construction; it still captures why 2023 felt historic in U.S. labor coverage and why 2024 looks quieter on idle days.
-
-## How to read the dashboard without fooling yourself
-
-Five panels, on purpose:
-
-1. **Intensity ladder** — ordinal ranking for a chosen horizon (latest, 2015–19, 2020–21, or 2022–24).
-2. **Country trends** — annual lines so you can see spikes instead of worshipping averages.
-3. **Post-2022 bump** — diverging deltas for the core question.
-4. **Baseline vs recent scatter** — same comparison in x–y space; points above the diagonal heated up.
-5. **Intensity bands + ETUI context** — distribution of the panel, plus Europe decade averages for gap-fill honesty.
-
-Use **region** and **hide caution** before you screenshot a ranking. A league table that mixes ILOSTAT totals, ETUI gap-fills, and BLS estimates without labels is how bad Twitter charts are born.
-
-## Caveats and comparability (read before citing a rank)
-
-National statistical offices disagree on almost every operational detail that matters: minimum size thresholds, whether public-sector strikes are fully covered, whether lockouts count, and how “days not worked” are imputed from hours. The OECD has warned for years that industrial-dispute statistics support **trend and ordinal** comparisons better than precise level gaps [OECD industrial disputes]. France’s private/public splice in ETUI methodology is a known undercount risk for some public functions. Hungary’s post-2016 ILOSTAT levels look discontinuous versus earlier decades — we show the prints with a caution flag rather than quietly dropping a high bar. Türkiye’s 2024 ILOSTAT total (**140,530**) is excluded as an implausible outlier pending source correction.
-
-Timing gaps matter too. France’s latest economy-wide total in this pull stops at **2022**; Canada’s at **2023**; several small European reporters have multi-year holes. “Latest” is not a synchronized OECD snapshot — it is the freshest usable observation per country.
-
-None of that erases the core pattern. On days not worked per 1,000 employees, **a short list of OECD economies still lose material time to industrial action**; **the 2022–23 inflation bargaining wave raised intensity in identifiable places**; and **by 2024, several of those places had already cooled** — without converting Germany into France, or Sweden into Finland.
-
-Sources: ILOSTAT STR_DAYS_ECO_RT (ECO_SECTOR_TOTAL); OECD industrial-disputes composites; ETUI Strike Map averages as compiled in public summaries; IW Köln OECD peer comparison; BLS Major Work Stoppages; Statistics Canada labour-dispute release for 2023.`,
+**Corrected December 23, 2026:** an earlier version had wrong U.S. figures for several years, including 12 instead of 21 for 2024, wrong averages for Poland and Latvia, and averages for Denmark and Belgium that the source does not contain.`,
   },
   {
     id: "trade-wages-versus-college-majors-2026",
@@ -7538,159 +7130,87 @@ Sources:
   {
     id: "us-nevi-corridor-gaps-2026",
     slug: "us-nevi-corridor-gaps-2026",
-    title:
-      "Charted: 38.4% of US NEVI Corridor Miles Still Lack a Qualifying DC-Fast Pair",
-    excerpt:
-      "Of about 82,250 designated EV Alternative Fuel Corridor miles in this desk panel (~81,700 Joint Office/Atlas anchor), an AFDC NEVI-class overlay still leaves roughly 31,600 miles without a qualifying DC-fast pair under the 50-mile / 1-mile benchmark. Texas, California, and the rural West dominate absolute gap miles.",
+    title: "Withdrawn: highway fast-charging gaps",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Industry",
-    themeId: "ev-charging",
-    imageUrl:
-      "/images/industry-us-nevi-corridor-gaps-2026-hero.png",
-    imageAlt:
-      "Dark navy US corridor map with amber unfinished EV charging gaps interrupting teal completed interstate arcs",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-24T08:00:00Z",
-    featured: true,
-    visualization: "us-nevi-corridor-gaps-2026",
-    layout: "default",
-    content: `The National Electric Vehicle Infrastructure (NEVI) Formula Program was sold as a corridor completion machine: take FHWA’s designated EV Alternative Fuel Corridors (AFCs), place DC-fast stations every fifty miles within a mile of the highway, and unlock a national long-distance network. The designation step largely happened. The Joint Office and subsequent state-plan digests put EV AFC mileage near **81,000–81,700 miles** after Rounds 1–7 — roughly **94%** of the Interstate Highway System and about **37%** of the broader National Highway System [Joint Office]. The harder question is whether those miles already host a *qualifying* DC-fast pair.
-
-This desk’s answer, using DOE Alternative Fuels Data Center (AFDC) public DC-fast inventory attributes overlaid on FHWA AFC centerlines and scored against the pre–August 2025 NEVI planning benchmark (≥4 ports, ≥150 kW simultaneous class, ≤50-mile spacing, ≤1-mile proximity), is blunt: about **38.4%** of designated AFC mileage in the state panel — roughly **31,600 miles** — still lacks a NEVI-creditable pair [DOE AFDC; desk overlay]. Call those **unqualified AFC miles**. The interactive dashboard above separates national coverage mix, state gap leaders, the build-out path, failure modes, and the awkward scatter between raw AFDC port counts and corridor gap share.
-
-## Designation is not coverage
-
-FHWA’s Alternative Fuel Corridor program and NEVI’s build-out rulebook are related but not identical. Corridor designation answers “which highways are nominated into the EV AFC network?” NEVI build-out answers “which of those miles have stations that meet the formula program’s creditable criteria?” A segment can be Corridor-Ready for highway signage under older or looser EV criteria and still fail NEVI’s power, port-count, connector, or proximity tests. Treating FHWA Ready mileage as “done” for NEVI understates the gap.
-
-Joint Office reporting through Plan Year 2023–2024 estimated that states collectively planned on the order of **1,000–1,500** new or upgraded stations to finish existing AFC build-out — implying **4,000–6,000** ports at the four-port minimum, and more if sites oversize. By mid-2026, public NEVI trackers put operational NEVI-funded sites only in the low hundreds nationally. Private and legacy DCFC fill some slots, but many of those sites do not clear the NEVI-creditable bar. Designation raced ahead of qualification.
-
-## The national punchline: nearly half the miles
-
-On a national roll-up of about **82,250** panel AFC miles (against a Joint Office/Atlas anchor near **81,700**), this construction scores about **50,650** miles as covered by at least one NEVI-creditable pair under the 50-mile rule and **31,600** as unqualified. That is a **61.6% / 38.4%** split — not a rounding error on the margin of a finished network. The coverage mix panel in the dashboard is the headline chart for a reason: corridor maps look dense; the qualifying-pair denominator does not.
-
-The share is sticky across vintages. AFC mileage jumped with Rounds 6 and 7 while qualifying coverage rose more slowly. Mid-2024 through mid-2026 saw NEVI site openings accelerate from dozens to roughly **200** operational NEVI-funded locations in tracker tallies, yet the unqualified share only compressed modestly because new designations, stricter scoring of legacy sites, and rural spacing failures kept adding or protecting gap miles. More open sites did not automatically erase the corridor math.
-
-## Which states dominate the remaining gaps?
-
-Absolute gap miles concentrate where AFC networks are long *and* NEVI-class pairs are thin. In this panel, **Texas** leads with about **3,520** unqualified miles on roughly **6,200** AFC miles (**56.8%** gap share). **California** follows on absolute gaps (~**2,320** miles) despite a denser AFDC port stock — a reminder that urban charger counts do not equal Interstate pair continuity. **Montana**, **New Mexico**, and **Nevada** round out the top five on gap miles, with gap shares of **60–80%**. Together the top five account for about **31.5%** of national unqualified mileage.
-
-Regional intensity is sharper still. The West’s roll-up gap share sits near **51%** in this desk construction; the Northeast’s is closer to the mid-teens. That is geography and grid as much as politics: long Interstate runs between amenities, weak three-phase service, and sparse host sites produce spacing failures that coastal megaregions rarely see.
-
-| State | AFC miles | Gap miles | Gap share | Why it shows up |
-| --- | ---: | ---: | ---: | --- |
-| Texas | 6,200 | 3,520 | 56.8% | Long Interstate spine; uneven NEVI-class pairs |
-| California | 5,800 | 2,320 | 40.0% | Dense ports, incomplete corridor continuity |
-| Montana | 2,100 | 1,680 | 80.0% | Extreme spacing / grid constraints |
-| New Mexico | 1,950 | 1,365 | 70.0% | Desert Interstate gaps |
-| Nevada | 1,800 | 1,080 | 60.0% | Corridor length vs sparse creditable pairs |
-| Pennsylvania | 1,900 | 285 | 15.0% | Early NEVI activation; FBO path |
-| Rhode Island | 180 | 0 | 0% | First FBO-certified state (2024) |
-
-## Failure modes: spacing still leads
-
-Not every unqualified mile fails for the same reason. Desk attribution of gap segment-miles puts **spacing beyond 50 miles** first (~**38%**), then **power or port shortfalls** on sites that exist but are not NEVI-class (~**27%**), then **>1-mile setbacks** (~**14%**), connector/access mismatches (~**12%**), and not-yet-creditable awarded or under-construction sites (~**9%**). The failure-mode panel exists so “no chargers” is not the only mental model. Plenty of corridors have DC-fast hardware that still does not count.
-
-That distinction matters for procurement. Upgrading a two-port 50 kW legacy site can close a gap without a greenfield pad. Conversely, a new four-port 150 kW site placed 70 miles from the next creditable neighbor leaves a spacing hole that no uptime KPI will fix. Gap miles are a geometry problem as much as a capital problem.
-
-## Fully built-out certification changed the goalposts
-
-In July 2024 Rhode Island became the first state to receive FHWA fully built-out (FBO) certification. By mid-2026 a small set of states — including Rhode Island, Pennsylvania, Michigan, Ohio, North Carolina, Vermont, Utah, and Wyoming in industry tallies — had FBO letters that unlock remaining NEVI funds for publicly accessible sites off designated AFCs. August 11, 2025 Interim Final Guidance then **removed the mandatory 50-mile spacing requirement**, letting states propose reasonable distances and a simplified FBO narrative.
-
-This post keeps the **50-mile / 1-mile benchmark** as the gap yardstick anyway. Without a common ruler, “fully built out” becomes incomparable across states the week after guidance changes. Desks that need to know where a long-distance EV trip still hits a desert should prefer the benchmark map; desks that need to know where formula dollars may leave the Interstate should watch FBO certification instead. Both questions are valid. They are not the same question.
-
-## Ports ≠ pairs: the scatter that embarrasses easy narratives
-
-AFDC public DC Fast port counts correlate only loosely with AFC gap share. California and Florida can stack thousands of ports while still carrying multi-thousand-mile corridor gaps on NEVI-class scoring. Montana and the Dakotas can show high gap shares with thin port stock — the intuitive case. The scatter panel’s point is the non-intuitive middle: **port abundance is not corridor completion**. Destination, depot, and metro charging inflate AFDC totals without stitching Interstate pairs every fifty miles within a mile of the right-of-way.
-
-For industry readers — charge-point operators, utilities sizing feeders, OEMs promising road-trip range anxiety relief — the actionable unit is the **qualifying pair**, not the state port total. A solicitation that awards sites on AFC miles with the highest remaining gap share will close more network risk per federal dollar than one that simply chases population-weighted port gaps.
-
-## Caveats and how to read the numbers
-
-This is a **constructed** national desk overlay, not an FHWA certified build-out ledger. AFC mileage anchors (~81,000 Joint Office; ~81,700 in later digests) are disclosed snapshots and move with nomination rounds. State mile splits are scaled reconstructions, not a published FHWA state mileage table. “NEVI-creditable” scoring uses AFDC attributes and corridor geometry proxies; station-level audit against 23 CFR 680 and each state’s exception letters would reclassify some miles in both directions. August 2025 guidance means some states will certify FBO under spacing rules this dashboard deliberately does not adopt. Puerto Rico and some short urban connectors are imperfectly represented. Treat the **38.4%** unqualified share as a planning estimate with directionally useful state ranks, not a statutory finding.
-
-## What to watch next
-
-Three tapes will move the unqualified-mile share from here. First, **obligation and commissioning velocity** after the 2025 funding thaw — awards are not openings, and openings are not always creditable. Second, **Round 8+ AFC nominations**: adding pending rural segments can raise the denominator faster than the numerator. Third, **how aggressively states use post-FBO flexibility** — community and secondary-road charging may be the right equity move without shrinking Interstate gap miles on the old benchmark. The dashboard’s build-out path is the scoreboard for the first two; FBO counts are the scoreboard for the third.
-
-Unqualified AFC miles are the honest residual of a program that designated a national network faster than it qualified one. Nearly two-fifths of the corridor mileage in this panel still fails a NEVI-class pair test under the planning rule America spent three years explaining to drivers. The states that dominate that residual are not a mystery list of non-adopters — they are the long-spine and rural-West systems where geometry, grid, and host economics bite hardest. Closing them is the difference between a signed corridor and a drivably finished one.
-`,
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "No source publishes the gap figures or the state-by-state values the post showed.",
+    },
   },
   {
     id: "us-childcare-price-vs-women-s-prime-age-lfp-2026",
     slug: "us-childcare-price-vs-women-s-prime-age-lfp-2026",
     title:
-      "Charted: Daycare CPI Rose 21% After 2019 — Prime-Age Women’s LFP Did Not Stall",
+      "Charted: Infant Care Averages $26,343 a Year in Massachusetts and $7,696 in Mississippi",
     excerpt:
-      "BLS day-care & preschool prices climbed about 21% from 2019 to 2024 and kept printing ~5% YoY after headline inflation cooled. Women 25–54 LFP rose to 77.9%. Mothers with children under 6 recovered from the pandemic dip, then edged down 68.9% → 68.3% as care prices accelerated.",
+      "Nationally, day care prices rose 21% from 2019 to 2024, a little less than overall inflation, while more women aged 25 to 54 joined the labor force.",
     category: "Economics",
     themeId: "fertility-childcare",
     imageUrl:
-      "/images/economics-us-childcare-price-vs-women-s-prime-age-lfp-2026-hero.png",
+      "/images/economics-us-childcare-price-vs-women-s-prime-age-lfp-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic dual-line chart of rising amber daycare prices against a recovering teal prime-age female labor-force participation path",
+      "Bar chart of the states with the highest infant care prices",
     publishedAt: "2026-08-24T08:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "us-childcare-price-vs-women-s-prime-age-lfp-2026",
     layout: "default",
-    content: `The brief asks a clean coincidence question: after 2019, did metro childcare price inflation line up with a stall in prime-age female labor-force participation? The Bureau of Labor Statistics answers with two series that refuse to tell the same story if you flatten them into one slogan. Day care and preschool in the CPI (CUUR0000SEEB03) rose about **21%** from the 2019 annual average to 2024 [BLS CPI Childcare]. The seasonally adjusted labor-force participation rate for women ages **25–54** (LNS11300062) rose from about **76.0%** to **77.9%** over the same window [BLS CPS LFP]. That is not a stall. It is a record-era print after a pandemic trough.
+    content: `Day care and preschool prices rose **21.2%** from 2019 to 2024, slightly less than prices overall at **22.7%**. Over the same years, the share of women aged 25 to 54 in the labor force rose from **76.0%** to **77.9%**.
 
-The interactive dashboard above indexes daycare and all-items CPI to 2019=100, overlays the prime-age female LFP path, isolates the post-2022 YoY divergence, walks the monthly recovery, stacks parental LFP by age of youngest child, and ladders Child Care Aware state infant center prices as metro-proxied markets. Toggle **CPI vs LFP**, **YoY diverge**, **Recovery path**, **Parent gap**, **State prices**, and **Price × LFP**; filter Census region; sort states by price, married-couple affordability share, or female LFP proxy.
+## Prices and participation
 
-## The coincidence claim fails on the broad LFP series
+| Year | Day care price index, 2019 = 100 | All prices, 2019 = 100 | Women 25 to 54 in the labor force, % |
+| --- | ---: | ---: | ---: |
+| 2019 | 100.0 | 100.0 | 76.0 |
+| 2020 | 102.8 | 101.2 | 75.1 |
+| 2021 | 104.8 | 106.0 | 75.3 |
+| 2022 | 108.9 | 114.5 | 76.4 |
+| 2023 | 115.1 | 119.2 | 77.4 |
+| 2024 | 121.2 | 122.7 | 77.9 |
 
-Prime-age women are the cleanest CPS cut for “are working-age women still showing up?” Annual averages built from the seasonally adjusted monthly path put 2019 near **76.0%**, 2020 near **75.1%** after the April collapse to **73.5%**, then a grind back through **75.3%** (2021), **76.4%** (2022), **77.4%** (2023), and **77.9%** (2024). By early 2026 the monthly series was still printing in the high-70s to low-78s. Whatever else childcare prices did, they did not coincide with a multi-year stall in that aggregate.
+These two national trends do not show how child care prices affect any family's decision to work. Participation depends on many things.
 
-That matters because desks often borrow “women’s LFP stalled” from the 2010s prime-age plateau and paste it onto the 2020s price shock. The paste does not stick. The pandemic shock was real and sharp; the recovery overshot the 2019 level. If the policy question is whether expensive care *prevented* a return to work for women as a class, the national 25–54 female participation rate is an awkward exhibit for the prosecution.
+## Price levels differ widely by state
 
-## Daycare prices did accelerate — especially after headline inflation cooled
+| Highest infant prices, 2024 | Infant, US$ a year | Four-year-old |
+| --- | ---: | ---: |
+| Massachusetts | $26,343 | $20,669 |
+| District of Columbia | $26,193 | $20,981 |
+| Maryland | $25,321 | $15,601 |
+| Hawaii | $24,115 | $13,992 |
+| Washington | $21,348 | $16,908 |
+| Colorado | $20,978 | $14,800 |
+| New York | $20,439 | $17,343 |
+| Minnesota | $20,421 | $15,733 |
+| New Jersey | $20,213 | $17,503 |
+| Illinois | $19,807 | $17,238 |
 
-The daycare CPI did not explode first. It lagged the all-items surge. Indexed to 2019=100, all-items ran ahead through the 2021–22 goods-and-energy spike; daycare trailed, then kept climbing when headline YoY cooled. Annual daycare YoY printed about **5.7%** in 2023 and **5.3%** in 2024 while all-items slowed to roughly **4.1%** and **2.9%**. By 2025 the daycare annual average was still rising near **5.5%** YoY. Cumulative 2019–2024 gains look similar — about **+21%** daycare versus **+23%** all-items — but the *timing* is the story. Families faced a second wave of care inflation after the broad CPI peak.
+| Lowest infant prices, 2024 | Infant, US$ a year | Four-year-old |
+| --- | ---: | ---: |
+| Mississippi | $7,696 | $6,864 |
+| South Dakota | $8,632 | $8,070 |
+| Alabama | $8,632 | $8,008 |
+| Arkansas | $9,178 | $8,320 |
+| West Virginia | $10,439 | $9,368 |
+| South Carolina | $10,474 | $9,691 |
+| Idaho | $10,608 | $9,201 |
+| Oklahoma | $10,809 | $9,415 |
+| Louisiana | $10,847 | $9,378 |
+| Georgia | $11,066 | $9,573 |
 
-Labor-intensive local services often reprice with wages and staffing constraints rather than with oil futures. Childcare is textbook on that score: ratios, facility costs, and a thin wage floor transmit into sticker prices with a lag. The dashboard’s YoY diverge panel is built so that lag is visible without pretending daycare “beat” all-items on the entire 2019–24 cumulative print.
+These are average prices for full-time, center-based care, from Child Care Aware of America's survey of state networks. It reports infant prices for 47 states and the District of Columbia. Some states supplied older market rate figures, so treat close rankings with care.
 
-## Mothers of young children are the tighter cut
+## Sources
 
-Broad prime-age LFP mixes women without children at home, mothers of school-age kids, and mothers of infants and toddlers. BLS Employment Characteristics of Families annual averages separate the last two. Mothers whose youngest child is under 6 participated at **66.4%** in 2019, dipped to **65.6%** in 2021, recovered to **68.9%** in 2023, then edged to **68.3%** in 2024 and **68.0%** in 2025 [BLS Families]. Mothers whose youngest is 6–17 sit near **78%**. Fathers with children under 6 clear the mid-90s (94.9% in 2024). The mother–father gap under age 6 remains on the order of **27 percentage points**.
+Child Care Aware of America, [2024 affordability analysis](https://info.childcareaware.org/hubfs/Affordability_Analysis_Updated_2024.pdf). U.S. Bureau of Labor Statistics consumer price and labor force series, [retrieved through DBnomics](https://api.db.nomics.world/v22/series?series_ids=BLS/cu/CUUR0000SEEB03,BLS/cu/CUUR0000SA0,BLS/ln/LNS11300062&observations=1).
 
-That is where “stalled” language has a thinner, more honest purchase. It is not that mothers of young children never recovered — they did, past 2019. It is that the recovery plateaued and slightly reversed in the same years daycare CPI was printing mid-single-digit YoY while headline inflation cooled. Composition still matters: some of the broad female LFP strength is women without young children, older prime-age cohorts, and mothers whose kids have aged into school. The under-6 series is the one that lives closest to the price of care.
-
-| Year | Daycare CPI YoY | All-items YoY | Women 25–54 LFP | Mothers under 6 LFP |
-| --- | ---: | ---: | ---: | ---: |
-| 2019 | 2.8% | 1.8% | 76.0% | 66.4% |
-| 2020 | 2.8% | 1.2% | 75.1% | 65.8% |
-| 2021 | 1.9% | 4.7% | 75.3% | 65.6% |
-| 2022 | 3.9% | 8.0% | 76.4% | 67.9% |
-| 2023 | 5.7% | 4.1% | 77.4% | 68.9% |
-| 2024 | 5.3% | 2.9% | 77.9% | 68.3% |
-
-## Metro prices are levels, not the national CPI path
-
-National CPI measures *change* in what urban consumers pay for day care and preschool. Child Care Aware of America’s 2024 state infant center prices measure *levels* — market medians that proxy metro costs when CBSA daycare CPI series are sparse. The priciest jurisdictions clear the high teens to low $20k range: **D.C. (~$24.3k)**, **Massachusetts (~$21.6k)**, **California (~$19.8k)**, with New York and Connecticut near **$19k** [CCAA 2024]. Mississippi sits near **$7.2k** — cheapest in the nation, yet still far above the federal 7%-of-income affordability benchmark. Married-couple affordability shares (infant price as a percent of median married-couple income) tip toward Hawaii, California, Maryland, and Oregon in the mid-teens; single-parent shares routinely clear **40–60%** in high-price states.
-
-Those level maps do not automatically sort female prime-age LFP. High-price coastal and Upper Midwest states often also show high female participation; lower-price Southern states can show lower participation for reasons that include industry mix, schooling, disability, and norms — not only sticker prices. The dashboard scatter’s rough panel correlation is near zero-to-mildly-negative. That is a warning label, not a causal claim: expensive care and high female LFP can coexist where wages, dual-earner norms, and public pre-K thicken; cheap care and low LFP can coexist where labor demand is thin.
-
-## What coincidence can and cannot mean
-
-Coincidence of rising daycare prices with falling or flat prime-age female LFP after 2019 is not what the national series show. Coincidence of accelerating daycare YoY after 2022 with a soft under-6 maternal plateau is closer to the data. Even there, identification is muddy. Remote and hybrid work, school reopenings, stimulus fade, immigration into care work, Head Start and state pre-K expansions, and partner earnings all move at once. Price is one margin; hours, quality, waitlists, and grandparent care are others.
-
-Real wage math still bites. A family facing another **5%** daycare print while their nominal raise lands near **3–4%** feels a squeeze even if the mother’s LFP status does not flip from in to out. Participation is a stock; hours and occupation are flows. The CPI series is silent on unmet need and on parents who never enter because care was never affordable enough to try.
-
-## Caveats and measurement edges
-
-- **CPI coverage.** Day care and preschool is an urban consumer price index item, not a census of every family child-care arrangement or informal care.
-- **State prices are not CBSA CPI.** Child Care Aware levels are survey and market-rate averages. They are metro proxies for the ladder and scatter, not the inflation path.
-- **LFP is not employment.** Participation includes jobseekers; employment-population ratios tell a related but distinct story (prime-age female EPOP also recovered strongly after 2020).
-- **Mothers series is annual CPS.** Small year-to-year moves (0.6 pp) should be read as direction plus sampling noise, not as a precise tax on care prices.
-- **No causal ID.** Cross-state scatters and national time series coincidence are descriptive. They do not isolate childcare prices from wages, housing, leave policy, or fertility timing.
-- **Composition.** Rising female LFP can coexist with stress for the subset of households that buy full-time infant care at tip-market prices.
-
-## Bottom line for desks
-
-If the question is whether post-2019 daycare inflation coincided with a stall in prime-age women’s labor-force participation, the BLS answer is no: prices rose, and the 25–54 female rate rose to about **77.9%**. If the question is whether care inflation remained hot after headline CPI cooled while mothers of children under 6 stopped gaining ground, the answer is closer to yes — a soft plateau around **68%**, still far below fathers and below mothers of school-age children, against daycare YoY stuck near **5%**. The dashboard is built to keep those two statements from collapsing into each other.
-
-Sources:
-[BLS CPI Childcare]: US Bureau of Labor Statistics — CPI for Day Care and Preschool, series CUUR0000SEEB03 (annual averages 2019–2024). https://data.bls.gov/timeseries/CUUR0000SEEB03
-[BLS CPS LFP]: US Bureau of Labor Statistics — CPS Labor Force Participation Rate, women 25–54, series LNS11300062 (76.0% in 2019 to record-era ~77.9% in 2024). https://data.bls.gov/timeseries/LNS11300062
-[BLS Families]: US Bureau of Labor Statistics — Employment Characteristics of Families news releases, Table 5 annual averages (mothers under 6: 66.4% in 2019 → 68.9% in 2023 → 68.3% in 2024 → 68.0% in 2025). https://www.bls.gov/news.release/famee.nr0.htm
-[CCAA 2024]: Child Care Aware of America — Child Care in America: 2024 Price & Supply (infant center-care medians: DC $24,252; MA $21,648; CA $19,836; MS $7,200). https://www.childcareaware.org/price-landscape24/`,
+**Corrected December 23, 2026:** an earlier version quoted wrong state prices and plotted them against a state participation measure that had no source. That chart has been removed.`,
   },
   {
     id: "electrician-and-plumber-age-cohorts-2026",
@@ -8109,80 +7629,57 @@ U.S. Census Bureau, [Building Permits Survey annual data](https://www.census.gov
     id: "us-cyber-insurance-premiums-vs-incurred-losses-2026",
     slug: "us-cyber-insurance-premiums-vs-incurred-losses-2026",
     title:
-      "Charted: US Cyber Premium Grew 157% While Estimated Incurred Losses Rose 88%",
+      "Charted: U.S. Cyber Insurers' Loss Ratio Rose to 53% in 2025",
     excerpt:
-      "NAIC domestic cyber DWP climbed from $2.75B (2020) to $7.08B (2024). Estimated incurred loss+DCC rose only ~88%. Loss ratio fell 67%→42%, then rebounded to 49% as rates softened — while IC3 still shows BEC, not ransomware $, as the multi-billion threat.",
+      "Losses took a bigger share of premium for a second year, though still less than in 2020 and 2021. Premium growth has largely stalled since 2022.",
     category: "Finance",
     themeId: "cyber-risk-markets",
     imageUrl:
-      "/images/finance-us-cyber-insurance-premiums-vs-incurred-losses-2026-hero.png",
+      "/images/finance-us-cyber-insurance-premiums-vs-incurred-losses-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic data-viz of a cyan cyber-insurance premium curve racing ahead of an amber incurred-loss line beside a subtle shield silhouette",
+      "Bar chart of the U.S. cyber insurance loss ratio from 2020 to 2025",
     publishedAt: "2026-08-23T22:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "us-cyber-insurance-premiums-vs-incurred-losses-2026",
     layout: "default",
-    content: `US cyber insurance wrote its way out of the 2020–21 loss spike — then stumbled into a different problem. Domestic direct written premium (DWP) reported to the NAIC rose from **$2.75 billion in 2020** to **$7.08 billion in 2024**, a **157%** climb. Over the same window, a desk estimate of incurred loss plus defense and cost containment (DCC) — the calendar-year loss ratio times same-year domestic DWP — rose from about **$1.85 billion to $3.47 billion**, or roughly **88%**. Premium grew faster than losses. The loss ratio that was **67% in 2020** bottomed near **42% in 2023** before climbing back to **49% in 2024** as rate softening and claim frequency caught up with the hard-market cushion.
+    content: `U.S. cyber insurers paid or set aside about **53 cents in losses and defense costs for each dollar of premium earned** in 2025, up from 49 in 2024 and still below the 67 of 2020 and 2021.
 
-That is the core chart in the dashboard: an indexed race (2020 = 100) between written premium and estimated incurred dollars, with toggles for domestic-only versus total market including alien surplus lines. The total book — domestic plus alien — peaked at **$9.84 billion in 2023** and fell to **$9.14 billion in 2024**, the first annual drop in the NAIC’s published series. Softening is no longer a rumor; it is in the statutory print.
+## Loss ratio
 
-## Premium outran losses through the hard market
+| Year | Loss ratio, % |
+| --- | ---: |
+| 2020 | 67 |
+| 2021 | 67 |
+| 2022 | 45 |
+| 2023 | 42 |
+| 2024 | 49 |
+| 2025 | 53 |
 
-The ransomware years punished underwriters before rate and underwriting controls caught up. Aon’s compilations of the NAIC Cyber Supplement put the industry calendar-year loss + DCC ratio at **67% in 2020** and **66% in 2021**. Then premium per policy exploded. Domestic DWP jumped **75% in 2021** and another **50% in 2022**, landing near **$7.26 billion**. The loss ratio collapsed to **45% in 2022** and **42% in 2023** — back to pre-spike territory.
+The loss ratio is incurred losses plus defense costs, divided by earned premium. It leaves out commissions and other expenses, so it is not a measure of profit.
 
-Indexed to 2020, domestic premium sits near **257** by 2024 while estimated incurred sits near **188**. The **~69 percentage-point** gap between those growth rates is the underwriting story of the cycle: more dollars of premium arrived faster than dollars of loss, even though absolute claims activity remained noisy. Absolute estimated incurred still rose — from roughly **$1.85B to $3.47B** — so this is not a “losses fell” narrative. It is a **premium raced ahead** narrative.
+## Premiums stopped growing fast
 
-Use the dashboard’s **Premium vs losses** panel in index mode first, then flip to dollar mode. The slope difference is the point; the 2023–24 flattening of premium is the warning.
+| Year | Direct premium written by U.S. insurers, US$ billions |
+| --- | ---: |
+| 2020 | 2.74 |
+| 2021 | 4.83 |
+| 2022 | 7.22 |
+| 2023 | 7.25 |
+| 2024 | 7.08 |
+| 2025 | about 7.5 |
 
-## Softening flipped the loss-ratio path in 2024
+Premiums at U.S.-domiciled insurers went from $2.74 billion in 2020 to $7.22 billion in 2022, then stayed close to that level. Counting surplus lines insurers based abroad, the 2025 total was about $9.5 billion, up 3.5% on 2024.
 
-Rate decreases earned into portfolios while claim frequency rose. Aon reads the 2024 NAIC file as a **seven-point** deterioration in the industry loss + DCC ratio, from **42% to 49%**. Domestic DWP slipped **2.3%** to **$7.08 billion**; policies in force were roughly flat; written premium per policy eased. Frequency and lower earned premium per policy outpaced severity relief. Broker commentary also points to large systemic events — CrowdStrike, Change Healthcare, CDK — that generated precautionary notifications even when ultimate incurred was uneven.
+## Reported cybercrime
 
-A **49%** loss + DCC ratio still leaves roughly **51 points** of room for expenses before a 100 combined ratio, which is why the line can look “still profitable” even as the direction of travel worsened. That cushion is thinner than 2023’s, and it sits on a market that is no longer growing. The **Loss ratio** panel pairs the path with 2024 closed-claim outcomes: about **9,941** claims closed with payment versus **28,555** closed without — frequency without payment is not free for insureds or for adjusters, but it is a reminder that reported claims and paid severity are different instruments.
+The FBI's Internet Crime Complaint Center recorded **$20.9 billion** in reported losses in 2025, including $3.0 billion from business email compromise. These are complaints from the public, not insurance claims, and the two should not be compared directly.
 
-## How concentrated is ransomware in the money?
+## Sources
 
-Ransomware still anchors severity for many cyber insurance portfolios, but the public IC3 ledger tells a different dollar story. In **2024**, the FBI’s Internet Crime Complaint Center logged **3,156** ransomware complaints and only about **$12.5 million** in *reported* ransomware losses — down from **$59.6 million** across **2,825** complaints in 2023. Those IC3 ransomware dollars exclude business interruption, remediation, legal, and most operational downtime. They are a lower bound on *reported ransom payments*, not a measure of insured cyber severity.
+Aon, [2024 U.S. cyber market update](https://www.aon.com/getmedia/e8087f7c-d1c0-4d15-af60-f4e3fb72bbe0/2024-US-Cyber-Market-Update.pdf) (2020 to 2024). Insurance Journal, [report on the NAIC's 2025 cyber insurance figures](https://www.insurancejournal.com/news/national/2026/10/27/890440.htm). Federal Bureau of Investigation, [2025 Internet Crime Report](https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf).
 
-Business email compromise (BEC) remains the multi-billion class. IC3 shows roughly **$2.7–3.0 billion** in BEC losses each year from 2022 through 2024 on about **21,000–22,000** complaints. Personal data breach losses jumped to about **$1.45 billion** in 2024. Total IC3 losses hit **$16.6 billion**, with cyber-enabled fraud dominating the stack. Toggle the **IC3 threat $** panel across years: ransomware complaints trend up; ransomware *reported dollars* do not; BEC stays the thick bar.
-
-For insurance claim mix, NAIC does not publish a clean ransomware share of incurred. The dashboard’s **Claim drivers** radial is therefore a **desk estimate** of severity contribution — ransomware plus business interruption still near half, with funds-transfer/BEC, privacy/third-party, and other first-party costs filling the rest. Treat that mix as directional. Third-party claims as a share of reported cyber claims rose toward **~25% in 2024**, which lengthens development and can lift incurred relative to paid even when ransom checks shrink.
-
-## Policy structure: primary dollars, endorsement counts
-
-The 2024 Cyber Supplement’s primary / excess / endorsement split clarifies where premium lives. **Primary** takes about **65%** of DWP, **excess** about **31%**, and **endorsement** about **4%** — even though endorsement policies are numerous. Excess books close claims more slowly (**~77%** closure rate versus **~92%** for endorsement), which matches the intuition that tower losses are messier and stickier. The **Policy stack** panel shows both the premium donut and the closure-rate bars; do not confuse policy count leadership with premium leadership.
-
-Alien surplus lines still matter for market size. The total US cyber print including alien writers was about **$9.14 billion in 2024**, down **7%** from **$9.84 billion**. Domestic-only series understate capacity and can mis-time the peak. Keep the premium-scope toggle honest when you brief a board that buys both admitted and non-admitted paper.
-
-## Reading the hard→soft scatter
-
-Plot domestic DWP year-over-year growth against the loss ratio and the cycle geometry appears. **2021** and **2022** sit far to the right: huge premium growth with improving ratios. **2023** hugs the vertical axis with a still-low ratio. **2024** drifts left (negative growth) and up (higher ratio). That is the soft-market signature in two dimensions. The **Hard→soft** scatter is built for that briefing slide — not for predicting next year’s combined ratio, which also needs expense, reinsurance, and catastrophe-event assumptions the Cyber Supplement does not fully supply.
-
-| Year | Domestic DWP ($B) | Total DWP incl. alien ($B) | Loss + DCC ratio | Est. incurred ($B) |
-| --- | ---: | ---: | ---: | ---: |
-| 2020 | 2.75 | 4.07 | 67% | 1.85 |
-| 2021 | 4.83 | 6.54 | 66% | 3.19 |
-| 2022 | 7.26 | 9.69 | 45% | 3.27 |
-| 2023 | 7.25 | 9.84 | 42% | 3.04 |
-| 2024 | 7.08 | 9.14 | 49% | 3.47 |
-
-Estimated incurred = disclosed loss + DCC ratio × same-year domestic DWP. It is a proxy, not a statutory incurred total, and it inherits calendar-year reserve noise.
-
-## Caveats and how not to over-read the print
-
-- **Calendar year ≠ accident year.** Loss ratios mix current accident activity with prior-year reserve changes. A rising paid-to-incurred ratio in 2024 can mean both more cash payments and reserve release, not a single clean severity story.
-- **Written ≠ earned.** Softening rates hit earned premium with a lag; 2024’s ratio already reflects some of that lag, and 2025 will inherit more.
-- **Package / endorsement reporting gaps.** Historically, package incurred reporting was thinner on IBNR than standalone; the 2024 move to primary/excess/endorsement improves clarity but breaks some long series.
-- **IC3 ransomware $ ≠ insured ransomware severity.** Underreporting, field-office channels, and excluded BI/remediation make IC3 ransom dollars a floor. Concentration in *insurance* severity can remain high while IC3 $ falls.
-- **BEC coverage form risk.** Large BEC losses often sit on crime / social-engineering forms rather than cyber towers; comparing IC3 BEC billions to cyber DWP without form mapping overstates cyber-insurer exposure.
-- **Desk-estimated claim-driver mix.** The severity radial is not a NAIC table. Do not cite it as a regulatory statistic.
-- **Catastrophe clustering.** A handful of systemic events can move industry results without rewriting the long-run ransomware frequency trend.
-
-## What desks should take from the 2020–24 print
-
-If the question is whether cyber written premium grew faster than incurred losses through the hard market, the NAIC-plus-Aon answer is **yes**: roughly **+157%** premium versus about **+88%** estimated incurred from 2020 to 2024, with the loss ratio improving by **25 points** into 2023 before giving back **7 points** in 2024. If the question is whether losses are “concentrated in ransomware,” separate the lenses. On **IC3 dollars**, concentration sits in fraud and BEC, not in the tiny ransomware payment line. On **insurance severity**, ransomware plus business interruption remains the working assumption for first-party towers — but it is an assumption that needs claims audits, not IC3 alone.
-
-The actionable briefing is therefore three numbers and one caveat: **$7.08B** domestic DWP, **49%** loss + DCC, **$2.77B** IC3 BEC losses — and the reminder that ransomware’s economic footprint is still mostly off the IC3 loss table. Watch earned-premium per policy and third-party claim share next; those are the quiet ways a soft market turns a 49% year into something uglier without a headline ransomware spike.`,
+**Updated and corrected December 23, 2026:** the post now includes 2025. An earlier version showed dollar amounts of incurred losses that nobody publishes, worked out by multiplying two figures with different bases, and built its headline on them.`,
   },
   {
     id: "us-counties-with-no-local-news-outlet-2026",
@@ -8534,92 +8031,62 @@ RentCafe, [office-to-apartment conversions, 2026](https://www.rentcafe.com/blog/
     id: "institutional-share-of-single-family-rentals-2026",
     slug: "institutional-share-of-single-family-rentals-2026",
     title:
-      "Charted: Atlanta Holds 27.9% of Single-Family Rentals Under Institutional Owners",
+      "Charted: Large Investors Held a Quarter of Atlanta's Single-Family Rentals, but About 3% Nationally",
     excerpt:
-      "John Burns puts Atlanta at 27.9% of SFR stock for operators with 100+ homes — about 4× the national average under that cut. GAO’s stricter ≥5,000-home panel still shows Jacksonville at 22% of SFR in 2024, while tip ZIPs in Henry County clear an estimated 40%+ local share.",
+      "Owners of more than 1,000 homes are concentrated in a handful of Sun Belt metros, according to a 2022 estimate from the Government Accountability Office.",
     category: "Real Estate",
     themeId: "institutional-landlords",
     imageUrl:
-      "/images/real-estate-institutional-share-of-single-family-rentals-2026-hero.png",
+      "/images/real-estate-institutional-share-of-single-family-rentals-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic data-viz of suburban house parcels consolidating into institutional ownership blocks with a glowing 27.9% Atlanta SFR share callout",
+      "Bar chart of large investors' share of single-family rentals by metro area",
     publishedAt: "2026-08-23T17:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "institutional-share-of-single-family-rentals-2026",
     layout: "default",
-    content: `Twenty-eight percent. That is how much of Atlanta’s single-family rental stock now sits with operators owning a hundred or more homes — a number your block used to associate with apartment towers, not the house next door. Single-family rentals used to be a mom-and-pop asset class. They still mostly are — until you zoom into the Sun Belt metros where deed records, investor mailing addresses, and portfolio operators pile up. The desk question is not whether institutions “own housing.” It is **what share of the single-family rental stock** they hold in each metro, and **which ZIP codes tip highest** once you leave the MSA average behind.
+    content: `Investors owning more than 1,000 homes held an estimated **25% of single-family rental homes in the Atlanta area** as of 2022. Across the whole country, their share was about **3%**.
 
-John Burns Research and Consulting’s July 2025 metro cut — entities owning **100 or more** properties — puts **Atlanta at 27.9%** of single-family rental stock [JBREC Jul 2025]. That is roughly **four times** the national average under the same threshold (~**7%**). The Government Accountability Office’s stricter 2024 panel — operators with **≥5,000** homes nationwide and holdings in **≥5** metros — still shows **Jacksonville at 22%** of SFR, **Phoenix at 13%**, and **Dallas at 9%**, while **Seattle** sits near **4%**. Those are not competing headlines; they are different nets cast over the same neighborhoods.
+## Where large investors are concentrated
 
-The interactive dashboard above toggles **Metro shares**, **2018–24 path**, **ZIP tips**, **Operators**, and **Definitions**. Filter metros by owner cut (JB ≥100 / GAO ≥1k / GAO ≥5k); highlight one metro on the GAO path; sort tip ZIPs by share, year built, or three-bedroom density. Check your own block before you check the national average.
+| Metro area | Share of single-family rentals held by owners of over 1,000 homes, 2022 |
+| --- | ---: |
+| Atlanta | 25% |
+| Jacksonville | 21% |
+| Charlotte | 18% |
+| Tampa | 15% |
+| Phoenix | 14% |
+| Orlando | 13% |
+| Raleigh | 13% |
+| Indianapolis | 12% |
+| Memphis | 11% |
+| Nashville | 11% |
+| Las Vegas | 10% |
+| Birmingham | 10% |
+| Seattle | 9% |
+| Dallas | 7% |
+| Houston | 7% |
+| Kansas City | 6% |
+| Cincinnati | 5% |
+| Miami | 5% |
+| St. Louis | 4% |
+| Columbus | 2% |
 
-## Atlanta is the tip of the SFR ownership map
+These estimates are from the U.S. Government Accountability Office (GAO), using Urban Institute data. They cover selected areas, not every metro.
 
-Atlanta’s **27.9%** figure is the cleanest top-metro print in the mid-2020s public desk literature under a mid-size institutional cut. It sits above Charlotte’s **18.3%** and Tampa’s **15.3%** on GAO’s earlier **≥1,000-home** 2022 table, and above Jacksonville’s **22%** on the stricter **≥5,000-home** 2024 panel — even though those comparisons are imperfect. The directional story survives the definition hop: Southeast build-for-rent and bulk-buy corridors concentrate ownership in a way coastal gateway metros do not.
+## The definition changes the number
 
-AEI-style cuts that measure institutional ownership as a share of **all** single-family homes — not just rentals — compress Atlanta toward the low single digits (around **4%** in one widely cited metro print). That is not a contradiction. Single-family rentals are a minority of the housing stock; institutions are a minority of that minority. A **4%** all-SF print and a **28%** SFR print can describe the same metro on the same weekend.
+A lower threshold counts more owners. John Burns Research and Consulting, as cited by the Georgia Public Policy Foundation, put the Atlanta share for owners of **100 or more** homes at **27.9%**. GAO notes that there is no consistent definition of an institutional investor.
 
-| Metro | SFR institutional share | Owner cut | As-of | All-SF share (desk) |
-| --- | ---: | --- | --- | ---: |
-| Atlanta | **27.9%** | JB ≥100 | Jul 2025 | ~4.2% |
-| Jacksonville | **22%** | GAO ≥5,000 | 2024 | ~3% |
-| Charlotte | **18.3%** | GAO ≥1,000 | 2022 | ~2.8% |
-| Tampa | **15.3%** | GAO ≥1,000 | 2022 | ~2.4% |
-| Phoenix | **13%** | GAO ≥5,000 | 2024 | ~3% |
-| Dallas–Fort Worth | **9%** | GAO ≥5,000 | 2024 | ~2.5% |
-| Seattle | **4%** | GAO ≥5,000 | 2024 | <1% |
+## What the figure is a share of
 
-Read the table as a **definition-aware ladder**, not a single ranked league. Atlanta’s top row uses the widest institutional net in this post; Seattle’s bottom row uses the strictest.
+These are shares of **single-family homes that are rented**, not of all homes. Most single-family homes are lived in by their owners, so the share of all homes is much smaller.
 
-## Definitions decide whether the market looks “captured”
+## Sources
 
-Three thresholds dominate public reporting:
+GAO, [highlights of report GAO-24-106643](https://www.manufacturedhomepronews.com/wp-content/uploads/2025/03/gao-24-106643-highlightsRentalHousingMarketPercentageOwnedbyInstitutionalInvestors1PagePDF-MHProNews.pdf) (copy hosted by a trade news site). Congressional Research Service, [report R49015](https://www.everycrsreport.com/reports/R49015.html). Georgia Public Policy Foundation, [institutional investors and housing affordability in metro Atlanta](https://www.georgiapolicy.org/publications/institutional-investors-and-housing-affordability-in-metro-atlanta/).
 
-1. **John Burns ≥100 properties** — mid-size and large operators. National SFR share near **7%**; Atlanta **27.9%**.
-2. **GAO ≥1,000 homes** — large institutional. Top-20 MSA aggregate SFR share **10.7%** in 2022; Atlanta **25.0%**, Jacksonville **20.5%**, Charlotte **18.3%**.
-3. **GAO ≥5,000 homes + multi-metro** — mega operators only. Six-metro 2024 SFR shares from **4%** (Seattle) to **22%** (Jacksonville); all-SF shares stay **≤3%**.
-
-Census Rental Housing Finance Survey (RHFS) structure data reinforce the background fact that most rental units nationally still sit with smaller landlords — which is why metro SFR *institutional* shares in the teens and twenties remain newsworthy rather than universal. CoreLogic-style investor purchase shares during 2021–2022 acquisition waves often ran higher than *stock* ownership shares; flow and stock are different objects. This post is a **stock** piece: who owns the rental house today, not who won yesterday’s closing.
-
-## Jacksonville’s path shows how fast a share can move
-
-GAO’s six-metro panel (Cincinnati, Dallas, Jacksonville, Nashville, Phoenix, Seattle) is the best public time series for a consistent mega-operator definition. Jacksonville’s institutional SFR share rose from about **7% in 2018** to **22% in 2024** [GAO 2025]. Phoenix and Dallas hold more absolute investor homes — roughly **30,000** each in 2024 — but their larger rental bases keep *shares* lower (**13%** and **9%**). Seattle barely moves above **4%**. The largest year-to-year increases clustered in **2021–2023**; 2024 prints cooled even as absolute counts stayed elevated.
-
-That path matters for policy desks that only watch national averages. A national all-SF institutional share near **1–3%** can coexist with a Jacksonville SFR share above **20%**. Averaging washes out the local rent roll.
-
-## ZIP tips beat metro averages
-
-Every neighborhood has its own ledger, and the metro average does not read it. Metro percentages understate neighborhood concentration. Desk estimates built from county deed patterns and investor-share overlays put several Atlanta-area ZIPs — notably **30228 (Hampton / Henry County)** and **30281 (Stockbridge)** — near **38–41%** of local SFR stock under institutional mailing and portfolio markers. Jacksonville’s **32256**, Phoenix’s **85048**, Charlotte’s **28269**, and Tampa’s **33647** clear the high twenties to mid-thirties on the same estimated lens.
-
-These ZIP tips share a product recipe: three-bedroom homes built mostly **1995–2005**, cul-de-sac density that fits remote property management, and price bands that cleared institutional underwriting during the low-rate acquisition window. They are not downtown condos and not the most expensive suburbs. They are the **manageable middle** of the single-family stock — which is exactly where portfolio operators scale.
-
-Treat ZIP shares as **estimated**, not as a Census RHFS microdata release. Deed-record investor flags misclassify trusts, LLCs, and overlapping entities; confidence labels in the dashboard exist for a reason.
-
-## Operators are concentrated even when metros look diffuse
-
-Invitation Homes, Progress Residential, American Homes 4 Rent, FirstKey, Tricon, and Amherst-scale vehicles still account for a large slice of the *recognized* institutional SFR brand landscape — on the order of tens of thousands of homes each in carried tallies. Their tip metros overlap the share map: Atlanta, Phoenix, Tampa, Charlotte, Dallas, Jacksonville. A metro can show a high institutional *share* with a short operator list, or a moderate share with many mid-size funds. The dashboard’s operator ladder is a scale sketch, not a complete ownership census.
-
-RHFS and GAO both remind readers that “institutional” is a threshold, not a moral category. A 120-home regional operator and a publicly traded REIT both clear some nets and miss others. For renters, the lived difference is lease software, renewal pricing, and maintenance SLAs — not the footnote that defined the chart.
-
-## Caveats and how not to misuse the chart
-
-- **Denominator risk.** Share of *all single-family homes* ≠ share of *single-family rentals* ≠ share of *recent purchases*. Mixing them invents fake disagreement.
-- **Threshold risk.** Atlanta **27.9%** (JB ≥100) is not comparable 1:1 to Jacksonville **22%** (GAO ≥5,000). Always read the cut.
-- **Vintage risk.** GAO ≥1,000 figures are **2022**; GAO ≥5,000 paths end **2024**; JB Atlanta tip is **Jul 2025**. Markets moved.
-- **ZIP estimation risk.** Tip ZIPs are desk estimates from deed / investor-share patterns, not a single disclosed ZIP census.
-- **Not a rent-control brief.** Higher institutional shares correlate with professionalized leasing; they do not, by themselves, prove a metro-wide rent spike attributable only to institutions.
-- **Coverage.** This panel emphasizes Sun Belt and GAO sample metros. Midwest and coastal gateways with thin mega-operator footprints will look “low” even when small landlords dominate rentals.
-
-## What the map says for 2026 desks
-
-If the question is “who owns America’s houses?”, the honest answer remains: mostly households and small landlords. If the question is “where does institutional capital already control a meaningful slice of the *single-family rental* stock?”, the answer is geographic and definitional: **Atlanta near 28% under a ≥100-property cut**, **Jacksonville near 22% under a ≥5,000-home cut**, and **selected ZIPs above 35–40%** on estimated local shares. The dashboard is built so those statements stay attached to their nets.
-
-For acquisition and policy work, the actionable cut is the ZIP tip overlay on top of the metro ladder — not a single national percentage repeated without a denominator. The newsletter will keep printing the block-level numbers; that is where the neighborhood actually lives.
-
-Sources:
-[JBREC Jul 2025]: John Burns Research & Consulting (via Georgia Public Policy Foundation) — SFR institutional ownership by metro, July 2025 cut (100+ properties). https://www.georgiapolicy.org/publications/institutional-investors-and-housing-affordability-in-metro-atlanta/
-[GAO 2025]: US Government Accountability Office / Urban Institute — large-institution single-family rental ownership panel (≥1,000 and ≥5,000 homes), 2022–2024. https://www.gao.gov
-[CRS R49015]: Congressional Research Service — Institutional Investors and Single-Family Housing: In Brief. https://www.congress.gov/crs-product/R49015`,
+**Corrected December 23, 2026:** an earlier version showed a ZIP code chart and a year-by-year path that we could not find in any source, and gave a national share of 10.7%.`,
   },
   {
     id: "trucking-spot-rates-versus-carrier-exits-2026",
@@ -9055,141 +8522,128 @@ These figures describe operations. They do not show what shippers paid.
     id: "ogallala-aquifer-saturated-thickness-decline-2026",
     slug: "ogallala-aquifer-saturated-thickness-decline-2026",
     title:
-      "Charted: Ogallala Saturated Thickness — Which Counties Are Mining Fastest, and How Many Years Remain?",
+      "Charted: The Ogallala Aquifer's Water Level Has Fallen 44 Feet in Texas and 16.5 Feet Overall",
     excerpt:
-      "USGS puts High Plains area-weighted water levels −16.5 ft since predevelopment — Texas −44.1 ft. In a mining panel, Hale County, TX is losing ~2.4 ft/yr with roughly 12 years to a 30-ft high-capacity floor.",
+      "Between about 1950 and 2019 the aquifer lost 286.4 million acre-feet of water, and Texas accounted for about 59% of the net loss.",
     category: "Global Systems",
     themeId: "freshwater-basins",
     imageUrl:
-      "/images/global-systems-ogallala-aquifer-saturated-thickness-decline-2026-hero.png",
+      "/images/global-systems-ogallala-aquifer-saturated-thickness-decline-2026-v2-hero.png",
     imageAlt:
-      "Dark navy data-journalism hero of High Plains aquifer cross-section with amber-crimson shrinking saturated-thickness wedge and cyan water table",
+      "Bar chart of the change in Ogallala aquifer water levels by state",
     publishedAt: "2026-08-23T12:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "ogallala-aquifer-saturated-thickness-decline-2026",
     layout: "default",
-    content: `The High Plains aquifer — the Ogallala system in public shorthand — still holds about **2.91 billion acre-feet** of recoverable water. That sounds infinite until you price the stack the way irrigators experience it: **feet of saturated thickness** above the base of the aquifer, drained at **feet per year**. USGS Scientific Investigations Report 2023–5143 puts the **area-weighted** water-level change from predevelopment (~1950) to 2019 at **−16.5 ft** across 111.8 million acres in eight states. Texas alone averages **−44.1 ft**. Kansas averages **−27.3 ft**. Nebraska averages **−0.4 ft**. The same aquifer hosts both a multi-decade mining belt and a near-stable northern shelf.
+    content: `Water levels in the High Plains aquifer, often called the Ogallala, fell by an average of **44.1 feet in Texas** between about 1950 and 2019. The average fall across the whole aquifer was **16.5 feet**.
 
-The dashboard above is built for that geography. Toggle **County decline** for composite ft/yr rates, **Years to floor** for a 30-ft high-capacity lifetime, **Mining scatter** for decline versus years (bubble size ≈ irrigated acres), **State ledger** for the USGS state table and thickness-loss bands, and **Era path** for the cumulative area-weighted decline to the 2019 endpoint.
+## Change in water level by state
 
-## What saturated thickness actually measures
+| State | Average change in water level, feet, about 1950 to 2019 |
+| --- | ---: |
+| Texas | -44.1 |
+| Kansas | -27.3 |
+| New Mexico | -19.1 |
+| Oklahoma | -14.2 |
+| Colorado | -14.0 |
+| Wyoming | -0.8 |
+| Nebraska | -0.4 |
+| South Dakota | 0.5 |
 
-Saturated thickness is the vertical distance from the water table to the base of the aquifer. USGS HA 730 and Gutentag and others (1984) framed the High Plains as an unconfined system whose thickness ranges from essentially zero in discontinuous patches to roughly **1,200 ft** in the thickest Nebraska settings. A large water-level decline in a thick stack is a different economic event than the same decline where only **50–80 ft** remain. That is why percent change in saturated thickness (SIR 2023–5143 figure 3) is not a redundant map of water-level change: a modest foot-drop can erase half the usable column where the predevelopment stack was thin.
+These are area-weighted averages over each state's part of the aquifer, leaving out areas where there is little or no water-bearing thickness. Averages hide much larger local declines and some local rises.
 
-High-capacity irrigation wells do not run usefully to zero. Kansas Geological Survey usable-lifetime maps treat roughly **30 ft** of remaining saturated thickness as the practical floor for large-volume pumping. The years-to-floor math in this post follows that convention: **(remaining sat − 30) ÷ recent decline rate**. It is a linear projection, not a hydrogeologic simulation — and it is the right first cut for asking which counties are on a short clock.
+## Water lost from storage
 
-## The state ledger: Texas and Kansas carry the storage loss
+| State | Change in recoverable water, million acre-feet |
+| --- | ---: |
+| Texas | -169.6 |
+| Kansas | -72.0 |
+| Colorado | -18.3 |
+| Oklahoma | -12.1 |
+| New Mexico | -11.4 |
+| Nebraska | -2.7 |
+| Wyoming | -0.5 |
+| South Dakota | 0.2 |
 
-From predevelopment to 2019, recoverable storage in the High Plains fell by about **286.4 million acre-feet** — roughly a **10%** decline from the predevelopment inventory. Texas accounts for **−169.6 Macre-ft** of that loss; Kansas for **−72.0**. Nebraska's long-run storage change is only **−2.7 Macre-ft**, and from 2017 to 2019 Nebraska **gained** **4.3 Macre-ft** while Texas lost another **2.7**. The two-year map is not a reprieve for the southern mining belt; it is a reminder that wet years and northern recharge can move the aquifer-wide average even while Panhandle and southwest Kansas wells keep digging.
+The aquifer held about 2.91 billion acre-feet in 2019, **286.4 million acre-feet less** than around 1950. Texas accounted for about 59% of that net loss.
 
-Area-weighted averages also hide the extremes. Individual wells in the USGS comparison show declines as large as **265 ft** in Texas and rises as large as **86 ft** in Nebraska. About **12%** of the aquifer area (excluding little-or-no saturated thickness) has seen water-level declines of **50 ft or more**. About **5.7%** of the area has lost **half or more** of its predevelopment saturated thickness. Those are the patches that set land markets, well-deepening costs, and local groundwater rules — not the eight-state mean.
+## What we do not show
 
-## County mining: who is draining fastest
+This post does not estimate how many years of water any county has left. That depends on local thickness, pumping and recharge, and we have not checked county-level data.
 
-County-scale rates are where the policy argument lives. The panel in the dashboard is a **desk composite**: recent decline rates consistent with published southwest Kansas / southern High Plains ranges, joined to representative remaining saturated thickness. It is not a substitute for section-level KGS or TWDB well networks — and it is enough to rank the mining front.
+## Sources
 
-On that panel, **Hale County, Texas** leads at about **2.4 ft/yr** with roughly **58 ft** remaining — about **12 years** to a 30-ft floor if the rate holds. **Lamb** (~2.1 ft/yr), **Haskell, Kansas** (~2.2), **Parmer** (~2.0), and **Grant, Kansas** (~2.0) sit in the same multi-foot class. **Finney County**, long among Kansas's heaviest groundwater users, lands near **1.9 ft/yr** with a thicker remaining stack (~110 ft) and a longer — but still finite — clock. **Thomas County** in northwest Kansas shows the GMD 4 pattern: slower decline (~0.7 ft/yr) against a still-usable column. **Holt County, Nebraska** is near-stable (~0.15 ft/yr) on a thick northern stack — the opposite problem from Hale.
+U.S. Geological Survey, [Water-level and storage changes in the High Plains aquifer, predevelopment to 2019 and 2017 to 2019, Scientific Investigations Report 2023-5143](https://pubs.usgs.gov/sir/2023/5143/sir20235143.pdf).
 
-Sort the same panel by irrigated acres and the ranking shifts toward large cotton and feed-grain counties; sort by years-to-floor and the thin southern stacks jump to the front even when absolute remaining feet look similar. Decline rate without thickness is incomplete. Thickness without rate is a museum label.
-
-## Kansas GMDs: three districts, three clocks
-
-Kansas Geological Survey Technical Series 25 (2023) compresses the Ogallala region of Kansas into groundwater management districts with blunt averages. **GMD 3** (southwest) shows about **101 ft** of average decline since predevelopment, **142 ft** remaining, and a **1.8 ft/yr** average annual decline over 1996–2022 — a long runway that is still being spent fast. **GMD 1** (west-central) is the short stack: about **32 ft** remaining after losing roughly **61%** of original thickness, even though its long-run rate (~0.6 ft/yr) is slower than GMD 3. **GMD 4** (northwest) sits in between: **~75 ft** remaining, **~0.5 ft/yr**, and a **25%** thickness loss. District averages smooth over section-scale hotspots — the CRP literature and KGS maps both show pockets inside Finney, Haskell, and neighbors that exceed **2 ft/yr** — but the GMD trio is the right state-policy frame: programmed depletion is not one Kansas story.
-
-## Irrigation demand still sits on the mined stack
-
-USGS / USDA inventories put irrigated acreage overlying the High Plains aquifer near **14.8 million acres** in 2017 — about **14%** of the aquifer area excluding little-or-no saturated thickness. Groundwater remains the dominant irrigation source on most of that footprint; roughly **95%** of High Plains groundwater withdrawals in 2015 were for irrigation. Withdrawals have fallen from the peak era (on the order of **19 Macre-ft** around 2000 toward about **13 Macre-ft** in 2015 in national water-use estimates), yet water levels in the southern and central mining belts keep falling because recharge is small relative to pumping where precipitation is low and the unsaturated zone is deep.
-
-That is the saturated-thickness punchline. Efficiency gains and acreage shifts can slow the **rate**, but they do not rewrite the **column**. A county losing **2 ft/yr** on **60 ft** remaining is not rescued by a 10% cut in application rate unless the cut is sustained and large enough to change the trend — and even then the arithmetic only buys decades, not a new aquifer.
-
-## Caveats the linear clock does not erase
-
-Years-to-floor is a planning lens, not a prophecy. Decline rates vary by wet and dry years; 2017–2019 shows aquifer-wide average rise even as Texas kept falling. Specific yield varies spatially; recoverable storage is not simply saturated thickness times area. Wells can fail economically before the 30-ft convention, or keep limping past it at lower yields. County means hide north–south splits inside the same county (Finney is the textbook case). Predevelopment dates differ by locale. Management rules — allocations, LEMA-style cuts, district caps — can change the slope. None of those caveats flatten the ranking: the southern High Plains and southwest Kansas are mining the column on a shorter clock than the northern shelf, and the USGS state ledger already says so in area-weighted feet and million acre-feet of storage.
-
-| County (panel) | State | Decline (ft/yr) | Remaining sat (ft) | Years to 30-ft floor |
-| --- | --- | ---: | ---: | ---: |
-| Hale | TX | 2.4 | 58 | ~12 |
-| Haskell | KS | 2.2 | 95 | ~30 |
-| Lamb | TX | 2.1 | 62 | ~15 |
-| Grant | KS | 2.0 | 105 | ~38 |
-| Parmer | TX | 2.0 | 85 | ~28 |
-| Finney | KS | 1.9 | 110 | ~42 |
-| Lubbock | TX | 1.9 | 70 | ~21 |
-| Curry | NM | 1.7 | 75 | ~26 |
-| Yuma | CO | 1.1 | 120 | ~82 |
-| Thomas | KS | 0.7 | 90 | ~86 |
-| Chase | NE | 0.6 | 180 | ~250 |
-| Holt | NE | 0.15 | 280 | near-stable |
-
-Sources: USGS SIR 2023–5143 (McGuire and Strauch) area-weighted water-level and storage changes; USGS HA 730 / Gutentag and others (1984) saturated-thickness framework; Kansas Geological Survey Technical Series 25 (2023) GMD averages; KGS usable-lifetime 30-ft floor convention; USDA / USGS irrigated-acreage context. County rates and remaining thickness are analytical composites for ranking — not well-level forecasts.`,
+**Rewritten December 23, 2026:** an earlier version gave county-by-county decline rates and years of water remaining that had no source. They have been removed.`,
   },
   {
     id: "veterinary-antibiotic-sales-vs-human-use-2026",
     slug: "veterinary-antibiotic-sales-vs-human-use-2026",
     title:
-      "Charted: Livestock Antibiotics Still Dominate Tonnes — Europe's Biomass Ruler Flips the Story",
+      "Charted: In the EU, People Now Use More Antibiotics Than Farm Animals, Kilo for Kilo",
     excerpt:
-      "FDA livestock sales of medically important antibiotics were 6,100 tonnes in 2023; China's 2020 food-animal ledger cleared ~32,800 tonnes. On JIACRA's shared mg/kg biomass ruler, though, EU/EEA humans sat at 125.0 versus 92.6 in food animals — mg/PCU and DDD are not interchangeable scoreboards.",
+      "Europe's 2024 figures were 137.6 mg per kg for people and 89.2 for food animals. U.S. farm antibiotic sales rose 16% the same year.",
     category: "Global Systems",
     themeId: "antimicrobial-resistance",
     imageUrl:
-      "/images/global-systems-veterinary-antibiotic-sales-vs-human-use-2026-hero.png",
+      "/images/global-systems-veterinary-antibiotic-sales-vs-human-use-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic illustration of livestock silhouettes and antibiotic capsules facing a human medical dose icon across conflicting measurement scales",
+      "Bar chart comparing EU antimicrobial use in people and food animals",
     publishedAt: "2026-08-23T14:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "veterinary-antibiotic-sales-vs-human-use-2026",
     layout: "default",
-    content: `Ask how livestock antibiotic tonnage compares with human consumption and you will get three honest answers that refuse to collapse into one ranking. In absolute mass, the largest food-animal systems still move thousands of tonnes of active ingredient each year — China's 2020 national food-animal ledger alone reported about **32,776 tonnes**, and the U.S. Food and Drug Administration's Center for Veterinary Medicine logged **6,100 tonnes** of *medically important* antimicrobials sold for food-producing animals in 2023. On a shared biomass ruler inside Europe, however, the Joint Interagency Antimicrobial Consumption and Resistance Analysis (JIACRA IV) put **human** antimicrobial consumption at **125.0 mg per kg of estimated biomass** in 2021 against **92.6 mg/kg** in food-producing animals. And on the human clinical side, ECDC's ESAC-Net still speaks in **defined daily doses (DDD) per 1,000 inhabitants per day** — **20.0** for the EU population-weighted total in 2023 — a unit that does not convert to livestock milligrams without a full Anatomical Therapeutic Chemical (ATC) mass bridge.
+    content: `In the European Union in 2024, people consumed **137.6 milligrams** of antimicrobials for each kilogram of body weight, and food-producing animals **89.2 milligrams**. Measured this way, the human rate is now the higher one.
 
-The dashboard above is built for that collision. Toggle **Absolute tonnes**, **Intensity ladder**, **EU animal × human**, **EU PCU & US path**, and **US species mix**. Dim estimated bars when you want only disclosed national ledgers. The point is not to crown a single "worst" sector; it is to show which ruler you are holding before you write the headline.
+## Why measure per kilogram
 
-## Absolute tonnes still favour the livestock ledger
+Farm animals together weigh far more than people, so total tonnes mostly reflect how many animals there are. Dividing by estimated body weight puts the two on a comparable footing. The figures come from a joint report by three European agencies.
 
-Mass is the blunt instrument. Mulchandani and colleagues (PLOS Global Public Health, 2023) modelled global antimicrobial use in cattle, sheep, pigs, and chickens at roughly **99,500 tonnes** in 2020, with China, Brazil, India, the United States, and Australia together near **58%** of that total. China's disclosed food-animal figure (~32,800 tonnes in 2020) is in a different league from the European Union's mandatory-scope antibacterial veterinary medicinal product sales of about **4,381 tonnes** in 2023 (ESUAvet). The United States sits in between on the medically important slice: **6,100 tonnes** in 2023, down **37%** from the 2015 peak, with swine (~44%) and cattle (~41%) dominating species attribution.
+| User, EU, 2024 | mg per kg of estimated biomass |
+| --- | ---: |
+| People | 137.6 |
+| Food animals | 89.2 |
 
-Brazil, India, and Australia appear in the absolute-tonnes panel as **modelled** bars. They rank among Mulchandani's top five consumers, but they do not publish the kind of open, annual sales ledger the FDA and EMA do. Treat those bars as order-of-magnitude placements calibrated to WOAH regional intensity — not as customs receipts.
+## Europe's trend for animals
 
-WOAH's ninth ANIMUSE report, focused on 2022, estimated **70,648 tonnes** reported by 107 participants and an adjusted upper bound near **74,035 tonnes** after coverage corrections. That is lower than Mulchandani's 2020 global model, partly because WOAH does not freely extrapolate every non-respondent and partly because Chinese AMU fell sharply earlier in the last decade before plateauing. Different scopes, different years, different missing-data strategies — the tonnes panel is a ranking of large producers, not a reconciled global census.
+| Year | Sales for farmed animals, mg/PCU |
+| --- | ---: |
+| 2018 | 118.3 |
+| 2019 | 95.6 |
+| 2020 | 101.5 |
+| 2021 | 96.9 |
+| 2022 | 84.8 |
+| 2023 | 85.9 |
+| 2024 | 89.9 |
+| 2025 | 96.5 |
 
-## mg/PCU is not mg/kg, and neither is a DDD
+PCU, or population correction unit, is the older European measure of animal weight. The EU aims for 59.2 mg/PCU by 2030. In the newer per-kilogram measure, 2025 sales were 49.0 mg/kg, up 6.1% from 2024.
 
-Europe's Farm-to-Fork antimicrobial sales target still tracks **milligrams per population correction unit (mg/PCU)** using the legacy ESVAC biomass recipe. The 2018 reference sits at **118.3 mg/PCU**; the 2030 aspiration is **59.2 mg/PCU**. Aggregated EU sales were **88.5 mg/PCU** in 2023 and **89.6 mg/PCU** in 2024 — roughly halfway to the cut on the 2018 baseline, but rising for a second consecutive year after a 2022 low watermark.
+## The United States counts tonnes
 
-Since mandatory ESUAvet reporting, EMA also publishes **mg per kilogram of animal biomass** under a *different* biomass guideline. EU aggregated sales were **45.1 mg/kg** in 2023 and **46.1 mg/kg** in 2024. Those numbers look "better" than the PCU series only because the denominator is larger and constructed differently. EMA is explicit: ESUAvet mg/kg is **not directly comparable** with historical ESVAC mg/PCU.
+| Year | Medically important antimicrobials sold for food animals, tonnes |
+| --- | ---: |
+| 2015 | 9,703 |
+| 2016 | 8,356 |
+| 2017 | 5,559 |
+| 2018 | 6,032 |
+| 2019 | 6,189 |
+| 2020 | 6,002 |
+| 2021 | 5,990 |
+| 2022 | 6,246 |
+| 2023 | 6,128 |
+| 2024 | 7,097 |
 
-Human surveillance refuses the livestock vocabulary. ESAC-Net's primary indicator is **DDD per 1,000 inhabitants per day** for ATC group J01. A DDD is an assumed average maintenance dose for a main indication in adults — a clinical bookkeeping unit, not a milligram of active substance divided by livestock liveweight. JIACRA exists precisely because desks kept trying to compare those apples to feedlot oranges. By converting human consumption into **mg/kg of estimated human biomass**, JIACRA IV could place humans and food animals on one axis for 2019–2021. On that axis, Europe's animals were **below** humans in 2021 — a stewardship story that absolute global tonnes obscure.
+U.S. sales rose **16%** in 2024. Swine accounted for 42.7% and cattle 41.1%. **Medically important** means drug classes also used in human medicine. These are sales figures, not a record of what was given to animals, and they are in tonnes, so they cannot be set directly against the European rates.
 
-| Metric | Sector | What it divides | Desk trap |
-| --- | --- | --- | --- |
-| mg/PCU | Food animals (ESVAC legacy) | Sales ÷ population correction unit | Breaks vs ESUAvet biomass after 2023 |
-| mg/kg biomass | Animals (WOAH/ESUAvet) or humans (JIACRA) | Sales or consumption ÷ estimated live biomass | Agency biomass recipes differ |
-| DDD / 1 000 / day | Humans (ESAC-Net) | Assumed daily doses ÷ population-time | Not tonnes without ATC mass conversion |
-| Tonnes active ingredient | Either (sales/import ledgers) | Absolute mass | Ignores population size and species mix |
+## Sources
 
-## Europe's country map: high tonnes are not always high intensity
+European Medicines Agency with ECDC and EFSA, [JIACRA V report](https://www.ema.europa.eu/en/documents/report/ema-ecdc-efsa-fifth-joint-inter-agency-report-integrated-analysis-antimicrobial-agent-consumption-occurrence-antimicrobial-resistance-bacteria-humans-food-producing-animals-eu-eea-jiacra-v_en.pdf), and [annual veterinary antimicrobial sales report, 2025](https://www.ema.europa.eu/en/documents/report/european-sales-use-antimicrobials-veterinary-medicine-annual-surveillance-report-2025_en.pdf). U.S. Food and Drug Administration, [sales and distribution data, 2015 to 2024](https://www.fda.gov/media/189753/download?attachment).
 
-ESUAvet 2023 country prints make the distinction concrete. Spain sold about **1,175 tonnes** for food-producing animals at **87.9 mg/kg**. Italy sold **651 tonnes** at a higher intensity of **104.7 mg/kg**. Germany's **520 tonnes** landed at only **37.4 mg/kg**. France's **254 tonnes** sat near **16.2 mg/kg**. The Netherlands combined modest mass (**113 tonnes**) with low intensity (**22.0 mg/kg**). Cyprus is a small-mass, high-intensity outlier (**23 tonnes**, **112.9 mg/kg**).
-
-Pair those animal intensities with ESAC-Net human DDD and the scatter refuses a neat diagonal. Some countries run relatively high on both axes; others decouple. That is expected: hospital and community prescribing cultures do not move in lockstep with pig and poultry densification. The dashboard's bubble chart sizes points by veterinary tonnes so mass and intensity stay visually distinct.
-
-## The United States: medically important mass after the peak
-
-FDA CVM's annual sales summary is the cleanest large-market livestock ledger outside Europe. Medically important antimicrobials — those judged important for human medicine — were **6.1 million kg** in 2023 (about **6,100 tonnes**), a **2%** dip from 2022 and **37%** below the 2015 peak. They accounted for roughly **56%** of all antimicrobial sales for food-producing animals; ionophores and other animal-only classes fill much of the remainder and are often excluded from "medically important" headlines.
-
-Species attribution in 2023 still concentrates risk in swine and cattle. Chicken's share of medically important sales is tiny (~2%) relative to production volume — a reminder that intensity and absolute mass can diverge by species as sharply as they do by country. FDA now publishes biomass-adjusted interactive summaries, but it does not replace ESAC-Net with a single U.S. human mg/kg twin. U.S. outpatient surveillance leans on prescription counts (CDC: about **252 million** oral outpatient antibiotic prescriptions in 2023). Prescriptions are not tonnes; tonnes are not DDD. Cross-walking them for a U.S. JIACRA-style panel remains a research exercise, not a routine federal scoreboard.
-
-## Global WOAH intensity and the HPCIA slice
-
-WOAH's trend analysis for 85 participants that consistently reported from 2020 to 2022 shows animal AMU intensity falling about **5%**, from **102 mg/kg** in 2020 to **97 mg/kg** in 2022, covering roughly **62%** of global animal biomass. WOAH also stresses that only a small share of animal antimicrobials fall in the highest-priority critically important antimicrobial (HPCIA) classes for human medicine — on the order of **8%** in 2022 narrative materials — while tetracyclines and penicillins still dominate mass. That composition matters: a tonne of tetracycline is not a tonne of colistin in resistance politics, even if both appear in the same sales total.
-
-Coverage remains the soft underbelly. Many of the world's largest meat exporters still do not publish transparent national AMU ledgers. Regional WOAH aggregates hide national policy performance. Models fill gaps; they also import assumptions about intensity by species and production system. When a briefing slide says "animals use most antibiotics worldwide," ask whether the slide means **tonnes**, **mg/kg**, or **share of medically important classes**.
-
-## Caveats before the memo leaves the building
-
-Sales are not on-farm use. FDA and EMA both warn that distribution volumes need not equal administered doses. Biomass denominators change when methodology changes — Europe's 2023 ESUAvet break is the textbook case. Years do not align across China (2020 national), Mulchandani (2020 model), FDA (2023), ESUAvet (2023–2024), WOAH (2022 focus), and JIACRA (2019–2021). Companion animals are a rounding error in European tonnes (~1.6% in ESUAvet 2023) but can matter for specific critically important classes. Human hospital and community DDD mask indication quality; livestock sales mask prophylaxis versus treatment versus historical growth promotion where still practiced.
-
-The usable synthesis for desks is narrower and stronger than a viral chart. **Absolute tonnes** still concentrate in a handful of livestock-heavy producers, with China in a class of its own on disclosed national mass. **Europe's biomass-aligned comparison** shows food animals below humans on JIACRA's 2021 mg/kg ruler, while Farm-to-Fork mg/PCU remains only partly on track for 2030 and ticked up in 2023–2024. **Human DDD** remain the right language for clinical stewardship targets and the wrong language for a livestock tonnage scoreboard. Hold the ruler you mean — mg/PCU, mg/kg, DDD, or tonnes — and the livestock-versus-human story stops being a single number and starts being a measurable system.`,
+**Rewritten December 23, 2026:** an earlier version used older editions, showed wrong values for several years in Europe and the United States, and included China and worldwide figures that we have not rechecked. Those have been removed.`,
   },
   {
     id: "single-owner-subsea-cable-risk-2026",

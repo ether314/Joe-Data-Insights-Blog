@@ -1278,21 +1278,6 @@ const UsChildcarePriceVsWomenSPrimeAgeLfp2026Dashboard = dynamic(
   },
 );
 
-const UsNeviCorridorGaps2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/UsNeviCorridorGaps2026Dashboard"
-    ).then((m) => m.UsNeviCorridorGaps2026Dashboard),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
 const GenericPriceDeclinesVersusManufacturerExits2026Dashboard = dynamic(
   () =>
     import(
@@ -1702,21 +1687,6 @@ const NcesPublicEnrollmentChangeByState2026Dashboard = dynamic(
   },
 );
 
-const UsaceLockUnavailabilityVersusBargeTonnage2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/UsaceLockUnavailabilityVersusBargeTonnage2026Dashboard"
-    ).then((m) => m.UsaceLockUnavailabilityVersusBargeTonnage2026Dashboard),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
 const LeadPipeReplacementPaceVersusInventory2026Dashboard = dynamic(
   () =>
     import(
@@ -1829,21 +1799,6 @@ const UsSpentFuelInWetPoolsVersusDryCaskInventory2026Dashboard = dynamic(
     import(
       "@/components/visualizations/UsSpentFuelInWetPoolsVersusDryCaskInventory2026Dashboard"
     ).then((m) => m.UsSpentFuelInWetPoolsVersusDryCaskInventory2026Dashboard),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
-const HearingLevelAllowanceRatesVersusInitialDenials2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/HearingLevelAllowanceRatesVersusInitialDenials2026Dashboard"
-    ).then((m) => m.HearingLevelAllowanceRatesVersusInitialDenials2026Dashboard),
   {
     ssr: false,
     loading: () => (
@@ -2945,10 +2900,6 @@ export function PostVisualization({
     return <UsChildcarePriceVsWomenSPrimeAgeLfp2026Dashboard />;
   }
 
-  if (type === "us-nevi-corridor-gaps-2026") {
-    return <UsNeviCorridorGaps2026Dashboard />;
-  }
-
   if (type === "generic-price-declines-versus-manufacturer-exits-2026") {
     return <GenericPriceDeclinesVersusManufacturerExits2026Dashboard />;
   }
@@ -3057,10 +3008,6 @@ export function PostVisualization({
     return <NcesPublicEnrollmentChangeByState2026Dashboard />;
   }
 
-  if (type === "usace-lock-unavailability-versus-barge-tonnage-2026") {
-    return <UsaceLockUnavailabilityVersusBargeTonnage2026Dashboard />;
-  }
-
   if (type === "lead-pipe-replacement-pace-versus-inventory-2026") {
     return <LeadPipeReplacementPaceVersusInventory2026Dashboard />;
   }
@@ -3091,10 +3038,6 @@ export function PostVisualization({
 
   if (type === "us-spent-fuel-in-wet-pools-versus-dry-cask-inventory-2026") {
     return <UsSpentFuelInWetPoolsVersusDryCaskInventory2026Dashboard />;
-  }
-
-  if (type === "hearing-level-allowance-rates-versus-initial-denials-2026") {
-    return <HearingLevelAllowanceRatesVersusInitialDenials2026Dashboard />;
   }
 
   if (type === "kidney-wait-time-versus-dsa-transplant-rates-2026") {

@@ -754,6 +754,39 @@ Seventeenth round (older posts):
 | construction-sand-extraction-and-trade-2026 | fixable, wrong European values and unsourced scores | rebuilt from WITS trade data and USGS |
 | office-vacancy-versus-conversion-pipelines-2026 | fabricated ratio built on estimates | rewritten from RentCafe and Cushman & Wakefield |
 
+Eighteenth round (older posts):
+
+| Post | Verdict | Action |
+| --- | --- | --- |
+| subsidy-cost-per-converted-apartment-2026 | fixable, Washington figure badly wrong | rebuilt from NYC, DC and Calgary documents |
+| veterinary-antibiotic-sales-vs-human-use-2026 | fixable, old editions and wrong series | rebuilt from EMA and FDA publications |
+| ev-electricity-cost-per-mile-versus-gasoline-cost-per-mile-2026 | fixable, estimated regional prices | rebuilt from EIA and AFDC prices |
+| institutional-share-of-single-family-rentals-2026 | fixable, unsupported ZIP chart and national share | rebuilt from GAO-24-106643 |
+| jail-adp-versus-property-crime-after-2019-2026 | fixable, wrong crime rates, headline reverses | rebuilt from BJS and FBI publications |
+| us-farmland-values-usda-nass-2026 | fixable, wrong older values | rebuilt from NASS Land Values 2026 |
+
+Nineteenth round (older posts):
+
+| Post | Verdict | Action |
+| --- | --- | --- |
+| health-insurance-coverage-gaps-census-2026 | fixable, state count and several values wrong | updated to 2025 from ACSBR-027 |
+| oecd-strike-days-per-1-000-employees-2026 | fixable, U.S. series and some averages wrong | rebuilt from ILOSTAT and BLS |
+| federal-student-loan-balances-versus-borrowers-in-repayment-2026 | fixable, June 2025 wrong, outdated | updated to September 2026 from FSA |
+| hearing-level-allowance-rates-versus-initial-denials-2026 | not verifiable, one chart copied from another | withdrawn (files kept); restore if SSA DI ASR Tables 61 to 63 can be checked |
+| ogallala-aquifer-saturated-thickness-decline-2026 | fabricated county table | rewritten at state level from USGS SIR 2023-5143 |
+| school-age-smoke-days-in-western-metros-2026 | fabricated | rewritten from EPA AirData |
+
+Twentieth round (older posts):
+
+| Post | Verdict | Action |
+| --- | --- | --- |
+| state-sales-tax-bases-vs-the-service-economy-2026 | fabricated headline and shares | rewritten from FTA, Census and BEA |
+| structurally-deficient-bridges-versus-daily-traffic-2026 | fixable, mislabeled road types and wrong states | rebuilt from the June 2025 National Bridge Inventory |
+| us-childcare-price-vs-women-s-prime-age-lfp-2026 | fixable, wrong state prices and unsourced scatter | rebuilt from BLS series and Child Care Aware |
+| us-cyber-insurance-premiums-vs-incurred-losses-2026 | fixable, unpublished loss dollars | rebuilt from Aon and NAIC figures, through 2025 |
+| us-nevi-corridor-gaps-2026 | fabricated | withdrawn (files kept) |
+| usace-lock-unavailability-versus-barge-tonnage-2026 | fabricated lock hours | withdrawn (files kept); can be rebuilt from the Corps annual lock unavailability report |
+
 Also rewrote the key takeaways on seven earlier corrected posts, which still showed the old figures.
 
 132 near-duplicate sequel posts were redirected (301, firebase.json) into the 20 main articles, with the owner's approval.

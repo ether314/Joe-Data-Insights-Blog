@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-23",
+  "posts": [
+    {
+      "slug": "us-nevi-corridor-gaps-2026",
+      "title": "Withdrawn: highway fast-charging gaps",
+      "reason": "No source publishes the gap figures or the state-by-state values the post showed."
+    },
+    {
+      "slug": "usace-lock-unavailability-versus-barge-tonnage-2026",
+      "title": "Withdrawn: river lock closures and barge tonnage",
+      "reason": "The lock-by-lock hours in the main chart were composites that we could not trace to a source."
+    }
+  ]
+}
