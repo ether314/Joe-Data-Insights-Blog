@@ -51,6 +51,7 @@ claim(YEARS.filter((r) => r.year <= last.year).every((r) => r.year === last.year
 claim(now.sameMonths > last.all, "the partial year has already passed the record full year");
 claim(change(at(2019).all, last.all) > 50 && change(at(2019).wages, last.wages) < 10, "total surged, planned wages barely moved");
 claim(YEARS.every((r) => r.year === now.year || r.sameWages > now.sameWages), "planned wages are the lowest for these months");
+claim(now.sameWages < prior.sameWages, "planned wages fell this year");
 claim(last.wages < first.wages * 0.65, "planned wages far below 2005");
 claim(bySector[0].name === "Retail trade", "retail added the most");
 claim(STATES.every((s) => s.now > s.then), "every state rose");
@@ -61,7 +62,7 @@ claim(byState.slice(0, 5).concat(byState.slice(-3)).every((s) => STATE_NAMES[s.c
 const content = `
 U.S. applicants filed ${millions(last.all)} million business applications in ${last.year}, the most of any full year in a series that goes back to mid-2004. ${now.year} has already passed it: ${millions(now.all)} million from ${through}.
 
-A narrower measure tells a different story. Applications that list a date for first paying wages were ${thousands(last.wages)} in ${last.year}, little changed from ${thousands(at(2019).wages)} in 2019 and well below ${thousands(first.wages)} in ${first.year}.
+A narrower measure tells a different story. Applications that list a date for first paying wages were ${thousands(last.wages)} in ${last.year}, little changed from ${thousands(at(2019).wages)} in 2019 and well below ${thousands(first.wages)} in ${first.year}. It has since fallen: from ${through} ${now.year} it was ${Math.abs(change(prior.sameWages, now.sameWages))}% lower than a year earlier, the lowest for those months in the series.
 
 ## What is being counted
 
@@ -144,13 +145,13 @@ Sources:
 export const post: Post = {
   id: "l2-applications",
   slug: "record-business-applications-fewer-planned-wages",
-  title: "Business Applications Hit a Record While Plans to Pay Wages Stayed Flat",
-  excerpt: `${millions(last.all)} million applications in ${last.year}, while those listing a date for first wages stayed near 2019 levels.`,
+  title: "Business Applications Hit a Record. Plans to Pay Wages Did Not.",
+  excerpt: `${millions(last.all)} million applications in ${last.year}, while those listing a date for first wages stayed near 2019 levels, then fell in ${now.year}.`,
   content,
   category: "Economics",
   themeId: "measurement-science",
   imageUrl: "/images/economics-record-business-applications-fewer-planned-wages-hero.png",
-  imageAlt: "Total business applications rising while planned-wage applications stay flat, 2005 to 2025",
+  imageAlt: "Total business applications rising far above planned-wage applications, 2005 to 2025",
   publishedAt: "2026-12-23",
   visualization: "l2-applications",
   format: "data-story",
@@ -159,6 +160,7 @@ export const post: Post = {
     `${millions(last.all)} million applications in ${last.year}, ${signed(change(at(2019).all, last.all))} from 2019.`,
     `Planned-wage applications: ${signed(change(at(2019).wages, last.wages))} over the same years.`,
     `${through} ${now.year} has already passed the ${last.year} total.`,
+    `${through} ${now.year}: planned-wage applications ${signed(change(prior.sameWages, now.sameWages))} on a year earlier.`,
     `An application is not a business.`,
   ],
 };

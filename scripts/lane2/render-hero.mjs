@@ -321,7 +321,7 @@ const applicationHero = () => {
   const max = Math.max(...rows.map((r) => r.all));
   const line = (key, color) => `<polyline fill="none" stroke="${color}" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" points="${rows.map((r, i) => `${(LEFT + (i * WIDTH) / (rows.length - 1)).toFixed(1)},${(BOTTOM - (r[key] / max) * (BOTTOM - TOP - 30)).toFixed(1)}`).join(" ")}"/>`;
   const body = `${line("all", BLUE)}${line("wages", ORANGE)}${text(LEFT + 30, BOTTOM + 44, "2005", 24, MUTED)}${text(LEFT + WIDTH - 30, BOTTOM + 44, "2025", 24, MUTED)}`;
-  return frame("Filings Up, Payroll Plans Flat", "U.S. business applications, 2005 to 2025", [["All applications", BLUE], ["With planned wages", ORANGE]], body);
+  return frame("Filings Up, Payroll Plans Lag", "U.S. business applications, 2005 to 2025", [["All applications", BLUE], ["With planned wages", ORANGE]], body);
 };
 
 const banknoteHero = () => {
