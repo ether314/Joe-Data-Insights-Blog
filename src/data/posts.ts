@@ -14367,79 +14367,66 @@ Related reading: [record renewable capacity additions in 2024](/blog/irena-renew
   {
     id: "ai-financing-research-2026",
     slug: "ai-financing-research-2026",
-    title: "Charted: Hyperscalers Will Fund a Third of AI Capex With Debt by 2026",
+    title: "Charted: Big Tech's Spending Has Overtaken the Cash Its Businesses Bring In",
     excerpt:
-      "Goldman sees ~$250B of hyperscaler IG bonds in 2026 (33% of capex) and ~$400B in 2027. Map the credit wave, widening spreads, equity raises, and ETF flows that now co-price the AI build-out.",
-    content: `## The build-out now has a balance-sheet story
+      "Amazon, Microsoft, Alphabet, Meta and Oracle spent $560B on property and equipment in the first nine months of 2026, 103% of operating cash flow, and sold $288B of bonds by mid-December.",
+    content: `In the first nine months of 2026, Amazon, Microsoft, Alphabet, Meta and Oracle spent **$560 billion** on property and equipment. Their operations brought in **$543 billion**. In 2023 the same spending took 41% of operating cash flow. It now takes **103%**.
 
-For three years the AI infrastructure debate lived almost entirely in **equity and product narratives**: GPU shortages, campus megawatts, token demand, and ever-larger [capex dollar totals](/blog/ai-capex-spend-research-2026). That framing is incomplete. Once hyperscaler capital expenditure climbs toward **$750 billion in 2026** against operating cash flow that only barely clears the same neighborhood — and after buybacks and dividends are paid — the residual must be financed. Credit markets, primary equity, leases, and structured vehicles are no longer footnotes. They are co-pricing the cycle.
+## Cash flow against spending
 
-Goldman Sachs credit strategists led by Amanda Lynam put a clean number on the shift: investment-grade bond issuance from the five large hyperscalers (Amazon, Alphabet, Meta, Microsoft, Oracle) totaled about **$108 billion in 2025** — roughly **26% of capex**. Through early July 2026, four of those names alone had already printed about **$194 billion**, and Goldman’s full-year path points to roughly **$250 billion** of IG issuance (**~33% of capex**), rising toward **$400 billion** and a **~35% debt-funded share** in 2027. FactSet’s July 2026 note rhymes with the same geometry: incremental annual debt jumped from about **9% of capex in FY24** to roughly **32%** on a trailing twelve-month basis by mid-2026.
+| Period | Operating cash flow | Capital spending | Spending as share of cash flow |
+| --- | ---: | ---: | ---: |
+| 2023 | $378B | $154B | 41% |
+| 2024 | $478B | $239B | 50% |
+| 2025 | $603B | $412B | 68% |
+| 2026 Q1-Q3 | $543B | $560B | 103% |
 
-The interactive dashboard above is a financing map — not another spend total. Toggle **2025 / 2026 / 2027**, switch the **IG credit / funding mix / equity-ETF** lens, and read issuance, debt share, deal sizes, new-issue spreads, and public-market flows side by side.
+The figures come from each company's cash-flow statements. They cover all capital spending, including warehouses and other things unrelated to AI.
 
-## What the 2025–27 path actually says
+## Company by company
 
-| Year | IG bond issuance | Hyperscaler capex | Debt share of capex | Confidence |
-|------|-----------------:|------------------:|--------------------:|------------|
-| 2024 | ~$45B | ~$280B | **~9%** | Estimated (FactSet incremental debt) |
-| 2025 | **$108B** | **$405B** | **~26%** | Disclosed / GS tally |
-| 2026 | **~$250B** | **~$750B** | **~33%** | GS forecast (YTD ~$194B by early Jul) |
-| 2027 | **~$400B** | **~$1.14T** | **~35%** | GS base path |
+First three quarters of 2026:
 
-Two readings matter. First, **absolute supply** into IG credit is exploding: a single mid-year 2026 print already exceeds the entire 2025 calendar total for the Amazon–Alphabet–Meta–Oracle subset. Second, the **share** of capex funded with debt is climbing into the low-to-mid thirties — still not a leveraged-buyout story, but a regime change from the cash-funded cloud decade. Pair that with our [capex intensity research](/blog/ai-capex-intensity-research-2026): Meta and Oracle already reinvest mid-thirties percentages of revenue into PP&E. Debt does not lower intensity; it **defers the cash-flow reckoning**.
+| Company | Operating cash flow | Capital spending | Share |
+| --- | ---: | ---: | ---: |
+| Amazon | $114B | $176B | 154% |
+| Microsoft | $160B | $106B | 66% |
+| Alphabet | $127B | $132B | 104% |
+| Meta | $97B | $83B | 86% |
+| Oracle | $45B | $64B | 142% |
 
-Goldman also notes that 2026 operating cash flow for the cohort (~**$778B**) can still sit near or slightly above aggregate capex (~**$750B**) — until shareholder returns, working capital, and cash M&A eat the buffer. That is why “they generate enough OCF” and “they need to borrow a third of the build” are both true at once.
+Microsoft still covered its spending with room to spare. Amazon and Oracle were furthest past the line. The [quarterly spending of the same five companies](/blog/ai-capex-spend-research-2026) shows how fast it has risen.
 
-## Deal flow: who printed, and how big
+## The bond market fills part of the gap
 
-The 2025 second-half wave rewrote US investment-grade league tables. Meta’s **$30 billion** October 2025 financing was among the year’s largest corporate bond deals anywhere. Oracle, Alphabet, and Amazon followed with multi-ten-billion packages; MUFG’s year-end note observed that **four of the five biggest US IG financings in 2H 2025** were hyperscalers. Public tech IG issuance as a broader set surpassed **$200 billion** in 2025 in some dealer tallies, with hyperscalers supplying a large share of the late-year surge.
+The five sold **$288.5 billion** of SEC-registered bonds in 2026 up to 15 December, against $108.5 billion in all of 2025, according to Yield Theory's count. The total leaves out private deals, such as Amazon's $13 billion convertible notes, and bank loans.
 
-2026 opened even louder. Amazon’s March package alone combined roughly **$37 billion** of USD bonds with a **€16.8 billion** euro tranche. Subsequent Amazon prints (including a later **~$25 billion** deal that was still oversubscribed, but at a lower cover ratio than March) showed the market’s appetite cooling from “infinite bid” to “selective.” Alphabet’s **~$84.75 billion** June 2026 **equity** raise — not a bond — is the complementary signal: when primary credit books thicken and rating headroom tightens, issuers reopen the equity channel.
+| Company | Bonds, 2025 | Bonds, 2026 to 15 Dec |
+| --- | ---: | ---: |
+| Amazon | $15.0B | $94.6B |
+| Alphabet | $37.7B | $83.8B |
+| Meta | $30.0B | $50.1B |
+| Oracle | $25.8B | $35.0B |
+| Microsoft | $0.0B | $25.0B |
 
-Oracle is the credit-market stress case inside the cohort. S&P’s July 2026 cut to **BBB-** (still investment grade) after surging capex, negative free cash flow, and customer concentration is exactly the differentiation FactSet flagged: the five names no longer trade as a homogeneous “cash-rich tech” bloc.
+In July, Goldman Sachs had [forecast about $250 billion](https://finance.yahoo.com/markets/article/big-tech-will-fund-more-than-a-third-of-its-ai-investments-with-debt-in-2027-goldman-sachs-predicts-145136150.html) of investment-grade issuance from these companies for 2026, and about $400 billion for 2027. The measures differ, so they are not directly comparable with the count above.
 
-## Spreads, concessions, and index weight
+## What it costs
 
-Supply is not free. Reuters’ LSEG-based analysis (via CNA, late July 2026) shows median new-issue spreads for Amazon, Alphabet, Meta, and Oracle widening across the curve: **2–4 year** tenors from about **30 to 40 basis points**, **5–7 year** from **50 to 60**, and **20-year-plus** from roughly **108.5 to 118**. Secondary performance worsened too — **78 of 91** comparable 2026 hyperscaler bonds were trading wider than at issuance by late July, with a median increase near **22 bp**. Deal-level concessions rose as cover ratios fell. Investors are still buying; they are demanding more compensation to absorb the calendar.
+Borrowing was getting dearer by mid-year. A [Reuters analysis published in late July](https://www.channelnewsasia.com/business/hyperscaler-debt-binge-pushes-yields-up-investor-demand-cools-6286196) found that 78 of 91 comparable bonds issued by these companies in 2026 were trading at wider spreads than at issue. In July, S&P cut Oracle's rating to BBB-, one step above junk.
 
-On the index side, tech’s weight in broad US corporate IG benchmarks has drifted toward roughly **10%** in dealer commentary (up from the high single digits), while the hyperscaler subset’s weight inside Bloomberg US Corporate IG roughly **doubled** over the year to April 2026 in Breckinridge’s reading (about **2.2% to 4.1%** for Meta, Alphabet, Amazon, and Oracle collectively). Concentration risk is no longer a boutique credit-committee talking point. It is a benchmark construction problem: passive IG portfolios are mechanically more exposed to a handful of AI builders.
+Debt is not the only source. [FactSet reported](https://insight.factset.com/hyperscalers-tap-external-financing-as-ai-capex-outruns-cash-flow) that Alphabet priced an $84.75 billion share sale in June, of which $40 billion is a gradual market program mainly covering employee tax bills. It also found that new debt had risen from 9% of the five companies' capital spending in fiscal 2024 to 32% in the year to mid-2026, a balance-sheet shift from paying almost entirely out of cash flow.
 
-## Funding mix: bonds are not the only residual
+## Sources
 
-The dashboard’s **funding mix** lens keeps IG bonds in context. Even in 2026–27 research paths, **operating cash flow** remains the largest single channel — often modeled near half of the stack. The residual splits among:
+SEC EDGAR filings of [Amazon](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1018724), [Microsoft](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=789019), [Alphabet](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1652044), [Meta](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1326801) and [Oracle](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1341439); [Yield Theory on hyperscaler bond issuance](https://www.yieldtheory.app/research/hyperscaler-bond-issuance); Goldman Sachs as reported by Yahoo Finance; Reuters as reported by CNA; FactSet.
 
-1. **Investment-grade corporate bonds** — the transparent, index-eligible wave Goldman sizes at roughly a third of capex.
-2. **Primary equity** — back in the mix after years of buybacks-only capital returns (Alphabet’s June raise; Oracle’s planned debt-plus-equity FY27 package).
-3. **Leases, ABS/CMBS, project finance, joint ventures, and private credit** — the off-index valves Goldman and Breckinridge both flag as likely to grow if traditional IG books saturate.
-
-That third bucket is easy to undercount in bond-only dashboards. GPU capacity purchased under operating leases, campus-level project vehicles, and power-side financing can move economics off the hyperscaler’s PP&E and debt lines without shrinking the physical build. Treat the IG share as a **lower bound** on external financing intensity, not a complete map of every dollar of AI infrastructure capital.
-
-## The equity-market side: ETFs still fund the *narrative*
-
-Issuers raise capital in primary markets. Public investors express the AI trade in secondary markets — and there the story is paradoxically **concentrated in broad proxies**. FactSet’s 2025 US ETF summary put **~$43.5 billion** of net inflows into thematic ETFs after **outflows** the prior year, with robotics/AI among the leaders. Yet Invesco QQQ alone took in about **$21.7 billion**, and wealth-management commentary still treats the Nasdaq-100 — with Mag 7 near **40%** weight — as the default AI vehicle. Dedicated robotics/AI funds remain a satellite sleeve.
-
-That matters for financing because equity **valuation support** and **primary equity capacity** are linked. A market that funds the AI story through QQQ and SOXX can still choke on simultaneous mega-IPO supply (OpenAI / Anthropic expectations) and mega-issuer secondary raises. Hyperscalers that raise equity early, as FactSet argued, are partly booking capacity before that collision.
-
-## Caveats and methodology
-
-1. **Cohort and scope differ by source.** Goldman’s IG issuance path is global IG-rated bonds for the five hyperscalers. BofA’s five-company US series and Reuters’ four-name YTD tally will not match dollar-for-dollar. We label the Goldman path as the spine and annotate deal-level Reuters/LSEG prints separately.
-2. **Capex ≠ AI-only spend.** Company gross PP&E mixes warehouses, offices, network, and accelerators. Debt-funded *share of capex* is not identical to debt-funded *share of AI infrastructure*. See the [spend-scope map](/blog/ai-capex-spend-research-2026) and [Goldman Tracking Trillions breakdown](/blog/goldman-sachs-ai-capex-chips-data-centers-2027-2028) for perimeter discipline.
-3. **Funding-mix pie is research synthesis**, not a single audited ledger. Channel shares are constructed to be consistent with Goldman’s debt-share path and disclosed equity raises; structured/lease slices are directional.
-4. **2026 YTD is not a run-rate.** Front-loaded issuance can overstate full-year annualization if books pause after rating actions or spread spikes.
-5. **ETF flows fund secondary ownership, not issuer capex directly.** They appear here as the public-markets *sentiment and capacity* channel alongside primary equity — not as a substitute for bond proceeds.
-6. **Ratings and CDS** (especially Oracle) can gap faster than cash-bond indices; spread charts based on new-issue medians understate idiosyncratic stress.
-
-Primary sources: Goldman Sachs credit strategy as reported in financial press (mid-2026), FactSet hyperscaler external-financing analysis (July 2026), Reuters/LSEG deal and spread tallies via CNA, MUFG “Financing the AI supercycle” (December 2025), Breckinridge balance-sheet commentary, and FactSet / ETF.com 2025 flow summaries.
-
-## What to watch next
-
-Three coincident signals will tell you whether the financing regime stabilizes or tightens further: (1) **full-year 2026 IG issuance** versus Goldman’s **~$250B** path — and whether Microsoft remains a light issuer relative to peers; (2) **new-issue concessions and cover ratios** on the next mega deal after Oracle’s downgrade; (3) **equity vs debt mix** — another Alphabet-scale primary raise would confirm that credit saturation is binding. If debt share settles near a third while spreads stop widening, markets will treat leveraged AI infrastructure as a new steady state. If issuance keeps climbing toward the **$400B / 35%** 2027 sketch while secondary bonds gap wider, the constraint stops being GPU supply and starts being **credit market plumbing**. Either way, the question is no longer only how large the build is — it is **who funds it, at what price, and on whose balance sheet**.`,
+**Rewritten December 23, 2026:** an earlier version of this article gave a funding mix that no source had published, understated 2024 and 2025 cash flow, misstated the currency of one bond sale and treated a 2026 forecast as current after it had been passed. It has been rebuilt from filings and dated sources.`,
     category: "Capital Markets",
     themeId: "ai-financing",
-    imageUrl: "/images/capital-markets-ai-financing-research-2026-hero.png",
+    imageUrl: "/images/capital-markets-ai-financing-research-2026-v2-hero.png",
     imageAlt:
-      "Dark navy capital-markets chart of rising hyperscaler bond issuance and debt share of AI capex toward one-third by 2026",
+      "Bar chart of capital spending as a share of operating cash flow, 2023 to 2026",
     publishedAt: "2026-07-31T14:00:00Z",
     updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
@@ -15462,82 +15449,48 @@ Related reading: [Global shipbuilding concentration](/blog/global-shipbuilding-g
   {
     id: "ai-capex-intensity-research-2026",
     slug: "ai-capex-intensity-research-2026",
-    title: "Charted: Meta Reinvests 35% of Revenue — Is Hyperscaler Capex Intensity Sustainable?",
+    title: "Charted: Oracle's Capital Spending Is Now Bigger Than Its Revenue",
     excerpt:
-      "Five hyperscalers now push 18–37% of revenue into capex. Map the ratios against free-cash-flow coverage, telecom history, and foundry extremes — and ask what fraction of sales can stay in the build-out.",
-    content: `## The question that dollar totals skip
+      "In the latest twelve months, capital spending reached 121% of revenue at Oracle and 43% at Meta. Five companies compared with fiscal 2020.",
+    content: `Oracle spent **$94 billion** on property and equipment in the year to November 2026 and took in **$78 billion** of revenue. Its capital spending was **121%** of sales. In fiscal 2020 it was 4%.
 
-Headline AI infrastructure numbers — Goldman’s [Tracking Trillions](/blog/goldman-sachs-ai-capex-chips-data-centers-2027-2028) scenarios, campus megawatts, GPU backlogs — answer *how much* capital is flowing. They do not answer the sharper capital-markets question: **what fraction of each dollar of revenue is being plowed back into property, plant, and equipment**, and can that reinvestment rate persist without crushing free cash flow?
+## The latest twelve months
 
-Capex intensity — gross purchases of PP&E divided by total revenue — is the cleanest public proxy. It is unitless, comparable across fiscal calendars, and brutal when it spikes. The interactive dashboard above tracks five public builders (Microsoft, Amazon, Alphabet, Meta, Oracle) from FY20 through FY25, overlays free-cash-flow margins, and places the ratios against wireline telecom, energy, SaaS, and leading-edge foundry benchmarks.
+Capital intensity is capital spending divided by revenue. The last column is what was left of operating cash flow after that spending, also as a share of revenue.
 
-## What the FY25 ratios actually say
+| Company | Capital spending | Revenue | Intensity | In fiscal 2020 | Free cash flow margin |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Oracle | $94B | $78B | 121% | 4% | -56% |
+| Meta | $104B | $242B | 43% | 18% | 12% |
+| Microsoft | $136B | $346B | 39% | 11% | 17% |
+| Alphabet | $160B | $471B | 34% | 12% | 4% |
+| Amazon | $215B | $798B | 27% | 10% | -6% |
 
-| Company | FY25 capex / revenue | Capex ($B) | Revenue ($B) | FCF margin |
-|---------|---------------------:|-----------:|-------------:|-----------:|
-| Oracle | **37.0%** | 21.2 | 57.4 | 8.9% |
-| Meta | **34.7%** | 69.7 | 201.0 | 18.2% |
-| Microsoft | **22.9%** | 64.6 | 281.7 | 25.4% |
-| Alphabet | **22.7%** | 91.4 | 403.0 | 14.8% |
-| Amazon | **18.4%** | 131.8 | 716.9 | 3.1% |
+The twelve months end on 30 September 2026, except Oracle's, which end on 30 November. The other four spent between 27 and 43 cents of every revenue dollar on property and equipment. Microsoft kept the widest free cash flow margin, at 17%. Alphabet's was 4%, and Amazon and Oracle spent more than their operations brought in.
 
-Oracle and Meta sit inside the **dot-com telecom peak band** (~30–40%) that carriers briefly sustained around 2000. Microsoft and Alphabet have roughly **doubled** their mid-decade teens intensities. Amazon’s percentage looks “moderate” only because retail revenue is enormous — absolute FY25 capex still leads the set at **$132B**.
+## How it got here
 
-Revenue-weighted across the big four (ex-Oracle), intensity lands near **22%** — roughly double the pre-AI hyperscale cloud norm (~11%) and aligned with the long-run **wireline telecom** capital intensity that FCC ARMIS large-ILEC data put around **20%** before the late-1990s surge.
+| Company | FY2020 | FY2021 | FY2022 | FY2023 | FY2024 | FY2025 | FY2026 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Microsoft | 11% | 12% | 12% | 13% | 18% | 23% | 35% |
+| Alphabet | 12% | 10% | 11% | 10% | 15% | 23% | not yet filed |
+| Amazon | 10% | 13% | 12% | 9% | 13% | 18% | not yet filed |
+| Meta | 18% | 16% | 27% | 20% | 23% | 35% | not yet filed |
+| Oracle | 4% | 5% | 11% | 17% | 13% | 37% | 83% |
 
-## Intensity is not the same as dollars
+These are each company's own fiscal years, which do not line up: Microsoft's ends in June, Oracle's in May and the others in December. These figures cover all capital spending, not only AI. Amazon's includes warehouses and logistics.
 
-Dollar capex and intensity can diverge. Amazon’s FY23 intensity **fell** to 9.2% even while absolute spending stayed above $50B, because revenue growth outran the build. Meta’s FY22 spike to **27.9%** came with a compressed FCF margin; the FY23–24 “Year of Efficiency” pulled intensity back before the FY25 AI surge pushed it to a new high.
+A ratio this far above its own history does not show whether the spending will pay off. It shows how much new revenue would be needed to bring the ratio back down at the same level of spending. The dollar amounts are charted in [quarterly capital spending for the same five companies](/blog/ai-capex-spend-research-2026).
 
-Toggle companies in the chart to see the stack of absolute dollars: the same fiscal years that look like a smooth intensity climb for Microsoft become a **step-change** in cash leaving the firm once Amazon and Alphabet accelerate. For site-level context on where those dollars land physically, see the [global AI data center build tracker](/blog/global-ai-data-center-build-tracker).
+## Sources
 
-## Free cash flow is the sustainability hinge
+SEC EDGAR filings of [Microsoft](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=789019), [Alphabet](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1652044), [Amazon](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1018724), [Meta](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1326801) and [Oracle](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1341439); [Oracle revenue history](https://stockanalysis.com/stocks/orcl/revenue/) from stockanalysis.com.
 
-A firm can run high intensity indefinitely if operating cash flow still covers capex with room for buybacks, dividends, and debt service. The scatter panel pairs **intensity (x)** with **FCF margin (y)** for the selected fiscal year.
-
-- **Microsoft** remains the textbook “high intensity, still cash-rich” case: FY25 intensity 22.9% with FCF margin still above **25%**.
-- **Meta** funds a 35% intensity ratio while keeping FCF near **18%** — uncomfortable versus its own history, survivable versus most industrials.
-- **Alphabet**’s FCF margin compressed from the mid-20s toward **~15%** as intensity crossed 20%.
-- **Amazon** is the fragile edge: intensity 18% with FCF margin only **~3%**, leaving little buffer if AWS monetization lags GPU depreciation.
-- **Oracle**’s estimated FY25 jump to 37% coincides with FCF margin falling into single digits — the classic “build now, harvest later” posture of a capacity land-grab.
-
-Sustainability, then, is not a single threshold. It is whether **cash conversion survives the reinvestment rate** long enough for utilization and pricing to catch the depreciation wave.
-
-## Historical bands that still matter
-
-Three reference bands help investors read the time series without treating every spike as a bubble:
-
-1. **Historical cloud range (0–15%)** — the 2015–19 hyperscale pattern when capacity followed contracted cloud demand.
-2. **Elevated reinvestment (15–25%)** — where Microsoft, Alphabet, and Amazon now cluster; comparable to integrated energy peers (~16%) and below classic telecom norms.
-3. **Telecom / foundry territory (25%+)** — Meta and Oracle today; overlapping the 1999–2000 carrier peak mid (~35%) and approaching leading-edge foundry cycles (~45%) that TSMC-class manufacturers run when node transitions dominate.
-
-The ranked bar chart marks the **20% telecom norm** and the **35% dot-com mid**. Crossing into the third band does not prove a bubble — foundries live there for years — but it does mean the equity story must look more like **industrial capacity** than **asset-light software**.
-
-## Why the comparison to 2000 is imperfect — and still useful
-
-Dot-com carriers levered balance sheets to lay dark fiber ahead of demand that never arrived on schedule. Today’s hyperscalers fund most AI capex from **operating cash flow**, not speculative project finance, and they sit on demand queues for compute that carriers never enjoyed. That is the bull case for sustainability.
-
-The bear case is timing: GPU useful lives are short, power and packaging bottlenecks (see [AI GPU packaging and memory constraints](/blog/ai-gpu-packaging-memory-bottleneck-2025)) can idle expensive halls, and advertising or cloud pricing may not rise fast enough to amortize the wave. Intensity can stay “affordable” on an FCF basis for two years and still destroy equity value if returns on invested capital disappoint. Equity analysts who stop at “they can afford it” miss the harder test: whether incremental ROIC on AI PP&E clears the cost of capital after utilization, power, and model-price compression.
-
-Use the sector benchmark panel to keep perspective: mature SaaS at ~4% intensity is not the peer set anymore. The relevant comps are **telecom infrastructure, energy upstream, and foundries** — businesses judged on utilization, not ARR multiples alone.
-
-## Caveats and methodology
-
-1. **Gross PP&E purchases ≠ AI-only spend.** Filings do not cleanly split AI accelerators from warehouses, offices, or network gear. Amazon’s ratio mixes retail fulfillment with AWS; treat company-level intensity as an upper-bound proxy for “AI intensity.”
-2. **Fiscal calendars differ.** Microsoft ends in June, Oracle in May, the others in December. “FY25” is not a single calendar window — trajectory charts align labels, not months.
-3. **Lease accounting and cloud capacity purchases** can shift economics off the PP&E line. Some GPU capacity is rented; some is on partner balance sheets. Intensity understates total compute committed where operating leases dominate.
-4. **Oracle FY25** includes estimated elements where trailing guidance and partial-year disclosures were spliced; flag confidence in the data module.
-5. **FCF margin** here is (operating cash flow − capex) ÷ revenue. Definitions that add back stock-based compensation or exclude working-capital swings will differ.
-
-Primary sources: company Form 10-K / 10-Q cash-flow statements (purchases of property and equipment; cash from operations), FCC ARMIS / TIA historical telecom capital-intensity aggregates, and industry peer medians for energy and foundry benchmarks as labeled in the dashboard.
-
-## What to watch next
-
-Watch three coincident signals, not intensity alone: (1) **FCF margin** by company — especially Amazon and Oracle; (2) **revenue growth in AI-exposed segments** (Azure, AWS, Google Cloud, Meta ads + AI products) relative to depreciation step-ups; (3) **guidance language** that converts “multi-year build” into explicit intensity ceilings. If weighted intensity holds above 20% while FCF margins stabilize, the market will treat the AI build as a new steady state — a capital-markets regime shift from software to infrastructure. If intensity stays high and FCF keeps compressing, the sustainability debate stops being academic. Either path, the ratio — not the headline dollar — is the signal that forces the re-rating.`,
+**Rewritten December 23, 2026:** an earlier version of this article had many wrong figures, including free cash flow margins that did not follow from any filing and a positive margin for Oracle in a year when it was negative. It also compared the companies with industry benchmarks we could not source. It has been rebuilt from filings.`,
     category: "Finance",
-    imageUrl: "/images/finance-ai-capex-intensity-research-2026-hero.png",
+    imageUrl: "/images/finance-ai-capex-intensity-research-2026-v2-hero.png",
     imageAlt:
-      "Hyperscaler capex intensity research 2026 — dark navy chart of Meta and peers reinvesting rising shares of revenue into AI infrastructure",
+      "Bar chart of capital spending as a share of revenue at five technology companies",
     publishedAt: "2026-07-31T11:00:00Z",
     updatedAt: "2026-12-23T00:00:00Z",
     featured: true,

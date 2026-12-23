@@ -603,8 +603,15 @@ Third round of main articles:
 | adaptation-economics | fabricated chart series; headline figures sound but old | rewritten from UNEP 2026, CPI 2026 and Swiss Re |
 | fiscal-plumbing | fixable, stale dates and outlays, unsourced paths and scores | rewritten from current Treasury and agency figures |
 
-The other 6 main articles are unchecked: geopolitics-institutions, migration-humanitarian, ai-financing,
-industrial-robotics, ai-supply-chain, ai-capex-intensity.
+Fourth round of main articles:
+
+| Post (-research-2026) | Verdict | Action |
+|---|---|---|
+| geopolitics-institutions | fixable, veto counts wrong for most years, GDP shares off, quota increase described as in force | rebuilt from IMF, World Bank and UN data; unsourced charts removed. IMF vote shares come from a secondary copy (the IMF page refused automated access) |
+| migration-humanitarian | fixable, stale totals, wrong host and regional figures, one interpolated year | rebuilt from UNHCR and OCHA data |
+| ai-financing | fixable, unsourced funding mix, understated cash flow, passed forecast shown as current | rebuilt from SEC filings and dated sources |
+
+The other 3 main articles are unchecked: industrial-robotics, ai-supply-chain, ai-capex-intensity.
 
 132 near-duplicate sequel posts were redirected (301, firebase.json) into the 20 main articles, with the owner's approval.
 

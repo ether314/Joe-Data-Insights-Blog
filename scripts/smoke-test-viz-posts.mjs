@@ -801,7 +801,7 @@ const POSTS = [
   },
   {
     slug: "ai-financing-research-2026",
-    marker: "Hyperscaler IG bond issuance vs debt share of capex",
+    marker: "How the AI build-out is paid for",
     forbidden: "Loading interactive charts",
   },
   {
@@ -876,7 +876,7 @@ const POSTS = [
   },
   {
     slug: "ai-capex-intensity-research-2026",
-    marker: "Capex intensity trajectory",
+    marker: "Capital spending as a share of revenue",
     forbidden: "Loading interactive charts",
   },
   {
