@@ -4070,193 +4070,34 @@ Clean School Bus awards are large enough to change air quality and maintenance e
   {
     id: "nurse-aide-turnover-versus-five-star-staffing-ratings-2026",
     slug: "nurse-aide-turnover-versus-five-star-staffing-ratings-2026",
-    title:
-      "Turnover vs Staffing Stars: Nurse-Aide–Heavy Churn Tracks CMS Ratings Across States",
-    excerpt:
-      "CMS Care Compare puts nursing staff turnover near 46% nationally. Homes rated 1★ average 54.7% churn versus 37.5% at 5★. Across states, aide-heavy turnover correlates about −0.74 with mean staffing-domain stars — partly by design, since turnover is scored inside the staffing rating.",
+    title: "Withdrawn: Nurse aide turnover and staffing star ratings",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Health Economics",
-    themeId: "nursing-home-staffing-cms",
-    imageUrl:
-      "/images/health-economics-nurse-aide-turnover-versus-five-star-staffing-ratings-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic illustration of five descending gold stars opposite a rising amber turnover wave with teal caregiving silhouettes",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-26T16:00:00Z",
-    featured: true,
-    visualization:
-      "nurse-aide-turnover-versus-five-star-staffing-ratings-2026",
-    layout: "default",
-    content: `Nursing homes do not run on licensed nurses alone. **Nurse aides** — certified nursing assistants and closely related job codes in the Payroll-Based Journal (PBJ) — deliver most of the day-to-day help with eating, bathing, toileting, and mobility. National snapshots put aide hours near **2.3 of roughly 3.9** total nurse hours per resident day. When those aides leave, residents meet new faces, and the building’s institutional memory thins.
-
-Since 2022, the Centers for Medicare & Medicaid Services (CMS) has published **total nursing staff turnover** and **RN turnover** on Care Compare and folded both into the **staffing domain** of the Five-Star Quality Rating System. CMS does **not** publish a separate aide-only turnover percentage. Because aides dominate nursing hours, the published nursing-staff turnover series is the operational measure of **aide-heavy workforce churn**. This desk asks a tight question: **how closely does that churn line up with staffing star ratings across states?**
-
-The short answer is: **tightly, and partly on purpose.** Facility-level means fall at every step up the star ladder — from **54.7%** nursing turnover at 1★ homes to **37.5%** at 5★. State averages show a desk Pearson correlation near **−0.74** between nursing turnover and mean staffing-domain stars. That alignment is not a pure “discovery”: turnover already accounts for **130 of 380** staffing points (total nursing, RN, and administrator turnover). The interesting geography is where states **sit off the national gradient** — high churn with relatively better stars, or the reverse.
-
-The dashboard above walks six panels: star-band bars, a state scatter with residual coloring, aide HPRD versus churn, regional means, ownership splits, and the staffing point budget. Use the region and sort controls to isolate markets.
-
-## What CMS actually measures
-
-PBJ captures paid hours by job code and daily census. Turnover is not a self-reported “we lost X people” survey. CMS identifies eligible workers who logged enough hours in a base window, then counts those with a long enough subsequent gap in days worked as turnover. The resulting **percentage** is posted for **total nursing staff** (RNs, LPNs/LVNs, and nurse aides) and for **RNs** alone, plus a count of **administrator** departures.
-
-Those measures enter the staffing domain alongside case-mix–adjusted total and RN hours per resident day and weekend staffing. The Technical Users’ Guide allocates up to **100** points each to total and RN HPRD, **50** to weekend total nurse staffing, **50** each to total nursing and RN turnover, and **30** to administrator turnover — **380** points in all. Stars are cut from the national point distribution. So when we say turnover “lines up” with staffing stars, we are partly describing **how the scorecard is built**.
-
-Aides still matter twice. First, they are inside the nursing turnover numerator and denominator. Second, **aide HPRD** is a large share of the total-nurse hours that earn HPRD points. A building can post decent aide hours while cycling through the people who deliver them — hours without continuity.
-
-## The national ladder is monotonic
-
-Across roughly **13,500** homes with published turnover in a recent CMS Provider Information pull, mean nursing staff turnover is about **45.8%**, and RN turnover about **42.9%**. Nearly **38%** of homes replace at least half their nursing staff in a year. A handful report turnover above **100%** — more departures than positions in the eligible pool.
-
-The star ladder does not stutter. Using overall CMS stars as the published facility band (CareLens join to Provider Information):
-
-| Overall stars | Homes (approx.) | Nursing turnover | RN turnover |
-| --- | ---: | ---: | ---: |
-| 1★ | 2,635 | 54.7% | 56.0% |
-| 2★ | 2,755 | 48.4% | 48.5% |
-| 3★ | 2,635 | 45.7% | 43.8% |
-| 4★ | 2,580 | 42.9% | 38.2% |
-| 5★ | 2,850 | 37.5% | 31.3% |
-
-The **17.2 percentage-point** gap between 1★ and 5★ nursing turnover is the headline consumer fact. The RN gap is wider still (**24.7 pp**). Ownership reinforces the pattern: for-profit homes average about **47.1%** nursing turnover versus **41.2%** at nonprofits. None of that proves causation — poorly rated homes may struggle to retain staff, and unstable staffing may worsen quality — but CMS reports the two together for every facility, and the ordering is unbroken.
-
-## States: the same slope, with outliers
-
-State means stretch from the mid-30s to the mid-50s. Among states with at least twenty reporting homes, **Hawaii (36.4%)** and **California (36.7%)** sit at the low end; **Missouri (56.1%)**, **Oklahoma (55.5%)**, **Vermont (55.4%)**, and **Texas (55.3%)** lead the high end. AARP’s Quality and Safety Dashboard puts the national average near **46%**, with Vermont near the top and the District of Columbia near the bottom — consistent with the Care Compare-derived ranks.
-
-Pair those turnover means with **desk-composite mean staffing-domain stars** (facility staffing ratings averaged to the state) and the scatter slopes down. Our panel’s Pearson **r ≈ −0.74**. Texas and Missouri combine high churn with thin staffing stars and **low aide HPRD** (Texas near **2.0** aide hours per resident day in Q1 2026 PBJ rankings). California and Hawaii combine low churn with higher stars and stronger aide intensity.
-
-Outliers teach more than the regression line. **Vermont** posts high turnover despite relatively solid total HPRD and elevated contract-staff shares — a small market under continuous recruiting pressure. **Oregon** sits near **3.4★** staffing with only mid-40s turnover but **top-decile aide HPRD (~3.36)** — hours that buy points the turnover measures alone would not. **Connecticut** keeps turnover near **37%** without elite aide hours, suggesting wage, ownership mix, or retention practices that the HPRD series does not capture.
-
-Residual coloring on the scatter (actual staffing stars minus a simple national turnover prediction) flags markets that are **under-starred** or **over-starred** relative to churn alone. Those residuals are analytical, not CMS products — useful for asking which states lean on HPRD and weekend staffing to offset turnover, and which do not.
-
-## Aide hours versus aide churn
-
-PBJ state rankings for Q1 2026 put nurse aide HPRD from roughly **2.0** (Texas, Illinois, West Virginia) to above **3.3** (Alaska, Oregon). National commentary from AARP centers near **2.3** aide hours. The composed chart in the dashboard shows that **high aide HPRD does not automatically mean low turnover**. Oklahoma’s aide hours sit mid-pack while nursing turnover exceeds **55%**. Arkansas posts comparatively strong aide intensity with still-elevated churn near **49.5%**.
-
-That dissociation is the policy nub. Minimum staffing rules and Five-Star HPRD scoring reward **hours on the schedule**. Continuity of the people filling those hours is a different lever — wages, schedules, agency reliance, local labor markets, and ownership strategy. GAO and CMS oversight work has long treated staffing **levels** and staffing **stability** as related but separable dimensions of nursing-home quality risk. Care Compare’s dual publication of HPRD and turnover finally lets consumers see both on the same page.
-
-## Regions and ownership tilt the map
-
-Census-weighted regional means compress the extremes but keep the South and parts of the Midwest higher on churn and lower on staffing stars than the Northeast and West coast clusters. Ownership composition matters: states with very high for-profit shares tend to sit higher on the turnover axis, consistent with the national for-profit versus nonprofit gap of nearly **six points**. Chain-level averages (published in CMS-derived studies of large operators) span from the low 30s to above **90%** at the most extreme multi-home operators — a reminder that state means hide building-to-building and brand-to-brand variance.
-
-Administrator turnover, scored at up to **30** points, is a quieter companion series. Nationally, facilities average on the order of **0.5** administrator departures per year, with wide state ranges. Leadership churn rarely dominates the star cut alone, but it correlates with nursing instability in many markets and is part of the same staffing-domain budget.
-
-## Caveats and how not to over-read the correlation
-
-Several limits keep this desk honest.
-
-First, **CMS does not publish nurse-aide-only turnover**. We use total nursing staff turnover as the aide-heavy series and pair it with aide HPRD for intensity. Treating nursing turnover as “CNA turnover” would overclaim.
-
-Second, **staffing stars embed turnover by design**. A strong negative correlation is expected. The analytical value is the **slope’s steepness**, the **residual geography**, and the places where **aide hours and churn diverge**.
-
-Third, **overall stars ≠ staffing stars**. The facility star-band table above uses overall CMS ratings because that is the published national band in the CareLens Provider Information study. Staffing-domain stars can diverge from overall stars when inspection or quality-measure domains pull the other way. Our state staffing-star means are desk composites from staffing-domain ratings — labeled as such in the data module.
-
-Fourth, **state averages are unweighted or census-weighted composites**, not the experience of any single resident. Small states (Vermont, Wyoming, Alaska, D.C.) move sharply with a handful of buildings.
-
-Fifth, **PBJ and Care Compare windows differ**. Hours are quarterly; turnover is a rolling twelve-month construct with specific eligibility rules. Joining Q1 2026 HPRD ranks to a twelve-month turnover print is a contemporaneous desk join, not a CMS merged file.
-
-Sixth, **correlation is not causation**. Labor-market tightness, Medicaid payment rates, local competition from hospitals and home care, and survey pressure all move both sides of the scatter.
-
-What survives those caveats is still actionable. Consumers comparing homes should read **staffing stars and turnover together**, not stars alone. State policymakers watching Five-Star distributions should ask whether their markets are failing on **hours**, on **retention**, or on both. And analysts should stop treating aide HPRD as a sufficient statistic for workforce health: in Texas, Missouri, and Oklahoma, thin or middling aide hours collide with mid-50s turnover — a double deficit the staffing domain is built to punish, and residents experience as unfamiliar hands at the bedside.
-`,
-    keyPoints: [
-      "National nursing staff turnover ~45.8%; 1★ homes 54.7% vs 5★ 37.5% (17.2 pp gap)",
-      "State means: turnover vs staffing-domain stars correlate ≈ −0.74 (desk)",
-      "MO/OK/TX top churn; HI/CA lowest among ≥20-home states",
-      "Turnover is 130/380 staffing points — alignment is partly by CMS design",
-    ],
-    tags: [
-      "nursing homes",
-      "CMS",
-      "PBJ",
-      "turnover",
-      "staffing stars",
-      "nurse aides",
-      "health economics",
-    ],
-    format: "data-story",
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "The article's state staffing ratings did not match CMS data. It gave Montana an average of 2.35 stars, while CMS reports about 3.5. Its headline correlation between turnover and ratings was not supported.",
+    },
   },
   {
     id: "deceased-donor-kidney-discard-versus-offer-filters-2026",
     slug: "deceased-donor-kidney-discard-versus-offer-filters-2026",
-    title:
-      "Kidney Discard Did Not Fall With Offer Filters: KDPI ≥85% Nonuse Still Near 70%",
-    excerpt:
-      "OPTN/SRTR nonuse of recovered deceased-donor kidneys rose to 29.3% in 2024 even as Offer Filters spread to roughly 60% of programs. High-KDPI organs remain the bottleneck—about 69.5% unused—while low-KDPI discard stays near 4%.",
+    title: "Withdrawn: Unused donor kidneys and offer filters",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Health Economics",
-    themeId: "organ-waitlist-unos",
-    imageUrl:
-      "/images/health-economics-deceased-donor-kidney-discard-versus-offer-filters-2026-hero.png",
-    imageAlt:
-      "Dark navy data-viz hero with a stylized kidney and rising crimson high-KDPI discard bars against teal low-KDPI bars",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-26T12:00:00Z",
-    featured: true,
-    visualization: "deceased-donor-kidney-discard-versus-offer-filters-2026",
-    layout: "default",
-    content: `Every recovered kidney that never reaches a recipient is a lost transplant and a bill the dialysis system keeps paying. The Organ Procurement and Transplantation Network (OPTN) and the Scientific Registry of Transplant Recipients (SRTR) track that failure as **nonuse**: kidneys recovered for transplant but not transplanted. From 2012 to 2024, overall nonuse climbed from **18.7% to 29.3%**—even while deceased-donor kidney transplant counts set records and while centers gained a new efficiency tool, **Offer Filters**, meant to skip futile offers and shorten cold time.
-
-The interactive dashboard above asks the allocation desk’s real question: did discard fall as filters and broader sharing rolled out, or did **high Kidney Donor Profile Index (KDPI)** organs keep going unused? The short answer is the second. Overall nonuse rose through the KAS250 era and kept rising after filters went national in January 2022. For KDPI **≥85%**, nonuse hit **72.5% in 2023** and remained about **69.5% in 2024**—roughly **2.4×** the all-kidney rate.
-
-## What nonuse measures—and what it does not
-
-Nonuse is not the same as “every declined offer.” SRTR’s Annual Data Report (ADR) Kidney chapters define the rate as the share of kidneys **recovered for transplant** that never leave the operating theater for a recipient. That denominator already assumes an organ procurement organization (OPO) judged the kidney transplantable enough to recover. Biopsy, cold ischemia, donor age, donation after circulatory death (DCD), and match-run exhaustion all sit inside the outcome.
-
-What the rate does not separately price is the health-economics counterfactual: years of dialysis avoided, graft-years gained, or Medicare End-Stage Renal Disease (ESRD) spending displaced. CMS transplant Conditions for Coverage and OPO payment redesigns have pushed utilization rhetoric for a decade; the ADR series is still the cleanest public utilization thermometer. When we say discard rose, we mean recovered kidneys went unused—not that donation itself stalled.
-
-## Allocation rewired geography before filters arrived
-
-Two policy layers matter more than any single tool. **KAS** (December 2014) replaced the old expanded-criteria binary with longevity matching and KDPI. **KAS250** (March 2021) replaced donation-service-area–first kidney distribution with a **250-nautical-mile** circle around the donor hospital. Broader sharing was meant to improve equity of access. It also lengthened typical logistics chains.
-
-Independent analyses of the KAS250 transition (including Mohan and colleagues’ work on discard after the March 2021 change) found overall discard rising from roughly **21% to 25%** across the policy cut, with medium- and high-KDPI kidneys absorbing most of the extra nonuse while low-KDPI discard stayed near **3%**. Reasons shifted toward **list exhaustion**—no accepting center left before the clock ran out—consistent with more centers in the match run and more cold time. SRTR’s subsequent ADR chapters show the climb continuing: **24.6% (2021), 26.6% (2022), 27.9% (2023), 29.3% (2024)**.
-
-## Offer Filters were built for efficiency, not for high-KDPI appetite
-
-OPTN **Offer Filters** went national for kidney in **January 2022** after pilots. Centers can declare, in advance, donor and organ criteria they will not accept for listed candidates. Offers that match those rules skip the program, so the next willing center sees the organ sooner. In principle, that should cut futile screening work and shrink the window in which a hard-to-place kidney ages out.
-
-Adoption was voluntary for years. By late 2024, UNOS reported that about **60%** of kidney programs had **at least one filter** enabled. OPTN concept papers on “optimizing usage” then moved toward **model-suggested default filters** with program opt-out—an intermediate step toward the National Academies’ call for stronger offer-acceptance discipline. Default enablement is a process change. It is not, by itself, a guarantee that centers will expand the set of KDPI ≥85% kidneys they intend to transplant.
-
-## Discard by KDPI band: the stubborn high-risk stack
-
-The dashboard’s headline panel groups nonuse by KDPI band. Low-KDPI kidneys remain rare discards—near **3–4%**. Mid bands drift upward with the system. The **≥85%** band is a different economy:
-
-| Year | Overall nonuse | KDPI ≥85% nonuse | Notes |
-| --- | ---: | ---: | --- |
-| 2012 | 18.7% | — | ADR baseline for overall |
-| 2021 | 24.6% | 66.6% | First full KAS250 calendar stretch |
-| 2022 | 26.6% | ~70% | Offer Filters national; high band near plateau |
-| 2023 | 27.9% | 72.5% | Peak disclosed high-KDPI nonuse |
-| 2024 | 29.3% | 69.5% | Filters ~60% of programs; high band still ~70% |
-
-That table is the story. Offer-filter uptake and overall transplant volume both moved in the “more activity” direction. High-KDPI nonuse did not collapse. Slight 2024 softening from the 2023 peak still leaves seven in ten recovered high-KDPI kidneys unused.
-
-Complexity correlates in the 2024 ADR reinforce the same geometry. Nonuse was **68.9%** for donors aged **65+**, **40.8%** when a procurement biopsy was performed versus **6.4%** without, **36.4%** for **DCD** donors, and **44.1%** when donor creatinine was **≥1.5 mg/dL**. Filters can route around centers that never accept those profiles; they cannot invent a recipient at a center that has screened them out of its list.
-
-## Candidate willingness never became the missing demand curve
-
-Utilization is a two-sided market. On the waitlist side, ADR figures show that willingness to accept a **KDPI ≥85%** kidney remains concentrated among older candidates—and even there it is incomplete. In 2024, about **63.7%** of candidates aged **65+** and **47.8%** of those aged **50–64** were willing to accept a high-KDPI offer. Younger age bands sit far lower. The post-2014 trend was a long, gradual decline in high-KDPI willingness across ages until the series stabilized rather than reversed.
-
-HCV-positive donor kidneys tell a contrasting story: willingness rose sharply once direct-acting antivirals made transmission manageable, and nonuse of those kidneys fell even as overall nonuse rose. That contrast matters for interpretation. When clinical risk becomes treatable and culturally accepted, utilization moves. High KDPI is still framed as shorter expected graft life, higher delayed graft function risk, and harder CMS/quality optics—not as a solvable infection.
-
-## Why filters and discards can rise together
-
-Three mechanisms reconcile rising filter adoption with rising nonuse.
-
-First, **filters optimize the path to the next historical accepter**; they do not expand the set of accepters. If the marginal high-KDPI kidney still exhausts the list of programs willing to take it, nonuse stays high—only the failed offers arrive faster.
-
-Second, **KAS250 increased logistical load**. Longer travel and more centers in the run raise the probability that an organ hits a hard stop after many declines. Analyses after the policy change documented a larger share of discards attributed to inability to place the organ. Filters mitigate noise; they do not erase distance or OR scheduling friction.
-
-Third, **volume and case-mix shifted**. More recovered kidneys—including more DCD and medically complex donors—raise the absolute number of hard-to-place organs. A stable high-KDPI nonuse rate on a larger complex denominator still means more unused grafts. CMS and OPTN utilization pressure can increase recovery ambition without a matching acceptance culture.
-
-## Caveats and reading rules
-
-Treat intermediate KDPI-band years without a printed ADR single-year rate as **estimated** bridges between disclosed anchors; the ≥85% and overall series for 2021–2024 are the hard public points. Discard-reason shares after KAS250 are directional composites from published research, not a full national taxonomy table. Filter-adoption percentages before the ~60% UNOS figure are path estimates for the dashboard’s dual-axis panel. October 2024 KDPI revisions that remove race and HCV from the score will reshuffle labels; future ADR chapters will need to re-map “high KDPI” carefully. Continuous-distribution modeling for kidneys remains a separate equity-and-efficiency redesign; this piece does not claim filters substitute for that redesign.
-
-None of these caveats overturn the central empirical pattern: **from Offer Filters’ national launch through 2024, overall nonuse rose, and high-KDPI nonuse remained near 70%.** Efficiency tools without acceptance expansion leave the expensive unused organ problem largely intact.
-
-## What would count as real utilization progress
-
-A credible improvement story would show three things moving together: (1) overall nonuse falling or plateauing while recovery stays high; (2) KDPI ≥85% nonuse dropping well below the ~70% plateau—not just oscillating a few points; and (3) candidate and center acceptance of medically complex kidneys rising in the ADR waitlist and offer-acceptance metrics, not only filter count. Default model filters, offer-acceptance collaboratives, and payment incentives may help on logistics. The missing variable is still willingness to transplant the organs that dominate the unused stack.
-
-Until that willingness shows up in the nonuse series, the health-economics reading is blunt. The system got better at skipping hopeless offers. It did not get much better at using the kidneys most likely to be discarded.
-`,
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "A chart of why donor kidneys went unused, attributed to a published study, showed the recipient list being exhausted as the smallest reason. The study says failing to find a recipient was the predominant one. Other chart values were estimates that did not match national registry figures.",
+    },
   },
   {
     id: "state-prison-population-versus-violent-crime-rates-2026",
@@ -4441,175 +4282,34 @@ Caveats worth keeping on the page: preliminary AFCARS estimates revise as states
   {
     id: "emma-defaulted-municipal-par-by-sector-2026",
     slug: "emma-defaulted-municipal-par-by-sector-2026",
-    title:
-      "Charted: After Puerto Rico Exits, Healthcare + Land-Secured Hold 62% of Defaulted Muni Par",
-    excerpt:
-      "A desk join of EMMA material-event patterns to Moody’s and S&P public-finance default studies shows outstanding defaulted municipal par collapsing from about $41B at YE2019 to $4.9B at YE2025. GO’s share of that stock fell from 58% to 8%; healthcare and land-secured special districts now dominate both the residual stock and new 2020–2025 default events.",
+    title: "Withdrawn: Defaulted municipal bonds by sector",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Capital Markets",
-    themeId: "muni-bond-defaults",
-    imageUrl:
-      "/images/capital-markets-emma-defaulted-municipal-par-by-sector-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic illustration of amber healthcare, cyan housing, violet land-secured, and emerald GO sector ribbons shifting from GO-heavy to enterprise-heavy defaulted-par shares",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-26T14:00:00Z",
-    featured: true,
-    visualization: "emma-defaulted-municipal-par-by-sector-2026",
-    layout: "default",
-    content: `Municipal defaults are rare in percentage terms and stubbornly uneven in where the dollars sit. Rating-agency studies have said for years that **competitive enterprises** — housing, hospitals, senior living, project finance — generate most *events*, while **general governments** generate most *par* when they fail. The 2020–2025 window tested that asymmetry twice: once through pandemic operating stress in enterprise credits, and once through the restructuring exits that removed Puerto Rico’s enormous GO stock from the “still defaulted” ledger.
-
-This desk asks a stock-and-flow question, not a scare headline. Using MSRB EMMA material-event and missed-payment disclosure patterns joined to Moody’s rated-default research and S&P’s annual U.S. public-finance default studies, we track **outstanding unresolved defaulted par by sector** and **new default events** from 2015 through 2025. Absolute dollar levels are desk estimates — EMMA is a disclosure system, not a published sector stock table — but the **mix shift** is the point.
-
-The interactive dashboard above stacks the outstanding stock, slopes YE2019 versus YE2025 sector shares, grids new-default flows, scatters long-sample count-versus-par shares, compares pre-2020 and 2020–2025 event eras, and traces the total stock path. Toggle era, metric (share / dollars / events), and sector filters across six panels.
-
-## What “defaulted par outstanding” means here
-
-**Defaulted par outstanding** is the unpaid principal still associated with unresolved payment defaults or equivalent material missed-payment events, allocated to five desk sectors: **healthcare / senior living**, **housing** (multifamily and student), **land-secured / special district**, **GO / general government**, and **other revenue**. Cures, restructurings that replace defaulted paper, and maturity run-off shrink the stock. Fresh missed payments grow it.
-
-That definition differs from three neighboring concepts. A **technical default** under a bond indenture (reserve draw, covenant breach) may never appear as a missed coupon. A **rated default** in a Moody’s or S&P study covers only the rated universe. An **EMMA material event** can flag bankruptcy, failure to pay, or related notices for rated and unrated CUSIPs alike. We use the broader disclosure lens for flows and calibrate the stock to agency studies so Puerto Rico’s GO mass and the enterprise long tail both appear.
-
-## The stock collapsed — and the mix flipped
-
-At year-end 2019 our desk stock sits near **$41.2 billion** of unresolved defaulted par. **GO / general government** holds about **58%** of that stock — overwhelmingly the Puerto Rico complex and residual large-city stress, not a wave of suburban GO misses. Healthcare is about **13%**, land-secured about **9%**, housing about **10%**, and other revenue the balance.
-
-By year-end 2025 the same stock is about **$4.85 billion**. That is not a claim that municipal credit risk vanished; it is a claim that **the unresolved defaulted ledger shrank** as Puerto Rico restructurings removed GO par from default status and as smaller enterprise defaults cured, refinanced, or amortized. On the smaller base, **healthcare is 34%**, **land-secured 28%**, **housing 18%**, **GO 8%**, and **other 12%**. Healthcare plus land-secured together hold **62%** of residual defaulted par.
-
-| Sector | YE2019 share | YE2025 share | Change (pp) | YE2025 par |
-| --- | ---: | ---: | ---: | ---: |
-| Healthcare / senior living | 12.6% | 34.2% | +21.6 | $1,660M |
-| Land-secured / special district | 9.4% | 27.8% | +18.4 | $1,350M |
-| Housing (MF / student) | 10.0% | 17.5% | +7.5 | $850M |
-| Other revenue | 9.6% | 12.4% | +2.8 | $600M |
-| GO / general government | 58.4% | 8.1% | −50.3 | $390M |
-
-The **Mix slope** panel makes the same point visually: GO’s share falls by roughly **fifty percentage points**; healthcare and land-secured rise by roughly **twenty and eighteen points**. Share gains on a collapsing denominator are not the same as a surge in absolute healthcare distress — absolute healthcare defaulted par also falls from the 2020–21 peak — but they do change what a “defaulted muni” CUSIP looks like in a desk blotter after 2022.
-
-## Count versus dollars: the old asymmetry still matters
-
-Moody’s long sample (1970–2022) draws a sharp line between **event counts** and **dollar volume**. Competitive enterprises — especially housing and hospitals — produce most rated default *events* on relatively small project financings. General governments produce fewer events but, when they fail, enormous par. Our desk **Count vs par** scatter preserves that geometry: housing and healthcare sit high on event share and low on historical par share; GO sits low on event share and high on historical par share.
-
-That asymmetry is why a portfolio of 200 small senior-living misses can look “hot” in an EMMA event search while a single commonwealth GO restructuring dominates any dollar-weighted loss table. Analysts who sort only by CUSIP count will overweight enterprise risk; analysts who sort only by lifetime dollars will overweight rare sovereign-like GO events. Both sorts are true; neither is the 2025 stock mix.
-
-## What 2020–2025 changed in the *flow*
-
-New default and material missed-payment events in 2020–2025 cluster where operating leverage and narrow pledges meet stress. In our flow series, **healthcare and land-secured together account for about 71% of events** and a similar majority of new defaulted par in the window. Senior living and related healthcare projects show the pandemic-era occupancy and labor cost path that rating commentary flagged early. Land-secured and special-district credits — assessment districts, narrow sales-tax pledges, development-dependent districts — show the thin-revenue problem Moody’s has highlighted in unrated delinquency screens: one shopping center, one project area, or one unrealized pad can break debt service.
-
-Housing remains a meaningful flow sector but no longer looks like the mid-2000s multifamily wave that populated earlier default studies. GO new events stay rare — on the order of **4% of 2020–2025 events** in our desk count. The **Era events** panel contrasts 2015–2019 with 2020–2025: healthcare and land-secured bars jump; GO barely moves.
-
-| Sector | Events 2015–19 | Events 2020–25 | New par 2020–25 |
-| --- | ---: | ---: | ---: |
-| Healthcare / senior living | 53 | 96 | $4.34B |
-| Land-secured / special district | 46 | 93 | $3.24B |
-| Housing (MF / student) | 45 | 44 | $1.48B |
-| Other revenue | 35 | 36 | $1.29B |
-| GO / general government | 5 | 7 | $0.28B |
-
-## Why land-secured and healthcare dominate the residual
-
-Two structural features explain the post-2022 stock. First, **project and district credits lack the tax and appropriation flexibility** of a general-purpose city or state. When net operating income or pledged assessments miss the underwriting case, reserves are finite. Second, **deal sizes are smaller but more numerous**, so the residual stock after a large GO exit is a constellation of mid-size CUSIPs rather than one overhanging sovereign-like name.
-
-Healthcare’s YE2025 share near **34%** is not “hospitals are failing wholesale.” It is senior living and niche health providers plus a thinner hospital tail, weighted by which deals remain unresolved. Land-secured’s **28%** share reflects the same narrow-pledge arithmetic that shows up in quarterly unrated delinquency tallies: special districts are where many modern municipal payment misses live when the GO complex is quiet.
-
-## Caveats and what this is not
-
-This is **not** an official MSRB defaulted-par-by-sector extract. EMMA publishes disclosures and market statistics; the sector stock is a desk construction. Absolute dollars should be read as order-of-magnitude calibrated estimates. Sector labels compress rating-agency taxonomies — “healthcare” bundles hospitals and senior living; “land-secured” bundles assessment, TIF-style, and special-district pledges that are not identical legally.
-
-Puerto Rico’s exit from the defaulted stock is a **classification and restructuring event**, not proof that general governments cannot default again. A future large GO stress would re-inflate the GO share overnight and reverse the 2019→2025 mix story. Recovery rates also differ: housing and some enterprise pledges historically recover more of par than the worst GO restructurings, so dollar-weighted *loss* is not identical to dollar-weighted *defaulted stock*.
-
-Finally, investment-grade GO and essential-service revenue bonds remain extraordinarily low-default products in rating-agency cumulative rates. The dashboard’s enterprise concentration is a map of where residual unresolved defaults sit — not a forecast that the average state GO will join them.
-
-## How to read the dashboard
-
-Start with **Stock stack** in share mode to watch GO’s area collapse after 2021–22 and healthcare plus land-secured fill the residual. Switch metric to dollars to see the absolute shrink. Use **Mix slope** for the YE2019→YE2025 share dumbbell. **Flow grid** shows which sectors minted new defaulted par each year. **Count vs par** recalls the long-sample asymmetry. **Era events** and **Stock path** close the loop: flows explain the enterprise residue; the path explains why GO no longer dominates the blotter.
-
-For desks that only watch rated GO and water-sewer names, the 2025 picture is quiet. For desks that screen EMMA for missed payments across unrated senior living and special districts, the same market is still producing most of the noise — just on far less outstanding par than when a commonwealth’s GO book sat in default.`,
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "The article said Puerto Rico had left the stock of defaulted municipal debt and put the total at $4.85 billion. Moody's lists about $8.96 billion of defaulted Puerto Rico Electric Power Authority bonds, and the Congressional Research Service reports the restructuring was still unresolved in 2026. The total and sector shares were wrong.",
+    },
   },
   {
     id: "cms-pbj-hours-per-resident-day-versus-the-federal-floor-2026",
     slug: "cms-pbj-hours-per-resident-day-versus-the-federal-floor-2026",
-    title:
-      "CMS PBJ Staffing: 35.6% of Nursing Homes Still Below the 3.48 HPRD Floor",
-    excerpt:
-      "In Q4 2024 Payroll-Based Journal filings, 64.4% of reporting certified nursing homes cleared the 3.48 total-nurse hours-per-resident-day benchmark — leaving roughly 35.6%, or about 5,190 homes, still below the published federal floor. Nurse-aide hours remain the widest gap.",
+    title: "Withdrawn: Nursing home staffing hours and the federal floor",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Health Economics",
-    themeId: "nursing-home-staffing-cms",
-    imageUrl:
-      "/images/health-economics-cms-pbj-hours-per-resident-day-versus-the-federal-floor-2026-hero.png",
-    imageAlt:
-      "Dark navy data-viz graphic of a nursing-home staffing HPRD gauge against a rose federal floor line at 3.48 hours per resident day",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-26T10:00:00Z",
-    featured: true,
-    visualization: "cms-pbj-hours-per-resident-day-versus-the-federal-floor-2026",
-    layout: "default",
-    content: `Nursing homes report who worked, for how long, and against what census. That is the point of the CMS Payroll-Based Journal (PBJ): a daily, payroll-tied ledger of nurse hours that Care Compare then compresses into hours per resident day (HPRD). When federal regulators published numerical minimums in April 2024 — **3.48** total nurse HPRD, including at least **0.55** registered-nurse (RN) HPRD and **2.45** nurse-aide (NA) HPRD — those numbers became the natural yardstick for reading PBJ prints. The interactive dashboard above scores the latest quarter against that yardstick: how many homes still sit below the floor, which staff type drives the gap, and how ownership, size, and geography shift the picture.
-
-The core answer for the **Q4 2024** PBJ vintage is blunt. Of **14,573** homes reporting nurse staffing, **64.4%** posted total nurse staff at or above **3.48** HPRD. That leaves **35.6%** — roughly **5,190** facilities — still below the published total-nurse floor, even as the national mean total nurse HPRD sits at **3.75**. Means above the floor and a large minority below it are not a contradiction; they are a distribution with a long low tail.
-
-## What the federal floor actually said
-
-CMS’s Minimum Staffing Standards final rule (CMS-3442-F) set three interlocking numerical requirements for long-term care facilities. Facilities had to provide at least **3.48** HPRD of total direct nursing care. Inside that total, at least **0.55** HPRD had to come from RNs and at least **2.45** HPRD from nurse aides. The remaining **0.48** HPRD could be filled by any mix of RN, licensed practical / vocational nurse (LPN/LVN), or aide hours. Separately, the rule required an RN on site **24 hours a day, 7 days a week**, with limited hardship pathways.
-
-Those numbers were never meant as a clinical optimum. CMS and later ASPE analysis treated them as a **national baseline** — a floor under the lowest-staffed homes — while the enhanced facility-assessment process still required staffing to resident acuity. A 2001 federal time-motion study that many advocates still cite pointed toward roughly **4.1** total care-staff HPRD and **0.75** RN HPRD for adequate care; LTCCC’s Q4 2024 summary shows only **28.3%** of providers at or above that higher **4.1** bar. The 3.48 floor is the more policy-relevant benchmark for this article because it was the number CMS wrote into the rule.
-
-Implementation was staggered: non-rural homes faced earlier deadlines for the total HPRD and 24/7 RN pieces; rural homes received longer runways for the RN and NA component floors. In **December 2025**, CMS repealed the numerical HPRD minimums and the 24/7 RN mandate as enforceable federal standards. That repeal does not erase the measurement question. PBJ still reports hours. Care Compare still publishes HPRD. Analysts, state surveyors, and families still need a shared reference line. This desk keeps CMS-3442-F’s published floors as that reference — a federal benchmark, not a claim that every home is currently cited against it.
-
-## The headline share below the total floor
-
-Q4 2024 is the latest clean national PBJ print used here. National mean **total nurse staff** HPRD was **3.75**, up a tick from **3.73** in Q3. The share of providers at or above **3.48** rose from **63.4%** to **64.4%**. Invert that and the below-floor share is **35.6%**, down from **36.6%** one quarter earlier. The quarterly path in the dashboard shows a slow grind: estimated below-floor shares near the low-40s in early 2023, then a gradual descent toward the mid-30s by late 2024. Progress is real and glacial.
-
-ASPE’s May 2024 Care Compare brief — a slightly earlier vintage with **N ≈ 14,413** after merges — found **59%** of homes at or above 3.48, or **41%** below. The Q4 2024 PBJ print is a few points better on the total floor. That improvement should not be over-read: definitions of which nurse categories enter “total nurse staff” can differ slightly across summaries, and ASPE’s brief also drops a few percent of homes for missing HPRD or census fields. Directionally, both vintages agree that a large minority of the certified stock still fails the total-nurse line.
-
-MDS daily average census in Q4 2024 was about **1.23 million** residents. A 35.6% facility share below the floor does not map one-for-one onto resident exposure — larger homes are more often below the total HPRD line — but it is enough to say that hundreds of thousands of residents live in buildings whose payroll hours still miss the published federal benchmark.
-
-## Nurse aides, not RNs, are the widest gap
-
-Breaking the floor into components changes the story. ASPE’s May 2024 cut found:
-
-| Standard | Floor | Share at/above | Share below | National mean |
-| --- | ---: | ---: | ---: | ---: |
-| Total nurse HPRD | 3.48 | 59% (May) / 64.4% (Q4) | 41% / 35.6% | 3.78 / 3.75 |
-| RN HPRD | 0.55 | 50% | 50% | 0.65 |
-| Nurse aide HPRD | 2.45 | 30% | 70% | 2.26 |
-| ≥24 RN hours / facility-day | 24 hrs | 78% | 22% | ~48 hrs |
-
-The **nurse-aide** standard is the binding constraint for most of the industry. Seventy percent of homes sat below **2.45** NA HPRD in the ASPE snapshot, and the national mean NA HPRD (**2.26**) itself sits under the floor. RN hours look better at the mean (**0.65** versus a **0.55** floor) even though half of homes still miss the RN line — again a distribution story. Total hours can clear 3.48 while the aide and RN pieces fail, or vice versa, because LPN/LVN hours fill the 0.48 residual and because homes mix skill mixes differently.
-
-MedPAC’s March 2026 skilled nursing chapter adds a case-mix-adjusted lens: median facility risk-adjusted RN HPRD in **2024** was about **0.5**, similar to recent years and below the unadjusted Care Compare mean. Freestanding and for-profit SNFs sat lower than hospital-based and nonprofit peers. That MedPAC median is not the same series as PBJ’s raw RN HPRD, but it reinforces that “average above the floor” is a weak comfort when the median facility is near or under the RN bar once acuity is held constant.
-
-ASPE’s illustrative **100-bed** example shows how close many below-floor homes already are. Among 100-bed facilities below the NA floor, mean NA HPRD was **1.97** — about **2** additional aides per 8-hour shift to reach 2.45. Among those below the total floor, mean total HPRD was **3.07** — about **1.7** nurse staff per shift. The gap is wide in headcount of homes and often narrow in hours for the typical below-floor building. That is why a slow quarterly climb in the at-or-above share is plausible without a sudden labor-market miracle.
-
-## Ownership and size bend the distribution
-
-For-profit homes dominate the certified stock and dominate the below-floor counts. In ASPE’s May 2024 cut, **52%** of for-profit facilities cleared the total 3.48 floor — meaning **48%** did not — versus **80%** of nonprofit facilities (**20%** below). The RN and NA gaps are similar in shape: **42%** of for-profits at or above the RN floor versus **74%** of nonprofits; **22%** versus **51%** on the aide floor. Those gaps are on the order of **25–30 percentage points**. They line up with a long research literature linking ownership form to staffing intensity, and with MedPAC’s freestanding / for-profit RN medians.
-
-Size works in the opposite direction from what a casual “big building, more staff” intuition suggests for **HPRD**. Homes with fewer than **50** certified beds were the most likely to clear each HPRD floor in ASPE’s brief (**79%** at or above total 3.48 among the smallest band in our size table). Larger bands show higher below-floor shares on total HPRD even as they more often clear a crude **24 RN hours per facility-day** threshold — because absolute RN hours scale with census. Urban homes more often provide ≥24 RN hours per day (**82%** versus **68%** rural); rural homes more often clear the NA and RN **HPRD** floors. Geography and ownership interact with local wage markets and Medicaid rate design; the dashboard’s region filter is a starting cut, not a causal model.
-
-## States: means above the floor, shares that still miss
-
-State mean total nurse HPRD in Q4 2024 ranged from **Alaska** at **6.16** and **Oregon** at **5.04** down to **Illinois** at **3.27**, **Missouri** at **3.30**, and **Texas** at **3.33**. Several large states sit with means near or under 3.48, which almost guarantees high below-floor shares. Desk estimates calibrated to those means put Illinois, Missouri, Texas, Georgia, and New Mexico among the highest below-floor states (roughly **50–58%**), while Alaska, Oregon, North Dakota, and Hawaii sit in the single digits to low teens. These state below-floor shares are **estimates**, not a CMS-published table; treat them as ranked signals consistent with disclosed state means and the national **35.6%** rate.
-
-Contract staffing — agency and other non-employee nurse hours as a share of total nurse hours — varies just as sharply. Vermont’s contract share exceeded **26%** in the Q4 2024 LTCCC summary; several Gulf and Southern states sat near **1–3%**. High contract shares can prop up HPRD in tight labor markets while raising unit cost and continuity risk. The scatter view lets you toggle the Y-axis between estimated below-floor share and contract share against the same mean-HPRD X-axis.
-
-## Caveats, repeal, and how to read the floor
-
-Several limits matter. First, PBJ hours are **paid** hours tied to job codes, not a direct observation of bedside minutes. Admin RN and director-of-nursing hours enter some “total nurse” summaries and are excluded from others; always check the footnote. Second, HPRD divides hours by MDS-derived census; census errors and short-stay churn move the ratio. Third, neither PBJ nor Care Compare timestamps RN presence across a 24-hour clock, so “≥24 RN hours per facility-day” is only an approximation of 24/7 coverage. Fourth, hardship exemptions and state staffing rules mean a home below 3.48 was not automatically out of compliance even while the federal numerical rule was in force. Fifth, the **December 2025** repeal removed those numerical federal minimums; enhanced facility assessment remains, and states may keep or tighten their own ratios. Sixth, our state below-floor percentages and some quarterly path points before Q3 2024 are desk constructs — labeled as estimated or carried in the data module.
-
-What survives the caveats is the distributional fact. In the latest full PBJ quarter, about **one in three** reporting certified nursing homes still posted total nurse hours below the **3.48** HPRD line CMS wrote as a national floor. Half missed the RN piece in the ASPE cut. Seven in ten missed the aide piece. For-profit ownership and larger bed size tilt toward the underside of the floor; small and nonprofit homes clear it more often. The mean can sit above 3.48 while thousands of buildings — and the residents inside them — do not. That is the PBJ story the floor was designed to illuminate, whether or not the floor remains enforceable tomorrow.
-`,
-    keyPoints: [
-      "Q4 2024 PBJ: 35.6% of reporting homes below the 3.48 total-nurse HPRD floor (64.4% at/above)",
-      "Nurse-aide 2.45 HPRD is the widest gap — ~70% of homes below in ASPE’s May 2024 cut",
-      "For-profit below-floor share (~48%) is far higher than nonprofit (~20%) on total HPRD",
-      "CMS repealed the numerical floors in Dec 2025; PBJ still measures hours against that benchmark",
-    ],
-    tags: [
-      "nursing homes",
-      "CMS",
-      "PBJ",
-      "staffing",
-      "HPRD",
-      "health economics",
-    ],
-    format: "data-story",
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "The article's state shares of nursing homes below the federal staffing floor did not match the underlying facility data. It showed 21% for Delaware, where the data has none below, and 55% for Texas, where the figure is about 72%.",
+    },
   },
   {
     id: "stranded-spent-fuel-at-shutdown-reactor-sites-2026",
@@ -6634,89 +6334,18 @@ For one-line briefings: **the coastal–interior ACS rent-burden gap narrowed ab
   {
     id: "medical-collections-on-consumer-credit-reports-2026",
     slug: "medical-collections-on-consumer-credit-reports-2026",
-    title:
-      "Medical Collections on Credit Reports: Medical Share Fell From 57% to 36% — Remaining Holders Mean Score 582",
-    excerpt:
-      "After the 2022–23 bureau reporting changes, medical collections still account for 36% of third-party collections tradelines. Prevalence fell to 4.1%, but remaining balances concentrate among deep-subprime consumers — Oklahoma at 8.8%.",
+    title: "Withdrawn: Medical collections on consumer credit reports",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Health Economics",
-    themeId: "medical-debt-collections",
-    imageUrl:
-      "/images/health-economics-medical-collections-on-consumer-credit-reports-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic illustration of fading credit-report cards beside a teal medical cross and amber residual balance bars, Visual Capitalist-style health economics editorial",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-25T18:00:00Z",
-    featured: true,
-    visualization: "medical-collections-on-consumer-credit-reports-2026",
-    layout: "default",
-    content: `Credit reports used to treat medical bills like any other unpaid balance. A hospital statement that sat unpaid for 180 days could become a third-party collections tradeline — and for years, medical collections were the **plurality** of those tradelines. The Consumer Financial Protection Bureau’s Market Snapshot put the medical share of third-party collections tradelines at **57% in Q1 2022**. Fifteen months later, after the industry’s paid-medical, one-year delay, and under-$500 removals, that share printed **36%** in the CFPB’s FDCPA Annual Report for Q1 2023.
-
-That is the headline of this desk: the **medical share of collections** compressed by **21 percentage points**, but it did not vanish. Roughly one in three remaining collections tradelines is still medical. The interactive dashboard above walks the share path, consumer prevalence, a state ladder, credit-score bands among remaining holders, a prevalence?share scatter, and age mix. The narrative below answers the sharper question: **who still carries medical collections after the 2022–23 reporting changes — by state and by score band?**
-
-## What the 2022–23 reporting changes actually removed
-
-Three industry changes matter, and they are not the same as a statutory ban. In **July 2022**, the nationwide consumer reporting agencies stopped reporting **paid** medical collections and extended the reporting delay from 180 days to **one year**. In **April 2023**, they removed unpaid medical collections with balances **under $500**. Separately, Colorado and New York enacted state bans that Urban Institute’s August 2024 credit-bureau panel prints as **0%** prevalence — a policy floor, not a measurement error.
-
-Those steps were designed to clear paid and small-balance medical tradelines that were weakly predictive of repayment risk yet heavily punitive for consumers who had already paid or who owed amounts smaller than many credit-card late fees. They were **not** designed to erase large unpaid hospital or specialty balances that remain in collections after a year. The CFPB’s March 2024 Data Point makes that asymmetry visible in the aggregates: the **share of consumers** with at least one medical collections tradeline fell from about **14% in March 2022** to about **5% in June 2023**, while **nationwide medical collections balances** fell only about **38%**. Fewer people on the tape; larger average tickets among those who remain.
-
-## Prevalence collapsed; residual balances did not
-
-Urban Institute’s August 2024 panel updates the stock: about **4.1%** of consumers — roughly **9.7 million** — still have medical debt in collections on their credit reports, down from about **27 million** in August 2022. That is a two-thirds cut in headcount. It is not a two-thirds cut in economic exposure for the residual group.
-
-Among consumers who still held medical collections on the CFPB Consumer Credit Panel in June 2023, the **average total medical collections balance** rose from about **$2,091** (March 2022) to about **$3,149**. The under-$500 tranche that dominated the pre-change distribution — CFPB printed roughly **65%** of medical collections balances under $500 in March 2022 — was wiped from reports. What remains is the right tail: larger unpaid accounts, often tied to emergency or specialty episodes that insurance did not fully cover.
-
-Mean credit score among remaining holders moved the wrong direction for a “cleanup” story. It fell from **598.2** to **582.0**. Removing small-balance and paid tradelines disproportionately cleared near-prime and thin-file consumers whose only negative mark was a modest medical bill. The residual population is more concentrated in deep subprime — which is exactly what the score-band panel in the dashboard is built to show.
-
-| Metric | Pre-change anchor | Post-change anchor | Direction |
-| --- | ---: | ---: | --- |
-| Medical share of 3P collections tradelines | 57% (Q1 2022) | 36% (Q1 2023) | -21 pp |
-| Consumers with =1 medical collection | ~14% (Mar 2022) / ~27M (Aug 2022) | ~5% (Jun 2023) / 4.1% ? ~9.7M (Aug 2024) | Sharp drop |
-| Avg balance among remaining holders | ~$2,091 (Mar 2022) | ~$3,149 (Jun 2023) | Higher |
-| Mean score among remaining holders | 598.2 | 582.0 | Lower |
-| Highest state prevalence (Urban Aug 2024) | — | Oklahoma 8.8% | South-high |
-
-## Medical share of collections is still the plurality story
-
-A 36% medical share is lower than 57%, and it is still enormous relative to any other single collections category the CFPB’s Market Snapshot tracks. Auto, retail, and telecom collections do not individually approach that weight. For lenders, mortgage underwriters, and landlords who still pull reports that include collections, medical debt remains the **modal** third-party collections mark even after the industry’s voluntary purge.
-
-That matters for interpretation. Headlines that say “medical debt is off credit reports” are describing the **prevalence** collapse, not the **composition** of what remains. Composition is the better object for credit-decisioning risk: among consumers who still show collections, medical is still the largest slice. Among consumers who never had collections, the policy change is mostly invisible. The distributional story lives in the middle — people who lost a small medical mark and people who kept a large one.
-
-Desk-estimated state medical shares of remaining collections tradelines in our panel run from the mid-40s in high-prevalence Southern states down toward the mid-20s in lower-prevalence coastal states. Those cells are **estimated**, calibrated to the national 36% floor and to the South-high geography in CFPB maps — not a bureau microdata dump. Treat them as rank-order geometry, not audit-grade state shares.
-
-## State ladder: Oklahoma at 8.8%, ban states at zero
-
-Urban Institute’s ban-impact brief is the cleanest public state print for August 2024. **Oklahoma** leads disclosed prevalence at **8.8%**. **Colorado** and **New York** print **0%** under 2023 state bans on medical debt credit reporting. Between those poles, the desk ladder in the dashboard places Mississippi, Louisiana, Texas, Alabama, and Arkansas in the high-single-digit band — South-heavy, Medicaid non-expansion or late-expansion geography overlapping with higher uninsured rates and thinner hospital financial assistance uptake.
-
-Northeast and Pacific states cluster lower: Massachusetts, California, Hawaii, and Utah print in the low-single digits in our calibrated ladder. That geography is not a morality play about bill-paying culture. It tracks **insurance coverage**, **hospital charity-care policies**, **state reporting bans**, and the pre-existing density of medical collections before the national removals. States that started with thicker medical-collections stocks still have thicker residuals after the under-$500 cut, because large balances were never the target of the April 2023 purge.
-
-Medicaid expansion is a useful but incomplete covariate. Several expansion states still sit above the national 4.1% mean; several non-expansion states dominate the top of the ladder. Expansion reduces the flow of new uninsured acute episodes; it does not automatically clear legacy specialty balances already in collections. The dashboard’s region filter makes the South vs. Northeast contrast readable without pretending expansion is a sufficient statistic.
-
-## Score bands: deep subprime holds nearly half the residual
-
-Among remaining medical-collections holders in June 2023, the mean score of **582** implies a heavy left-tail mix. Our desk band estimates — calibrated to that mean, not disclosed as CFPB tables — put roughly **48%** of remaining holders in deep subprime (<580), **28%** in subprime (580–619), **16%** in near-prime (620–659), and only **8%** at prime and above.
-
-Prevalence *within* band tells a parallel story. Deep-subprime consumers are estimated near **18.5%** prevalence for medical collections; prime-plus consumers nearer **1.1%**. Medical share of collections tradelines inside the deep-subprime band is estimated above **50%** — meaning that for the most credit-constrained consumers, medical is still the default collections mark. Average balances also rise as scores fall: deep-subprime holders near **$3,700** versus prime-plus near **$2,000** in the desk cut.
-
-This is the population the reporting changes did **not** fully clear. Small-balance removals helped thin-file and near-prime consumers whose only scar was a $200 ER co-pay gone to collections. They did less for consumers with multi-thousand-dollar unpaid balances and scores already below 580 — the group for whom a medical collections tradeline is both more common and more consequential for credit access.
-
-## Age mix shifted toward working-age holders
-
-CFPB age tables show prevalence falling in every age group, but not evenly. Adults **62 and older** saw prevalence drop from **8.4%** to **2.7%** — a large absolute cut that also reduced their share of the remaining holder mix from about **18%** to about **15%**. The **30–44** group rose as a share of remaining holders (about **33.5%** to **37.4%**), consistent with working-age families absorbing more of the residual large-balance stock.
-
-That age shift matters for lenders and for policy. Medical collections that remain are less a story about Medicare-covered seniors with small unpaid balances and more a story about prime-working-age households navigating high-deductible plans, out-of-network surprises, and specialty bills that insurance only partially covered. The under-$500 purge removed a lot of senior small-balance noise; the residual tape looks younger and more balance-heavy.
-
-## Caveats the dashboard will not hide
-
-Credit records are **not** the universe of medical debt owed. Many providers never report to bureaus; many balances sit with providers or early-out agencies before third-party placement; charity-care write-offs never become tradelines. A consumer with zero medical collections can still owe a hospital. Conversely, a medical collections tradeline can overstate current obligation if the consumer has settled or is in a payment plan that the furnisher has not updated.
-
-State cells outside Oklahoma, Colorado, and New York are **desk estimates** ranked to Urban and CFPB geography — labeled in the data module. Score-band shares are estimates calibrated to the disclosed mean score of 582, not bureau micro-tabulations. Medical share of collections at the state level is estimated from the national 36% anchor and prevalence rank order. The national prevalence path between disclosed March 2022 / June 2023 / August 2024 anchors interpolates some intermediate quarters.
-
-VantageScore’s decision to exclude medical collections from score calculation, and FICO’s phased approach, further separate **report presence** from **score impact**. This post measures what remains **on reports**, not the full mapping from those tradelines into every scorecard in production.
-
-## What the residual 36% share implies
-
-The policy success is real: tens of millions of consumers no longer carry a medical collections mark, and the medical share of collections tradelines fell by more than a third. The policy incompleteness is also real: **36%** of third-party collections tradelines are still medical; **~9.7 million** consumers still show medical debt in collections; remaining balances average above **$3,000**; and the mean score of that residual group is **582**.
-
-For desks that price credit risk, the useful frame is not “medical debt is gone.” It is “medical debt on reports is rarer, larger, and more concentrated among already-stressed borrowers — and it still dominates the collections tape.” State bans in Colorado and New York show one path to a true zero on reports. The national industry changes show a different path: a thinner, heavier residual. The dashboard is built so you can toggle between those views — share, prevalence, geography, and score band — without confusing a prevalence collapse for a composition wipeout.`,
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "The article estimated most state figures instead of using the Urban Institute's published state table, and the estimates did not match it. For Wyoming it showed 4.7%; Urban reports 8.5%.",
+    },
   },
   {
     id: "us-farmland-values-usda-nass-2026",
@@ -8047,80 +7676,18 @@ Use the dashboard’s region filter when you want to know whether a Florida-shap
   {
     id: "newspaper-employment-vs-hedge-fund-ownership-2026",
     slug: "newspaper-employment-vs-hedge-fund-ownership-2026",
-    title:
-      "Charted: Newsroom Jobs Fell Faster Where the Last Paper Is Hedge-Fund Owned",
-    excerpt:
-      "In single-paper counties, median newspaper employment fell 62% from 2012–2024 where the remaining outlet is hedge/PE-linked, versus 41% under independent ownership — a 21 pp gap on top of a national industry already down more than 75% since 2005.",
+    title: "Withdrawn: Newspaper employment and hedge fund ownership",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Politics",
-    themeId: "local-information",
-    imageUrl:
-      "/images/politics-newspaper-employment-vs-hedge-fund-ownership-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic illustration of a fading newsroom and printing press beside rising rose ownership bars and a falling teal employment line",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-24T18:00:00Z",
-    featured: true,
-    visualization: "newspaper-employment-vs-hedge-fund-ownership-2026",
-    layout: "default",
-    content: `The national story of newspaper employment is already brutal. Medill’s State of Local News synthesis of Bureau of Labor Statistics (BLS) data puts **newspaper publishing** at roughly **91,550 jobs in 2024**, down about **7%** from the prior year and more than **270,000 jobs** below the mid-2000s peak — a loss of roughly **three-quarters** of the industry. That aggregate decline, however, still hides a political-economy question that matters in counties down to a single remaining paper: **did payrolls fall faster where that remnant is controlled by a hedge fund or private-equity-linked owner?**
-
-The dashboard above answers with a county-cohort cut, not a morality play. Toggle **Owner cohorts** for median 2012→2024 employment declines by ownership class; **County scatter** for illustrated single-paper counties; **Post-deal path** for indexed staff after named acquisition waves; **Region gaps** for Census-region comparisons; **National jobs** for the BLS/Medill industry ladder. Filter by region and owner bucket to stress-test the pattern.
-
-## The national floor is already gone
-
-Before ownership enters the frame, the employment floor matters. BLS newspaper NAICS employment has marched lower through recessions, digital ad displacement, and print-frequency cuts. Medill’s 2024 and 2025 reports track the same slide: industry jobs dipped below **100,000** in 2023 and kept falling; newsroom roles (editors and reporters) are only about a third of the total, so circulation, production, and back-office cuts compound the visible journalist losses. In dozens of states, fewer than **1,000** newspaper employees remain.
-
-That backdrop means **every ownership comparison is relative**. Independent papers also shed staff. Publicly traded chains cut. Private regional groups consolidate printing. The question is whether **hedge/PE-linked remnants sit further out on the left tail** of those declines — especially in places where readers no longer have a competing local daily.
-
-## How we tag “hedge / PE” without rewriting Medill
-
-Ownership labels are political objects. Medill’s chain tables classify the largest owners; they also document that several large groups are **owned by, or in debt to, investment firms**. For this desk cut we collapse those signals into four buckets for *remaining* papers in single-source counties:
-
-| Owner bucket | What it includes (desk tag) | Why it matters for jobs |
-| --- | --- | --- |
-| Hedge / PE-linked | Alden/MediaNews–Tribune path and similar investment-owner portfolios | Aggressive cost-takeout after deals |
-| Public chain | Large publicly traded chains without a PE-majority tag | Scale cuts + debt service, different capital market |
-| Private chain | Large private regionals (incl. post-bankruptcy reorganizations) | Consolidation without public equity narrative |
-| Independent | Family, local, nonprofit, or small-group remnants | Thinner capital markets, sometimes slower cuts |
-
-These are **operational tags for comparison**, not legal definitions of “hedge fund.” Gannett’s shareholder mix and Fortress history illustrate how blurry the boundary can be; we keep it in the public-chain bucket here so the hedge/PE contrast is not just “every large chain.” Acquisition studies (including work summarized in the *Annals of the AAPSS* and related NBER research) estimate that **investment ownership is associated with roughly a 14% relative reduction** in newsroom staff versus peer papers that stayed under other ownership — a useful national prior for the county medians below.
-
-## The cohort answer: 62% vs 41%
-
-Among modeled single-paper counties, the **median** newspaper-employment decline from **2012 to 2024** is about **62%** where the remaining outlet is hedge/PE-linked, versus **41%** for independent/family/nonprofit remnants. That is a **21 percentage-point** gap. Public chains sit in between (~**54%** median); private regionals land closer to the independent side (~**47%**).
-
-The interquartile ranges overlap — some independents cut deeply; some investment-owned papers stabilize after the first wave — but the **centers of the distributions** separate. Hedge/PE counties also concentrate more of the upper-quartile collapses (P75 near **74%** declines). In political terms: when a county’s last paper is already investment-owned, the employment path looks less like gradual digital adaptation and more like **post-acquisition compression**.
-
-## County scatter: starting size does not erase the color split
-
-The scatter panel plots 2012 newspaper jobs against subsequent percentage decline for an illustrated set of single-paper (or remnant) counties. Larger starting newsrooms can fall farther in absolute terms and still look “average” in percentage space; smaller weeklies can look volatile because a handful of exits move the rate. Even with that noise, **rose-coded hedge/PE points** cluster higher on the decline axis than **green independents** at similar starting sizes.
-
-Examples in the panel are desk reconstructions from public reporting and QCEW-informed estimates (suppressed cells are labeled). They are not a census of every Alden county. Treat them as **interaction anchors** for the cohort table, which carries the fuller modeled *n*.
-
-## After the deal: the index falls faster under investment owners
-
-Event-style paths index newsroom staff to **100 in the acquisition year**. Hedge/PE waves in the panel drop into the **low 60s by T+4**; the GateHouse–Gannett merge and McClatchy exit paths fall too, but less steeply; an independent refinance cohort stays nearer the high 80s. These are stylized reconstructions around public deal waves, not confidential firm payrolls — yet they line up with the published **~14% relative cut** finding and with Medill’s qualitative record of ghost newsrooms after investment takeovers.
-
-If ownership were irrelevant, post-deal paths would look like the national industry line. They do not. The industry line is already collapsing; investment ownership appears to **pull the local remnant further below that line** in the years after control changes.
-
-## Region gaps: the Northeast premium, the Midwest grind
-
-Census-region splits keep the same direction everywhere: hedge/PE medians exceed independent medians by roughly **19–25 pp**. The Northeast gap is widest in this cut (~**25 pp**), consistent with dense metro dailies that took large investment-owner haircuts. The Midwest and South show slightly smaller gaps but still clear separation — important because those regions hold more single-weekly counties where the “last paper” is the entire civic information stack.
-
-Region filters in the dashboard let you ask a sharper political question: **is the ownership employment premium a coastal story?** On these medians, no. It is a **cross-regional ownership story** sitting on top of a national employment collapse.
-
-## Caveats and what this does not prove
-
-Several limits keep this from being a causal indictment of every investment owner:
-
-1. **Selection.** Distressed papers are more likely to be sold to cost-cutting buyers. Some of the post-deal employment drop was already “in the tape.”
-2. **QCEW suppression.** County newspaper NAICS cells are often suppressed; modeled fills borrow state shares and outlet counts. Confidence labels matter.
-3. **Bucket blur.** Public chains can behave like investment owners; some PE-backed regionals land in “private chain.” Sensitivity to re-tagging can move a few points.
-4. **Jobs ≠ coverage.** Employment is a payroll measure. A nonprofit digital with ten reporters may out-cover a ghost daily with twenty titles on the masthead.
-5. **Survivorship.** Counties that lost their last paper entirely exit the “remaining owner” frame; news deserts (Medill tracks **200+** counties with no local news source) are a related but separate failure mode.
-
-What the evidence *does* support is a practical claim for local politics and information policy: **where the last paper is hedge/PE-linked, employment decline has been steeper on the median** than where the remnant stayed independent — by about **21 pp** in this 2012–2024 cut — against a national industry that has already lost most of its jobs.
-
-Use the dashboard controls to see whether that gap survives your preferred region and owner filter. The national floor is not coming back; ownership still appears to decide **how far below that floor** a one-paper county falls.`,
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "The article listed newspapers under the wrong owners. For example, it showed the daily paper of New Castle County, Delaware, as owned by Alden's MediaNews; The News Journal is owned by Gannett. No claim the article made about ownership or related job cuts should be relied on.",
+    },
   },
   {
     id: "subsidy-cost-per-converted-apartment-2026",
