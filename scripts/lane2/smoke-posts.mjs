@@ -17,5 +17,6 @@ export const LANE2_SMOKE_POSTS = [
   { slug: "lake-michigan-huron-record-low-to-near-record-high", marker: "A century of Great Lakes water levels" },
   { slug: "major-atlantic-hurricanes-cluster-in-six-weeks", marker: "When Atlantic storms reach full strength" },
   { slug: "federal-final-rules-fewest-since-1995", marker: "What the Federal Register publishes" },
+  { slug: "federal-contract-spending-september-rush", marker: "The September contract rush" },
   { slug: "consumer-product-recalls-most-since-2007", marker: "How product recalls have changed" },
 ].map((post) => ({ ...post, forbidden: "Loading interactive charts" }));

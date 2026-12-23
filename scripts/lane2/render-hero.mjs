@@ -27,6 +27,7 @@ const nobel = await load("nobel-ages");
 const lakes = await load("lake-levels");
 const hurricanes = await load("hurricane-season");
 const federal = await load("federal-rules");
+const contractData = await load("contract-months");
 const recallData = await load("product-recalls");
 
 const BLUE = "#4f9be8";
@@ -274,7 +275,12 @@ function recallsHero() {
   return frame("Recalls Are Back Up", "U.S. consumer product recalls, 2000 to 2025", [], columns(recallData.YEARS.map((y) => ({ recalls: y.total })), [["recalls", ORANGE]], ["2000", "2025"]));
 }
 
+function contractsHero() {
+  return frame("The September Rush", "Federal contract dollars by month, fiscal 2025 (October to September)", [], columns(contractData.ALL.at(-1).months.map((v) => ({ v })), [["v", BLUE]], ["Oct", "Sep"]));
+}
+
 const HEROES = {
+  "economics-federal-contract-spending-september-rush": contractsHero,
   "industry-consumer-product-recalls-most-since-2007": recallsHero,
   "politics-federal-final-rules-fewest-since-1995": rulesHero,
   "global-systems-major-atlantic-hurricanes-cluster-in-six-weeks": hurricaneHero,
