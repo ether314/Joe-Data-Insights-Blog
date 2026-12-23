@@ -154,7 +154,7 @@ export type SplitRow = { code: string; city?: string; flights: number; latePct: 
   exports: {
     RETRIEVED: { value: today() },
     YEAR: { value: YEAR },
-    CAUSE_NAMES: { value: ["Airline", "Weather", "Air traffic system", "Security", "Late-arriving aircraft"] },
+    CAUSE_NAMES: { value: ["Airline", "Weather", "National aviation system", "Security", "Late-arriving aircraft"] },
     TOTAL: { value: { ...summary(all), diverted: all.diverted, cancelled: all.cancelled, late: all.late, morning: summary(add(morningHours.map((h) => hours.get(h)))), evening: summary(add(eveningHours.map((h) => hours.get(h)))), airports: keys(airports).length } },
     HOURS: { type: "HourRow[]", value: HOURS },
     MONTH_HOUR: { value: range(1, 12).map((m) => range(0, 23).map((h) => { const t = monthHour.get(`${m}|${h}`); return t && t.completed >= 500 ? pct(t.late, t.completed) : null; })) },

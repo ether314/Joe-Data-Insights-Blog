@@ -3,17 +3,14 @@
 import { useState } from "react";
 import { Bar, BarChart, CartesianGrid, Line, LineChart, XAxis, YAxis } from "recharts";
 import { Tooltip } from "@/components/charts/SortedTooltip";
+import { CARRIER_NAMES } from "@/data/lane2/carrier-names";
 import { AIRPORTS, CARRIERS, CAUSE_NAMES, HOURS, MONTH_HOUR, RETRIEVED, TOTAL, YEAR } from "@/data/lane2/flight-delays.data";
 import { AXIS, Chart, compact, DataTable, GRID, Panel, Segmented, SERIES, Stats, TOOLTIP, VizShell } from "./kit";
 
 const MONTH = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
-export const CARRIER_NAMES: Record<string, string> = {
-  "9E": "Endeavor", AA: "American", AS: "Alaska", B6: "JetBlue", DL: "Delta", F9: "Frontier", G4: "Allegiant", HA: "Hawaiian",
-  MQ: "Envoy", NK: "Spirit", OH: "PSA", OO: "SkyWest", UA: "United", WN: "Southwest", YX: "Republic",
-};
 const clock = (hour: number) => `${hour % 12 || 12} ${hour < 12 ? "a.m." : "p.m."}`;
-/** Hours with enough flights for a stable share. */
-const BUSY = HOURS.filter((h) => h.flights >= 5000);
+/** The charts run from 5 a.m.; the thin small-hours departures are in the table. */
+const BUSY = HOURS.filter((h) => h.hour >= 5);
 
 function Heatmap() {
   const hours = BUSY.map((h) => h.hour);
@@ -76,7 +73,7 @@ export default function FlightDelaysDashboard() {
       slug="l2-flight-delays"
       title="Later in the day, later to arrive"
       deck={`U.S. domestic flights in ${YEAR} by scheduled departure hour.`}
-      source={`Source: Bureau of Transportation Statistics on-time performance data for reporting carriers. Late means arriving 15 minutes or more after schedule; cancelled and diverted flights are not in the late share. Retrieved ${RETRIEVED}.`}
+      source={`Source: Bureau of Transportation Statistics Reporting Carrier on-time data, which leaves out some regional operators. Late means arriving 15 minutes or more after schedule; cancelled and diverted flights are not in the late share. Retrieved ${RETRIEVED}.`}
     >
       <Stats
         items={[
@@ -88,6 +85,7 @@ export default function FlightDelaysDashboard() {
       />
       <Panel
         title="Share arriving late, by departure hour"
+        subtitle="It rises until 7 p.m. and then eases."
         controls={<Segmented label="Late by" options={[{ value: "latePct", label: "15 minutes or more" }, { value: "late60Pct", label: "An hour or more" }]} value={threshold} onChange={setThreshold} />}
       >
         <Chart height={260}>

@@ -6,7 +6,7 @@ export const RETRIEVED = "2026-12-23";
 
 export const YEAR = 2025;
 
-export const CAUSE_NAMES = ["Airline","Weather","Air traffic system","Security","Late-arriving aircraft"];
+export const CAUSE_NAMES = ["Airline","Weather","National aviation system","Security","Late-arriving aircraft"];
 
 export const TOTAL = {"flights":7001619,"latePct":22.3,"late60Pct":8.2,"cancelledPct":1.47,"diverted":19258,"cancelled":102876,"late":1534638,"morning":{"flights":1674078,"latePct":12,"late60Pct":3.8,"cancelledPct":1.24},"evening":{"flights":1554088,"latePct":31.8,"late60Pct":12.8,"cancelledPct":2.04},"airports":352};
 

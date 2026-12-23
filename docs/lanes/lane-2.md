@@ -71,4 +71,10 @@ NODE_OPTIONS="--import $PWD/scripts/lane2/use-system-chromium.mjs" node scripts/
 - Tornado rating -9 is "unrated" and belongs with EF0 for recent years.
 - Before comparing years, check for sites or series that start partway through
   (the Appalachian Trail is first counted in 2025).
+- 2026-12-23: batch 5, one post (flight delays by departure hour, 2025). One post
+  per round while earlier pull requests wait for review.
+- bts.gov, transportation.gov and ssa.gov refuse this container; do not retry.
+  transtats.bts.gov works.
+- The BTS Reporting Carrier file omits some regional operators (Endeavor,
+  Horizon and others); the Marketing Carrier file includes them. Say which.
 - Before each batch: merge `master` and read `docs/fact-check-log.md` (lane 3).

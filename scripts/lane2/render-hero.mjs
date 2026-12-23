@@ -21,6 +21,7 @@ const recalls = await load("vehicle-recalls");
 const planets = await load("exoplanets");
 const tornadoes = await load("tornadoes");
 const parks = await load("park-visits");
+const flights = await load("flight-delays");
 
 const BLUE = "#4f9be8";
 const ORANGE = "#f47230";
@@ -222,7 +223,13 @@ function parkHero() {
   return frame("Where the Visits Go", `National Park Service recreation visits, ${HEADLINE.year}`, [], body);
 }
 
+function flightHero() {
+  const rows = flights.HOURS.filter((h) => h.hour >= 5).map((h) => ({ hour: h.hour, late: h.latePct }));
+  return frame("Later Flights, Later Arrivals", `Share of U.S. domestic flights arriving late, by departure hour, ${flights.YEAR}`, [], columns(rows, [["late", ORANGE]], ["5 a.m.", "11 p.m."]));
+}
+
 const HEROES = {
+  "transport-logistics-us-flight-delays-by-departure-hour-2025": flightHero,
   "global-systems-us-tornado-reports-doubled-weak-ratings": tornadoHero,
   "economics-national-park-visits-half-at-few-sites": parkHero,
   "global-systems-high-tide-flood-days-us-tide-gauges": floodHero,
