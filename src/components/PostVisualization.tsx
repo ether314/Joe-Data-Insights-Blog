@@ -1249,21 +1249,6 @@ const UsCrushedStoneVsConstructionPutInPlace2026Dashboard = dynamic(
   },
 );
 
-const Global5gAuctionProceedsVsCoverage2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/Global5gAuctionProceedsVsCoverage2026Dashboard"
-    ).then((m) => m.Global5gAuctionProceedsVsCoverage2026Dashboard),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
 const RareDiseaseTrialDesertMap2026Dashboard = dynamic(
   () =>
     import(
@@ -1768,21 +1753,6 @@ const NcesPublicEnrollmentChangeByState2026Dashboard = dynamic(
     import(
       "@/components/visualizations/NcesPublicEnrollmentChangeByState2026Dashboard"
     ).then((m) => m.NcesPublicEnrollmentChangeByState2026Dashboard),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
-const EpaPm25SmokeDaysVersusPopulation2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/EpaPm25SmokeDaysVersusPopulation2026Dashboard"
-    ).then((m) => m.EpaPm25SmokeDaysVersusPopulation2026Dashboard),
   {
     ssr: false,
     loading: () => (
@@ -3085,10 +3055,6 @@ export function PostVisualization({
     return <UsCrushedStoneVsConstructionPutInPlace2026Dashboard />;
   }
 
-  if (type === "global-5g-auction-proceeds-vs-coverage-2026") {
-    return <Global5gAuctionProceedsVsCoverage2026Dashboard />;
-  }
-
   if (type === "rare-disease-trial-desert-map-2026") {
     return <RareDiseaseTrialDesertMap2026Dashboard />;
   }
@@ -3223,10 +3189,6 @@ export function PostVisualization({
 
   if (type === "nces-public-enrollment-change-by-state-2026") {
     return <NcesPublicEnrollmentChangeByState2026Dashboard />;
-  }
-
-  if (type === "epa-pm2-5-smoke-days-versus-population-2026") {
-    return <EpaPm25SmokeDaysVersusPopulation2026Dashboard />;
   }
 
   if (type === "usace-lock-unavailability-versus-barge-tonnage-2026") {
