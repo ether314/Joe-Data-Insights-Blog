@@ -93,7 +93,7 @@ export const YEARLY: YearRow[] = [
   { year: 2009, total: 630_227, sheltered: 403_308, unsheltered: 226_919, confidence: "disclosed" },
   { year: 2010, total: 637_077, sheltered: 403_543, unsheltered: 233_534, confidence: "disclosed" },
   { year: 2011, total: 623_788, sheltered: 392_316, unsheltered: 231_472, confidence: "disclosed" },
-  { year: 2012, total: 621_553, sheltered: 390_534, unsheltered: 231_019, confidence: "disclosed" },
+  { year: 2012, total: 621_553, sheltered: 390_155, unsheltered: 231_398, confidence: "disclosed" },
   { year: 2013, total: 590_364, sheltered: 394_698, unsheltered: 195_666, confidence: "disclosed" },
   { year: 2014, total: 576_450, sheltered: 401_051, unsheltered: 175_399, confidence: "disclosed" },
   { year: 2015, total: 564_708, sheltered: 391_440, unsheltered: 173_268, confidence: "disclosed" },
@@ -105,7 +105,7 @@ export const YEARLY: YearRow[] = [
   {
     year: 2021,
     total: null,
-    sheltered: 326_764,
+    sheltered: 326_126,
     unsheltered: null,
     note: "Sheltered-only national estimate during COVID disruptions",
     confidence: "estimated",
@@ -185,7 +185,7 @@ export type ShelterSplitRow = {
 /** 2024 night-of count by project / location type. */
 export const SHELTER_SPLIT_2024: ShelterSplitRow[] = [
   { id: "es", label: "Emergency shelter", people: 431_478, fill: "#0e7490" },
-  { id: "th", label: "Transitional housing", people: 65_778, fill: "#14b8a6" },
+  { id: "th", label: "Transitional housing and safe havens", people: 65_778, fill: "#14b8a6" },
   { id: "un", label: "Unsheltered", people: 274_224, fill: "#b45309" },
 ];
 
@@ -321,11 +321,11 @@ export const STATE_MIX_2024: StateMixRow[] = [
     state: "Hawaii",
     abbr: "HI",
     total: 11_637,
-    sheltered: 8_200,
-    unsheltered: 3_437,
-    unshelteredSharePct: 29.5,
+    sheltered: 7_595,
+    unsheltered: 4_042,
+    unshelteredSharePct: 34.7,
     yoyChangePct: 87.0,
-    confidence: "estimated",
+    confidence: "disclosed",
   },
 ];
 

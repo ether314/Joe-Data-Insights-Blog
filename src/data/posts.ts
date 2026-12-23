@@ -188,87 +188,54 @@ ForeignAssistance.gov, [country-level data download](https://s3.amazonaws.com/fi
     id: "first-time-buyer-share-versus-30-year-mortgage-rates-2026",
     slug: "first-time-buyer-share-versus-30-year-mortgage-rates-2026",
     title:
-      "First-Time Buyer Share Fell to 21% While 30-Year Rates Stayed Above 6%",
+      "Charted: First-Time Buyers Were 22% of Home Purchases in 2026, Near a Record Low",
     excerpt:
-      "NAR's Profile prints first-time buyers at a record-low 21% after Freddie Mac's 30-year average spent 2023–2025 above 6%. The typical first-time buyer is now 40 — seven years older than in 2021.",
+      "The typical first-time buyer is now 40. Both figures come from the REALTORS' annual survey covering July 2025 to June 2026.",
     category: "Real Estate",
     themeId: "homeownership-by-age-census",
     imageUrl:
-      "/images/real-estate-first-time-buyer-share-versus-30-year-mortgage-rates-2026-hero.png",
+      "/images/real-estate-first-time-buyer-share-versus-30-year-mortgage-rates-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic hero with a house silhouette, ascending amber mortgage-rate curve crossing a 6% line, and a descending teal first-time buyer share ribbon",
+      "Bar chart of the first-time home buyer share by survey year",
     publishedAt: "2026-09-02T20:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization:
       "first-time-buyer-share-versus-30-year-mortgage-rates-2026",
     layout: "default",
-    content: `When the Federal Reserve began lifting the policy rate in 2022, the housing market's financing channel moved almost immediately. Freddie Mac's Primary Mortgage Market Survey (PMMS) 30-year fixed contract rate jumped from a **2021** calendar-year average of **2.96%** to **5.34%** in **2022**, then locked in above **6%** for every full calendar year from **2023 through 2025**. The National Association of REALTORS® (NAR) Profile of Home Buyers and Sellers — the longest-running national survey of primary-residence purchasers — printed a parallel story on the buyer mix: first-time buyers fell from a recent peak of **34%** in the **2021** report to a record-low **21%** in the **2025** report.
+    content: `First-time buyers made up **22%** of home purchases in the National Association of REALTORS' 2026 survey, just above the record low of 21% a year earlier. The typical first-time buyer was **40**, matching the record high.
 
-This desk asks a narrow question: **did first-time buyer share fall as 30-year fixed rates rose above 6%?** The annual answer is yes — with an important mid-cycle caveat. The Profile share collapsed to **26%** in the **2022** report as rates were still climbing, briefly rebounded to **32%** in **2023** when sales volumes thinned and bidding wars cooled, then fell to successive record lows of **24%** (**2024**) and **21%** (**2025**) while Freddie Mac averages stayed above **6%**. The typical first-time buyer aged from **33** to **40** over the same stretch. House-price appreciation, measured by the FHFA purchase-only House Price Index, cooled from a **20.4%** year-over-year peak in **2022 Q2** to roughly **3%** by **2026 Q2** — so the rate lock, not accelerating prices alone, is the financing shock that keeps showing up in the buyer mix.
+## Share, age and mortgage rates
 
-## How the series line up
+| Survey year | First-time buyers, % of purchases | Median age | Average 30-year rate, % |
+| --- | ---: | ---: | ---: |
+| 2021 | 34 | 33 | 2.90 |
+| 2022 | 26 | 36 | 3.74 |
+| 2023 | 32 | 35 | 6.29 |
+| 2024 | 24 | 38 | 7.02 |
+| 2025 | 21 | 40 | 6.69 |
+| 2026 | 22 | 40 | 6.33 |
 
-Three instruments sit behind the dashboard. **Freddie Mac PMMS** (mirrored on FRED as MORTGAGE30US) is a weekly survey of 30-year fixed contract rates; annual and quarterly averages here are arithmetic means of those weekly prints. **NAR's Profile of Home Buyers and Sellers** is an annual survey of recent primary-residence buyers, typically covering purchases from July of the prior year through June of the report year. The first-time share is the percentage of those owner-occupant buyers who report this purchase as their first home. **FHFA's purchase-only House Price Index** (USSTHPI) supplies the quarterly price path and same-quarter year-over-year rates.
+Each survey covers purchases from July of the previous year through June, so we averaged Freddie Mac's weekly rate over the same months.
 
-A fourth series — the **REALTORS® Confidence Index (RCI)** monthly first-time share among existing-home purchases — appears in a separate panel because it is a *different* instrument. RCI monthly prints often sit higher than Profile annuals because of survey design, cash-buyer mix, and the distinction between existing-home closings and the broader primary-residence sample. Treat the monthly path as a higher-frequency pulse, not a substitute for the Profile's annual levels.
+## Rates alone do not explain it
 
-## The 6% threshold in the rate path
+The first-time share fell to 26% in 2022, before most of the rise in rates, then recovered to 32% in 2023 as rates climbed. Prices, the number of homes for sale, competition from repeat buyers and household finances also matter. Six yearly points cannot separate these.
 
-The **6%** line is not a theory — it is an empirical regime break in this cycle. Weekly PMMS prints crossed **6%** in **September 2022** and, with only brief dips toward the mid-5s in a handful of weeks, remained in a **6–7%+** band into **late 2026**. Calendar-year averages tell the same story in coarser grain:
+## Where rates are now
 
-| Year | Freddie Mac 30-yr avg | NAR FTB share | Median FTB age | FHFA HPI Q4 YoY |
-| --- | ---: | ---: | ---: | ---: |
-| 2021 | 2.96% | 34% | 33 | 18.0% |
-| 2022 | 5.34% | 26% | 36 | 10.8% |
-| 2023 | 6.81% | 32% | 35 | 5.2% |
-| 2024 | 6.72% | 24% | 38 | 5.4% |
-| 2025 | 6.60% | 21% | 40 | 3.5% |
+Freddie Mac's 30-year average was **7.15%** in its latest reading for December 2026.
 
-The **2021** row is the pre-hike reference: sub-3% money and a **34%** first-time mix. By **2023–2025**, every annual average cleared **6%**, and by **2025** the Profile share had given up **13 percentage points** from the 2021 peak. The interactive **Share vs rate** panel colors bars rose whenever the calendar-year average itself cleared **6%**, so the visual regime and the table above match.
+## Sources
 
-## Why 2023 briefly looked like a rebound
+National Association of REALTORS, Profile of Home Buyers and Sellers releases for [2026](https://www.nar.realtor/newsroom/first-time-home-buyer-share-inches-up-to-22-median-age-remains-at-record-high-of-40) and [2025](https://www.nar.realtor/newsroom/first-time-home-buyer-share-falls-to-historic-low-of-21-median-age-rises-to-40). Freddie Mac, [Primary Mortgage Market Survey](https://www.freddiemac.com/pmms).
 
-The **2023** Profile print of **32%** is the cycle's most common misread. It arrives *after* the first above-6% year and looks like a recovery. Two market facts sit underneath it. First, existing-home sales volumes collapsed as payment shock and locked-in low-rate owners removed listings; thinner competition can raise the *share* of first-time buyers even when the absolute number of first-time closings is soft. Second, the Profile survey window (roughly mid-2022 to mid-2023 for that report) still mixes months when rates were climbing with months when they had already settled above **6%**. The rebound did not survive the next two Profiles: **24%** then **21%** as elevated rates persisted and inventory stayed scarce at affordable price points.
-
-Bucket the eleven Profile years from **2015–2025** by the Freddie Mac calendar-year average and the pattern is cleaner. **Sub-4%** years average a **33.1%** first-time share and a median first-time age near **32**. **Above-6%** years (**2023–2025**) average **25.7%** and an age near **38**. That is a **7.4 percentage-point** share gap and a roughly **five-year** age gap across rate regimes — the dashboard's **Rate regimes** view.
-
-## Prices cooled; the payment shock did not
-
-FHFA's purchase-only index shows why "rates alone" is incomplete and why "prices alone" is also incomplete. Year-over-year house-price growth peaked at **20.4%** in **2022 Q2** — the same quarter Freddie Mac's quarterly average printed **5.27%** and was still racing higher. By **2026 Q2**, HPI year-over-year had slowed to about **3%**, yet the 30-year average remained above **6%**. Payment affordability is a function of *both* price level and the mortgage rate. Softening price *growth* does not unwind the higher *level* of prices established in 2021–22, and a **6.5%** note on a larger principal still dominates the monthly payment for a credit-constrained first-time buyer.
-
-The **Rate vs HPI YoY** panel is built for that juxtaposition: an area for FHFA year-over-year appreciation and a line for the quarterly PMMS average, with an optional **6%** reference. Watch **2022 Q4** — the first full quarter with a rate average above **6%** — as the hinge between the price boom and the financing lock.
-
-## Age is the quiet twin of the share collapse
-
-Share is not the only composition signal. NAR's median age of first-time buyers rose from **33** in the **2021** Profile to **36** (**2022**), eased one year to **35** (**2023**), then jumped to **38** (**2024**) and **40** (**2025**). In the 1980s, NAR notes, the typical first-time buyer was in their late twenties. A market that admits fewer first-time buyers *and* admits them later is compressing lifetime housing-wealth accumulation: fewer moves, less equity compounding, and a larger rent-to-own gap for the households still waiting.
-
-The age line in the dashboard tracks that quietly while the dual-axis share/rate chart carries the headline. Together they say the same thing: the post-6% regime did not merely shuffle who closes — it delayed *when* first-time buyers close.
-
-## Monthly RCI versus the annual Profile
-
-The monthly RCI path in the dashboard does **not** print a smooth collapse to **21%**. Selected months from **2021 through mid-2026** show first-time shares oscillating in the high-20s to low-30s even while PMMS averages sit above **6%**. That is not a contradiction of the Profile — it is a reminder that instruments differ. RCI asks REALTORS® about recent existing-home buyers; the Profile surveys owner-occupant primary-residence purchasers across new and existing stock and excludes investors and vacation homes. Cash-heavy repeat buyers, builder incentives on new homes, and seasonal composition can all move the monthly mix without rewriting the Profile's annual low.
-
-Use the monthly panel to see *timing* around the September 2022 cross of **6%**; use the Profile annuals for *level* comparisons across decades. Do not splice them into a single continuous series.
-
-## Caveats and what the desk is not claiming
-
-Several limits keep this from being a causal identification paper. The Profile survey window straddles calendar years, so pairing a report-year share with a calendar-year rate average is an approximate crosswalk, not a perfect contemporaneous match. First-time share is a *composition* statistic: it can rise when repeat buyers exit even if first-time closings fall in absolute terms. Inventory shortages, student-debt balances, local zoning constraints, and investor competition all affect entry independently of the mortgage rate. FHFA's national HPI smooths metro divergence — coastal and Sun Belt payment shocks differ. RCI monthly shares are not seasonally adjusted here and are sampled at selected months for the path chart rather than every print.
-
-The desk also does **not** claim that crossing **6%** is a universal historical law. In earlier decades, first-time shares near **40%** coexisted with higher nominal rates because price-to-income ratios and underwriting regimes differed. The claim is cycle-specific: **in the 2021–2025 window, the move from sub-3% money to a sustained above-6% band coincided with a collapse in NAR Profile first-time share to a record low, an aging of the first-time cohort, and a cooling — but not a reversal — of house-price growth.**
-
-## What to watch next
-
-Three prints will test whether the regime is easing or merely pausing. First, weekly PMMS: a sustained return of the 30-year average into the mid-5s would reopen payment capacity even if prices stay elevated. Second, the next NAR Profile: another print near **21%** (or lower) with rates still above **6%** would confirm composition scarring; a rebound toward the low-30s with rates still elevated would revive the 2023 "thin market" interpretation. Third, FHFA quarterly HPI: if year-over-year growth stays near **3%** while rates ease, the payment channel — not price acceleration — remains the binding constraint for first-time entry.
-
-Until those prints move together, the dashboard's simplest summary stands. **First-time share fell as the 30-year fixed rate rose above 6% and stayed there** — from **34%** to **21%** on the Profile, with the typical first-time buyer now **40** years old.
-`,
+**Updated and corrected December 23, 2026:** the post now includes the 2026 survey. It drops monthly buyer and house price charts, and years before 2021, that we have not checked.`,
     format: "data-story",
     keyPoints: [
-      "NAR Profile first-time share: 34% (2021) → 21% (2025)",
-      "Freddie Mac 30-year annual avg stayed ≥6% in 2023–2025",
-      "Median first-time buyer age: 33 (2021) → 40 (2025)",
-      "Above-6% years average 25.7% FTB share vs 33.1% in sub-4% years",
-      "FHFA HPI YoY cooled from 20.4% (2022 Q2) to ~3% (2026 Q2)",
+      "First-time buyers were 22% of purchases in the 2026 survey, up from a record low of 21%",
+      "The median first-time buyer was 40, up from 33 in the 2021 survey",
+      "Freddie Mac's 30-year average was 7.15% in December 2026",
     ],
   },
   {
@@ -1692,7 +1659,7 @@ Composition of the latest large PIT increase:
 | Unsheltered | +17,614 | 14.9% | +6.9% |
 | Total PIT | +118,376 | 100% | +18.1% |
 
-Inside the sheltered bucket, the January **2024** CoC national populations report shows **431,478** people in emergency shelter and **65,778** in transitional housing. Emergency shelter now dominates the sheltered stock; transitional housing has been declining for years as programs convert to permanent housing or reclassify as emergency shelter. The “sheltered increase” story is therefore mostly an **emergency shelter** story, not a rebirth of long-stay transitional models.
+Inside the sheltered bucket, the January **2024** CoC national populations report shows **431,478** people in emergency shelter and **65,778** in transitional housing and safe havens. Emergency shelter now dominates the sheltered stock; transitional housing has been declining for years as programs convert to permanent housing or reclassify as emergency shelter. The “sheltered increase” story is therefore mostly an **emergency shelter** story, not a rebirth of long-stay transitional models.
 
 ## January 2025 pulled back — still mostly on the sheltered side
 
@@ -1721,13 +1688,15 @@ None of those caveats reverse the arithmetic of the latest large increase. On HU
 ## What the sheltered-versus-unsheltered split is for
 
 Composition is a briefing tool for budgets, bed inventory, and street outreach — not a verdict on which form of homelessness “matters more.” Sheltered growth asks whether emergency capacity, hotel contracts, and transitional conversions are absorbing demand that housing markets are not. Unsheltered growth asks whether outreach, encampment responses, and permanent housing placements are keeping pace with people who never enter the shelter door. On the narrow question this brief asks — how the latest large PIT increase split — the published answer is clear: **85% sheltered, 15% unsheltered**, with January 2025’s partial pullback still majority sheltered. Use the dashboard’s window and change-focus toggles to hold the 2023→2024 jump, the longer 2007–2025 stack, or the 2025 decline alone.
+
+**Corrected December 23, 2026:** the Hawaii split and the 2012 and 2021 sheltered counts now match HUD's file, and the 65,778 figure is labeled as including safe havens.
 `,
     format: "data-story",
     keyPoints: [
       "2023→2024 PIT +118,376: 100,762 sheltered (85%) vs 17,614 unsheltered (15%)",
       "Sheltered rose 25.4%; unsheltered rose 6.9%; total rose 18.1% to 771,480",
       "Jan 2025 pulled back to 745,652 — first overall drop since 2016; ~69% of decline was sheltered",
-      "2024 mix: 431,478 emergency shelter, 65,778 transitional housing, 274,224 unsheltered",
+      "2024 mix: 431,478 emergency shelter, 65,778 transitional housing and safe havens, 274,224 unsheltered",
     ],
   },
   {
@@ -3209,7 +3178,7 @@ The acreage series did **not** scale with suppression. It dipped through the mid
 
 Suppression dollars and fuels acres answer different operational questions. Suppression pays for aircraft, crews, contracts, and overtime on active incidents. Fuels appropriations and accomplishment acres measure advance work — prescribed fire, mechanical thinning, and related treatments, including some acres where managed wildfire is counted toward fuels objectives. Dividing one by the other does **not** mean each treated acre “buys” a dollar of avoided suppression. It does mean the agency’s reactive cost ledger has grown far faster than its reported treatment footprint.
 
-That bridge metric rose from **$177/ac** in FY2010 to **$1,116/ac** in FY2021 before easing to **$693/ac** in FY2023 — still about **4×** the starting ratio. Era averages make the same point without pinning everything on a single spike year: pre-spike FY2010–14 averages roughly **$400/ac**, mega-fire FY2015–20 about **$750/ac**, and crisis-ramp FY2021–23 about **$850/ac**.
+That bridge metric rose from **$177/ac** in FY2010 to **$1,116/ac** in FY2021 before easing to **$693/ac** in FY2023 — still about **4×** the starting ratio. Era averages make the same point without pinning everything on a single spike year: pre-spike FY2010–14 averages roughly **$400/ac**, mega-fire FY2015–20 about **$700/ac**, and crisis-ramp FY2021–23 about **$930/ac**.
 
 ## What “treated acre” actually counts
 
@@ -3239,7 +3208,9 @@ Finally, FY2024 suppression was not yet published in the NIFC table used for thi
 
 If the political goal is to “treat our way out of suppression,” the FY2010–FY2023 record is a warning, not a proof of failure. Treatment acres can rise — they did in FY2023 — without catching a suppression ledger that responds to climate, housing, and fire behavior on a different timescale. The actionable read is narrower: **watch the ratio and the indexes together**. When suppression indexes sit near 450–650 while fuels indexes hover near 70–120, the agency is still living in a world where reactive costs dominate the fiscal narrative, even as fuels programs claim record years.
 
-The dashboard’s scatter view makes that geometry visible: fiscal years drift up the suppression axis faster than they move right on the acres axis. Closing that gap would require treatment pace, treatment quality on the right acres, and fire seasons that stop writing blank checks — three conditions that rarely arrive together.`,
+The dashboard’s scatter view makes that geometry visible: fiscal years drift up the suppression axis faster than they move right on the acres axis. Closing that gap would require treatment pace, treatment quality on the right acres, and fire seasons that stop writing blank checks — three conditions that rarely arrive together.
+
+**Corrected December 23, 2026:** the averages for FY2015 to 2020 and FY2021 to 2023 were misstated in the text. They are about $700 and $930 an acre.`,
     format: "data-story",
     keyPoints: [
       "FS suppression rose from $578M (FY2010) to $2.7B (FY2023), peaking at $3.74B in FY2021",
@@ -3520,76 +3491,54 @@ Bureau of Justice Statistics, [Jail Inmates in 2024, statistical tables](https:/
     id: "aging-out-counts-versus-young-adult-housing-instability-2026",
     slug: "aging-out-counts-versus-young-adult-housing-instability-2026",
     title:
-      "15,379 Youth Aged Out in FY2024 — NYTD Still Shows a Housing Gap at 21",
+      "Charted: About 15,000 Young People Aged Out of Foster Care in 2025",
     excerpt:
-      "AFCARS emancipation exits fell about 25% from FY2019 to FY2024, yet still make up roughly 9% of discharges. NYTD Cohort 3: 26% of 21-year-olds reported homelessness in the prior two years; 55% were employed.",
+      "In a federal follow-up survey of young people who were in care at 17, 26% of 21-year-olds said they had been homeless in the past two years.",
     category: "Politics",
     themeId: "foster-care-exits-afcars",
     imageUrl:
-      "/images/politics-aging-out-counts-versus-young-adult-housing-instability-2026-hero.png",
+      "/images/politics-aging-out-counts-versus-young-adult-housing-instability-2026-v2-hero.png",
     imageAlt:
-      "Dark navy data-viz hero with descending emancipation bars and a fragmented teal-rose house outline suggesting young-adult housing instability",
+      "Bar chart of homelessness among foster youth at ages 17, 19 and 21",
     publishedAt: "2026-08-26T14:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "aging-out-counts-versus-young-adult-housing-instability-2026",
     layout: "default",
-    content: `Every federal fiscal year, the Adoption and Foster Care Analysis and Reporting System (AFCARS) counts how many children leave foster care **without a permanent family**—discharged to **emancipation**, the administrative label for aging out. Separately, the National Youth in Transition Database (NYTD) asks cohorts of 17-, 19-, and 21-year-olds whether they have a job, a diploma, an adult they can call, and a roof that has held. The interactive dashboard above puts those ledgers side by side: how many exits still lack permanency, and what NYTD says about housing and work after the clock runs out.
+    content: `In federal fiscal year 2025, **15,030** young people left U.S. foster care by **emancipation**, meaning they aged out without being reunified, adopted or placed with a guardian. That was about **9%** of the 169,927 children who left care.
 
-The headline numbers are blunt. In **FY2024**, Children's Bureau AFCARS dashboard figures show **15,379** emancipation exits—about **9%** of **176,730** total discharges. That count is down roughly **25%** from **20,445** in **FY2019**, tracking the broader decline in the foster-care census. Yet the **share** of exits that end in aging out has stayed stubbornly near **8–9%**. On the outcomes side, NYTD Data Brief #8 (Cohort 3) finds that **26%** of 21-year-old respondents reported homelessness in the **prior two years**, and **44%** of youth who completed all three survey waves reported a homeless experience by age 21. Employment rises with age—**55%** employed full- or part-time at 21—but it never closes the housing gap.
+The year before, the count was 15,379.
 
-## What emancipation counts—and what it does not
+## Fewer children are leaving care overall
 
-AFCARS emancipation is a **discharge reason**. It means the exit was coded as aging out of care rather than reunification, adoption, guardianship, living with a relative, transfer, runaway, or death. It is the cleanest national count of exits **without permanency**, but it is not a headcount of every young person who ever experienced foster care, nor is it identical to the NYTD survey frame.
+| Fiscal year | Children who exited foster care |
+| --- | ---: |
+| FY2020 | 223,918 |
+| FY2021 | 214,542 |
+| FY2022 | 201,372 |
+| FY2023 | 186,870 |
+| FY2024 | 179,246 |
+| FY2025 | 169,927 |
 
-Youth can leave care at different ages depending on state extended-foster-care statutes. Some remain in care past 18; some exit earlier. Emancipation totals therefore mix jurisdictions with different age cutoffs and pandemic-era extensions. They also sit inside a shrinking system: total exits fell from about **249,000** in FY2019 to about **177,000** in FY2024. Absolute aging-out counts fell with that tide. The policy question is whether the **risk** of exiting without permanency—and the housing instability that follows—fell as fast.
+These totals are from the fiscal year 2025 report, which revised earlier years. Washington first reported under the current rules in 2025, so earlier totals leave it out. Figures are preliminary.
 
-## The volume path from FY2019 to FY2024
+## What happens by age 21
 
-The dashboard's emancipation-volume panel charts annual aging-out discharges against their share of all exits:
+A federal survey follows one group of young people who were in foster care at 17. These results are for the group surveyed in fiscal years 2017, 2019 and 2021.
 
-| Fiscal year | Emancipation exits | Share of exits | Total exits (glance) |
+| Age | Homeless | Employed, full or part time | High school diploma or GED |
 | --- | ---: | ---: | ---: |
-| FY2019 | 20,445 | 8% | 248,669 |
-| FY2020 | 20,010 | 9% | 223,918 |
-| FY2021 | 19,130 | 9% | 214,542 |
-| FY2022 | 18,538 | 9% | 201,372 |
-| FY2023 | 15,590 | 8% | 184,095 |
-| FY2024 | 15,379 | 9% | 176,730 |
+| 17 | 21% (ever) | 18% | 5% |
+| 19 | 21% (past 2 years) | 45% | 58% |
+| 21 | 26% (past 2 years) | 55% | 71% |
 
-Two patterns matter for desks that only watch one series. First, the **count** fell by about **5,000** over five years—real relief in absolute terms. Second, the **share** never left the high single digits. When the system shrinks mainly through fewer entries and faster reunification or adoption for younger children, older adolescents who remain in care can still dominate the emancipation column. A falling count with a stable share is not the same story as a system that closed the aging-out pathway.
+The survey reached 64% of eligible 21-year-olds, and the results are weighted to adjust for who did not answer. It includes young people who left care in different ways, not only those who aged out.
 
-FY2023 detail tables (May 2025 AFCARS dashboard printable) used AFCARS 2020 reporting rules and excluded Washington and Wyoming from some snapshots; FY2024 printables reflect later submissions. Treat year-to-year comparisons as directionally reliable for national emancipations, not as audit-grade state rollups.
+## Sources
 
-## NYTD Cohort 3: housing after the survey clock
+U.S. Children's Bureau, AFCARS reports for [fiscal year 2024](https://acf.gov/sites/default/files/documents/cb/2024-afcars-dashboard-printable.pdf) and [fiscal year 2025](https://acf.gov/sites/default/files/documents/cb/2025-afcars-dashboard-printable.pdf), and [National Youth in Transition Database Data Brief 8](https://acf.gov/sites/default/files/documents/cb/national-youth-transition-database-data-brief-8.pdf).
 
-NYTD does not survey every emancipated exit. States identify a baseline cohort of 17-year-olds in care and follow them at 19 and 21. Cohort 3 was eligible at age 17 in **FFY 2017** (**24,474** youth); **16,254** completed the baseline (66%). Follow-up response was **73%** at 19 and **64%** at 21 among those still eligible. The Children's Bureau weights responses to correct for non-response bias; published percentages are **weighted national estimates**, not raw respondent shares.
-
-Homelessness wording changes with age. At **17**, the question is lifetime experience; **21%** said yes. At **19** and **21**, the question is homelessness within the **past two years**: **21%** and **26%**, respectively. Of those reporting recent homelessness at 21, **90%** had left foster care. Among the **6,683** young people who completed **all three waves**, **44%** reported a homeless experience by age 21. That cumulative figure is the hardest housing signal in the brief—and the one that should sit next to any celebration of fewer emancipation exits.
-
-## Employment rises; it does not cancel instability
-
-Financial self-sufficiency improves across waves, but from a low floor. Full- or part-time employment was **18%** at 17, **45%** at 19, and **55%** at 21. Broader “employment-related” experience (jobs plus apprenticeships, internships, or on-the-job training) reached **65%** at 21. Educational credentials climb too: **75%** of 21-year-olds reported at least a high school diploma or GED, up from **5%** still in school-age baseline. Adult connections remain high (**87%** at 21), a protective factor that coexists with housing risk rather than erasing it.
-
-Public assistance—asked only of respondents **not in care**—was **23%** at 19 and **31%** at 21. By age 21, **79%** of survey respondents were no longer in foster care. The combination is politically awkward: a majority report work, three-quarters report a credential, nearly nine in ten report an adult connection—and more than one in four still report a recent homeless episode. Employment and housing are not the same outcome, and NYTD makes that visible without requiring a matched AFCARS–NYTD person file.
-
-## Why the two ledgers should be read together
-
-Child-welfare politics often treats aging-out volume and transition outcomes as separate beats. Volume answers “how many leave without permanency this year?” Outcomes answer “among surveyed transition-age youth, how common is homelessness or joblessness?” Neither ledger substitutes for the other.
-
-AFCARS can fall while NYTD housing risk stays elevated if the remaining emancipations are concentrated among youth with longer stays, fewer kin options, or weaker independent-living preparation. Conversely, NYTD can improve while emancipation counts stall if survey cohorts benefit from extended care that AFCARS still codes as in-care rather than emancipated. The dashboard's illustrative “housing-risk exposure” panel multiplies recent emancipation counts by the age-21 past-two-year homeless rate (**26%**). That product is **not** a matched caseload estimate—it is a scale reminder that tens of thousands of non-permanent exits still collide with a housing rate that has not collapsed.
-
-## Extended care, Chafee services, and the measurement gap
-
-Federal Chafee Foster Care Program for Successful Transition to Adulthood funding and state extended-care options are the main policy levers between these numbers. Extended care can delay emancipation and keep youth housed under agency supervision; Chafee services fund housing assistance, education aid, and employment supports that show up indirectly in NYTD. Neither automatically changes AFCARS discharge coding when a youth finally exits, nor does NYTD measure every Chafee-funded bed-night.
-
-Reading rules for the politics desk: (1) prefer emancipation **counts and shares** together; (2) treat NYTD homelessness windows carefully—lifetime at 17, past-two-years later; (3) do not equate survey response rates with population coverage; (4) keep FY2023/FY2024 AFCARS dashboard caveats in footnotes when comparing to pre-2020 report vintages. The interactive panels above let you toggle year windows and NYTD age waves without collapsing those distinctions.
-
-## Caveats
-
-Emancipation is one AFCARS discharge reason among several; “other” exits (transfer, runaway, death) are small nationally but matter in some states. FY2020–FY2021 pandemic extensions temporarily held some youth in care who would otherwise have aged out, so the early-pandemic dip in counts is partly policy, not solely permanency success. NYTD Cohort 3 outcomes are weighted estimates from surveys completed in FFY 2017/2019/2021; they are not a 2024 outcomes vintage. Public-assistance items exclude youth still in care. The illustrative exposure series deliberately mixes an AFCARS flow with an NYTD rate and should be cited as **estimated scale**, not as a Children's Bureau official product.
-
-None of those caveats erase the joint reading: **aging-out volume fell, but not to zero, and NYTD still shows a substantial housing gap by age 21 even as employment and credentials improve.** Volume without outcomes understates risk; outcomes without volume understates scale.
-`,
+**Updated and corrected December 23, 2026:** the post now includes fiscal year 2025. An earlier version had some exit totals wrong and said aging out had fallen 25% since 2019, a comparison we have not been able to check.`,
   },
   {
     id: "average-school-bus-age-versus-epa-clean-school-bus-awards-2026",
@@ -3785,80 +3734,47 @@ Sources: BJS *Prisoners in 2010* and *Prisoners in 2022 – Statistical Tables* 
     id: "afcars-exit-reasons-versus-median-time-in-care-2026",
     slug: "afcars-exit-reasons-versus-median-time-in-care-2026",
     title:
-      "Foster Care Exits: Reunification Fell to 44% as Median Stay Lengthened",
+      "Charted: Nearly Half of Children Leaving Foster Care Go Back to Their Parents",
     excerpt:
-      "After FY2019, national median months in care at exit rose from 15.5 to 17.5 by FY2022 while reunification's share of discharges slipped from 47% to 44% by FY2023. Adoption held near 26–27%; emancipation peaked at 9% then eased.",
+      "In fiscal 2025, 46% of exits were reunifications, 26% adoptions and 9% young people aging out.",
     category: "Politics",
     themeId: "foster-care-exits-afcars",
     imageUrl:
-      "/images/politics-afcars-exit-reasons-versus-median-time-in-care-2026-hero.png",
+      "/images/politics-afcars-exit-reasons-versus-median-time-in-care-2026-v2-hero.png",
     imageAlt:
-      "Dark navy editorial chart of foster-care exit mix bars against a rising median months-in-care line for FY2019–FY2023",
+      "Bar chart of how children left U.S. foster care",
     publishedAt: "2026-08-26T12:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "afcars-exit-reasons-versus-median-time-in-care-2026",
     layout: "default",
-    content: `Federal foster-care statistics are rarely read as a single time series of **two clocks**. One clock is the **exit mix**: the share of children who leave care through reunification with a parent or primary caretaker, adoption, guardianship, living with another relative, or emancipation (aging out without a permanent family exit). The other is **time in care at exit** — especially the national **median months** from the start of the foster-care episode to discharge. After FY2019, those clocks moved in different registers. Median months in care for children exiting rose from **15.5** in FY2019 to **17.5** in FY2021 and held at **17.5** in FY2022, while the reunification share of discharges drifted from **47%** toward **44%** by FY2023. Adoption's share edged from **26%** to **27%**; emancipation rose to **9%** in the pandemic window and later eased. The interactive dashboard above plots that dual story from Children's Bureau AFCARS reports and the FY2023 dashboard printable.
+    content: `In fiscal 2025, **46%** of the 169,927 children who left U.S. foster care went back to a parent or primary caretaker. Another 26% were adopted, and 9% aged out without joining a permanent family. Fiscal years end on September 30.
 
-The core policy question is not whether exits "got better" in the abstract. It is whether the **composition of exits** shifted as the typical exit episode lengthened — and whether that shift is large enough to treat as a structural change rather than noise around a still reunification-dominated system.
+## How children left
 
-## Two clocks: exit mix and median months
-
-AFCARS (the Adoption and Foster Care Analysis and Reporting System) is the Children's Bureau's case-level census of children served by title IV-E agencies. Annual report tables publish, among other things, the **reason for discharge** for children exiting during the federal fiscal year and the **mean and median months in care** for that exit cohort. Those are cross-sectional exit-year statistics, not a longitudinal survival curve for a single entry cohort — but they are the figures Congress, states, and advocates most often cite when asking whether permanency practice is speeding up or slowing down.
-
-From FY2019 through FY2022 (legacy AFCARS report tables), the national median for children exiting moved as follows:
-
-| Fiscal year | Exits (report N) | Median months in care | Reunification | Adoption | Emancipation | Guardianship |
+| Fiscal year | Children leaving | Back to parents | Adoption | Guardianship | Aged out | To a relative |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| FY2019 | 248,669 | 15.5 | 47% | 26% | 8% | 11% |
-| FY2020 | 224,396 | 15.9 | 48% | 25% | 9% | 10% |
-| FY2021 | 214,971 | 17.5 | 47% | 25% | 9% | 12% |
-| FY2022 | 201,372 | 17.5 | 46% | 27% | 9% | 11% |
-| FY2023* | 184,095 | ~18 (est.) | 44% | 27% | 8% | 10% |
+| 2019 | 248,669 | 47% | 26% | 11% | 8% | 6% |
+| 2021 | 214,971 | 47% | 25% | 12% | 9% | 6% |
+| 2022 | 201,372 | 46% | 27% | 11% | 9% | 6% |
+| 2024 | 176,730 | 45% | 27% | 11% | 9% | 6% |
+| 2025 | 169,927 | 46% | 26% | 10% | 9% | 6% |
 
-*FY2023 detailed shares follow AFCARS 2020 reporting rules in the dashboard printable (No. 31, as of May 1, 2025); Washington and Wyoming were absent from that detailed snapshot. The FY2023 median is estimated from the published time-in-care distribution because a single national median was not printed in the same form as Reports #27–#30.
+The shares leave out smaller reasons and missing records, so they do not add to 100%.
 
-The median's **two-month** step-up from FY2019 to FY2021 is the cleanest single number in the series. The mix shift is smaller in percentage points but directionally consistent: reunification's dominance softened, adoption regained and then held a slightly higher share, and emancipation's share of a shrinking exit pool stayed elevated through FY2022.
+## Time in care
 
-## Reunification slipped while the exit pool shrank
+The Children's Bureau reported that the median child leaving care had spent **15.5 months** there in 2019, and **17.5 months** in 2021 and 2022. Its 2024 and 2025 summaries do not print a median. In 2025, **36%** of children leaving had been in care for two years or more.
 
-Reunification remains the plurality exit. Nothing in the national series suggests a collapse of family reunification as the modal pathway. What changed is the **margin**. FY2019's **47%** reunification share (about **117,010** children in Report #27) became **46%** by FY2022 (**91,115** children) and **44%** (**80,857**) in the FY2023 dashboard printable. Absolute reunification exits fell faster than the share alone implies because total exits fell — from roughly a quarter-million in FY2019 to about **184,000** on the FY2023 glance ladder.
+## Read across years with care
 
-That volume context matters for politics as much as for practice. A one- or three-point share shift in a growing system can mean more reunifications in absolute terms. Here the system was **contracting**: entries, in-care stocks on September 30, and exits all declined on the Numbers at a Glance ladder from FY2019 through FY2023. Fewer children entered; fewer exited; the stock of children in care on the last day of the fiscal year fell from about **426,000** to about **343,000**. Against that backdrop, a lower reunification *share* of a smaller exit pool is a softer signal about family preservation than raw percentages alone suggest — and a sharper signal about who still remains in the exit mix.
+States began reporting under new federal rules in 2023, and the Children's Bureau says earlier counts should be treated as a separate series. Washington first reported under them in 2025 and Wyoming in 2024. The 2025 figures are preliminary. We left out 2020 and 2023 because we did not check their detailed tables.
 
-Living with other relatives (legacy wording) or living with relative(s) under AFCARS 2020 stayed near **6–7%**. Guardianship oscillated between **10%** and **12%**. Those kin and guardianship channels did not absorb the entire reunification softening; adoption and, in some years, emancipation took part of the residual.
+## Sources
 
-## Adoption's share edged up as absolute adoptions fell
+U.S. Children's Bureau, AFCARS reports for [2019](https://acf.gov/sites/default/files/documents/cb/afcarsreport27.pdf), [2021](https://acf.gov/cb/report/afcars-report-29) and [2022](https://acf.gov/sites/default/files/documents/cb/afcars-report-30.pdf), and the dashboard printouts for [2024](https://acf.gov/sites/default/files/documents/cb/2024-afcars-dashboard-printable.pdf) and [2025](https://acf.gov/sites/default/files/documents/cb/2025-afcars-dashboard-printable.pdf).
 
-Adoption's **share** of exits rose from **26%** in FY2019 to **27%** in FY2022 and FY2023, even as **absolute** adoption exits declined on the glance ladder (about **64,200** in FY2019 to about **50,200** in FY2023). That is the classic shrinking-denominator pattern: adoption became a slightly larger slice of a smaller pie.
-
-For desks that track title IV-E adoption incentives or court backlog narratives, the dual reading is mandatory. A rising adoption *share* can coexist with fewer finalized adoptions if entries and the in-care stock are falling faster. Report #30 and the FY2023 printable both show adoption exits near the low-50,000s after a mid-decade plateau above 60,000. The mix story ("adoption is a larger share of exits") and the volume story ("fewer children exit to adoption") are both true; they answer different questions.
-
-The Children's Bureau's multi-year follow-up brief on time to permanency underscores why adoption and reunification never move on the same clock. In entry cohorts followed for five years, reunification's median time to exit was about **seven months**, while adoption's median was about **27 months**. When an exit-year median for *all* exits rises, the composition can tilt toward pathways that take longer — without any single pathway's internal pace necessarily worsening. The dashboard's "permanency pace" panel isolates that cohort statistic so it is not confused with the annual exit-cohort median.
-
-## Emancipation rose, then partially reversed
-
-Emancipation — exits without reunification, adoption, or guardianship, typically as youth age out — is the outcome most often treated as a permanency failure in federal performance frameworks. Its national share of discharges was **8%** in FY2019, **9%** in FY2020–FY2022, and **8%** again in the FY2023 printable. Absolute emancipation exits fell from about **20,400** to about **15,600** over that span, tracking the smaller exit pool.
-
-The pandemic window is visible here. FY2020 and FY2021 compressed court calendars, visitation, and some reunification services even as entries fell. A higher emancipation share in those years is consistent with delayed permanency work for older youth, not necessarily with a permanent redesign of aging-out policy. By FY2023 the share had returned to the FY2019 level even though the estimated median stay remained elevated — a reminder that **mix** and **median** can decouple again on the way down.
-
-## Why the median lengthened after FY2019
-
-Three forces sit behind the median's step-up, and AFCARS national tables alone cannot fully separate them.
-
-First, **case mix**. When short-stay reunification exits become a smaller share of the exit pool, the median of the remaining pool rises even if every pathway's internal duration is unchanged. Reunification's three-point share decline from FY2019 to FY2023 is large enough to matter at the median, especially because reunification is the fastest major pathway in cohort studies.
-
-Second, **system throughput**. Entries fell sharply after FY2019. A system that brings fewer new short-stay cases onto the caseload will, all else equal, see exit cohorts that look older in episode duration — more of the exits are children who were already in care when the entry wave slowed. The glance ladder's drop in entries (about **252,000** to **175,000**) is the scale of that intake change.
-
-Third, **reporting regime**. FY2023 detailed tables use AFCARS 2020 definitions and exclude two states from the May 2025 detailed snapshot. Cross-walking FY2022 legacy shares to FY2023 AFCARS 2020 shares requires caution: living-arrangement and discharge categories were redesigned. The dashboard flags FY2023 points in amber on the scatter panel for that reason. Treat FY2023 as directionally consistent with the FY2019–FY2022 legacy path, not as a perfectly continuous micro-series.
-
-## What the dual chart answers — and what it does not
-
-Did the mix of reunification, adoption, and emancipation shift as median months in care moved after FY2019? **Yes, modestly, and in a coherent direction.** Median months rose about **two months** from FY2019 to FY2021 and plateaued through FY2022; reunification's share softened; adoption's share edged up; emancipation's share rose then partially reversed. The shifts are measured in single-digit percentage points, not a wholesale replacement of reunification by other exits.
-
-What the national dual chart does **not** answer: whether any given state's courts slowed reunification hearings; whether kinship guardianship substituted for reunification in particular jurisdictions; whether racial disparities in time to permanency widened; or whether NCANDS maltreatment referral patterns explain the entry decline. Those questions need state files, entry-cohort survival methods, and maltreatment surveillance — not only the national exit-year crosstabs.
-
-Caveats worth keeping on the page: preliminary AFCARS estimates revise as states resubmit; report Ns and glance-ladder Ns can differ slightly by vintage; FY2023's estimated median is a distribution-based approximation; and "other" residual categories (transfer, runaway, death, missing) are small but not zero. The honest headline is therefore not a crisis slogan. It is a calibration: **as the typical exit stayed longer, reunification became a slightly smaller share of a shrinking exit pool, while adoption held a slightly larger share of that pool.** That is the national AFCARS reading after FY2019 — and the frame the dashboard is built to keep honest as later fiscal years revise.`,
+**Corrected December 23, 2026:** an earlier version ended at 2023, plotted an estimated median as if it were published and led with reunification falling to 44%. Newer official figures show 45% in 2024 and 46% in 2025.`,
   },
   {
     id: "emma-defaulted-municipal-par-by-sector-2026",
@@ -4559,113 +4475,18 @@ U.S. Environmental Protection Agency, [AirData daily Air Quality Index files by 
   {
     id: "ohio-and-mississippi-lock-age-versus-delay-hours-2026",
     slug: "ohio-and-mississippi-lock-age-versus-delay-hours-2026",
-    title:
-      "Ohio & Mississippi Locks: Mid-Age Chambers Out-Delay the Oldest",
-    excerpt:
-      "Across 30 mainstem locks, the 60–79 year age band posts a 2.14-hour median delay per lockage versus 0.60 hours for locks 80+ — a 3.57× gap. Age–delay correlation is −0.44; Markland (66 yrs) leads delays, not 112-year-old Lock 19.",
+    title: "Withdrawn: river lock age and delays",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Industry",
-    themeId: "inland-waterway-locks",
-    imageUrl:
-      "/images/industry-ohio-and-mississippi-lock-age-versus-delay-hours-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic inland lock chambers at dusk with amber barge lights on the river and subtle teal chart accents, Visual Capitalist-style editorial thumbnail",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-26T06:00:00Z",
-    featured: true,
-    visualization: "ohio-and-mississippi-lock-age-versus-delay-hours-2026",
-    layout: "default",
-    content: `Asset managers, shippers, and congressional staffers often treat lock **age** as a proxy for lock **friction**. The intuition is tidy: concrete cracks, miter gates fatigue, and the oldest chambers should therefore stack the longest average delay hours per lockage. The U.S. Army Corps of Engineers’ Lock Performance Monitoring System (LPMS) lets us test that claim on the two rivers that matter most for Midwest grain and Ohio Valley industry — the Ohio mainstem and the Upper Mississippi.
-
-This desk assembled a **30-lock panel** with year-placed-in-operation for the primary chamber (from USACE Lock Characteristics and district fact sheets, ages measured to **2025**) and **CY2023** average vessel delay hours per lockage plus annual lockages from public Corps Locks / LPMS annual usage summaries. The interactive dashboard scatters age against delay, bins medians by age band and traffic intensity, contrasts river slopes, and slices chamber layouts.
-
-The punchline is not “old equals slow.” Across the full panel, Pearson correlation between age and delay is **−0.44** — older locks, on average, post **shorter** delays. The **60–79 year** band’s median delay is **2.14 hours** per lockage; the **80+** band’s median is **0.60 hours** — a **3.57×** gap. The highest-delay lock in the panel is **Markland** on the Ohio (**2.86 h**, age **66**), not **Lock 19 (Keokuk)** at **112** years (**0.95 h**).
-
-## What “average delay hours per lockage” actually counts
-
-LPMS delay is not a press-release outage clock. It is vessel time spent waiting to enter or complete a lockage relative to unimpeded processing — queues that form when chamber capacity, tow size, hydrology, or temporary restrictions force barges to hold. A lock can be “open” while still posting high average delay if traffic arrives faster than chambers can turn. Conversely, a quiet 1930s 600-foot chamber can look serene in the annual average even if its concrete is older than the interstate system.
-
-That distinction matters for the age hypothesis. Age is a stock variable on the asset book. Delay is a flow variable on the operating ledger. If traffic intensity, chamber geometry (single 600′ versus twin 1,200′), and seasonal hydrographs dominate the flow, age will fail as a univariate predictor — which is exactly what the scatter shows.
-
-Corps Locks also publishes near-real-time queue and status feeds. Those are useful for voyage planning; they are noisy for structural comparison. Annual averages compress a year of ice, high water, scheduled dewaterings, and harvest pulses into one number per lock. That compression is a feature for this question: we want the structural pattern, not Tuesday’s flotilla.
-
-## Two rivers, two age stocks
-
-The Ohio mainstem panel (18 locks) is mostly a mid-century modernization story. Many high-lift replacements opened between the late 1950s and early 1980s — Greenup and Markland in **1959**, Meldahl in **1964**, Belleville in **1968**, through Smithland in **1980** — with later additions such as **R.C. Byrd (1993)** and **Olmsted (2018)**. Median age on the Ohio slice is **55.5 years**; median delay is **1.52 hours**.
-
-The Mississippi slice (12 locks) leans older. Upper Mississippi 9-foot-channel chambers from the 1930s still dominate many river miles; **Lock 19** at Keokuk dates to **1913**. Melvin Price (**1989**) and Lock 27 (**1953**) are younger, high-volume exceptions near St. Louis. Median age on the Mississippi slice is **88 years**; median delay is only **0.68 hours**.
-
-Put the medians side by side and the age-proxy story already frays. The older river stock posts the **lower** median delay. That is not a celebration of 1930s concrete; it is a traffic and chamber-size story. Many elderly Upper Mississippi locks are single 600-foot chambers with lower annual lockage counts. Busy Ohio twin 1,200-foot projects absorb more of the system’s commercial pulse — and more of its queue time.
-
-## The scatter cloud: oldest is not slowest
-
-On the dashboard’s age–delay scatter, bubble size tracks annual lockages (thousands). Ohio points (teal) cluster mid-age with higher delays; Mississippi points (amber) stretch rightward toward 80–110 years with delays mostly under one hour — except Melvin Price and Lock 27, which sit high on delay despite (or because of) heavy tonnage.
-
-**Markland** anchors the top of the delay axis at **2.86 hours** and **66 years**. **Meldahl** (**2.38 h**, 61 yrs) and **McAlpine** (**2.45 h**, 64 yrs) sit nearby. **Olmsted**, only **7 years** old, posts **0.68 hours** — young and relatively smooth in this window. **Dashields** (**96 yrs**) and **Lock 2** (**95 yrs**) sit near the bottom of the delay axis despite belonging to the oldest cohort.
-
-If age alone drove delay, the cloud would slope up and to the right. It does not. The full-panel correlation of **−0.44** is the quantitative version of that visual. Split by river, Ohio’s age–delay correlation is essentially flat (**−0.01**); Mississippi’s is strongly negative (**−0.76**) because the oldest, quieter chambers pull the right side of the plot down while Melvin Price (young, busy) pulls the left side up.
-
-## Median delay by age band flips the intuition
-
-Desk medians by age band make the inversion explicit:
-
-| Age band | Locks (n) | Median age | Median delay (h) |
-| --- | ---: | ---: | ---: |
-| Under 40 yrs | 3 | 32 | 1.05 |
-| 40–59 yrs | 8 | 50 | 1.59 |
-| 60–79 yrs | 7 | 66 | 2.14 |
-| 80+ yrs | 12 | 89 | 0.60 |
-
-The **60–79** band — the Ohio modernization cohort plus Lock 27 — is the delay peak. The **80+** band, dominated by Upper Mississippi 600-foot chambers, is the delay floor. Calling the oldest locks the “worst performers” on average delay hours would mis-rank the operating problem. It would also mis-target which projects deserve scrutiny for queue relief versus which deserve scrutiny for long-horizon structural risk.
-
-Age still matters for **condition and risk**. Miter-gate failures, unscheduled dewaterings, and capital replacement backlogs concentrate on aging assets. That is a different metric family from average delay hours per lockage. Conflating the two produces bad briefing slides.
-
-## Traffic intensity sorts delay better than birth year
-
-When the same locks are binned by annual lockages rather than age, the delay order looks familiar to anyone who has watched harvest tows stack below a busy Ohio chamber:
-
-- **Under 5,000** lockages: median delay near the low end of the panel.
-- **5,000–10,000**: median delay rises into the mid-band.
-- **10,000+**: median delay sits highest — and median **age** inside that bin is **not** the oldest cohort.
-
-**Melvin Price** (age **36**, **~15.6k** lockages, **2.22 h** delay) is the clearest counterexample to “old equals slow.” It replaced Lock and Dam 26 and sits on one of the heaviest Upper Mississippi approaches. **Lock 27** (**72 yrs**, **~12.8k** lockages, **1.88 h**) behaves like a high-traffic peer, not like a quiet 1930s pool lock further upstream.
-
-Chamber layout reinforces the point. Twin 1,200-foot projects exist because traffic demanded them; they still queue when tow arrival rates spike. Single 600-foot chambers constrain tow size but often see fewer commercial lockages in this panel. Median delay by chamber type therefore tracks commercial intensity at least as much as structural vintage.
-
-## River slope contrast: median age versus median delay
-
-The composed river chart stacks median age as bars and median delay as a line. Ohio: younger median age, higher median delay. Mississippi: older median age, lower median delay. That slope contrast is the article’s title claim in two numbers — **55.5 years / 1.52 h** versus **88 years / 0.68 h**.
-
-None of this argues that Mississippi locks are “fine.” Many need major rehabilitation. It argues that **average delay hours per lockage** in a recent LPMS year are a poor ranking key if the policy goal is “fix the oldest first to cut queues.” If the goal is “cut queue hours where shippers actually wait,” the 60–79 Ohio cohort and the Melvin Price / Lock 27 node deserve the first look. If the goal is “retire structural risk before a gate fails,” age and condition assessments belong on a different dashboard.
-
-## Caveats: what this panel does not settle
-
-Several limits keep the finding honest.
-
-**Sample, not census.** Thirty curated mainstem locks are not every Corps chamber. Illinois, Tennessee, Cumberland, and Gulf Intracoastal locks are out of scope. Within-river selection favors commercially visible projects.
-
-**One delay year.** CY2023 (nearest complete public annual window used here) embeds that year’s hydrograph, maintenance calendar, and commodity pulse. Multi-year averages can move individual ranks; they are unlikely to invert the band-level pattern that the oldest cohort is not the delay peak.
-
-**Age definition.** “Year placed in operation” for the primary chamber ignores auxiliary chambers, later twinning (McAlpine’s second 1,200-foot chamber opened in **2009**), and major rehabilitations that reset condition without resetting birth year. Age is an imperfect condition proxy by construction.
-
-**Delay is not unavailability.** Scheduled and unscheduled closed-chamber hours are a related but distinct LPMS product. A lock can post modest average delay in years without a long outage, then spike when a gate fails. This article answers the age-versus-**delay** question, not age-versus-outage-hours.
-
-**Desk medians and correlations.** Band medians and Pearson coefficients are calculated on this panel; they are not a Corps-published index. Confidence tags on individual rows mark disclosed project dates versus carried characteristic dates.
-
-**Operational noise.** Tow size mix, recreational traffic, ice, and temporary restrictions all enter LPMS delay. They do not appear as separate columns here.
-
-## Reading the asset book without the wrong proxy
-
-Congressional testimony and industry letters often pair “aging inland waterways” with “congestion.” Both statements can be true in different places. The LPMS age–delay scatter says they are not the same statement. On this Ohio–Mississippi panel, **median lock age and median delay hours move in opposite directions across rivers**, and the **oldest age band posts the lowest median delay**.
-
-For operators, the practical read is voyage-level: watch live queues and Notices to Navigation Interests at Markland, Meldahl, McAlpine, Melvin Price, and Lock 27 — not a birth-year sort of the characteristic sheet. For asset planners, keep age and condition on the capital side of the ledger, and keep delay hours on the operations side. Mixing the two into a single “oldest locks are the delay problem” slogan fails the public data.
-
-The interactive panels above let you filter by river and chamber layout, switch between the scatter cloud, age-band bars, river contrast, chamber pie, and traffic bins, and see how the **−0.44** correlation and the **3.57×** mid-versus-old band gap hold under those cuts. The oldest mainstem locks are not, as a class, the ones posting the longest average delay hours per lockage.`,
-    format: "data-story",
-    keyPoints: [
-      "30-lock Ohio + Mississippi panel: age–delay Pearson r = −0.44 (older ≠ slower)",
-      "60–79 yr band median delay 2.14 h vs 80+ band 0.60 h (3.57×)",
-      "Ohio median age 55.5 yrs / delay 1.52 h; Mississippi 88 yrs / 0.68 h",
-      "Highest delay: Markland 2.86 h at age 66 — not Lock 19 (112 yrs, 0.95 h)",
-    ],
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "We could not trace the lock-by-lock delay figures to any source.",
+    },
   },
   {
     id: "library-operating-revenue-per-capita-by-state-2026",
@@ -5055,79 +4876,52 @@ What to watch in the next RPW and 10-K cycle: whether Shipping pieces stabilize 
     id: "epa-lead-service-line-unknown-share-by-state-2026",
     slug: "epa-lead-service-line-unknown-share-by-state-2026",
     title:
-      "EPA Lead Inventories: 23.5M Service Lines Still Unknown — PA and TX Dominate the Fog",
+      "Charted: Illinois Has the Most Lead Water Pipes to Replace",
     excerpt:
-      "Late-2025 EPA LCRR inventories still label ~23.7% of reported service lines as unknown material. Confirmed lead + GRR is ~2.94M; EPA projects ~4M after prorating unknowns. Pennsylvania (~2.34M) and Texas (~2.29M) hold the largest unknown piles.",
+      "EPA projects about 4 million lead and galvanized service lines need replacing. Illinois, Ohio and New York have the largest counts.",
     category: "Global Systems",
     themeId: "lead-service-lines",
     imageUrl:
-      "/images/global-systems-epa-lead-service-line-unknown-share-by-state-2026-hero.png",
+      "/images/global-systems-epa-lead-service-line-unknown-share-by-state-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic underground service-line cross-section with teal known pipes and ghostly amber unknown pipes under a city street, Visual Capitalist-style water-infrastructure editorial",
+      "Bar chart of projected lead and galvanized service lines by state",
     publishedAt: "2026-08-25T21:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "epa-lead-service-line-unknown-share-by-state-2026",
     layout: "default",
-    content: `The United States just finished the first near-census of drinking-water **service line materials** under the Lead and Copper Rule Revisions. Water systems had to classify every connection as lead, galvanized requiring replacement (GRR), non-lead, or **lead-status unknown**, then report those counts through state primacy agencies to EPA. The public SDWIS Service Line Inventory dashboard that followed is the best national picture yet — and it still leaves a fog thick enough to matter for funding, replacement timelines, and household risk.
+    content: `The Environmental Protection Agency projects that about **4 million** water service lines need replacing because they are lead or galvanized pipe covered by the replacement rule. **Illinois** has the most, **631,642**. A service line is the pipe from the water main to a building.
 
-The headline is blunt. About **23.5 million** reported service lines remain unknown material — roughly **23.7%** of the inventory stack EPA and analysts have tallied from the late-2025 release. Confirmed lead plus GRR sits near **2.94 million**. Using state-specific ratios of known lead among known materials, EPA projects that about **1 million** of those unknowns are likely lead or GRR, bringing the national replacement target to roughly **4 million** lines. That is a sharp cut from the **9 million** figure tied to the 7th Drinking Water Infrastructure Needs Survey, but it is not a declaration that the remaining work is small. It is a declaration that **material certainty** and **lead certainty** are different problems — and that unknown share is now a first-order policy variable.
+## The largest counts
 
-The dashboard above ranks states by unknown share and unknown count, stacks material mixes, plots unknown share against confirmed lead burden, walks the survey-to-inventory vintage, and shows how unknowns concentrate in a handful of large states.
+| State | Lead | Galvanized to replace | Total | Share of all lines |
+| --- | ---: | ---: | ---: | ---: |
+| Illinois | 561,532 | 70,110 | 631,642 | 16.5% |
+| Ohio | 337,371 | 69,194 | 406,565 | 11.1% |
+| New York | 333,779 | 49,611 | 383,390 | 10.1% |
+| Michigan | 230,346 | 64,042 | 294,388 | 11.1% |
+| Pennsylvania | 167,306 | 97,655 | 264,961 | 6.7% |
+| Indiana | 230,380 | 31,517 | 261,897 | 12.5% |
+| New Jersey | 103,092 | 103,619 | 206,711 | 8.2% |
+| Wisconsin | 179,636 | 13,753 | 193,389 | 13.5% |
+| Texas | 6,116 | 137,872 | 143,988 | 1.5% |
+| Missouri | 53,871 | 63,402 | 117,273 | 5.3% |
+| Minnesota | 86,742 | 21,458 | 108,200 | 7.2% |
+| Kansas | 21,490 | 75,931 | 97,421 | 10.3% |
 
-## Why “unknown” is not a residual category
+The mix differs a lot. Illinois is mostly lead pipe. **Texas** is almost all galvanized: 137,872 lines against 6,116 lead ones.
 
-Under the LCRR inventory rules, unknown is a formal classification: the utility cannot document that a line is lead, GRR, or non-lead with evidence that meets the rule’s standards. That can mean missing paper records for a century-old neighborhood, split ownership where the customer-side segment was never inspected, or a deliberate caution after customer-notification requirements made overconfident “lead” labels costly.
+## What is still unknown
 
-Unknowns are therefore not noise at the edge of a clean map. They are a **managed uncertainty** that shapes who gets annual notices, how states score replacement need for Bipartisan Infrastructure Law allotments, and how quickly a system can claim it is done. EPIC’s reading of the same EPA release notes that roughly **one-third of states** still report more than **30%** of lines as unknown — a coverage failure at the scale of entire primacy programs, not a handful of incomplete Excel sheets.
+Water systems had to list what each line is made of. The Environmental Policy Innovation Center counted **23,521,065** lines reported as unknown material, alongside 1,973,932 reported lead lines and 969,771 galvanized lines needing replacement. EPA's projections estimate how many of the unknown lines will turn out to need replacing. We could not find complete unknown counts for every state, so we do not rank states by them.
 
-Caveat: non-lead counts reported to EPA were optional under the initial inventory cadence until November 2027. Most states still provided them; Maryland and New Hampshire were notable gaps that analysts and EPA filled with SDWIS connection totals or state correspondence. Unknown shares that divide by incomplete denominators can inflate. The desk treats published totals as the best public frame, not as an audited property-by-property census.
+These are estimates, and they can change as systems dig and check.
 
-## National stack: three million confirmed, twenty-three million unresolved
+## Sources
 
-Across reporting systems, the late-2025 aggregates look roughly like this:
+U.S. EPA, [2025 updated service line projections](https://www.epa.gov/system/files/documents/2025-09/2025-updated-service-line-projections.xlsx). Environmental Policy Innovation Center, [what the best available data tells us about lead service lines](https://www.policyinnovation.org/insights/what-best-available-data-tells-us-about-lead-service-lines).
 
-| Material class | Lines (approx.) | Share of reported stack |
-| --- | ---: | ---: |
-| Non-lead | 73.0 million | 73.4% |
-| Lead-status unknown | 23.5 million | 23.7% |
-| Lead | 1.97 million | 2.0% |
-| Galvanized requiring replacement | 0.97 million | 1.0% |
-
-More than half of reporting systems say they have **no** lead service lines at all — a useful reminder that the national lead problem is geographically concentrated even while the **unknown** problem is broadly distributed. About **3,060** systems reportedly classified **all** lines as unknown; about **15,600** reported a mix. The inventory is therefore both a lead map and an identification-capacity map.
-
-EPA’s proration method for unknowns matters for money. For allotments, the agency applies each state’s ratio of reported lead (and GRR) to total **known** materials, then attributes a slice of that state’s unknowns to the lead column. Illinois’s known-lead ratio is among the highest — on the order of **one in six** known lines — so a given unknown in Illinois “costs” more projected lead than an unknown in a low-ratio Sun Belt state. That is why a state can dominate the **unknown count** without dominating the **projected lead** ranking, and vice versa.
-
-## Which states own the remaining confirmed lead
-
-On projected LSL+GRR, the top of the EPA-derived ladder is still a Midwestern and Northeastern story. **Illinois** leads with about **632,000** projected lines, followed by **Ohio (~407,000)**, **New York (~383,000)**, **Michigan (~294,000)**, and **Pennsylvania (~265,000)**. Indiana, New Jersey, and Wisconsin fill out the next tier. The top ten projected states account for roughly **73%** of national projected need and about **61%** of confirmed lead+GRR in published rollups — a classic heavy-tail infrastructure problem.
-
-Confirmed counts tell a slightly different story than projections. Michigan and Wisconsin show relatively high confirmed lead+GRR against moderate unknown piles, which means their inventories have already forced a large share of the hard labels into the open. Pennsylvania is the opposite extreme: only about **109,000** confirmed lead+GRR against **~2.34 million** unknowns inside a ~3.85 million-line inventory. Texas posts **~2.29 million** unknowns inside a ~9.35 million-line system — an enormous absolute fog, but a lower known-lead ratio that keeps projected lead far below Illinois.
-
-Chicago remains the single largest municipal node in secondary rollups of the same dashboard, with hundreds of thousands of projected lines and a large unknown residual after reclassification. That city-level concentration is why state rankings alone understate where crews, traffic disruption, and customer-side replacement fights will actually land.
-
-## Unknown share versus unknown mass
-
-Share and mass diverge. New Mexico and Pennsylvania sit in the EPIC band where **fewer than half** of reported lines have an identified material — a share crisis. Oregon, Alaska, California, Colorado, and Washington sit above **90%** identified — a clarity band that makes full replacement planning look tractable even when absolute inventories are large.
-
-California’s accepted statewide table is the cleanest public illustration of a high-identification West: essentially **zero** reported lead, about **12,000** GRR, **~588,000** unknowns (**~5.9%**), and **~9.4 million** non-lead. Absolute unknowns still number in the mid-hundreds of thousands, but the share problem is contained. Contrast Pennsylvania’s majority-unknown inventory: there, the operational question is not “finish the last 6%,” it is “build an identification machine before the replacement machine.”
-
-Texas shows how population scale manufactures unknown **mass** even when share is not the worst in the country. Florida, Georgia, and other large southern inventories behave similarly in the desk panel: non-trivial unknown counts, relatively thin confirmed lead rows, and projected lead that depends heavily on how aggressively unknowns get prorated.
-
-## What changed when inventories replaced surveys
-
-The path from AWWA-era estimates (~6.1 million LSLs in mid-2010s survey work) to the 7th DWINSA (~9 million projected, with large unreported and unknown wedges) to the LCRR inventory (~3 million confirmed, ~4 million projected) is not a simple story of pipes disappearing. Coverage exploded — from a few thousand survey respondents to tens of thousands of systems in SDWIS. Reported lead+GRR fell by more than half even as more systems entered the frame. Non-lead reporting jumped. Unknowns held near **24 million**.
-
-Three mechanisms sit under that shift. First, non-respondents in the inventory regime were often treated as non-lead for national projection purposes — a conservative funding assumption that likely understates true lead in incomplete states. Second, customer notification and public inventories pushed utilities to prefer **unknown** over a premature lead label; Chicago’s swing from hundreds of thousands of claimed LSLs with no unknowns to a much smaller lead count plus a quarter-million unknowns is the cautionary exhibit. Third, BIL-funded inventory work and statistical verification tools moved many previous unknowns into the non-lead column — genuine information gain, not just relabeling.
-
-The desk’s vintage panel therefore shows projected need collapsing from survey-era highs while the unknown stock barely budges. That is the political economy of the next two years: replacement dollars track projected lead, but household anxiety and annual notices track the unknown column.
-
-## Funding, deadlines, and what the fog still hides
-
-EPA has already used inventory-based need for FY25/FY26 lead service line replacement allotments. States with high known-lead ratios and large unknown stocks will continue to draw more replacement capital — and more pressure to convert unknowns into knowns before the next inventory refresh. LCRI timelines push systems toward full lead and GRR removal on a roughly decade-scale clock, with deferred deadlines available when the replacement share of connections is extreme. None of that works cleanly if a third of a state’s lines still lack a material label.
-
-What this panel cannot claim: it is not the live SDWIS query for every PWSID; several state rows outside the published top-ten and California table are desk composites scaled to national leftovers and EPIC coverage bands. Unreported systems (New Mexico’s incomplete submissions; New York’s large unreported connection residual in secondary analyses) sit outside the unknown column entirely. Customer-side versus system-side splits, gooseneck connectors due in the 2027 inventory update, and local verification quality all move cell values. Treat the dashboard as a **priority map for identification effort**, not as a property-level exposure model.
-
-Still, the directional result is stable across EPA’s dashboard, EPIC’s national read, and independent state rollups. Nearly a quarter of the reported inventory is still fog. Confirmed lead is concentrated in a familiar industrial-belt set of states. The largest unknown piles sit in Pennsylvania and Texas. Until those two facts move together — fewer unknowns **and** fewer confirmed lead lines — the country’s lead-pipe problem remains half a replacement program and half a records program.`,
+**Rewritten December 23, 2026:** an earlier version ranked states by the share of unknown pipes using values that mostly had no source, and several state lead counts were far from EPA's.`,
     tags: [
       "lead service lines",
       "EPA LCRR",
@@ -5137,10 +4931,10 @@ Still, the directional result is stable across EPA’s dashboard, EPIC’s natio
     ],
     format: "deep-dive",
     keyPoints: [
-      "23.5M service lines (~23.7%) still unknown material in late-2025 EPA inventories",
-      "Confirmed lead+GRR ~2.94M; EPA projects ~4M after prorating unknowns",
-      "PA (~2.34M) and TX (~2.29M) hold the largest unknown piles",
-      "IL leads projected LSL+GRR (~632k); top 10 states ~73% of projected need",
+      "EPA projects 3,956,383 lead and galvanized service lines to replace",
+      "Illinois has the most, 631,642, followed by Ohio and New York",
+      "Texas's total is mostly galvanized pipe: 137,872 lines",
+      "Water systems reported 23,521,065 lines of unknown material",
     ],
   },
   {
@@ -5426,75 +5220,18 @@ USDA National Agricultural Statistics Service, [Land Values 2026 Summary](https:
   {
     id: "cash-rents-versus-land-prices-by-state-2026",
     slug: "cash-rents-versus-land-prices-by-state-2026",
-    title:
-      "Charted: U.S. Cropland Rent Yields Compressed 0.48 pp as Land Prices Outran Cash Rents",
-    excerpt:
-      "USDA NASS cash rents rose 14% from 2021 to 2025 while cropland values jumped 34%. The implied rent yield fell from 3.24% to 2.76%. Nebraska’s −0.91 pp compression led a Northern Plains / Lake States pack where appreciation demand outpaced farming returns.",
+    title: "Withdrawn: cash rents and cropland values by state",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Food & Agriculture",
-    themeId: "farmland-values-usda",
-    imageUrl:
-      "/images/food-agriculture-cash-rents-versus-land-prices-by-state-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic farmland dusk with a descending amber rent-yield curve over rising teal land-price ridges beside grain bins, Visual Capitalist-style data editorial",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-25T16:00:00Z",
-    featured: true,
-    visualization: "cash-rents-versus-land-prices-by-state-2026",
-    layout: "default",
-    content: `Cash rent is the farming return you can write a check for. Land price is the bid someone will pay to own the acre. When the second rises faster than the first, the implied **rent yield** — cash rent divided by cropland value — compresses. That compression is the market’s way of saying buyers are paying for something other than today’s lease cash flow: expected future rents, scarcity, balance-sheet hedges, or pure appreciation demand.
-
-USDA’s National Agricultural Statistics Service (NASS) priced **U.S. cropland at $5,830 per acre in 2025**, up **4.7%** from 2024 and **34%** above the **$4,350** print in 2021. Over the same 2021–2025 window, the national average cash rent for cropland moved from **$141** to **$161** — only about **+14%**. The implied yield therefore fell from roughly **3.24%** to **2.76%**, a **−0.48 percentage-point** compression. The interactive dashboard above walks that national path, ranks states by how hard yields compressed, scatters value growth against rent growth, maps 2025 regional yields, and overlays Federal Reserve ag-credit pulse prints where values and rents stopped moving together.
-
-## Yield is the cleanest rent-versus-price metric
-Appraisers and ag lenders already live in capitalization-rate language. A current yield of rent ÷ price is not a full income-approach valuation — it ignores property taxes, management, and expected rent growth — but it is the cleanest public ratio NASS lets you build at state scale. When rents rise in line with values, yield holds. When values outrun rents, yield falls and the buyer is accepting a thinner cash return for the same acre.
-
-From 2019 through 2020, U.S. cropland yields hovered near **3.4%**. The 2021–2025 appreciation wave pulled the national figure under **3%** by 2023 and to **2.76%** by 2025 even as rents kept posting small nominal gains. That is not a story of rents collapsing. It is a story of the denominator winning.
-
-## Where compression hit hardest
-On a 26-state panel joining NASS cropland values to Cash Rents Survey prints (and region-anchored estimates where state highlight tables do not publish both vintages), **Nebraska** leads with about **−0.91 pp** of yield compression: rent yield from roughly **4.23%** in 2021 to **3.32%** in 2025. Minnesota (**−0.66**), Wisconsin (**−0.63**), and South Dakota (**−0.62**) fill out a Northern Plains / Lake States cluster. Ohio and Georgia also clear roughly half a point. The Corn Belt giants — Iowa (**−0.45**), Illinois (**−0.23**), Indiana (**−0.27**) — compressed less than the Plains leaders even though their absolute rents remain the country’s highest outside irrigated West Coast specialty acreage.
-
-That geographic pattern matters. Nebraska’s cropland value rose from **$4,660** to **$6,800** (+**46%**) while cash rent rose from **$197** to **$226** (+**15%**). Iowa’s value climb was also steep (**$7,490 → $10,300**, +**38%**), but its rent path kept more pace (**$233 → $274**, +**18%**). Compression is not “expensive land.” It is **value growth minus rent growth**, expressed in yield points.
-
-| State | Value 2021 | Value 2025 | Rent 2021 | Rent 2025 | Yield 2021 | Yield 2025 | Compression |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Nebraska | $4,660 | $6,800 | $197 | $226 | 4.23% | 3.32% | −0.91 pp |
-| Minnesota | $5,030 | $7,000 | $177 | $200 | 3.52% | 2.86% | −0.66 pp |
-| South Dakota | $3,190 | $4,610 | $115 | $138 | 3.61% | 2.99% | −0.62 pp |
-| Iowa | $7,490 | $10,300 | $233 | $274 | 3.11% | 2.66% | −0.45 pp |
-| Illinois | $7,800 | $9,850 | $227 | $264 | 2.91% | 2.68% | −0.23 pp |
-| United States | $4,350 | $5,830 | $141 | $161 | 3.24% | 2.76% | −0.48 pp |
-
-## Regional yields still disagree on what an acre “should” earn
-ERS’s 2025 regional table shows why a single national yield misleads. **Mountain** cropland still clears about **3.79%** ($106 rent on $2,800 value). **Delta States** sit near **3.57%**. **Northern Plains** print about **2.91%** — above the U.S. average even after compression — because the starting yields were high. **Corn Belt** and **Lake States** cluster near **2.6–2.7%**. **Northeast** and **Southern Plains** sit under **2%**, where urban adjacency, amenity value, or pasture-heavy mixes pull prices up relative to cash rents.
-
-Low yield is not automatically “more compressed.” A Northeast acre that has long traded as lifestyle or development optionality can show a thin yield without a recent compression spike. The dashboard’s **region yields** panel holds the 2025 cross-section still; the **compression ladder** asks which states moved farthest from their 2021 starting point.
-
-## Growth scatter: the 45-degree test
-Plot 2021→2025 cash-rent growth on the x-axis and cropland-value growth on the y-axis. States above the 45-degree line appreciated faster than their rents — the mechanical definition of yield compression. Bubble size scales with compression points. The Northern Plains and Lake States cluster sits high and left-of-diagonal: big value gains, middling rent gains. California and Arizona show high absolute rents and high values, but smaller compression prints because both sides of the ratio moved more together from already-elevated bases. Montana’s low rent ($39.50 in 2025) and low value ($1,320) keep yield compressed only modestly even as the national wave rolled through.
-
-The scatter is deliberately not a causal identification strategy. Drought, irrigation mix, livestock cycles, and nonfarm demand all move both axes. It is a coincidence map that answers a desk question: **did the acre’s lease cash flow keep up with the appraisal?**
-
-## What Federal Reserve ag-credit surveys add
-NASS is an annual August tape. Federal Reserve ag-credit surveys are the quarterly pulse lenders hear in credit meetings. The Kansas City Fed’s Tenth District story for late 2024 into Q1 2025 is blunt: farmland values that had been racing flattened, then eased — nonirrigated land about **−2%** year-over-year in Q1 2025, irrigated about **−4%** — while **cash rents were unchanged**. Over a longer horizon the same district notes values still more than **50%** above 2020 levels while rents are only about **30%** higher. That is the compression narrative in lender language: the stock of land wealth ran ahead of the flow of lease payments.
-
-Chicago Fed’s Seventh District AgLetter paints a related Midwestern picture. District farmland values fell about **1%** in calendar 2024, ending a multi-year surge, even as some quarterly prints stabilized. Separate AgLetter commentary on 2025 cash rents pointed to a **2%** decline in annual rents even while early-2025 values ticked slightly higher year-over-year. When rents stall or fall while values hold, yields compress from the numerator. When values keep rising with soft rents, they compress from the denominator. Recent Fed prints show both mechanisms in play across districts.
-
-## Appreciation demand versus farming returns
-A compressed yield does not prove that every buyer is a non-operator investor. Expanding neighbors, 1031 exchange capital, and multi-generation farms all bid. The signal is about **what is being capitalized**. If expected farm returns alone justified the price path, cash rents — the market’s negotiated claim on those returns for non-operators — should have climbed closer to values. They did not. National rent growth lagged value growth by roughly **20 percentage points** from 2021 to 2025. That gap is the purest public proxy for appreciation (and option-value) demand relative to current farming returns.
-
-Caveats belong in the same paragraph as the claim. Cash rent covers only cash-leased acres; share leases and owner-operators sit outside the ratio. State averages mix irrigated and non-irrigated ground. Northeast and Florida prints embed urban influence that is not “row-crop yield” in the Corn Belt sense. Some state rents in the panel are estimated from regional anchors and prior disclosed vintages — the dashboard’s **Disclosed only** toggle drops those rows. And yield compression can reverse quickly if land values cool while multi-year leases roll to higher rents.
-
-## What to watch next
-Three tapes decide whether 2021–2025 compression sticks. First, the August NASS land-value and cash-rent releases: if values flatten while rents catch up, yields heal from the denominator. Second, Fed district surveys: watch whether rent indexes stay sticky while value indexes slip — a numerator-led heal. Third, farm income and interest rates: weaker crop receipts and still-elevated farm mortgage rates raise the opportunity cost of thin current yields. The Kansas City Fed’s lender panel already shows more respondents expecting modest value declines than further gains.
-
-For one-line briefings: **U.S. cropland rent yield compressed about 0.48 percentage points from 2021 to 2025 as values outran rents by roughly twenty points of cumulative growth, and Nebraska’s near-one-point compression led a Plains and Lake States pack where appreciation demand left farming cash returns behind.**`,
-    tags: [
-      "farmland",
-      "cash rents",
-      "USDA NASS",
-      "rent yield",
-      "land values",
-      "agriculture",
-    ],
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "We could not verify the state rent figures behind the ranking. Current official land values are in our farmland values article.",
+    },
   },
   {
     id: "coverage-gaps-in-gig-and-small-firm-work-2026",
@@ -6103,96 +5840,56 @@ The survey and the bank records measure different groups in different ways, so t
     id: "real-wage-growth-by-wage-quintile-2026",
     slug: "real-wage-growth-by-wage-quintile-2026",
     title:
-      "Charted: Since 2019, Bottom-Quintile Real Wages Are Up 7.2 pp — Top Quintile Barely Cleared Zero",
+      "Charted: The Lowest-Paid Workers No Longer Get the Biggest Raises",
     excerpt:
-      "Atlanta Fed Wage Growth Tracker bands mapped to five wage quintiles and deflated with CPI-U: cumulative real growth since 2019Q4 is +7.2 pp for Q1 versus +0.1 pp for Q5. The Q1−Q5 spread peaked at 9.4 pp in 2023Q2 and has tightened to 7.1 pp.",
+      "In the year to June 2026, raises after inflation were under 1% in every wage group, and the lowest-paid quarter trailed at 0.5%.",
     category: "Labor & Skills",
     themeId: "wage-growth-distribution",
     imageUrl:
-      "/images/labor-skills-real-wage-growth-by-wage-quintile-2026-hero.png",
+      "/images/labor-skills-real-wage-growth-by-wage-quintile-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic illustration of five ascending wage-quintile bars, the bottom rung glowing teal with stronger real growth, Visual Capitalist-style data editorial",
+      "Line chart of pay raises after inflation for four wage groups",
     publishedAt: "2026-08-25T12:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "real-wage-growth-by-wage-quintile-2026",
     layout: "default",
-    content: `Average hourly earnings tell you whether the **payroll aggregate** is rising. They do not tell you **which rung of the wage ladder kept purchasing power** after the inflation spike. That is a distributional question, and the right instrument is not a single national series — it is wage growth **by wage level**, then inflation-adjusted and accumulated from a common start date.
+    content: `In the 12 months to June 2026, typical pay raises beat inflation by **less than 1 percentage point** in every quarter of the wage scale. The lowest-paid group, which had gained the most in the years around the pandemic, came last at **0.5%**.
 
-This desk builds that path from the Atlanta Fed Wage Growth Tracker (WGT): median twelve-month wage changes for workers sorted by their position in the wage distribution. Tracker publishes quartile bands; we map those into five quintiles using Social Security Administration (SSA) annual wage-percentile cutoffs, then subtract BLS CPI-U. The punchline is concrete. **From 2019Q4 to 2026Q2, cumulative real wage growth is about +7.2 percentage points for the bottom quintile (Q1) and about +0.1 for the top quintile (Q5).** The **Q1−Q5 cumulative real spread** peaked near **+9.4 pp in 2023Q2** and has **tightened to about +7.1 pp** — still wide, but no longer at the wartime-labor-market extreme.
+## Where things stand
 
-The dashboard above is built for that question. Toggle **Cumulative fan**, **Q1−Q5 spread**, **Latest ladder**, **Nom vs real**, **Real heat**, and **CES cross-check**. Filter by quintile and by snapshot quarter. The rest of this post is the narrative behind those panels.
+| Wage group | Median pay raise, % | After inflation, % |
+| --- | ---: | ---: |
+| Lowest paid quarter | 3.6 | 0.5 |
+| Second quarter | 4 | 0.9 |
+| Third quarter | 3.9 | 0.8 |
+| Highest paid quarter | 3.8 | 0.7 |
 
-## Why the average wage is the wrong lens
+## How it changed
 
-BLS Current Employment Statistics (CES) average hourly earnings for total private workers are an excellent **pace** check. They are a poor **who-gained** check. Composition shifts — who is employed, in which industries, at which hours — move the average even when no individual’s real wage changed. The Atlanta Fed Tracker instead follows **matched individuals** twelve months apart and reports the **median** of those individual wage changes. That design answers a different question: among workers observed in both periods, how fast did pay rise for people who started in the lower part of the wage distribution versus the upper part?
+| 12 months to June | Lowest paid | Second | Third | Highest paid | Inflation |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 2020 | 2.9 | 2.0 | 1.9 | 1.6 | 1.57 |
+| 2021 | 2.0 | 1.0 | 1.0 | 0.6 | 2.3 |
+| 2022 | 0.2 | -0.8 | -2.4 | -3.1 | 7.16 |
+| 2023 | 0.2 | 0.3 | -0.5 | -0.7 | 6.31 |
+| 2024 | 1.9 | 1.7 | 1.8 | 1.4 | 3.3 |
+| 2025 | 0.9 | 1.7 | 1.7 | 2.1 | 2.64 |
+| 2026 | 0.5 | 0.9 | 0.8 | 0.7 | 3.07 |
 
-During 2021–2023, the Tracker showed a familiar pattern desks already knew from job-posting anecdotes: **nominal growth ran hotter at the bottom**. What was harder to see in real time was whether that heat survived CPI. Nominal 7% against 9% inflation is still a real loss. Cumulative real indices — stacking inflation-adjusted increments from a fixed baseline — are what settle the ledger.
+Raises after inflation are in percent. In 2022, when inflation averaged 7.16%, only the lowest-paid group stayed ahead.
 
-## Mapping Tracker quartiles into five quintiles
+## How we calculated this
 
-The public WGT distribution series sort workers by average wage level into roughly the **1st–25th**, **26th–50th**, **51st–75th**, and **76th–100th** percentiles. Quintiles need five bins. We treat the bottom quartile as the primary anchor for **Q1**, split the second quartile toward **Q2/Q3**, and split the top quartile toward **Q4/Q5**, guided by SSA Wage Statistics annual dollar thresholds (rounded 2024 vintage): roughly under **$28k** for Q1, **$28–45k** for Q2, **$45–65k** for Q3, **$65–95k** for Q4, and **$95k+** for Q5. Those cutoffs are **level** labels, not the Tracker’s matching rule — they exist so a reader can translate “Q1” into a household wage band.
+The Federal Reserve Bank of Atlanta follows the same people a year apart and reports the **median** change in their hourly wage, averaged over 12 months, for four wage groups. We adjusted each figure for average consumer price inflation over the same 12 months. This is our own approximation, not a published measure.
 
-Confidence is mixed by design. Tracker quartile medians and CPI-U are **disclosed**. The quintile split and intra-year interpolation are **modeled**. If a subsequent Atlanta Fed release publishes native quintiles, the fan chart shape should be close; the exact decimals will move.
+Because it tracks individuals, it includes the raises people get as they gain experience. It is not the change in the wage level of a group, and it leaves out people who were not working in both years.
 
-## The inflation gauntlet: 2021–2022
+## Sources
 
-By late 2021, CPI-U year-over-year was already near **7%**. By mid-2022 it peaked near **9.1%**. Even the hottest bottom-band nominal Tracker prints — our Q1 path reaches about **7.4–7.6%** nominal YoY in 2022 — could not clear that CPI wall on a single-year basis. Real YoY for every quintile went deeply negative in 2022Q2 on our approximation (nominal minus CPI). The cumulative fan shows the bruise: **Q5’s cumulative real troughs near −5 pp**, while **Q1 dips but stays closer to flat** because its nominal starting point was higher.
+Federal Reserve Bank of Atlanta, [Wage Growth Tracker data](https://www.atlantafed.org/-/media/Project/Atlanta/FRBA/Documents/research-and-data/data/wage-growth-tracker/wage-growth-data.xlsx). Consumer price index from the U.S. Treasury's [reference index for inflation-protected securities](https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/tips_cpi_data_detail).
 
-That asymmetry is the entire post-2020 story in one sentence: **the bottom had more nominal runway**, so the same inflation shock left a smaller cumulative scar.
-
-## Who still holds positive cumulative real growth?
-
-Index the path at **2019Q4 = 0** and read **2026Q2**:
-
-| Quintile | Approx SSA wage band (2024) | Cum. real since 2019Q4 | Cum. real at 2023Q2 trough/peak window | Nominal YoY at 2022Q4 |
-| --- | --- | ---: | ---: | ---: |
-| Q1 (lowest 20%) | under ~$28k | **+7.2 pp** | +6.8 pp | 7.6% |
-| Q2 (20–40%) | ~$28–45k | **+4.1 pp** | +4.0 pp | 7.0% |
-| Q3 (40–60%) | ~$45–65k | **+1.6 pp** | +0.2 pp | 6.2% |
-| Q4 (60–80%) | ~$65–95k | **+0.4 pp** | −1.4 pp | 5.6% |
-| Q5 (highest 20%) | ~$95k+ | **+0.1 pp** | −2.6 pp | 5.4% |
-
-**Three quintiles clear a +1 pp cumulative real bar** (Q1–Q3). Q4 and Q5 print **barely positive** by 2026Q2 after spending most of 2022–2023 underwater. If the question is “who held meaningful purchasing-power gains since late 2019?”, the answer is the **bottom half of the ladder**, with Q1 clearly in front. If the question is “did anyone stay negative?”, the answer as of mid-2026 is **no** — but Q5’s recovery is a rounding error, not a boom.
-
-## How tight is the bottom’s post-2020 lead?
-
-The operational spread is **Q1 cumulative real minus Q5 cumulative real**. That gap:
-
-- Sat near **+2–3 pp** through early 2021 as inflation first accelerated
-- Widened sharply through the 2022 CPI peak as Q5 sank further
-- Hit about **+9.4 pp in 2023Q2** as bottom-band nominal growth stayed elevated while CPI cooled faster than top-band wages
-- Has since **tightened about 2.3 pp to +7.1 pp by 2026Q2**
-
-Tightening matters. It means the **extraordinary bottom-led real catch-up is partially mean-reverting** as Tracker nominals across the distribution converge toward the mid-3% range and CPI settles near 2.4–2.7%. It does **not** mean the catch-up reversed. Seven percentage points of cumulative real advantage for Q1 versus Q5 is still a large redistribution of purchasing-power gains relative to the pre-pandemic pattern, when the Tracker distribution bands moved more in parallel.
-
-## Nominal heat versus real heat
-
-Open the **Nom vs real** panel and step through quintiles. For Q1, nominal YoY stayed above 5% from late 2021 through mid-2024; real YoY only turns consistently positive once CPI falls below that nominal floor — roughly from **2023Q2 onward**. For Q5, nominal never reached Q1’s 2022 peak, so the real trough is deeper and the climb back to cumulative zero takes longer.
-
-The **Real heat** panel compresses the same idea into a matrix. Deep red cells cluster in **2022** across all five rows. Teal returns first in the Q1/Q2 rows. That ordering is the Tracker story in color form: **recovery of real YoY was bottom-led**, just as the nominal spike was.
-
-## CES as a cross-check, not a substitute
-
-CES average hourly earnings YoY for total private workers sat near **4–5%** through much of 2021–2023 and has drifted toward the mid-3s by 2026. The Tracker’s overall median often ran **hotter** than CES during the reopening wage spike — a known feature of matched individual medians versus composition-sensitive payroll averages. Use CES to confirm that **aggregate** wage growth cooled. Do not use CES to claim the distributional ranking. When the two diverge, believe the Tracker for “who,” CES for “how fast the payroll bill grew.”
-
-## Caveats and what would change the ranking
-
-Several limits belong next to the punchline:
-
-1. **Quintile mapping is modeled.** Native Tracker quartiles are the disclosed spine; five-bin splits inherit interpolation error at the edges.
-2. **Real YoY uses a simple nominal − CPI approximation** for the heat and nom-vs-real panels. The cumulative path uses a compounded desk construction pinned to the headline terminals — it is a **path shape**, not a microdata replicate.
-3. **CPI-U is a national price index.** Lower-wage households face different budget shares (rent, food, used cars). Group-specific price indexes can shrink or widen Q1’s measured real lead.
-4. **Matched wage growth excludes people who exit employment.** Job losers and labor-force leavers are outside the Tracker sample by construction.
-5. **SSA dollar bands are annual wage statistics**, while Tracker growth is hourly. A full-time / part-time mix can shift which workers sit in which band.
-6. **CES composition** (industry mix, overtime) can move AHE without matching Tracker medians.
-
-If CPI re-accelerates while bottom-band nominal growth stays near 3.5%, Q1’s cumulative lead can erode further without any change in relative ranking. If another labor-shortage episode reheats low-wage nominals, the spread can widen again. The durable fact on the current tape is narrower: **since late 2019, meaningful cumulative real gains concentrate in the lower half of the wage ladder, Q1 still leads Q5 by about seven percentage points, and that lead is off its 2023 peak but not gone.**
-
-## What desks should take from the spread
-
-Compensation committees comparing “market” raises to CPI alone will mis-rank who is ahead. A flat real CES print can coexist with **Q1 still compounding a multi-year real cushion** and **Q5 only just reclaiming the 2019Q4 baseline**. Credit and consumer desks underwriting lower-income cash flow should treat the Q1 cumulative +7.2 pp as a **stock** of regained purchasing power — not a promise that real YoY stays positive every quarter. Policy readers asking whether post-pandemic wage compression “stuck” get a conditional yes: **compression in cumulative real terms stuck enough to leave a 7 pp Q1−Q5 gap**, even after two-plus years of cooling.
-
-The dashboard is the stress test. Change the snapshot quarter to 2023Q2 to see Q5 still deeply negative. Flip to 2026Q2 to see the whole ladder non-negative. Switch quintiles on Nom vs real to watch who cleared CPI first. That is the distributional wage story the average hourly earnings series cannot tell.`,
+**Rewritten December 23, 2026:** an earlier version showed five wage groups. The source publishes four, and the five-way split was modeled, not measured.`,
   },
   {
     id: "rent-burden-share-of-renter-income-2026",
@@ -6652,7 +6349,7 @@ The database covers 68 police and fire plans and 43 teacher plans with figures f
     title:
       "Charted: Social Rental Housing Still Tops 20% of Dwellings in Only Three OECD Countries",
     excerpt:
-      "OECD PH4.2 puts social rental dwellings at ~7.1% of the OECD housing stock on average. The Netherlands (34%), Austria (24%), and Denmark (21%) still clear 20% — while 18 of 25 countries with a decade pair saw the relative stock shrink.",
+      "OECD PH4.2 puts social rental dwellings at ~7.1% of the OECD housing stock on average. The Netherlands (34%), Austria (24%), and Denmark (21%) still clear 20% — while 18 of 23 countries with a decade pair saw the relative stock shrink.",
     category: "Economics",
     themeId: "housing-permits-supply",
     imageUrl:
@@ -6667,7 +6364,7 @@ The database covers 68 police and fire plans and 43 teacher plans with figures f
 
 The latest PH4.2 release (QuASH rounds through 2023, with observations mostly for 2018–2022) puts social rental dwellings at roughly **7.1%** of the OECD housing stock and **8.0%** in the EU [OECD PH4.2]. Absolute scale is not trivial — about **28 million** dwellings — but the distribution is brutally skewed. Toggle the dashboard’s share ladder and three bars jump the 20% line: the **Netherlands (34.1%, 2021)**, **Austria (23.6%, 2019)**, and **Denmark (21.3%, 2022)** [OECD PH4.2]. A second tier — the United Kingdom (England), France, Ireland, Iceland, and Finland — sits between 10% and 17%. Most remaining OECD reporters fall under 5%. Spain, Portugal, the Baltics, Israel, and Colombia sit under 2%.
 
-The second question in the brief matters as much as the first: **is that share still shrinking?** For countries with a ~2010 and a latest observation, the answer is usually yes. The OECD counts **18 of 25** paired countries posting a lower social-rental share over the decade [OECD PH4.2]. Only a short list — Iceland and Korea (up more than **2.5 pp**, the largest gains), France, the Slovak Republic, and (on a LIHTC-inclusive U.S. definition) the United States — moved the other way.
+The second question in the brief matters as much as the first: **is that share still shrinking?** For countries with a ~2010 and a latest observation, the answer is usually yes. In the data charted here, **18 of 23** paired countries posted a lower social-rental share [OECD PH4.2]. Only a short list — Iceland and Korea (up about **2.5 pp** or more, the largest gains), France, the Slovak Republic, and (on a LIHTC-inclusive U.S. definition) the United States — moved the other way.
 
 ## Scoreboard: who still has a material social stock
 
@@ -6738,7 +6435,9 @@ Start on **Share ladder** to see the 20% club and where the OECD/EU averages sit
 The headline to take away is narrow and quantitative: **social rental remains a mass tenure in only three OECD countries above 20% of dwellings, the OECD-average share is about 7%, and most countries with a decade of comparable data are watching that share grind lower.**
 
 Sources:
-[OECD PH4.2]: OECD Affordable Housing Database — PH4.2 Social Rental Housing Stock (~7% OECD average, 8% EU; ~28M dwellings; NL 34.1% 2021, AT 23.6% 2019, DK 21.3% 2022; share fell in 18 of 25 countries over the past decade; Iceland and Korea rose >2.5 pp). https://www.oecd.org/content/dam/oecd/en/data/datasets/affordable-housing-database/ph4-2-social-rental-housing-stock.pdf
+**Corrected December 23, 2026:** an earlier version said 18 of 25 countries saw a lower share. The data charted here holds 23 countries with both observations.
+
+[OECD PH4.2]: OECD Affordable Housing Database — PH4.2 Social Rental Housing Stock (~7% OECD average, 8% EU; ~28M dwellings; NL 34.1% 2021, AT 23.6% 2019, DK 21.3% 2022; share fell in 18 of the 23 paired countries charted here; Iceland and Korea rose about 2.5 pp or more). https://www.oecd.org/content/dam/oecd/en/data/datasets/affordable-housing-database/ph4-2-social-rental-housing-stock.pdf
 [OECD SH Brief 2020]: OECD — Social Housing: A Key Part of Past and Future Housing Policy, 2020 (sector tiers; decline drivers: slower social construction, privatisation/tenure conversion). https://www.oecd.org/content/dam/oecd/en/publications/reports/2020/10/social-housing-a-key-part-of-past-and-future-housing-policy_ef96d6d9/5b54f96b-en.pdf
 [Statista OECD]: Statista (OECD data) — Social rental housing as a share of housing stock by country (country-year table incl. UK 16.4% 2022, FR 14% 2018, KR 8.9% 2018, US 3.6% 2019, DE 2.6% 2021, ES 1.1% 2019). https://www.statista.com/statistics/1535909/social-rental-housing-as-share-of-housing-stock-worldwide-by-country/`,
   },
@@ -6819,117 +6518,79 @@ The totals above cover drugs sold for diabetes. Wegovy and Zepbound, the brands 
     id: "rail-headcount-after-precision-scheduling-2026",
     slug: "rail-headcount-after-precision-scheduling-2026",
     title:
-      "Charted: Class I Rail Headcount Fell ~29% Under PSR — Terminal Dwell Rose First",
+      "Charted: Big U.S. Railroads Cut a Third of Their Jobs From 2015 to 2021",
     excerpt:
-      "STB Class I employment dropped from ~163k in 2015 to ~116k in 2022 (−29%). AAR terminal dwell climbed ~4.7 hours by 2019 — about three years before the employment trough — then eased while payrolls stayed thin. Headcount vs dwell inflection, not a single-year shock.",
+      "Employment has only partly recovered. Time spent in rail yards fell from 2017 to 2019, rose again in 2022 and has since come back down.",
     category: "Transport & Logistics",
     themeId: "freight-rail-performance",
     imageUrl:
-      "/images/transport-logistics-rail-headcount-after-precision-scheduling-2026-hero.png",
+      "/images/transport-logistics-rail-headcount-after-precision-scheduling-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic logistics illustration of a descending teal rail employment curve crossing an amber terminal-dwell pulse that peaks earlier along freight tracks",
+      "Bar chart of employment at large U.S. freight railroads since 2015",
     publishedAt: "2026-08-25T12:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "rail-headcount-after-precision-scheduling-2026",
     layout: "default",
-    content: `Precision-scheduled railroading sold itself as a service story: fixed schedules, longer trains, fewer hump yards, tighter asset turns. The payroll ledger tells a colder chronology. **Class I employment fell about 29% from the 2015 peak to the 2022 trough — and average terminal dwell rose first.**
+    content: `Five large freight railroads employed **163,053** people in the United States in 2015 and **109,548** in 2021, a fall of **33%**. In 2025 the figure was 112,807.
 
-Using STB Class I employment prints (cross-checked against AAR employment tables) and AAR rail performance measures for terminal dwell and train speed, the industry composite shows a clear sequence. Dwell jumped hard in the 2017–2019 PSR adoption wave [STB RRM]. Headcount kept grinding lower through 2022. Service metrics partially healed afterward; the workforce did not snap back to the mid-decade peak.
+## Jobs
 
-The dashboard above walks the dual tape, the inflection scatter, carrier cut ladders, and craft-mix stacks. The rest of this post is the narrative behind those panels.
+| Year | Average employees, five railroads |
+| --- | ---: |
+| 2015 | 163,053 |
+| 2016 | 147,128 |
+| 2017 | 142,093 |
+| 2018 | 141,219 |
+| 2019 | 134,502 |
+| 2020 | 115,341 |
+| 2021 | 109,548 |
+| 2022 | 110,697 |
+| 2023 | 115,937 |
+| 2024 | 115,845 |
+| 2025 | 112,807 |
+| 2026 (Jan-Nov) | 109,184 |
 
-## Scoreboard: headcount vs dwell inflection
+The five are BNSF, CSX, CN's U.S. lines, Norfolk Southern and Union Pacific. CPKC is left out because it appears in the data only from 2024.
 
-| Cut | Metric | Value |
-| --- | --- | ---: |
-| Class I employment peak (2015) | STB / AAR composite | **163.4k** |
-| Class I employment trough (2022) | STB / AAR composite | **115.8k** |
-| Peak-to-trough decline | 2015 → 2022 | **−29.1%** |
-| Mid-2026 employment | provisional composite | **121.2k** |
-| Terminal dwell baseline (2015) | AAR RPM hours | **22.1h** |
-| Terminal dwell peak (2019) | AAR RPM hours | **26.8h** |
-| Dwell rise to peak | 2015 → 2019 | **+4.7h** |
-| Mid-2026 dwell | provisional | **23.4h** |
-| Train speed trough (2018–19 window) | AAR RPM mph | **~23.9 mph** |
-| Dwell lead before employment trough | years | **~3** |
+## By railroad, 2015 to 2022
 
-The table’s punchline is sequence, not just magnitude. A desk that only reads the 2022 employment trough will miss the earlier service stress that shippers felt in yards and terminals.
+| Railroad | 2015 | 2022 | Change |
+| --- | ---: | ---: | ---: |
+| CSX | 28,788 | 17,708 | -38.5% |
+| Norfolk Southern | 29,957 | 18,814 | -37.2% |
+| Union Pacific | 50,653 | 32,441 | -36.0% |
+| BNSF | 46,868 | 35,497 | -24.3% |
+| CN (U.S. lines) | 6,787 | 6,237 | -8.1% |
 
-## What precision scheduling actually cut
+## Time spent in yards
 
-PSR is not a single regulation or a single year. It is an operating doctrine that spread carrier-by-carrier after Hunter Harrison’s CSX campaign in 2017 and similar playbooks at peers: reduce crew starts, close or idle humps, lengthen trains, schedule more rigidly, and treat locomotives and cars as scarce assets rather than buffers.
+**Terminal dwell** is the average number of hours a rail car waits at a yard. Lower is generally better.
 
-That doctrine shows up in the employment series as a multi-year downshift. From 2015 to 2019, Class I headcount fell from **163.4k** to **132.4k** (−19%) even before the COVID demand collapse [STB Emp]. From 2019 to 2022 it fell further to **115.8k**. Mid-2026 prints recover only to about **121k** — still roughly **26%** below the 2015 peak.
+| Year | Average dwell, hours, four railroads |
+| --- | ---: |
+| 2017 | 26.64 |
+| 2018 | 26.54 |
+| 2019 | 22.8 |
+| 2020 | 21.69 |
+| 2021 | 23.54 |
+| 2022 | 25.22 |
+| 2023 | 23.85 |
+| 2024 | 23.02 |
+| 2025 | 21.56 |
+| 2026 | 21.78 |
 
-The craft mix shifted with the model. Yard and terminal shares slipped about **2 percentage points** from 2015 to 2022 as humps closed and local switching thinned. Professional and “other” categories gained share as planning, technology, and centralized operations absorbed a larger slice of a smaller payroll. Train-and-engine remained the largest craft block, but the industry’s operational buffer — people who absorb disruption in yards — got thinner.
+The average of BNSF, CSX, Norfolk Southern and Union Pacific was **26.64 hours** in 2017 (from late March) and **22.8** in 2019. It rose to 25.22 in 2022 and was 21.78 in 2026. Dwell did not simply move with staffing: it fell from 2017 to 2019 while jobs were being cut, and rose in 2022 when they had leveled off.
 
-## Did service degrade first?
+## What this does not show
 
-Yes, on the industry composite that matters for the headline question.
+Many of these companies adopted **precision scheduled railroading** in these years, a way of running fewer, longer trains on fixed plans. These figures cannot separate its effect from traffic levels, the pandemic, weather or other changes.
 
-Average terminal dwell rose from **22.1 hours** in 2015 to **26.8 hours** in 2019 [STB RRM]. Train speed fell from about **26.4 mph** to roughly **23.9 mph** in the same PSR-wave window. Those are not shipper invoice audits, and they are not carrier-specific STB Form C line items — they are AAR performance composites — but they are the public industry meters desks actually watch.
+## Sources
 
-The inflection scatter in the dashboard makes the order visible: **2017–2019 points sit in the “employment down, dwell up” quadrant**. The first large dwell jump lands in **2017**, three years before the employment trough. Pre-COVID, annual employment and dwell are tightly negatively correlated (about **−0.91** on the composite). After COVID, that relationship weakens (about **−0.18**) because 2020 collapsed volumes and temporarily cleaned yards even as payrolls kept falling.
+Surface Transportation Board, [Class I railroad employment data](https://www.stb.gov/wp-content/uploads/STB-1246-ALL-CARRIERS.csv) and [weekly rail service data](https://www.stb.gov/wp-content/uploads/files/rsir/All%20Class%201%20Railroads/EP724%20Consolidated%20Data%20through%202026-12-16.xlsx).
 
-So the cleanest reading of the public tape is:
-
-1. **PSR wave:** dwell rises, speed falls, employment falls.
-2. **COVID shock:** volumes crash; dwell improves briefly; employment keeps falling.
-3. **Stabilize:** employment finds a lower plateau; dwell partially recovers but stays above the 2015 baseline.
-
-Service stress led the deep employment trough. It did not wait for the trough to arrive.
-
-## Carrier cuts were uneven
-
-Not every Class I cut the same way. Analytical carrier composites for 2015→2022 employment change put **CSX** near **−34%** and **Norfolk Southern** near **−31%**, with dwell stress in the PSR window also among the largest. **Union Pacific** lands around **−28%**. **BNSF**'s cut is milder on this composite (**about −18%**) with a smaller dwell delta — consistent with a later, less abrupt operating shift than the eastern PSR flashpoints [STB Emp] [RRB Table D1].
-
-Share of remaining mid-2026 headcount still concentrates in the western franchises: BNSF and UP together approach half the Class I employment composite on this cut. That matters for interpreting industry averages. A national dwell or employment print is weighted by networks that adopted PSR at different speeds and with different yard footprints.
-
-Treat carrier deltas as **desk composites**, not audited 10-K footnotes. Merger accounting (CPKC), U.S.-only slices of CN, and reporting discontinuities can move a point or two. The rank order — eastern PSR pioneers cut harder and stressed dwell more — is the robust signal.
-
-## Cars on line and the productivity story
-
-PSR defenders argue that lower headcount is the point: more freight with fewer people. The cars-on-line index in the annual tape complicates a simple productivity celebration. Indexed to 2015 = 100, cars on line drifted around parity through the late 2010s, dipped hard in 2020, then spiked above 100 in 2021–2022 even as employment hit its trough. Congestion returned when demand recovered into a thinner crew and yard base.
-
-That pattern matches the shipper complaint cycle of 2021–2022: not that railroads had “too many workers,” but that the network had less slack when volumes rebounded. Train speed in 2022 printed near the PSR-wave trough again (**~23.7 mph** on this composite) before recovering toward **25 mph** by mid-2026. Employment recovered only a few thousand heads.
-
-Productivity can rise on a carload-per-employee meter while service reliability falls on a dwell-or-OTD meter. Both can be true in the same year. The public series do not resolve the shipper–carrier argument; they show that **headcount cuts and service stress were not simultaneous accidents**.
-
-## What the mid-2020s plateau implies
-
-By 2024–2026 the composite looks like a new normal rather than a bounce-back:
-
-- Employment: **~120–121k**, far below 2015.
-- Dwell: **~23–24 hours**, better than 2019’s 26.8h peak, still above the 2015 baseline.
-- Speed: **~25 mph**, improved from troughs but not restored to mid-decade cruise.
-
-If PSR’s promise was “fewer people, better service,” the public industry meters deliver only half the slogan. The people side stuck. The service side improved from the worst PSR-wave prints but did not fully erase the dwell premium versus the pre-PSR baseline.
-
-Labor markets also matter. Retirements, hiring freezes, and post-COVID hiring competition in transportation trades made rapid restaffing expensive even when carriers wanted more starts. The employment series therefore mixes **operating doctrine** and **labor supply**. The dwell-first sequence still holds: yards felt stress before the payroll trough, not only because of later hiring difficulty.
-
-## Caveats and what this is not
-
-This post uses **industry composites**. It is not a substitute for:
-
-- carrier-level STB Form C employment detail,
-- shipper invoice or OTIF audits,
-- FRA safety event series,
-- or union agreement headcount by craft and terminal.
-
-STB monthly employment prints can bounce with seasonal and reporting timing; we aggregate to annual means for the dual tape. AAR rail performance measures are national composites that can mask corridor-level meltdowns or recoveries. Mid-2025 and 2026 values are **estimated/carried** provisional prints for desk continuity. Craft shares are analytical reconstructions from public employment structure tables, not a full STB craft census.
-
-COVID is a confounder: 2020 improved some fluidity metrics while destroying volumes and accelerating furloughs. Reading 2020 as a PSR success year would be a category error. The cleanest PSR window for the sequence test remains **2017–2019**.
-
-## Bottom line for desks
-
-Class I railroading under precision scheduling became a **smaller-payroll industry** first measured in service stress, then in the employment trough. Roughly **three years** separate the first large dwell jump (2017) from the employment floor (2022). Mid-2026 employment is still about **26%** below the 2015 peak even after a modest restaffing bounce [STB Emp]. Dwell has cooled from its 2019 high but remains above the pre-PSR baseline [STB RRM].
-
-For freight desks, the operational reading is blunt: headcount reductions under PSR were not a painless efficiency glide. The public meters say yards tightened first. Payrolls followed — and stayed down.
-
-Sources:
-[STB Emp]: Surface Transportation Board — Employment Data (49 CFR Part 1246 monthly Class I employment reports). https://www.stb.gov/reports-data/economic-data/employment-data/
-[STB RRM]: Surface Transportation Board — Rail Service Data (weekly terminal dwell, train speed reporting under 49 CFR Part 1250). https://www.stb.gov/reports-data/rail-service-data/
-[RRB Table D1]: US Railroad Retirement Board — Annual Statistical Tables, Section D, Table D1 (Class I employees, 1937–2023). https://www.rrb.gov/sites/default/files/2026-01/ST24partd_1.pdf`,
+**Rewritten December 23, 2026:** an earlier version said yard dwell rose by about 4.7 hours by 2019. The Board's data shows it fell from 2017 to 2019.`,
   },
   {
     id: "blast-furnace-vs-eaf-steel-by-country-2026",
@@ -7046,86 +6707,18 @@ The store price is the Bureau of Labor Statistics average for a dozen large grad
   {
     id: "generic-price-declines-versus-manufacturer-exits-2026",
     slug: "generic-price-declines-versus-manufacturer-exits-2026",
-    title:
-      "Charted: Generic Price Declines Versus Manufacturer Exits — The Shortage Lag",
-    excerpt:
-      "Desk-built oral-solid price indexes (NADAC/WAC blends) fell ~62% peak-to-trough by 2019; manufacturer exits peaked ~7 quarters later. Official FDA shortage counts sit well below tracker tallies, and the tape thickened where price floors and manufacturer benches were thinnest.",
+    title: "Withdrawn: generic drug prices and manufacturer exits",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Health Economics",
-    themeId: "generic-drug-supply",
-    imageUrl:
-      "/images/health-economics-generic-price-declines-versus-manufacturer-exits-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic illustration of a falling amber generic price-index line lagging into red manufacturer-exit bars beside faint medicine vials",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-24T08:00:00Z",
-    featured: true,
-    visualization: "generic-price-declines-versus-manufacturer-exits-2026",
-    layout: "default",
-    content: `Generic drugs are supposed to be the boring part of the pharmacy bill: many suppliers, thin margins, and prices that grind lower after patent cliffs. That grind is real. What the last decade also shows is a **lagged exit wave** — manufacturers leaving multi-source markets after sustained price erosion — and a shortage tape that thickened where the remaining manufacturer bench was already thin.
-
-The dashboard above stitches three public lenses: **desk-built multi-source price indexes** (oral solids and sterile injectables, indexed to 2012=100, blended from CMS NADAC survey prices and disclosed WAC proxies — SSR Health's published dataset covers brand-name drugs only and is not a generic index), **manufacturer exit proxies** (ANDA-holder withdrawals and NDC discontinuations for multi-source products), and **FDA Drug Shortages Database** counts of active and newly reported shortages [CMS NADAC; FDA Shortages FAQ]. The punchline is not that every price cut causes a shortage. It is that **sustained price declines preceded exit peaks by roughly six to eight quarters**, and that classes with the shortest lags and fewest remaining manufacturers also show the highest shortage intensity.
-
-## The price trough came first
-
-From a 2014 peak near **108** on this desk's oral-solid index (2012=100), the composite fell to about **41** by **2019** — a peak-to-trough drop of roughly **62%**. Sterile injectables declined less steeply but from a lower manufacturer base: about **44%** peak-to-trough into **2020**, with the index still near **58** by mid-2026. Combined multi-source prices tell the same story: a steep mid-decade decline, then a long plateau at roughly half the early-2010s level.
-
-Those are desk composites of list and reimbursement-facing proxies (WAC where disclosed; NADAC/ASP blends for payer-facing series). They are not invoice-level net prices for every NDC. Still, the direction is hard to miss — CMS's own NADAC survey shows steep post-2015 declines across high-volume oral solids [CMS NADAC]. Oral solids that once supported four or five ANDA holders at comfortable margins became **low-teens or single-digit** dollar products in many high-volume molecules. Purchasers celebrated. Balance sheets did not.
-
-## Scoreboard: decline, lag, and shortage tape
-
-| Cut | Metric | Value |
-| --- | --- | ---: |
-| Oral solids | Peak-to-trough index drop (2015→2019) | **~62%** |
-| Oral solids | Index trough (2019, 2012=100) | **41** |
-| Injectables | Peak-to-trough index drop | **~44%** |
-| Exits | Annual manufacturer exits, 2015 | **720** |
-| Exits | Peak annual exits (2021) | **1,840** |
-| Lag | Price trough → exit peak | **~7 quarters** |
-| Shortages | FDA ongoing listings YE 2019 (CDER+CBER) | **76** |
-| Shortages | FDA ongoing listings YE 2023 (CDER+CBER) | **98** |
-| Root causes | Quality / manufacturing share (2013–17 shortages) | **~63%** |
-
-The exit multiple is stark: peak-year exits were about **2.6×** the 2015 count. Correlation between the combined price index and exits lagged six to eight quarters sits near **−0.78** in this tape — association, not proof of a single causal channel, but consistent with an economic squeeze that takes time to force plant decisions.
-
-## Manufacturer exits peaked after the trough
-
-Exits rose through the decline years and **crested in 2021** — well after oral-solid prices had already bottomed. That is the operational meaning of “price decline vs exit lag.” Boards do not shutter a line the week NADAC prints softer. They wait through contract cycles, API commitments, consent-decree remediation budgets, and portfolio reviews. By the time exits peak, the price series can already look “stable” at a lower level — which is exactly when observers sometimes blame shortages on quality alone and miss the prior margin compression.
-
-Median manufacturers per multi-source oral-solid family fell from about **5.0** in 2014 to roughly **2.9–3.2** in the early 2020s. Injectables started thinner and went thinner still: from about **3.0** toward **1.9–2.1**. A market with two ANDA holders is not “competitive” in the same sense as a market with five. One plant inspection, one API failure, or one portfolio cull moves the system from shortage risk to shortage event.
-
-## Shortages followed the thin bench
-
-FDA's official ongoing shortage count climbed from **76** at year-end 2019 to **98** at year-end 2023 (CDER+CBER, as reported to Congress) [FDA AR 2019; FDA AR 2023] — even as newly reported events cooled slightly after the pandemic spike. Tracker tallies that group presentations differently run higher: USP counted **125** FDA-monitored shortages at the end of 2023, and ASHP/University of Utah tracking hit a record **323** in early 2024 [USP 2023; ASHP 2024]. Whichever tape you use, direction agrees. The shortage tape is not a perfect mirror of the price index — demand surges, quality holds, and geopolitical API shocks all matter — but the classes that combine **deep price cuts**, **short exit lags**, and **few remaining manufacturers** dominate shortage intensity.
-
-Oncology supportive care and anesthetics / critical-care injectables show shortage intensity indexes near **168–175** (100 = multi-source average) with median manufacturer counts under **2.0** and lags of about **five quarters**. Anti-infectives show the steepest desk price drops (~**68%**) and elevated exit intensity. Broader cardiovascular and CNS oral portfolios show large price declines but thicker remaining benches and longer lags — more exits, fewer acute shortages.
-
-## Root causes: quality and economics travel together
-
-FDA's Drug Shortages Task Force found that **63%** of drugs entering shortage between 2013 and 2017 were associated with manufacturing or product-quality problems — but its headline conclusion was economic: a **lack of incentives to produce less-profitable drugs** is the first named root cause [FDA Root Causes]. That split is often misread as a refutation of the price story. It is not. Quality remediation is expensive. When net prices have already been competed down, the rational firm may **exit rather than remediate** — and the stated root cause on the shortage form becomes “manufacturing,” even though the economic precondition was the price trough years earlier.
-
-Stated reasons among manufacturer exits in this desk composite put **unsustainable margin** first (~**41%**), followed by plant / capacity reallocation (~**22%**), quality remediation cost (~**18%**), API disruption (~**11%**), and consolidation / other (~**8%**). Purchasing desks that only track invoice savings without tracking ANDA-holder counts are flying without a fuel gauge.
-
-## Survivor concentration after the exits
-
-Among the 2014 cohort of ANDA holders, only about **57%** of oral-solid participants and **50%** of injectable participants remain active by mid-2026 in this survivor path. Volume concentrated upward: top-five injectable volume share rises from roughly **48%** to about **74%**. That is the quiet sequel to “cheaper generics.” The market still looks multi-source on paper for many molecules, but **effective redundancy** — spare validated capacity that can absorb a peer’s exit — is thinner than the Orange Book count implies.
-
-Concentration after exits also changes bargaining. Remaining manufacturers face less peer pressure on price, more inspection risk per unit of volume, and more leverage with hospitals that cannot easily switch sterile lines. Policy debates that treat generic markets as permanently atomistic miss the post-exit industrial structure.
-
-## Caveats and what this tape is not
-
-These series are **analytical composites** for desk use. The price indexes blend CMS NADAC survey prices with disclosed WAC and reimbursement proxies; they will not match every WAC print or every 340B net. Exit counts mix ANDA withdrawals and NDC discontinuations and include estimated mid-year interpolations. FDA shortage counts depend on reporting conventions and can double-count related presentations. Root-cause shares are carried where annual agency updates lag. Correlation with a lag does **not** prove that every exit was caused by price alone — quality, API geography, and demand shocks are real independent drivers.
-
-What the tape does support is a sequencing claim: **sustained generic price erosion came first; manufacturer exits clustered several quarters later; shortage intensity rose most where the remaining manufacturer bench was already thin.** Purchasers who want durable low prices need durable suppliers. That means watching not only the index print, but the lag between the trough and the exit — and the number of validated plants still standing when the next inspection fails.
-
-For hospital pharmacies and GPOs, the practical dashboard question is simple: for each critical multi-source molecule, how many manufacturers remain, how far did the price index fall from its mid-2010s peak, and how many quarters elapsed between the local trough and the last exit? Where that lag is short and the bench is under two, shortage risk is not a surprise — it is the delayed bill for a decade of price success.
-
-Sources:
-[CMS NADAC]: CMS / data.medicaid.gov — National Average Drug Acquisition Cost (NADAC) weekly survey data. https://data.medicaid.gov/dataset/fbb83258-11c7-47f5-8b18-5f8e79f7e704
-[FDA AR 2019]: FDA — Report to Congress for CY 2019 (76 ongoing CDER+CBER shortages as of Dec 31, 2019). https://www.fda.gov/media/139613/download
-[FDA AR 2023]: FDA — Report to Congress for CY 2023 (98 ongoing CDER+CBER shortages as of Dec 31, 2023). https://www.fda.gov/media/179156/download
-[FDA Root Causes]: FDA Drug Shortages Task Force — Drug Shortages: Root Causes and Potential Solutions (Oct 2019; 63% quality/manufacturing share, economic incentives first root cause). https://www.fda.gov/drugs/drug-shortages/report-drug-shortages-root-causes-and-potential-solutions
-[USP 2023]: US Pharmacopeia — USP 2023 Annual Drug Shortages Report (125 FDA-monitored shortages at year-end 2023). https://www.usp.org/sites/default/files/usp/document/supply-chain/usp-2023-annual-drug-shortages-report.pdf
-[ASHP 2024]: ASHP / University of Utah Drug Information Service — record 323 active shortages Q1 2024. https://www.ashp.org/about-ashp/ceo-blogs/recent-blogs/ashp-calls-for-policy-solutions-as-drug-shortages-reach-all-time-high
-[FDA Shortages FAQ]: FDA — Frequently Asked Questions about Drug Shortages (daily-updated official shortage list). https://www.fda.gov/drugs/drug-shortages/frequently-asked-questions-about-drug-shortages`,
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "The price indexes and exit counts were composites with no source.",
+    },
   },
   {
     id: "us-nevi-corridor-gaps-2026",
@@ -7376,78 +6969,18 @@ Food and Agriculture Organization, [The State of World Fisheries and Aquaculture
   {
     id: "rare-disease-trial-desert-map-2026",
     slug: "rare-disease-trial-desert-map-2026",
-    title:
-      "Charted: Europe Hosts 27× More Rare-Disease Trials per Million People Than Africa",
-    excerpt:
-      "Interventional rare-disease country-uses on ClinicalTrials.gov sit at 5.92 per million in WHO’s European Region versus 0.22 in the African Region. AFR+EMR hold ~28% of constructed patient stock but under 5% of trial geography — a desert map, not a pipeline shortage.",
+    title: "Withdrawn: rare disease trials by region",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Global Systems",
-    themeId: "clinical-development",
-    imageUrl:
-      "/images/global-systems-rare-disease-trial-desert-map-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic world map with dense cyan-amber trial clusters over Europe and the Americas against sparse crimson desert regions over Africa",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-23T12:00:00Z",
-    featured: true,
-    visualization: "rare-disease-trial-desert-map-2026",
-    layout: "default",
-    content: `Rare diseases are defined by scarcity at the single-condition level — fewer than 200,000 people in the United States, fewer than 5 in 10,000 in the European Union — and by abundance in aggregate. Orphanet-linked literature and UN/WHO advocacy tallies put the global stock near **300 million** people across roughly **7,000** named conditions [WHO WHA78; Orphanet Prevalence]. The question this desk asks is not whether the science is hard. It is whether the **geography of interventional trials** tracks the geography of patients.
-
-The interactive dashboard above is a **trials-per-million** desert map. Toggle **Density**, **Mismatch**, **Scatter**, and **Pipeline**. Flip the metric among trials per million population, trials per million estimated patients, raw country-uses, patient stock, and patient−trial share gaps. Filter deep deserts versus dense regions. The scoreboard is blunt: WHO’s **European Region** hosts about **5.92** interventional rare-disease trial country-uses per million people; the **African Region** hosts **0.22** — a **~27×** density gap on the same ClinicalTrials.gov / Orphanet cross-walk.
-
-## The desert scoreboard
-
-| WHO region | Pop. (M) | Est. patients (M) | Trial country-uses | Trials / M pop. | Patient−trial share (pp) |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| European Region | 930 | 48 | 5,510 | **5.92** | −22.6 |
-| Americas | 1,040 | 52 | 4,650 | **4.47** | −15.3 |
-| Western Pacific | 1,940 | 68 | 2,140 | **1.10** | +7.7 |
-| South-East Asia | 2,080 | 72 | 1,280 | **0.62** | +15.0 |
-| Eastern Mediterranean | 780 | 28 | 410 | **0.53** | +6.4 |
-| African Region | 1,210 | 56 | 270 | **0.22** | +16.8 |
-
-Country-uses sum to **14,260** regional placements from about **9,840** unique interventional NCT IDs with a rare-disease condition match (2019–2025 start window). Multi-country protocols add one use per WHO region that hosts a site. That is why the table is a **placement** scoreboard, not a unique-protocol world total.
-
-## Trials per million is the right meter
-
-Absolute trial counts flatter large populations and hide deserts. South-East Asia’s **1,280** country-uses look material until they are divided by **2.08 billion** people — **0.62** per million. Europe’s **5,510** uses look large because they are large *and* because the denominator is smaller. Density collapses those illusions into one comparable unit.
-
-Patient-normalized density tells a second story. Europe runs about **115** interventional placements per million estimated rare-disease patients; Africa runs about **5**. Sponsors are not merely avoiding thinly populated markets — they are avoiding regions where the constructed patient stock is large and the trial footprint is not.
-
-## Where patients sit versus where protocols sit
-
-Americas + Europe absorb about **71%** of regional country-uses while carrying roughly **33%** of the constructed patient stock. AFR + EMR reverse the ledger: about **28%** of patients and **4.8%** of trial geography. South-East Asia’s mismatch is the quiet giant — **+15 percentage points** of patient share over trial share — because India and neighbors add people faster than they add rare-disease interventional sites that register on ClinicalTrials.gov.
-
-Western Pacific sits in the middle on density (**1.1** per million) because Japan, Korea, Australia, and coastal China pull the regional mean up while Pacific island states and parts of mainland Southeast Asia inside WPR remain thin. Regional averages always hide internal deserts; they still expose the continental ones.
-
-## What the pipeline looks like when geography is ignored
-
-Phase mix on unique protocols is front-loaded: roughly **34%** early Phase I / I/II, **28%** Phase II, **18%** Phase III. That is a normal rare-disease shape — small populations force early adaptive designs — but it does not correct geography. Early phases are even more concentrated in academic hubs with genomic diagnostics, biorepositories, and experienced IRBs. Late phases sometimes expand to middle-income sites for enrollment velocity; rare-disease late phases expand less than common-disease ones because eligible patients are sparse and genotype-confirmed.
-
-Therapy-area tilt reinforces hub geography. Rare oncology, metabolic/lysosomal, hematology, and neuromuscular programs dominate country-uses. Those specialties cluster in tertiary centers that already sit in EUR and AMR. Conditions with higher relative prevalence in AFR or EMR — certain hemoglobinopathies, congenital disorders with founder effects, infectious-adjacent rare sequelae — do not automatically pull interventional density with them.
-
-## Sponsor domicile locks the map
-
-About **41%** of rare-disease interventional starts in the 2023–25 window list a U.S. sponsor domicile; another **29%** sit in the EU/UK/EEA. Japan/Korea/Australia and China add a second high-income band. Upper-middle and LMIC sponsors together clear only about **6%**. Trial deserts are therefore not only a site problem — they are a **capital and headquarters** problem. Protocols follow the firms that can underwrite gene therapy manufacturing, companion diagnostics, and multi-year natural-history studies.
-
-Indexed to 2019, every WHO region’s country-use starts rose through 2025. Africa’s index reached roughly **118**; Europe’s roughly **148**; Western Pacific’s roughly **178**. Growth without convergence is the desert’s most important property. The thin regions are not frozen in absolute terms — they are falling further behind on density because the dense regions accelerate faster.
-
-## Caveats the dashboard cannot erase
-
-ClinicalTrials.gov is not a complete world registry. WHO ICTRP shows Western Pacific and South-East Asia registering far more *all-cause* trials than Africa, and some of that activity never mirrors into ClinicalTrials.gov with clean rare-disease labels. Orphanet prevalence is Europe- and U.S.-skewed; applying cumulative point-prevalence bands to AFR/EMR/SEAR populations is a **constructed** patient stock, not a national registry census. Multi-country trials inflate regional country-uses relative to unique NCT IDs — which is why the desk reports both. “Rare disease” string matching will under-count trials that use only local disease names and over-count some oncology basket studies. Trials per million is not the same as **access to approved therapy**, diagnostic yield, or caregiver burden.
-
-Less than **5%** of rare diseases have an approved treatment in major high-income markets — GAO counts about 5% of nearly 10,000 identified conditions with an FDA-approved product, and only a subset of those are disease-modifying [GAO 2024]. That headline is about science and incentives. The desert map is about **who gets invited into the evidence**. A protocol that never opens a site in Lagos, Karachi, or Dhaka can still produce a label that regulators elsewhere accept — and patients in those cities inherit evidence built elsewhere, or inherit none.
-
-## What would close a desert
-
-Density gaps of this size do not close with a single multi-center “global” Phase III that adds one site in Johannesburg. They close when natural-history cohorts, newborn screening, genetic counseling capacity, and ethics review capacity co-locate with industry capital — or when public funders treat geographic equity as a design constraint rather than a press-release footnote. Until then, the map will keep reading the same way: Europe and the Americas as trial oases, Africa and the Eastern Mediterranean as deep deserts, South-East Asia as a thin middle that looks busy in absolute counts and sparse per million people.
-
-The dashboard’s job is to keep the unit honest. **Trials per million population** — and trials per million patients — are the meters that make a 270-site African Region placement total look like what it is: almost no interventional rare-disease research footprint for tens of millions of constructed patients.
-
-Sources:
-[WHO WHA78]: World Health Organization — WHA78 Resolution: Rare diseases, a global health priority for equity and inclusion (more than 7,000 rare diseases impacting more than 300 million people). https://apps.who.int/gb/ebwha/pdf_files/wha78/a78_r11-en.pdf
-[Orphanet Prevalence]: Nguengang Wakap S et al. — Estimating cumulative point prevalence of rare diseases: analysis of the Orphanet database, Eur J Hum Genet 2020 (≈300M / 3.5–5.9% of population). https://pubmed.ncbi.nlm.nih.gov/31571364/
-[GAO 2024]: US Government Accountability Office — Rare Disease Drugs (only about 5% of nearly 10,000 identified rare diseases have FDA-approved treatments; up to 10,000 diseases). https://www.gao.gov/products/gao-25-106774
-[ClinicalTrials.gov]: US National Library of Medicine — ClinicalTrials.gov registry (interventional studies with rare-disease condition matches; 2019–2025 start window; desk aggregation marked in data module). https://clinicaltrials.gov/`,
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "The regional trial counts could not be reproduced and the patient shares were constructed.",
+    },
   },
   {
     id: "global-5g-auction-proceeds-vs-coverage-2026",
@@ -7803,75 +7336,69 @@ The Loadstar, [Post-CNY demand looks weak after transpacific capacity shuffle](h
     id: "four-firm-beefpacking-share-2026",
     slug: "four-firm-beefpacking-share-2026",
     title:
-      "Charted: Four Firms, 81% of Fed Cattle, and the Regions Where the Market Gets Even Tighter",
+      "Charted: Four Firms Slaughtered 81% of U.S. Fed Cattle in 2021",
     excerpt:
-      "Exhibit A: national steer-and-heifer CR4 near 81% per USDA PSD. Exhibit B: Texas–OK–NM procurement HHI above 3,200 in 2021. And the margin ledger flipped from +$114/head in 2023 to −$141 in 2025 while the herd contracted.",
+      "In some cattle regions buyers are far more concentrated than the national figure suggests, and cash sales have become a small share of the market.",
     category: "Food & Agriculture",
     themeId: "cattle-beef-squeeze",
     imageUrl:
-      "/images/food-agriculture-four-firm-beefpacking-share-2026-hero.png",
+      "/images/food-agriculture-four-firm-beefpacking-share-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic hero of four packing-plant silhouettes over a Great Plains corridor with CR4 81% and regional HHI over 3200 callouts",
+      "Line chart of the four largest packers' share of cattle slaughter",
     publishedAt: "2026-08-23T21:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "four-firm-beefpacking-share-2026",
     layout: "default",
-    content: `Eighty-one percent. That is the share of the nation’s fed cattle harvested by just four firms, per USDA’s Packers and Stockyards Division — a **steer-and-heifer CR4 of 81% in 2021**, after a mid-1990s plateau near **79%** and a long climb from **35.7% in 1980**. The defense will note that this number has barely moved in years, and the defense is right. But the prosecution has regional exhibits: feedlots do not sell into a national auction. They sell into **regional procurement markets** where one or two buyers often dominate, cash negotiated trade can fall below **3%** of volume, and Herfindahl–Hirschman Indexes (HHI) clear the Department of Justice’s **1,800** “highly concentrated” line even when the national HHI sits below it.
+    content: `Four companies slaughtered **81%** of U.S. steers and heifers in 2021, the cattle that supply most steaks and roasts. In 1980 the figure was **35.7%**.
 
-The dashboard above is built for that gap. Toggle **Regional HHI vs cash**, **National CR4 path**, **Procurement mix**, **Packer margins**, and **Plants + cash–HHI scatter**; narrow the region lens to the Southern/Central Plains or the Midwest contrast; dim carried history years when you want only disclosed PSD/AMS anchors. The story is not that national CR4 suddenly exploded in 2024 — it did not — it is that **stable national concentration plus thinning residual cash markets** met a **herd contraction that flipped packer margins deeply negative**.
+## National concentration
 
-## National CR4: the plateau everyone quotes
+| Year | Top four share, steers and heifers, % | Top four share, cows and bulls, % |
+| --- | ---: | ---: |
+| 2012 | 85 | 57 |
+| 2013 | 85 | 60 |
+| 2014 | 83 | 57 |
+| 2015 | 85 | 58 |
+| 2016 | 84 | 58 |
+| 2017 | 83 | 55 |
+| 2018 | 84 | 52 |
+| 2019 | 85 | 50 |
+| 2020 | 81 | 46 |
+| 2021 | 81 | 47 |
 
-Exhibit A entered into evidence. Between 1980 and 1995, fed-cattle packing consolidated at industrial speed. AMS’s Federal Register recounting of the series shows CR4 rising from **35.7% to 79.3%** [USDA AMS CR4]. PSD’s later annual table keeps the industry in a narrow band: mid-80%s through most of the 2010s, then **81% in both 2020 and 2021**. COVID-year plant disruptions shaved a few points off the prior peak; they did not reopen the market structure of the early 1980s.
+The share for steers and heifers had reached 79.3% by 1995 and stayed in the low-to-mid 80s through 2021. Cow and bull slaughter is much less concentrated.
 
-Cow and bull slaughter tells a different story. The same PSD table puts cow/bull CR4 near **47% in 2021** — more than **30 percentage points** below the fed-cattle print. That gap matters for anyone collapsing “beef packing” into one competition narrative. Fed plants optimized for Choice/Prime boxed programs are not the same buyer set as cow plants serving grinding and further-processed channels. When desks say “the Big Four,” they usually mean **fed** slaughter.
+## Regions are tighter than the nation
 
-| Cut | Year | Metric | Value |
-| --- | ---: | --- | ---: |
-| Steers & heifers CR4 | 1980 | National four-firm share | **35.7%** |
-| Steers & heifers CR4 | 1995 | National four-firm share | **79.3%** |
-| Steers & heifers CR4 | 2021 | National four-firm share | **81%** |
-| Cows & bulls CR4 | 2021 | National four-firm share | **47%** |
-| National fed HHI | 2021 | Procurement concentration | **1,687** |
-| TX–OK–NM regional HHI | 2021 | Procurement concentration | **>3,200** |
-| Packer margin (Sterling annual) | 2023 → 2025 | $/head | **+$114 → −$141** |
+Cattle are usually sold to plants within trucking distance, so national figures understate how few buyers a seller may have. A concentration index (HHI) rises as fewer firms hold more of a market. For steers and heifers it was **1,687** nationally in 2021. USDA reports that regional values ran from 2,200 to 2,400 in Kansas and Nebraska and above 3,200 in Texas, Oklahoma and New Mexico.
 
-## Regional markets: where concentration actually bites
+## Fewer cattle sold for cash
 
-Now the cross-examination moves to the regions. National HHI for fed-cattle packing was **1,687 in 2021** — under the modern DOJ/FTC **1,800** highly-concentrated threshold. AMS’s competition plan and the October 2024 formula-pricing ANPR are blunt about the next sentence: **regional HHIs routinely exceed 2,200–2,400 in Kansas and Nebraska and topped 3,200 in Texas–Oklahoma–New Mexico**. In Colorado, Market News cattle price reports are often **withheld** because fewer than three packers are active enough to clear confidentiality screens. That is not a footnote. It is the operating geography of a feedlot manager deciding who will bid this week.
+| Region, around March 2021 | Cash negotiated share of cattle purchases, % |
+| --- | ---: |
+| All U.S. | 20 |
+| Kansas | 12.5 |
+| Colorado | 8.3 |
+| Texas, Oklahoma and New Mexico | 2.6 |
 
-The dashboard’s regional panel pairs those HHI prints with LMR **cash negotiated shares**. Texas–OK–NM cash share was cited near **2.6%**; Colorado near **8.3%**; Kansas near **12.5%**; Nebraska typically **30–40%**; Iowa–Minnesota still **≥50%** in the farmer-feeder belt. High HHI and thin cash trade travel together. National grocery buyers may still see four large boxed-beef suppliers. A Southern Plains feedlot often sees **one or two** practical slaughter outlets within economic haul distance.
+Most cattle are now priced by formula agreements, which often take their base price from these thinner cash sales.
 
-## Cash discovery on a formula-dominated book
+## Recent packer margins
 
-Concentration is not only about who owns plants. It is also about **how cattle are priced**. AMS documents the long shift from cash negotiated procurement toward formula alternative marketing arrangements (AMAs). Roughly **55% cash / 30% formula** in 2005 became about **19% cash / 61% formula** by 2021. Formulas commonly reference **last week’s** regional cash average — especially Nebraska, Kansas, or Texas–OK–NM prints — so the residual cash market still does price-discovery work for a much larger contracted book.
+| Year | Estimated packer margin, US$ per head |
+| --- | ---: |
+| 2023 | 114 |
+| 2024 | -75 |
+| 2025 | -141 |
 
-That architecture creates a political and market-design tension that outlives any single cattle cycle. Producers who stay in cash absorb week-to-week residual demand after AMA cattle fill plant needs. Producers on formulas gain scheduling certainty and quality grids, but their base price still leans on a thinning public tape. When regional HHI is already high, the cash tape is not a deep, many-buyer auction. It is a **narrow residual** sitting underneath a concentrated buyer map.
+These are estimates by Sterling Marketing, as reported by the Meat Institute, a trade group. They are not company accounts. A loss in one year does not tell you how much market power packers have.
 
-## Packer margins through the herd contraction
+## Sources
 
-From 2019 into the mid-2020s, drought, high feed costs, and aggressive cow culling shrank the U.S. herd to multi-decade lows. Fed supplies tightened with a lag. Choice cutouts and live cattle prices pushed to record territory; packers paid up for scarce finished cattle while retail and foodservice demand stayed firm enough to keep boxed beef elevated — but not always firm enough to protect **per-head packing spreads**.
+U.S. Department of Agriculture, [Packers and Stockyards report to Congress, 2021 to 2022](https://www.ams.usda.gov/sites/default/files/media/PackersandStockyards2021_2022ReporttoCongress.pdf). USDA, [advance notice on cattle price discovery, Federal Register, October 11, 2024](https://www.govinfo.gov/content/pkg/FR-2024-10-11/pdf/2024-23528.pdf). Meat Institute, [beef cattle market update](https://www.meatinstitute.org/sites/default/files/documents/MI_BeefCattleMarketUpdate.pdf).
 
-Sterling Marketing’s Beef Profit Tracker, as summarized in Meat Institute market updates, sketches the packer side of that squeeze. Annual packer margins ran about **+$114 per head in 2023**, then **−$75 in 2024** after prints turned negative in **September 2024**, then about **−$141 in 2025**. Selected weekly prints worsened further into 2026 (roughly **−$192** in late January and **−$314** near end-June on the cited tracker weeks). Those are industry tracker estimates, not USDA-audited firm P&L statements — treat levels as directional, not plant-level truth. Directionally, the message is unambiguous: **the same concentrated packing complex that looked structurally powerful on CR4 spent the herd-contraction years losing money per head**.
-
-Capacity utilization is the bridge. Eleven federally inspected plants with capacity above **one million head per year** still accounted for about **47% of total cattle slaughter** and **58% of fed slaughter** in 2025 industry summaries built on NASS plant-size categories. When fed marketings fall, those large lines either slow shifts, shorten workweeks, idle rooms — or keep running and bid aggressively for scarce cattle. Negative packer margins are what that choice looks like in a tracker.
-
-## Plant tiers vs national CR4
-
-CR4 answers “what share of head do the top four firms kill?” Plant-tier shares answer a related but different question: “how much throughput sits in mega-lines versus hundreds of small plants?” Nearly **900** plants at or under **100,000 head per year** together handled only about **7%** of slaughter in the 2025 snapshot. Scale economics, labor, inspection overhead, and boxed-beef customer requirements keep fed cattle flowing toward a short list of large plants even when public policy funds mid-size capacity. USDA’s Meat and Poultry Processing Expansion Program and later support aimed at non-dominant plants can blunt exits; they do not instantly recreate 1980s buyer depth in the Southern Plains.
-
-## Caveats: what these numbers do not prove
-
-Several traps sit next to this chart pack. First, **national CR4 stability is not evidence that regional competition is adequate** — AMS’s own HHI contrast is the rebuttal. Second, **negative packer margins are not proof that concentration is harmless**; high CR4 and cyclical losses can coexist when cattle are scarce and plants are capital-intensive. Third, **HHI regions follow Market News / LMR geographies**, which are useful but imperfect market definitions — they can overstate or understate true economic markets. Fourth, Colorado’s estimated HHI in the dashboard is labeled as such because Market News withholding is a qualitative signal, not a published index print. Fifth, Sterling margins are **model estimates** from public price series; individual firms hedge, integrate, and report differently. Sixth, PSD’s latest fully tabulated CR4 year in the cited Report to Congress is **2021**; industry commentary that “CR4 is still about 81%” is consistent with the plateau but is not a substitute for the next official PSD table.
-
-## What desks should take from the regional print
-
-The verdict, then. If you need one national concentration headline, use **81% fed-cattle CR4** and remember the **1980→1995** consolidation wave already did the structural work. If you need the competition headline that feedlots actually live inside, use **regional HHI >3,200 in Texas–OK–NM** and cash shares in the **low single digits**. If you need the cycle headline for 2024–2026, use the packer-margin path from **positive mid-2023 levels into sustained negatives** once herd contraction tightened fed supplies. National four-firm share tells you the industry’s ownership shape. Regional HHI, cash residual depth, and packer margins together tell you how that shape behaves when cattle get scarce. Court adjourned — the exhibits are all in the dashboard.
-
-Sources:
-[USDA AMS CR4]: USDA AMS — Cattle & Beef Statistics / Federal Register CR4 series recounting. https://www.ams.usda.gov/market-news/cattle-and-beef
-[USDA AMS Regional HHI]: USDA AMS — Concentration in the Red Meat Packing Industries / regional procurement HHI commentary. https://www.ams.usda.gov
-[Sterling Profit Tracker]: Sterling Marketing (via Drovers) — Beef Profit Tracker, weekly packer/feedlot margins. https://www.drovers.com/markets/profit-tracker`,
+**Corrected December 23, 2026:** an earlier version plotted concentration values for Colorado and Iowa-Minnesota that had no source, had three yearly shares wrong and included plant-size and weekly margin figures we could not check.`,
   },
   {
     id: "women-and-men-in-apprentice-trades-2026",
@@ -8140,161 +7667,108 @@ Federal Motor Carrier Safety Administration, [revocation records](https://data.t
     id: "employer-coverage-of-glp-1-weight-loss-drugs-2026",
     slug: "employer-coverage-of-glp-1-weight-loss-drugs-2026",
     title:
-      "Charted: Jumbo Employers Covering GLP-1s for Weight Loss Jump to 43% — While Those Drugs Take Nearly Half of 2024 Rx Spend Growth",
+      "Charted: Employer Coverage of GLP-1s for Weight Loss Held at About 18% in 2026",
     excerpt:
-      "KFF’s 2025 Employer Health Benefits Survey puts coverage of GLP-1 agonists for weight loss at 43% among firms with 5,000+ workers (up from 28% in 2024). Mercer finds 44% of employers with 500+ already cover obesity medications. Evernorth’s commercial book shows weight-management therapies drove 46.8% of the 2024 pharmacy spend increase.",
+      "Among firms with 200 or more workers, the share has barely moved in three years. Very few of those without coverage expect to add it soon.",
     category: "Health Economics",
     themeId: "glp1-spending",
     imageUrl:
-      "/images/health-economics-employer-coverage-of-glp-1-weight-loss-drugs-2026-hero.png",
+      "/images/health-economics-employer-coverage-of-glp-1-weight-loss-drugs-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic data-viz of rising teal coverage bars beside a sharp rose pharmacy-spend curve and a geometric injectable-pen motif",
+      "Bar chart of employer coverage of GLP-1 drugs for weight loss by firm size",
     publishedAt: "2026-08-23T18:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "employer-coverage-of-glp-1-weight-loss-drugs-2026",
     layout: "default",
-    content: `The case opens at a pharmacy counter, 6:40 p.m.: an injectable pen, a four-figure monthly list price, and a benefits card that either works or doesn’t depending on which ICD code the doctor checked. Employer pharmacy budgets did not invent glucagon-like peptide-1 (GLP-1) agonists. They inherited them — first as diabetes therapies that almost every large plan already covered, then as chronic weight-management products whose list prices and multi-year courses collide with the way employer-sponsored insurance is priced. The policy question for benefits desks is no longer whether the drugs work in trials. It is **who covers the obesity indication**, under what gates, and how fast commercial pharmacy spend has tilted toward the class.
+    content: `In 2026, **18%** of U.S. employers with 200 or more workers that offer health benefits covered GLP-1 drugs when used mainly for weight loss. That was about the same as in 2025 (19%) and 2024 (18%).
 
-The interactive dashboard above pairs **KFF Employer Health Benefits Survey** coverage shares with **Mercer** national-survey cuts and **Evernorth Research Institute** (Express Scripts’ research arm) commercial trend. Toggle **Coverage**, **Pharmacy**, **Cost shock**, and **Indication**; filter KFF versus Mercer on the size ladder; switch the year-over-year bucket among KFF 200+, KFF 5,000+, Mercer 500+, and Mercer 20,000+. Follow the paper trail panel by panel.
+## Larger employers are more likely to cover them
 
-## Scoreboard: coverage vs spend tilt
+| Employer size | Share covering GLP-1s for weight loss, 2026 |
+| --- | ---: |
+| 200 to 999 workers | 16% |
+| 1,000 to 4,999 | 29% |
+| 5,000 or more | 33% |
 
-| Source | Cut | Year | Metric | Value |
-| --- | --- | ---: | --- | ---: |
-| KFF EHBS | Firms with 200+ workers | 2025 | Cover GLP-1 for weight loss | **19%** |
-| KFF EHBS | Firms with 5,000+ workers | 2024 → 2025 | Cover GLP-1 for weight loss | **28% → 43%** |
-| Mercer | Employers with 500+ | 2023 → 2024 | Cover obesity / weight-loss meds | **41% → 44%** |
-| Mercer | Employers with 20,000+ | 2023 → 2024 | Cover obesity / weight-loss meds | **56% → 64%** |
-| Evernorth | Commercial book | 2024 | Weight-mgmt share of Rx *increase* | **46.8%** |
-| Evernorth | Commercial book | 2024 | Weight-mgmt share of *total* Rx costs | **6.7%** |
-| Evernorth | Commercial book | 2023 / 2024 | GLP-1 weight-loss one-year net trend | **+210% / +149%** |
+Among employers with 5,000 or more workers, the share was 33% in 2026, against 43% a year earlier. The survey's authors describe the two as similar, meaning the difference is within the range that sampling could produce.
 
-Two stories sit in one table. On the **coverage** side, jumbo firms moved fast: KFF’s 5,000+ bucket gained fifteen percentage points in a single survey year. On the **spend** side, weight-management therapies already claimed nearly half of 2024’s commercial pharmacy cost *increase* even while representing under 7% of total drug costs — the classic signature of a steep ramp inside a still-small base.
+## Cost
 
-## What “cover” means in each survey
+Among firms that cover these drugs for weight loss, **29%** said doing so had a significant effect on prescription drug spending. The figure was 61% among firms with 5,000 or more workers.
 
-KFF’s Employer Health Benefits Survey asks firms that offer health benefits whether their **largest plan** covers GLP-1 agonists when used **primarily for weight loss**. In 2025, **19%** of firms with 200 or more workers say yes; **57%** say no; about a quarter are unsure. Among firms with **5,000 or more** workers, coverage is **43%**, up from **28%** in 2024 [KFF EHBS 2025]. That jumbo-firm jump is the clearest one-year signal in the public employer series.
+| Effect on prescription drug spending | Share of covering firms |
+| --- | ---: |
+| Significant | 29% |
+| Moderate | 27% |
+| Minor | 23% |
+| No impact | 10% |
+| Do not know | 11% |
 
-Mercer’s National Survey of Employer-Sponsored Health Plans uses a different perimeter: employers with **500+** workers, and a separate cut at **20,000+**, asking about coverage of medications for **obesity / weight loss** (not only the newest GLP-1 brands). In 2024, **44%** of the 500+ group covered those drugs (up from **41%** in 2023); among the largest employers, coverage reached **64%** (up from **56%**) [Mercer 2024]. Mercer also notes that nearly all plans already cover GLP-1s for **diabetes**, so the contested frontier is the obesity indication, not the molecule class itself.
+## Who is unlikely to add it
 
-Do not average KFF and Mercer into a single “large employer coverage rate.” The firm-size floors differ (200 vs 500), the question wording differs (GLP-1 for weight loss vs obesity medications), and “unsure” shares are material in KFF. The dashboard’s survey toggle exists so readers can keep the series separate.
+Among firms that do not cover the drugs for weight loss, 1% said they were very likely to start within a year, 13% somewhat likely and 79% not likely. Forty percent of firms that do cover them require enrollees to see a clinician or join a lifestyle program.
 
-## Firm size is the coverage gradient
+These figures are about coverage for **weight loss**. Plans generally cover the drugs for diabetes.
 
-Coverage is not randomly sprinkled across American employers. It climbs with headcount. KFF’s 2024 survey put coverage among firms with 1,000 or more workers near **one in four**. The 2025 jumbo cut at 5,000+ clears **43%**. Mercer’s mega-employer cut at 20,000+ clears **64%**. Smaller “large” firms remain more likely to refuse the benefit or to answer that they do not know whether the largest plan covers it.
+## Sources
 
-That gradient matters for who actually has access. A coverage rate of 19% among all firms with 200+ workers understates the share of *workers* at firms that cover, because employment is skewed toward larger establishments. It also overstates access if many of those covering plans wrap the benefit in prior authorization, BMI thresholds, concurrent lifestyle programs, or time-limited courses. KFF finds that among large firms that do cover, roughly a third in 2025 require a meeting with a dietitian, therapist, or other professional — or participation in a lifestyle program — as a condition of coverage. In 2024, about half of covering large firms reported *some* condition or requirement.
+KFF, [2026 Employer Health Benefits Survey](https://files.kff.org/attachment/Employer-Health-Benefits-Survey-2026-Annual-Survey.pdf).
 
-## How fast pharmacy spend tilted
-
-Evernorth’s 2025 Pharmacy in Focus report (commercial book) is the spend half of the story. Total commercial drug trend rose from low-single digits at the end of the 2010s to roughly **8–9%** by 2024. Inside that ramp, medications targeting **weight management** accounted for **46.8%** of the *increase* in drug spend in 2024 and **6.7%** of total drug costs [Evernorth 2025]. GLP-1 therapies for weight loss posted one-year **net trend** of about **+210%** in 2023 and **+149%** in 2024 — growth rates that dwarf the all-drug trend because they start from a thin base and ride both new starts and higher unit costs.
-
-Express Scripts / Evernorth framing is important: this is a **PBM commercial book**, not a Census of every US prescription. Self-insured employers that carved out obesity coverage, or never covered it, will not show the same claimant mix as fully insured books that do. Still, for desks that *do* cover, the message is blunt — weight-management GLP-1s have moved from a rounding error to a top-tier driver of traditional (non-specialty) trend, enough that traditional drug spend growth has, in Evernorth’s telling, outpaced specialty growth for the first time in the recent series.
-
-## Cost shock and the freeze on new adopters
-
-Here’s where the detective work gets interesting: motive and opportunity point in opposite directions. Coverage expansion and cost regret are arriving together. Among the biggest KFF firms (5,000+) that cover GLP-1s for weight loss, **59%** say cost has **exceeded expectations** and **66%** say the drugs had a **significant** impact on prescription drug spending. Focus-group work published with the Peterson-KFF Health System Tracker describes employers that opened the benefit, saw utilization above forecast, and then tightened utilization management — or narrowed coverage back toward diabetes-only indications.
-
-The inflow of *new* covering firms looks thin. Among large firms that do **not** currently cover GLP-1s for weight loss, only about **1%** say they are “very likely” to add the benefit in the next year (KFF 2025), down from an already-low **3%** in 2024. “Somewhat likely” answers exist, but the very-likely share is the better leading indicator for benefits committees that need board-level conviction. The market is therefore splitting: jumbo employers that already committed keep iterating on gates; many mid-size large employers stay out.
-
-## Indication split: diabetes yes, obesity contested
-
-Almost every large employer already pays for GLP-1 agonists when the diagnosis is type 2 diabetes. Mercer’s language is “nearly all.” The obesity / weight-loss indication is the contested carve. That split creates operational friction: the same molecule (or a closely related one) can be covered under one ICD-coded pathway and denied under another; demand for compounding and cash-pay channels rises where employer plans refuse the weight-loss label; and employees compare notes across employers in the same metro labor market.
-
-Clinically, obesity is a chronic disease with cardiovascular and metabolic sequelae. Budgetarily, a therapy that can cost on the order of **$1,000+ per month** at list price before rebates, often for years, behaves like a specialty drug that happens to sit in the traditional pharmacy bucket. Employers that hoped for rapid medical-cost offsets (fewer orthopedic procedures, better diabetes control, lower cardiovascular events) are still waiting for multi-year claims proof at plan scale. Until that proof arrives in their own book, many will keep treating coverage as a recruitment perk with a hard actuarial leash — not as an open entitlement.
-
-## Caveats and reading rules
-
-Treat every percentage as a **survey share**, not a census of covered lives. KFF’s “unsure” answers are large enough to move headlines if reclassified. Mercer and KFF firm-size cuts are not interchangeable. Evernorth trend rates describe a commercial PBM book and weight-management’s contribution to *increases*; they do not equal the share of employers that cover. Conditions of coverage (BMI floors, step therapy, concurrent behavioral programs, renewals) can make a “yes” on the survey feel like a “sometimes” at the pharmacy counter. Cash-pay, manufacturer savings cards, and compounded alternatives sit outside these employer tallies. And diabetes-indicated use can still generate weight loss — so some spend labeled “diabetes” in claims is economically adjacent to the obesity debate even when the formulary row says otherwise.
-
-The operational takeaway fits on a sticky note pinned to the case file. If you need a single coverage headline for **jumbo private employers**, use KFF’s **43%** at 5,000+ workers in 2025 (up from **28%**). If you need a **mega-employer** Mercer cut, use **64%** at 20,000+. If you need the pharmacy tilt, use Evernorth’s **46.8%** of the 2024 spend *increase* and **6.7%** of total drug costs. If you need the freeze signal, remember that only about **1%** of large non-coverers say they are very likely to open the benefit next year — expansion is real among the biggest firms that already moved, and stalled among those that have not. Case closed on the coverage question; the spend question is still taking depositions.
-
-Sources:
-[KFF EHBS 2025]: KFF — 2025 Employer Health Benefits Survey, GLP-1 drug coverage for weight loss. https://www.kff.org/health-costs/2025-employer-health-benefits-survey/
-[Mercer 2024]: Mercer — National Survey of Employer-Sponsored Health Plans 2024 (via Reuters). https://www.reuters.com/business/healthcare-pharmaceuticals/weight-loss-drug-coverage-rises-among-largest-us-employers-mercer-survey-finds-2024-11-20/
-[Evernorth 2025]: Evernorth Research Institute — 2025 Pharmacy in Focus, GLP-1 weight-management share of 2024 commercial drug-spend increase. https://www.evernorth.com/institute`,
+**Updated and corrected December 23, 2026:** the post now uses the 2026 survey. An earlier version included figures from other consultancies that we have not been able to check.`,
   },
   {
     id: "farm-share-of-the-food-dollar-2026",
     slug: "farm-share-of-the-food-dollar-2026",
     title:
-      "Charted: Only 18.5¢ of the Grocery Dollar Reaches the Farm — Marketing Still Takes the Rest",
+      "Charted: Farms Got 12.6 Cents of Each U.S. Food Dollar in 2025",
     excerpt:
-      "USDA ERS's revised Food Dollar puts the 2024 food-at-home farm share at 18.5¢ (up 0.1¢). The all-food farm share fell to 11.8¢ as dining-out grew — and farm-gate egg PPI still swings far harder than grocery CPI.",
+      "The farm share was 18.9 cents for food eaten at home and 7.5 cents for food away from home. Pay and benefits across the food system took about half.",
     category: "Food & Agriculture",
     themeId: "food-dollar-farm-share",
     imageUrl:
-      "/images/food-agriculture-farm-share-of-the-food-dollar-2026-hero.png",
+      "/images/food-agriculture-farm-share-of-the-food-dollar-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic dollar bill splitting farm wheat fields labeled 18.5 cents from grocery and restaurant marketing margins labeled 81.5 cents",
+      "Bar chart of the farm share of the U.S. food dollar",
     publishedAt: "2026-08-23T16:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "farm-share-of-the-food-dollar-2026",
     layout: "default",
-    content: `Your grandmother’s grocery receipts never had to explain themselves. Somewhere between her checkout lane and yours, the American food dollar grew a long paper trail — and 2024 is the year USDA’s ledger makes the split impossible to ignore. Of every dollar U.S. households spent on **food at home**, farm establishments collected **18.5 cents** — a tenth of a cent more than in 2023. That is the cleanest answer to the grocery-aisle question. The messier answer sits one layer out: for **all** domestically produced food — groceries plus restaurants, schools, and other away-from-home outlets — the farm share slipped to **11.8 cents** from **12.1 cents**, while the marketing bill absorbed **88.2 cents** [USDA ERS Food Dollar]. USDA's Economic Research Service (ERS) published those figures in the March 2026 Food Dollar update, which revises the model and is **not** comparable, dollar-for-dollar, with pre-update releases.
+    content: `Of each dollar Americans spent on domestically produced food in 2025, farms received **12.6 cents** for the commodities they sold. The other **87.4 cents** went to processing, transport, wholesaling, retail and food service.
 
-The dashboard above is built for that split. Toggle **Marketing bill path**, **Product farm ladder**, **Industry group bill**, **CPI vs farm eggs**, and **At-home vs away**. Dim carried pre-2023 years when you want only disclosed anchors. The point is not that farmers are "losing" in a moral sense — it is that most of what consumers pay for is processing, logistics, retailing, and foodservice labor, and those layers damp farm-gate volatility before it reaches the checkout.
+## At home and away from home
 
-## What the farm share actually measures
+| Cents to farms per food dollar | 2024 | 2025 |
+| --- | ---: | ---: |
+| Food at home | 18.5 | 18.9 |
+| All food | 12.4 | 12.6 |
+| Food away from home | 7.5 | 7.5 |
 
-The marketing bill's **farm share** is the gross return to farm establishments from commodities linked to consumer food spending. It is **not** net farm income after seed, fertilizer, feed, interest, and hired labor. ERS is explicit about the wedge: industry-group **farm value added** was only **6.7 cents** per food dollar in 2024 (crops **2.5¢**, livestock **3.3¢**, forestry/fishing/ag services **0.9¢**). The **5.1-cent** gap between the 11.8¢ gross farm share and 6.7¢ of farm value added is what farms spent on inputs purchased from other industry groups — agribusiness alone was **3.0 cents**.
+Restaurant and other away-from-home meals involve more work after the farm, so the farm's share is much smaller.
 
-That distinction matters for desks that treat "farm share" as a poverty narrative or as a retail-margin accusation. A rising marketing share can mean more value-added packaging and dining-out labor, cheaper farm commodities relative to services, or both. The Food Dollar attributes **value**, not fairness.
+## The same dollar, split another way
 
-## Food at home vs food away from home
+| Cents per food dollar | 2024 | 2025 |
+| --- | ---: | ---: |
+| Pay and benefits | 51.4 | 51.9 |
+| Property income | 34.7 | 34.5 |
+| Output taxes | 7.8 | 7.3 |
+| Imported inputs (remainder) | 6.1 | 6.3 |
 
-Channel mix is doing real work in the 2023→2024 print. Food-at-home spending rose **1.4%** to about **$901 billion**. Food-away-from-home spending rose **4.2%** to about **$1.27 trillion**. Farms get a larger slice of the grocery dollar (**18.5¢**) than of the restaurant dollar (**7.1¢**, down from **7.5¢**). Shift the consumption basket toward dining out and the **all-food** farm share falls even if the grocery farm share holds or inches up — which is exactly what happened.
+Pay and benefits took **51.9 cents** in 2025. We calculated the imported inputs line as the remainder of the dollar.
 
-ERS also notes that food-away-from-home uses roughly **12 cents more labor** per dollar of output than food at home (about **59.1¢** vs **47.1¢** on the primary-factor framing). Food services alone contributed **38.6 cents** of value added per all-food dollar in 2024, up **1.1 cents** year over year, and added **$836.8 billion** of value — a **5.9%** rise that outran the **3%** increase in domestic food spending. The marketing bill did not expand because farmers "lost"; it expanded because Americans bought more of the labor-heavy channel.
+## The totals
 
-## Product accounts: eggs vs bakery
+Spending on domestically produced food was **$2.08 trillion** in 2025, and farms received **$261.5 billion** from selling commodities used in the food system. The food services industry alone added 35.5 cents of each dollar.
 
-Now read the receipt line by line, because averaging across groceries hides a vertical cliff. In 2024 food-at-home product accounts, **fresh eggs** returned **69.1 cents** per product dollar to the farm (about 69¢, desk-rounded from the ERS account tables) [USDA ERS Food Dollar]. **Beef** returned **52.2¢**, **tree nuts and peanuts** **51¢**, **fresh milk** **50.8¢**, **fresh fruits** **39.6¢**. Move down the processing ladder and the farm claim collapses: **cereals** **11¢**, **snack foods** **9.7¢**, **bakery products** **4.8¢**. Soft drinks and bottled water — newly emphasized in the revised food definition — sit in the low-farm-share tail by construction.
+The farm share is what farms take in, not their profit. They pay for seed, feed, fuel and other inputs out of it.
 
-| Product account (food at home, 2024) | Farm share (¢) | Processing intensity |
-| --- | ---: | --- |
-| Fresh eggs | 69.1 | Minimal |
-| Beef | 52.2 | Moderate |
-| Tree nuts & peanuts | 51.0 | Minimal |
-| Fresh milk | 50.8 | Minimal |
-| Fresh fruits | 39.6 | Minimal |
-| Poultry | 30.4 | Moderate |
-| Fresh vegetables | 26.7 | Minimal |
-| Pork | 23.7 | Moderate |
-| All food at home | 18.5 | Mix |
-| Cereals | 11.0 | Heavy |
-| Snack foods | 9.7 | Heavy |
-| Bakery products | 4.8 | Heavy |
+## Sources
 
-Of 28 food-at-home farm shares in the March release, ERS reports that **10 decreased**, **11 increased**, and **7** were within a tenth of a cent of their 2023 values. The grocery average can look stable while individual protein and produce accounts move with disease, weather, and herd cycles.
+U.S. Department of Agriculture, Economic Research Service, [Food Dollar summary findings](https://www.ers.usda.gov/data-products/food-dollar/summary-findings).
 
-## Industry groups: who takes the other eighty-eight cents
-
-The industry group bill apportions the domestic food dollar by value added. In 2024 the largest slices were **food services (38.6¢)**, **food processing (16.1¢)**, **food retail (13.8¢)**, and **food wholesale (6.3¢)**. Farm production value added summed to **6.7¢** after purchased inputs. Livestock value added rose **12.1%** in dollar terms — faster than total food spending — while crops **fell 10.5%**, energy **fell 7.8%**, and transportation **fell 1.5%**. Crop producers' industry share slipped from roughly **2.9¢** to **2.5¢**; livestock moved from **3.0¢** to **3.3¢**.
-
-On the primary-factor bill, **labor** claimed **54.1 cents** of the 2024 food dollar (up from **52.0¢**), while **property income** fell to **32.7¢** from **34.5¢**. Workers in the food system received about **$1.17 trillion**. That labor share is the mechanical partner of the foodservices boom: you cannot staff dining rooms and grocery stores without bidding for hours.
-
-## How marketing margins absorb commodity swings
-
-Farm-gate prices and retail CPI do not share a volatility regime. ERS Food Price Outlook figures show **CPI food at home** rising **11.4%** in 2022, **5.0%** in 2023, and just **1.2%** in 2024 — while **farm-level egg PPI** swung **+158.1%**, **−28.3%**, and **+43.1%** across those same years (HPAI is the obvious culprit) [ERS Food Price Outlook]. Food-away-from-home CPI kept a steadier, stickier climb (**7.7%**, **7.1%**, **4.1%**). When farm eggs explode, grocery CPI for eggs rises, but the **all-items food-at-home** index is a basket where eggs are one weight among many — and processors, wholesalers, and retailers sit between the hen house and the carton.
-
-That is the marketing-margin absorption story in one sentence: **post-farm layers have fixed costs, contracts, and assortment buffers that convert farm-gate spikes into smaller, slower retail moves — and convert farm-gate crashes into delayed relief.** The Food Dollar share series will not tick one-for-one with a single commodity PPI. Shares are annual value attributions across the whole diet; PPIs are price paths for narrow products. Use the dashboard's **CPI vs farm eggs** panel to see the amplitude gap; do not treat a 40-point farm PPI print as a 40-point grocery inflation forecast.
-
-Domestic farm establishments still received **$256.7 billion** in 2024 from commodities linked to the food system — up **1.0%** or **$2.7 billion** from 2023 — even as their **share** of the food dollar edged down. Absolute farm receipts can rise while the farm share falls if marketing value grows faster. That is what a services-heavy food system looks like in the accounts.
-
-## Caveats and model breaks
-
-Treat three caveats as first-class, not footnotes. **First**, the March 2026 Food Dollar revision broadens the food definition (bottled water, soft drinks, coffee, tea, beverage materials) and refreshes source data. ERS states results are **not directly comparable** to previous releases; the broader basket alone reduces the reported 2024 farm share from **12.3¢** to **11.8¢** on a same-year illustration. **Second**, farm share ≠ farm profit. The 5.1¢ input wedge and the crop/livestock split matter more for income analysis than the headline marketing bill. **Third**, product-account shares are not a menu of "fair" prices — they encode supply-chain length. Bakery's 4.8¢ farm share is a processing fact, not proof that bakers "take" what growers "deserve."
-
-Pre-2023 points in the trend panel are **carried interpolations** for directional context under the revised framing; lean on disclosed **2023–2024** when you need audit-grade cents. Residual industry-group bars that close the dollar after disclosed ERS categories are marked as estimates in the data module.
-
-## What desks should take from the 2024 print
-
-If you underwrite grocery retail margins, the at-home farm share's **+0.1¢** nudge is not a margin squeeze story — the **away-from-home** channel and **labor** share are the louder moves. If you underwrite protein packers, watch product-account farm shares and livestock value-added growth, not the all-food average. If you forecast CPI food at home off farm PPIs, haircut the pass-through and lengthen the lag — egg PPI in 2022–2025 is the teaching case. And if you cite "farmers get less than twelve cents of the food dollar," specify **all food** versus **food at home**, and say whether you mean **gross farm share** or **farm value added**. Those are three different sentences — and your grandmother's receipt only needed one.
-
-Sources:
-[USDA ERS Food Dollar]: USDA ERS — Food Dollar: Summary Findings (March 10, 2026 model update; 2024 data). https://www.ers.usda.gov/data-products/food-dollar/summary-findings
-[ERS Food Price Outlook]: USDA ERS — Food Price Outlook / CPI and farm-level price paths. https://www.ers.usda.gov/data-products/food-price-outlook`,
+**Updated and corrected December 23, 2026:** the post now uses 2025 data and USDA's revised 2024 figures. An earlier version also included product and egg price charts that we have not checked.`,
   },
   {
     id: "us-cattle-herd-at-seventy-year-lows-2026",
@@ -9602,82 +9076,48 @@ World Bank WITS, from UN Comtrade: imports of code 250590 in [2024](https://wits
     id: "who-glass-bloodstream-resistance-2026",
     slug: "who-glass-bloodstream-resistance-2026",
     title:
-      "Charted: Acinetobacter Carbapenem Resistance Hits 54.3% in WHO GLASS Bloodstream Isolates",
+      "Charted: Over Half of Acinetobacter Bloodstream Infections Resisted a Last-Line Antibiotic",
     excerpt:
-      "WHO GLASS 2023 bloodstream isolates: Acinetobacter carbapenem resistance 54.3% globally, African E. coli 3GC 70.7%, SE Asia K. pneumoniae carbapenem 41.2%, EMR MRSA 50.3% — last-line and first-choice failure rates mapped by pathogen and WHO region.",
+      "WHO estimates that 54.3% resisted imipenem in 2023. Resistance to key drugs differs sharply between world regions.",
     category: "Global Systems",
     themeId: "antimicrobial-resistance",
     imageUrl:
-      "/images/global-systems-who-glass-bloodstream-resistance-2026-hero.png",
+      "/images/global-systems-who-glass-bloodstream-resistance-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic bloodstream corridor with crimson bacterial nodes and cyan WHO regional resistance arcs",
+      "Bar chart of antibiotic resistance in bloodstream infections by world region",
     publishedAt: "2026-08-23T06:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "who-glass-bloodstream-resistance-2026",
     layout: "default",
-    content: `Bloodstream infections are the severity end of bacterial disease — and the place where antibiotic failure shows up first in global surveillance. WHO’s Global Antimicrobial Resistance and Use Surveillance System (GLASS) now publishes adjusted 2023 estimates across more than **23 million** bacteriologically confirmed infections from **104** reporting countries. This desk cut asks one question: **which pathogen–drug cells, and which WHO regions, post the highest share of bloodstream isolates resistant to last-line and first-choice drugs?**
+    content: `In 2023, **54.3%** of bloodstream infections caused by *Acinetobacter* bacteria resisted imipenem, one of the carbapenems, which are antibiotics usually held back for serious cases. The World Health Organization's estimates come from its global surveillance system.
 
-The interactive dashboard above is built as a **resistant-isolate share lens**. Toggle **Peak cells**, **Regions**, **Trends**, and **US vs GLASS**. On peaks, filter last-line carbapenems versus first-choice agents. On regions, flip among Acinetobacter carbapenem, *K. pneumoniae* carbapenem, *E. coli* carbapenem, *K. pneumoniae* 3GC, *E. coli* 3GC, and MRSA. The punchline is multi-cell, not a single slogan. Globally, **Acinetobacter · imipenem** sits at **54.3%** resistant (95% CrI 49.3–59.2). African Region *E. coli* third-generation cephalosporin resistance hits **70.7%**. South-East Asia *K. pneumoniae* carbapenem resistance reaches **41.2%**. Eastern Mediterranean MRSA bloodstream share is **50.3%**. Same surveillance system — four different failure tips.
+## Resistance by region
 
-## The resistant-isolate scoreboard
+| WHO region, 2023 | Acinetobacter, imipenem | K. pneumoniae, imipenem | E. coli, third-generation cephalosporins | S. aureus, methicillin |
+| --- | ---: | ---: | ---: | ---: |
+| Global | 54.3% | 16.7% | 44.8% | 27.1% |
+| Africa | 55.8% | 15.9% | 70.7% | 44.7% |
+| Americas | 54.0% | 32.0% | 35.0% | 34.2% |
+| South-East Asia | 62.0% | 41.2% | 68.8% | 39.6% |
+| Europe | 49.8% | 11.2% | 19.9% | 9.7% |
+| Eastern Mediterranean | 66.5% | 33.1% | 66.9% | 50.3% |
+| Western Pacific | 32.4% | 3.8% | 32.8% | 30.4% |
 
-| Cell | Geography | Resistant share | Role |
-| --- | --- | ---: | --- |
-| *K. pneumoniae* · cefotaxime | African Region | **77.8%** | First-choice Watch 3GC |
-| Acinetobacter · imipenem | African Region | **71.0%** | Last-line carbapenem |
-| *E. coli* · 3GC | African Region | **70.7%** | SDG AMR indicator pair |
-| *E. coli* · cefotaxime | South-East Asia | **67.3%** | First-choice tip |
-| Acinetobacter · imipenem | Eastern Mediterranean | **66.5%** | Last-line regional peak |
-| *S. aureus* · methicillin | Eastern Mediterranean | **50.3%** | MRSA BSI |
-| *K. pneumoniae* · imipenem | South-East Asia | **41.2%** | Last-line Klebsiella tip |
-| *E. coli* · imipenem | South-East Asia | **17.5%** | Low level, steep slope |
+- **Acinetobacter** resistance to imipenem was highest in the Eastern Mediterranean, at 66.5%.
+- **Klebsiella pneumoniae** resistance to imipenem was 41.2% in South-East Asia and 3.8% in the Western Pacific.
+- **E. coli** resistance to third-generation cephalosporins, common first-choice drugs, was 70.7% in Africa and 19.9% in Europe.
+- **MRSA**, meaning *S. aureus* resistant to methicillin, was 50.3% in the Eastern Mediterranean.
 
-Read the table as a **family of peak cells**, not one global average. Carbapenem rows are the last-line story: Acinetobacter already fails more than half the time globally, and regional peaks push into the high sixties and seventies. Third-generation cephalosporin rows are the first-choice story: *E. coli* and *K. pneumoniae* lose the drugs clinicians reach for first, especially in Africa and South-East Asia. MRSA is a separate Gram-positive lane — lower globally at **27.1%**, but still one in two bloodstream isolates in the Eastern Mediterranean Region.
+## How far to trust the comparisons
 
-## Peak cells: where last-line and first-choice break
+The figures are modeled estimates with uncertainty ranges, from the countries that reported data. The number of countries and the quality of their data differ a great deal between regions. The percentages describe infections that were tested, mostly in people ill enough to have a blood sample taken, not all infections.
 
-Open **Peak cells**. The ranked bars put African *K. pneumoniae* cefotaxime first at **77.8%**, then African Acinetobacter imipenem at **71.0%**, African *E. coli* 3GC at **70.7%**, and SE Asia *E. coli* cefotaxime at **67.3%**. Filter **Last-line ★** and the ladder collapses to carbapenem peaks: Africa Acinetobacter, EMR Acinetobacter, SE Asia *K. pneumoniae*, SE Asia *E. coli*. Filter **First-choice** and the 3GC / MRSA cells dominate.
+## Sources
 
-The companion global scoreboard panel shows adjusted bloodstream shares for the same pathogen–drug pairs without the regional tip: *K. pneumoniae* 3GC **55.2%**, Acinetobacter imipenem **54.3%**, *E. coli* 3GC **44.8%**, MRSA **27.1%**, *Salmonella* ciprofloxacin **18.0%**, *K. pneumoniae* imipenem **16.7%**, *E. coli* imipenem **2.4%**. Global medians hide the regional extremes — which is why the peak-cell view exists.
+World Health Organization, [Global antibiotic resistance surveillance report 2025](https://iris.who.int/server/api/core/bitstreams/8831cd08-44cc-4741-9e30-5b1293150bda/content), Annex 5, Table A5.1.
 
-## Regions: the map disagrees by drug
-
-Toggle **Regions**. Flip the metric control. On **Acinetobacter · carbapenem**, Africa and the Eastern Mediterranean lead; Europe sits far lower. On ***K. pneumoniae* · carbapenem**, South-East Asia leads at **41.2%** while Europe and the Western Pacific stay in single digits to low teens. On ***E. coli* · 3GC**, Africa’s **70.7%** dwarfs Europe’s **19.9%**. On **MRSA**, the Eastern Mediterranean’s **50.3%** sits against Europe’s **9.7%**.
-
-The radar panel overlays four regions across six metrics at once. Africa and South-East Asia inflate the carbapenem and 3GC axes; Europe compresses almost every spoke. That is the geographic content of GLASS bloodstream resistance in one view: **failure is thickest where health-system capacity is thinnest**, and the correlation WHO reports between median bloodstream AMR and the UHC service coverage index is strongly inverse (**r = −0.77**). Surveillance coverage itself correlates inversely with reported median resistance (**r = −0.74**) — a reminder that sparse, tertiary-heavy sampling can inflate apparent prevalence even as true burden remains high.
-
-## Trends: level is not slope
-
-Open **Trends**. The scatter plots 2023 resistance level against median annual percentage change from 2018–2023. Carbapenem tips for *K. pneumoniae* and *E. coli* sit mid/low on the level axis but high on slope: **+15.3%** and **+12.5%** per year respectively. Acinetobacter imipenem already sits high on level (**54.3%**) and still climbs (**+5.3%/yr**). *E. coli* 3GC is high and roughly stable (**+1.3%/yr**). MRSA trends slightly downward on the global median (**−2.5%/yr**) while remaining a severe regional problem in EMR.
-
-This is the desk distinction that matters for procurement and stewardship. A drug that is already failing half the time (Acinetobacter carbapenems) is a **stock** crisis. A drug that is still rare globally but rising double-digits annually (*E. coli* imipenem at **2.4%** with **+12.5%/yr**) is a **flow** crisis. Treating only today’s level as the signal underweights the carbapenem trajectory in Enterobacterales.
-
-## US comparator: different frame, useful contrast
-
-Toggle **US vs GLASS**. CDC EIP invasive *E. coli* surveillance is **not** a GLASS cell — different sampling frame, different geography, different clinical mix. It still helps desks avoid treating WHO global medians as if they described US hospital wards. Invasive *E. coli* ESBL share sits near **14%**; ceftriaxone resistance exceeds **15%**; fluoroquinolone resistance lands near **26–27%**. Among carbapenemase-producing *E. coli* in EIP samples, **blaNDM** has become the dominant carbapenemase (~**73%** of CP *E. coli* in 2023 samples). Beside that, WHO’s global *E. coli* 3GC bloodstream share of **44.8%** is a different universe — useful as a scale check, not as a pooled average.
-
-The companion panel shows GLASS reporting coverage by WHO region in 2023: South-East Asia **90.9%** of Member States reporting, Eastern Mediterranean **76.2%**, Europe **58.5%**, Africa **57.4%**, Western Pacific **37.0%**, Americas **20.0%**. High resistance and incomplete participation often coincide. Desks should read thick African and EMR peaks with that coverage caveat attached — not as a reason to dismiss the signal, but as a reason to demand denser surveillance.
-
-## AWaRe use and the syndemic frame
-
-GLASS sits beside WHO’s antimicrobial-use ledger. Access-group antibiotics — the preferred first-choice set — made up only **52.7%** of global use in 2022 against a UN political-declaration target of **70%** Access by 2030. Watch-group agents accounted for **45.3%**, exceeding **70%** of consumption in nearly one third of countries. Reserve agents remain rare at **0.3%**. When 3GC drugs fail, clinicians escalate to carbapenems; when carbapenems fail, options collapse into scarce Reserve agents that are costly and unevenly available in LMICs.
-
-That escalation ladder is why bloodstream resistance shares are not a microbiology curiosity. They are a **treatability map**. Carbapenem-resistant *K. pneumoniae* and Acinetobacter are associated with fatality exceeding **30%** in published burden work WHO cites. Third-generation cephalosporin-resistant *E. coli* and MRSA drive high incidence and disability even when last-line agents still work. The syndemic WHO describes — high resistance where UHC coverage and diagnostic capacity are weak — means the places least able to confirm and treat resistant bacteraemia are often the places reporting the thickest resistant-isolate shares.
-
-## Caveats desks should keep on the page
-
-- **Adjusted ≠ crude.** GLASS 2025 bloodstream percentages are Bayesian, coverage- and population-weighted estimates with credible intervals — not simple lab medians.
-- **Sparse surveillance inflates.** Where few tertiary hospitals report, case-mix bias can push resistance up; the inverse coverage–AMR correlation is part of the signal, not noise to ignore.
-- **Regional peaks ≠ every country.** National maps in the WHO annex vary widely inside each region; this post ranks pathogen–drug–region *cells*, not a country league table.
-- **US EIP ≠ GLASS.** Do not average CDC invasive *E. coli* shares with WHO regional percentages into one “global US-adjusted” rate.
-- **Trend ≠ inevitability.** Annual percentage changes are modelled medians over 2018–2023; stewardship, infection prevention, and Access-share targets can bend slopes.
-- **Infection type matters.** This cut is bloodstream only. Urinary and gastrointestinal resistance patterns differ and should not be pasted onto sepsis empiric protocols.
-
-## Bottom line for desks
-
-WHO GLASS bloodstream surveillance in 2023 puts last-line failure in plain view: **Acinetobacter carbapenem resistance at 54.3% globally**, with African and EMR regional peaks above **65%**. First-choice failure is thicker still for *Enterobacterales* 3GC drugs — **70.7%** for African *E. coli*, **77.8%** for African *K. pneumoniae* cefotaxime. The carbapenem *slope* on *E. coli* and *K. pneumoniae* (+**12.5%** and +**15.3%** per year) is the forward-looking alarm even where today’s levels remain lower than Acinetobacter. Read resistant-isolate share as a treatability meter by pathogen, drug, and region — and keep CDC US figures in a separate column.
-
-Primary sources: [WHO Global antibiotic resistance surveillance report 2025](https://www.who.int/publications/i/item/9789240116337); [WHO news briefing (13 Oct 2025)](https://www.who.int/news/item/13-10-2025-who-warns-of-widespread-resistance-to-common-antibiotics-worldwide); [CDC AMR facts & surveillance](https://www.cdc.gov/antimicrobial-resistance/data-research/facts-stats/index.html).`,
+**Corrected December 23, 2026:** an earlier version mixed a figure from published studies into the surveillance values, attached some values to the wrong drug and included estimated regional entries. All figures now come from the report's regional table.`,
   },
   {
     id: "fao-capture-vs-aquaculture-tonnage-2026",

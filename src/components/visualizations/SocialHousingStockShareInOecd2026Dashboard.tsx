@@ -269,7 +269,7 @@ export function SocialHousingStockShareInOecd2026Dashboard() {
         <p className="mt-2 max-w-3xl text-sm text-slate-300">
           Only {HEADLINE.countriesAbove20} OECD countries still clear a 20% social-rental share of
           dwellings. Across {HEADLINE.countriesWithPair} countries with a decade pair,{" "}
-          {HEADLINE.countriesDeclineOf25WithPair} saw the relative stock shrink — led by Poland (
+          {HEADLINE.countriesDeclineWithPair} saw the relative stock shrink — led by Poland (
           {HEADLINE.sharpestDeclinePp.toFixed(2)} pp).
         </p>
       </div>

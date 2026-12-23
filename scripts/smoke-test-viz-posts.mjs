@@ -40,7 +40,7 @@ const POSTS = [
   },
   {
     slug: "first-time-buyer-share-versus-30-year-mortgage-rates-2026",
-    marker: "First-time share 21%",
+    marker: "First-time buyers and mortgage rates",
     forbidden: "Loading interactive charts",
   },
   {
@@ -236,7 +236,7 @@ const POSTS = [
   {
     slug: "aging-out-counts-versus-young-adult-housing-instability-2026",
     marker:
-      "Headline — 15,379 aged out in FY2024; 26% of NYTD 21-year-olds reported homelessness in the prior two years",
+      "Aging out of foster care",
     forbidden: "Loading interactive charts",
   },
   {
@@ -251,7 +251,7 @@ const POSTS = [
   },
   {
     slug: "afcars-exit-reasons-versus-median-time-in-care-2026",
-    marker: "Exit mix vs median months",
+    marker: "How children leave foster care",
     forbidden: "Loading interactive charts",
   },
   {
@@ -290,11 +290,6 @@ const POSTS = [
     forbidden: "Loading interactive charts",
   },
   {
-    slug: "ohio-and-mississippi-lock-age-versus-delay-hours-2026",
-    marker: "Age–delay scatter cloud",
-    forbidden: "Loading interactive charts",
-  },
-  {
     slug: "library-operating-revenue-per-capita-by-state-2026",
     marker: "Revenue per capita spread",
     forbidden: "Loading interactive charts",
@@ -316,7 +311,7 @@ const POSTS = [
   },
   {
     slug: "epa-lead-service-line-unknown-share-by-state-2026",
-    marker: "EPA LCRR inventories · unknown-material share",
+    marker: "Lead service lines by state",
     forbidden: "Loading interactive charts",
   },
   {
@@ -332,11 +327,6 @@ const POSTS = [
   {
     slug: "us-farmland-values-usda-nass-2026",
     marker: "Farmland values by region",
-    forbidden: "Loading interactive charts",
-  },
-  {
-    slug: "cash-rents-versus-land-prices-by-state-2026",
-    marker: "Headline — U.S. cropland yield",
     forbidden: "Loading interactive charts",
   },
   {
@@ -376,7 +366,7 @@ const POSTS = [
   },
   {
     slug: "real-wage-growth-by-wage-quintile-2026",
-    marker: "Quintile real growth spread",
+    marker: "Pay raises after inflation",
     forbidden: "Loading interactive charts",
   },
   {
@@ -421,7 +411,7 @@ const POSTS = [
   },
   {
     slug: "rail-headcount-after-precision-scheduling-2026",
-    marker: "Headcount vs dwell inflection",
+    marker: "Railroad jobs and yard dwell",
     forbidden: "Loading interactive charts",
   },
   {
@@ -432,11 +422,6 @@ const POSTS = [
   {
     slug: "egg-price-shocks-and-pass-through-2026",
     marker: "Egg prices, wholesale and retail",
-    forbidden: "Loading interactive charts",
-  },
-  {
-    slug: "generic-price-declines-versus-manufacturer-exits-2026",
-    marker: "Price decline vs exit lag",
     forbidden: "Loading interactive charts",
   },
   {
@@ -452,11 +437,6 @@ const POSTS = [
   {
     slug: "biologically-unsustainable-stocks-share-2026",
     marker: "The state of marine fish stocks",
-    forbidden: "Loading interactive charts",
-  },
-  {
-    slug: "rare-disease-trial-desert-map-2026",
-    marker: "Rare-disease trials per million",
     forbidden: "Loading interactive charts",
   },
   {
@@ -491,7 +471,7 @@ const POSTS = [
   },
   {
     slug: "four-firm-beefpacking-share-2026",
-    marker: "Headline — fed CR4 81%",
+    marker: "Concentration in beefpacking",
     forbidden: "Loading interactive charts",
   },
   {
@@ -516,12 +496,12 @@ const POSTS = [
   },
   {
     slug: "employer-coverage-of-glp-1-weight-loss-drugs-2026",
-    marker: "GLP-1 employer coverage · Rx spend tilt",
+    marker: "Employer coverage of weight-loss drugs",
     forbidden: "Loading interactive charts",
   },
   {
     slug: "farm-share-of-the-food-dollar-2026",
-    marker: "Headline — USDA ERS Food Dollar",
+    marker: "Where the food dollar goes",
     forbidden: "Loading interactive charts",
   },
   {
@@ -611,7 +591,7 @@ const POSTS = [
   },
   {
     slug: "who-glass-bloodstream-resistance-2026",
-    marker: "WHO GLASS bloodstream resistance — resistant isolate share",
+    marker: "Antibiotic resistance in bloodstream infections",
     forbidden: "Loading interactive charts",
   },
   {

@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-23",
+  "posts": [
+    {
+      "slug": "generic-price-declines-versus-manufacturer-exits-2026",
+      "title": "Withdrawn: generic drug prices and manufacturer exits",
+      "reason": "The price indexes and exit counts were composites with no source."
+    },
+    {
+      "slug": "ohio-and-mississippi-lock-age-versus-delay-hours-2026",
+      "title": "Withdrawn: river lock age and delays",
+      "reason": "We could not trace the lock-by-lock delay figures to any source."
+    },
+    {
+      "slug": "rare-disease-trial-desert-map-2026",
+      "title": "Withdrawn: rare disease trials by region",
+      "reason": "The regional trial counts could not be reproduced and the patient shares were constructed."
+    }
+  ]
+}
