@@ -31,6 +31,8 @@ export interface Post {
   featured?: boolean;
   /** Renders an interactive visualization instead of static images */
   visualization?:
+    /** Lane posts (src/content/visualizations.tsx) */
+    | `lane-${string}`
     | "gdp-analysis"
     | "subsidies-tariffs"
     | "brokerage-bonuses"

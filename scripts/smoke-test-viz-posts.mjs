@@ -1731,13 +1731,32 @@ async function main() {
     }
   }
 
+  // Lane posts (lanes/register-post.mjs) keep their markers in their own file.
+  const laneMarkers = path.join(root, "src/content/smoke-markers.json");
+  const lanePosts = fs.existsSync(laneMarkers)
+    ? JSON.parse(fs.readFileSync(laneMarkers, "utf8"))
+    : [];
+  // SMOKE_ONLY=slug-a,slug-b checks just those posts.
+  const only = (process.env.SMOKE_ONLY || "").split(",").map((s) => s.trim()).filter(Boolean);
+  const targets = [
+    ...lanePosts.map((p) => ({ ...p, forbidden: "Loading interactive charts" })),
+    ...POSTS,
+  ].filter((p) => only.length === 0 || only.includes(p.slug));
+  if (targets.length === 0) {
+    console.error(`No smoke targets match SMOKE_ONLY=${process.env.SMOKE_ONLY}`);
+    process.exit(1);
+  }
+
   let server;
   if (!live) {
     const port = Number(process.env.SMOKE_PORT || 4173);
     server = await startStaticServer(path.join(root, "out"), port);
   }
 
-  const browser = await chromium.launch({ headless: true });
+  const browser = await chromium.launch({
+    headless: true,
+    executablePath: process.env.PW_EXECUTABLE_PATH || undefined,
+  });
   const page = await browser.newPage();
   // AdSense / GTM occasionally throw opaque pageerrors (e.g. "int64") unrelated to viz.
   await page.route("**/*", (route) => {
@@ -1754,7 +1773,7 @@ async function main() {
 
   let failed = 0;
   try {
-    for (const post of POSTS) {
+    for (const post of targets) {
       const result = await smokePost(page, post);
       const ok =
         !result.stuck && result.pageErrors.length === 0 && result.consoleErrors.length === 0;
@@ -1784,7 +1803,7 @@ async function main() {
     console.error(`\n${failed} smoke test failure(s).`);
     process.exit(1);
   }
-  console.log(`\nAll ${POSTS.length} visualization posts passed smoke test (${live ? "live" : "local"}).`);
+  console.log(`\nAll ${targets.length} visualization posts passed smoke test (${live ? "live" : "local"}).`);
 }
 
 main().catch((err) => {

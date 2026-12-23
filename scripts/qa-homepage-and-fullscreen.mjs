@@ -79,7 +79,9 @@ async function main() {
     console.log(`homepage QA static server: ${baseUrl} (preferred ${preferred})`);
   }
 
-  const browser = await chromium.launch();
+  const browser = await chromium.launch({
+    executablePath: process.env.PW_EXECUTABLE_PATH || undefined,
+  });
   const page = await browser.newPage({ viewport: { width: 1280, height: 800 } });
 
   try {

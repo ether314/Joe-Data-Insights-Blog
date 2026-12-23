@@ -1,6 +1,7 @@
 "use client";
 
 import dynamic from "next/dynamic";
+import { laneDashboards } from "@/content/visualizations";
 
 const GdpInteractiveDashboard = dynamic(
   () =>
@@ -5093,6 +5094,9 @@ export function PostVisualization({
   type: NonNullable<import("@/types/post").Post["visualization"]>;
   embedded?: boolean;
 }) {
+  const LaneDashboard = laneDashboards[type];
+  if (LaneDashboard) return <LaneDashboard />;
+
   if (type === "gdp-analysis") {
     return <GdpInteractiveDashboard />;
   }
