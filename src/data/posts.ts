@@ -539,7 +539,7 @@ The bottom line for CY2021: **exclusive-use contracts still carried four-fifths 
     id: "npl-sites-with-construction-complete-versus-remaining-construction-2026",
     slug: "npl-sites-with-construction-complete-versus-remaining-construction-2026",
     title:
-      "58.7% of Final NPL Sites Are Construction Complete — 555 Still Building",
+      "58.7% of Final NPL Sites Are Construction Complete, and About 555 Are Not Yet",
     excerpt:
       "At end FY2025, EPA’s final National Priorities List held 1,343 sites. About 788 are estimated past sitewide construction completion; roughly 555 still have unfinished remedial construction. The on-final CC share has clung near 59% since FY2019.",
     category: "Global Systems",
@@ -555,7 +555,7 @@ The bottom line for CY2021: **exclusive-use contracts still carried four-fifths 
     layout: "default",
     content: `The question this dashboard answers is narrow and stubborn: **of the sites still on EPA’s final National Priorities List, how many have finished physical construction, and how many have not?**
 
-At the end of fiscal year 2025, EPA’s Superfund remedial accomplishments report put **1,343 final** NPL sites on the list, alongside **38 proposed** and **459 deleted**. Cumulative sitewide construction completions for NPL sites stood at **1,247** once FY2025’s single sitewide completion is layered onto the FY2024 disclosed total of **1,246**. Subtracting deleted sites from that cumulative milestone leaves an estimated **788 final sites that are construction complete** — **58.7%** of the final list — and about **555 final sites (41.3%) that still have remaining construction**.
+At the end of fiscal year 2025, EPA’s Superfund remedial accomplishments report put **1,343 final** NPL sites on the list, alongside **38 proposed** and **459 deleted**. Cumulative sitewide construction completions for NPL sites stood at **1,247** once FY2025’s single sitewide completion is layered onto the FY2024 disclosed total of **1,246**. Subtracting deleted sites from that cumulative milestone leaves an estimated **788 final sites that are construction complete** — **58.7%** of the final list — and about **555 final sites (41.3%) not yet construction complete**.
 
 That split is the headline. Everything else in the charts — RAPC throughput, new-start lead mix, Superfund Alternative Approach (SAA) status, the milestone ladder — exists to explain why finishing *projects* is not the same as finishing *sites*, and why the construction-complete share of the live list refuses to climb.
 
@@ -4650,81 +4650,18 @@ For readers scanning one headline: as of the last full GC-859 / PNNL commercial 
   {
     id: "state-unclaimed-property-holdings-versus-dollars-returned-2026",
     slug: "state-unclaimed-property-holdings-versus-dollars-returned-2026",
-    title:
-      "State Unclaimed Property: ~$70B Held, $4.49B Returned — Large Vaults Turn Over Slowest",
-    excerpt:
-      "NAUPA members returned $4.49B to owners in FY2024 against a ~$70B custodial float (≈6.4% return rate). A 20-state panel shows New York and California alone near $34B in stock while mid-size programs often reunite owners at higher percentages.",
+    title: "Withdrawn: State unclaimed property held and returned",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Finance",
-    themeId: "unclaimed-property-escheat",
-    imageUrl:
-      "/images/finance-state-unclaimed-property-holdings-versus-dollars-returned-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic vault of stacked coins beside a U.S. silhouette with an amber stream of returned funds, Visual Capitalist-style finance editorial",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-26T06:00:00Z",
-    featured: true,
-    visualization: "state-unclaimed-property-holdings-versus-dollars-returned-2026",
-    layout: "default",
-    content: `States do not own the money sitting in unclaimed-property programs. They custody it. When a bank, insurer, employer, or utility cannot find the owner of a dormant balance after a statutory dormancy period, the asset is **escheated** to the state treasurer, controller, or dedicated unclaimed-funds office. The office becomes a perpetual custodian: the owner or heir can claim the property indefinitely, usually for free. That custodial float is now one of the largest quiet balance sheets in U.S. state finance — and one of the least understood when headlines blur "billions waiting" with "billions returned."
-
-The National Association of Unclaimed Property Administrators (NAUPA) reports that member programs returned **$4.49 billion** to rightful owners in fiscal year 2024. The same ecosystem is widely estimated to hold roughly **$70 billion** in aggregate stock. Divide those figures and the national **return rate** lands near **6.4%** of the float in a single year — a payout pace that looks large in absolute dollars and small against the vault. This desk asks a sharper question: **which states hold the largest reported balances, and what share of those balances was paid to owners in the latest reporting year?**
-
-The interactive dashboard above ranks a **20-state panel**, scatters return rates against custodial stock, traces the national path from 2018–2024, shows a property-type mix, and aggregates by Census region and return-rate band. Region and sort controls let you re-order the ladder by holdings, dollars returned, return rate, or per-capita stock. The point is not that states are "keeping" money in the proprietary sense; it is that **stock size and reunification pace are different metrics**, and they tell different stories about the same programs.
-
-## Holdings concentrate in a handful of large states
-
-Custodial balances are not distributed like population. **New York** alone reports about **$19 billion** under the Office of the State Comptroller Office of Unclaimed Funds — roughly **23%** of this desk panel and a material share of any plausible national total. The Comptroller's office has also highlighted tens of millions of accounts dating back decades, which is a reminder that escheat is cumulative: property remitted in the 1980s can still sit in the ledger until someone claims it. **California** Controller statements put the Unclaimed Property Program near **$15 billion**. **Texas** Comptroller disclosures place ClaimItTexas stock above **$10 billion**, with fiscal 2024 owner payments of a record **$422.4 million**.
-
-Add **Illinois** and **Pennsylvania** (each above **$5 billion**) and **Ohio** (about **$4.8 billion**), and six programs already exceed **$59 billion**. That concentration matters for any national return-rate story: when the largest vaults turn over slowly, the dollar-weighted average stays muted even if smaller states reunite owners at higher percentages. Georgia, New Jersey, Arizona, Washington, Michigan, and Florida fill out the next tier — typically in the **$2–3 billion** range on recent treasurer and trade summaries — while Midwestern and Mountain programs populate the lower rungs of the ladder.
-
-| State | Holdings ($B) | Latest-year returned ($M) | Return rate | Confidence |
-| --- | ---: | ---: | ---: | --- |
-| New York | 19.0 | 504 | 2.7% | Disclosed |
-| California | 15.0 | 420 | 2.8% | Estimated |
-| Texas | 10.5 | 422 | 4.0% | Disclosed |
-| Illinois | 5.2 | 299 | 5.7% | Disclosed |
-| Pennsylvania | 5.1 | 255 | 5.0% | Estimated |
-| Ohio | 4.8 | 192 | 4.0% | Estimated |
-
-Panel holdings in the interactive table sum to about **$82 billion** across twenty states — higher than the popular **$70 billion** national cite. That is not a contradiction so much as a timing and definition problem: point-in-time treasurer disclosures, securities marks, and multi-year press figures do not snap to a single audited national ledger. NAUPA anonymizes much of its member detail. Treat the panel as a **disclosed-heavy ranking**, not a Census-style totals table. Census Annual Survey of State Government Finances helps frame custodial and trust-like balances in state accounts, but it does not replace program ledgers published by treasurers and controllers.
-
-## Return rates diverge from stock size
-
-**Return rate** here means latest-year owner payments divided by reported custodial stock. It is a flow-to-stock ratio, not a lifetime reunification probability and not a claim-approval rate. On that definition, the largest holders are not the fastest turners — and that gap is the analytical heart of the post.
-
-New York paid **$504 million** to owners in SFY 2023–24 against a **$19 billion** stock — about **2.7%**. (A subsequent SFY printed a higher absolute payout near **$633 million**, which still leaves the flow-to-stock ratio in the low single digits.) California desk estimates land near **2.8%**. Texas cleared closer to **4.0%** on its FY2024 record payout. Illinois returned nearly **$299 million** in calendar 2024 against a stock above **$5 billion**, a **5.7%** clip that outpaces the mega-vaults and shows what a mature outreach machine can do even on a multi-billion denominator.
-
-Smaller Western and Midwestern programs often post higher rates. **Oregon** and **Utah** sit near or above **6%** in this panel, reflecting proactive outreach and smaller denominators — Utah's Division has publicized record annual returns near **$43 million** on a comparatively modest stock. **Florida** shows a relatively high rate on a modest **~$2 billion** stock — a reminder that high-mobility, tourism-heavy states can look different on both the inflow and the claim side. The scatter view makes the pattern visual: large-X, low-Y states (NY, CA) pull the dollar-weighted panel return rate down to about **3.8%**, well below the headline national **6.4%** that mixes all members and a softer stock estimate.
-
-## The national float keeps rising even when returns set records
-
-From 2018 to 2024, desk-scaled national stock estimates climb from the low **$40 billions** toward **$70 billion**. Owner returns rose as well — peaking near **$5.4 billion** in the FY2023 NAUPA window — then eased to **$4.49 billion** in FY2024. Stock still grew. That sequence is easy to misread as failure. It is closer to open-system math.
-
-Every reporting cycle, holders remit newly dormant checks, accounts, insurance proceeds, and securities. Outreach campaigns, portal modernization, and media partnerships raise outflows — NAUPA has credited technology and awareness work, including national media collaborations, for reunification gains. But inflows arrive continuously. A record payout year can coincide with a larger vault if remittances and audit recoveries outrun claims. Unclaimed-property programs are not closed-end funds that shrink when they succeed; they are open custodial systems fed by the churn of a mobile, account-heavy economy. The finance story sits in **escheat statutes**, dormancy clocks, and holder-compliance audits that determine how fast property arrives and how easy it is to leave.
-
-## What sits inside the vault
-
-Dollar mix varies by state, but large-program compositions typically tilt toward **uncashed checks and accounts-payable items**, **dormant bank and credit-union balances**, and **securities with unpaid dividends**. Insurance proceeds, utility deposits, mineral royalties, and safe-deposit contents fill the remainder. MissingMoney.com claim statistics underscore the skew: the **average** paid claim was about **$2,080** in the FY2024 NAUPA release, while the **median** was only **$100**. Most successful claims are small; a thin tail of large securities and insurance items moves the averages.
-
-That mix shapes politics and operations. High volumes of small checks create processing load and scam-risk confusion — legitimate treasurer outreach is free, while third-party finders may charge fees. Large securities positions create valuation and sale questions when states liquidate abandoned shares under statute. Holder audits refill the vault even as claims empty it: New York has reported hundreds of millions collected through compliance work in recent SFYs, alongside voluntary remittances. The pie chart in the dashboard is a desk composition across large programs — not a NAUPA line item — but it matches the qualitative mix treasurers describe in annual reports.
-
-## Why per-capita holdings tell a different story
-
-Raw stock favors population giants. **Per-capita holdings** re-rank the panel and expose how "big program" and "deep program" are not synonyms. New York approaches **$970** per resident on a **$19 billion** stock. California is closer to **$385**. Florida, despite a large population, shows a much thinner per-capita float on a **~$2 billion** program — either because more property is claimed, remitted elsewhere under priority rules, or simply reported at a different scale and vintage.
-
-Mobility matters. People who move across state lines leave utility deposits, payroll checks, and old bank accounts behind. Priority rules in the Revised Uniform Unclaimed Property Act tradition generally send property first to the state of the owner's last-known address, then to the holder state. Multi-state lives therefore create multi-state search obligations — which is why NAUPA-endorsed MissingMoney.com exists as a cross-jurisdiction portal covering most states, D.C., and Puerto Rico. Regional aggregates in the dashboard show the Northeast stock dominated by New York's OSC balance, while the West's per-capita depth is more even across California and mid-size Mountain and Pacific programs.
-
-## Caveats, confidence, and what the ratios omit
-
-Several limits bind this cut. **First**, NAUPA FY2024 returns are a national aggregate; many state-level lines remain anonymized, so mid-panel payouts are desk-joined from treasurer press releases and annual reports rather than a single NAUPA CSV. Confidence flags in the data module mark **disclosed** versus **estimated** cells — treat estimated return dollars as directional. **Second**, fiscal calendars differ — New York SFY, Texas FY, Illinois calendar — so "latest year" is a nearest-window construct, not a synchronized fiscal close. **Third**, holdings include securities whose market value moves; a stock quote is not a cash ledger, and some states mark or sell abandoned securities on different schedules. **Fourth**, return rate ignores claim latency: dollars paid this year may relate to property remitted a decade ago, so the ratio is not a vintage-matched reunification probability. **Fifth**, the panel excludes smaller states and territories that still matter for owners searching MissingMoney.com, and it cannot see property that holders failed to report.
-
-None of those caveats erase the core pattern. A few states hold most of the reported float. Their annual reunification rates are often lower than mid-size peers. National returns in the **$4–5 billion** range are real and material for households — NAUPA still estimates that roughly **one in seven** Americans has some unclaimed property — and still leave a multi-decade stock of dormant value sitting in state custody.
-
-## What to watch next
-
-Three operational levers will shape the next print of holdings versus returns. **Proactive payment** programs — New York mailing small validated balances without a claim form; California matching Controller records to Franchise Tax Board files for targeted notice campaigns — can raise outflows without waiting for owners to search. **Holder data quality** raises reunification odds when names, addresses, and taxpayer IDs arrive complete; NAUPA has emphasized that return rates rise with better holder records. **Dormancy statute changes** can accelerate inflows if legislatures shorten the clock before escheat, expanding the vault even when claim portals improve.
-
-For owners, the practical step remains simple and free: search official state portals and MissingMoney.com under every prior name and address, and ignore anyone who demands an upfront fee to "find" money the state already holds. For state finance desks, the analytic step is to keep separating **stock size** from **reunification pace**. The first dominates headlines about billions waiting. The second is the measure of whether custodianship is working as advertised — and on that measure, the largest vaults still have the farthest to go.
-`,
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "Several state figures were wrong or estimated from assumed ratios. For Florida the article showed $110 million returned, while the state's claim payments were about $429 million in fiscal 2023-24, which reverses the comparison the article drew.",
+    },
   },
   {
     id: "ssa-odar-pending-hearings-versus-average-wait-months-2026",
@@ -8474,100 +8411,58 @@ Sources:
     id: "medicare-part-d-glp-1-diabetes-spending-2026",
     slug: "medicare-part-d-glp-1-diabetes-spending-2026",
     title:
-      "Charted: GLP-1 Diabetes Drugs Now Take 10.8% of Medicare Part D Spending",
+      "Charted: GLP-1 Diabetes Drugs Took 10.6% of Medicare's Drug Spending in 2025",
     excerpt:
-      "CMS 2024: diabetes-indicated GLP-1s cost Part D $24.57B — 10.8% of program drug dollars on ~1.3% of claims. Ozempic alone is $12.38B. MA–PDs likely carry most of the bill.",
+      "Medicare Part D spent $37.2 billion on GLP-1 diabetes drugs in 2025, before rebates, up from $7.0 billion in 2020. Ozempic was its second most expensive drug.",
     category: "Health Economics",
     themeId: "glp1-spending",
     imageUrl:
-      "/images/health-economics-medicare-part-d-glp-1-diabetes-spending-2026-hero.png",
+      "/images/health-medicare-part-d-glp-1-diabetes-spending-2026-v2-hero.png",
     imageAlt:
-      "Dark navy cinematic chart of teal Part D spending bars surging into an amber GLP-1 diabetes spike against a low claims line",
+      "Bar chart of Medicare Part D spending on GLP-1 diabetes drugs, 2020 to 2025",
     publishedAt: "2026-08-24T12:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "medicare-part-d-glp-1-diabetes-spending-2026",
     layout: "default",
-    content: `Medicare’s outpatient drug benefit was built for a world of cheap generics and occasional specialty outliers. That world still exists in claim counts. It no longer exists in dollars. **In 2024, diabetes-indicated GLP-1 receptor agonists cost Medicare Part D about $24.57 billion — 10.8% of the program’s entire drug bill — on roughly 1.3% of claims** [CMS Part D 2024].
+    content: `Medicare's drug benefit, Part D, spent **$37.2 billion** on GLP-1 diabetes drugs in 2025. That was **10.6%** of all Part D drug spending, up from 3.6% in 2020.
 
-The interactive dashboard above walks the share path, the brand ladder, enrollee growth, estimated plan-type carriers, and a gross-versus-net illustration. The prose below is the policy arithmetic behind those panels: what the class is, what CMS can and cannot show, and which plan books are most exposed.
+These are gross figures: the price paid at the pharmacy before manufacturers' rebates, which lower the net cost considerably and are not published drug by drug.
 
-## Scoreboard: dollars vs claims
+## Five years of growth
 
-| Cut | Metric | Value |
-| --- | --- | ---: |
-| Diabetes GLP-1 gross cost (2024) | CMS Part D aggregates | **$24.57B** |
-| Part D total drug cost (2024) | CMS | **$226.74B** |
-| GLP-1 share of Part D dollars | Cost / program | **10.8%** |
-| GLP-1 claims | CMS | **~19.6M** |
-| GLP-1 share of Part D claims | Claims / program | **~1.3%** |
-| Avg cost per GLP-1 claim | Class / claims | **~$1,254** |
-| Avg cost per Part D claim | Program | **~$153** |
-| Ozempic gross cost | CMS | **$12.38B** |
-| Top-four brand share of class | Ozempic–Rybelsus | **98.9%** |
+| Year | GLP-1 diabetes drugs | All Part D drugs | Share |
+| --- | ---: | ---: | ---: |
+| 2020 | $7.0B | $194B | 3.6% |
+| 2021 | $10.0B | $214B | 4.7% |
+| 2022 | $13.9B | $240B | 5.8% |
+| 2023 | $22.2B | $276B | 8.1% |
+| 2024 | $27.2B | $289B | 9.4% |
+| 2025 | $37.2B | $351B | 10.6% |
 
-Read the table as a leverage story. A class that is roughly one prescription in a hundred now absorbs more than one dollar in ten. Cost-per-claim is about eight times the program average because the fills are still brand-only injectables and orals under patent, while most Part D volume is atorvastatin-and-metformin cheap.
+The figure for 2025 comes from the government's quarterly file and may still be revised.
 
-## What “diabetes-indicated” means in Part D
+## Which drugs
 
-Part D covers GLP-1 products when they are used for FDA-approved indications that Medicare is allowed to pay for — principally type 2 diabetes, and more recently selected cardiovascular and sleep-apnea labels on overlapping molecules. Federal statute still excludes agents when used for weight loss alone. That is why Wegovy and Zepbound barely register in 2024 Part D cost ranks even as Ozempic and Mounjaro dominate the diabetes door that is open.
+| Drug, 2025 | Spending |
+| --- | ---: |
+| Ozempic | $16.15B |
+| Mounjaro | $14.08B |
+| Trulicity | $4.83B |
+| Rybelsus | $2.03B |
+| Other | $0.14B |
 
-The desk headline therefore uses the **diabetes-indicated class total** from CMS Part D Prescribers / Drug Spending aggregates — Ozempic, Mounjaro, Trulicity, Rybelsus, plus a thin residual of older GLP-1s — not a commercial “everything people call a GLP-1” grocery list. KFF’s broader CMS claims cut puts **gross GLP-1 spending near $27.5 billion** in 2024 (five-fold since 2019), with Ozempic about 47% of that broader mix and Mounjaro about 23% [KFF GLP-1 2025]. The two numbers answer related but different questions; this post’s 10.8% share is anchored to the diabetes Class D spend that already sits inside the program.
+Ozempic was the second most expensive drug in the whole program, after the blood thinner Eliquis. About 2.0 million people in Part D filled it in 2025, and 1.6 million filled Mounjaro. One person can appear in both counts.
 
-## The brand ladder is not a democracy
+## What is left out
 
-Four brands carry almost the entire class. Ozempic alone is **$12.38 billion** — about half the diabetes GLP-1 total and enough to rank as the second-costliest single drug in Part D behind Eliquis [CMS Part D 2024]. Mounjaro adds **$5.83 billion**, Trulicity **$4.79 billion**, and oral semaglutide (Rybelsus) **$1.31 billion**. Together they are **98.9%** of class cost.
+The totals above cover drugs sold for diabetes. Wegovy and Zepbound, the brands of the same ingredients sold mainly for weight loss, added another $2.1 billion in 2025, where Part D covers them for other approved conditions. Products that combine a GLP-1 with insulin added $0.3 billion.
 
-That concentration matters for negotiation calendars as much as for pharmacy budgets. Semaglutide products enter Medicare’s Drug Price Negotiation Program on a statutory schedule (with dulaglutide following), which is a net-price story, not a claim-volume story. Until negotiated ceilings bind, the gross POS tape keeps printing list-adjacent numbers that look terrifying relative to metformin.
+## Sources
 
-Cost-per-claim across the big four sits in a tight band around **$1,240–$1,455**. The outlier is not that one brand is uniquely expensive per fill; it is that enough fills now exist to bend the whole Part D cost curve.
+[CMS Medicare Part D spending by drug, 2020 to 2024](https://data.cms.gov/sites/default/files/2026-06/98218f98-166c-4723-8438-c344a4ef96a6/DSD_PTD_RY26_P04_V10_DY24_BGM.csv); [CMS quarterly Part D spending by drug, with full-year 2025](https://data.cms.gov/sites/default/files/2026-11/QDD_PTD_RQ2604_P01_V10_DQT2602_20261104_0.csv).
 
-## Enrollee growth, not just price, drove the spike
-
-KFF’s CMS claims analysis shows **about two million** Part D enrollees on Ozempic in 2024, up from fewer than **150,000** in 2019. Mounjaro, approved in 2022, reached nearly **one million** enrollees by 2024. Claims for the broader GLP-1 set rose from about **4.8 million** in 2019 to **21.8 million** in 2024 [KFF GLP-1 2025].
-
-HHS OIG’s data brief on ten selected diabetes drugs supplies the Ozempic ledger in sharper ink: Part D spending on Ozempic rose from **$552 million in 2019** to **$9.2 billion in 2023**, while enrollees rose from **142,479** to **1,465,482** [OIG A-05-24-00015]. That is a utilization explosion on a high list price — not a one-year invoice glitch.
-
-Older agents (Victoza, Byetta, and to some extent Trulicity’s growth path) flattened or ceded share as newer weekly injectables took the guideline center. The dashboard’s enrollee panel is there so desks do not confuse “price inflation” with “more people on therapy.”
-
-## Which plans carry the bill
-
-CMS’s public drug dashboards do not publish a clean, brand-level GLP-1 × plan-type spend table. MedPAC’s July 2025 Data Book does publish the enrollment scaffolding:
-
-- **Non-EGWP Part D**: about **60%** of enrollees in MA–PDs and **40%** in stand-alone PDPs (2024) [MedPAC Data Book 2025].
-- **LIS**: about **67%** of low-income subsidy enrollees sit in MA–PDs [MedPAC Data Book 2025].
-- **EGWPs**: about **17%** of total Part D enrollment [MedPAC Data Book 2025].
-
-Diabetes prevalence and LIS concentration lean toward MA–PD books. The desk estimate in the dashboard therefore allocates roughly **64%** of diabetes GLP-1 gross spend to non-EGWP MA–PDs (~$15.7B), **28%** to PDPs (~$6.9B), and **8%** to EGWPs (~$2.0B). Those spend shares are **estimated**, not CMS disclosures. Treat them as exposure weights for plan sponsors and PBM desks, not as audited PDE splits.
-
-Operationally, the implication is blunt. As MA–PD enrollment keeps rising, a larger share of the GLP-1 diabetes invoice lands inside Medicare Advantage pharmacy risk corridors, formulary committees, and Part C rebate buy-down strategies — not only in the classic stand-alone PDP shopping aisle.
-
-## Gross dollars are not net dollars
-
-Everything in the CMS dashboards is **gross point-of-sale drug cost**: plan payment plus beneficiary liability before manufacturer rebates and pharmacy DIR that CMS cannot publish at drug level. MedPAC has estimated that negotiated rebates for diabetic therapy were **equal to or greater than 50%** in 2023 [MedPAC Data Book 2025]. KFF’s illustration applies a flat 50% haircut to the broader 2024 GLP-1 gross total and lands near **~$14 billion** net [KFF GLP-1 2025].
-
-For the diabetes headline class of **$24.57B**, a 50% rebate assumption implies roughly **$12.3B** net. That is still an enormous Part D line item — and still an estimate. Do not convert the 10.8% gross share into a net share without saying so out loud. Gross is the right basis for cross-drug comparison in CMS files; net is the right basis for “what did the Trust Funds and premiums actually absorb.”
-
-## Caveats and what this post is not
-
-- **Gross ≠ net.** Rebates are confidential at drug level; the net panel is illustrative.
-- **Diabetes door ≠ obesity door.** Weight-loss-only labels remain largely outside Part D by statute; BALANCE / GLP-1 Bridge models change the forward path but are not inside the 2024 CMS snapshot.
-- **Plan spend shares are estimated** from MedPAC enrollment + intensity proxies, not a public PDE cross-tab.
-- **Class definitions differ.** KFF’s $27.5B broader GLP-1 gross and this post’s $24.57B diabetes-indicated total are related, not interchangeable.
-- **Appropriateness is out of scope.** High class spend reflects price and volume, not a judgment on any prescription.
-- **Single full data year.** 2024 is the latest complete CMS release used here; 2025–26 will move with utilization, negotiation, and any obesity-coverage models.
-
-## What desks should watch next
-
-Three calendars matter more than another viral list-price screenshot. First, **utilization**: enrollee and claims paths for Ozempic and Mounjaro still have room to climb inside the diabetes indication alone. Second, **negotiation**: semaglutide and dulaglutide MFP timelines will show up in net, not in the gross dashboard the public sees first. Third, **plan mix**: every percentage point of enrollment that shifts from PDP to MA–PD relocates who underwrites the GLP-1 diabetes invoice.
-
-The honest one-line brief for a pharmacy or Medicare desk: **GLP-1 diabetes therapies are already more than a tenth of Part D gross drug spending, concentrated in four brands, and most of that exposure likely sits in MA–PD books — with net cost perhaps half of gross, and obesity coverage still mostly outside the 2024 tape.**
-
-Sources:
-[CMS Part D 2024]: CMS — Medicare Part D 2024 spending dashboards / Drug Spending data ($226.74B program total; GLP-1 diabetes class $24.57B on ~1.3% of claims; Ozempic $12.38B). https://data.cms.gov/summary-statistics-on-use-and-payments/medicare-medicaid
-[KFF GLP-1 2025]: KFF — Recent Trends in GLP-1 Use and Spending in Medicare (2024: $27.5B gross, 21.8M claims; Ozempic ~2M enrollees, 47% of gross; Mounjaro ~1M, 23%; 50% rebate illustration → ~$14B net). https://www.kff.org/medicare/recent-trends-in-glp-1-use-and-spending-in-medicare/
-[OIG A-05-24-00015]: HHS Office of Inspector General — Medicare Part D Spending for 10 Selected Diabetes Drugs Totaled $35.8 Billion in 2023 (Ozempic $552M in 2019 → $9.2B in 2023, +1,567%; enrollees 142,479 → 1,465,482; projection $102B by 2026). https://oig.hhs.gov/documents/audit/10207/A-05-24-00015.pdf
-[MedPAC Data Book 2025]: MedPAC — July 2025 Data Book, Chapter 10: Prescription drugs (2024: non-EGWP MA–PD share 60%; LIS-in-MA–PD 67%; EGWP share 17%; negotiated rebates for diabetic therapy ≥50% in 2023). https://www.medpac.gov/wp-content/uploads/2025/07/July2025_MedPAC_DataBook_Sec10_SEC.pdf
-`,
+**Rewritten December 23, 2026:** an earlier version of this article had wrong totals for Part D spending, for every drug and for the GLP-1 share, and showed a split by plan type that had no source. It has been rebuilt from the government files.`,
   },
   {
     id: "rail-headcount-after-precision-scheduling-2026",
@@ -9411,100 +9306,18 @@ Sources:
   {
     id: "instant-domestic-rails-vs-swift-for-retail-2026",
     slug: "instant-domestic-rails-vs-swift-for-retail-2026",
-    title:
-      "Charted: Instant Domestic Rails Still Carry Only ~9% of Retail Cross-Border Value",
-    excerpt:
-      "Desk estimate: ~74% of global retail cross-border value still clears on correspondent / SWIFT messaging. FPS interlinks (PIX/UPI/FedNow-style links) are ~9% of value even as CPMI says ~47% of fast payment systems can process a cross-border leg. Capability is not rail share.",
+    title: "Withdrawn: Instant payment rails and Swift for retail payments",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Finance",
-    themeId: "cross-border-payments",
-    imageUrl:
-      "/images/finance-instant-domestic-rails-vs-swift-for-retail-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic data-viz of thick correspondent banking flows versus thin teal instant FPS rails for retail cross-border payments",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-23T23:30:00Z",
-    featured: true,
-    visualization: "instant-domestic-rails-vs-swift-for-retail-2026",
-    layout: "default",
-    content: `Domestic instant rails feel ubiquitous. PIX clears hundreds of millions of Brazilian payments a day. UPI dominates Indian P2P. FedNow, Faster Payments, TIPS, PayNow, and PromptPay keep expanding operating hours and participant lists. The marketing line writes itself: instant at home, therefore instant abroad.
-
-The ledger does not cooperate. On a **desk estimate** of global **retail** cross-border **value** — remittances, person-to-person, and small merchant receipts, not wholesale FX or securities settlement — about **74%** still clears on **correspondent banking** chains that message over SWIFT (or equivalent) and settle through nostro/vostro accounts. **FPS interlinks** and multi-jurisdictional fast payment systems account for roughly **9%**. Closed-loop nonbanks and card-acquired retail paths take about **14%**. A residual **3%** covers crypto on/off-ramps and miscellaneous channels.
-
-That is the core gap this dashboard is built to hold: **system capability ≠ value share**. The BIS CPMI 2025 monitoring survey finds that **47%** of fast payment systems and **48%** of RTGS systems can process a cross-border leg [BIS CPMI 2025]. Among FPS that already enable cross-border payments, **43%** used interlinking arrangements in the 2024 edition (nine of twenty); by 2025 the interlinked count held at 13 of 27 capable FPS — roughly half [BIS CPMI 2024]. Those are infrastructure facts. They do not mean nearly half of retail FX value now rides PIX-to-PayNow style pipes.
-
-Toggle **Rail mix timeline**, **Corridor share**, **Regional stack**, **Speed vs cost**, **System arrangements**, and **Domestic FPS lens**. Switch **Value share / Cost / Speed** and filter by region. The stacked areas show correspondent share grinding down from the mid-80s in 2019 toward a **66%** 2027 carry — still a majority.
-
-## Scoreboard: rails vs capability
-
-| Cut | Figure | Reading |
-| --- | ---: | --- |
-| Correspondent share of retail CB **value** (2025e) | **74%** | Still the default clearing path |
-| FPS interlink / multi-jurisdiction share of value | **9%** | Growing, still single-digit |
-| Closed-loop nonbank / card share of value | **14%** | Competes on UX, not always on rail |
-| FPS systems capable of XB legs (CPMI 2025) | **47%** | Capability, not volume |
-| RTGS systems capable of XB legs (CPMI 2025) | **48%** | Majority still corr-led on legs |
-| FPS among XB-capable using interlinks (CPMI 2025) | **~48%** | Arrangement mix inside capable set |
-| Global avg cost, $200 remittance (FSB/WB KPI 2025) | **6.5%** | Above G20 **3%** target |
-| Median hours · correspondent retail path (desk) | **~28h** | Days, not seconds |
-| Median minutes · live FPS–FPS corridor (desk) | **~45m** | Often seconds–minutes end-to-end |
-
-Read the left column as a value story and the capability rows as a plumbing story. Mixing them produces the false headline that “instant rails have already replaced SWIFT for retail.”
-
-## Correspondent banking still clears most of the money
-
-Correspondent chains remain the workhorse because they are **currency-complete** and **corridor-complete**. A US dollar remittance into a thin African corridor, a euro invoice into a Balkan account, or a sterling payout into a jurisdiction without an FPS link still needs a bank that holds the foreign currency and knows the beneficiary’s bank. SWIFT messaging is the coordination layer for that network; the settlement is the nostro account, not the message.
-
-Closed-loop providers (digital remittance apps, card-funded wallets) have taken a visible bite of **customer experience** — especially US→Mexico and US→India — without always exiting correspondent banking underneath. Many “instant” consumer receipts are funded by a nonbank that still settles net through banks. That is why the dashboard separates **closed-loop** (~14% of value) from **FPS interlink** (~9%). Instant to the user is not the same as instant on a public FPS-to-FPS rail.
-
-The timeline panel’s slow decline in correspondent share — roughly **86% → 74%** from 2019 to 2025 on the desk series — is real progress and still a majority story. Even the 2027 carry at **66%** assumes continued Asia-Pacific link densification and European SCT Inst / TIPS reach. It does not assume FedNow becomes a cross-border hub.
-
-## Instant rails win corridors, not the globe
-
-Where FPS–FPS links are live, value share can flip. Desk corridor cuts put **India → Singapore** and **euro-area retail cross-border** near or above **40%** FPS share of corridor value, with correspondent compressed [BIS FPS Interlinking]. **Singapore → Thailand**, **Australia ↔ NZ**, and selected GCC→South Asia routes show double-digit FPS shares. Those corridors prove the product: seconds-to-minutes credit, lower disclosed fees, fewer intermediary layers.
-
-They do not generalize. **Sub-Saharan corridors** still print ~**72%** correspondent on the desk ladder, with high remittance costs (~**7.8%**) and multi-day medians. **US → Euro area** and **China → ASEAN** remain correspondent-heavy because the bilateral FPS fabric is thin or absent. **US → Mexico** is a closed-loop story more than an FPS-interlink story: big nonbank share, limited public FPS-to-FPS path.
-
-Asia-Pacific leads on interlinking in CPMI surveys; the Americas lag on average in planning many priority enhancements [BIS CPMI 2025]. That regional asymmetry shows up in the **Regional stack** panel: APAC FPS value share ~**18%**, Americas ~**7%**, Africa & Middle East ~**5%**, with correspondent still **55–78%** everywhere (desk cuts).
-
-## Capability surveys measure pipes, not flows
-
-CPMI’s monitoring surveys ask central banks what their payment systems **can** do and **how** cross-border legs are arranged. By 2025, nearly half of FPS and RTGS respondents can process a cross-border payment. For RTGS, **correspondent banking remains the primary method** for more than half of systems that handle inbound/outbound legs. For FPS, interlinking is rising — especially in Asia-Pacific — and a smaller slice is multi-jurisdictional by design.
-
-That arrangement pie (dashboard **System arrangements**) is essential and easy to misuse. A jurisdiction can report “FPS capable of cross-border” while **25%+** of that capable set still routes the foreign leg solely through participants’ correspondent relationships. Capability includes “we accept an outbound payment that a bank will still send via SWIFT.” It is not a census of PIX-style foreign credits.
-
-World Bank Remittance Prices Worldwide and the FSB's G20 KPI reports frame **cost and access**, not rail taxonomy. The global average cost of sending a **$200** remittance sat at **6.5%** in 2025 — above 6% every year since tracking began — against the G20 **3%** retail target [FSB Progress 2025; World Bank RPW]. Speed distributions still show a fat tail of multi-day correspondent paths even as linked FPS corridors deliver minutes. The **Speed vs cost** scatter puts live FPS paths in the lower-left (cheaper, faster) and correspondent paths up and right — but bubble sizes remind you which paths still carry the value.
-
-## Domestic giants are not automatic cross-border giants
-
-PIX, UPI, FedNow, and peers are domestic success stories first. The **Domestic FPS lens** indexes 2025 volume against a rough **outbound touch** share — the fraction of that jurisdiction’s outbound retail remittances that actually touch the FPS as a cross-border leg.
-
-UPI and PayNow show meaningful outbound touch where links exist. FedNow’s domestic index is still early and its cross-border status is effectively **domestic-only** for retail value. PIX’s international work is better read as **pilot / expanding** than as a global value shift. Faster Payments and SPEI often appear as **correspondent overlays**: domestic instant credit after a bank has already moved value across the border the old way.
-
-Treating domestic TPS (transactions per second) fame as proof of cross-border rail share is the most common error in this file. Domestic instant adoption is necessary for interlinking; it is not sufficient for global value migration.
-
-## What would actually move the 74%
-
-Three conditions have to stack before correspondent share falls much faster:
-
-1. **Dense bilateral or multilateral FPS links** on high-value remittance corridors — not demos, live with FX conversion and dispute rules.
-2. **Extended RTGS/FPS hours and nonbank access** so the last mile is not forced back into weekday correspondent windows (CPMI’s operating-hours and access workstreams).
-3. **ISO 20022 + API harmonisation** that makes data travel with the payment instead of repairing it in investigating messages.
-
-Absent those, closed-loop apps will keep winning UX share while still leasing correspondent capacity underneath, and the headline rail share will move in single digits per year — exactly the slope on the timeline panel.
-
-## Caveats (read before you trade the 74%)
-
-- **Value shares are desk estimates.** CPMI discloses system capability and arrangement type; it does not publish a unified global retail-FX value ledger by rail. The 74 / 9 / 14 / 3 split is an order-of-magnitude synthesis consistent with survey direction, public remittance volumes, and corridor case studies — not a SWIFT or CPMI extract.
-- **Retail ≠ wholesale.** This post excludes large-value RTGS wholesale, securities settlement, and bank-to-bank funding. Correspondent dominance is even stickier in wholesale.
-- **Closed-loop vs FPS.** Consumer “instant” often means a nonbank credit promise. We allocate those flows to closed-loop unless a public FPS–FPS or multi-jurisdiction FPS path is the clearing rail.
-- **Survey sample drift.** CPMI 2024 (68 jurisdictions) and 2025 (82) samples differ; percentages are not a perfect panel.
-- **2026–2027 points are carried.** They assume continued APAC link growth and European instant reach, not a US FPS cross-border breakthrough.
-
-Sources:
-[BIS CPMI 2025]: BIS Committee on Payments and Market Infrastructures — Enhancing cross-border payments step by step: insights from the 2025 monitoring survey, CPMI Brief No 13 (82 jurisdictions; FPS 47% / RTGS 48% cross-border capable). https://www.bis.org/cpmi/publ/brief13.htm
-[BIS CPMI 2024]: BIS CPMI — Moving on up: results of the 2024 cross-border payments monitoring survey, CPMI Brief No 10 (68 central banks; 9 of 20 XB-capable FPS on interlinks = 43%). https://www.bis.org/cpmi/publ/brief10.htm
-[BIS FPS Interlinking]: BIS CPMI — Acta non verba: interlinking fast payment systems to enhance cross-border payments, CPMI Brief No 7. https://www.bis.org/cpmi/publ/brief7.htm
-[FSB Progress 2025]: Financial Stability Board — G20 Roadmap for Enhancing Cross-border Payments: Consolidated progress report for 2025 ($200 remittance global average cost 6.5%; $500 at 4.3%). https://www.fsb.org/uploads/P091025-1.pdf
-[World Bank RPW]: World Bank — Remittance Prices Worldwide quarterly / Global Payment Systems Survey (corridor cost and speed distributions). https://remittanceprices.worldbank.org/`,
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "The article's headline split of retail payment value by rail, and the chart series behind it, were estimates presented as data. The cited central bank brief contains no such shares.",
+    },
   },
   {
     id: "rare-disease-trial-desert-map-2026",
@@ -11315,77 +11128,18 @@ The usable synthesis for desks is narrower and stronger than a viral chart. **Ab
   {
     id: "single-owner-subsea-cable-risk-2026",
     slug: "single-owner-subsea-cable-risk-2026",
-    title:
-      "Charted: Sole-Owner Hyperscalers Control 31% of New Subsea Cable-Km",
-    excerpt:
-      "TeleGeography puts 27% of 2024–29 cable investment in private content-provider systems. Reconstructed route-km shows sole-owner hyperscaler builds at 31% of the newest cohorts — up from 4% in 2015–18 — while carrier consortia still hold about 42%.",
+    title: "Withdrawn: Single-owner risk in subsea cables",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Technology",
-    themeId: "subsea-cables",
-    imageUrl:
-      "/images/technology-single-owner-subsea-cable-risk-2026-hero.png",
-    imageAlt:
-      "Dark navy cinematic ocean map with a thick cyan single-owner submarine cable contrasted against thinner slate consortium routes",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-08-23T14:00:00Z",
-    featured: true,
-    visualization: "single-owner-subsea-cable-risk-2026",
-    layout: "default",
-    content: `For two decades the default wet-plant contract was a **consortium**: a dozen carriers, a shared RFS date, and a board that negotiated landings one ministry at a time. That model still lays a large share of new glass. It no longer sets the pace. Google, Meta, Microsoft, and Amazon now buy or build the systems that move most international bits — and an rising slice of those systems has a **single corporate owner** on the title.
-
-The interactive dashboard above tracks **ownership of new cable-kilometers**, not marketing slogans about “private clouds.” Toggle **Vintage mix**, **By route**, **Owner ladder**, and **Capex vs km**; switch vintage units between share and thousand-km; filter corridors on the route view. The headline stack is deliberate: sole-owner hyperscaler systems take **31%** of new route-km in the 2024–28e cohort, versus **4%** in 2015–18. TeleGeography’s investment ledger puts **27%** of 2024–29 cable dollars into private content-provider builds and another **26%** into hybrids where at least one content provider sits at the table.
-
-## Scoreboard: who owns the new wet plant
-
-| Cohort / metric | Sole-owner CP | Hybrid (CP + carriers) | Carrier consortium | Specialist / other |
-| --- | ---: | ---: | ---: | ---: |
-| New km share, 2015–18 | **4%** | ~18% | ~72% | ~6% |
-| New km share, 2024–28e | **31%** | ~27% | **42%** | ~5% |
-| Capex share, 2024–29 (TeleGeography $) | **27%** private | **26%** hybrid | ~40% | ~7% |
-| Used intl. bandwidth, 2024 (content/cloud) | — | — | — | **74%** demand |
-| Top-4 sole + majority control of new km | **38%** | — | — | — |
-
-Read the table as a **control ledger**, not a traffic ledger. Demand concentration arrived first: content and cloud networks already account for roughly three-quarters of used international capacity. Ownership of the physical plant is catching up unevenly — fastest on Trans-Pacific and US–Latin America corridors, slowest where landing rights still favor multi-carrier clubs.
-
-## Why sole ownership became rational
-
-Hyperscalers did not invent undersea fiber. They inherited a wholesale market that could not provision fiber pairs on the cadence of data-center openings. Buying IRUs on carrier systems worked until growth rates diverged: TeleGeography’s State of the Network series shows content/cloud demand compounding far ahead of backbone demand on every major route group, with Trans-Atlantic, Trans-Pacific, and intra-Asia routes often above **80%** content-provider share of used capacity.
-
-Sole ownership buys three things consortia price poorly. First, **design control** — fiber-pair count, branching units, and landing sequences tuned to a company’s DC mesh rather than the lowest-common-denominator carrier map. Second, **schedule control** — fewer parties to align before a marine campaign sails. Third, **optionality** — the owner can retain most pairs for internal traffic while selling or swapping the rest. Google’s private systems (Equiano, Grace Hopper, Firmina, Dunant, Curie, and the expanding Pacific slate) and Meta’s Anjana / ORCA / Waterworth program are the clearest public expressions of that bargain.
-
-Amazon’s disclosed Fastnet Atlantic build and Microsoft’s mix of part-owner stakes show the same logic arriving at different stages of the curve: not every hyperscaler needs a sixteen-cable private mesh on day one, but each wants the right to commission one when wholesale inventories tighten.
-
-## Capex shares are not kilometer shares
-
-TeleGeography’s **27% / 26%** private-versus-hybrid investment split is the cleanest published dollar mix for 2024–29. It is not a km census. Dollars overweight short, dense, high-fiber builds; kilometers overweight long Pacific and multi-segment global meshes. Meta’s Project Waterworth alone — disclosed at roughly **50,000 km** — can move the sole-owner kilometer needle without matching that share of global cable *spend* in a single year.
-
-The dashboard’s **Capex vs km** scatter makes the gap explicit. Sole-owner systems sit above the 45-degree line in our reconstruction: about **31%** of new km against **27%** of dollars. Carrier consortia sit the other way — still ~**42%** of kilometers while closer to **40%** of remaining investment after private and hybrid slices are booked. Treat both numbers as directional. Planned RFS dates slip; supplier geopolitics reshuffle membership (SeaMeWe-6 is the textbook case); and “sole owner” on a permit filing can still mean a lively secondary market in fiber pairs.
-
-## Route geography: where the consortium still wins
-
-Sole-owner intensity is highest on the Trans-Pacific (~**41%** of new km in our corridor cut) and US–Latin America (~**38%**), where hyperscaler DC-to-DC demand is thickest and political appetite for US-linked private builds is relatively clear. Trans-Atlantic sits in the middle: enough Google/Meta/Amazon private systems to matter, enough classic carrier systems to keep consortia relevant.
-
-Europe–Africa and secondary long-haul corridors still lean consortium or hybrid. Landing rights, coastal permits, and the need for many mid-span branches favor clubs of operators who already hold licenses. Meta’s stake in 2Africa illustrates the hybrid pattern at continental scale: a content provider as a major investor inside a multi-party system, not a sole titleholder of the entire ring. That structure shares risk and expands coverage; it does not give one firm veto power over every fiber pair.
-
-Intra-Asia is the contested middle. Hybrid CP+carrier builds are common because no single hyperscaler can land everywhere it wants without local partners — yet content demand shares keep climbing. Expect more sole segments feeding into hybrid backbones rather than a clean flip to private-only maps.
-
-## Owner ladder: Google leads sole km; Meta extends the horizon
-
-On attributable new kilometers for the 2024–28e window, **Google** still leads the sole-owned ledger, reflecting a decade of private Atlantic, Pacific, African, and Latin American systems. **Meta** is the second sole-owner story and the largest *planned* extension via Waterworth’s multi-ocean span. **Microsoft** remains heavier on part-owner and consortium stakes than on sole title. **Amazon** is earlier on the private curve, with Fastnet as the disclosed Atlantic beachhead.
-
-Carrier consortia remain the largest single *category* when part-owner kilometers are pooled — because many hybrid and classic systems still list ten or more telcos. The risk question is not whether carriers disappear. It is whether the **marginal** kilometer — the next marine campaign that sets wholesale pricing and repair priority — is commissioned by a board of fifteen or a vice president of network infrastructure at one of four companies.
-
-## Fiber pairs: ownership risk is not capacity monopoly
-
-A recurring category error treats “Google-owned cable” as “Google-only traffic.” TeleGeography and company disclosures are clearer: private owners routinely **sell or swap** whole and partial fiber pairs. Our fiber-economy panel puts illustrative retained-pair shares in the **55–75%** range on sole systems — majority control, not exclusivity. Third-party carriers and even rival clouds can ride private wet plant under IRU terms.
-
-That matters for systemic risk. Single-owner title concentrates **repair priority, branching decisions, and landing diplomacy** in one P&L. It does not automatically concentrate *all* international capacity into four private backbones. Wholesale markets still clear on consortia and on leased pairs. The fragility to watch is correlated outage exposure when several private systems share landing stations, marine routes, or supplier queues — not a cartoon in which only four firms can move packets across oceans.
-
-## Caveats and what would falsify the story
-
-Several limits apply. Route-km figures here are **reconstructions** from public system lengths and ownership tags, not a TeleGeography spreadsheet of “km by owner model.” Capex shares are the firm published dollars; treat km shares as best-effort geometry. Planned systems (ORCA, Waterworth, Fastnet) can slip years. Ownership tags change when investors join or exit mid-build. Bandwidth demand shares measure *used capacity*, which can rise on leased pairs without any change in who holds the wet-plant deed.
-
-The thesis weakens if consortium RFS volumes rebound on Pacific routes, if regulators block sole landings in key jurisdictions, or if hyperscalers decide fiber-pair markets are deep enough that owning the cable is optional again. It strengthens if AI training and inference traffic keep forcing private DC-to-DC meshes faster than wholesale inventories refill — and if Waterworth-scale sole builds actually marine as disclosed.
-
-For desks pricing international capacity, the practical takeaway is narrower than geopolitics rhetoric: **price the ownership model of the next kilometer**, not the mythology of the last consortium. When 31% of new km already carries a single hyperscaler on the title — and another quarter sits in hybrids with at least one of those firms in the room — the old “many carriers, one cable” assumption is no longer the base case for new plant.`,
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "The headline share and the route length series had no source, and the article's own data did not add up to the figures in its text.",
+    },
   },
   {
     id: "corn-and-soybean-export-chokepoints-2026",
