@@ -34,6 +34,7 @@ const iceData = await load("sea-ice");
 const degreeData = await load("degrees");
 const householdData = await load("households");
 const movingData = await load("moving");
+const applicationData = await load("applications");
 const contractData = await load("contract-months");
 const recallData = await load("product-recalls");
 
@@ -308,7 +309,16 @@ const householdHero = () => frame("Smaller at Home", "Average people per U.S. ho
 
 const movingHero = () => frame("Staying Put", "Share of Americans who moved in a year, surveys from 1948 to 2023", [], columns(movingData.YEARS.map((r) => ({ v: r.movers / r.population })), [["v", BLUE]], ["1948", "2023"]));
 
+const applicationHero = () => {
+  const rows = applicationData.YEARS.filter((r) => r.year <= applicationData.LAST_FULL_YEAR);
+  const max = Math.max(...rows.map((r) => r.all));
+  const line = (key, color) => `<polyline fill="none" stroke="${color}" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" points="${rows.map((r, i) => `${(LEFT + (i * WIDTH) / (rows.length - 1)).toFixed(1)},${(BOTTOM - (r[key] / max) * (BOTTOM - TOP - 30)).toFixed(1)}`).join(" ")}"/>`;
+  const body = `${line("all", BLUE)}${line("wages", ORANGE)}${text(LEFT + 30, BOTTOM + 44, "2005", 24, MUTED)}${text(LEFT + WIDTH - 30, BOTTOM + 44, "2025", 24, MUTED)}`;
+  return frame("Filings Up, Payroll Plans Flat", "U.S. business applications, 2005 to 2025", [["All applications", BLUE], ["With planned wages", ORANGE]], body);
+};
+
 const HEROES = {
+  "economics-record-business-applications-fewer-planned-wages": applicationHero,
   "economics-americans-moving-rate-record-low": movingHero,
   "economics-average-us-household-smallest-since-1940": householdHero,
   "transport-logistics-laser-strikes-on-aircraft-fall-from-peak": laserHero,

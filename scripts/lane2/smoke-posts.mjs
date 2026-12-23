@@ -24,6 +24,7 @@ export const LANE2_SMOKE_POSTS = [
   { slug: "computing-degrees-more-than-doubled", marker: "What college graduates majored in" },
   { slug: "average-us-household-smallest-since-1940", marker: "How American households have shrunk" },
   { slug: "americans-moving-rate-record-low", marker: "How often Americans move" },
+  { slug: "record-business-applications-fewer-planned-wages", marker: "New business applications" },
   { slug: "federal-contract-spending-september-rush", marker: "The September contract rush" },
   { slug: "consumer-product-recalls-most-since-2007", marker: "How product recalls have changed" },
 ].map((post) => ({ ...post, forbidden: "Loading interactive charts" }));

@@ -101,4 +101,6 @@ NODE_OPTIONS="--import $PWD/scripts/lane2/use-system-chromium.mjs" node scripts/
   as batch 15 while it waits.
 - Batch 17 (hourly round): one post, how often Americans move (Census table A-1).
   Columns in its hero are survey years; the 1970s gap years are simply absent.
+- Batch 18 (hourly round): one post, business applications (Census BFS).
+  Annual totals are sums of unadjusted months.
 - Before each batch: merge `master` and read `docs/fact-check-log.md` (lane 3).
