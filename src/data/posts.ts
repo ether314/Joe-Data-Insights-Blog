@@ -11503,158 +11503,93 @@ All reserve levels, trust fund ratios, depletion years, and payable percentages 
   {
     id: "goldman-sachs-ai-capex",
     slug: "goldman-sachs-ai-capex-chips-data-centers-2027-2028",
-    title: "Charted: Goldman Sachs Puts 2027 AI Capex at $961B — Chips and Data Centers",
+    title: "Charted: A Goldman Sachs Scenario Puts AI Spending at $1 Trillion in 2027",
     excerpt:
-      "Goldman's Tracking Trillions model: $661B on compute and $300B on data centers in 2027, rising to $808B and $353B in 2028. A scenario framework — not a forecast — but the clearest public split of the AI build-out.",
-    content: `## The direct answer from Goldman
+      "The baseline has $661 billion for computing hardware, $300 billion for data centers and $50 billion for power in 2027. It is a scenario, not a forecast.",
+    content: `In April 2026 the Goldman Sachs Global Institute published a baseline scenario with **$961 billion** of spending on computing hardware and data centers in 2027, and **$1,011 billion** including power.
 
-Goldman Sachs Global Institute published the most detailed public breakdown of global AI infrastructure spending in **[Tracking Trillions: The Assumptions Shaping the Scale of the AI Build-Out](https://www.goldmansachs.com/insights/articles/tracking-trillions-the-assumptions-shaping-scale-of-the-ai-build-out)** (April 2026, authors George Lee and Lucas Greenbaum).
+It is a scenario, not a forecast, and the authors say it is not a product of Goldman Sachs Global Investment Research.
 
-The interactive chart above maps their baseline scenario model. For the years most investors ask about:
+## The baseline, 2026 to 2031
 
-| Year | Compute / chips | Data centers | Chips + DC | Total incl. power |
-|------|-----------------|--------------|------------|-------------------|
-| **2027** | **$661B** | **$300B** | **$961B** | **$1,011B** |
-| **2028** | **$808B** | **$353B** | **$1,161B** | **$1,220B** |
+| US$ billion | Compute | Data centers | Power | Total |
+| --- | ---: | ---: | ---: | ---: |
+| 2026 | 494 | 232 | 39 | 765 |
+| 2027 | 661 | 300 | 50 | 1,011 |
+| 2028 | 808 | 353 | 59 | 1,220 |
+| 2029 | 934 | 393 | 65 | 1,392 |
+| 2030 | 1,073 | 433 | 72 | 1,579 |
+| 2031 | 1,127 | 436 | 73 | 1,636 |
 
-"Compute" is accelerators and systems (GPUs and ASICs including node costs) — the closest line to **chips**. "Data centers" is shell, cooling, and fit-out at a baseline **$15M per MW**. Power generation is reported separately and remains small relative to the other two layers.
+Over the six years the total is **$7.6 trillion**. Figures are rounded, so a row may not add up exactly.
 
-## Not a forecast — read the disclaimer first
+"Compute" means processors and the systems built around them. "Data centers" means the buildings, cooling and fit-out.
 
-Goldman is explicit that this is **not a house forecast**. The report describes itself as a *scenario-based framework* to explore how infrastructure assumptions affect aggregate capital requirements. The disclaimer states it was prepared by the **Goldman Sachs Global Institute** and **is not a product of Goldman Sachs Global Investment Research**.
+## The cost of a data center changes the answer
 
-That distinction matters because a different Goldman number circulates constantly: **~$1.14 trillion in hyperscaler capex for 2027** (Investment Research base case, strategist Ryan Hammond, June 2026). That figure is **narrower** — hyperscaler spending only, not all-in global AI infrastructure. Street consensus on hyperscaler capex sits near **$920B**. Do not mix the scopes.
+The baseline assumes $15 million per megawatt (MW). The report shows what other costs would mean for the data center line.
 
-## What drives the data center line
+| Cost assumption | 2027, US$ billion | 2028, US$ billion |
+| --- | ---: | ---: |
+| $11M per MW | 220 | 259 |
+| $13M per MW | 260 | 306 |
+| $15M per MW | 300 | 353 |
+| $17M per MW | 340 | 400 |
+| $19M per MW | 380 | 447 |
 
-The data center capex figure is the most assumption-sensitive piece. Goldman's baseline uses **$15M/MW**. Legacy hyperscale cloud was built around **$10M/MW**; next-generation AI facilities are running **$15–20M/MW** with upside as density and redundancy rise.
+Other baseline assumptions include a 75% NVIDIA share of compute spending.
 
-At **$11M/MW**, 2027 data center capex drops to **$220B** and 2028 to **$259B**. At **$19M/MW**, those rise to **$380B** and **$447B**. The compute line is unchanged — only the facility cost assumption moves.
+## Source
 
-## Cumulative build-out: $7.6 trillion
+George Lee and Lucas Greenbaum, [Tracking Trillions: The Assumptions Shaping the Scale of the AI Build-Out](https://www.goldmansachs.com/insights/articles/tracking-trillions-the-assumptions-shaping-scale-of-the-ai-build-out), Goldman Sachs Global Institute, April 2026.
 
-Across **2026–2031**, the baseline model totals:
-
-- **$5.1T** compute
-- **$2.1T** data centers
-- **$358B** power
-- **$7.6T** all-in
-
-Compute alone crosses **$1T annually by 2030** ($1,073B) in the baseline path.
-
-## Chip stack: top-down model vs bottom-up checks
-
-Tracking Trillions does **not** roll compute into a single semiconductor industry revenue forecast. Global Institute builds the **$661B / $808B** compute lines top-down from accelerator shipments; equity research sizes suppliers separately. Those bottom-up figures — Broadcom AI silicon, HBM, MediaTek ASICs, TSMC capex — are in the **chip & component table** in the chart above, not in the main scenario model.
-
-Worth noting outside that table: Goldman **raised its 2027 HBM market estimate from $75B to $116B**, a signal that memory is tightening faster than earlier assumptions.
-
-## What actually moves the total
-
-Goldman ranks four assumptions as decisive:
-
-1. **Economic useful life of AI silicon** — does not change annual compute capex but swings implied depreciation by hundreds of billions
-2. **Data center cost per MW** — the biggest lever on the facility line
-3. **Chip and architecture mix**
-4. **Elongation from power, labor, and equipment bottlenecks**
-
-It argues three widely debated factors — training vs inference mix, per-chip memory growth, and behind-the-meter vs grid power — affect returns and value distribution but **do not materially change aggregate capital required**.
-
-## Methodology
-
-All figures from Goldman Sachs Global Institute, **Tracking Trillions** (April 2026). Baseline assumptions: NVIDIA forward data center revenue estimates (March 3, 2026), 75% NVIDIA share of compute, VR200 at $80.5K/GPU and 3,000W, $15M/MW data center cost, $2,500/kW new power, PUE 1.2, 15–30% brownfield space exclusion rising through 2031. Hyperscaler cross-check figures from GS Investment Research via public reporting, June 2026. Chip/component rows in the dashboard from GS equity research (Broadcom, MediaTek, TSMC) and Lee/Schneider memory research, 2026.
-
-**Primary source:** [Tracking Trillions: The Assumptions Shaping the Scale of the AI Build-Out](https://www.goldmansachs.com/insights/articles/tracking-trillions-the-assumptions-shaping-scale-of-the-ai-build-out)`,
+**Corrected December 23, 2026:** we removed a table of supplier estimates and a comparison with other forecasts that we could not check.`,
     category: "Technology",
-    imageUrl: "/images/technology-goldman-sachs-ai-capex-hero.png",
+    imageUrl: "/images/technology-goldman-sachs-ai-capex-chips-data-centers-2027-2028-v2-hero.png",
     imageAlt:
-      "Goldman Sachs AI capex forecast 2027 2028 — stacked bar chart of compute chips and data center spending on dark navy background",
+      "Stacked scenario of AI spending on compute, data centers and power",
     publishedAt: "2026-07-28T22:30:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
-    visualization: "goldman-sachs-ai-capex",
-    layout: "canvas",
+    visualization: "goldman-sachs-ai-capex",
   },
   {
     id: "last-mile-delivery-robotics",
     slug: "global-last-mile-delivery-robotics-2026",
-    title: "Charted: 60,000 Delivery Robots — and China Owns 88% of Them",
+    title: "Charted: Two Companies Run Nine in Ten of China's Driverless Delivery Vehicles",
     excerpt:
-      "Neolix and Zelos operate 45,000 road-legal robovans while Starship, Serve, and Coco fight over 7,500 sidewalk bots. The global last-mile robotics race looks nothing like Western headlines suggest.",
-    content: `## Two industries, one label
+      "Zelos had 25,000 and Neolix 17,000 of about 47,000 vehicles in the first quarter of 2026.",
+    content: `China had about **47,000** driverless delivery vehicles in the first quarter of 2026, up from around 10,000 in 2024. **Two companies** accounted for nine in ten of them.
 
-Western coverage frames last-mile delivery robotics as a race between **Starship**, **Serve Robotics**, and **Coco** — each operating 1,000–3,000 sidewalk bots in US and European cities. That story is real, but it describes a **rounding error** in the global fleet.
+## Who runs them
 
-The interactive chart above tracks **12 operators** with disclosed fleet counts totaling **~60,600 vehicles** as of July 2026. **Chinese robovans** — road-legal vans carrying 200–500 kg for parcel carriers — account for **~53,000 units (88%)**. The entire sidewalk-class fleet worldwide is **~7,600**.
+| Company | Vehicles in operation | Share, % |
+| --- | ---: | ---: |
+| Zelos | 25,000 | 53.2 |
+| Neolix | 17,000 | 36.2 |
+| All others | about 5,000 | 10.6 |
 
-**Neolix** alone fields **25,000+ vehicles** across 300 cities. **Zelos** (merged with Alibaba's Cainiao AV unit in January 2026) operates **20,000+**. Together they outnumber every Western sidewalk operator combined by roughly **six to one**.
+The figures for all others are what remains after subtracting the two leaders.
 
-## Why China chose a bigger vehicle
+## How fast it grew
 
-The Chinese winners skipped the sidewalk entirely. Instead of 10 kg of takeout for consumers, they built **road-legal vans** for **B2B parcel contracts** with SF Express, China Post, JD Logistics, and DiDi Freight.
+The fleet was more than four times larger than in 2024. More than 100 cities allowed these vehicles on public roads. Soochow Securities, a Chinese brokerage, projected more than 100,000 by the end of 2026. That is a projection, not a count.
 
-That choice changes the economics:
+These are road vehicles. They are not the small sidewalk robots used in some U.S. cities, and we found no count that puts the two on the same basis.
 
-- **Route density** — one van replaces dozens of sidewalk trips
-- **Revenue per vehicle** — B2B parcel fees dwarf per-delivery food commissions
-- **Regulatory path** — ~300 Chinese cities had unmanned-vehicle frameworks by February 2026
+## Source
 
-Neolix reported **~$140M revenue** in FY2025 and monthly profitability in H1'25. Zelos signed a **7,000-unit order** with China Post. Serve Robotics — the only listed Western pure-play — guided **$26M revenue** on **~2,000 deployed bots**.
+China Daily, [report citing the China Communications and Transportation Association](https://global.chinadaily.com.cn/a/202606/15/WS6a2f5a94a310986e2b45ff05.html), June 15, 2026.
 
-## The Western sidewalk story
-
-Sidewalk-class operators are not idle. **Starship** claims **3,000+ robots** across 300 service areas and says it is profitable. **Serve** is public on Nasdaq (SERV) with **812 daily-active robots** averaging Q1 2026. **Coco** targets **10,000 units** with a **1,000/month production** goal after an **$80M round** in June 2025.
-
-But capital markets have soured. Serve fell from an **$18.64** 52-week high to roughly **$4.81** — a **~$372M market cap** — even as revenue grew **578% year over year**. Investors price the gap between fleet size and revenue: roughly **$13,000 annual revenue per robot**.
-
-## Platforms hold the leverage
-
-Almost no Western operator owns its customer. **Uber Eats** runs Serve, Coco, Cartken, Avride, and historically Nuro. **DoorDash** runs both Coco and Serve. Multi-sourcing is deliberate — it caps per-order pricing and means **no robot vendor can hold a platform hostage**.
-
-Barclays sizes the profit unlocked for delivery platforms at roughly **$16B per year**. ABI Research puts robotic last-mile **revenue** at only **~$260M in 2025** growing to **$1.74B by 2032**. The value accrues to platforms, not robot builders.
-
-## Consolidation and the graveyard
-
-The sector is consolidating fast:
-
-- **Alibaba's Cainiao** folded its AV unit into **Zelos** (Jan 2026)
-- **Amazon** bought **RIVR** (Mar 2026), re-entering delivery robotics 3.5 years after killing Scout
-- **Serve** acquired **Vayu Robotics** and **Diligent Robotics** (hospital bots)
-- **Grab** bought **Infermove/Carri** for Singapore's Punggol testbed (late 2026)
-
-**23 companies** that appear on "top robotics startup" lists are now **acquired, dead, or repositioned** — including programs from **Amazon, FedEx, Waymo, and Alibaba**. Sidewalk-robot VC funding collapsed from **~$1.09B in 2021** to **~$86M in 2025** (Tracxn).
-
-## Where robots actually deploy
-
-City-level counts are rarely published. The best-documented deployments:
-
-| City | Robots | Operators |
-|------|--------|-----------|
-| Qingdao | 1,200 | Neolix |
-| Los Angeles | 800 | Serve, Coco |
-| Shenzhen | 432 | Neolix, MINIEYE, White Rhino |
-| Abu Dhabi | ~300 | Neolix, Zelos |
-| Tokyo | 24 | Rakuten, Panasonic, LOMBY |
-
-Japan remains **demo-scale** — Rakuten's **10 robots** in Chuo Ward is the largest disclosed fleet. Korea is the only APAC market outside China with genuine commercial consumer robot delivery via **Yogiyo/Neubility** and **Baemin/Dilly**.
-
-## What to watch
-
-- **Neolix HK IPO** — targeting 2026 at a **$10–15B** analyst corridor
-- **Serve unit economics** — can revenue per robot close the gap with Chinese robovans?
-- **Chicago pilot expiry** — May 2027; one alderman froze expansion after **83.7%** ward opposition
-- **UK legislation** — Starship says it would place **10,000+ robots** and build a UK factory if pavement law is clarified
-- **Grab/Carri Singapore testbed** — eight-operator government program launching late 2026
-
-## Methodology
-
-Fleet counts from company press releases, SEC filings (Serve), Estonian Business Register (Starship subsidiary), and trade press (Caixin, 36Kr, SCMP, TechCrunch) as of **28 July 2026**. Sidewalk class = 10–30 kg PDDs; robovan class = 200–500 kg road-legal vehicles. Drone delivery and indoor-only robots excluded. City counts mix disclosed figures and allocations from company totals (±40% where estimated). Revenue in USD; Chinese figures converted at approximate prevailing rates where cited in RMB.`,
+**Rewritten December 23, 2026:** an earlier version gave a worldwide total and company fleets that we could not trace to a source, and that did not agree with the national figure.`,
     category: "Technology",
-    imageUrl: "/images/technology-last-mile-delivery-robotics-hero.png",
+    imageUrl: "/images/technology-global-last-mile-delivery-robotics-2026-v2-hero.png",
     imageAlt:
-      "Global last-mile delivery robotics fleet comparison — Chinese robovans dwarf Western sidewalk robots on a dark navy data visualization",
+      "Bar chart of driverless delivery vehicles in China by company",
     publishedAt: "2026-07-28T20:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
-    visualization: "last-mile-delivery-robotics",
-    layout: "canvas",
+    visualization: "last-mile-delivery-robotics",
   },
   {
     id: "china-fiscal-revenue",
@@ -11772,228 +11707,101 @@ Leadership roster compiled from CRS IF12505 (Apr 2026), 20th Central Committee p
   {
     id: "ai-data-centers",
     slug: "global-ai-data-center-build-tracker",
-    title: "Mapped: The Global AI Data Center Boom — 107 Megaprojects Racing for Power",
-    excerpt:
-      "Stargate, Meta Hyperion, xAI Colossus, and 100+ more — every major AI data center build tracked by site, country, cost, IT load, and completion timeline.",
-    content: `## The terawatt arms race
-
-Hyperscalers and neoclouds are building AI infrastructure faster than the grid can keep up. OpenAI's **Stargate** program alone spans multiple gigawatt-scale campuses across Texas, Michigan, and the UAE. Meta is planning **5 GW at Hyperion** in Louisiana. xAI's **Colossus** campuses in Memphis and Mississippi are already live while Colossus 3 ramps in 2026.
-
-The interactive tracker above maps **107 publicly announced AI-focused sites** across seven regions — from 38 MW in Lagos to 15 GW in China's national AI grid program. Filter by region and status, sort by IT load or estimated cost, and explore regional share in the charts.
-
-## North America dominates planned load
-
-The US and Canada account for the bulk of tracked megawatt capacity: Stargate, Fairwater, Project Rainier, Meta Prometheus/Hyperion, CoreWeave, Crusoe, and dozens of greenfield gigasites in Wyoming, Utah, and Indiana. BloombergNEF counted **~16 GW under construction in the US alone** as of late 2025 — this tracker captures the named projects driving that figure.
-
-## Power is the product
-
-Annual energy in the table assumes **90% capacity factor** on disclosed IT load (MW × 8,760 hours × 0.9). A single 1 GW campus can draw nearly **8 TWh per year** — comparable to a small country's electricity consumption. That is why developers are signing nuclear PPAs, building behind-the-meter gas, and siting in Malaysia, India, and Poland where grid queues are shorter.
-
-## Cost estimates are messy
-
-Disclosed capex ranges from **$720M** (Ascenty São Paulo) to **$400B** (Stargate program-level). Many rows show "Part of …" or "Undisclosed" because hyperscalers bundle shell, power, and GPU fit-out differently. The cost rollup chart sums only rows with parseable dollar figures — umbrella programs are excluded to avoid double counting.
-
-## What to watch
-
-- **2026 completions:** Stargate Abilene, Fairwater Wisconsin, AWS Rainier phases, and dozens of neocloud halls targeting H2 2026
-- **Grid bottlenecks:** Tokyo and Seoul queues stretch 7–10 years — pushing builds to Southeast Asia and the Middle East
-- **China's parallel build:** NDRC's **$295B** national AI infrastructure program targets 15 GW across Guizhou, Inner Mongolia, and Ningxia hubs
-
-## Methodology
-
-Site list compiled from public announcements, SEC filings, press releases, and industry trackers (BNEF, McKinsey/JLL) as of **June 2026**. IT load figures reflect developer-disclosed peak capacity, not always energization dates. Status: Operational, Partially Live, Under Construction, or Planned. This is not exhaustive of every colocation or enterprise facility globally.`,
+    title: "Withdrawn: AI data center tracker",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
+    content: "",
     category: "Technology",
-    imageUrl: "/images/technology-ai-data-centers-hero.png",
-    imageAlt: "107 AI megaprojects — the global race for terawatts of data center power",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-07-05T23:30:00Z",
-    featured: true,
-    visualization: "ai-data-centers",
-    layout: "canvas",
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "No site in the tracker had a source link, some capacity was counted twice, and the totals could not be traced.",
+    },
   },
   {
     id: "ai-packaging-bottleneck",
     slug: "ai-gpu-packaging-memory-bottleneck-2025",
-    title: "Charted: The Real AI GPU Bottleneck — HBM Memory & CoWoS Packaging, Not 3nm Fabs",
+    title: "Charted: AI's Memory and Packaging Supply Runs Through Very Few Firms",
     excerpt:
-      "TSMC CoWoS is sold out through 2026 while HBM hits $46.7B — SK hynix, Amkor, and OSAT partners matter more than another fab line. 27 sourced supply-chain records across capacity, demand, and allocation.",
-    content: `## The bottleneck moved downstream
+      "Three companies make high-bandwidth memory, with SK hynix forecast at 52.3% of the market in 2025.",
+    content: `AI processors need two things that few firms can supply: high-bandwidth memory (HBM) and advanced packaging that joins the memory to the processor. For 2025, the research firm TrendForce forecast that **SK hynix** would hold **52.3%** of the HBM market.
 
-Headlines still obsess over **3nm and 2nm wafer capacity** at TSMC and Samsung. But in 2025 the binding constraint on AI accelerator shipments shifted to **two packaging layers**: **High Bandwidth Memory (HBM)** stacked beside the GPU die, and **CoWoS** (Chip-on-Wafer-on-Substrate) — the only production-proven 2.5D integration technology that wires them together.
+## Memory
 
-TSMC Chairman C.C. Wei said CoWoS was **sold out through 2025 and into 2026**. Every NVIDIA Blackwell, AMD MI300, and Google TPU needs both a CoWoS slot and an HBM allocation. Without both, a finished AI GPU cannot ship — no matter how many front-end wafers exist.
+| HBM market share, 2025 forecast | Share, % |
+| --- | ---: |
+| SK hynix | 52.3 |
+| Samsung | 28.7 |
+| Micron | 19.0 |
 
-The interactive chart above tracks **27 sourced supply-chain records** across HBM vendors, CoWoS capacity, customer allocations, and OSAT outsourcing.
+These were forecasts made in August 2025, not final results. TrendForce put Samsung's share the year before at 41%.
 
-## HBM: a $46.7B market sold out
+One customer provided about 27% of SK hynix's total revenue in the first half of 2025. The company did not name it; industry sources pointed to NVIDIA.
 
-TrendForce projects the global HBM market reaches **$46.7 billion in 2025** — up **156%** from $18.2B in 2024. HBM will account for **34% of total DRAM revenue** and **85% of HBM shipments will be HBM3E**, driven by NVIDIA Blackwell.
+## Packaging
 
-The supplier hierarchy is stark:
+TSMC's main packaging method for AI chips is called CoWoS. In June 2026, TrendForce relayed a Taiwanese newspaper report that demand exceeded supply by about **20%**, and that the gap could narrow to about **10%** by the end of 2026.
 
-- **SK hynix — 52.3%** HBM market share (TrendForce, Aug 2025); sold out for 2025, taking 2026 orders
-- **Samsung — 28.7%**; down from 41% as 12-hi HBM3E NVIDIA verification lagged
-- **Micron — 19.0%**; ramping Idaho and Malaysia lines toward 20–25% share
+The same report said TSMC's monthly capacity could reach 120,000 to 140,000 wafers in 2026, with another 50,000 to 60,000 from other packaging firms. These are analysts' estimates.
 
-NVIDIA alone drove an estimated **27% of SK hynix total revenue** in 1H25 — more than any other customer in the company's history. BofA forecasts HBM TAM reaches **$54.6B in 2026** (+58% YoY).
+## Sources
 
-## CoWoS: capacity doubles, demand triples
+TrendForce, [HBM shares and SK hynix's largest customer](https://www.trendforce.com/news/2025/08/18/news-nvidia-reportedly-drives-27-of-sk-hynix-revenue-in-1h25-cementing-ai-chip-partnership), August 2025, and [the CoWoS supply gap](https://www.trendforce.com/news/2026/06/15/news-tsmc-cowos-supply-demand-gap-reportedly-seen-narrowing-from-20-to-10-by-end-2026-as-capacity-expands), June 2026.
 
-TSMC expanded CoWoS from roughly **37,500 wpm at end-2024** to a target of **75,000 wpm by end-2025** — nearly doubling output via AP8 (ex-Innolux) and Taichung lines. The 2026 target: **120,000–130,000 wpm**.
-
-Yet demand outruns supply:
-
-| Year | CoWoS demand | TSMC capacity (annualized) |
-|------|-------------|---------------------------|
-| 2024 | ~370K wafers | ~450K wafers |
-| 2025 | ~670K wafers | ~900K wafers |
-| 2026 | ~1.0M wafers | ~1.5M wafers (target) |
-
-Even at the 2026 capacity target, lines stay **fully booked** with **52–78 week lead times**. Capacity growth ≠ availability when demand grows faster.
-
-## Who gets the slots?
-
-**NVIDIA** dominates allocation: an estimated **400,000 CoWoS wafers in 2025** (~60% of TSMC output), rising to **700,000 in 2026** as Blackwell Ultra and Vera Rubin ramp. The remainder is split among AMD (~55K), Google (~80K rising to 240K target), Broadcom custom ASICs (~40K), and Marvell.
-
-Google's TPU v7 push illustrates the squeeze: target demand of **240,000 wafers in 2026**, but GlobalSemiResearch estimates TSMC can deliver only **150,000–180,000** — enough for ~3.2M TPUs against a ~6M unit goal.
-
-## OSAT: TSMC's relief valve
-
-TSMC is outsourcing a growing share of CoWoS workload to OSAT partners:
-
-- **Amkor — 180,000–190,000 wafers/yr** (2026), Arizona and Vietnam
-- **SPIL/ASE — 60,000–80,000 wafers/yr** (2026), Taiwan
-- **Combined OSAT — 240,000–270,000 wafers/yr**
-
-NVIDIA reportedly outsources **50% of CoWoS in 2025** and **70–80% in 2026** as CoWoS-L complexity rises. OSAT is not a full substitute — TSMC retains CoWoS-L with silicon bridge interposers — but it relieves CoWoS-S substrate bottlenecks.
-
-## Why this is not a fab problem
-
-Leading-edge **N2 and A16 nodes** at TSMC are also tight, but the queue mechanics differ. Fab capacity expands on predictable cadences; CoWoS requires **specialized cleanroom bays, interposer fabs, and substrate supply chains** that cannot be cloned in 12 months. HBM needs **TSV drilling, stacking, and logic-die proximity** that conventional DRAM lines cannot produce.
-
-The compound constraint: a single B200 module needs **~192GB HBM3E** (8 stacks × 24GB) **and** a CoWoS-L package **and** a reticle-limited 4NP logic die. Missing any one component zeros the shipment.
-
-## What to watch in 2025–2026
-
-- **HBM4 qualification** for NVIDIA Vera Rubin — SK hynix and Samsung both qualified by mid-2026
-- **CoWoS-L to CoPoS transition** — TSMC's next-gen panel-level packaging for 2027+
-- **Amkor Arizona ramp** — first major US advanced-packaging volume for AI chips
-- **Samsung HBM recovery** — whether 12-hi HBM3E share recovers or Micron takes slot 3 permanently
-- **Custom ASIC HBM demand** — Goldman projects +82% YoY for ASIC-attached HBM, diversifying beyond NVIDIA
-- **CoWoS pricing** — packaging BOM reportedly +20% on AI accelerator builds in 2026
-
-## Methodology
-
-Supply-chain records compiled from **TrendForce** (HBM market sizing, supplier share, CoWoS capacity), **TSMC investor disclosures** (C.C. Wei, Jun He), **SK hynix** investor materials, **Silicon Analysts** CoWoS capacity tracker, and **GlobalSemiResearch** customer allocation estimates. Primary data year **2025**; 2026 figures are publicly sourced forecasts and capacity targets, not realized output. CoWoS capacity in wafer starts per month (wpm); annual demand in wafers per year. HBM market share figures are TrendForce revenue-based estimates (Aug 2025). OSAT outsourcing figures trace to GlobalSemiResearch sell-side models — medium confidence, single-source. This dataset tracks the packaging/memory bottleneck specifically; it does not include leading-edge fab utilization or substrate (ABF) supply, which are separate constraints.`,
+**Corrected December 23, 2026:** an earlier version presented forecasts as results, said CoWoS demand had tripled although its own table did not show that, and included market sizes we could not trace.`,
     category: "Technology",
-    imageUrl: "/images/technology-ai-packaging-bottleneck-hero.png",
+    imageUrl: "/images/technology-ai-gpu-packaging-memory-bottleneck-2025-v2-hero.png",
     imageAlt:
-      "HBM memory stacks and CoWoS packaging wafer — the binding AI GPU supply-chain bottleneck beyond 3nm fabs",
+      "Bar chart of high-bandwidth memory market share by company",
     publishedAt: "2026-07-11T00:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
-    visualization: "ai-packaging-bottleneck",
-    layout: "canvas",
+    visualization: "ai-packaging-bottleneck",
   },
   {
     id: "ai-token-consumption",
     slug: "major-ai-brands-token-consumption-2022-2026",
     title:
-      "Charted: Chinese Models Now Process More AI Tokens Than American Ones (Updated November 2026)",
+      "Charted: Google's Model APIs Went From 7 Billion to 32 Billion Tokens a Minute",
     excerpt:
-      "19 providers, 836 records, refreshed November 16. China's national count now tops 500 trillion tokens a day, Google's API is running at about 46 trillion tokens a day, and the gap between what companies claim and what the market pays for is still the real story.",
-    content: `## November 2026 update: what changed since June
+      "Direct API use of Google's own models rose more than fourfold in a year, according to its quarterly statements.",
+    content: `Google says customers using its own models through its programming interfaces (APIs) now send and receive **nearly 32 billion tokens per minute**. A year earlier the figure was 7 billion.
 
-This piece was first published on July 10 and refreshed on November 16 with every new disclosure we could verify. The model below still ends in June 2026: apart from Google, no provider has published a comparable figure since, and extrapolating the other eighteen would mean inventing data. The new evidence sits on top of it instead.
+A token is a small piece of text, often part of a word. It is how AI services measure use.
 
-- **China's national count now tops 500 trillion tokens a day.** It was reported as of June 2026 ([TechNode](https://technode.com/2026/08/28/chinas-daily-ai-token-usage-tops-500-trillion-as-compute-demand-grows/), citing CCTV) and repeated in October by Tencent Cloud's Dowson Tong, who dated it to July. The March figure was 140 trillion a day. That is a 3.6x jump in one quarter, faster than any single provider disclosed, and the counting rules are unpublished. It does soften the puzzle below: ByteDance's 180 trillion a day is now about 36% of the national figure instead of exceeding it.
-- **Google's API is running at about 46 trillion tokens a day.** Alphabet's [Q3 call](https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/) on October 28 put first-party model APIs at roughly 46 trillion tokens a day (Google quotes the meter per minute; this is the same rate over a day): up 40% in a quarter and more than 4x in a year.
-- **Most labs stayed quiet.** ByteDance's newest figure is still June's 180 trillion a day. OpenAI's DevDay and Alibaba's Apsara conference produced no new throughput number in the coverage we reviewed.
+## Five quarters
 
-## The blind spot in every Western token chart
+| Reported with results for | Tokens per minute | Google's wording |
+| --- | ---: | ---: |
+| Q3 2025 | 7 billion | 7 billion |
+| Q4 2025 | 10 billion | over 10 billion |
+| Q1 2026 | 16 billion | more than 16 billion |
+| Q2 2026 | 22 billion | approximately 22 billion |
+| Q3 2026 | 32 billion | nearly 32 billion |
 
-Tokens are the atomic unit of AI economics — they drive inference cost, API pricing, and data center power draw. Almost no lab publishes a clean "tokens processed" figure, so most public estimates are built from whatever US companies happen to mention on stage.
+At the latest rate, that is roughly 46 trillion tokens a day.
 
-That produces a badly distorted picture. An earlier version of this dataset tracked eight American and Canadian brands and put global volume near 127 trillion tokens a day. **It was missing the single largest token processor on earth, and eight more Chinese providers behind it.**
+## What this leaves out
 
-The rebuilt dashboard above tracks **836 records** across **19 providers** — ten Chinese, seven American, plus Mistral and Cohere — from November 2022 through June 2026. Rows sitting on a published figure are flagged **disclosed**; the rest are interpolated between anchors.
+This is one company and one channel: direct API use of Google's own models. It does not include Google's consumer products. Google has also reported a much larger total across all its services, on a different basis, so the two should not be mixed.
 
-## The numbers do not reconcile, and that is the story
+We do not compare companies. Others publish figures on different bases, or none at all.
 
-China's National Data Administration said the **entire country** processed 140 trillion tokens a day in March 2026. Three months later ByteDance said **one of its model families** does 180 trillion a day. Both could not be true on a common basis, and then the national figure was restated at more than 500 trillion a day, a 3.6x jump in a quarter that no provider's disclosures explain. The arithmetic now works; the definitions still do not, because nobody publishes counting rules.
+## Sources
 
-At Volcano Engine's FORCE conference in June 2026, president Tan Dai disclosed that the **Doubao model family processes over 180 trillion tokens per day** — 1,500x its May 2024 launch volume of 120 billion a day. ByteDance has published a figure at nearly every FORCE conference since December 2024, which makes it the fullest public series of any provider on earth:
+Chief executive's remarks on Alphabet results: [Q3 2025](https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2025/), [Q4 2025](https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q4-2025/), [Q1 2026](https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q1-2026/), [Q2 2026](https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q2-2026/) and [Q3 2026](https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/).
 
-| Date | Tokens per day | Multiple of launch |
-|------|----------------|--------------------|
-| May 2024 (launch) | 120B | 1x |
-| Dec 2024 | 4T | 33x |
-| Mar 2025 | 12.7T | 106x |
-| Sep 2025 | 30T | 250x |
-| Dec 2025 | 50T | 417x |
-| Mar 2026 | 120T | 1,000x |
-| **Jun 2026** | **180T** | **1,500x** |
-
-Tan Dai also confirmed the crucial caveat himself: the figure **"includes both internal and external use, as well as usage within the Doubao App itself."** It is a company-wide inference meter, not a sales figure.
-
-That makes it comparable to exactly one Western number. Google disclosed about **107 trillion tokens per day** at I/O 2026 — also all-surfaces, spanning Search, YouTube, Workspace and Gemini — up almost 7x from roughly 16 trillion a day a year earlier. OpenAI and Anthropic disclose nothing at all; OpenAI's only public throughput figure is about **22 trillion API tokens per day** as of March 2026 (OpenAI quotes the meter per minute).
-
-Doubao's claim exceeding Google's, on a far smaller user base, should not be read as a clean result. ByteDance credits AI **video generation** for much of the growth, and video tokenizes into enormous counts. The company has not published its counting rules.
-
-## What the market actually pays for
-
-Set the headline claims aside and look at what customers buy. IDC measures public-cloud model services sold to **external customers only**, explicitly excluding first-party calls from Douyin, the Doubao app and Jimeng. On that basis China averaged about **5.3 trillion tokens a day** across 2025, against headline claims 10 to 20 times larger.
-
-The revenue attached to that volume is the most striking number in the dataset. China's entire public-cloud model market earned **RMB 3.07 billion (~$430 million)** in 2025. That works out to roughly **22 cents per million tokens**, blended nationwide.
-
-A useful rule of thumb: **divide Chinese headline figures by five to ten** to approximate commercially-served tokens.
-
-## Why Chinese volume runs so high
-
-Price helped Chinese labs win developers, but that edge is eroding.
-
-**But the "China is cheap" story is inverting, and almost nobody has written it.** Zhipu raised API prices **83%** cumulatively and still reports customers queuing. Alibaba told analysts its "ability to supply this demand is not able to keep up" and expects to **raise** prices while costs fall. Kimi K3 launched in July 2026 at premium pricing rather than undercutting. Alibaba Cloud raised AI compute prices up to 34% in March 2026. The 2024–25 price war is over; the binding constraint has moved from demand to supply.
-
-Two structural factors still amplify Chinese volume. **Open weights** mean DeepSeek, Qwen and GLM run on hardware their authors do not own and cannot meter — Qwen passed **1 billion cumulative Hugging Face downloads** in January 2026, overtaking Llama, with 200,000+ derivative models. Every Chinese token figure is therefore a floor. And **agentic workloads** multiply consumption: the open-source agent framework OpenClaw, which spread across every Chinese cloud in weeks from February 2026, can burn 200,000 tokens in a single session.
-
-## The official Chinese numbers
-
-China is the only country publishing an official national series:
-
-- **Early 2024:** ~100 billion tokens/day
-- **June 2025:** over 30 trillion/day
-- **End 2025:** 100 trillion/day
-- **March 2026:** over 140 trillion/day
-- **Mid-2026:** over 500 trillion/day (reported as of June by state media; Tencent Cloud's Dowson Tong later dated it to July)
-
-Frost & Sullivan's enterprise study — which includes private and on-premises deployment — found corporate calls rising from 10.2T/day in H1 2025 to **37.0T/day in H2 2025**, with Alibaba Qwen at 32.1% share, Doubao at 21.3% and DeepSeek at 18.4%.
-
-Note that IDC and Frost & Sullivan rank different leaders and **both are correct**. IDC covers external public cloud only and puts Volcano Engine first at 49.5%. Frost & Sullivan includes private deployment, where open-weight Qwen dominates. The two share tables must never be combined.
-
-## Read these numbers carefully
-
-1. **Headline figures are company-wide meters, not sales.** ByteDance's own executives say so. Only ByteDance and Google publish on a comparable all-surfaces basis.
-2. **Summing providers no longer matches the national total in either direction.** Against March's 140 trillion a day the provider stack overshot, partly because open weights get re-served by third-party clouds and counted twice; against the 500 trillion a day reported for mid-2026 it falls about 24% short.
-3. **Chinese tokenization is a red herring.** Measured on identical meaning, Chinese needs only 8–12% more tokens on Chinese-native tokenizers. It explains almost none of the volume gap.
-4. **The unit itself is unstable.** Reasoning models emit far more tokens per answer than 2023-era chat, and agentic requests use roughly 15x more tokens than human chat. A meaningful part of the "1,000x growth" is redefinition, not usage.
-5. **A brief lead, then a durable one.** DeepSeek's R1 moment briefly put Chinese providers ahead in early 2025 before US providers regained the lead; the durable crossover in this dataset is January 2026.
-
-## What to watch
-
-- **Whether US labs start disclosing** — Google publishes throughput every quarter (about 46 trillion API tokens a day at Q3 2026); OpenAI and Anthropic still do not
-- **Huawei's memory supply** — DeepSeek has said further price cuts depend on Ascend 950 supernodes scaling. The real ceiling is CXMT's HBM stacking yield, not logic dies, which makes Chinese token prices a function of Chinese memory yield
-- **Whether rising prices slow adoption** — the switching argument weakens if the 30x spread compresses
-- **DeepSeek's shape** — its curve is non-monotonic, and charts drawing it as smooth exponential growth are wrong
-- **A standardized metric** — an audited "tokens served" definition would resolve most of the ambiguity here
-- **A definition for China's 500 trillion a day** — until the national count says what a "call" is, it cannot be reconciled with provider meters
-- **ByteDance's next disclosure** — its newest figure is still June's 180 trillion a day`,
+**Rewritten December 23, 2026:** an earlier version compared companies and countries using mostly estimated figures.`,
     category: "Technology",
-    imageUrl: "/images/technology-major-ai-brands-token-consumption-2022-2026-hero.png",
+    imageUrl: "/images/technology-major-ai-brands-token-consumption-2022-2026-v2-hero.png",
     imageAlt:
-      "Global AI token consumption 2022–2026 — Chinese providers led by ByteDance Doubao overtake US providers in token volume",
+      "Bar chart of tokens per minute through Google's model APIs by quarter",
     publishedAt: "2026-07-10T18:00:00Z",
     updatedAt: "2026-11-16T18:00:00Z",
     featured: true,
-    visualization: "ai-token-consumption",
-    layout: "canvas",
+    visualization: "ai-token-consumption",
   },
   {
     id: "deflationary-growth-2025",
@@ -12048,17 +11856,18 @@ Here is the punchline textbooks skip: in 2025, **deflation was not the villain �
   {
     id: "brokerage-bonuses",
     slug: "us-brokerage-fintech-investing-bonuses",
-    title: "US Finance Referral Programs — Master Table",
-    excerpt:
-      "663 referral programs across banks, credit cards, investing, crypto, lending, and more — who pays what, payout tiers, requirements, and annual cost.",
+    title: "Withdrawn: US finance referral programs",
+    excerpt: "This article has been withdrawn. Its claims could not be supported.",
     content: "",
     category: "Finance",
-    imageUrl: "/images/finance-referral-programs-hero.png",
-    imageAlt: "663 US finance referral programs — who pays you to refer friends",
+    imageUrl: "",
+    imageAlt: "",
     publishedAt: "2026-07-05T22:30:00Z",
-    featured: true,
-    visualization: "brokerage-bonuses",
-    layout: "fullscreen",
+    withdrawn: {
+      date: "2026-12-23",
+      reason:
+        "The table of 663 referral offers gave no source for any row, offers change often, and at least one we checked was wrong.",
+    },
   },
   {
     id: "subsidies-tariffs",

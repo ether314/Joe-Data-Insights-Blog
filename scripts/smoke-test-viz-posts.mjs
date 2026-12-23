@@ -690,11 +690,6 @@ const POSTS = [
     forbidden: "Loading interactive charts",
   },
   {
-    slug: "global-ai-data-center-build-tracker",
-    marker: "Tracked sites",
-    forbidden: "Loading interactive charts",
-  },
-  {
     slug: "china-us-india-gdp-30-years",
     marker: "The Great Divergence",
     forbidden: "Loading interactive charts",
@@ -702,11 +697,6 @@ const POSTS = [
   {
     slug: "us-industrial-subsidies-vs-tariffs-30-years",
     marker: "Total market support vs customs duties",
-    forbidden: "Loading interactive charts",
-  },
-  {
-    slug: "us-brokerage-fintech-investing-bonuses",
-    marker: "programs",
     forbidden: "Loading interactive charts",
   },
   {
@@ -726,12 +716,12 @@ const POSTS = [
   },
   {
     slug: "ai-gpu-packaging-memory-bottleneck-2025",
-    marker: "CoWoS packaging",
+    marker: "AI memory and packaging",
     forbidden: "Loading interactive charts",
   },
   {
     slug: "major-ai-brands-token-consumption-2022-2026",
-    marker: "June 2026 provider comparison",
+    marker: "Tokens through Google's model APIs",
     forbidden: "Loading interactive charts",
   },
   {
@@ -741,12 +731,12 @@ const POSTS = [
   },
   {
     slug: "global-last-mile-delivery-robotics-2026",
-    marker: "Fleet size by company",
+    marker: "China's driverless delivery vehicles",
     forbidden: "Loading interactive charts",
   },
   {
     slug: "goldman-sachs-ai-capex-chips-data-centers-2027-2028",
-    marker: "Baseline AI capex by layer",
+    marker: "A scenario for AI spending",
     forbidden: "Loading interactive charts",
   },
   {
