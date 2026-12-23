@@ -713,43 +713,8 @@ const POSTS = [
     forbidden: "Loading interactive charts",
   },
   {
-    slug: "ai-capex-spend-geography-2026q3",
-    marker: "AI capex & spend — geography lens",
-    forbidden: "Loading interactive charts",
-  },
-  {
-    slug: "ai-capex-spend-geography-2026",
-    marker: "AI capex & spend — geography lens",
-    forbidden: "Loading interactive charts",
-  },
-  {
-    slug: "ai-capex-spend-concentration-202608",
-    marker: "AI capex & spend — 202608 concentration lens",
-    forbidden: "Loading interactive charts",
-  },
-  {
-    slug: "ai-capex-spend-concentration-2026q3",
-    marker: "AI capex & spend — Q3 concentration lens",
-    forbidden: "Loading interactive charts",
-  },
-  {
-    slug: "ai-capex-spend-concentration-2026",
-    marker: "AI capex & spend — concentration lens",
-    forbidden: "Loading interactive charts",
-  },
-  {
-    slug: "ai-capex-spend-update-202608",
-    marker: "202608 vintage delta — mid-Q3",
-    forbidden: "Loading interactive charts",
-  },
-  {
     slug: "heavy-industrial-capacity-research-2026",
     marker: "Yards, dry docks, and the forge base",
-    forbidden: "Loading interactive charts",
-  },
-  {
-    slug: "ai-capex-spend-update-2026q3",
-    marker: "Q3 vintage delta — Aug post-Q2",
     forbidden: "Loading interactive charts",
   },
   {
@@ -760,11 +725,6 @@ const POSTS = [
   {
     slug: "commercial-aircraft-final-assembly-geography-2026",
     marker: "Assembly-line share by final-assembly site",
-    forbidden: "Loading interactive charts",
-  },
-  {
-    slug: "ai-capex-spend-update-2026",
-    marker: "Vintage delta — Jul research",
     forbidden: "Loading interactive charts",
   },
   {

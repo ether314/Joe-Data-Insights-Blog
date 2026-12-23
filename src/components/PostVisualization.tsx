@@ -632,21 +632,6 @@ const BankCommercialCreditResearchDashboard = dynamic(
   },
 );
 
-const AiCapexSpendUpdateDashboard = dynamic(
-  () =>
-    import("@/components/visualizations/AiCapexSpendUpdateDashboard").then(
-      (m) => m.AiCapexSpendUpdateDashboard,
-    ),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
 const CommercialAircraftFinalAssemblyGeography2026Dashboard = dynamic(
   () =>
     import(
@@ -677,116 +662,11 @@ const FiscalPlumbingResearchDashboard = dynamic(
   },
 );
 
-const AiCapexSpendUpdate2026q3Dashboard = dynamic(
-  () =>
-    import("@/components/visualizations/AiCapexSpendUpdate2026q3Dashboard").then(
-      (m) => m.AiCapexSpendUpdate2026q3Dashboard,
-    ),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
 const HeavyIndustrialCapacityResearch2026Dashboard = dynamic(
   () =>
     import(
       "@/components/visualizations/HeavyIndustrialCapacityResearch2026Dashboard"
     ).then((m) => m.HeavyIndustrialCapacityResearch2026Dashboard),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
-const AiCapexSpendUpdate202608Dashboard = dynamic(
-  () =>
-    import("@/components/visualizations/AiCapexSpendUpdate202608Dashboard").then(
-      (m) => m.AiCapexSpendUpdate202608Dashboard,
-    ),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
-const AiCapexSpendConcentrationDashboard = dynamic(
-  () =>
-    import("@/components/visualizations/AiCapexSpendConcentrationDashboard").then(
-      (m) => m.AiCapexSpendConcentrationDashboard,
-    ),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
-const AiCapexSpendConcentration2026q3Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/AiCapexSpendConcentration2026q3Dashboard"
-    ).then((m) => m.AiCapexSpendConcentration2026q3Dashboard),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
-const AiCapexSpendConcentration202608Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/AiCapexSpendConcentration202608Dashboard"
-    ).then((m) => m.AiCapexSpendConcentration202608Dashboard),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
-const AiCapexSpendGeography2026Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/AiCapexSpendGeography2026Dashboard"
-    ).then((m) => m.AiCapexSpendGeography2026Dashboard),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
-  },
-);
-
-const AiCapexSpendGeography2026q3Dashboard = dynamic(
-  () =>
-    import(
-      "@/components/visualizations/AiCapexSpendGeography2026q3Dashboard"
-    ).then((m) => m.AiCapexSpendGeography2026q3Dashboard),
   {
     ssr: false,
     loading: () => (
@@ -3126,10 +3006,6 @@ export function PostVisualization({
     return <BankCommercialCreditResearchDashboard />;
   }
 
-  if (type === "ai-capex-spend-update-2026") {
-    return <AiCapexSpendUpdateDashboard />;
-  }
-
   if (type === "commercial-aircraft-final-assembly-geography-2026") {
     return <CommercialAircraftFinalAssemblyGeography2026Dashboard />;
   }
@@ -3138,36 +3014,8 @@ export function PostVisualization({
     return <FiscalPlumbingResearchDashboard />;
   }
 
-  if (type === "ai-capex-spend-update-2026q3") {
-    return <AiCapexSpendUpdate2026q3Dashboard />;
-  }
-
   if (type === "heavy-industrial-capacity-research-2026") {
     return <HeavyIndustrialCapacityResearch2026Dashboard />;
-  }
-
-  if (type === "ai-capex-spend-update-202608") {
-    return <AiCapexSpendUpdate202608Dashboard />;
-  }
-
-  if (type === "ai-capex-spend-concentration-2026") {
-    return <AiCapexSpendConcentrationDashboard />;
-  }
-
-  if (type === "ai-capex-spend-concentration-2026q3") {
-    return <AiCapexSpendConcentration2026q3Dashboard />;
-  }
-
-  if (type === "ai-capex-spend-concentration-202608") {
-    return <AiCapexSpendConcentration202608Dashboard />;
-  }
-
-  if (type === "ai-capex-spend-geography-2026") {
-    return <AiCapexSpendGeography2026Dashboard />;
-  }
-
-  if (type === "ai-capex-spend-geography-2026q3") {
-    return <AiCapexSpendGeography2026q3Dashboard />;
   }
 
   if (type === "us-share-of-global-source-plasma-2026") {
