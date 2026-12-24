@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Humanoid robot platforms: the interactive comparison | Theta Scribe</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/interactive/humanoid-robot-platforms/css/fonts.css">
+<link rel="stylesheet" href="/interactive/humanoid-robot-platforms/styles.css">
+<link rel="stylesheet" href="/interactive/humanoid-robot-platforms/media.css">
+<link rel="stylesheet" href="/interactive/humanoid-robot-platforms/css/editorial.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the comparison</a>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow" id="eyebrow">Public sources, checked 7 December 2026</p>
+      <h1><span class="h1a">Humanoid robot</span> <span class="h1b"><span class="hl">platforms</span></span></h1>
+      <p class="lede" id="lede">Loading the comparison…</p>
+      <p class="cta"><a class="btn-solid" href="#compare">Compare robots</a><a class="btn-line" href="#market">Follow the money</a><a class="btn-line" href="#payback">Would one pay for itself?</a></p>
+    </div>
+  </div>
+  <div class="marquee" id="marquee" role="group" aria-label="Photos of humanoid robots in this comparison. Press a photo to add that robot to the compare tool."></div>
+  <div class="wrap"><div class="kpis" id="kpis" aria-label="Headline numbers"></div></div>
+</header>
+
+<nav class="toc" id="toc" aria-label="Sections">
+  <div class="wrap">
+    <a class="brand" href="/blog/humanoid-robot-platforms-compared-2026" target="_top">← Article</a>
+    <ul>
+      <li><a href="#takeaways" data-ch="overview">Overview</a></li>
+      <li><a href="#compare" data-ch="compare">Head to head</a></li>
+      <li><a href="#gallery" data-ch="machines">Machines</a></li>
+      <li><a href="#market" data-ch="money">Money</a></li>
+      <li><a href="#atlas" data-ch="atlas">Map</a></li>
+      <li><a href="#payback" data-ch="payback">Payback</a></li>
+      <li><a href="#coverage" data-ch="fine">Fine print</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="main">
+<div class="wrap">
+
+  <section id="takeaways">
+    <h2>What stands out</h2>
+    <ol class="take" id="take"></ol>
+  </section>
+
+  <section id="four">
+    <h2>The four makers in focus</h2>
+    <p class="finding" id="f-four"></p>
+    <div id="fourcards"></div>
+  </section>
+
+</div>
+
+<div class="chapter" id="ch-compare">
+  <div class="wrap chapter-in">
+    <p class="ch-n" aria-hidden="true">01</p>
+    <div class="ch-body"><h2 class="ch-t">Head to head</h2><p class="ch-d">Pick up to four robots and see them side by side on size, strength, endurance, compute and price, with the money behind each maker. Then see who holds each record.</p></div>
+    <p class="ch-links"><a href="#compare">Compare</a><a href="#records">Records</a></p>
+  </div>
+</div>
+<div class="wrap">
+  <section id="compare">
+    <h2>Compare up to four robots</h2>
+    <p class="finding" id="f-compare"></p>
+    <div id="cmp-root"></div>
+  </section>
+
+  <section id="records">
+    <h2>Record holders</h2>
+    <p class="finding" id="f-records"></p>
+    <div id="rec-root"></div>
+  </section>
+</div>
+
+<div class="chapter" id="ch-machines">
+  <div class="wrap chapter-in">
+    <p class="ch-n" aria-hidden="true">02</p>
+    <div class="ch-body"><h2 class="ch-t">The machines</h2><p class="ch-d">Every version in the research, with photos, demo videos and the specs behind them. The filters apply to everything in this chapter.</p></div>
+    <p class="ch-links"><a href="#gallery">Photos</a><a href="#timeline">Timeline</a><a href="#price">Price</a><a href="#range">Battery</a><a href="#compute">Chips</a><a href="#software">Software</a><a href="#skills">Skills</a><a href="#models">All models</a></p>
+  </div>
+</div>
+<div class="wrap">
+  <div id="scoped">
+    <div class="filters" id="filters" role="region" aria-label="Filters for every section below"></div>
+
+    <section id="gallery">
+      <h2>Photos and demo videos</h2>
+      <p class="finding" id="f-gallery"></p>
+      <div class="card stack">
+        <div class="ctrl" style="margin-top:0">
+          <button class="chip" id="gal-all" type="button" aria-pressed="false">Also show versions with no photo or video</button>
+          <span id="gal-msg" class="dim" role="status"></span>
+        </div>
+        <div class="gallery" id="gallery-grid"></div>
+        <div class="pager" id="gallery-pager"></div>
+        <p class="note">Only openly licensed photos (Creative Commons or public domain) are shown, each with its author, license and source. Maker and press photos that remain under copyright are not shown, so many tiles are blank. Versions of the same model share a picture. Demo links open YouTube in a new tab. “Related demo” means the closest video found, which may show another version or the maker’s general demo.</p>
+      </div>
+    </section>
+
+    <section id="timeline">
+      <h2>A timeline of unveilings</h2>
+      <p class="finding" id="f-timeline"></p>
+      <div class="card stack">
+        <div class="ctrl" style="margin-top:0" id="tl-ctrl"></div>
+        <div class="tl-wrap">
+          <button class="tl-nav" id="tl-prev" type="button" aria-label="Scroll the timeline back">‹</button>
+          <div class="tl" id="tl-root" tabindex="0" role="region" aria-label="Timeline of robots by year, scrolls sideways"></div>
+          <button class="tl-nav next" id="tl-next" type="button" aria-label="Scroll the timeline forward">›</button>
+        </div>
+        <p class="note" id="tl-note"></p>
+      </div>
+    </section>
+
+    <section id="price">
+      <h2>Price</h2>
+      <p class="finding" id="f-price"></p>
+      <div class="card stack">
+        <h3>Every priced model, one dot per version</h3>
+        <p class="sub">Producers are ordered by their cheapest model. The scale is logarithmic, so each gridline is roughly double or two and a half times the one before. Monthly subscription and per-hour lease prices are left out because they cannot be compared with purchase prices.</p>
+        <div class="chart" id="ladder"></div>
+        <div class="legend" id="lg-ladder"></div>
+        <div class="ctrl"><button class="btn" id="ladder-more" type="button"></button></div>
+        <details class="tv"><summary>Show the data behind this chart</summary><div class="scroll" id="tv-ladder"></div></details>
+      </div>
+      <div class="card stack">
+        <h3>Explore any two measures</h3>
+        <p class="sub">Each dot is one version. Only versions that disclose both values appear. Highlight a producer to label its dots.</p>
+        <div class="ctrl">
+          <label>Across <select class="input" id="ex-x" aria-label="Horizontal axis"></select></label>
+          <label>Up <select class="input" id="ex-y" aria-label="Vertical axis"></select></label>
+          <label>Highlight <select class="input" id="ex-hl" aria-label="Highlight a producer"></select></label>
+        </div>
+        <div class="chart" id="explorer"></div>
+        <div class="legend" id="lg-explorer"></div>
+        <p class="note" id="explorer-note"></p>
+        <details class="tv"><summary>Show the data behind this chart</summary><div class="scroll" id="tv-explorer"></div></details>
+      </div>
+    </section>
+
+    <section id="range">
+      <h2>Range and battery</h2>
+      <p class="finding" id="f-range"></p>
+      <div class="kpis" id="range-kpis" style="margin-top:16px"></div>
+      <div class="grid2">
+        <div class="card">
+          <h3>Battery size against runtime</h3>
+          <p class="sub">Both axes are logarithmic. Each diagonal line is a constant average power draw; versions above a line run longer on the same pack, so they draw less.</p>
+          <div class="chart" id="rangeScatter"></div>
+          <div class="legend" id="lg-range"></div>
+          <details class="tv"><summary>Show the data behind this chart</summary><div class="scroll" id="tv-range"></div></details>
+        </div>
+        <div class="card">
+          <h3>Runtime per charge by class</h3>
+          <p class="sub">One dot per version. The tick marks the median for that class.</p>
+          <div class="chart" id="runStrip"></div>
+          <div class="legend" id="lg-strip"></div>
+          <details class="tv"><summary>Show the data behind this chart</summary><div class="scroll" id="tv-strip"></div></details>
+        </div>
+      </div>
+      <p class="note">“Range” here means runtime per charge in hours, plus distance per charge where a maker states one. Rated runtimes come from the maker; many are demo claims or targets, which the tooltips say.</p>
+      <div class="card stack" id="battery-card" hidden>
+        <h3>Batteries: what the sources say</h3>
+        <p class="sub">Themes first (capacity, chemistry, suppliers, swapping, charging, safety), then each maker’s pack as published. Chemistry and cell suppliers are undisclosed for most robots. This table is not affected by the filters.</p>
+        <div class="scroll" id="battery" data-limit="8" style="margin-top:8px"></div>
+      </div>
+    </section>
+
+    <section id="compute">
+      <h2>Chips and memory</h2>
+      <p class="finding" id="f-compute"></p>
+      <div class="grid2">
+        <div class="card">
+          <h3>Who supplies the main compute</h3>
+          <p class="sub">Versions by the maker of their main AI chip or module. Many makers do not say.</p>
+          <div class="chart" id="vendors"></div>
+          <details class="tv"><summary>Show the data behind this chart</summary><div class="scroll" id="tv-vendors"></div></details>
+        </div>
+        <div class="card">
+          <h3>RAM on the main computer</h3>
+          <p class="sub">Versions by memory size. Where only the module is named, its standard memory is used and marked as inferred in the details.</p>
+          <div class="chart" id="ramBuckets"></div>
+          <details class="tv"><summary>Show the data behind this chart</summary><div class="scroll" id="tv-ram"></div></details>
+        </div>
+      </div>
+      <div class="card stack">
+        <h3>AI compute against RAM</h3>
+        <p class="sub">Both axes are logarithmic. TOPS use each vendor’s own precision and sparsity convention, so compare within a chip family rather than across vendors.</p>
+        <div class="chart" id="topsRam"></div>
+        <div class="legend" id="lg-tops"></div>
+        <p class="note" id="tops-note"></p>
+        <details class="tv"><summary>Show the data behind this chart</summary><div class="scroll" id="tv-tops"></div></details>
+      </div>
+      <div class="card stack">
+        <h3>The chips behind them</h3>
+        <p class="sub">Reference specs for the compute platforms that appear most often, with the models that use them.</p>
+        <div class="scroll" id="platforms" data-limit="8"></div>
+        <div class="callout" id="memnote" hidden></div>
+        <details class="tv" id="memdetail-wrap" hidden><summary>Show the dated facts behind the memory note</summary><div class="scroll" id="memdetail" data-limit="8"></div></details>
+      </div>
+    </section>
+
+    <section id="software">
+      <h2>Software and AI</h2>
+      <p class="finding" id="f-software"></p>
+      <div class="card stack">
+        <h3>How open the developer stack is, by class</h3>
+        <p class="sub">Share of versions in each class. Ordered from most open to least.</p>
+        <div class="chart" id="openness"></div>
+        <div class="legend" id="lg-open"></div>
+        <details class="tv"><summary>Show the data behind this chart</summary><div class="scroll" id="tv-open"></div></details>
+      </div>
+      <div class="card stack">
+        <h3>AI models and developer tools by producer</h3>
+        <p class="sub">Taken from each producer’s most recent version in the current filters.</p>
+        <div class="scroll" id="swtable" data-limit="10"></div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills and evidence</h2>
+      <p class="finding" id="f-skills"></p>
+      <div class="grid2">
+        <div class="card">
+          <h3>How well the skills are backed up</h3>
+          <p class="sub">Share of versions by the strongest evidence on record.</p>
+          <div class="chart" id="evidence"></div>
+          <div class="legend" id="lg-evid"></div>
+          <details class="tv"><summary>Show the data behind this chart</summary><div class="scroll" id="tv-evid"></div></details>
+        </div>
+        <div class="card">
+          <h3>How much is autonomous</h3>
+          <p class="sub">Share of versions by how much of the demonstrated work runs without a human operator.</p>
+          <div class="chart" id="autonomy"></div>
+          <div class="legend" id="lg-aut"></div>
+          <details class="tv"><summary>Show the data behind this chart</summary><div class="scroll" id="tv-aut"></div></details>
+        </div>
+      </div>
+      <div class="card stack">
+        <h3>Documented deployments</h3>
+        <p class="sub">Versions with a named customer deployment or independent verification on record.</p>
+        <div class="scroll" id="deployments" data-limit="10"></div>
+      </div>
+    </section>
+
+    <section id="models">
+      <h2>All models</h2>
+      <p class="finding" id="f-models"></p>
+      <div class="card stack">
+        <div class="ctrl" style="margin-top:0">
+          <button class="btn" id="copy-csv" type="button">Copy table as CSV</button>
+          <span id="copy-msg" role="status" class="dim"></span>
+        </div>
+        <div class="scroll" style="margin-top:10px"><table class="tbl" id="mtable"></table></div>
+        <div class="pager" id="pager"></div>
+      </div>
+    </section>
+  </div>
+
+</div>
+
+<div class="chapter" id="ch-money">
+  <div class="wrap chapter-in">
+    <p class="ch-n" aria-hidden="true">03</p>
+    <div class="ch-body"><h2 class="ch-t">The money</h2><p class="ch-d">Who has raised what, who is worth what, who actually ships, where the makers are, and what a robot would cost to run next to a person.</p></div>
+    <p class="ch-links"><a href="#market">Funding and market</a><a href="#atlas">Map</a><a href="#payback">Payback</a></p>
+  </div>
+</div>
+<div class="wrap">
+  <section id="market">
+    <h2>Market and money</h2>
+    <p class="finding" id="f-market"></p>
+    <div id="mx-a"></div>
+    <div class="grid2">
+      <div class="card">
+        <h3>Humanoids shipped</h3>
+        <p class="sub">Units reported or estimated per producer. Darker bars are firmer sources.</p>
+        <div class="ctrl"><label>Year <select class="input" id="ship-year" aria-label="Shipment year"></select></label></div>
+        <div class="chart" id="ship"></div>
+        <div class="legend" id="lg-ship"></div>
+        <details class="tv"><summary>Show the data behind this chart</summary><div class="scroll" id="tv-ship"></div></details>
+      </div>
+      <div class="card">
+        <h3>Latest valuation</h3>
+        <p class="sub">Producers with a reported valuation. Private-round valuations are not audited.</p>
+        <div class="chart" id="valuation"></div>
+        <details class="tv"><summary>Show the data behind this chart</summary><div class="scroll" id="tv-val"></div></details>
+      </div>
+    </div>
+    <div id="mx-b"></div>
+    <div id="mx-c"></div>
+    <details class="card stack refbox" id="m-ref">
+      <summary>Reference tables: listings and funding by maker, market figures, build costs, forecasts</summary>
+      <div class="card stack">
+        <h3>Listing, funding and production plans</h3>
+        <div class="scroll" id="finance" data-limit="10"></div>
+      </div>
+      <div class="card stack"><h3>Market figures</h3><div class="scroll" id="mkt" data-limit="10" style="margin-top:8px"></div></div>
+      <div class="card stack" id="bom-card" hidden>
+        <h3>What a humanoid costs to build</h3>
+        <p class="sub">Bill-of-materials estimates, cost curves and unit economics from analysts and teardowns. Most reach us through secondary sources, and several primary reports could not be opened.</p>
+        <div class="scroll" id="bom" data-limit="8" style="margin-top:8px"></div>
+      </div>
+      <div class="card stack"><h3>Forecasts and price benchmarks</h3><div class="scroll" id="fcst" data-limit="10" style="margin-top:8px"></div></div>
+    </details>
+  </section>
+
+  <section id="atlas">
+    <h2>Where the makers are</h2>
+    <p class="finding" id="f-atlas"></p>
+    <div id="atlas-root"></div>
+  </section>
+
+  <section id="payback">
+    <h2>Would one pay for itself?</h2>
+    <p class="finding" id="f-payback"></p>
+    <div id="calc-root"></div>
+  </section>
+</div>
+
+<div class="chapter" id="ch-fine">
+  <div class="wrap chapter-in">
+    <p class="ch-n" aria-hidden="true">04</p>
+    <div class="ch-body"><h2 class="ch-t">The fine print</h2><p class="ch-d">How complete the research is, where it is thin, and how every number was handled.</p></div>
+    <p class="ch-links"><a href="#coverage">Coverage</a><a href="#method">Method</a></p>
+  </div>
+</div>
+<div class="wrap">
+  <section id="coverage">
+    <h2>Coverage and gaps</h2>
+    <p class="finding" id="f-coverage"></p>
+    <div class="card stack" id="gaps-card" hidden>
+      <h3>Where this research is thin</h3>
+      <p class="sub">The research agents shared a limited web-search budget and it ran out before every sweep finished. Absence below is unverified, not proof that nothing exists.</p>
+      <ul class="gaps" id="gaps"></ul>
+    </div>
+    <div class="card stack">
+      <h3>How much of each field is disclosed</h3>
+      <p class="sub">All versions, regardless of the filters above. Official means the maker states it; a gray bar means it was searched for and not found.</p>
+      <div class="chart" id="disclosure"></div>
+      <div class="legend" id="lg-disc"></div>
+      <details class="tv"><summary>Show the data behind this chart</summary><div class="scroll" id="tv-disc"></div></details>
+    </div>
+    <div class="card stack">
+      <h3>Every producer in the dataset</h3>
+      <div class="scroll" id="producers" data-limit="12" style="margin-top:8px"></div>
+    </div>
+    <div class="card stack" id="nohum-card" hidden>
+      <h3>Checked, but no humanoid on offer</h3>
+      <p class="sub">Well-known names that were researched and have no humanoid product you can buy or pilot today. Their stated plans are shown so you can watch them.</p>
+      <div class="scroll" id="nohumanoid" style="margin-top:8px"></div>
+    </div>
+    <div class="card stack">
+      <h3>Other makers found but not profiled in detail</h3>
+      <p class="sub" id="missing-sub"></p>
+      <div id="missing"></div>
+    </div>
+  </section>
+
+  <section id="method">
+    <details class="method card">
+      <summary>Method, definitions and limits</summary>
+      <div class="cols">
+        <div><h4>What this is</h4><p>A comparison of humanoid robots from every producer found, built from public sources on 7 December 2026: maker spec sheets and filings first, then press and analyst reports, then social posts labeled as claims. Nothing was tested hands-on. The research was done by AI agents searching public sources and has not been audited by hand, so open the linked source before relying on a figure.</p></div>
+        <div><h4>Classes</h4><p><b>Full-size biped:</b> walks on two legs, about 1.3 m or taller. <b>Wheeled base:</b> humanoid torso, arms and head on wheels or a fixed base. <b>Small / consumer / education:</b> under about 1.3 m, or sold to consumers, schools and labs for up to about $25k, with at least 20 actuated joints and a programmable interface.</p></div>
+        <div><h4>Status</h4><p><b>Shipping:</b> customers can receive units now. <b>Pilot:</b> selected customers or early access. <b>Preorder:</b> orders open, little or no delivery. <b>Announced:</b> shown or promised, no orders. <b>Prototype:</b> lab or demo only. <b>Discontinued:</b> superseded or retired.</p></div>
+        <div><h4>Year filter</h4><p><b>First available</b> is the year customers could first get the robot; it is recorded for only a minority of versions, and the rest fall under Unknown. <b>Unveiled</b> is the year the robot was first shown publicly, recorded for most versions. Configuration options take the year of the version they belong to.</p></div>
+        <div><h4>Photos and demo videos</h4><p>Only openly licensed photos from Wikimedia Commons (Creative Commons or public domain) are shown, matched to the model by file name, description and categories, with the author and license. Versions of one model share a picture, and an older or related version is labeled as such. Demo videos were found by AI agents searching YouTube and the makers’ own sites; each link was checked to exist, but a link can still show a sibling version or the maker’s general demo, which the page marks as a related demo.</p></div>
+        <div><h4>Price</h4><p>List price is the published price. Preorder is a deposit-backed price before delivery. A diamond mark is a stated target or an estimate, not something you can order. Subscription and lease prices are monthly or hourly and are not comparable with purchase prices. Foreign currencies are converted at about the rate on the source date.</p></div>
+        <div><h4>Range</h4><p>Runtime per charge in hours, plus distance per charge where a maker gives one. Rated runtime comes from the maker, demo-claimed from a demo or interview, measured from independent testing. Average power draw is battery capacity divided by runtime.</p></div>
+        <div><h4>Chips and memory</h4><p>Main compute is the module that runs perception and AI. TOPS are vendor peak figures with different precision and sparsity conventions. RAM is the main module’s memory unless a note says otherwise. When a maker names the module but not the memory, the module’s standard memory is used and marked inferred.</p></div>
+        <div><h4>Confidence marks</h4><p>No mark: stated by the maker. <b>R</b>: reported by a credible third party or an executive quote. <b>I</b>: inferred from related facts. <b>E</b>: an estimate. A dash: searched for and not found.</p></div>
+        <div><h4>Skills evidence</h4><p><b>Independent verification:</b> a third party measured or audited it. <b>Customer deployment:</b> a named customer uses it. <b>Company demo:</b> shown in the maker’s own video or event. <b>Claim only:</b> stated without a demo.</p></div>
+        <div><h4>Shipments and valuations</h4><p>Shipment bars show one figure per maker, the firmest one available: official (maker-stated), reported (credible third party) or estimated (analyst estimate). A year still in progress holds forecasts and partial counts. Valuations are the latest reported values and are not audited.</p></div>
+        <div><h4>Derived ratios</h4><p>Ratios such as payload per kg of robot, battery energy per kg, price per degree of freedom, price per kg of payload, AI compute per $1,000 and runtime per kg divide one disclosed figure by another. A ratio appears only for versions that disclose both inputs, and price ratios use purchase prices only. They inherit the weakness of both inputs, so treat them as a way to rank, not as measurements.</p></div>
+        <div><h4>Compare tool and records</h4><p>The radar chart ranks each robot against every version that discloses that measure, so a point at the rim means the best value on record and a point at the center means the lowest or an undisclosed value. Price is inverted, so a cheaper robot plots farther out. The records board lists maker-stated figures, which are often demo claims, and shows the confidence mark beside each.</p></div>
+        <div><h4>Money</h4><p>Funding totals, valuations and shipments come from the producer profiles and market tables, which cite their sources. A second research pass on 23 December 2026 itemized funding rounds for 36 makers (113 rounds, 89 with a stated amount), read the latest annual and interim reports of 34 listed companies, and collected wages, electricity prices and rental fees. Every row keeps a link to its source and a mark for how firm it is (R reported, 1 single source, E estimated, C company claim). Fifteen makers have no itemized rounds: ten were not reached in this pass (Booster, Noetix, Zeroth, MagicLab and six others), and five turned up nothing at round level (Leju, Aeolus, Persona AI, Avatar Robotics and Cartwheel), so their funding totals are as the profiles state them and were not re-checked. Market values are quotes on the date shown and move daily; revenue and profit are converted at about the average rate for the fiscal period, and Unitree’s full-year figures come from its pre-listing filing, not an audited annual report. Where the pass found a newer figure than a profile, three headline figures were corrected (Agile Robots’ funding and valuation, Genesis AI’s funding, AgiBot’s valuation) and the rest are listed beside the page’s figure, not applied, under “What this research changed or questions”. Dollar-per-unit ratios divide a funding or valuation total by units shipped in one year, so they show how much capital stands behind each delivery and are not prices.</p></div>
+        <div><h4>Payback calculator</h4><p>The calculator is a transparent model, not a forecast. It discounts every cost over the robot’s service life (price, setup, upkeep as a share of the price, electricity, human oversight, less resale value) and divides by the hours of work done, which is scheduled hours times the share actually worked times output per hour against a person. That cost per human-equivalent hour is set against the person’s full hourly cost. Payback is simple and undiscounted; net value is discounted. Defaults come from Agility’s SEC filing ($200,000 ownership price, about $20,000 setup, $36,000 a year of software and maintenance, five-year life), US government pay data with employer costs, and maker claims and press reports on uptime and output, all listed under “What published sources say”. Output against a person is the least certain input, and most published figures are company demos. The “Published example” scenario reproduces a third-party model (NextMSC: $109.89 against $30.50 per hour) as a check on the arithmetic. Employer costs are assumed at 1.3 times the wage where no sourced multiplier exists, and wage methods differ by country, so compare countries with care.</p></div>
+        <div><h4>Map and timeline</h4><p>Each maker is placed at the headquarters city stated in its profile; a hollow pin means no city was stated and the country is shown instead. The timeline places each version in the year it was unveiled or first available, as chosen, and follows the filters.</p></div>
+        <div><h4>Coverage</h4><p>Producers were found through a separate census of industry lists, analyst reports and trade-show rosters. Makers listed as not profiled in detail were seen but not researched version by version.</p></div>
+        <div><h4>Limits</h4><p>Many specs are undisclosed, and marketing claims, prices and availability change quickly, so confirm with the maker before ordering. Retired research platforms from other makers are not included; past versions of the four named producers are. Honda’s ASIMO is not included.</p></div>
+      </div>
+    </details>
+  </section>
+</div>
+</main>
+
+<footer>
+  <div class="wrap"><p id="foot">Built from public sources. Prices and specifications change; confirm with the maker before ordering.</p></div>
+</footer>
+
+<script src="/interactive/humanoid-robot-platforms/js/frame.js"></script>
+<noscript><div class="wrap"><p class="empty">This comparison needs JavaScript to draw its charts and tables.</p></div></noscript>
+
+<script src="/interactive/humanoid-robot-platforms/vendor/d3.min.js"></script>
+<script src="/interactive/humanoid-robot-platforms/app.js"></script>
+<script src="/interactive/humanoid-robot-platforms/js/hero.js"></script>
+<script src="/interactive/humanoid-robot-platforms/js/compare.js"></script>
+<script src="/interactive/humanoid-robot-platforms/js/money.js"></script>
+<script src="/interactive/humanoid-robot-platforms/js/atlas.js"></script>
+<script src="/interactive/humanoid-robot-platforms/js/calc.js"></script>
+</body>
+</html>
