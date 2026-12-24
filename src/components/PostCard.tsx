@@ -21,7 +21,7 @@ export function PostCard({ post, variant = "default" }: PostCardProps) {
             alt={post.imageAlt}
             fill
             className="object-cover transition duration-500 group-hover:scale-105"
-            sizes="(max-width: 768px) 100vw, 33vw"
+            sizes="(max-width: 767px) calc(100vw - 42px), (max-width: 1279px) 33vw, 426px"
             priority
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent" />
@@ -75,7 +75,7 @@ export function PostCard({ post, variant = "default" }: PostCardProps) {
           alt={post.imageAlt}
           fill
           className="object-cover transition duration-300 group-hover:scale-105"
-          sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+          sizes="(max-width: 639px) calc(100vw - 42px), (max-width: 1023px) 50vw, (max-width: 1279px) 33vw, 424px"
         />
       </div>
       <div className="flex flex-1 flex-col p-5">

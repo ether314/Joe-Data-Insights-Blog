@@ -8,10 +8,11 @@
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 import sharp from "sharp";
 
 /** Must match the widths in src/components/PostImage.tsx. */
-const WIDTHS = [480, 960, 1536];
+const WIDTHS = [480, 720, 960, 1200, 1536];
 /** Must match shareImagePath in src/components/PostImage.tsx. */
 const SHARE_WIDTH = 1200;
 const source = path.join(process.cwd(), "public", "images");
@@ -34,11 +35,13 @@ if (damaged.length) {
   for (const name of damaged) console.error(`  public/images/${name}`);
   process.exit(1);
 }
+// A change to this script (widths, quality) makes every copy stale, not just new heroes.
+const scriptChanged = fs.statSync(fileURLToPath(import.meta.url)).mtimeMs;
 const wanted = new Set();
 const jobs = [];
 for (const name of originals) {
   const from = path.join(source, name);
-  const changed = fs.statSync(from).mtimeMs;
+  const changed = Math.max(fs.statSync(from).mtimeMs, scriptChanged);
   const base = name.replace(/\.[^.]+$/, "");
   const copies = WIDTHS.map((width) => ({ file: `${base}-${width}.webp`, width }));
   copies.push({ file: `${base}-share.jpg`, width: SHARE_WIDTH });
@@ -63,7 +66,7 @@ async function worker() {
       // JPEG has no transparency, so see-through areas get the site's dark navy.
       const encoded = to.endsWith(".jpg")
         ? image.flatten({ background: "#0f172a" }).jpeg({ quality: 82, mozjpeg: true })
-        : image.webp({ quality: 80 });
+        : image.webp({ quality: 75, effort: 6 });
       await encoded.toFile(partial);
     } catch (error) {
       throw new Error(`cannot read ${path.relative(process.cwd(), from)}: ${error.message}`);

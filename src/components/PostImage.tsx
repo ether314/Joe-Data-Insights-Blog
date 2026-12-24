@@ -11,7 +11,7 @@ interface PostImageProps {
 
 /** PNG/JPG heroes have small WebP copies, made by scripts/make-image-variants.mjs. */
 const HERO = /^\/images\/([^/]+)\.(?:png|jpe?g)$/i;
-const WIDTHS = [480, 960, 1536];
+const WIDTHS = [480, 720, 960, 1200, 1536];
 
 /** The small JPEG copy used for link previews (same script). */
 export function shareImagePath(src: string): string {
