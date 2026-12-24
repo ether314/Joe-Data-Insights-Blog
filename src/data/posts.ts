@@ -4628,7 +4628,7 @@ These are averages of landowners' and operators' estimates from the USDA's annua
 
 ## Sources
 
-USDA National Agricultural Statistics Service, [Land Values 2026 Summary](https://release.nass.usda.gov/reports/land0826.pdf).
+USDA National Agricultural Statistics Service, [Land Values 2026 Summary](https://release.nass.usda.gov/reports/land0726.pdf).
 
 **Updated and corrected December 23, 2026:** the post now uses the 2026 survey. An earlier version showed wrong national values for 2015 to 2020 and compared them with farm income and loan rate figures we could not check.`,
     tags: [
@@ -5086,7 +5086,7 @@ Land prices reflect more than one year's farm income, including expected future 
 
 ## Sources
 
-USDA National Agricultural Statistics Service, [Land Values 2026 summary](https://release.nass.usda.gov/reports/land0826.pdf) and [2025 summary](https://release.nass.usda.gov/reports/land0825.pdf). USDA Economic Research Service, [farm income and wealth statistics](https://www.ers.usda.gov/data-products/farm-income-and-wealth-statistics), December 2, 2026 release.
+USDA National Agricultural Statistics Service, [Land Values 2026 summary](https://release.nass.usda.gov/reports/land0726.pdf) and [2025 summary](https://release.nass.usda.gov/reports/land0825.pdf). USDA Economic Research Service, [farm income and wealth statistics](https://www.ers.usda.gov/data-products/farm-income-and-wealth-statistics), December 2, 2026 release.
 
 **Corrected December 23, 2026:** an earlier version showed wrong net farm income figures for every year and a regional comparison that had no source.`,
   },
