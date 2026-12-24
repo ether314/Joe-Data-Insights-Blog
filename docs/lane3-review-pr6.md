@@ -70,3 +70,18 @@ Checked December 24, 2026. Read-only toward the pull request; not built or teste
 1. Maps come out on Thursdays, so the December 22 map is due on December 24, the post's date. Re-running the script will trip the post's own check that the series ends December 15; the "latest" wording then needs updating.
 2. The picture's headline, "Half the Lower 48 in Drought", reads as current, while the latest figure is 32.7%. Suggest adding "in 2026".
 3. The theme is `measurement-science`, which looks unrelated and may affect related links.
+
+## Wildfire post (`wildfires-burned-9-5-million-acres-in-2026`, head 114806c), checked December 24, 2026
+
+Downloaded the four NIFC pages the post cites and compared them with `wildfire.data.ts`: all 43 annual rows, the 11 same-date rows, the stated 2016–2025 average and the 2015–2025 cause counts match exactly. The computed statements, footnotes (no official data before 1983, 2004 excludes North Carolina state lands), acres-by-cause gaps (2014 17% short, 2020 23% over) and hero picture agree. **No wrong figures.**
+
+One omission to fix: the period table runs 1985–1994, 1995–2004, 2005–2014, 2016–2025, so **2015 is left out** without saying so. It is the largest year in the series (10,125,149 acres). Four back-to-back decades ending in 2025 keep the conclusion:
+
+| Years | Average fires a year | Average acres a year | Acres per fire |
+| --- | --- | --- | --- |
+| 1986–1995 | 72,869 | 2.9 million | 40 |
+| 1996–2005 | 78,172 | 5.5 million | 70 |
+| 2006–2015 | 73,277 | 7.0 million | 95 |
+| 2016–2025 | 63,405 | 7.0 million | 111 |
+
+The key point would then read "40 in 1986–1995, 111 in 2016–2025", and the sentence about where the comparison starts needs the new year.
