@@ -46,6 +46,8 @@ Built on December 24, 2026 from the session and agent logs and the repository, w
 
 ## Limits
 
+Added December 24: www.cbo.gov returned 403 to lane 2. Do not request it, or copies or other addresses of it.
+
 This covers what the logs record. Requests whose refusal or source was not written to a log would be missed. Census and NOAA addresses that had not refused are left out because the owner later allowed them.
 
 ## D. Lane 2 posts, reported by lane 2 (added December 24)

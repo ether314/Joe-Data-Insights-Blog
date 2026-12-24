@@ -53,3 +53,21 @@ The post now uses the Bureau of Economic Analysis price index for consumer spend
 Still open at 4d59f09: the three fixes above.
 
 Confirmed at c4e129c: all three fixes applied; the car loan figures match the Treasury page.
+
+# Fourth post: corporate tax receipts
+
+Checked December 24, 2026, at head 9853e67. Read-only. Fetched api.fiscaldata.treasury.gov, apps.bea.gov and www.irs.gov (no refusals). www.cbo.gov was not requested.
+
+## Confirmed
+
+Receipts, payments, refunds, shares of GDP and of all receipts, monthly figures, the first two months of fiscal 2027, the three Bureau of Economic Analysis series and their changes, the IRS statements on depreciation, research costs, the installment schedule and the rate, and the hero chart.
+
+## To fix
+
+- "How this was built" says "two series of quarterly estimates from BEA plus GDP". The script and post use three: profits before tax, adjusted profits and tax payable.
+
+## Optional
+
+- "The other low stretch began in fiscal 2018" reads as though 2026 is part of a stretch. Suggest "An earlier low stretch".
+- The worked example's equipment is bought "in 2025"; the 100% rate needs it acquired after January 19, 2025.
+- The sentence on disaster filing postponements has no source in the list.
