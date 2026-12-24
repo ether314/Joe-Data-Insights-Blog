@@ -34,7 +34,6 @@
     "merge:self-test": "node scripts/merge-ready-job.mjs --self-test",
     "branches:prune": "node scripts/prune-post-branches.mjs --dry-run",
     "branches:prune:apply": "node scripts/prune-post-branches.mjs --apply",
-    "qa:gdp": "npm run build && node scripts/qa-gdp-post.mjs",
     "postinstall": "npx playwright install chromium || true"
   },
   "dependencies": {
