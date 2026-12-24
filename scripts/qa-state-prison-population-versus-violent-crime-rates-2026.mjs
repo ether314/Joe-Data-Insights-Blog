@@ -19,9 +19,9 @@ import {
 } from "../src/data/state-prison-population-versus-violent-crime-rates-2026-data.ts";
 
 assert.equal(HEADLINE.nationalPrison2010, 500);
-assert.equal(HEADLINE.nationalPrison2022, 355);
-assert.equal(HEADLINE.statesPrisonDownCrimeUp, 19);
-assert.equal(HEADLINE.statesBothDown, 19);
+assert.equal(HEADLINE.nationalPrison2023, 360);
+assert.equal(HEADLINE.statesPrisonDownCrimeUp, 14);
+assert.equal(HEADLINE.statesBothDown, 20);
 assert.equal(HEADLINE.panelStates, 50);
 assert.ok(STATE_PANEL.length === 50);
 assert.ok(NATIONAL_SERIES.length >= 12);
@@ -71,7 +71,7 @@ async function main() {
     await clickBtn(page, "West");
     await clickBtn(page, "Prison↓ / crime↑");
     await clickBtn(page, "Decouple only");
-    await clickBtn(page, "2022 levels");
+    await clickBtn(page, "2023 levels");
     await clickBtn(page, "Custody intensity");
     await clickBtn(page, "Decouple leaders");
     await clickBtn(page, "National dual path");
