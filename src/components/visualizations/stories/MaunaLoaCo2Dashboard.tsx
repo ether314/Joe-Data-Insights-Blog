@@ -136,10 +136,11 @@ export default function MaunaLoaCo2Dashboard() {
   const [index, setIndex] = useState(LAST);
   const [playing, setPlaying] = useState(false);
   const [view, setView] = useState<"spiral" | "season">("spiral");
-  const [year, , ppm] = MONTHS[index];
+  const [year, month, ppm] = MONTHS[index];
   const isPlaying = playing && index < LAST;
-  // The comparison needs a whole year: a part year shows the latest full year before it.
-  const summary = useMemo(() => CYCLES.filter((c) => c.year <= year).at(-1), [year]);
+  // The comparison needs a whole year: until the chart reaches December, show the latest full year before this one.
+  const through = month === 12 ? year : year - 1;
+  const summary = useMemo(() => CYCLES.filter((c) => c.year <= through).at(-1), [through]);
   const old = summary ? passedPeak(CYCLES, summary.year, summary.low[2]) : null;
 
   useEffect(() => {
@@ -195,11 +196,11 @@ export default function MaunaLoaCo2Dashboard() {
       </div>
 
       <p data-testid="passed" className="min-h-[4rem] px-4 pb-3 text-center text-sm text-slate-200 sm:px-6">
-        {!summary
+        {!summary || summary.year === CYCLES[0].year
           ? `The record starts in ${monthName(MONTHS[0])}.`
           : old
             ? `In ${summary.year}, even the lowest month (${summary.low[2].toFixed(2)} ppm) was higher than every month of ${old.year}.${view === "spiral" ? ` The dashed ring marks the ${old.year} peak.` : ""}`
-            : `In ${summary.year}, the lowest month had not yet topped the peak of any earlier year in this record.`}
+            : `In ${summary.year}, the lowest month had not yet topped the peak of any earlier full year (the first is ${CYCLES[0].year}).`}
       </p>
 
       <div className="flex flex-wrap items-center gap-3 border-t border-white/10 px-4 py-4 sm:px-6">

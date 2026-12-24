@@ -90,7 +90,7 @@ Mauna Loa is one place, high and remote, and not an average of the globe. The se
 
 Readings from ${monthName(first)} to April 1974 come from the Scripps Institution of Oceanography, where Charles David Keeling began the series. Missing months are filled in by interpolation. After the Mauna Loa volcano erupted, readings from December 2022 to early July 2023 were taken at a site on nearby Maunakea. NOAA can revise recent values.
 
-We used NOAA's monthly means and its trend values as published, retrieved on December ${Number(RETRIEVED.slice(8))}, ${RETRIEVED.slice(0, 4)}. The yearly comparisons use full calendar years only, so ${first[0]} and ${year} are left out of the tables.
+We used NOAA's monthly means and its trend values as published, retrieved on ${MONTH_NAMES[Number(RETRIEVED.slice(5, 7)) - 1]} ${Number(RETRIEVED.slice(8))}, ${RETRIEVED.slice(0, 4)}. The yearly comparisons use full calendar years only, so ${first[0]} and ${year} are left out of the tables.
 
 Mauna Loa data: Dr. Xin Lan, NOAA/GML (gml.noaa.gov/ccgg/trends/) and Dr. Ralph Keeling, Scripps Institution of Oceanography (scrippsco2.ucsd.edu/).
 

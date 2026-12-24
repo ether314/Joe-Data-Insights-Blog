@@ -41,7 +41,18 @@ try {
     await page.waitForFunction(() => document.querySelectorAll("path[data-year]").length > 3);
     await page.getByRole("button", { name: "Pause" }).click();
 
-    // The slider counts months from March 1958, so 813 is December 2025.
+    // The slider counts months from March 1958. A year is compared only once the chart reaches its December.
+    const passed = () => page.getByTestId("passed").textContent();
+    await slider.fill("21"); // December 1959, the first full year
+    assert.equal(await passed(), "The record starts in March 1958.");
+    await slider.fill("106"); // January 1967, so the latest full year is 1966
+    assert.equal(await passed(), "In 1966, the lowest month had not yet topped the peak of any earlier full year (the first is 1959).");
+    assert.equal(await page.getByTestId("ring").count(), 0);
+    await slider.fill("117"); // December 1967
+    assert.match(await passed(), /^In 1967, .* every month of 1959\./);
+    assert.equal(await page.getByTestId("ring").count(), 1);
+
+    // 813 is December 2025.
     await slider.fill("813");
     assert.equal(await when(), "December 2025");
     await page.getByText("every month of 2023", { exact: false }).waitFor();
