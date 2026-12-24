@@ -15,7 +15,7 @@ const ALTITUDE = [
   { key: "low", label: "Up to 3,000 ft", color: "#9cc3f2" },
   { key: "mid", label: "3,001–10,000 ft", color: "#4b93e6" },
   { key: "high", label: "Above 10,000 ft", color: "#1b5aa8" },
-  { key: "unknown", label: "Not given", color: "#cbd5e1" },
+  { key: "noAltitude", label: "Not given", color: "#cbd5e1" },
 ] as const;
 
 export default function LaserStrikesDashboard() {

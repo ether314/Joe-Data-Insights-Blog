@@ -158,4 +158,6 @@ NODE_OPTIONS="--import $PWD/scripts/lane2/use-system-chromium.mjs" node scripts/
   on purpose: different seats each cycle.
 - Batch 38: executive orders since 1997 (Federal Register API; completeness checked by the
   unbroken order numbers).
+- Fixed (lane 3 report): laser post showed missing altitude as missing color, because two tallies
+  shared the key `unknown`. When spreading two tallies into one row, assert each still adds up.
 - Before each batch: merge `master` and read `docs/fact-check-log.md` (lane 3).
