@@ -338,22 +338,22 @@ National Association of REALTORS, Profile of Home Buyers and Sellers releases fo
     id: "motor-vehicle-theft-rates-versus-violent-crime-rates-2026",
     slug: "motor-vehicle-theft-rates-versus-violent-crime-rates-2026",
     title:
-      "Charted: Vehicle Theft Jumped 46% From 2019 to 2023 While Violent Crime Held Level",
+      "Charted: Vehicle Theft Surged 46% by 2023, Then Fell Below Its 2019 Level",
     excerpt:
-      "FBI estimates show the vehicle theft rate surging after 2019 and falling 19% in 2024. Violent crime changed by less than 1% from 2019 to 2023.",
+      "FBI estimates put the 2025 vehicle theft rate 11% below 2019, after a 46% surge to 2023 and two years of sharp falls.",
     category: "Politics",
     themeId: "motor-vehicle-theft-nibrs",
     imageUrl:
-      "/images/politics-motor-vehicle-theft-rates-versus-violent-crime-rates-2026-v2-hero.png",
+      "/images/politics-motor-vehicle-theft-rates-versus-violent-crime-rates-2026-v3-hero.png",
     imageAlt:
       "Bar chart of the national vehicle theft rate by year",
     publishedAt: "2026-09-02T15:00:00Z",
-    updatedAt: "2026-12-23T00:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization:
       "motor-vehicle-theft-rates-versus-violent-crime-rates-2026",
     layout: "default",
-    content: `Motor vehicle theft in the United States rose **46%** per resident between 2019 and 2023. Violent crime over the same span barely moved, changing by -0.3%. In 2024 vehicle theft fell **19%**, but stayed above its 2019 level.
+    content: `Motor vehicle theft in the United States rose **46%** per resident between 2019 and 2023. Violent crime over the same span barely moved, changing by -0.3%. Vehicle theft then fell **20%** in 2024 and **23%** in 2025, ending **11%** below its 2019 level. Violent crime in 2025 was **14%** below 2019.
 
 ## Rates per 100,000 residents
 
@@ -369,40 +369,45 @@ National Association of REALTORS, Profile of Home Buyers and Sellers releases fo
 | 2021 | 255.9 | 387.0 |
 | 2022 | 284.5 | 388.7 |
 | 2023 | 321.3 | 379.5 |
-| 2024 | 258.8 | 359.1 |
+| 2024 | 256.0 | 362.9 |
+| 2025 | 197.0 | 327.6 |
 
 ## States moved very differently
 
 Between 2019 and 2023 the vehicle theft rate rose in 37 of 51 places, counting the 50 states and the District of Columbia. The table shows the six largest increases per resident, then the five largest falls.
 
-| State | 2019 | 2023 | 2024 |
-| --- | ---: | ---: | ---: |
-| District of Columbia | 329.4 | 1060.5 | 787.2 |
-| Maryland | 186.3 | 556.5 | 412.8 |
-| Washington | 325.5 | 680.2 | 433.5 |
-| Nevada | 364.7 | 681.4 | 475.4 |
-| Colorado | 377.2 | 659.5 | 490.6 |
-| Illinois | 150.1 | 341.9 | 290.4 |
-| South Carolina | 294.0 | 254.7 | 215.1 |
-| Florida | 181.9 | 136.5 | 123.0 |
-| Utah | 210.2 | 147.2 | 116.5 |
-| Oklahoma | 340.5 | 265.2 | 222.6 |
-| Alaska | 356.7 | 269.8 | 245.6 |
+| State | 2019 | 2023 | 2024 | 2025 |
+| --- | ---: | ---: | ---: | ---: |
+| District of Columbia | 329.4 | 1060.5 | 796.4 | 673.8 |
+| Maryland | 186.3 | 556.5 | 415.2 | 315.6 |
+| Washington | 325.5 | 680.2 | 435.6 | 259.0 |
+| Nevada | 364.7 | 681.4 | 478.6 | 396.5 |
+| Colorado | 377.2 | 659.5 | 507.2 | 305.0 |
+| Illinois | 150.1 | 341.9 | 292.4 | 237.9 |
+| South Carolina | 294.0 | 254.7 | 217.1 | 162.2 |
+| Florida | 181.9 | 136.5 | 113.7 | 70.9 |
+| Utah | 210.2 | 147.2 | 117.4 | 110.5 |
+| Oklahoma | 340.5 | 265.2 | 224.2 | 194.9 |
+| Alaska | 356.7 | 269.8 | 246.2 | 278.9 |
+
+In 2025 the rate fell from 2024 in 50 of the 51 places. It was still above its 2019 level in 14 of them. Among these, the District of Columbia had the highest 2025 rate, at 673.8 per 100,000 residents.
 
 ## Limits
 
-These are FBI estimates of offenses known to police. The FBI estimates for agencies that did not report, and coverage dropped in 2021 when the national reporting system changed, so that year in particular is uncertain. Offenses never reported to police are not counted. The figures do not show why theft rose or fell.
+These are FBI estimates of offenses known to police. The FBI estimates for agencies that did not report, and coverage dropped in 2021 when the national reporting system changed, so that year in particular is uncertain. The FBI says only limited 2025 data were available for Florida and North Dakota. Offenses never reported to police are not counted. The figures do not show why theft rose or fell.
 
 ## Sources
 
-[FBI Crime Data Explorer](https://cde.ucr.cjis.gov/), estimated crimes by state, 1979 to 2024.
+[FBI Crime Data Explorer](https://cde.ucr.cjis.gov/), estimated crimes by state, 1979 to 2025.
 
-**Rewritten December 23, 2026:** an earlier version showed state and regional figures that did not match FBI data, including one state whose trend was reversed. All figures now come from the FBI file.`,
+**Rewritten December 23, 2026:** an earlier version showed state and regional figures that did not match FBI data, including one state whose trend was reversed. All figures now come from the FBI file.
+
+**Updated December 24, 2026:** added 2025. The FBI’s newer file also revised 2024, putting that year’s vehicle theft rate at 256.0 instead of 258.8 and California’s at 389.2 instead of 427.5. It has no national totals for 2017 to 2020, so those are the sum of its state figures.`,
     format: "data-story",
     keyPoints: [
       "Vehicle theft per resident rose 46% from 2019 to 2023, while violent crime changed by -0.3%",
-      "Theft fell 19% in 2024 but stayed above its 2019 level",
-      "The theft rate rose in 37 of 51 places, counting the states and the District of Columbia",
+      "Theft fell 20% in 2024 and 23% in 2025, ending 11% below its 2019 level",
+      "From 2019 to 2023 the theft rate rose in 37 of 51 places, counting the states and the District of Columbia",
     ],
   },
   {
