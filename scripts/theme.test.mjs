@@ -101,7 +101,9 @@ test("the CCP org chart draws its boxes and labels from the tokens", () => {
 });
 
 test("lane2's light-theme data colors are overridden for marks and swatches alike", () => {
-  assert.match(css, /button:is\(\[style\*="background-color:#f8fafc"\]/);
+  for (const property of ["background", "background-color"]) {
+    assert.ok(css.includes(`[style*="${property}:#f8fafc"]`), `empty cell set with ${property}`);
+  }
   for (const color of ["#0f172a", "#101828", "#cbd5e1"]) {
     assert.ok(css.includes(`[style*="background:${color}"]`), `swatch ${color}`);
     assert.match(css, new RegExp(`path[^{]*\\[(fill|stroke)="${color}"\\]`), `mark ${color}`);

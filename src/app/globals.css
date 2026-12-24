@@ -720,7 +720,10 @@ body.adsense-thin-page .google-auto-placed {
  * pale "everything else" series. Swatches are listed as React writes the style in
  * the static HTML and as the browser rewrites it later.
  */
-.site-viz-frame [data-viz^="l2-"] button:is([style*="background-color:#f8fafc"], [style*="background-color: rgb(248, 250, 252)"]) {
+.site-viz-frame [data-viz^="l2-"] button:is(
+    [style*="background:#f8fafc"], [style*="background: rgb(248, 250, 252)"],
+    [style*="background-color:#f8fafc"], [style*="background-color: rgb(248, 250, 252)"]
+  ) {
   background-color: var(--surface-3) !important;
 }
 
