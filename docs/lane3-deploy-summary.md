@@ -33,10 +33,10 @@ Redirects are in `firebase.json`; all their destinations are live posts. Withdra
 **Numbers far off**
 - Services taxed by the middle state: 40 → 63.
 - U.S. strike days per 1,000 employees, 2024: 12 → 21.
-- Cement emissions index for 2023 (1990 = 100): 214 → 315.
+- Cement emissions index for 2023 (1990 = 100): 214, where the dataset gives 315 → the index is no longer shown.
 - Institutional share of single-family rentals, nationally: 10.7% → about 3%.
 - Amazon 2025 capital spending: $104B → $132B.
-- U.S. share of source plasma: 68% → removed, no source.
+- U.S. share of world plasma: 68% of source plasma, unsupported → about 65% of plasma for medicines, from a market researcher's figures.
 - Foreign aid since 1946: $3.76 trillion, without South Vietnam → $3.92 trillion.
 
 Sixty-six headlines have different figures. Some are newer data rather than errors; each post's own note says which changes were corrections.
