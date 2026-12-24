@@ -33,7 +33,7 @@ export default function RefundsDashboard() {
       slug="l2-refunds"
       title="Federal income tax refunds"
       deck={`Internal Revenue Service weekly statistics, ${FIRST} to ${LATEST}.`}
-      source={`Sources: IRS filing season statistics; Treasury, June ${LATEST}; consumer price index via OECD. October 2020 excludes interest-only payments. Retrieved ${RETRIEVED}.`}
+      source={`Sources: IRS filing season statistics; Treasury, June ${LATEST}; Bureau of Economic Analysis price index. October 2020 excludes interest-only payments. Retrieved ${RETRIEVED}.`}
     >
       <Stats
         items={[

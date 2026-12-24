@@ -1,6 +1,6 @@
 // IRS weekly filing season statistics (one spring week and one autumn week a
-// year), the U.S. consumer price index as republished by the OECD, and the
-// figures quoted from Treasury, IRS and Taxpayer Advocate pages.
+// year), the Bureau of Economic Analysis price index for consumer spending, and
+// the figures quoted from Treasury, IRS and Taxpayer Advocate pages.
 import { fetchText, mapLimit, today, writeDataModule } from "./lib.mjs";
 
 const INDEX = "https://www.irs.gov/newsroom/filing-season-statistics-by-year";
@@ -94,16 +94,12 @@ const WEEKS = await mapLimit(picks, 3, async (p) => {
 if (WEEKS.filter((w) => w.interestOnly).map((w) => w.date).join() !== "2020-10-16") throw new Error("interest-only note moved");
 WEEKS.sort((a, b) => a.date.localeCompare(b.date));
 
-// April of each year: most refunds are paid in the spring.
-const csv = (await fetchText("https://sdmx.oecd.org/public/rest/data/OECD.SDD.TPS,DSD_PRICES@DF_PRICES_ALL,1.0/USA.M.N.CPI.IX._T.N._Z?startPeriod=2015-01&dimensionAtObservation=AllDimensions&format=csvfilewithlabels")).trim().split(/\r?\n/);
-// Labels contain commas inside quotes.
-const fields = (line) => [...line.matchAll(/("(?:[^"]|"")*"|[^,]*)(,|$)/g)].map((m) => m[1].replace(/^"|"$/g, ""));
-const head = fields(csv[0]);
-const [time, value] = ["TIME_PERIOD", "OBS_VALUE"].map((c) => head.indexOf(c));
-if (time < 0 || value < 0) throw new Error(`price file columns: ${head}`);
-const index_ = new Map(csv.slice(1).map(fields).map((c) => [c[time], Number(c[value])]));
+// April of each year: most refunds are paid in the spring. DPCERG is the price
+// index for personal consumption expenditures in BEA's monthly national accounts.
+const bea = await fetchText("https://apps.bea.gov/national/Release/TXT/NipaDataM.txt");
+const aprils = new Map([...bea.matchAll(/^DPCERG,(\d{4})M04,"?([\d.]+)"?/gm)].map(([, y, v]) => [Number(y), Number(v)]));
 const PRICES = [...new Set(WEEKS.map((w) => w.year))].map((year) => {
-  const april = index_.get(`${year}-04`);
+  const april = aprils.get(year);
   if (!(april > 50 && april < 300)) throw new Error(`no April price index for ${year}`);
   return [year, april];
 });

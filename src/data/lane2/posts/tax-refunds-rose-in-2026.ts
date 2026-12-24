@@ -19,7 +19,10 @@ const realRise = change(autumn.average, realBefore);
 const realThen = real(week(FIRST, "autumn").average, FIRST);
 const gapToThen = -change(autumn.average, realThen);
 const autumns = series("autumn");
-const beaten = autumns.filter((w) => w.year < LATEST && real(w.average, w.year) > autumn.average).map((w) => w.year);
+// Within 1% counts as level: the choice of price index could tip it either way.
+const against = (w: { year: number; average: number }) => change(real(w.average, w.year), autumn.average);
+const beaten = autumns.filter((w) => w.year < LATEST && against(w) > 1).map((w) => w.year);
+const level = autumns.filter((w) => w.year < LATEST && Math.abs(against(w)) <= 1).map((w) => w.year);
 const rate = refundRate(autumn);
 const y2020 = week(2020, "autumn");
 const rateBefore = refundRate(week(LATEST - 1, "autumn"));
@@ -50,7 +53,7 @@ claim(LATEST === 2026 && autumn.date === "2026-10-16", "latest week is October 1
 claim(autumns.every((w) => w.average <= autumn.average) && series("spring").every((w) => w.average <= spring.average), "highest average in dollars");
 claim(rise > 9.5 && rise < 11 && springRise > rise, "up about 10%, more in spring");
 claim(real(week(FIRST, "spring").average, FIRST) > spring.average && realThen > autumn.average, "below the first year after inflation");
-claim([2015, 2016, 2018, 2019, 2020].every((y) => beaten.includes(y)) && ![2023, 2024, 2025].some((y) => beaten.includes(y)), "which years were higher after inflation");
+claim([2015, 2016, 2018, 2019, 2020, 2022].every((y) => beaten.includes(y)) && level.join() === "2021" && ![2023, 2024, 2025].some((y) => beaten.includes(y)), "which years were higher or level after inflation");
 claim(autumns.every((w) => w.date.slice(5, 7) === "10"), "every autumn week is in October");
 claim(!!y2020.published && week(2021, "autumn").refunds > autumn.refunds, "2020 interest payments removed; 2021 had more refunds");
 claim(rate > rateBefore, "a larger share got a refund");
@@ -109,7 +112,7 @@ Prices rose a good deal over this period. Restated in April ${LATEST} dollars, t
 
 The ${LATEST} average is ${signed(realRise)} on ${LATEST - 1} in the same terms. So most of this year's rise survives the adjustment.
 
-Over the longer run it looks different. Average refunds in ${beaten.join(", ")} were all larger than ${LATEST}'s after inflation.
+Over the longer run it looks different. Average refunds in ${beaten.join(", ")} were all larger than ${LATEST}'s after inflation. The ${level.join()} average was about level with it.
 
 ## The spring picture
 
@@ -143,7 +146,7 @@ Those who do should see more take-home pay and, other things equal, a smaller re
 
 A script reads the IRS weekly tables, taking the week nearest May 10 and the last October week of each year. It removes the interest-only payments from October 2020. It checks that each total divided by its count matches the stated average.
 
-Prices are the U.S. consumer price index for April of each year, as republished by the Organisation for Economic Co-operation and Development. Refunds issued at other times of year are adjusted with the same April figure. Data retrieved on December ${Number(RETRIEVED.slice(8))}, ${RETRIEVED.slice(0, 4)}.
+Prices are the Bureau of Economic Analysis index for personal consumption spending, taken for April of each year. Refunds issued at other times of year are adjusted with the same April figure, and another price measure would give a somewhat different gap. Data retrieved on December ${Number(RETRIEVED.slice(8))}, ${RETRIEVED.slice(0, 4)}.
 
 Sources:
 [IRS-Weekly]: Internal Revenue Service — Filing season statistics by year https://www.irs.gov/newsroom/filing-season-statistics-by-year
@@ -154,7 +157,7 @@ Sources:
 [IRS-Pub505]: Internal Revenue Service — Publication 505 (${LATEST}), Tax Withholding and Estimated Tax https://www.irs.gov/publications/p505
 [Treasury]: U.S. Department of the Treasury — New Analysis: The Working Families Tax Cuts Delivers the Largest Share of Tax Relief to American Families and Workers, June 2, ${LATEST} https://home.treasury.gov/news/press-releases/sb0517
 [TAS]: Taxpayer Advocate Service — Review of the ${LATEST} filing season https://www.taxpayeradvocate.irs.gov/reports/2027-objectives-report-to-congress/filing-season-review-27
-[OECD-CPI]: OECD — Consumer price indices, United States https://sdmx.oecd.org/public/rest/data/OECD.SDD.TPS,DSD_PRICES@DF_PRICES_ALL,1.0/USA.M.N.CPI.IX._T.N._Z?startPeriod=2015-01&dimensionAtObservation=AllDimensions&format=csvfilewithlabels
+[BEA]: Bureau of Economic Analysis — National Income and Product Accounts, monthly data (series DPCERG) https://apps.bea.gov/national/Release/TXT/NipaDataM.txt
 `.trim();
 
 export const post: Post = {

@@ -146,4 +146,7 @@ NODE_OPTIONS="--import $PWD/scripts/lane2/use-system-chromium.mjs" node scripts/
   refuses.
 - Batch 33: one post, airport checkpoint screenings (TSA daily counts).
 - Batch 34: one post, federal tax refunds (IRS weekly filing statistics).
+- Refused publishers: do not use bls.gov or oecd.org data through any address or copy
+  (lane 3's records, `docs/lane3-refused-source-posts.md` on its branch). Check those
+  records before choosing a source.
 - Before each batch: merge `master` and read `docs/fact-check-log.md` (lane 3).
