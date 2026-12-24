@@ -30,7 +30,7 @@ import {
   meanNatural,
   paperClaimBars,
   rolling10yrMeans,
-  useVsEntitlementBars,
+  usageVsEntitlementBars,
   type FlowWindow,
 } from "@/data/colorado-river-compact-vs-actual-flows-2026-data";
 
@@ -111,7 +111,7 @@ export function ColoradoRiverCompactVsActualFlows2026Dashboard() {
   const gaps = useMemo(() => gapByEra(), []);
   const claims = useMemo(() => paperClaimBars(), []);
   const lower = useMemo(() => lowerBasinBars(), []);
-  const useBars = useMemo(() => useVsEntitlementBars(), []);
+  const useBars = useMemo(() => usageVsEntitlementBars(), []);
   const rolling = useMemo(() => rolling10yrMeans(window), [window]);
   const eraCompare = useMemo(
     () =>

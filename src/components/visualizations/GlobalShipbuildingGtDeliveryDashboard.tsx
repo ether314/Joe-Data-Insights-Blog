@@ -31,7 +31,7 @@ export function GlobalShipbuildingGtDeliveryDashboard() {
     <div className="w-full space-y-4" data-viz="global-shipbuilding-gt-delivery-concentration-2026">
       <div className="rounded-xl bg-gradient-to-br from-slate-900 via-blue-950 to-slate-900 px-5 py-4 text-white">
         <p className="text-xs font-semibold uppercase tracking-wider text-sky-300">Industry</p>
-        <p className="mt-1 text-2xl font-bold tracking-tight sm:text-3xl">Who builds the world's merchant ships</p>
+        <p className="mt-1 text-2xl font-bold tracking-tight sm:text-3xl">Who builds the world&apos;s merchant ships</p>
       </div>
 
       <div className="flex flex-wrap gap-2">

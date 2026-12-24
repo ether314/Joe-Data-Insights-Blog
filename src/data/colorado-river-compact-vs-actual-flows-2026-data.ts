@@ -357,7 +357,7 @@ export function lowerBasinBars() {
   }));
 }
 
-export function useVsEntitlementBars() {
+export function usageVsEntitlementBars() {
   return USE_VS_ENTITLEMENT.map((r) => ({
     name: r.label,
     entitlement: r.entitlementMaf,

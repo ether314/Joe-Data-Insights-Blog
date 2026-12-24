@@ -31,7 +31,7 @@ export function ChinaFiscalRevenueDashboard() {
     <div className="w-full space-y-4" data-viz="china-fiscal-revenue-all-budgets-2024">
       <div className="rounded-xl bg-gradient-to-br from-slate-900 via-blue-950 to-slate-900 px-5 py-4 text-white">
         <p className="text-xs font-semibold uppercase tracking-wider text-sky-300">Politics</p>
-        <p className="mt-1 text-2xl font-bold tracking-tight sm:text-3xl">China's government revenue, 2025</p>
+        <p className="mt-1 text-2xl font-bold tracking-tight sm:text-3xl">China&apos;s government revenue, 2025</p>
       </div>
 
       <div className="flex flex-wrap gap-2">

@@ -33,7 +33,7 @@ export function ElectricityGenerationMixDashboard() {
     <div className="w-full space-y-4" data-viz="global-electricity-generation-mix-2024">
       <div className="rounded-xl bg-gradient-to-br from-slate-900 via-blue-950 to-slate-900 px-5 py-4 text-white">
         <p className="text-xs font-semibold uppercase tracking-wider text-sky-300">Energy and economics</p>
-        <p className="mt-1 text-2xl font-bold tracking-tight sm:text-3xl">Where the world's electricity came from</p>
+        <p className="mt-1 text-2xl font-bold tracking-tight sm:text-3xl">Where the world&apos;s electricity came from</p>
       </div>
 
       <div className="flex flex-wrap gap-2">

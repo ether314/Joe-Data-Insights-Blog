@@ -115,19 +115,15 @@ function GrowthWaterfall({ totalIncrease }: { totalIncrease: number }) {
     const sorted = [...GROWTH_DRIVERS].sort(
       (a, b) => b.shareOfIncreasePct - a.shareOfIncreasePct,
     );
-    let cursor = 0;
-    return sorted.map((d) => {
-      const mag = (d.shareOfIncreasePct / 100) * totalIncrease;
-      const row = {
-        name: d.driver,
-        base: cursor,
-        rise: mag,
-        fill: d.fill,
-        share: d.shareOfIncreasePct,
-      };
-      cursor += mag;
-      return row;
-    });
+    const size = (share: number) => (share / 100) * totalIncrease;
+    return sorted.map((d, i) => ({
+      name: d.driver,
+      // Each step starts where the ones before it end.
+      base: sorted.slice(0, i).reduce((sum, p) => sum + size(p.shareOfIncreasePct), 0),
+      rise: size(d.shareOfIncreasePct),
+      fill: d.fill,
+      share: d.shareOfIncreasePct,
+    }));
   }, [totalIncrease]);
 
   return (

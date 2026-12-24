@@ -122,9 +122,12 @@ export function SiteSearch() {
   const trimmed = debounced.trim();
   const showList = open && trimmed.length > 0;
 
-  useEffect(() => {
+  // Highlight the first result again whenever the searched text changes.
+  const [activeFor, setActiveFor] = useState(debounced);
+  if (activeFor !== debounced) {
+    setActiveFor(debounced);
     setActiveIndex(0);
-  }, [debounced]);
+  }
 
   const close = useCallback((options?: { clear?: boolean }) => {
     setOpen(false);

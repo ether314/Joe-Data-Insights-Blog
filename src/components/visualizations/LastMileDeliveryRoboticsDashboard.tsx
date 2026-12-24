@@ -31,7 +31,7 @@ export function LastMileDeliveryRoboticsDashboard() {
     <div className="w-full space-y-4" data-viz="global-last-mile-delivery-robotics-2026">
       <div className="rounded-xl bg-gradient-to-br from-slate-900 via-blue-950 to-slate-900 px-5 py-4 text-white">
         <p className="text-xs font-semibold uppercase tracking-wider text-sky-300">Technology</p>
-        <p className="mt-1 text-2xl font-bold tracking-tight sm:text-3xl">China's driverless delivery vehicles</p>
+        <p className="mt-1 text-2xl font-bold tracking-tight sm:text-3xl">China&apos;s driverless delivery vehicles</p>
       </div>
 
       <div className="flex flex-wrap gap-2">

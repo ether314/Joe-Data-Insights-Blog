@@ -30,7 +30,7 @@ export function AiTokenConsumptionDashboard() {
     <div className="w-full space-y-4" data-viz="major-ai-brands-token-consumption-2022-2026">
       <div className="rounded-xl bg-gradient-to-br from-slate-900 via-blue-950 to-slate-900 px-5 py-4 text-white">
         <p className="text-xs font-semibold uppercase tracking-wider text-sky-300">Technology</p>
-        <p className="mt-1 text-2xl font-bold tracking-tight sm:text-3xl">Tokens through Google's model APIs</p>
+        <p className="mt-1 text-2xl font-bold tracking-tight sm:text-3xl">Tokens through Google&apos;s model APIs</p>
       </div>
 
       <div className="flex flex-wrap gap-2">

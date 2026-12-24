@@ -32,7 +32,7 @@ export function UsShareOfGlobalSourcePlasma2026Dashboard() {
     <div className="w-full space-y-4" data-viz="us-share-of-global-source-plasma-2026">
       <div className="rounded-xl bg-gradient-to-br from-slate-900 via-blue-950 to-slate-900 px-5 py-4 text-white">
         <p className="text-xs font-semibold uppercase tracking-wider text-sky-300">Blood plasma</p>
-        <p className="mt-1 text-2xl font-bold tracking-tight sm:text-3xl">Where the world's plasma comes from</p>
+        <p className="mt-1 text-2xl font-bold tracking-tight sm:text-3xl">Where the world&apos;s plasma comes from</p>
       </div>
 
       <div className="flex flex-wrap gap-2">
