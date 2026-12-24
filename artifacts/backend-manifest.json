@@ -1,14 +1,10 @@
 {
-  "slug": "humanoid-robot-platforms-compared-2026",
-  "visualizationKey": "humanoid-robot-platforms-compared-2026",
-  "heroImage": "public/images/technology-humanoid-robot-platforms-compared-2026-hero.png",
-  "heroImageUrl": "/images/technology-humanoid-robot-platforms-compared-2026-hero.png",
+  "slug": "global-balance-sheets",
+  "visualizationKey": "lane-global-balance-sheets",
+  "heroImage": "public/images/economics-global-balance-sheets-hero.png",
+  "heroImageUrl": "/images/economics-global-balance-sheets-hero.png",
   "postsEntry": {
-    "file": "src/data/posts.ts",
-    "id": "humanoid-robot-platforms-compared-2026"
-  },
-  "typesEntry": {
-    "file": "src/types/post.ts",
-    "visualizationKey": "humanoid-robot-platforms-compared-2026"
+    "file": "src/content/posts/global-balance-sheets.ts",
+    "id": "global-balance-sheets"
   }
 }
