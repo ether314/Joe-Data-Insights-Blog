@@ -17,7 +17,7 @@ type Panel = {
 const PANELS: Panel[] = [
   { label: "People and animals", title: "EU antimicrobial consumption, 2024, mg per kg of biomass", kind: "hbar", data: COMPARE, category: "user", unit: "", series: [["mg per kg", "#2563eb"]] },
   { label: "EU trend", title: "EU sales for farmed animals, mg/PCU", kind: "bar", data: EU_TREND, category: "year", unit: "", series: [["mg/PCU", "#0d9488"]] },
-  { label: "U.S. tonnes", title: "U.S. medically important sales for food animals, tonnes", kind: "bar", data: US_SALES, category: "year", unit: "", series: [["Tonnes", "#f59e0b"]] },
+  { label: "U.S. metric tons", title: "U.S. medically important sales for food animals, metric tons", kind: "bar", data: US_SALES, category: "year", unit: "", series: [["Metric tons", "#f59e0b"]] },
   { label: "U.S. species", title: "U.S. medically important sales by species, 2024, %", kind: "hbar", data: SPECIES, category: "species", unit: "%", series: [["share", "#2563eb"]] },
 ];
 

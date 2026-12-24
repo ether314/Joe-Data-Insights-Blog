@@ -8,7 +8,7 @@
  *
  * "On-final CC" = cumulative NPL construction completions minus deleted NPL sites.
  * That residual approximates final sites that have reached the sitewide construction
- * milestone and remain listed. Labelled estimated because EPA does not publish a
+ * milestone and remain listed. Labeled estimated because EPA does not publish a
  * single table of final-only CC vs not-yet-CC each fiscal year.
  */
 

@@ -73,7 +73,7 @@ const COVERAGE_META: Record<
   localizationPct: {
     label: "Localization policies",
     color: COLORS.localization,
-    description: "Share using localisation / local-content rules",
+    description: "Share using localization / local-content rules",
   },
 };
 
@@ -378,7 +378,7 @@ export function FiscalIndustrialPolicyResearchDashboard() {
           <p className="mb-3 text-sm text-slate-600" data-viz-marker="Diverging bars: security instruments">
             Export barriers rose from {fmtPct(HEADLINE.securityExportBarrierPre2020Pct)} to{" "}
             {fmtPct(HEADLINE.securityExportBarrierPost2020Pct)} of security-motivated measures —
-            while localisation and import barriers shrank as a share of that motive class.
+            while localization and import barriers shrank as a share of that motive class.
           </p>
           <div className="h-72 w-full min-w-0">
             <ResponsiveContainer width="100%" height="100%">
@@ -417,7 +417,7 @@ export function FiscalIndustrialPolicyResearchDashboard() {
 
       <ChartCard
         title="Fiscal packages: statutory industrial-policy war chests"
-        subtitle="Headline appropriations, mobilisation targets, and tax-credit scores — not cumulative outlays"
+        subtitle="Headline appropriations, mobilization targets, and tax-credit scores — not cumulative outlays"
       >
         <p className="mb-3 text-sm text-slate-600" data-viz-marker="Horizontal bars: policy packages">
           Click a bar to inspect metric type. CHIPS appropriations alone are {fmtBn(HEADLINE.chipsAppropriatedUsdBn)};

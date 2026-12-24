@@ -11,7 +11,7 @@
  */
 
 export const SOURCE_NOTE =
-  "Naturalized Lees Ferry water-year volumes are compiled from Glen Canyon Dam Adaptive Management Program hydrology tables (Reclamation natural-flow accounting). Compact and treaty apportionments are statutory: 1922 Compact (7.5 maf each basin), Boulder Canyon Project Act Lower Basin state splits, and the 1944 Mexico Treaty (1.5 maf). Era averages (1906–2024 ≈ 14.6 maf; 2000–2024 ≈ 12.4 maf; compact-era assumed supply ≈ 16.4 maf) follow Reclamation / CRS published summaries. Upper Basin consumptive-use levels are approximate recent CUL-range figures, not compact entitlements. Gap maths are analytical (desk). Not an operating guideline or legal opinion.";
+  "Naturalized Lees Ferry water-year volumes are compiled from Glen Canyon Dam Adaptive Management Program hydrology tables (Reclamation natural-flow accounting). Compact and treaty apportionments are statutory: 1922 Compact (7.5 maf each basin), Boulder Canyon Project Act Lower Basin state splits, and the 1944 Mexico Treaty (1.5 maf). Era averages (1906–2024 ≈ 14.6 maf; 2000–2024 ≈ 12.4 maf; compact-era assumed supply ≈ 16.4 maf) follow Reclamation / CRS published summaries. Upper Basin consumptive-use levels are approximate recent CUL-range figures, not compact entitlements. Gap math is analytical (desk). Not an operating guideline or legal opinion.";
 
 export const SOURCES = [
   {
