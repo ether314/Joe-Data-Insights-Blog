@@ -72,7 +72,7 @@ That is why the newest years look low: many of their audits have not been opened
 
 ${yearTable}
 
-The biggest one-year drop came between ${2012} and ${2013}, from ${pct(rate(year(2012)))} to ${pct(rate(year(2013)))}.
+Among years past the normal window, the biggest one-year drop came between ${2012} and ${2013}, from ${pct(rate(year(2012)))} to ${pct(rate(year(2013)))}.
 
 Years 2020 and 2021 sit close to 2019, at ${pct(rate(year(2020)))} and ${pct(rate(year(2021)))}. The IRS describes 2021 as the newest year past the normal window, though any figure can still change.
 
