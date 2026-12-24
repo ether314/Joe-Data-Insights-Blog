@@ -43,7 +43,7 @@ const periods = [[2004, 2014], [2015, 2019], [2020, 2023], [2024, HEADLINE.focus
   return { from, to, all, after: share(sum("after"), all), sameDay: share(sum("sameDay"), all), earlier: share(all - sum("after") - sum("sameDay"), all) };
 });
 const [oldest, middle, ...recentPeriods] = periods;
-claim(recentPeriods.every((p) => p.after < oldest.after && p.after < middle.after), "fewer first seen afterwards since 2020");
+claim(recentPeriods.every((p) => p.after < oldest.after && p.after < middle.after), "fewer first seen afterward since 2020");
 claim(recentPeriods.every((p) => p.earlier <= oldest.earlier), "no gain over 2004–2014 in the share seen on an earlier date");
 
 const trendTable = mdTable(
@@ -65,7 +65,7 @@ const closestTable = mdTable(
 const content = `
 NASA's close-approach records list ${total} known asteroids passing closer to Earth than the Moon between January 1 and December 22, 2026. For ${now.after} of them, the first observation on record is dated after the day of closest approach. They were found on the way out.
 
-That sounds alarming, and it deserves a careful reading. Most of these objects are small. The figures come from NASA's Jet Propulsion Laboratory, which computes close approaches for every catalogued near-Earth object, and they say more about how well we see than about how often Earth is in danger.
+That sounds alarming, and it deserves a careful reading. Most of these objects are small. The figures come from NASA's Jet Propulsion Laboratory, which computes close approaches for every cataloged near-Earth object, and they say more about how well we see than about how often Earth is in danger.
 
 ## What counts as closer than the Moon
 

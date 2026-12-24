@@ -63,7 +63,7 @@ ${yearTable}
 
 Filings climbed steeply during and after the 2007–2009 recession and reached ${num(peak.all)} in the year to September ${peak.year}. They then declined for years, dropped further during the pandemic and bottomed at ${num(low.all)} in ${low.year}. They have risen in each year since.
 
-The first year in the chart, ${first.year}, is not a normal baseline. A 2005 law changed the rules for filing, and many people filed before it took effect, which left the period just afterwards unusually quiet.
+The first year in the chart, ${first.year}, is not a normal baseline. A 2005 law changed the rules for filing, and many people filed before it took effect, which left the period just afterward unusually quiet.
 
 ## Business cases in a longer frame
 

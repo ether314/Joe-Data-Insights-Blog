@@ -166,7 +166,7 @@ export function CbpSouthwestLandBorderEncountersVersusPriorPeaks2026Dashboard() 
           {VIZ_MARKERS[0]}
         </p>
         <p className="mt-2 max-w-3xl text-2xl font-bold leading-snug sm:text-3xl">
-          July 2026 USBP encounters were {fmtPct(HEADLINE.latestShareOfPeakPct)} of the
+          November 2026 USBP encounters were {fmtPct(HEADLINE.latestShareOfPeakPct)} of the
           December 2023 peak
         </p>
         <p className="mt-3 max-w-2xl text-sm text-slate-300">
@@ -180,7 +180,7 @@ export function CbpSouthwestLandBorderEncountersVersusPriorPeaks2026Dashboard() 
             <p className="text-lg font-semibold tabular-nums">{fmtInt(HEADLINE.peakUsbp)}</p>
           </div>
           <div className="rounded-lg bg-white/5 px-3 py-2">
-            <p className="text-[11px] uppercase tracking-wide text-slate-400">Jul 2026</p>
+            <p className="text-[11px] uppercase tracking-wide text-slate-400">{HEADLINE.latestLabel}</p>
             <p className="text-lg font-semibold tabular-nums">{fmtInt(HEADLINE.latestUsbp)}</p>
           </div>
           <div className="rounded-lg bg-white/5 px-3 py-2">
@@ -341,7 +341,7 @@ export function CbpSouthwestLandBorderEncountersVersusPriorPeaks2026Dashboard() 
               </ResponsiveContainer>
             </div>
             <p className="mt-2 text-xs text-slate-500">
-              Jul 2026 shows USBP only on the FY2026 nationwide table (*).
+              Nov 2026 is the latest month in CBP’s file.
             </p>
           </ChartCard>
           <ChartCard
@@ -415,7 +415,7 @@ export function CbpSouthwestLandBorderEncountersVersusPriorPeaks2026Dashboard() 
       {panel === "overlay" ? (
         <ChartCard
           title="Calendar-month overlay"
-          subtitle="Seasonal shape of 2022 and 2023 versus 2026 YTD months"
+          subtitle="Seasonal shape of 2022 and 2023 versus 2026 through November"
         >
           <div className="h-[360px] w-full min-w-0">
             <ResponsiveContainer width="100%" height="100%">

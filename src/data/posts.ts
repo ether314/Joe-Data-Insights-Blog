@@ -320,7 +320,7 @@ The first-time share fell to 26% in 2022, before most of the rise in rates, then
 
 ## Where rates are now
 
-Freddie Mac's 30-year average was **7.15%** in its latest reading for December 2026.
+Freddie Mac's 30-year average was **7.15%** in a December 2026 reading, the last we used (updated December 23).
 
 ## Sources
 
@@ -338,22 +338,22 @@ National Association of REALTORS, Profile of Home Buyers and Sellers releases fo
     id: "motor-vehicle-theft-rates-versus-violent-crime-rates-2026",
     slug: "motor-vehicle-theft-rates-versus-violent-crime-rates-2026",
     title:
-      "Charted: Vehicle Theft Jumped 46% From 2019 to 2023 While Violent Crime Held Level",
+      "Charted: Vehicle Theft Surged 46% by 2023, Then Fell Below Its 2019 Level",
     excerpt:
-      "FBI estimates show the vehicle theft rate surging after 2019 and falling 19% in 2024. Violent crime changed by less than 1% from 2019 to 2023.",
+      "FBI estimates put the 2025 vehicle theft rate 11% below 2019, after a 46% surge to 2023 and two years of sharp falls.",
     category: "Politics",
     themeId: "motor-vehicle-theft-nibrs",
     imageUrl:
-      "/images/politics-motor-vehicle-theft-rates-versus-violent-crime-rates-2026-v2-hero.png",
+      "/images/politics-motor-vehicle-theft-rates-versus-violent-crime-rates-2026-v3-hero.png",
     imageAlt:
       "Bar chart of the national vehicle theft rate by year",
     publishedAt: "2026-09-02T15:00:00Z",
-    updatedAt: "2026-12-23T00:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization:
       "motor-vehicle-theft-rates-versus-violent-crime-rates-2026",
     layout: "default",
-    content: `Motor vehicle theft in the United States rose **46%** per resident between 2019 and 2023. Violent crime over the same span barely moved, changing by -0.3%. In 2024 vehicle theft fell **19%**, but stayed above its 2019 level.
+    content: `Motor vehicle theft in the United States rose **46%** per resident between 2019 and 2023. Violent crime over the same span barely moved, changing by -0.3%. Vehicle theft then fell **20%** in 2024 and **23%** in 2025, ending **11%** below its 2019 level. Violent crime in 2025 was **14%** below 2019.
 
 ## Rates per 100,000 residents
 
@@ -369,40 +369,45 @@ National Association of REALTORS, Profile of Home Buyers and Sellers releases fo
 | 2021 | 255.9 | 387.0 |
 | 2022 | 284.5 | 388.7 |
 | 2023 | 321.3 | 379.5 |
-| 2024 | 258.8 | 359.1 |
+| 2024 | 256.0 | 362.9 |
+| 2025 | 197.0 | 327.6 |
 
 ## States moved very differently
 
 Between 2019 and 2023 the vehicle theft rate rose in 37 of 51 places, counting the 50 states and the District of Columbia. The table shows the six largest increases per resident, then the five largest falls.
 
-| State | 2019 | 2023 | 2024 |
-| --- | ---: | ---: | ---: |
-| District of Columbia | 329.4 | 1060.5 | 787.2 |
-| Maryland | 186.3 | 556.5 | 412.8 |
-| Washington | 325.5 | 680.2 | 433.5 |
-| Nevada | 364.7 | 681.4 | 475.4 |
-| Colorado | 377.2 | 659.5 | 490.6 |
-| Illinois | 150.1 | 341.9 | 290.4 |
-| South Carolina | 294.0 | 254.7 | 215.1 |
-| Florida | 181.9 | 136.5 | 123.0 |
-| Utah | 210.2 | 147.2 | 116.5 |
-| Oklahoma | 340.5 | 265.2 | 222.6 |
-| Alaska | 356.7 | 269.8 | 245.6 |
+| State | 2019 | 2023 | 2024 | 2025 |
+| --- | ---: | ---: | ---: | ---: |
+| District of Columbia | 329.4 | 1060.5 | 796.4 | 673.8 |
+| Maryland | 186.3 | 556.5 | 415.2 | 315.6 |
+| Washington | 325.5 | 680.2 | 435.6 | 259.0 |
+| Nevada | 364.7 | 681.4 | 478.6 | 396.5 |
+| Colorado | 377.2 | 659.5 | 507.2 | 305.0 |
+| Illinois | 150.1 | 341.9 | 292.4 | 237.9 |
+| South Carolina | 294.0 | 254.7 | 217.1 | 162.2 |
+| Florida | 181.9 | 136.5 | 113.7 | 70.9 |
+| Utah | 210.2 | 147.2 | 117.4 | 110.5 |
+| Oklahoma | 340.5 | 265.2 | 224.2 | 194.9 |
+| Alaska | 356.7 | 269.8 | 246.2 | 278.9 |
+
+In 2025 the rate fell from 2024 in 50 of the 51 places. It was still above its 2019 level in 14 of them. Among these, the District of Columbia had the highest 2025 rate, at 673.8 per 100,000 residents.
 
 ## Limits
 
-These are FBI estimates of offenses known to police. The FBI estimates for agencies that did not report, and coverage dropped in 2021 when the national reporting system changed, so that year in particular is uncertain. Offenses never reported to police are not counted. The figures do not show why theft rose or fell.
+These are FBI estimates of offenses known to police. The FBI estimates for agencies that did not report, and coverage dropped in 2021 when the national reporting system changed, so that year in particular is uncertain. The FBI says only limited 2025 data were available for Florida and North Dakota. Offenses never reported to police are not counted. The figures do not show why theft rose or fell.
 
 ## Sources
 
-[FBI Crime Data Explorer](https://cde.ucr.cjis.gov/), estimated crimes by state, 1979 to 2024.
+[FBI Crime Data Explorer](https://cde.ucr.cjis.gov/), estimated crimes by state, 1979 to 2025.
 
-**Rewritten December 23, 2026:** an earlier version showed state and regional figures that did not match FBI data, including one state whose trend was reversed. All figures now come from the FBI file.`,
+**Rewritten December 23, 2026:** an earlier version showed state and regional figures that did not match FBI data, including one state whose trend was reversed. All figures now come from the FBI file.
+
+**Updated December 24, 2026:** added 2025. The FBI’s newer file also revised 2024, putting that year’s vehicle theft rate at 256.0 instead of 258.8 and California’s at 389.2 instead of 427.5. It has no national totals for 2017 to 2020, so those are the sum of its state figures.`,
     format: "data-story",
     keyPoints: [
       "Vehicle theft per resident rose 46% from 2019 to 2023, while violent crime changed by -0.3%",
-      "Theft fell 19% in 2024 but stayed above its 2019 level",
-      "The theft rate rose in 37 of 51 places, counting the states and the District of Columbia",
+      "Theft fell 20% in 2024 and 23% in 2025, ending 11% below its 2019 level",
+      "From 2019 to 2023 the theft rate rose in 37 of 51 places, counting the states and the District of Columbia",
     ],
   },
   {
@@ -1804,9 +1809,9 @@ U.S. Census Bureau, [Housing Vacancies and Homeownership, Table 19](https://www.
     id: "cbp-southwest-land-border-encounters-versus-prior-peaks-2026",
     slug: "cbp-southwest-land-border-encounters-versus-prior-peaks-2026",
     title:
-      "3.7% of Peak: CBP Southwest Land-Border Encounters Versus 2022–2023 Highs",
+      "3.6% of Peak: CBP Southwest Land-Border Encounters Versus 2022–2023 Highs",
     excerpt:
-      "U.S. Border Patrol southwest land-border encounters in July 2026 were 9,295, about 3.7% of the December 2023 peak of 249,740.",
+      "U.S. Border Patrol southwest land-border encounters in November 2026 were 8,867, about 3.6% of the December 2023 peak of 249,740.",
     category: "Politics",
     themeId: "cbp-southwest-encounters",
     imageUrl:
@@ -1817,7 +1822,7 @@ U.S. Census Bureau, [Housing Vacancies and Homeownership, Table 19](https://www.
     featured: true,
     visualization: "cbp-southwest-land-border-encounters-versus-prior-peaks-2026",
     layout: "default",
-    content: `The operational question for any desk watching southwest land-border enforcement is not whether recent months are “low” in the abstract. It is how low they are **relative to the last two peak years**. U.S. Customs and Border Protection (CBP) publishes monthly southwest land-border encounter totals that combine U.S. Border Patrol (USBP) Title 8 apprehensions between ports of entry with Office of Field Operations (OFO) Title 8 inadmissibles at ports — and, while it was active, Title 42 expulsions. The continuous series that travels cleanly from the 2022–2023 surge into fiscal year 2026 is the **Border Patrol** southwest land-border encounter count. On that series, **July 2026** printed **9,295** encounters. **December 2023**, the highest month in the modern tables used here, printed **249,740**. July sits at roughly **3.7%** of that peak — a **96%** decline on the same metric.
+    content: `The operational question for any desk watching southwest land-border enforcement is not whether recent months are “low” in the abstract. It is how low they are **relative to the last two peak years**. U.S. Customs and Border Protection (CBP) publishes monthly southwest land-border encounter totals that combine U.S. Border Patrol (USBP) Title 8 apprehensions between ports of entry with Office of Field Operations (OFO) Title 8 inadmissibles at ports — and, while it was active, Title 42 expulsions. The continuous series that travels cleanly from the 2022–2023 surge into fiscal year 2027 is the **Border Patrol** southwest land-border encounter count. On that series, **November 2026** printed **8,867** encounters. **December 2023**, the highest month in the modern tables used here, printed **249,740**. November sits at roughly **3.6%** of that peak — a **96%** decline on the same metric.
 
 Full CBP southwest land-border encounters (USBP + OFO) ran even higher at the crest: about **302,000** in December 2023 on the compiled demographic totals, consistent with CBP’s own operational update that month. Port-of-entry processing mattered at the peaks. It does not change the directional story for the latest prints: the floor that opened in early 2025 is a different regime from the 200k-per-month world of 2022 and late 2023.
 
@@ -1829,7 +1834,7 @@ CBP’s southwest land-border **encounter** concept is an **event** count. An in
 
 USBP encounters are primarily between ports of entry. OFO encounters are primarily at ports. Title 42 public-health expulsions ran from March 2020 through **May 11, 2023** and are folded into encounter totals for those months. After Title 42 ended, the mix shifted toward Title 8 processing even as volumes rebounded into the autumn 2023 surge. None of those definitional layers erase the December 2023 crest or the 2025–2026 floor; they do mean year-over-year comparisons across the May 2023 breakpoint should be read with the authority change in view.
 
-Live CBP extracts remain subject to revision until fiscal-year close. The figures here follow published monthly tables and widely used compilations of those tables (including Pew Research Center’s Border Patrol monthly series through late 2025 and CBP’s FY2026 nationwide table through July 2026).
+Live CBP extracts remain subject to revision until fiscal-year close. The monthly figures here are summed from CBP’s nationwide encounter data files for fiscal 2021 through November 2026, using the newest file for each month. The comparison back to 1970 follows Pew Research Center.
 
 ## The 2022–2023 peak months on one ladder
 
@@ -1839,53 +1844,53 @@ Selected months against the December 2023 USBP peak:
 
 | Month | USBP encounters | Full CBP (USBP+OFO) | Share of Dec 2023 USBP peak |
 | --- | ---: | ---: | ---: |
-| Dec 2023 (peak) | 249,740 | ~301,982 | 100% |
+| Dec 2023 (peak) | 249,740 | ~301,981 | 100% |
 | May 2022 (spring peak) | 224,370 | ~241,136 | 89.8% |
 | Sep 2023 | 218,763 | ~269,735 | 87.6% |
-| Jul 2022 | 181,834 | ~200,162 | 72.8% |
-| Jul 2023 | 132,642 | ~183,479 | 53.1% |
-| Jul 2026 (latest) | 9,295 | 12,732 | 3.7% |
+| Nov 2022 | 207,680 | ~235,173 | 83.2% |
+| Nov 2023 | 191,106 | ~242,399 | 76.5% |
+| Nov 2026 (latest) | 8,867 | 11,859 | 3.6% |
 
-Same-month matching is the cleanest way to strip seasonality out of the narrative. July 2026 is not merely lower than an arbitrary peak month; it is about **5%** of July 2022 and about **7%** of July 2023 on the USBP series. The same-month ladder in the dashboard extends that logic across the calendar.
+Same-month matching is the cleanest way to strip seasonality out of the narrative. November 2026 is not merely lower than an arbitrary peak month; it is about **4%** of November 2022 and about **5%** of November 2023 on the USBP series. The same-month ladder in the dashboard extends that logic across the calendar.
 
 ## From peak to floor: the path after December 2023
 
-The descent was not a single cliff. January 2024 opened at **124,215** USBP encounters — already half the prior month — then drifted through the spring in the 110k–140k band. By July 2024 the print was **56,400**. The second half of calendar 2024 stayed in the mid-tens of thousands. January 2025 printed **29,105**. February 2025 broke into single-digit thousands (**8,349**) and stayed there: every full month from February 2025 through July 2026 has been below **11,000** on the USBP southwest series, with a trough of **4,592** in July 2025.
+The descent was not a single cliff. January 2024 opened at **124,215** USBP encounters — already half the prior month — then drifted through the spring in the 110k–140k band. By July 2024 the print was **56,400**. The second half of calendar 2024 stayed in the mid-tens of thousands. January 2025 printed **29,105**. February 2025 broke into single-digit thousands (**8,349**) and stayed there: every full month from February 2025 through November 2026 was below **11,000** on the USBP southwest series, with a trough of **4,592** in July 2025.
 
 That floor is lower than the early-pandemic April 2020 USBP print of **16,182** that often served as the previous “how low can it go” reference. It is also lower than typical monthly prints from the late 2010s outside of brief enforcement shocks. Fiscal **2025** closed at **237,538** USBP southwest encounters — then the lowest fiscal-year total since **1970** on the Pew/CBP historical compilation (fiscal 2026 has since ended lower, at **98,705**) — after fiscal years **2022** (**2.21 million**) and **2023** (**2.05 million**) had each cleared two million.
 
-FY2026 year-to-date through July (ten months) sits near **81,000** USBP encounters. Even if the remaining two months doubled the recent monthly pace, the fiscal year would remain an order of magnitude below the 2022–2023 peaks.
+Fiscal 2026, which ended in September 2026, had **98,705** USBP southwest encounters, less than half the fiscal 2025 total. The first two months of fiscal 2027, October and November 2026, had **17,145**.
 
 ## USBP versus ports at the crest
 
 Full CBP southwest land-border encounters matter for resource and asylum-processing stories because OFO volume was not a rounding error at the peaks. In December 2023, OFO accounted for roughly **52,000** of the ~302,000 total — about **17%**. In September 2023 the OFO share was larger still relative to USBP. Stacked bars for May 2022, December 2022, September 2023, and December 2023 show Border Patrol still carrying the majority, but ports absorbing a material minority that pure “gotaways between the ports” rhetoric leaves out.
 
-The FY2026 nationwide table published for this brief’s latest months highlights southwest **Border Patrol** apprehensions. Treating July 2026’s **9,295** as a USBP figure keeps the peak-ratio honest. Readers who need port-of-entry inadmissibles for the floor months should pull the southwest land-border encounters dashboard CSV from CBP’s document library when the OFO breakout is required for a separate claim.
+Ports still account for part of the much smaller total. In November 2026 there were **8,867** Border Patrol encounters and **2,992** at ports of entry, **11,859** in all. Keeping the peak ratio on Border Patrol figures alone compares like with like.
 
 ## Fiscal years compress the monthly drama
 
-Monthly charts show the spike and the collapse. Fiscal-year totals show the cumulative load on processing systems. FY2022’s **2.21 million** USBP southwest encounters remain the record in the modern encounter-definition era. FY2023 stayed above **2.0 million**. FY2024 fell to **1.53 million** — still elevated versus the 2010s — before FY2025’s collapse to **0.24 million**. The interactive fiscal-year panel is deliberately a bar stack of annual totals, not another monthly line: desks that staff detention, asylum, and court dockets inherit fiscal-year volumes even when the political conversation latches onto a single month.
+Monthly charts show the spike and the collapse. Fiscal-year totals show the cumulative load on processing systems. FY2022’s **2.21 million** USBP southwest encounters remain the record in the modern encounter-definition era. FY2023 stayed above **2.0 million**. FY2024 fell to **1.53 million** — still elevated versus the 2010s — before FY2025’s collapse to **0.24 million** and FY2026’s further fall to about **0.10 million**. The interactive fiscal-year panel is deliberately a bar stack of annual totals, not another monthly line: desks that staff detention, asylum, and court dockets inherit fiscal-year volumes even when the political conversation latches onto a single month.
 
 A useful ratio for briefings: FY2025’s entire year (**237,538**) is roughly equal to **one peak month** from late 2023. December 2023 alone exceeded that fiscal-year total.
 
 ## Caveats that should travel with every peak ratio
 
-Several caveats belong next to the 3.7% headline. First, **encounters ≠ unique people**; recidivism inflates event counts relative to individuals. Second, **Title 42’s end** in May 2023 changed processing pathways even as volumes later rebounded, so mechanism stories differ across the peak era. Third, **OFO-inclusive totals** are shown for peak months where compiled; the latest FY2026 nationwide extract used here is USBP-forward for the southwest border line. Fourth, CBP’s live systems revise; final fiscal-year workbooks can differ slightly from mid-year dashboard extracts. Fifth, enforcement intensity, Mexican interdiction, asylum rule changes, and app-based scheduling all moved during 2024–2026 — this brief measures the **outcome series**, not a single causal weight.
+Several caveats belong next to the 3.6% headline. First, **encounters ≠ unique people**; recidivism inflates event counts relative to individuals. Second, **Title 42’s end** in May 2023 changed processing pathways even as volumes later rebounded, so mechanism stories differ across the peak era. Third, the headline ratio uses Border Patrol figures; totals that include ports of entry are shown separately. Fourth, CBP’s live systems revise; final fiscal-year workbooks can differ slightly from mid-year dashboard extracts. Fifth, enforcement intensity, Mexican interdiction, asylum rule changes, and app-based scheduling all moved during 2024–2026 — this brief measures the **outcome series**, not a single causal weight.
 
-None of those caveats restore a 200k-per-month reading to July 2026. On the published Border Patrol southwest land-border series, the latest month is a few percent of the December 2023 peak, a few percent of the May 2022 spring crest on a same-month basis against 2022, and part of a fiscal-year path that no longer resembles the 2022–2023 load.
+None of those caveats restore a 200k-per-month reading to November 2026. On the published Border Patrol southwest land-border series, November 2026 was a few percent of the December 2023 peak, a few percent of the May 2022 spring crest on a same-month basis against 2022, and part of a fiscal-year path that no longer resembled the 2022–2023 load.
 
 ## What the peak comparison is for
 
-Peak ratios are a briefing tool, not a policy verdict. They tell operations and politics desks whether the current month is in the same statistical neighborhood as the last crisis window. On that narrow question, the answer is no: July 2026’s **9,295** USBP southwest encounters are **3.7%** of December 2023’s **249,740**, and the calendar overlay shows 2026 months lying almost flat against the 2022 and 2023 seasonal curves. Use the dashboard’s window and metric toggles to hold the peak era, the post-January 2024 descent, or FY2026 alone — and keep USBP and full-encounter claims labeled separately when OFO is in the numerator.
+Peak ratios are a briefing tool, not a policy verdict. They tell operations and politics desks whether the current month is in the same statistical neighborhood as the last crisis window. On that narrow question, the answer is no: November 2026’s **8,867** USBP southwest encounters are **3.6%** of December 2023’s **249,740**, and the calendar overlay shows 2026 months lying almost flat against the 2022 and 2023 seasonal curves. Use the dashboard’s window and metric toggles to hold the peak era, the post-January 2024 descent, or fiscal 2026 alone — and keep USBP and full-encounter claims labeled separately when OFO is in the numerator.
 
 
-**Updated December 23, 2026:** fiscal 2026 has since ended with 98,705 Border Patrol encounters on the southwest border, or 139,983 counting ports of entry. November 2026 had 8,867 Border Patrol encounters. The July 2026 total including ports, listed as unavailable before, was 12,732. [CBP data file](https://www.cbp.gov/sites/default/files/2026-12/nationwide-encounters-fy24-fy27-nov-aor.csv).`,
+**Updated December 24, 2026:** the monthly series and charts now run through November 2026. CBP’s revisions changed a few earlier months by small amounts; July 2026, first published here as 9,295, is 9,296. Fiscal 2026 ended with 98,705 Border Patrol encounters on the southwest border, or 139,983 counting ports of entry. [CBP data file](https://www.cbp.gov/sites/default/files/2026-12/nationwide-encounters-fy24-fy27-nov-aor.csv).`,
     format: "data-story",
     keyPoints: [
-      "Jul 2026 USBP SW encounters: 9,295 — 3.7% of Dec 2023 peak (249,740)",
+      "Nov 2026 USBP SW encounters: 8,867 — 3.6% of Dec 2023 peak (249,740)",
       "Dec 2023 full CBP SW encounters ~302k; May 2022 spring USBP peak 224,370",
       "FY2025 USBP SW total 237,538, then the lowest since 1970; FY2026 ended lower, at 98,705",
-      "Every full month Feb 2025–Jul 2026 printed below 11,000 USBP SW encounters",
+      "Every full month Feb 2025–Nov 2026 printed below 11,000 USBP SW encounters",
     ],
   },
   {
@@ -2038,27 +2043,27 @@ U.S. Census Bureau, [Table MS-2, median age at first marriage](https://www2.cens
     id: "credit-card-90-day-delinquency-versus-revolving-balances-2026",
     slug: "credit-card-90-day-delinquency-versus-revolving-balances-2026",
     title:
-      "6.97% vs $1.35T: Card Balances Turning 90+ Days Late Versus Revolving Credit",
+      "6.87% vs $1.36T: Card Balances Turning 90+ Days Late Versus Revolving Credit",
     excerpt:
-      "NY Fed: card balances turning 90+ days late sit near 7% while Fed revolving credit outstanding climbs to $1.35 trillion.",
+      "NY Fed: card balances turning 90+ days late ran near 7% in 2026 Q3, with Fed revolving credit at $1.36 trillion.",
     category: "Consumer Finance",
     themeId: "credit-card-delinquency-fed",
     imageUrl:
-      "/images/consumer-finance-credit-card-90-day-delinquency-versus-revolving-balances-2026-hero.png",
+      "/images/consumer-finance-credit-card-90-day-delinquency-versus-revolving-balances-2026-q3-hero.png",
     imageAlt:
-      "Dark navy cinematic dual-meter graphic with amber 6.97% credit-card delinquency curve and teal $1.35T revolving credit stock ribbon, Visual Capitalist-style editorial thumbnail",
+      "Bar chart of the annualized share of credit card balances turning 90 or more days late: 5.32% in 2019 Q4, 3.04% in 2022 Q1, 7.18% in 2024 Q2 and 6.87% in 2026 Q3",
     publishedAt: "2026-08-30T16:00:00Z",
     featured: true,
     visualization: "credit-card-90-day-delinquency-versus-revolving-balances-2026",
     layout: "default",
     format: "data-story",
     keyPoints: [
-          "Card 90+ transition flow: 6.97% in 2026Q2 vs 5.32% in 2019Q4 and a 3.04% trough in 2022Q1",
-          "G.19 revolving outstanding: $1.351T in 2026Q2, up ~24% from 2019Q4 and ~42% from the 2021Q1 trough",
-          "Peak card stress printed 7.18% in 2024Q2; the latest print is still within 0.21 pp of that high",
+          "Card 90+ transition flow: 6.87% in 2026Q3 vs 5.32% in 2019Q4 and a 3.04% trough in 2022Q1",
+          "G.19 revolving outstanding: $1.364T in 2026Q3, up ~25% from 2019Q4 and ~43% from the 2021Q1 trough",
+          "Peak card stress printed 7.18% in 2024Q2; 2026Q3 was 0.31 pp below that high",
           "Cards lead the product ladder for serious-delinquency flow — well above auto (~3%) and mortgage (~1.5%)"
     ],
-    content: `Two meters, not one. The New York Fed’s Consumer Credit Panel prints an annualized **flow into serious delinquency** — the share of credit-card balances that newly reach **90 or more days past due** in a quarter. The Federal Reserve’s G.19 release prints **revolving consumer credit outstanding**, the seasonally adjusted stock of revolving balances on lenders’ books. In **2026Q2**, those meters read **6.97%** and **$1.351 trillion**. The first number is near a post-pandemic high. The second is a new high for the modern G.19 revolving series. That pairing is the story: card stress did not fall back to its pre-pandemic lane while the revolving stock kept climbing.
+    content: `Two meters, not one. The New York Fed’s Consumer Credit Panel prints an annualized **flow into serious delinquency** — the share of credit-card balances that newly reach **90 or more days past due** in a quarter. The Federal Reserve’s G.19 release prints **revolving consumer credit outstanding**, the seasonally adjusted stock of revolving balances on lenders’ books. In **2026Q3**, those meters read **6.87%** and **$1.364 trillion**. The first number is near a post-pandemic high. The second, September’s level, is the highest monthly figure in the G.19 revolving series. That pairing is the story: card stress did not fall back to its pre-pandemic lane while the revolving stock kept climbing.
 
 The interactive dashboard above holds the pairing open. Toggle **Stress vs stock** for a dual-axis read of the CCP card 90+ flow against G.19 revolving dollars. Switch to **Indexed gap** to rebase both series to **2019Q4 = 100** and watch the combined elevation. **Product ladder** puts cards beside auto, mortgage, HELOC, and other consumer debt on the same 90+ flow scale. **Balance scatter** plots each quarter as a point in stock–stress space, with bubble size from CCP card balances.
 
@@ -2066,7 +2071,7 @@ The interactive dashboard above holds the pairing open. Toggle **Stress vs stock
 
 The NY Fed’s serious-delinquency transition is **not** the stock share of balances already 90+ days late. It is a **flow**: balances that have newly become at least 90 days late in the reference quarter, divided by balances that were current or less than 90 days past due in the previous quarter, then **annualized**. That definition matters for desks that confuse a transition rate with a backlog rate. A high flow can coexist with a rising or falling stock of seriously delinquent dollars, depending on cure, charge-off, and balance growth.
 
-For credit cards, the flow printed **5.32%** in **2019Q4**, collapsed to a trough of **3.04%** in **2022Q1** during the stimulus and forbearance window, then climbed through **2023–24** to a peak of **7.18%** in **2024Q2** (matched again in **2024Q4**). By **2026Q2** the print was **6.97%** — only **0.21 percentage points** below the peak, and still **1.65 pp** above the 2019Q4 baseline. The rebound from the trough is nearly **four percentage points**.
+For credit cards, the flow printed **5.32%** in **2019Q4**, collapsed to a trough of **3.04%** in **2022Q1** during the stimulus and forbearance window, then climbed through **2023–24** to a peak of **7.18%** in **2024Q2** (matched again in **2024Q4**). By **2026Q3** the print was **6.87%** — only **0.31 percentage points** below the peak, and still **1.55 pp** above the 2019Q4 baseline. The rebound from the trough is nearly **four percentage points**.
 
 The same workbook’s **stock** share of card balances already 90+ days delinquent sits near **13%** in the latest quarter. Stock and flow move together directionally, but they are not substitutes. Flow answers “how fast is new serious delinquency arriving?” Stock answers “how thick is the already-late pile?” This post stays with the flow meter the NY Fed headlines in its release tables.
 
@@ -2074,7 +2079,7 @@ The same workbook’s **stock** share of card balances already 90+ days delinque
 
 G.19 revolving credit outstanding (FRED **REVOLSL**, seasonally adjusted) is a Board concept that covers revolving consumer credit owned and securitized — mostly credit cards, but not identical to the CCP’s Equifax card-balance perimeter. Treat it as the **stock companion**, not a one-for-one twin of CCP card dollars.
 
-Quarter-end prints tell a clear path. Revolving stood near **$1.09 trillion** in **2019Q4**, fell to about **$952 billion** in **2021Q1** as households paid down revolving lines, then climbed almost without interruption through the hiking cycle. By **2026Q2** the stock was **$1.351 trillion** — roughly **24%** above the pre-pandemic quarter and about **42%** above the trough. CCP card balances show the same shape in Equifax dollars: **$0.93 trillion** in 2019Q4, a pandemic dip, then **$1.26 trillion** by 2026Q2.
+Quarter-end prints tell a clear path. Revolving stood near **$1.09 trillion** in **2019Q4**, fell to about **$952 billion** in **2021Q1** as households paid down revolving lines, then climbed almost without interruption through the hiking cycle. By **September 2026** the stock was **$1.364 trillion** — roughly **25%** above the pre-pandemic quarter and about **43%** above the trough. October’s reading, **$1.361 trillion**, was slightly lower. CCP card balances show the same shape in Equifax dollars: **$0.93 trillion** in 2019Q4, a pandemic dip, then **$1.285 trillion** by 2026Q3.
 
 The awkward fact for a “stress is healing” narrative is timing. Card 90+ flow peaked in **2024** and has since **leveled near 7%**, not retraced toward 5%. Revolving stock, meanwhile, kept printing new highs into **2026**. The system is carrying more revolving dollars at a still-elevated rate of new serious delinquency.
 
@@ -2083,23 +2088,23 @@ The awkward fact for a “stress is healing” narrative is timing. Card 90+ flo
 | 2019Q4 (pre-pandemic) | 5.32% | $1,092B | $0.93T |
 | 2021Q1 / 2022Q1 troughs | 3.04% (stress) | $952B (stock) | $0.77T |
 | 2024Q2 (stress peak) | 7.18% | $1,331B | $1.14T |
-| 2026Q2 (latest) | 6.97% | $1,351B | $1.26T |
+| 2026Q3 | 6.87% | $1,364B | $1.285T |
 
 ## Indexed: both series above the 2019 tape
 
-Rebasing to **2019Q4 = 100** makes the co-movement easier to see without dual axes. The revolving index sits near **124** in 2026Q2. The card 90+ index sits near **131**. Define **combined elevation** as the sum of those two excesses over 100: about **+55** index points. That is not a causal claim — it is a compact way to say “stock is thicker *and* new serious delinquency is hotter than the eve of the pandemic.”
+Rebasing to **2019Q4 = 100** makes the co-movement easier to see without dual axes. The revolving index was near **125** in 2026Q3. The card 90+ index was near **129**. Define **combined elevation** as the sum of those two excesses over 100: about **+54** index points. That is not a causal claim — it is a compact way to say “stock is thicker *and* new serious delinquency is hotter than the eve of the pandemic.”
 
-During the 2020–21 window the indexes diverged the other way: revolving fell and card transitions collapsed, so combined elevation went deeply negative. From **2022** onward both legs turned up. By late **2024** the stress index was already north of **130** while the stock index was still climbing through mid-**120s**. The ribbon panel in the dashboard is that arithmetic over time.
+During the 2020–21 window the indexes diverged the other way: revolving fell and card transitions collapsed, so combined elevation went deeply negative. From **2022** onward both legs turned up. Through **2024** the stress index was above **130** while the stock index was near **120**. The ribbon panel in the dashboard is that arithmetic over time.
 
 ## Cards still lead the product ladder
 
-Serious-delinquency flow is product-conditioned. In **2026Q2**, the NY Fed’s annualized 90+ transitions read roughly:
+Serious-delinquency flow is product-conditioned. In **2026Q3**, the NY Fed’s annualized 90+ transitions read roughly:
 
-- Credit cards: **6.97%**
-- Other consumer: **5.19%**
-- Auto loans: **3.00%**
-- Mortgage: **1.52%**
-- HELOC: **1.15%**
+- Credit cards: **6.87%**
+- Other consumer: **5.13%**
+- Auto loans: **3.02%**
+- Mortgage: **1.60%**
+- HELOC: **1.17%**
 
 Cards remain the clear leader for new serious delinquency among major consumer products (student loans are a separate reporting story after the pandemic pause and re-reporting, so they are not the clean comparator here). Auto sits in a middle band near **3%**. Mortgage and HELOC stay far lower on the flow meter even as their transitions have edged up from pandemic floors.
 
@@ -2113,25 +2118,27 @@ Three phases organize the 2018–2026 tape.
 
 **Phase 2 — Paydown and suppressed transitions (2020–2021).** Stimulus checks, forbearance, and a temporary cash buffer drove revolving balances down and cut the arrival rate of new 90+ card balances. The stress trough (**3.04%** in 2022Q1) and the stock trough (**$952B** in 2021Q1) are the clean low points in this cut.
 
-**Phase 3 — Releveraging with sticky stress (2022–2026).** As balances refilled and rates rose, card 90+ flow climbed through **2023** and peaked near **7.2%** in **2024**. Since then the flow has **leveled**, not collapsed. Revolving stock kept growing into **2026Q2**. The desk question is no longer “will stress rise from the trough?” — it already has. The live question is whether a ~**7%** transition rate can coexist with a still-rising revolving stock without forcing a sharper contraction in new credit or a faster charge-off cycle.
+**Phase 3 — Releveraging with sticky stress (2022–2026).** As balances refilled and rates rose, card 90+ flow climbed through **2023** and peaked near **7.2%** in **2024**. Since then the flow has **leveled**, not collapsed. Revolving stock kept growing into **2026Q3**. The desk question is no longer “will stress rise from the trough?” — it already has. The live question is whether a ~**7%** transition rate can coexist with a still-rising revolving stock without forcing a sharper contraction in new credit or a faster charge-off cycle.
 
 ## Caveats and concept bridges
 
 **CCP cards ≠ G.19 revolving.** The Equifax-based CCP card balance is a large share of revolving credit, but G.19 includes a broader revolving perimeter and uses a different consolidation of owned and securitized receivables. Directional co-movement is the claim; dollar identity is not.
 
-**Flow ≠ stock delinquency.** The 90+ transition rate annualizes *new* serious delinquency. The percent of balances already 90+ days late is a separate page in the NY Fed report (near **13%** for cards in the latest print). Do not paste a flow print into a stock model.
+**Flow ≠ stock delinquency.** The 90+ transition rate annualizes *new* serious delinquency. The percent of balances already 90+ days late is a separate page in the NY Fed report (near **13%** for cards in the 2026 Q3 report). Do not paste a flow print into a stock model.
 
 **Annualization and seasonality.** Transition rates are annualized shares. G.19 levels here are seasonally adjusted quarter-ends. Short-horizon month-to-month noise in revolving can differ from the quarterly CCP cadence.
 
 **Student loans distort “ALL” aggregates.** Re-reporting of federal student loan delinquencies after the pandemic pause lifts some all-product averages. Product-level card and auto prints remain the cleaner stress read for this post.
 
-**Revisions.** G.19 and CCP vintages revise. The figures here follow the **August 2026** HHDC workbook and the **August 7, 2026** G.19 release (June 2026 data). Later prints can restate levels without changing the qualitative pairing.
+**Revisions.** G.19 and CCP vintages revise. The figures here follow the **November 2026** HHDC workbook and the **December 7, 2026** G.19 release (data through October 2026). That release puts June 2026 at **$1.354 trillion**, against **$1.351 trillion** in the August release this post first used.
 
 ## What to watch next
 
-Three prints will decide whether this is a plateau or a turn. First, whether the card 90+ flow breaks meaningfully below **6.5%** or re-tests the **7.2%** peak. Second, whether G.19 revolving can keep printing above **$1.35 trillion** if charge-offs accelerate. Third, whether CCP card balances and G.19 revolving continue to climb in parallel, or whether the concept bridge widens as lenders tighten lines.
+Three readings in releases after 2026 Q3 bear on whether this is a plateau or a turn. First, whether the card 90+ flow breaks meaningfully below **6.5%** or re-tests the **7.2%** peak. Second, whether G.19 revolving can keep printing above **$1.36 trillion** if charge-offs accelerate. Third, whether CCP card balances and G.19 revolving continue to climb in parallel, or whether the concept bridge widens as lenders tighten lines.
 
-Until those prints move, the headline remains a dual meter: **card serious-delinquency transitions near 7%** against a **revolving credit stock at $1.35 trillion**. Stress stayed elevated. The stock kept growing. That is the 2026Q2 read from the NY Fed panel and the Board’s G.19 release.`,
+Until those prints move, the headline remains a dual meter: **card serious-delinquency transitions near 7%** against a **revolving credit stock at $1.36 trillion**. Stress stayed elevated. The stock kept growing. That is the 2026Q3 read from the NY Fed panel and the Board’s G.19 release.
+
+**Updated December 24, 2026:** added 2026 Q3 from the New York Fed’s November report and moved the Federal Reserve figures to its December 7 release.`,
   },
   {
     id: "ev-electricity-cost-per-mile-versus-gasoline-cost-per-mile-2026",
@@ -2639,7 +2646,7 @@ Geography concentrates the risk. EPA states that CSO communities are **mostly lo
 
 ## The 850-billion-gallon problem that never got a rematch
 
-Volume is the harder ledger. In 2004, EPA estimated that CSOs released **850 billion gallons** of contaminated discharges each year. That figure still appears in GAO’s summary of the national picture. It is not a live telemetry total. It is a **carried national benchmark** — useful as an order of magnitude, dangerous if treated as this year’s measured discharge.
+Volume is the harder ledger. In 2004, EPA estimated that CSOs released **850 billion gallons** of contaminated discharges each year. That figure still appears in GAO’s summary of the national picture. It is not a live telemetry total. It is a **carried national benchmark** — useful as an order of magnitude, dangerous if treated as a current measurement of discharge.
 
 Why no rematch? Overflow volume depends on rainfall intensity, snowmelt, upstream I/I (infiltration and inflow), storage online that year, and how each permittee models or meters events. States publish annual CSO reports with widely different methods. EPA’s Phase 2 NPDES electronic reporting rule is supposed to improve national tracking, with fuller realization still years out on GAO’s monitoring timeline. Until then, the United States has a **community inventory that refreshes weekly** and a **volume census that froze in the mid-2000s**.
 
@@ -3084,7 +3091,7 @@ Local jails held an average of **667,700** people a day in the year to June 2024
 | Larceny-theft | 1,535.0 | 1,274.1 | 1,144.1 |
 | Motor vehicle theft | 216.0 | 256.0 | 197.0 |
 
-The property crime rate fell further in 2025, to 1,534.8. Jail figures for 2025 are not yet published.
+The property crime rate fell further in 2025, to 1,534.8. Jail figures for 2025 had not been published when this was written.
 
 ## What the comparison cannot show
 
@@ -3461,6 +3468,8 @@ U.S. Children's Bureau, AFCARS reports for [2019](https://acf.gov/sites/default/
     visualization: "stranded-spent-fuel-at-shutdown-reactor-sites-2026",
     layout: "default",
     content: `*Note added December 23, 2026: the counts here are as of December 31, 2022. Palisades, one of the 20 sites, [returned to operational status](https://world-nuclear-news.org/articles/palisades-re-enters-operational-status) in August 2025. We also corrected one share below from 13.5% to 13.6%.*
+
+*Note added December 24, 2026: a [newer Idaho National Laboratory inventory](https://curie.pnnl.gov/system/files/FY25%20Inventory%20Report_INL_RPT-25-88353%20Rev.%20002.pdf) counts 10,673 metric tons of uranium at 18 fully shut sites, with 23 reactors, at the end of 2024. Palisades and Three Mile Island Unit 1 are no longer in that group because both are planned to restart. Everything below remains as of the end of 2022.*
 
 When a US power reactor permanently shuts down, the electricity stops. The used fuel usually does not leave. Until the federal government opens a geologic repository — or an accepted consolidated interim storage facility that can actually take commercial canisters — that inventory stays on the former generating campus, increasingly in dry casks on an Independent Spent Fuel Storage Installation (ISFSI).
 
@@ -4446,6 +4455,8 @@ In plain numbers, visits went from 3.95 to 2.47 per resident and electronic circ
 
 The two measures are not interchangeable: a digital loan does not replace a visit for programs, computers or a place to sit. Fiscal years differ among states, and 2020 and 2021 include pandemic closures. The survey's public files include some estimated values where libraries did not report.
 
+The [fiscal 2024 files](https://www.imls.gov/sites/default/files/2026-06/pls_fy2024_csv.zip) are out. On the same method, visits per resident were 34% below fiscal 2019, still down in all 50 states and the District of Columbia. The comparison above stops at 2023 because Florida, Iowa, Massachusetts and Oregon have no electronic circulation total for 2024.
+
 ## Sources
 
 Institute of Museum and Library Services, [Public Libraries Survey](https://www.imls.gov/research-evaluation/surveys/public-libraries-survey-pls), with data files for [fiscal 2019](https://www.imls.gov/sites/default/files/2021-05/pls_fy2019_csv.zip) and [fiscal 2023](https://www.imls.gov/sites/default/files/2025-08/pls_fy2023_csv.zip). State and national ratios are ours, leaving out territories.
@@ -4706,7 +4717,7 @@ The interactive dashboard above stacks the KFF offer ladder, MEPS enrollment pat
 
 ## The firm offer ladder is steep before 200 workers
 
-KFF’s 2025 sample covers firms with **10 or more** employees (the survey dropped the 3–9 cut this year). Among that universe, offer rates climb almost monotonically with size:
+KFF’s 2025 sample covers firms with **10 or more** employees (the survey dropped the 3–9 cut that year). Among that universe, offer rates climb almost monotonically with size:
 
 | Firm size (KFF 2025) | Share of firms offering health benefits |
 | --- | ---: |
@@ -6023,19 +6034,19 @@ Surface Transportation Board, [Class I railroad employment data](https://www.stb
     title:
       "Charted: China Makes Most of Its Steel With Oxygen Converters, the US With Electric Furnaces",
     excerpt:
-      "Oxygen converters made 90.1% of China's steel in 2023, against 31.7% in the United States and 71.1% worldwide.",
+      "Oxygen converters made 89.4% of China's steel in 2025, against 28.7% in the United States and 69.4% worldwide.",
     category: "Industry",
     themeId: "heavy-materials-carbon",
     imageUrl:
-      "/images/industry-blast-furnace-vs-eaf-steel-by-country-2026-v2-hero.png",
+      "/images/industry-blast-furnace-vs-eaf-steel-by-country-2026-v3-hero.png",
     imageAlt:
       "Bar chart of the oxygen converter share of steelmaking by country",
     publishedAt: "2026-08-23T12:00:00Z",
-    updatedAt: "2026-12-23T00:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "blast-furnace-vs-eaf-steel-by-country-2026",
     layout: "default",
-    content: `China made **90.1%** of its steel in oxygen converters in 2023. The United States made **68.3%** of its steel in electric furnaces. Worldwide, oxygen converters accounted for 71.1% and electric furnaces for 28.6%, out of 1,892 million metric tons.
+    content: `China made **89.4%** of its steel in oxygen converters in 2025. The United States made **71.3%** of its steel in electric furnaces. Across the countries in the association’s table, which cover almost all world output, oxygen converters accounted for 69.4% and electric furnaces for 30.3%, out of 1,849 million metric tons.
 
 Oxygen converters are fed mainly with iron from blast furnaces, so the oxygen share is a close stand-in for the blast furnace route. It is not a direct measurement of it. Electric furnaces melt scrap, directly reduced iron or both.
 
@@ -6043,22 +6054,22 @@ Oxygen converters are fed mainly with iron from blast furnaces, so the oxygen sh
 
 | Country | Crude steel, million metric tons | Oxygen converter | Electric furnace |
 | --- | ---: | ---: | ---: |
-| China | 1,019.1 | 90.1% | 9.9% |
-| India | 140.8 | 43.6% | 56.4% |
-| Japan | 87.0 | 73.8% | 26.2% |
-| United States | 81.4 | 31.7% | 68.3% |
-| Russia | 76.0 | 65.1% | 32.0% |
-| South Korea | 66.7 | 70.5% | 29.5% |
-| Germany | 35.4 | 72.3% | 27.7% |
-| Türkiye | 33.7 | 28.4% | 71.6% |
-| Brazil | 31.8 | 76.2% | 22.5% |
-| Iran | 31.0 | 7.9% | 92.1% |
-| Italy | 21.1 | 14.2% | 85.8% |
-| Taiwan | 19.1 | 59.2% | 40.8% |
-| Mexico | 16.2 | 6.6% | 93.4% |
-| France | 10.0 | 59.2% | 40.8% |
+| China | 960.8 | 89.4% | 10.6% |
+| India | 164.9 | 42.3% | 57.7% |
+| United States | 81.9 | 28.7% | 71.3% |
+| Japan | 80.7 | 74.2% | 25.8% |
+| Russia | 67.9 | 64.9% | 33.0% |
+| South Korea | 62.2 | 73.0% | 27.0% |
+| Türkiye | 38.1 | 27.8% | 72.2% |
+| Germany | 34.1 | 69.4% | 30.6% |
+| Brazil | 33.4 | 76.0% | 22.9% |
+| Iran | 32.0 | 8.1% | 91.9% |
+| Italy | 20.7 | 9.9% | 90.1% |
+| Taiwan | 17.2 | 60.3% | 39.7% |
+| Mexico | 13.5 | 4.1% | 95.9% |
+| France | 9.9 | 63.6% | 36.4% |
 
-Russia and Brazil also report small amounts from other processes, so their two columns add to less than 100%. For the 27 countries of the European Union together, the split was 55.2% oxygen and 44.8% electric.
+Russia and Brazil also report small amounts from other processes, so their two columns add to less than 100%. China’s figures are estimates, as are those for the United States, Russia, France, Italy and Iran. For the 27 countries of the European Union together, the split was 54.2% oxygen and 45.8% electric.
 
 ## Why the route matters
 
@@ -6066,11 +6077,11 @@ The blast furnace route uses coal to turn ore into iron and generally emits much
 
 ## The global mix does change
 
-The oxygen converter share was 74.3% in 2015, according to the same association's statistical yearbook, compared with 71.1% in 2023.
+The oxygen converter share was 74.3% in 2015, according to the same association's statistical yearbook, compared with 69.4% in 2025.
 
 ## Sources
 
-World Steel Association, [World Steel in Figures 2024](https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2024.pdf) and [Steel Statistical Yearbook 2017](https://worldsteel.org/wp-content/uploads/Steel-Statistical-Yearbook-2017.pdf).
+World Steel Association, [World Steel in Figures 2026](https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2026.pdf) and [Steel Statistical Yearbook 2017](https://worldsteel.org/wp-content/uploads/Steel-Statistical-Yearbook-2017.pdf).
 
 **Corrected December 23, 2026:** the chart in an earlier version showed wrong shares for India, Mexico and Iran, included Vietnam, for which the source gives no split, and showed an emissions series with no source. The article also said the global share had held at 70 to 72% since 2010, which was wrong. These have been corrected or removed.`,
   },
@@ -6571,7 +6582,7 @@ A launch is counted once whether it carries one small satellite or many tons. Fa
 | 2024 | 1,478 | 1,525 |
 | 2025 | 1,432 | 1,047 |
 
-Single years swing widely because the household figures come from a sample survey. The change was 3,056 thousand in 2020 and 691 thousand in 2021. Totals over several years are more dependable than any one of them.
+Single years swing widely because the household figures come from a sample survey. The change was 3,056 thousand in 2020 and 691 thousand in 2021. Totals over several years are more dependable than any one of them. The 2025 figure averages 11 months: the survey collected no data in October 2025 because federal funding had lapsed.
 
 ## Reading the gap
 
@@ -6761,21 +6772,21 @@ The Loadstar, [Post-CNY demand looks weak after transpacific capacity shuffle](h
     id: "four-firm-beefpacking-share-2026",
     slug: "four-firm-beefpacking-share-2026",
     title:
-      "Charted: Four Firms Slaughtered 81% of U.S. Fed Cattle in 2021",
+      "Charted: Four Firms Slaughtered 81% of U.S. Fed Cattle in 2025",
     excerpt:
       "In some cattle regions buyers are far more concentrated than the national figure suggests, and cash sales have become a small share of the market.",
     category: "Food & Agriculture",
     themeId: "cattle-beef-squeeze",
     imageUrl:
-      "/images/food-agriculture-four-firm-beefpacking-share-2026-v2-hero.png",
+      "/images/food-agriculture-four-firm-beefpacking-share-2026-v3-hero.png",
     imageAlt:
       "Line chart of the four largest packers' share of cattle slaughter",
     publishedAt: "2026-08-23T21:00:00Z",
-    updatedAt: "2026-12-23T00:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "four-firm-beefpacking-share-2026",
     layout: "default",
-    content: `Four companies slaughtered **81%** of U.S. steers and heifers in 2021, the cattle that supply most steaks and roasts. In 1980 the figure was **35.7%**.
+    content: `Four companies slaughtered **81%** of U.S. steers and heifers in 2025, the cattle that supply most steaks and roasts. In 1980 the figure was **35.7%**.
 
 ## National concentration
 
@@ -6791,12 +6802,16 @@ The Loadstar, [Post-CNY demand looks weak after transpacific capacity shuffle](h
 | 2019 | 85 | 50 |
 | 2020 | 81 | 46 |
 | 2021 | 81 | 47 |
+| 2022 | 80 | 45 |
+| 2023 | 77 | 43 |
+| 2024 | 82 | 47 |
+| 2025 | 81 | 43 |
 
-The share for steers and heifers had reached 79.3% by 1995 and stayed in the low-to-mid 80s through 2021. Cow and bull slaughter is much less concentrated.
+The share for steers and heifers had reached 79.3% by 1995. From 2012 to 2025 it ran between 77% and 85%. Cow and bull slaughter is much less concentrated.
 
 ## Regions are tighter than the nation
 
-Cattle are usually sold to plants within trucking distance, so national figures understate how few buyers a seller may have. A concentration index (HHI) rises as fewer firms hold more of a market. For steers and heifers it was **1,687** nationally in 2021. USDA reports that regional values ran from 2,200 to 2,400 in Kansas and Nebraska and above 3,200 in Texas, Oklahoma and New Mexico.
+Cattle are usually sold to plants within trucking distance, so national figures understate how few buyers a seller may have. A concentration index (HHI) rises as fewer firms hold more of a market. For steers and heifers it was **1,716** nationally in 2025. USDA’s latest regional figures used here are for 2021, when they ran from 2,200 to 2,400 in Kansas and Nebraska and above 3,200 in Texas, Oklahoma and New Mexico.
 
 ## Fewer cattle sold for cash
 
@@ -6821,9 +6836,11 @@ These are estimates by Sterling Marketing, as reported by the Meat Institute, a 
 
 ## Sources
 
-U.S. Department of Agriculture, [Packers and Stockyards report to Congress, 2021 to 2022](https://www.ams.usda.gov/sites/default/files/media/PackersandStockyards2021_2022ReporttoCongress.pdf). USDA, [advance notice on cattle price discovery, Federal Register, October 11, 2024](https://www.govinfo.gov/content/pkg/FR-2024-10-11/pdf/2024-23528.pdf). Meat Institute, [beef cattle market update](https://www.meatinstitute.org/sites/default/files/documents/MI_BeefCattleMarketUpdate.pdf).
+U.S. Department of Agriculture, [Packers and Stockyards Division annual report, 2025](https://www.ams.usda.gov/sites/default/files/media/PSD2025AnnualReport.pdf) (2021 to 2025) and [report to Congress, 2021 to 2022](https://www.ams.usda.gov/sites/default/files/media/PackersandStockyards2021_2022ReporttoCongress.pdf) (earlier years). USDA, [advance notice on cattle price discovery, Federal Register, October 11, 2024](https://www.govinfo.gov/content/pkg/FR-2024-10-11/pdf/2024-23528.pdf). Meat Institute, [beef cattle market update](https://www.meatinstitute.org/sites/default/files/documents/MI_BeefCattleMarketUpdate.pdf).
 
-**Corrected December 23, 2026:** an earlier version plotted concentration values for Colorado and Iowa-Minnesota that had no source, had three yearly shares wrong and included plant-size and weekly margin figures we could not check.`,
+**Corrected December 23, 2026:** an earlier version plotted concentration values for Colorado and Iowa-Minnesota that had no source, had three yearly shares wrong and included plant-size and weekly margin figures we could not check.
+
+**Updated December 24, 2026:** added 2022 to 2025.`,
   },
   {
     id: "women-and-men-in-apprentice-trades-2026",
@@ -7818,21 +7835,21 @@ Sources:
     id: "admitted-homeowners-insurers-exiting-coastal-states-2026",
     slug: "admitted-homeowners-insurers-exiting-coastal-states-2026",
     title:
-      "Charted: Home Insurers of Last Resort Gained Ground in Florida and California",
+      "Charted: Florida's Insurer of Last Resort Fell From 18% to 4% of Home Premiums",
     excerpt:
-      "Florida's Citizens went from 7% of residential premiums in 2018 to 17% in 2023. California's FAIR Plan went from 1.6% to 3.7% of new and renewed policies.",
+      "Florida's Citizens took 18% of home insurance premiums in 2022 and 4% in 2025. California's FAIR Plan rose to 3.7% of policies by 2023.",
     category: "Finance",
     themeId: "property-insurance-retreat",
     imageUrl:
-      "/images/finance-admitted-homeowners-insurers-exiting-coastal-states-2026-v2-hero.png",
+      "/images/finance-admitted-homeowners-insurers-exiting-coastal-states-2026-v3-hero.png",
     imageAlt:
-      "Bar chart of the Citizens share of Florida residential premiums from 2018 to 2023",
+      "Bar chart of the Citizens share of Florida residential premiums from 2018 to 2025",
     publishedAt: "2026-08-23T09:00:00Z",
-    updatedAt: "2026-12-23T00:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "admitted-homeowners-insurers-exiting-coastal-states-2026",
     layout: "default",
-    content: `When ordinary insurers will not write a home, owners in some states turn to an insurer of last resort. In Florida, that insurer, **Citizens**, took **7%** of personal residential premiums in 2018 and **17%** in 2023. In California, the **FAIR Plan** went from **1.6%** of new and renewed residential policies in 2018 to **3.7%** in 2023.
+    content: `When ordinary insurers will not write a home, owners in some states turn to an insurer of last resort. In Florida, that insurer, **Citizens**, took **7%** of personal residential premiums in 2018, **18%** in 2022 and **4%** in 2025. In California, the **FAIR Plan** went from **1.6%** of new and renewed residential policies in 2018 to **3.7%** in 2023, the last year in the figures used here.
 
 ## Florida, share of premiums
 
@@ -7844,8 +7861,10 @@ Sources:
 | 2021 | 12.1% | 81.7% | 6.2% | 754,475 |
 | 2022 | 17.8% | 76.1% | 6.1% | 1,139,374 |
 | 2023 | 16.7% | 77.8% | 5.5% | 1,215,186 |
+| 2024 | 12.0% | 82.5% | 5.5% | 924,732 |
+| 2025 | 4.2% | 90.3% | 5.5% | 389,157 |
 
-Admitted insurers, the ordinary state-regulated companies, lost share but not premium: theirs rose from $9.6 billion to $15.5 billion, while Citizens' rose from $783 million to $3.3 billion. Surplus lines insurers, which are less tightly regulated, did not gain share.
+Admitted insurers, the ordinary state-regulated companies, wrote $9.6 billion of premiums in 2018 and $20.1 billion in 2025. Citizens' premiums rose from $783 million to $3.3 billion in 2023, then fell to $936 million. Surplus lines insurers, which are less tightly regulated, had a smaller share in 2025 than in 2018. Citizens kept shrinking in 2026, to 250,845 policies at the end of September. These figures do not show why.
 
 ## California, share of new and renewed policies
 
@@ -7865,13 +7884,15 @@ The California figures cover insurers writing at least $5 million in premium, ab
 
 ## How current this is
 
-Both series end in 2023. We could not get year-end figures for later years, and the Florida market in particular may look different now. The two states measure different things, premiums in one and policy counts in the other, so their percentages should not be compared with each other.
+The Florida table runs to the end of 2025. The California series ends in 2023; we did not find a later figure measured the same way, and that market may look different now. The two states measure different things, premiums in one and policy counts in the other, so their percentages should not be compared with each other.
 
 ## Sources
 
-Citizens Property Insurance Corporation, [Florida Residential Property Market Share, September 30, 2024](https://www.citizensfla.com/documents/20702/93160/20240930+Market+Share+Report.pdf). California Department of Insurance, [Summary on Residential Insurance Policies and the FAIR Plan](https://www.insurance.ca.gov/01-consumers/200-wrr/upload/CDI-Fact-Sheet-Summary-on-Residential-Insurance-Policies-and-the-FAIR-Plan-v-011325.pdf), January 2025.
+Citizens Property Insurance Corporation, [Florida Residential Property Market Share, September 30, 2026](https://www.citizensfla.com/documents/20702/93160/20260930+Market+Share+Report.pdf). California Department of Insurance, [Summary on Residential Insurance Policies and the FAIR Plan](https://www.insurance.ca.gov/01-consumers/200-wrr/upload/CDI-Fact-Sheet-Summary-on-Residential-Insurance-Policies-and-the-FAIR-Plan-v-011325.pdf), January 2025.
 
-**Rewritten December 23, 2026:** an earlier version overstated Florida's Citizens premiums and share, showed surplus lines rising much faster than they did, and included Louisiana and estimated figures that our sources do not support. It also framed the change as premium leaving admitted insurers, whose Florida premiums in fact grew.`,
+**Rewritten December 23, 2026:** an earlier version overstated Florida's Citizens premiums and share, showed surplus lines rising much faster than they did, and included Louisiana and estimated figures that our sources do not support. It also framed the change as premium leaving admitted insurers, whose Florida premiums in fact grew.
+
+**Updated December 24, 2026:** added Florida’s 2024 and 2025 year-end figures, which reverse the direction of the earlier headline.`,
   },
   {
     id: "us-traffic-deaths-per-vmt-vs-peer-countries-2026",
@@ -9410,87 +9431,86 @@ Japan Ship Exporters' Association, [current status of the shipbuilding industry,
     id: "copper-mine-vs-refinery-geography-2026",
     slug: "copper-mine-vs-refinery-geography-2026",
     title:
-      "Charted: China Refines 44% of World Copper — and Mines Only 8%",
+      "Charted: China Refines 48% of World Copper — and Mines Only 8%",
     excerpt:
-      "USGS: in 2024 China refined about 44% of the world’s copper but mined only about 8%. Chile digs 23% of mine tons but refines 7%.",
-    content: `Copper headlines usually start with **Chile**, the **DRC**, or a COMEX spike. Those are mine and price stories. The U.S. Geological Survey’s Mineral Commodity Summaries 2025 tells a different geography story once you put **mine production** next to **refinery production**. In **2024**, the world mined about **23 million metric tons** of copper (copper content) and refined about **27 million tons**. **China** accounted for roughly **1.8 Mt** of mine output — about **8%** of the dug total — and **12 Mt** of refined metal — about **44%** of the refined total. China’s refine share is roughly **5.7×** its mine share.
+      "USGS: in 2025 China refined about 48% of the world’s copper but mined only about 8%. Chile digs 23% of mine tons but refines 6%.",
+    content: `Copper headlines usually start with **Chile**, the **DRC**, or a COMEX spike. Those are mine and price stories. The U.S. Geological Survey’s Mineral Commodity Summaries 2026 shows a different geography once you put **mine production** next to **refinery production**. In **2025**, the world mined about **23 million metric tons** of copper (copper content) and refined about **29 million**. **China** accounted for roughly **1.8 million** of mine output, about **8%** of the total, and **14 million** of refined metal, about **48%**. China’s refining share is roughly **6 times** its mining share.
 
-That gap is the core answer to the question this post asks: **who digs copper versus who refines it?** The interactive dashboard above maps dumbbells of mine vs refine shares, percentage-point gaps, a scatter of the two axes, and US refined-import sources. Pair it with our [natural graphite mine concentration](/blog/natural-graphite-mine-concentration-2024) piece — a one-country *mine* monopoly — and with [phosphate fertilizer export dependence](/blog/phosphate-fertilizer-export-dependence-2026), where the binding constraint is often processed product trade rather than rock alone. Copper’s chokepoint sits in the **smelter–refinery layer**.
+That gap answers the question this post asks: **who digs copper and who refines it?** The dashboard above compares mine and refinery shares, the gaps between them and U.S. refined copper import sources. Pair it with our [natural graphite mine concentration](/blog/natural-graphite-mine-concentration-2024) post and with [phosphate fertilizer export dependence](/blog/phosphate-fertilizer-export-dependence-2026). Copper’s chokepoint sits in the **smelter and refinery layer**.
 
 ## The dig-versus-refine split, in one table
 
-| Country (2024e, USGS) | Mine (kt) | Mine share | Refine (kt) | Refine share | Gap (pp) |
+| Country (2025, USGS estimates) | Mine (thousand t) | Mine share | Refinery (thousand t) | Refinery share | Gap (points) |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| China | 1,800 | ~7.8% | 12,000 | ~44.4% | **+36.6** |
-| Chile | 5,300 | ~23.0% | 1,900 | ~7.0% | −16.0 |
-| Congo (Kinshasa) | 3,300 | ~14.3% | 2,500 | ~9.3% | −5.1 |
-| Peru | 2,600 | ~11.3% | 390 | ~1.4% | −9.9 |
-| Japan | 0 | 0% | 1,600 | ~5.9% | +5.9 |
-| United States | 1,100 | ~4.8% | 890 | ~3.3% | −1.5 |
-| World (rounded) | 23,000 | 100% | 27,000 | 100% | — |
+| China | 1,800 | 7.8% | 14,000 | 48.3% | **+40.4** |
+| Chile | 5,300 | 23.0% | 1,700 | 5.9% | −17.2 |
+| Congo (Kinshasa) | 3,200 | 13.9% | 2,800 | 9.7% | −4.3 |
+| Peru | 2,700 | 11.7% | 340 | 1.2% | −10.6 |
+| Japan | 0 | 0% | 1,400 | 4.8% | +4.8 |
+| United States | 1,000 | 4.3% | 850 | 2.9% | −1.4 |
+| World (rounded) | 23,000 | 100% | 29,000 | 100% | — |
 
-Shares use USGS rounded world totals. The refinery world total exceeds the mine total because USGS refinery figures include **secondary** (scrap) refining. That does not erase the China story: even allowing for scrap, no other country comes close to a **12 Mt** refine print while sitting under **2 Mt** of mine output.
+Shares use the USGS rounded world totals. The refinery total exceeds the mine total because USGS refinery figures include **secondary** (scrap) refining. That does not erase the China story: no other country comes close to **14 million tons** of refined output.
 
 ## Why mine maps alone mislead
 
-If you ranked countries by mine tons alone, the podium is **Chile → DRC → Peru**. Those three together mined about **11.2 Mt** in 2024 — roughly **49%** of world mine output. That is concentrated, but it is a *plural* concentration across two continents, not a single-jurisdiction monopoly like [natural graphite](/blog/natural-graphite-mine-concentration-2024)’s ~79% Chinese mine share.
+By mine output, the top three are **Chile, the DRC and Peru**. Together they mined about **11.2 million tons** in 2025, roughly **49%** of the world total. That is concentrated, but spread over two continents.
 
-Refine the same metal and the podium flips. **China alone** prints **~44%** of world refined copper. Add the DRC and Chile and the top three refine share rises toward **~61%**. Japan, South Korea, and Germany appear on the refine list with **zero** domestic mine tons in the USGS table — pure concentrate (and scrap) import hubs. Peru’s asymmetry is almost as stark as China’s, mirrored: **~11%** of mines, **~1.4%** of refining. The metal leaves the Andes as concentrate; cathode and rod stories happen elsewhere.
+Refine the same metal and the ranking changes. **China alone** produced about **48%** of the world’s refined copper. Add the DRC and Chile and the top three reach about **64%**. Japan, South Korea and Germany appear on the refining list with **no** mine output in the USGS table: they refine imported concentrate and scrap. Peru is the mirror image of China, with about **12%** of mining and about **1%** of refining.
 
-Policy debates that cite “critical copper” while pointing only at Chilean pits or Congolese expansions are therefore incomplete. **Concentrate trade and Asian smelting capacity** are the valves that convert dug copper into usable metal for wire rod, brass mills, and EV windings.
+A policy debate that points only at Chilean pits or Congolese expansions is therefore incomplete. **Concentrate trade and Asian smelting capacity** decide how mined copper becomes usable metal.
 
-## What moved from 2023 to 2024
+## What moved from 2024 to 2025
 
-World mine output edged up from about **22.6 Mt** to **23.0 Mt**. The interesting motion is country-level:
+World mine output was flat at about **23.0 million tons**. The changes were underneath:
 
-- **DRC** jumped from **2.93 Mt** to **3.30 Mt** (+370 kt) — the largest absolute mine gain among large producers.
-- **Indonesia** rose from **0.91 Mt** to **1.10 Mt**, with refine output also climbing (**225 → 350 kt**), consistent with a policy push to keep more metal onshore.
-- **Chile** held the mine lead (**5.25 → 5.30 Mt**) while refine output slipped (**2.08 → 1.90 Mt**).
-- **China’s** mine estimate was roughly flat (**1.82 → 1.80 Mt**); refine held at **12.0 Mt**.
-- **Mexico’s** refine print fell sharply (**509 → 350 kt**) against stable mine tons — a reminder that midstream capacity can move faster than pits.
-
-The dashboard’s gap view sorts countries by refine-share minus mine-share. China’s **+37 pp** lead is not a rounding artifact. Chile’s **−16 pp** and Peru’s **−10 pp** are the mine-heavy mirrors. Those gaps are the shareable geometry: **same metal, two maps**.
+- **China’s** refinery output rose from **12.4 to 14.0 million tons**, while the world total rose from 27.6 to 29.0 million.
+- **Russia** mined more (**1.02 to 1.30 million tons**), the largest gain in the table, followed by the **DRC** (**2.99 to 3.20 million**).
+- **Indonesia’s** mine output fell from **1.01 million to 710,000 tons**, while its refining rose from 349,000 to 400,000.
+- **Chile** kept the mining lead, but both its mine output (**5.51 to 5.30 million**) and its refining (**1.94 to 1.70 million**) slipped.
 
 ## Reserves are not the chokepoint
 
-USGS world copper reserves total about **980 Mt**. Chile holds roughly **190 Mt** (~19%), Peru and Australia about **100 Mt** each, the DRC and Russia about **80 Mt** each. China holds about **41 Mt** — under **5%** of reserves — while refining **~44%** of annual metal. Reserve geography and refine geography barely rhyme.
+USGS puts world copper reserves at about **980 million tons**. Chile holds roughly **180 million** (18%), Australia **100 million**, Peru **85 million**, and the DRC and Russia **80 million** each. China holds about **41 million**, about **4%**, while refining nearly half of annual metal.
 
-That mismatch matters for threat models. If your worry is “the world is running out of copper in the ground,” the reserve table says otherwise relative to annual mine rates. If your worry is “usable cathode depends on a narrow set of smelting and refining jurisdictions — especially China — plus seaborne concentrate logistics,” the production table agrees. Reserves are options. **Operating smelters and refineries are capacity.**
+If the worry is running out of copper in the ground, reserves are large relative to annual mining. If the worry is that usable metal depends on a few refining countries, above all China, the production table supports it.
 
 ## Who is exposed: the United States
 
-The United States mined about **1.1 Mt** and refined about **0.89 Mt** in 2024. Apparent consumption of primary refined copper plus old scrap was about **1.8 Mt**. USGS puts **net import reliance at 45%** of apparent consumption — up from the low-40s in 2022–23. Refined copper import sources (2020–23 average) were **Chile 65%**, **Canada 17%**, **Mexico 9%**, **Peru 6%**, and other **3%**.
+The United States mined about **1.0 million tons** and refined about **850,000** in 2025. Apparent consumption of primary refined copper and old scrap was about **2.2 million tons**, and USGS puts **net import reliance at 57%**, up from 45% in 2024. Imports of refined copper rose from about 900,000 tons to **1.7 million**, and year-end stocks from 123,000 to **450,000 tons**, so consumption on this measure includes metal that went into storage. USGS reports uncertainty about tariffs as the main reason analysts gave for higher U.S. prices.
 
-Two implications follow. First, US refined imports are **Andean-heavy**, not China-heavy — a different exposure profile than battery graphite. Second, the US still sits inside a global market where **Chinese refining sets marginal midstream capacity**. A shock to Chinese smelter utilization, concentrate import demand, or scrap flows still moves LME/COMEX prices that US consumers pay, even when the shipping documents say Chile.
+U.S. refined copper import sources (2021–24) were **Chile 68%**, **Canada 16%**, **Peru 7%**, **Mexico 6%** and other **3%**. That is a very different exposure from battery graphite: direct imports come from the Americas, though Chinese refining still shapes the world market.
 
-USGS notes that US mine output slipped in 2024 on lower grades and geotechnical constraints at several operations, while the Kennecott smelter–refinery complex returned toward normal after 2023 rebuilds. Domestic midstream can move — but it does not rewrite the global **44% vs 8%** China split.
+## What would change the map
 
-## Who wins, who loses, and what would change the map
-
-**Exposed:** fabricators and OEMs that treat refined copper as a globally fungible commodity without modeling smelter bottlenecks; Andes-focused miners whose offtake depends on Asian custom smelting terms; any “friendshoring” plan that funds mines but not refining. **Relative winners under current geography:** Chinese smelters and refiners running imported concentrate and scrap; Japan/Korea/Germany custom-smelting hubs; DRC projects that can place both mine and refine tons on the table.
-
-**What would change the story:** sustained multi-megaton refine capacity outside China that shows up in USGS tables; Indonesian and other producer-country refine ramps that close their own gaps; scrap-collection and secondary-refine growth that reduces primary concentrate dependence; or a demand shock (construction, grid, EVs) that shrinks the call on refined metal. Announced projects matter only when they print as **kt in the MCS table**.
+Sustained new refining capacity outside China that shows up in USGS tables, faster refining growth in producer countries such as Indonesia and the DRC, or more recovery of copper from scrap would all narrow the gap. Announced projects matter once they appear as output.
 
 ## Caveats and methodology
 
-- **2024 figures are USGS estimates (e).** Minerals Yearbook revisions can move country tons and world totals; shares will shift slightly.
-- **Refinery ≠ mine.** World refine (27 Mt) exceeds world mine (23 Mt) because secondary refining is included. Do not interpret the gap as “missing mine tons.”
-- **Copper content basis.** Figures are copper content, not ore tonnage. Concentrate trade is invisible in the country mine/refine rows except through the dig–refine mismatch.
-- **World totals are rounded.** Country shares are computed against USGS rounded worlds and may not sum to 100% if every row is re-added.
-- **US import-source shares are 2020–23 averages** for refined copper — structural dependence, not a 2024 snapshot.
-- **Smelting vs electrolytic refining** are collapsed into USGS “refinery production.” Process-route detail is outside this dashboard.
+- **2025 figures are USGS estimates.** Later editions revise country totals: this edition puts China’s 2024 refinery output at 12.4 million tons, above the 12.0 million estimated a year earlier.
+- **Refinery is not mine.** World refining (29 million) exceeds world mining (23 million) partly because scrap refining is included.
+- **Copper content.** Figures are copper content, not ore tonnage.
+- **World totals are rounded**, so country shares may not add to exactly 100%.
+- **Import-source shares are a 2021–24 average**, not a 2025 snapshot.
+- **Smelting and electrolytic refining** are combined in USGS refinery production.
 
 ## The shareable takeaway
 
-In **2024**, China refined about **44%** of the world’s copper metal while mining only about **8%** of the dug tons — a **~37 percentage-point** midstream surplus. Chile still leads the mine map at **~23%** but refines only **~7%**. Copper’s chokepoint is not only who owns the pit. It is **who turns concentrate into cathode**.
+In **2025**, China refined about **48%** of the world’s copper while mining about **8%**, a gap of about **40 points**. Chile still leads mining at **23%** but refines about **6%**. Copper’s chokepoint is not only who owns the pit. It is **who turns concentrate into metal**.
+
+## Source
+
+U.S. Geological Survey, [Mineral Commodity Summaries 2026, copper](https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf).
+
+**Updated December 24, 2026:** moved from the 2025 edition (2024 data) to the 2026 edition (2025 data).
 
 Related reading: [natural graphite mine concentration](/blog/natural-graphite-mine-concentration-2024) and [phosphate fertilizer export dependence](/blog/phosphate-fertilizer-export-dependence-2026).`,
     category: "Global Systems",
     themeId: "chokepoint-commodities",
     imageUrl:
-      "/images/global-systems-copper-mine-vs-refinery-geography-2026-hero.png",
+      "/images/global-systems-copper-mine-vs-refinery-geography-2026-v2-hero.png",
     imageAlt:
-      "Dark navy data-viz of copper flowing from orange mine geography to teal refining hubs",
+      "Bar chart of 2025 copper shares: China 7.8% of mining and 48.3% of refining, Chile 23.0% and 5.9%",
     publishedAt: "2026-08-01T06:00:00Z",
     featured: true,
     visualization: "copper-mine-vs-refinery-geography-2026",
@@ -10191,7 +10211,7 @@ By computing power at the end of 2025: Nvidia 67.4%, Google 18.2%, AMD 5.9%, Ama
 - **Ownership is not use or location.** A company can rent its chips to others, so a cloud owner's share is not the share of computing it consumes. The data records who owns chips, not where they sit. "China" groups Chinese owners, and Epoch lists smuggled chips separately.
 - **Coverage is incomplete.** Chips Epoch does not track are not in the total.
 - **The data gets revised.** Earlier Epoch summaries put the five companies' share nearer 71%; the current file gives 68.6%.
-- **2026 is left out** because the file does not yet cover every chip maker for this year.
+- **2026 is left out** because the file did not yet cover every chip maker for that year when we used it.
 
 ## Source
 
@@ -10286,7 +10306,7 @@ There were about **5.08 million** industrial robots in operation in 2025. The IF
     title:
       "Charted: Chipmaking Equipment Sales Are Forecast to Hit $182 Billion in 2026",
     excerpt:
-      "The industry group SEMI expects equipment sales to rise 35% this year and reach $279 billion in 2028, with memory and chip testing growing fastest.",
+      "The industry group SEMI expects equipment sales to rise 35% in 2026 and reach $279 billion in 2028, with memory and chip testing growing fastest.",
     themeId: "ai-supply-chain",
     content: `Sales of chipmaking equipment are forecast to reach **$182 billion** in 2026, up 35.1% from 2025, according to the industry group SEMI. Its December forecast has sales rising to $240 billion in 2027 and $279 billion in 2028.
 
@@ -10321,7 +10341,7 @@ China, Taiwan and Korea took 79% of the 2025 total, up from 74% in 2024. Taiwan'
 
 ## Packaging is still tight
 
-Advanced packaging joins AI processors to their memory. In June, [TrendForce reported](https://www.trendforce.com/news/2026/06/15/news-tsmc-cowos-supply-demand-gap-reportedly-seen-narrowing-from-20-to-10-by-end-2026-as-capacity-expands/) an estimate from institutional investors that demand for TSMC's version, known as CoWoS, exceeded supply by about 20%, with the gap expected to narrow to about 10% by the end of 2026. TSMC has not published those figures.
+Advanced packaging joins AI processors to their memory. In June, [TrendForce reported](https://www.trendforce.com/news/2026/06/15/news-tsmc-cowos-supply-demand-gap-reportedly-seen-narrowing-from-20-to-10-by-end-2026-as-capacity-expands/) an estimate from institutional investors that demand for TSMC's version, known as CoWoS, exceeded supply by about 20%, with the gap then expected to narrow to about 10% by the end of 2026. TSMC has not published those figures.
 
 ## Sources
 
@@ -10468,26 +10488,26 @@ U.S. Geological Survey, [Mineral Commodity Summaries 2026, graphite](https://pub
   {
     id: "bank-loan-chargeoffs",
     slug: "bank-loan-chargeoffs-2026",
-    title: "Charted: Card Charge-Off Rates Run 23× Those on Commercial Real Estate",
-    excerpt: "Fed seasonally adjusted data for Q1 2026: net charge-offs were 3.84% on credit cards versus 0.17% on commercial real estate.",
-    content: `Banking commentary still orbits **commercial real estate**. Office vacancies, regional-bank CRE shares, and “extend and pretend” dominate the narrative. The Federal Reserve’s own charge-off table tells a different loss story. In **2026 Q1**, seasonally adjusted **net charge-offs** on credit cards were **3.84%** of average card loans. On commercial real estate loans booked in domestic offices, the same meter printed **0.17%**. Cards write off roughly **23×** what CRE does.
+    title: "Charted: Card Charge-Off Rates Run 30× Those on Commercial Real Estate",
+    excerpt: "Fed seasonally adjusted data for Q3 2026: net charge-offs were 3.64% on credit cards versus 0.12% on commercial real estate.",
+    content: `Banking commentary still orbits **commercial real estate**. Office vacancies, regional-bank CRE shares, and “extend and pretend” dominate the narrative. The Federal Reserve’s own charge-off table tells a different loss story. In **2026 Q3**, seasonally adjusted **net charge-offs** on credit cards were **3.64%** of average card loans. On commercial real estate loans booked in domestic offices, the same meter printed **0.12%**. Cards write off roughly **30×** what CRE does.
 
 Unlike our [bank lending roundup](/blog/bank-commercial-credit-research-2026), which charts *past-due* rates, this post focuses on **realized losses**: net charge-offs (charge-offs minus recoveries, annualized). Unlike our [household debt delinquency split](/blog/consumer-finance-markets-research-2026) — NY Fed borrower-side transitions — this is the **bank Call Report** loss ledger that hits provision expense and capital.
 
 ## The loss ledger, not the past-due headline
 
-| Category (2026 Q1, Fed SA) | Net charge-off % | Delinquency % |
+| Category (2026 Q3, Fed SA) | Net charge-off % | Delinquency % |
 | --- | --- | --- |
-| Credit cards | 3.84 | 2.92 |
-| Other consumer | 1.17 | 2.28 |
-| C&I loans | 0.59 | 1.34 |
-| Leases | 0.37 | 1.16 |
-| Commercial RE | 0.17 | 1.56 |
-| Agricultural | 0.13 | 1.12 |
-| Residential RE | ~0.00 | 1.89 |
-| Total loans & leases | 0.56 | 1.48 |
+| Credit cards | 3.64 | 2.83 |
+| Other consumer | 1.35 | 2.32 |
+| C&I loans | 0.55 | 1.27 |
+| Leases | 0.32 | 1.22 |
+| Agricultural | 0.20 | 1.11 |
+| Commercial RE | 0.12 | 1.48 |
+| Residential RE | ~0.00 | 1.81 |
+| Total loans & leases | 0.54 | 1.39 |
 
-Two facts jump out. First, **cards dominate the charge-off ranking** and have for every year-end snapshot in our heatmap from 2019 through 2025. Second, **CRE’s delinquency (1.56%) is nearly 10× its charge-off rate (0.17%)** — a classic “past due but not yet written off” gap. Residential mortgages show an even starker version: nearly **1.9%** delinquent with essentially **zero** net charge-offs, because recovery values and workout norms keep losses off the annualized meter.
+Two facts jump out. First, **cards dominate the charge-off ranking** and have for every year-end snapshot in our heatmap from 2019 through 2025. Second, **CRE’s delinquency (1.48%) is about 12× its charge-off rate (0.12%)** — a classic “past due but not yet written off” gap. Residential mortgages show an even starker version: about **1.8%** delinquent with essentially **zero** net charge-offs, because recovery values and workout norms keep losses off the annualized meter.
 
 The shareable cut is not “banks have credit risk.” It is that the **loss machine** and the **headline stress machine** are different categories. CRE can look stressed on delinquency slides while cards quietly generate most of the realized credit cost.
 
@@ -10495,13 +10515,13 @@ The shareable cut is not “banks have credit risk.” It is that the **loss mac
 
 Net charge-off rates are annualized write-offs net of recoveries, divided by average loans. They are closer to an **income-statement loss rate** than delinquency, which is a **stock of past-due balances**. A loan can sit delinquent for quarters — especially secured real estate with collateral and forbearance — before a charge-off. Unsecured revolving credit moves from late to loss much faster.
 
-That mechanics gap is why **3.84% vs 0.17%** is not a quirk of one quarter. Cards peaked recently at **4.64%** in **2024 Q3**, still well below the GFC card peak near **10.5%**, but high enough that consumer credit — not office towers — has been the primary source of bank credit costs in this cycle. CRE charge-offs did rise from near-zero in 2021–22 to a local crest around **0.26%** in 2023–24, then eased to **0.14–0.17%**. That is a real uptick from a trough; it is not remotely card-scale.
+That mechanics gap is why **3.64% vs 0.12%** is not a quirk of one quarter. Cards peaked recently at **4.65%** in **2024 Q3**, still well below the GFC card peak near **10.5%**, but high enough that consumer credit — not office towers — has been the primary source of bank credit costs in this cycle. CRE charge-offs did rise from near-zero in 2021–22 to a local crest around **0.26%** in 2023–24, then eased, running between **0.12%** and **0.18%** from mid-2025. That is a real uptick from a trough; it is not remotely card-scale.
 
-Total loans and leases charge off at **0.56%** — pulled up by consumer books and diluted by the huge mortgage and CRE stocks that barely write off. Portfolio mix, not just underwriting skill, determines how painful a “1% delinquency” world feels in earnings.
+Total loans and leases charge off at **0.54%** — pulled up by consumer books and diluted by the huge mortgage and CRE stocks that barely write off. Portfolio mix, not just underwriting skill, determines how painful a “1% delinquency” world feels in earnings.
 
 ## Path since the pandemic trough
 
-From the **2021 Q4** trough — cards at **1.63%**, CRE at **0.02%**, C&I at **0.12%** — every major category except residential climbed. Cards more than doubled to the mid-4s before drifting to **3.84%**. Other consumer loans moved from **0.36%** to about **1.2%**. C&I rose into the mid-0.5s. CRE’s path is the one markets watch, but on the charge-off scale it remains a thin amber line under a blazing card series.
+From the **2021 Q4** trough — cards at **1.63%**, CRE at **0.02%**, C&I at **0.12%** — every major category except residential climbed. Cards more than doubled to the mid-4s before drifting to **3.64%**. Other consumer loans moved from **0.36%** to **1.35%**. C&I rose into the mid-0.5s. CRE’s path is the one markets watch, but on the charge-off scale it remains a thin amber line under a blazing card series.
 
 The dashboard’s post-trough path and year-end heatmap make the same point in two shapes: **cards never leave rank #1**, and the color intensity on consumer rows dwarfs CRE and residential. If your mental model of “bank credit stress 2023–26” is office CMBS and regional CRE concentrations, you are describing a **collateral and funding narrative**. The Fed’s charge-off table is describing a **consumer revolving-credit loss narrative**.
 
@@ -10509,7 +10529,7 @@ Pair this with [credit card APR vs fed funds](/blog/consumer-finance-markets-res
 
 ## Delinquency vs charge-offs: the scatter that breaks the story
 
-Plot each category’s **delinquency** against its **charge-off** and the CRE/residential outliers appear immediately. CRE sits rightward (higher delinquency) but low on the loss axis. Residential is extreme: high past-due stock, ~zero net charge-offs. Cards sit high on *both* axes — and uniquely, **charge-offs (3.84%) exceed delinquency (2.92%)** in 2026 Q1, consistent with a fast flow of accounts through the delinquency pipeline into write-off (and with how annualized flows relate to end-of-period stocks).
+Plot each category’s **delinquency** against its **charge-off** and the CRE/residential outliers appear immediately. CRE sits rightward (higher delinquency) but low on the loss axis. Residential is extreme: high past-due stock, ~zero net charge-offs. Cards sit high on *both* axes — and uniquely, **charge-offs (3.64%) exceed delinquency (2.83%)** in 2026 Q3, consistent with a fast flow of accounts through the delinquency pipeline into write-off (and with how annualized flows relate to end-of-period stocks).
 
 That scatter is the analytical heart of the post. **Delinquency rankings ≠ loss rankings.** CRE ranks near the middle of delinquency and near the bottom of charge-offs. Cards rank #1 on losses and near the top on delinquency. Commentators who treat “rising CRE delinquency” as synonymous with “banks are eating CRE losses at scale” are conflating two Fed tables that disagree on magnitude by an order of magnitude.
 
@@ -10523,27 +10543,29 @@ Charge-offs add a point that delinquency rates alone miss: even where CRE is pas
 
 ## Historical context and what would change the story
 
-GFC peaks still dwarf today’s readings: cards near **10.5%**, CRE near **2.9%**. The current cycle is elevated consumer normalization after the 2021 trough, not a 2009 remake. Cards have already rolled over from **4.64%** toward **3.84%** — a soft landing signal *within* consumer credit — while CRE charge-offs remain contained.
+GFC peaks still dwarf today’s readings: cards near **10.5%**, CRE near **2.9%**. The current cycle is elevated consumer normalization after the 2021 trough, not a 2009 remake. Cards have already rolled over from **4.65%** to **3.64%** — a soft landing signal *within* consumer credit — while CRE charge-offs remain contained.
 
 Several developments would rewrite the interpretation. A **CRE charge-off breakout** toward 1%+ would finally align the office narrative with the loss ledger. A **renewed card spike** above 5% would reopen recession-loss fears even if CRE stays quiet. A **residential charge-off surge** would signal that mortgage forbearance and home equity cushions had failed — currently the opposite of what the table shows. Changes in **recovery rates** (charge-offs are net) can move the meter without changing gross defaults. And **portfolio mix shifts** — banks exiting cards or growing CRE — change how total charge-offs map to category rates.
 
 ## Caveats and methodology
 
-- **Net of recoveries.** Negative or near-zero rates (especially residential) can reflect recoveries exceeding new charge-offs in a quarternot “perfect credit.”
+- **Net of recoveries.** Negative or near-zero rates (especially residential) can reflect recoveries exceeding new charge-offs in a quarter, not “perfect credit.”
 - **All banks, SA.** Size splits and NSA series can differ; our CRE delinquency post covers the size cut on the *delinquency* table.
-- **Category definitions.** CRE here is commercial real estate booked in domestic offices (construction, multifamily, nonfarm nonresidential), matching the Fed footnotenot every CRE-adjacent exposure on bank balance sheets.
+- **Category definitions.** CRE here is commercial real estate booked in domestic offices (construction, multifamily, nonfarm nonresidential), matching the Fed footnote, not every CRE-adjacent exposure on bank balance sheets.
 - **Rates ≠ dollars.** A low CRE charge-off *rate* on a large stock can still be material dollars; cards’ high *rate* on a smaller stock can also be large. This post ranks rates, not dollar loss totals.
 - **Timing.** Charge-offs lag delinquency; today’s CRE past-dues may become tomorrow’s charge-offs. The gap is the point, not proof that CRE losses will never rise.
 
 ## The shareable takeaway
 
-In **2026 Q1**, US banks charged off credit cards at **3.84%** and CRE at **0.17%** — about a **23×** gap — while CRE delinquency (**1.56%**) still looks more alarming than CRE losses. Cards never leave the top of the charge-off ranking. The banking stress story that fits the Fed’s **loss** table is still **consumer revolving credit**, not office towers. Watch both meters; do not let the louder headline overwrite the quieter P&L.
+In **2026 Q3**, US banks charged off credit cards at **3.64%** and CRE at **0.12%** — about a **30×** gap — while CRE delinquency (**1.48%**) still looks more alarming than CRE losses. Cards never leave the top of the charge-off ranking. The banking stress story that fits the Fed’s **loss** table is still **consumer revolving credit**, not office towers. Watch both meters; do not let the louder headline overwrite the quieter P&L.
 
-Related reading: [bank lending and late payments](/blog/bank-commercial-credit-research-2026) and [household debt’s two-speed delinquency](/blog/consumer-finance-markets-research-2026).`,
+Related reading: [bank lending and late payments](/blog/bank-commercial-credit-research-2026) and [household debt’s two-speed delinquency](/blog/consumer-finance-markets-research-2026).
+
+**Updated December 24, 2026:** moved from 2026 Q1 to 2026 Q3 using the Federal Reserve’s release last updated December 1, 2026, which also revised some earlier quarters by 0.01 or 0.02 points.`,
     category: "Finance",
     themeId: "bank-commercial-credit",
-    imageUrl: "/images/finance-bank-loan-chargeoffs-2026-hero.png",
-    imageAlt: "Dark navy chart of US bank loan charge-off rates by category",
+    imageUrl: "/images/finance-bank-loan-chargeoffs-2026-q3-hero.png",
+    imageAlt: "Bar chart of US bank net charge-off rates in 2026 Q3: credit cards 3.64%, other consumer 1.35%, business loans 0.55%, commercial real estate 0.12%",
     publishedAt: "2026-07-31T17:30:00Z",
     featured: true,
     visualization: "bank-loan-chargeoffs",
@@ -10654,38 +10676,46 @@ UK government, Statistics on International Development, final UK aid spend [2025
   {
     id: "money-market-funds-deposits",
     slug: "money-market-funds-vs-deposits-2026",
-    title: "Charted: Money Funds and Bank Deposits Both Grew Into Mid-2026",
-    excerpt: "Money market funds rose 11.7% in the year to June 2026 and bank deposits excluding large time deposits rose 6.2%.",
-    content: `U.S. money market funds held **US$8.4 trillion** at the end of June 2026, 11.7% more than a year earlier. Bank deposits, leaving out large time deposits, averaged **US$16.22 trillion** that month, up 6.2%.
+    title: "Charted: Money Funds and Bank Deposits Both Grew in the Year to November 2026",
+    excerpt: "Money market funds rose 7.0% in the year to November 2026 and bank deposits excluding large time deposits rose 6.6%.",
+    content: `U.S. money market funds held **US$8.63 trillion** at the end of November 2026, 7.0% more than a year earlier. Bank deposits, leaving out large time deposits, averaged **US$16.58 trillion** that month, up 6.6%.
 
-So money was not simply leaving banks for funds: both grew, with funds growing faster.
+So money was not simply leaving banks for funds: both grew, with funds growing slightly faster. In the year to June 2026 the gap was wider: funds were up 11.7% and deposits 6.3%.
 
 ## Month by month
 
 | Month | Money market funds, US$ trillion | Bank deposits, US$ trillion | Funds' share of the two, % |
 | --- | ---: | ---: | ---: |
 | Jun 2025 | 7.52 | 15.27 | 33.0 |
-| Dec 2025 | 8.31 | 15.59 | 34.8 |
-| Jan 2026 | 8.24 | 15.66 | 34.5 |
-| Feb 2026 | 8.35 | 15.8 | 34.6 |
-| Mar 2026 | 8.25 | 15.91 | 34.1 |
-| Apr 2026 | 8.17 | 16.0 | 33.8 |
-| May 2026 | 8.4 | 16.12 | 34.3 |
-| Jun 2026 | 8.4 | 16.22 | 34.1 |
+| Nov 2025 | 8.06 | 15.55 | 34.1 |
+| Dec 2025 | 8.31 | 15.60 | 34.7 |
+| Jan 2026 | 8.24 | 15.67 | 34.5 |
+| Feb 2026 | 8.35 | 15.81 | 34.6 |
+| Mar 2026 | 8.25 | 15.92 | 34.1 |
+| Apr 2026 | 8.17 | 16.00 | 33.8 |
+| May 2026 | 8.40 | 16.13 | 34.2 |
+| Jun 2026 | 8.40 | 16.23 | 34.1 |
+| Jul 2026 | 8.41 | 16.23 | 34.1 |
+| Aug 2026 | 8.53 | 16.33 | 34.3 |
+| Sep 2026 | 8.40 | 16.39 | 33.9 |
+| Oct 2026 | 8.47 | 16.48 | 34.0 |
+| Nov 2026 | 8.63 | 16.58 | 34.2 |
 
 Fund totals are month-end figures and deposits are monthly averages, so the two are not measured on exactly the same days. Deposits cover banks chartered in the United States and are seasonally adjusted. The fund total comes from the Office of Financial Research and is larger than the widely quoted Investment Company Institute total, so the two should not be mixed.
 
 ## Sources
 
-[Office of Financial Research money market fund total](https://data.financialresearch.gov/v1/series/timeseries?mnemonic=MMF-MMF_TOT-M) and the [Federal Reserve's H.8 release of August 7, 2026](https://www.federalreserve.gov/releases/h8/20260807/).
+[Office of Financial Research money market fund total](https://data.financialresearch.gov/v1/series/timeseries?mnemonic=MMF-MMF_TOT-M) and the [Federal Reserve's H.8 release of December 18, 2026](https://www.federalreserve.gov/releases/h8/current/default.htm).
+
+**Updated December 24, 2026:** extended from June to November 2026. All deposit figures now follow the December 18 release.
 
 **Corrected December 23, 2026:** an earlier version said deposits had stalled near US$15 trillion, which was wrong, and compared yields we could not check.`,
     category: "Consumer Finance",
     themeId: "consumer-finance-markets",
-    imageUrl: "/images/consumer-finance-money-market-funds-vs-deposits-2026-v2-hero.png",
+    imageUrl: "/images/consumer-finance-money-market-funds-vs-deposits-2026-v3-hero.png",
     imageAlt: "Bar chart of money market fund assets and bank deposits",
     publishedAt: "2026-07-31T16:00:00Z",
-    updatedAt: "2026-12-23T00:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "money-market-funds-deposits",
   },
@@ -11050,7 +11080,7 @@ Running out of reserves does not mean payments stop. It means they could not be 
 
 The disability fund alone can pay in full through at least 2100. Combining the two Social Security funds would need a change in law, so the combined date is a summary, not a plan.
 
-## What changed this year
+## What changed in the 2026 report
 
 The retirement fund's date moved one quarter earlier, and the combined date did not change. The long-range outlook worsened for three reasons: a lower assumed fertility rate (1.75 children per woman, down from 1.90), lower immigration, and a 2025 law that reduces income tax collected on benefits.
 
@@ -11164,46 +11194,48 @@ China Daily, [report citing the China Communications and Transportation Associat
   {
     id: "china-fiscal-revenue",
     slug: "china-fiscal-revenue-all-budgets-2024",
-    title: "Charted: China's Four Government Budgets Took In 41 Trillion Yuan in 2024",
+    title: "Charted: China's Four Government Budgets Took In 41 Trillion Yuan in 2025",
     excerpt:
-      "The general public budget took in 21.97 trillion yuan and social insurance 11.89 trillion.",
-    content: `China's four government budgets took in **40.75 trillion yuan** in 2024, adding them together. The general public budget, which holds most taxes, was 21.97 trillion.
+      "The general public budget took in 21.60 trillion yuan, down 1.7%, and social insurance 12.60 trillion.",
+    content: `China's four government budgets took in **40.83 trillion yuan** in 2025, adding them together. The general public budget, which holds most taxes, was 21.60 trillion, down 1.7% from 2024.
 
 ## Four budgets
 
-| Budget | 2024 revenue, trillion yuan |
+| Budget | 2025 revenue, trillion yuan |
 | --- | ---: |
-| General public budget | 21.97 |
-| Social insurance funds | 11.89 |
-| Government funds | 6.21 |
-| State capital | 0.68 |
+| General public budget | 21.60 |
+| Social insurance funds | 12.60 |
+| Government funds | 5.77 |
+| State capital | 0.85 |
 
-The total is a simple sum, not a consolidated one. Some money is counted twice: for example, government subsidies of 2.69 trillion yuan appear in social insurance revenue. Of the government funds, 4.87 trillion came from selling land-use rights, down 16%.
+The total is a simple sum, not a consolidated one. Some money is counted twice: government subsidies paid into social insurance funds, 2.69 trillion yuan in 2024, are one example. Of the government funds, 4.15 trillion came from selling land-use rights, down 14.7%.
 
 ## Taxes
 
-| Tax revenue in the general budget, 2024 | Trillion yuan |
+| Tax revenue in the general budget, 2025 | Trillion yuan |
 | --- | ---: |
-| Value-added tax | 6.67 |
-| Corporate income tax | 4.09 |
-| Import VAT and consumption tax | 1.92 |
-| Consumption tax | 1.65 |
-| Individual income tax | 1.45 |
-| All other taxes | 3.65 |
-| Export tax rebates | -1.93 |
+| Value-added tax | 6.89 |
+| Corporate income tax | 4.13 |
+| Import VAT and consumption tax | 1.83 |
+| Consumption tax | 1.69 |
+| Individual income tax | 1.62 |
+| All other taxes | 3.61 |
+| Export tax rebates | -2.13 |
 
-Net tax revenue was 17.50 trillion yuan and non-tax revenue 4.47 trillion. Rebates to exporters are subtracted as their own line, so the other lines are shown before rebates. Domestic value-added tax alone equals 38% of net tax revenue.
+Net tax revenue was 17.64 trillion yuan, up 0.8%, and non-tax revenue 3.97 trillion, down 11.3%. The ministry links the non-tax fall to one-off payments from central government units that had raised the 2024 figure. Rebates to exporters are subtracted as their own line, so the other lines are shown before rebates. Domestic value-added tax alone equals 39% of net tax revenue.
 
 ## Sources
 
-[Finance Ministry's 2024 revenue release, as reprinted by Xinhua Finance](https://www.cnfin.com/hg-lb/detail/20250124/4179886_1.html), and [the budget report published by Xinhua](https://www.news.cn/politics/20250313/7878688a4d6c4be0b41f2e6980d9c061/c.html).
+[Finance Ministry's 2025 revenue release, as reprinted by China News Service](https://www.chinanews.com.cn/cj/2026/01-30/10562505.shtml), and [the budget report published by Xinhua](https://www.news.cn/politics/20260306/b85cbee45e21475da3c53c70606c7c7f/c.html).
 
-**Corrected December 23, 2026:** an earlier version gave totals in the wrong unit, ten times too large, and understated several taxes by spreading the export rebate across them.`,
+**Corrected December 23, 2026:** an earlier version gave totals in the wrong unit, ten times too large, and understated several taxes by spreading the export rebate across them.
+
+**Updated December 24, 2026:** moved from 2024 to 2025 figures.`,
     category: "Politics",
-    imageUrl: "/images/politics-china-fiscal-revenue-all-budgets-2024-v2-hero.png",
+    imageUrl: "/images/politics-china-fiscal-revenue-all-budgets-2024-v3-hero.png",
     imageAlt: "Bar chart of China's government revenue by budget",
     publishedAt: "2026-07-06T01:00:00Z",
-    updatedAt: "2026-12-23T00:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "china-fiscal-revenue",
   },

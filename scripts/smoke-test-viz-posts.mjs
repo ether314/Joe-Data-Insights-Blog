@@ -688,7 +688,7 @@ const POSTS = [
   },
   {
     slug: "china-fiscal-revenue-all-budgets-2024",
-    marker: "China's government revenue, 2024",
+    marker: "China's government revenue, 2025",
     forbidden: "Loading interactive charts",
   },
   {

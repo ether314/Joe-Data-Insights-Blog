@@ -14,5 +14,6 @@ if (fs.existsSync(SYSTEM_CHROMIUM)) {
   const require = createRequire(new URL("../../package.json", import.meta.url));
   const { chromium } = require("playwright");
   const launch = chromium.launch.bind(chromium);
-  chromium.launch = (options = {}) => launch({ executablePath: SYSTEM_CHROMIUM, ...options });
+  // An explicit `executablePath: undefined` must not erase the fallback.
+  chromium.launch = (options = {}) => launch({ ...options, executablePath: options.executablePath || SYSTEM_CHROMIUM });
 }

@@ -73,7 +73,7 @@ export default function FlightDelaysDashboard() {
       slug="l2-flight-delays"
       title="Later in the day, later to arrive"
       deck={`U.S. domestic flights in ${YEAR} by scheduled departure hour.`}
-      source={`Source: Bureau of Transportation Statistics Reporting Carrier on-time data, which leaves out some regional operators. Late means arriving 15 minutes or more after schedule; cancelled and diverted flights are not in the late share. Retrieved ${RETRIEVED}.`}
+      source={`Source: Bureau of Transportation Statistics Reporting Carrier on-time data, which leaves out some regional operators. Late means arriving 15 minutes or more after schedule; canceled and diverted flights are not in the late share. Retrieved ${RETRIEVED}.`}
     >
       <Stats
         items={[
@@ -155,7 +155,7 @@ export default function FlightDelaysDashboard() {
       </div>
       <DataTable
         summary="Every departure hour as a table"
-        head={["Departure hour", "Flights", "Late 15+ (%)", "Late 60+ (%)", "Cancelled (%)"]}
+        head={["Departure hour", "Flights", "Late 15+ (%)", "Late 60+ (%)", "Canceled (%)"]}
         rows={HOURS.map((h) => [clock(h.hour), h.flights.toLocaleString("en-US"), String(h.latePct ?? "–"), String(h.late60Pct ?? "–"), String(h.cancelledPct ?? "–")])}
       />
     </VizShell>

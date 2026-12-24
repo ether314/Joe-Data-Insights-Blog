@@ -1,5 +1,5 @@
 /**
- * Beefpacking. Built December 23, 2026 from USDA publications.
+ * Beefpacking. Built December 24, 2026 from USDA publications.
  */
 
 export const CR4 = [
@@ -52,6 +52,26 @@ export const CR4 = [
     "year": "2021",
     "Steers and heifers": 81,
     "Cows and bulls": 47
+  },
+  {
+    "year": "2022",
+    "Steers and heifers": 80,
+    "Cows and bulls": 45
+  },
+  {
+    "year": "2023",
+    "Steers and heifers": 77,
+    "Cows and bulls": 43
+  },
+  {
+    "year": "2024",
+    "Steers and heifers": 82,
+    "Cows and bulls": 47
+  },
+  {
+    "year": "2025",
+    "Steers and heifers": 81,
+    "Cows and bulls": 43
   }
 ];
 
@@ -80,6 +100,26 @@ export const HHI = [
     "year": "2021",
     "Steers and heifers": 1687,
     "Cows and bulls": 807
+  },
+  {
+    "year": "2022",
+    "Steers and heifers": 1681,
+    "Cows and bulls": 727
+  },
+  {
+    "year": "2023",
+    "Steers and heifers": 1543,
+    "Cows and bulls": 653
+  },
+  {
+    "year": "2024",
+    "Steers and heifers": 1751,
+    "Cows and bulls": 775
+  },
+  {
+    "year": "2025",
+    "Steers and heifers": 1716,
+    "Cows and bulls": 661
   }
 ];
 

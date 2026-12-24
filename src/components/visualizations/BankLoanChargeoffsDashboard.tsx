@@ -203,7 +203,7 @@ function SlopePanel() {
               <div
                 className="absolute top-1/2 h-3.5 w-3.5 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-white shadow"
                 style={{ left: `${x1}%`, backgroundColor: up ? CARDS : CRE }}
-                title={`2026 Q1: ${fmtPct(d.end)}`}
+                title={`${HEADLINE.asOf}: ${fmtPct(d.end)}`}
               />
             </div>
             <span
@@ -218,7 +218,7 @@ function SlopePanel() {
         );
       })}
       <p className="text-xs text-slate-500">
-        Gray = 2019 Q4 · colored = 2026 Q1. Sorted by latest charge-off rate.
+        Gray = 2019 Q4 · colored = 2026 Q3. Sorted by latest charge-off rate.
       </p>
     </div>
   );
@@ -471,7 +471,7 @@ export function BankLoanChargeoffsDashboard() {
 
       <div className="grid gap-6 lg:grid-cols-2">
         <ChartCard
-          title="2019 Q4 → 2026 Q1 slope"
+          title="2019 Q4 → 2026 Q3 slope"
           subtitle="Charge-off rate start vs end · highest latest first"
         >
           <div className="min-h-[280px]">
