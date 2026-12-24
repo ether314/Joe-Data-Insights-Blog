@@ -97,6 +97,8 @@ must(webinar.includes("You can deduct domestic research costs beginning in 2025"
 must(webinar.includes("July 4, 2025") && webinar.includes("date that OB3 was enacted"), "enactment date");
 const installments = text(await fetchText("https://www.irs.gov/irm/part21/irm_21-005-013"));
 must(/8% in years 1 through 5 15% in year 6 20% in year 7 25% in year 8/.test(installments), "installment schedule");
+const disaster = text(await fetchText("https://www.irs.gov/newsroom/tax-relief-in-disaster-situations"));
+must(disaster.includes("various deadlines postponed"), "disaster postponements");
 const rate = text(await fetchText("https://www.irs.gov/publications/p542"));
 must(rate.includes("multiplying taxable income by 21%"), "corporate rate");
 async function pdfText(url) {

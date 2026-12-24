@@ -90,9 +90,9 @@ ${longTable}
 
 Measured against the size of the economy, fiscal ${Y} was the lowest since fiscal 2020.
 
-The other low stretch began in fiscal 2018, when receipts fell ${pct(year(2017).net - year(2018).net, year(2017).net)}. A 2017 tax law had replaced a graduated schedule, under which the largest corporations paid 35 percent, with a flat 21 percent, among other changes.
+An earlier low stretch began in fiscal 2018, when receipts fell ${pct(year(2017).net - year(2018).net, year(2017).net)}. A 2017 tax law had replaced a graduated schedule, under which the largest corporations paid 35 percent, with a flat 21 percent, among other changes.
 
-Receipts recovered strongly from fiscal 2021. Disaster-related filing postponements can also move payments from one fiscal year into another.
+Receipts recovered strongly from fiscal 2021. The IRS also postpones tax deadlines after some disasters, which can move payments from one fiscal year into another.
 
 ## When the money came in
 
@@ -120,7 +120,7 @@ A larger deduction today lowers taxable income today. It can leave less to deduc
 
 ## A worked example
 
-Suppose a company buys $100 million of qualifying equipment in 2025 and has ample taxable income. At a 21 percent rate, deducting the whole cost is worth $21 million in tax.
+Suppose a company buys $100 million of qualifying equipment after January 19, 2025, places it in service that year and has ample taxable income. At a 21 percent rate, deducting the whole cost is worth $21 million in tax.
 
 With full first-year expensing, all of it comes in year one. Under the earlier 40 percent rate, the bonus deduction would have delivered $8.4 million at once.
 
@@ -186,7 +186,7 @@ Monthly figures are as first reported in each statement and may differ slightly 
 
 ## How this was built
 
-A script reads the Monthly Treasury Statement's tables on receipts by source, and two series of quarterly estimates from BEA plus GDP. It checks that payments less refunds equal net receipts.
+A script reads the Monthly Treasury Statement's tables on receipts by source, and four quarterly BEA series: GDP, two measures of profits and federal corporate tax payable. It checks that payments less refunds equal net receipts.
 
 The statements about the law and the installment schedule come from IRS pages. Data retrieved on December ${Number(RETRIEVED.slice(8))}, ${RETRIEVED.slice(0, 4)}.
 
@@ -198,6 +198,7 @@ Sources:
 [IRS-542-2016]: Internal Revenue Service — Publication 542 for 2016, rates before 2018 https://www.irs.gov/pub/irs-prior/p542--2016.pdf
 [IRS-174]: Internal Revenue Service — Business tax provisions, webinar text https://www.irs.gov/newsroom/understanding-the-working-families-tax-cuts-business-tax-provisions-youtube-video-text-script
 [IRS-965]: Internal Revenue Service — IRC 965 transition tax procedures https://www.irs.gov/irm/part21/irm_21-005-013
+[IRS-Disaster]: Internal Revenue Service — Tax relief in disaster situations https://www.irs.gov/newsroom/tax-relief-in-disaster-situations
 [IRS-542]: Internal Revenue Service — Publication 542, Corporations https://www.irs.gov/publications/p542
 `.trim();
 
