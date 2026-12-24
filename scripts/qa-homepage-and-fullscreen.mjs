@@ -154,8 +154,18 @@ async function main() {
         .locator(`[role="option"][href="/blog/${newestRecord.slug}"]`)
         .waitFor({ timeout: 15_000 })
         .catch(() => fail(`search did not find ${newestRecord.slug}`));
-      await searchBox.fill(oldest.title);
-      await searchBox.press("Enter");
+      // Set the new text and send Enter inside one page task, with only microtasks
+      // between them, so the 150 ms debounce timer cannot fire in between. The
+      // box is then deterministically stale (query !== debounced) when Enter lands.
+      await searchBox.evaluate(async (input, title) => {
+        const setValue = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, "value").set;
+        setValue.call(input, title);
+        input.dispatchEvent(new Event("input", { bubbles: true }));
+        for (let i = 0; i < 10; i++) await Promise.resolve();
+        input.dispatchEvent(
+          new KeyboardEvent("keydown", { key: "Enter", bubbles: true, cancelable: true }),
+        );
+      }, oldest.title);
       await page
         .waitForURL(`**/blog/${oldest.slug}`, { timeout: 15_000 })
         .catch(() => fail(`Enter after typing opened ${page.url()}, not ${oldest.slug}`));
