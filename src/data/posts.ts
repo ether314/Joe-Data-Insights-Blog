@@ -470,7 +470,7 @@ Rotor-wing hours dominate agency aviation totals — helicopters were **53% of a
 
 In CY2020, **19,293 of 19,434 Type 1 helicopter hours (99.3%)** billed as CWN. The aviation report notes **28 Type 1 helicopters operated under modified CWN contracts** while traditional exclusive-use Type 1 acquisitions were delayed, plus **42 additional surge helicopters** contracted during the pandemic response. EU Type 1 hours that year totaled just **141**.
 
-CY2021 went further: **zero Type 1 EU hours** against **23,228 CWN hours** because the agency awarded **48 Type 1 CWN/surge task orders** after cancelling the planned Type 1 exclusive-use acquisition. Type 2 and Type 3 helicopters still flew meaningful EU hours (**5,359** and **9,654** respectively in CY2021), but the largest rotor-wing tier — the one most often paired with LAT/VLAT on extended attacks — was **entirely CWN-billed** in the published tables.
+CY2021 went further: **zero Type 1 EU hours** against **23,228 CWN hours** because the agency awarded **48 Type 1 CWN/surge task orders** after canceling the planned Type 1 exclusive-use acquisition. Type 2 and Type 3 helicopters still flew meaningful EU hours (**5,359** and **9,654** respectively in CY2021), but the largest rotor-wing tier — the one most often paired with LAT/VLAT on extended attacks — was **entirely CWN-billed** in the published tables.
 
 That asymmetry matters for budget desks: a headline "81% EXU share" for airtankers coexists with a rotor-wing tier that was **100% CWN on Type 1** during the same window.
 
@@ -495,7 +495,7 @@ Three mechanisms show up repeatedly in agency reports and aviation press.
 
 **Surge task orders.** CY2020 introduced surge aircraft across airtankers, scoopers, helicopters, and aerial supervision at negotiated CWN rates. CY2021 continued **90-day CWN surge contracts** (three LATs, two VLATs) alongside EU MAP aircraft.
 
-**Contract acquisition gaps.** Type 1 helicopter EU acquisitions were cancelled or delayed, forcing CWN bridges. Airtanker EU counts fell to **18 EXU and five CWN** on the CY2021 fleet summary — tighter than the CY2020 table listing **13 EXU and 22 CWN** large airtanker line items — but EXU hours still dominated because MAP aircraft fly continuously while many CWN line items never receive orders in mild years.
+**Contract acquisition gaps.** Type 1 helicopter EU acquisitions were canceled or delayed, forcing CWN bridges. Airtanker EU counts fell to **18 EXU and five CWN** on the CY2021 fleet summary — tighter than the CY2020 table listing **13 EXU and 22 CWN** large airtanker line items — but EXU hours still dominated because MAP aircraft fly continuously while many CWN line items never receive orders in mild years.
 
 **Fire demand and cooperator billing.** Roughly **half of CY2021 LAT/VLAT hours** supported non-Forest Service fires — **32% state/local** and **18% Department of the Interior** — under cost-recovery policies. Heavy EU utilization therefore reflects **national pool demand**, not only FS-managed incidents.
 
@@ -1230,7 +1230,7 @@ July 2026 year-over-year rates make the catch-up visible without a long chart: v
 
 ## Internet is the silent co-bill
 
-Any household that cancelled a $80–$120 multichannel package and kept three $12–$18 apps still pays a broadband bill. On the CPI meters, internet services have behaved more like the video subscription/rental proxy than like cable TV: **+14.3%** since 2019 versus cable’s **+27.6%**. That does not mean broadband is cheap in dollars — CPI indexes are not average ticket prices — but it does mean measured internet **price change** has not been the explosive leg of the entertainment stack since 2019. The expensive leg, on BLS’s published paths, remains traditional multichannel TV service.
+Any household that canceled a $80–$120 multichannel package and kept three $12–$18 apps still pays a broadband bill. On the CPI meters, internet services have behaved more like the video subscription/rental proxy than like cable TV: **+14.3%** since 2019 versus cable’s **+27.6%**. That does not mean broadband is cheap in dollars — CPI indexes are not average ticket prices — but it does mean measured internet **price change** has not been the explosive leg of the entertainment stack since 2019. The expensive leg, on BLS’s published paths, remains traditional multichannel TV service.
 
 When the dashboard overlay adds internet and all-items, the visual is consistent: cable tracks near the all-items climb; video sub/rental and internet form a lower pair; the gap ribbon between cable and video is the briefing object.
 
@@ -5823,7 +5823,7 @@ Austria and Denmark illustrate the second path. Absolute social dwellings **rose
 
 The decade-delta panel sorts countries by percentage-point change. Three cases clear a **two-point** decline: **Poland (−3.4 pp)**, the **Netherlands (−4.2 pp)**, and **Finland (−2.3 pp)**. A longer moderate-decline list includes Australia (−1.2), Germany (−1.1), the United Kingdom/England (−1.0), Italy (−1.8), Portugal (−1.0), and several smaller Northern and Central European stocks.
 
-Mechanisms differ. In England, Right to Buy and related sales move social dwellings into owner-occupation even when new social completions continue. In Germany, many units hold social status only for a limited period after subsidy; when the period expires they convert to market rent without a demolition. In Finland and Poland, the relative stock thinned as regulated rental exited or failed to keep pace with total dwellings. The OECD text is blunt: declines track **slower new social construction** and **privatisation / tenure conversion**, not a single policy instrument.
+Mechanisms differ. In England, Right to Buy and related sales move social dwellings into owner-occupation even when new social completions continue. In Germany, many units hold social status only for a limited period after subsidy; when the period expires they convert to market rent without a demolition. In Finland and Poland, the relative stock thinned as regulated rental exited or failed to keep pace with total dwellings. The OECD text is blunt: declines track **slower new social construction** and **privatization / tenure conversion**, not a single policy instrument.
 
 Small declines (under 0.25 pp) in Belgium, Ireland, Japan, New Zealand, and Estonia look like stability until you remember that total housing stocks are growing. Flat shares can still mean an eroding political commitment if waiting lists lengthen while absolute completions stall.
 
@@ -5849,7 +5849,7 @@ Still, for housing-supply desks the stock share is a useful constraint. Permits 
 
 ## Caveats and comparability
 
-PH4.2 is the cleanest cross-country social-rental stock series available, and it is still messy. Reference years differ (Ireland and Iceland’s latest shares are 2016; France 2018; several others 2021–2022). The Netherlands estimate includes private below-market rentals. Norway’s municipal-only series covers about three-quarters of social housing. New Zealand counts central-government-funded places, not local-authority stock. Canada excludes Québec SHQ units. Spain may include some employer-provided reduced rents. Colombia’s near-zero print reflects a narrow post-2019 programme, not a full historical stock. Chile, Mexico, and Türkiye are out because their “social housing” is primarily owner-occupied sales or otherwise outside the rental definition.
+PH4.2 is the cleanest cross-country social-rental stock series available, and it is still messy. Reference years differ (Ireland and Iceland’s latest shares are 2016; France 2018; several others 2021–2022). The Netherlands estimate includes private below-market rentals. Norway’s municipal-only series covers about three-quarters of social housing. New Zealand counts central-government-funded places, not local-authority stock. Canada excludes Québec SHQ units. Spain may include some employer-provided reduced rents. Colombia’s near-zero print reflects a narrow post-2019 program, not a full historical stock. Chile, Mexico, and Türkiye are out because their “social housing” is primarily owner-occupied sales or otherwise outside the rental definition.
 
 Treat percentage-point changes as directional, especially where absolute counts and total dwelling denominators come from different national offices. Do not convert these shares into “% of households” without checking tenure surveys — HM1.3 subsidised-rent estimates from SILC-style surveys are a related but distinct concept.
 
@@ -6035,13 +6035,13 @@ Surface Transportation Board, [Class I railroad employment data](https://www.stb
     featured: true,
     visualization: "blast-furnace-vs-eaf-steel-by-country-2026",
     layout: "default",
-    content: `China made **90.1%** of its steel in oxygen converters in 2023. The United States made **68.3%** of its steel in electric furnaces. Worldwide, oxygen converters accounted for 71.1% and electric furnaces for 28.6%, out of 1,892 million tonnes.
+    content: `China made **90.1%** of its steel in oxygen converters in 2023. The United States made **68.3%** of its steel in electric furnaces. Worldwide, oxygen converters accounted for 71.1% and electric furnaces for 28.6%, out of 1,892 million metric tons.
 
 Oxygen converters are fed mainly with iron from blast furnaces, so the oxygen share is a close stand-in for the blast furnace route. It is not a direct measurement of it. Electric furnaces melt scrap, directly reduced iron or both.
 
 ## The largest producers
 
-| Country | Crude steel, million tonnes | Oxygen converter | Electric furnace |
+| Country | Crude steel, million metric tons | Oxygen converter | Electric furnace |
 | --- | ---: | ---: | ---: |
 | China | 1,019.1 | 90.1% | 9.9% |
 | India | 140.8 | 43.6% | 56.4% |
@@ -6062,7 +6062,7 @@ Russia and Brazil also report small amounts from other processes, so their two c
 
 ## Why the route matters
 
-The blast furnace route uses coal to turn ore into iron and generally emits much more carbon dioxide per tonne than melting scrap. A country's average also depends on what goes into its electric furnaces and how its power is generated, which these shares do not show.
+The blast furnace route uses coal to turn ore into iron and generally emits much more carbon dioxide per metric ton than melting scrap. A country's average also depends on what goes into its electric furnaces and how its power is generated, which these shares do not show.
 
 ## The global mix does change
 
@@ -6441,7 +6441,7 @@ Food and Agriculture Organization, [The State of World Fisheries and Aquaculture
     featured: true,
     visualization: "us-crushed-stone-vs-construction-put-in-place-2026",
     layout: "default",
-    content: `U.S. producers supplied **2,370 million tonnes** of crushed stone and construction sand and gravel in 2025, **3.2% less** than in 2021. Over the same years, construction spending adjusted for prices **rose 9.3%**.
+    content: `U.S. producers supplied **2,370 million metric tons** of crushed stone and construction sand and gravel in 2025, **3.2% less** than in 2021. Over the same years, construction spending adjusted for prices **rose 9.3%**.
 
 ## Tonnage
 
@@ -6457,7 +6457,7 @@ The 2025 figures are estimates from the U.S. Geological Survey (USGS).
 
 ## Spending
 
-| Year | Current dollars, $B | 2019 dollars, $B | Million tonnes per $1B (2019 dollars) |
+| Year | Current dollars, $B | 2019 dollars, $B | Million metric tons per $1B (2019 dollars) |
 | --- | ---: | ---: | ---: |
 | 2021 | 1,653.4 | 1,493.5 | 1.64 |
 | 2022 | 1,902.7 | 1,502.9 | 1.663 |
@@ -6527,7 +6527,7 @@ CASC is China's main state space contractor. Europe's figure includes its own ro
 
 ## What a launch count misses
 
-A launch is counted once whether it carries one small satellite or many tonnes. Failures are included, since these are attempts.
+A launch is counted once whether it carries one small satellite or many tons. Failures are included, since these are attempts.
 
 ## Sources
 
@@ -7499,7 +7499,7 @@ U.S. Geological Survey, [Water-level and storage changes in the High Plains aqui
 
 ## Why measure per kilogram
 
-Farm animals together weigh far more than people, so total tonnes mostly reflect how many animals there are. Dividing by estimated body weight puts the two on a comparable footing. The figures come from a joint report by three European agencies.
+Farm animals together weigh far more than people, so total metric tons mostly reflect how many animals there are. Dividing by estimated body weight puts the two on a comparable footing. The figures come from a joint report by three European agencies.
 
 | User, EU, 2024 | mg per kg of estimated biomass |
 | --- | ---: |
@@ -7521,9 +7521,9 @@ Farm animals together weigh far more than people, so total tonnes mostly reflect
 
 PCU, or population correction unit, is the older European measure of animal weight. The EU aims for 59.2 mg/PCU by 2030. In the newer per-kilogram measure, 2025 sales were 49.0 mg/kg, up 6.1% from 2024.
 
-## The United States counts tonnes
+## The United States counts metric tons
 
-| Year | Medically important antimicrobials sold for food animals, tonnes |
+| Year | Medically important antimicrobials sold for food animals, metric tons |
 | --- | ---: |
 | 2015 | 9,703 |
 | 2016 | 8,356 |
@@ -7536,7 +7536,7 @@ PCU, or population correction unit, is the older European measure of animal weig
 | 2023 | 6,128 |
 | 2024 | 7,097 |
 
-U.S. sales rose **16%** in 2024. Swine accounted for 42.7% and cattle 41.1%. **Medically important** means drug classes also used in human medicine. These are sales figures, not a record of what was given to animals, and they are in tonnes, so they cannot be set directly against the European rates.
+U.S. sales rose **16%** in 2024. Swine accounted for 42.7% and cattle 41.1%. **Medically important** means drug classes also used in human medicine. These are sales figures, not a record of what was given to animals, and they are in metric tons, so they cannot be set directly against the European rates.
 
 ## Sources
 
@@ -8046,7 +8046,7 @@ If childcare net cost were destiny, the Anglosphere should be the fertility lagg
 
 ## Fees versus benefits: why "cheap" countries are not alike
 
-The fee/benefit decomposition separates gross centre fees from the benefit and tax offsets that produce the net figure. New Zealand's gross fee near **50% of AW** is pulled down by benefits around **−14%**, leaving net **37%**. The US shows a high fee with little offset in this dual-earner case (**net 32%**). Canada posts fee near **37%** with modest tax relief and net **30%**.
+The fee/benefit decomposition separates gross center fees from the benefit and tax offsets that produce the net figure. New Zealand's gross fee near **50% of AW** is pulled down by benefits around **−14%**, leaving net **37%**. The US shows a high fee with little offset in this dual-earner case (**net 32%**). Canada posts fee near **37%** with modest tax relief and net **30%**.
 
 Contrast Italy and Korea: large gross fees almost fully neutralized by benefits, yielding near-zero or mid-single-digit nets. Germany barely needs offsets because the fee itself is tiny. Reading only the net column collapses those regimes into a false peer group. A parent facing a **38% gross fee** that is later rebated lives a different cash-flow year than a parent whose posted fee was **1%** from day one — even when TaxBEN nets match.
 
@@ -8076,7 +8076,7 @@ Sources:
     title:
       "Charted: China's Share of Cement Process CO2 Fell to 40% in 2025",
     excerpt:
-      "Heating limestone for cement released 1,477 million tonnes of CO2 in 2025. China's part has shrunk since 2023 while India's has grown.",
+      "Heating limestone for cement released 1,477 million metric tons of CO2 in 2025. China's part has shrunk since 2023 while India's has grown.",
     category: "Industry",
     themeId: "heavy-materials-carbon",
     imageUrl:
@@ -8088,11 +8088,11 @@ Sources:
     featured: true,
     visualization: "cement-clinker-process-emissions-by-country-2026",
     layout: "default",
-    content: `Making cement releases carbon dioxide twice over: from burning fuel, and from the limestone itself as it is heated into clinker, cement's main ingredient. This second part, the **process emissions**, came to **1,477 million tonnes** worldwide in 2025, according to the Global Carbon Project's cement dataset. **China** produced **39.8%** of it.
+    content: `Making cement releases carbon dioxide twice over: from burning fuel, and from the limestone itself as it is heated into clinker, cement's main ingredient. This second part, the **process emissions**, came to **1,477 million metric tons** worldwide in 2025, according to the Global Carbon Project's cement dataset. **China** produced **39.8%** of it.
 
 ## The largest sources in 2025
 
-| Country | Process CO2, million tonnes | Share of world |
+| Country | Process CO2, million metric tons | Share of world |
 | --- | ---: | ---: |
 | China | 587.3 | 39.8% |
 | India | 204.5 | 13.8% |
@@ -8109,11 +8109,11 @@ Sources:
 
 ## China down, India up
 
-China's process emissions fell from 698 million tonnes in 2023 to 587 million in 2025, and its share from 45.1% to 39.8%. India's rose from 177 million to 204 million. Together, China, India and Vietnam accounted for 57.5% in 2025, against 59.4% two years earlier.
+China's process emissions fell from 698 million metric tons in 2023 to 587 million in 2025, and its share from 45.1% to 39.8%. India's rose from 177 million to 204 million. Together, China, India and Vietnam accounted for 57.5% in 2025, against 59.4% two years earlier.
 
-The world total was highest in 2021, at 1,656 million tonnes. The 2025 figure was still about 3 times that of 1990.
+The world total was highest in 2021, at 1,656 million metric tons. The 2025 figure was still about 3 times that of 1990.
 
-| Year | World process CO2, million tonnes | China's share |
+| Year | World process CO2, million metric tons | China's share |
 | --- | ---: | ---: |
 | 1990 | 492 | 16.9% |
 | 2000 | 715 | 33.6% |
@@ -8442,7 +8442,7 @@ FAA, [OPSNET delay reports](https://www.aspm.faa.gov/opsnet/sys/Delays.asp), Del
   id: "construction-sand-extraction-and-trade-2026",
   slug: "construction-sand-extraction-and-trade-2026",
   title:
-    "Charted: Singapore Imported 39 Million Tonnes of Sand in 2024, Far More Than Anyone Else",
+    "Charted: Singapore Imported 39 Million Metric Tons of Sand in 2024, Far More Than Anyone Else",
   excerpt:
     "Customs data put Singapore's natural sand imports at more than 3 times those of the next largest buyer, Belgium.",
   category: "Industry",
@@ -8456,11 +8456,11 @@ FAA, [OPSNET delay reports](https://www.aspm.faa.gov/opsnet/sys/Delays.asp), Del
   featured: true,
   visualization: "construction-sand-extraction-and-trade-2026",
   layout: "default",
-  content: `Singapore imported **38.9 million tonnes** of natural sand in 2024, more than 3 times as much as the next buyer, Belgium. It accounted for **62%** of the total among the ten largest importers.
+  content: `Singapore imported **38.9 million metric tons** of natural sand in 2024, more than 3 times as much as the next buyer, Belgium. It accounted for **62%** of the total among the ten largest importers.
 
 ## The largest importers
 
-| Importer | 2023, million tonnes | 2024, million tonnes |
+| Importer | 2023, million metric tons | 2024, million metric tons |
 | --- | ---: | ---: |
 | Singapore | 27.4 | 38.9 |
 | Belgium | 11.7 | 11.3 |
@@ -8481,7 +8481,7 @@ These are imports under customs code 250590, natural sands other than silica and
 
 ## The United States digs most of its own
 
-| Year | U.S. construction sand and gravel, million tonnes |
+| Year | U.S. construction sand and gravel, million metric tons |
 | --- | ---: |
 | 2021 | 939 |
 | 2022 | 959 |
@@ -8550,7 +8550,7 @@ World Health Organization, [Global antibiotic resistance surveillance report 202
     title:
       "Charted: Fish Farming Supplied 53% of the World's Seafood Animals in 2024",
     excerpt:
-      "Farms produced 102.66 million tonnes and wild fisheries 91.92 million. In 1980 the farmed share was 6.7%.",
+      "Farms produced 102.66 million metric tons and wild fisheries 91.92 million. In 1980 the farmed share was 6.7%.",
     category: "Global Systems",
     themeId: "capture-fisheries",
     imageUrl:
@@ -8562,7 +8562,7 @@ World Health Organization, [Global antibiotic resistance surveillance report 202
     featured: true,
     visualization: "fao-capture-vs-aquaculture-tonnage-2026",
     layout: "default",
-    content: `Fish farms produced **102.66 million tonnes** of fish, shellfish and other aquatic animals in 2024, against **91.92 million** caught from the wild. That made farming **52.8%** of the total. In 1980 it was 6.7%.
+    content: `Fish farms produced **102.66 million metric tons** of fish, shellfish and other aquatic animals in 2024, against **91.92 million** caught from the wild. That made farming **52.8%** of the total. In 1980 it was 6.7%.
 
 ## The farmed share over time
 
@@ -8592,7 +8592,7 @@ World Health Organization, [Global antibiotic resistance surveillance report 202
 
 ## The largest producers, 2024
 
-| Country | Million tonnes | Farmed share, % |
+| Country | Million metric tons | Farmed share, % |
 | --- | ---: | ---: |
 | China | 70.5 | 81.6 |
 | India | 18.37 | 65.8 |
@@ -8794,7 +8794,7 @@ Greece builds almost no ships yet owns 15.8% of world capacity. The United State
 
 ## Steel
 
-| Country | Crude steel 2025, million tonnes | World share |
+| Country | Crude steel 2025, million metric tons | World share |
 | --- | ---: | ---: |
 | China | 960.8 | 52.0% |
 | India | 164.9 | 8.9% |
@@ -8803,11 +8803,11 @@ Greece builds almost no ships yet owns 15.8% of world capacity. The United State
 | Russia | 67.9 | 3.7% |
 | South Korea | 62.2 | 3.4% |
 
-China made more steel in 2025 than the rest of the world combined, although its output fell from 1,005.1 million tonnes in 2024.
+China made more steel in 2025 than the rest of the world combined, although its output fell from 1,005.1 million metric tons in 2024.
 
 ## The largest forgings
 
-The biggest reactor pressure vessels need forging presses of about 14,000 to 15,000 tonnes. The World Nuclear Association lists these firms as having very heavy forging capacity in operation:
+The biggest reactor pressure vessels need forging presses of about 14,000 to 15,000 metric tons. The World Nuclear Association lists these firms as having very heavy forging capacity in operation:
 
 | Country | Firms |
 | --- | --- |
@@ -9387,7 +9387,7 @@ China's share of new orders was higher still, at **66.0%**.
 | Japan | 14.0 | 9.0 | 7.7 |
 | Europe | 2.8 | 3.2 | 3.1 |
 
-World completions were 72.3 million gross tonnes, new orders 121.7 million and the order book 313.4 million. Ships ordered today are mostly delivered years later, so the order book shows where building is likely to happen next.
+World completions were 72.3 million gross tons, new orders 121.7 million and the order book 313.4 million. Ships ordered today are mostly delivered years later, so the order book shows where building is likely to happen next.
 
 ## Source
 
@@ -9920,15 +9920,15 @@ Before 2020, competitiveness and climate dominated stated motives in the H-NIPO 
 - **FDI measures** fell from **24% to 11%**.
 - **Other / unconventional** instruments jumped from **5% to 37%**.
 
-Read that carefully. Security-motivated industrial policy did not simply “add tariffs.” It **reweighted toward export controls and unconventional tools** — technology denial, outbound investment screens, entity lists — while classic localisation and import-barrier shares *within that motive* declined. GTA’s 2025 briefing adds that more than half of recent US industrial-policy measures explicitly cite national security or geopolitics, with security-of-supply motives pushing Western interventions toward a security-centred regime that is harder to reverse once framed that way.
+Read that carefully. Security-motivated industrial policy did not simply “add tariffs.” It **reweighted toward export controls and unconventional tools** — technology denial, outbound investment screens, entity lists — while classic localization and import-barrier shares *within that motive* declined. GTA’s 2025 briefing adds that more than half of recent US industrial-policy measures explicitly cite national security or geopolitics, with security-of-supply motives pushing Western interventions toward a security-centred regime that is harder to reverse once framed that way.
 
 ## Fiscal packages: the war chests behind the counts
 
-Counts do not show fiscal scale. The dashboard’s package panel puts statutory and mobilisation headlines side by side:
+Counts do not show fiscal scale. The dashboard’s package panel puts statutory and mobilization headlines side by side:
 
 - **US CHIPS Act** semiconductor appropriations: **$52.7B** (including **$39B** for manufacturing incentives).
 - **CHIPS advanced manufacturing ITC**: often scored near **$24B**, with upside scenarios far higher.
-- **European Chips Act**: roughly **€43B (~$47B)** mobilised public-and-private investment target — not a single EU cheque.
+- **European Chips Act**: roughly **€43B (~$47B)** mobilized public-and-private investment target — not a single EU check.
 - **EU IPCEIs** for microelectronics, batteries, and hydrogen: on the order of **€37B+ (~$40B)** approved state aid.
 - **IRA** clean-energy tax expenditures: original headline near **$370B**, with independent uptake estimates often much larger.
 - **China’s Big Fund III**, **Japan**, and **Korea** semiconductor packages: tens of billions each on reported envelopes.
@@ -9948,7 +9948,7 @@ These figures are **not comparable outlays**. Appropriations, tax-credit scores,
 - **Counts ≠ dollars.** One firm-specific award and one multi-year strategy both count as interventions; fiscal impact differs by orders of magnitude.
 - **Trade coverage is a lower bound.** The **22%** of global trade figure applies only to the **882** import measures with identifiable coverage — not the full distorting set.
 - **Intermediate coverage years are interpolated** between disclosed endpoints and peak years; confidence flags in the data file mark disclosed vs estimated points.
-- **Package USD figures mix metrics** (appropriations, mobilisation targets, state-aid totals, tax-credit scores) and FX conversions; treat them as order-of-magnitude war chests.
+- **Package USD figures mix metrics** (appropriations, mobilization targets, state-aid totals, tax-credit scores) and FX conversions; treat them as order-of-magnitude war chests.
 - **EU is often coded as a single actor** in NIPO summaries even though member-state aid drives much of the fiscal reality.
 - **2025 instrument-mix claims** from GTA’s Security First briefing are directional early-year evidence, not a full-year census matching the 2023 NIPO table.
 - **H-NIPO uses LLM-assisted motive tagging** for 2009–2022; misclassification risk is real even when aggregates are robust.
@@ -10016,7 +10016,7 @@ Generation dedicated to serving data centers rises from about **460 TWh** in 202
 
 On the *incremental* path to 2030, renewables are the fastest-growing slice, expanding about **22% per year** in generation tied to data centers and meeting nearly **half** of additional demand. Natural gas and coal together still cover **over 40%** of the added megawatt-hours. After 2030, small modular reactors enter the narrative: hyperscalers have publicly backed plans north of **20 GW** of SMRs, but that is a 2030s baseload story, not a 2026 interconnection cure.
 
-National colour matters. In the United States, gas is already the largest source for data-center electricity (**over 40%**), with renewables about **24%** and nuclear and coal near **20%** and **15%**. Through 2030, gas adds over **130 TWh** of annual generation for US data centers; renewables add about **110 TWh**. In China, coal still dominates the stock (**near 70%**), and coal and renewables each add nearly **90 TWh** of annual generation for data centers by 2030. Europe is the cleaner incremental path: renewables plus nuclear are set to supply most of the additional electricity, with a combined share rising toward **85%** by 2030.
+National color matters. In the United States, gas is already the largest source for data-center electricity (**over 40%**), with renewables about **24%** and nuclear and coal near **20%** and **15%**. Through 2030, gas adds over **130 TWh** of annual generation for US data centers; renewables add about **110 TWh**. In China, coal still dominates the stock (**near 70%**), and coal and renewables each add nearly **90 TWh** of annual generation for data centers by 2030. Europe is the cleaner incremental path: renewables plus nuclear are set to supply most of the additional electricity, with a combined share rising toward **85%** by 2030.
 
 CO₂ from electricity generation for data centers peaks around **320 Mt** by 2030 in the Base Case before a shallow decline toward **300 Mt** by 2035. Even after the doubling, data centers remain a small slice of global power-system emissions — the stress is operational and local, not a climate pie-chart takeover.
 
@@ -10037,7 +10037,7 @@ Uncertainty after 2030 is large enough that a single line chart is propaganda. T
 - **High Efficiency** — same digital services with sharper hardware/software/infrastructure efficiency; more than **15%** energy savings versus Base by 2035 (~**970 TWh**).
 - **Headwinds** — slower AI uptake and tighter bottlenecks; demand plateaus near **700 TWh**, keeping the sector under **2%** of global electricity by 2035.
 
-The practical reading for grid planners is not to pick a favourite scenario. It is to notice that **even the Headwinds case** keeps absolute demand well above 2024, while **Lift-Off** turns interconnection reform and gas/coal build decisions into first-order energy-security questions in the US and China.
+The practical reading for grid planners is not to pick a favorite scenario. It is to notice that **even the Headwinds case** keeps absolute demand well above 2024, while **Lift-Off** turns interconnection reform and gas/coal build decisions into first-order energy-security questions in the US and China.
 
 ## Historical context and what would change the story
 
@@ -11562,7 +11562,7 @@ Of these, Norway had the highest low-carbon share and South Africa relied most o
 
 ## The narrative gap
 
-Most Western audiences assume refugees cluster in wealthy destination countries — Germany, the United States, or EU border states. UNHCR's **Global Trends 2024** report tells a different story: at end-2024, **73%** of refugees and other people in need of international protection lived in **low- and middle-income countries**, and **67%** stayed in countries **neighbouring** their homeland.
+Most Western audiences assume refugees cluster in wealthy destination countries — Germany, the United States, or EU border states. UNHCR's **Global Trends 2024** report tells a different story: at end-2024, **73%** of refugees and other people in need of international protection lived in **low- and middle-income countries**, and **67%** stayed in countries **neighboring** their homeland.
 
 The interactive chart above compares **25 major host countries** on absolute numbers and per-capita burden. Filter by income level or region, sort by total hosted or share of population, and inspect origin-country context for each row.
 
@@ -11613,7 +11613,7 @@ Several forces reshaped the map:
 
 - **Sudan's war** pushed Sudanese refugee totals above **2.1 million**; Chad (+20%) and South Sudan (+36%) absorbed the surge
 - **Afghan returns** from Iran (-7%) and Pakistan (-22%) lowered Afghan-hosting totals amid deportation policies
-- **Venezuelan flows** stabilised in Colombia and Peru but remain the largest displacement crisis in the Americas
+- **Venezuelan flows** stabilized in Colombia and Peru but remain the largest displacement crisis in the Americas
 - **Syrian returns** accelerated after the fall of the Assad government in December 2024, especially from Lebanon
 - **Ukrainian refugees** in Germany (+10%) and Poland (+4%) kept both in the global top ten
 

@@ -51,43 +51,43 @@ export const EU_TREND = [
 export const US_SALES = [
   {
     "year": "2015",
-    "Tonnes": 9703
+    "Metric tons": 9703
   },
   {
     "year": "2016",
-    "Tonnes": 8356
+    "Metric tons": 8356
   },
   {
     "year": "2017",
-    "Tonnes": 5559
+    "Metric tons": 5559
   },
   {
     "year": "2018",
-    "Tonnes": 6032
+    "Metric tons": 6032
   },
   {
     "year": "2019",
-    "Tonnes": 6189
+    "Metric tons": 6189
   },
   {
     "year": "2020",
-    "Tonnes": 6002
+    "Metric tons": 6002
   },
   {
     "year": "2021",
-    "Tonnes": 5990
+    "Metric tons": 5990
   },
   {
     "year": "2022",
-    "Tonnes": 6246
+    "Metric tons": 6246
   },
   {
     "year": "2023",
-    "Tonnes": 6128
+    "Metric tons": 6128
   },
   {
     "year": "2024",
-    "Tonnes": 7097
+    "Metric tons": 7097
   }
 ];
 

@@ -12,7 +12,7 @@
 export type Confidence = "disclosed" | "estimated";
 
 export const SOURCE_NOTE =
-  "Intervention counts and instrument shares from IMF–Global Trade Alert New Industrial Policy Observatory (NIPO) and Historical NIPO (H-NIPO). Package dollar figures are statutory appropriations or official mobilisation targets — not outlays-to-date. Intermediate years on the jurisdiction coverage series are linearly interpolated between disclosed endpoints and peak years; see confidence flags.";
+  "Intervention counts and instrument shares from IMF–Global Trade Alert New Industrial Policy Observatory (NIPO) and Historical NIPO (H-NIPO). Package dollar figures are statutory appropriations or official mobilization targets — not outlays-to-date. Intermediate years on the jurisdiction coverage series are linearly interpolated between disclosed endpoints and peak years; see confidence flags.";
 
 export const IMF_WP24_URL =
   "https://www.imf.org/en/publications/wp/issues/2023/12/23/the-return-of-industrial-policy-in-data-542828";
@@ -247,14 +247,14 @@ export type PackageRow = {
   shortLabel: string;
   packageName: string;
   usdBn: number;
-  metric: "appropriation" | "mobilisation" | "state-aid" | "tax-credit-estimate";
+  metric: "appropriation" | "mobilization" | "state-aid" | "tax-credit-estimate";
   year: number;
   sector: string;
   confidence: Confidence;
   note?: string;
 };
 
-/** Major industrial-policy fiscal packages (headline statutory / mobilisation figures) */
+/** Major industrial-policy fiscal packages (headline statutory / mobilization figures) */
 export const POLICY_PACKAGES: PackageRow[] = [
   {
     id: "us-chips",
@@ -284,13 +284,13 @@ export const POLICY_PACKAGES: PackageRow[] = [
     id: "eu-chips",
     jurisdiction: "European Union",
     shortLabel: "EU Chips",
-    packageName: "European Chips Act (mobilised investment target)",
+    packageName: "European Chips Act (mobilized investment target)",
     usdBn: 47,
-    metric: "mobilisation",
+    metric: "mobilization",
     year: 2023,
     sector: "Semiconductors",
     confidence: "estimated",
-    note: "€43B public+private mobilisation target ≈ $47B at 2023 avg EURUSD; not a single EU budget line",
+    note: "€43B public+private mobilization target ≈ $47B at 2023 avg EURUSD; not a single EU budget line",
   },
   {
     id: "eu-ipcei",

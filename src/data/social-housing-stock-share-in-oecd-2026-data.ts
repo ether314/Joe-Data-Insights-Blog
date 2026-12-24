@@ -580,7 +580,7 @@ export const COUNTRY_STOCK: CountryStockRow[] = [
     sizeBand: "minimal",
     trendBand: "no-pair",
     confidence: "disclosed",
-    note: "Semillero de propietarios programme units since 2019 only.",
+    note: "Semillero de propietarios program units since 2019 only.",
   },
 ];
 

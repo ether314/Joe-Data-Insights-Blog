@@ -8,7 +8,7 @@
  * (Shanghai→Europe TEU; Shanghai→USWC/USEC FEU); carrier blank-sailing
  * shares from schedule trackers (Sea-Intelligence, Drewry Capacity Insight,
  * Linerlytica restatements); UNCTAD Review of Maritime Transport context
- * on fleet growth and schedule reliability. Blank % = cancelled / announced
+ * on fleet growth and schedule reliability. Blank % = canceled / announced
  * sailings (or withdrawn TEU ÷ scheduled TEU) on the named corridor —
  * not a global average.
  *

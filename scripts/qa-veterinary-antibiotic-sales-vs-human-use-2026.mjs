@@ -17,7 +17,7 @@ try {
   page.on("pageerror", (err) => errors.push(String(err)));
   await page.goto(`http://127.0.0.1:${port}/blog/${slug}.html`, { waitUntil: "domcontentloaded" });
   await page.waitForSelector(`[data-viz="${slug}"] svg.recharts-surface`, { timeout: 20000 });
-  for (const name of ["EU trend", "U.S. tonnes", "U.S. species", "People and animals"]) {
+  for (const name of ["EU trend", "U.S. metric tons", "U.S. species", "People and animals"]) {
     await page.locator(`[data-viz="${slug}"] button`, { hasText: name }).first().click();
     await page.waitForSelector("svg.recharts-surface", { timeout: 8000 });
   }
