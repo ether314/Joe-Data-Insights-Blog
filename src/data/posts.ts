@@ -10470,26 +10470,26 @@ U.S. Geological Survey, [Mineral Commodity Summaries 2026, graphite](https://pub
   {
     id: "bank-loan-chargeoffs",
     slug: "bank-loan-chargeoffs-2026",
-    title: "Charted: Card Charge-Off Rates Run 23× Those on Commercial Real Estate",
-    excerpt: "Fed seasonally adjusted data for Q1 2026: net charge-offs were 3.84% on credit cards versus 0.17% on commercial real estate.",
-    content: `Banking commentary still orbits **commercial real estate**. Office vacancies, regional-bank CRE shares, and “extend and pretend” dominate the narrative. The Federal Reserve’s own charge-off table tells a different loss story. In **2026 Q1**, seasonally adjusted **net charge-offs** on credit cards were **3.84%** of average card loans. On commercial real estate loans booked in domestic offices, the same meter printed **0.17%**. Cards write off roughly **23×** what CRE does.
+    title: "Charted: Card Charge-Off Rates Run 30× Those on Commercial Real Estate",
+    excerpt: "Fed seasonally adjusted data for Q3 2026: net charge-offs were 3.64% on credit cards versus 0.12% on commercial real estate.",
+    content: `Banking commentary still orbits **commercial real estate**. Office vacancies, regional-bank CRE shares, and “extend and pretend” dominate the narrative. The Federal Reserve’s own charge-off table tells a different loss story. In **2026 Q3**, seasonally adjusted **net charge-offs** on credit cards were **3.64%** of average card loans. On commercial real estate loans booked in domestic offices, the same meter printed **0.12%**. Cards write off roughly **30×** what CRE does.
 
 Unlike our [bank lending roundup](/blog/bank-commercial-credit-research-2026), which charts *past-due* rates, this post focuses on **realized losses**: net charge-offs (charge-offs minus recoveries, annualized). Unlike our [household debt delinquency split](/blog/consumer-finance-markets-research-2026) — NY Fed borrower-side transitions — this is the **bank Call Report** loss ledger that hits provision expense and capital.
 
 ## The loss ledger, not the past-due headline
 
-| Category (2026 Q1, Fed SA) | Net charge-off % | Delinquency % |
+| Category (2026 Q3, Fed SA) | Net charge-off % | Delinquency % |
 | --- | --- | --- |
-| Credit cards | 3.84 | 2.92 |
-| Other consumer | 1.17 | 2.28 |
-| C&I loans | 0.59 | 1.34 |
-| Leases | 0.37 | 1.16 |
-| Commercial RE | 0.17 | 1.56 |
-| Agricultural | 0.13 | 1.12 |
-| Residential RE | ~0.00 | 1.89 |
-| Total loans & leases | 0.56 | 1.48 |
+| Credit cards | 3.64 | 2.83 |
+| Other consumer | 1.35 | 2.32 |
+| C&I loans | 0.55 | 1.27 |
+| Leases | 0.32 | 1.22 |
+| Agricultural | 0.20 | 1.11 |
+| Commercial RE | 0.12 | 1.48 |
+| Residential RE | ~0.00 | 1.81 |
+| Total loans & leases | 0.54 | 1.39 |
 
-Two facts jump out. First, **cards dominate the charge-off ranking** and have for every year-end snapshot in our heatmap from 2019 through 2025. Second, **CRE’s delinquency (1.56%) is nearly 10× its charge-off rate (0.17%)** — a classic “past due but not yet written off” gap. Residential mortgages show an even starker version: nearly **1.9%** delinquent with essentially **zero** net charge-offs, because recovery values and workout norms keep losses off the annualized meter.
+Two facts jump out. First, **cards dominate the charge-off ranking** and have for every year-end snapshot in our heatmap from 2019 through 2025. Second, **CRE’s delinquency (1.48%) is about 12× its charge-off rate (0.12%)** — a classic “past due but not yet written off” gap. Residential mortgages show an even starker version: about **1.8%** delinquent with essentially **zero** net charge-offs, because recovery values and workout norms keep losses off the annualized meter.
 
 The shareable cut is not “banks have credit risk.” It is that the **loss machine** and the **headline stress machine** are different categories. CRE can look stressed on delinquency slides while cards quietly generate most of the realized credit cost.
 
@@ -10497,13 +10497,13 @@ The shareable cut is not “banks have credit risk.” It is that the **loss mac
 
 Net charge-off rates are annualized write-offs net of recoveries, divided by average loans. They are closer to an **income-statement loss rate** than delinquency, which is a **stock of past-due balances**. A loan can sit delinquent for quarters — especially secured real estate with collateral and forbearance — before a charge-off. Unsecured revolving credit moves from late to loss much faster.
 
-That mechanics gap is why **3.84% vs 0.17%** is not a quirk of one quarter. Cards peaked recently at **4.64%** in **2024 Q3**, still well below the GFC card peak near **10.5%**, but high enough that consumer credit — not office towers — has been the primary source of bank credit costs in this cycle. CRE charge-offs did rise from near-zero in 2021–22 to a local crest around **0.26%** in 2023–24, then eased to **0.14–0.17%**. That is a real uptick from a trough; it is not remotely card-scale.
+That mechanics gap is why **3.64% vs 0.12%** is not a quirk of one quarter. Cards peaked recently at **4.65%** in **2024 Q3**, still well below the GFC card peak near **10.5%**, but high enough that consumer credit — not office towers — has been the primary source of bank credit costs in this cycle. CRE charge-offs did rise from near-zero in 2021–22 to a local crest around **0.26%** in 2023–24, then eased, running between **0.12%** and **0.18%** from mid-2025. That is a real uptick from a trough; it is not remotely card-scale.
 
-Total loans and leases charge off at **0.56%** — pulled up by consumer books and diluted by the huge mortgage and CRE stocks that barely write off. Portfolio mix, not just underwriting skill, determines how painful a “1% delinquency” world feels in earnings.
+Total loans and leases charge off at **0.54%** — pulled up by consumer books and diluted by the huge mortgage and CRE stocks that barely write off. Portfolio mix, not just underwriting skill, determines how painful a “1% delinquency” world feels in earnings.
 
 ## Path since the pandemic trough
 
-From the **2021 Q4** trough — cards at **1.63%**, CRE at **0.02%**, C&I at **0.12%** — every major category except residential climbed. Cards more than doubled to the mid-4s before drifting to **3.84%**. Other consumer loans moved from **0.36%** to about **1.2%**. C&I rose into the mid-0.5s. CRE’s path is the one markets watch, but on the charge-off scale it remains a thin amber line under a blazing card series.
+From the **2021 Q4** trough — cards at **1.63%**, CRE at **0.02%**, C&I at **0.12%** — every major category except residential climbed. Cards more than doubled to the mid-4s before drifting to **3.64%**. Other consumer loans moved from **0.36%** to **1.35%**. C&I rose into the mid-0.5s. CRE’s path is the one markets watch, but on the charge-off scale it remains a thin amber line under a blazing card series.
 
 The dashboard’s post-trough path and year-end heatmap make the same point in two shapes: **cards never leave rank #1**, and the color intensity on consumer rows dwarfs CRE and residential. If your mental model of “bank credit stress 2023–26” is office CMBS and regional CRE concentrations, you are describing a **collateral and funding narrative**. The Fed’s charge-off table is describing a **consumer revolving-credit loss narrative**.
 
@@ -10511,7 +10511,7 @@ Pair this with [credit card APR vs fed funds](/blog/consumer-finance-markets-res
 
 ## Delinquency vs charge-offs: the scatter that breaks the story
 
-Plot each category’s **delinquency** against its **charge-off** and the CRE/residential outliers appear immediately. CRE sits rightward (higher delinquency) but low on the loss axis. Residential is extreme: high past-due stock, ~zero net charge-offs. Cards sit high on *both* axes — and uniquely, **charge-offs (3.84%) exceed delinquency (2.92%)** in 2026 Q1, consistent with a fast flow of accounts through the delinquency pipeline into write-off (and with how annualized flows relate to end-of-period stocks).
+Plot each category’s **delinquency** against its **charge-off** and the CRE/residential outliers appear immediately. CRE sits rightward (higher delinquency) but low on the loss axis. Residential is extreme: high past-due stock, ~zero net charge-offs. Cards sit high on *both* axes — and uniquely, **charge-offs (3.64%) exceed delinquency (2.83%)** in 2026 Q3, consistent with a fast flow of accounts through the delinquency pipeline into write-off (and with how annualized flows relate to end-of-period stocks).
 
 That scatter is the analytical heart of the post. **Delinquency rankings ≠ loss rankings.** CRE ranks near the middle of delinquency and near the bottom of charge-offs. Cards rank #1 on losses and near the top on delinquency. Commentators who treat “rising CRE delinquency” as synonymous with “banks are eating CRE losses at scale” are conflating two Fed tables that disagree on magnitude by an order of magnitude.
 
@@ -10525,27 +10525,29 @@ Charge-offs add a point that delinquency rates alone miss: even where CRE is pas
 
 ## Historical context and what would change the story
 
-GFC peaks still dwarf today’s readings: cards near **10.5%**, CRE near **2.9%**. The current cycle is elevated consumer normalization after the 2021 trough, not a 2009 remake. Cards have already rolled over from **4.64%** toward **3.84%** — a soft landing signal *within* consumer credit — while CRE charge-offs remain contained.
+GFC peaks still dwarf today’s readings: cards near **10.5%**, CRE near **2.9%**. The current cycle is elevated consumer normalization after the 2021 trough, not a 2009 remake. Cards have already rolled over from **4.65%** to **3.64%** — a soft landing signal *within* consumer credit — while CRE charge-offs remain contained.
 
 Several developments would rewrite the interpretation. A **CRE charge-off breakout** toward 1%+ would finally align the office narrative with the loss ledger. A **renewed card spike** above 5% would reopen recession-loss fears even if CRE stays quiet. A **residential charge-off surge** would signal that mortgage forbearance and home equity cushions had failed — currently the opposite of what the table shows. Changes in **recovery rates** (charge-offs are net) can move the meter without changing gross defaults. And **portfolio mix shifts** — banks exiting cards or growing CRE — change how total charge-offs map to category rates.
 
 ## Caveats and methodology
 
-- **Net of recoveries.** Negative or near-zero rates (especially residential) can reflect recoveries exceeding new charge-offs in a quarternot “perfect credit.”
+- **Net of recoveries.** Negative or near-zero rates (especially residential) can reflect recoveries exceeding new charge-offs in a quarter, not “perfect credit.”
 - **All banks, SA.** Size splits and NSA series can differ; our CRE delinquency post covers the size cut on the *delinquency* table.
-- **Category definitions.** CRE here is commercial real estate booked in domestic offices (construction, multifamily, nonfarm nonresidential), matching the Fed footnotenot every CRE-adjacent exposure on bank balance sheets.
+- **Category definitions.** CRE here is commercial real estate booked in domestic offices (construction, multifamily, nonfarm nonresidential), matching the Fed footnote, not every CRE-adjacent exposure on bank balance sheets.
 - **Rates ≠ dollars.** A low CRE charge-off *rate* on a large stock can still be material dollars; cards’ high *rate* on a smaller stock can also be large. This post ranks rates, not dollar loss totals.
 - **Timing.** Charge-offs lag delinquency; today’s CRE past-dues may become tomorrow’s charge-offs. The gap is the point, not proof that CRE losses will never rise.
 
 ## The shareable takeaway
 
-In **2026 Q1**, US banks charged off credit cards at **3.84%** and CRE at **0.17%** — about a **23×** gap — while CRE delinquency (**1.56%**) still looks more alarming than CRE losses. Cards never leave the top of the charge-off ranking. The banking stress story that fits the Fed’s **loss** table is still **consumer revolving credit**, not office towers. Watch both meters; do not let the louder headline overwrite the quieter P&L.
+In **2026 Q3**, US banks charged off credit cards at **3.64%** and CRE at **0.12%** — about a **30×** gap — while CRE delinquency (**1.48%**) still looks more alarming than CRE losses. Cards never leave the top of the charge-off ranking. The banking stress story that fits the Fed’s **loss** table is still **consumer revolving credit**, not office towers. Watch both meters; do not let the louder headline overwrite the quieter P&L.
 
-Related reading: [bank lending and late payments](/blog/bank-commercial-credit-research-2026) and [household debt’s two-speed delinquency](/blog/consumer-finance-markets-research-2026).`,
+Related reading: [bank lending and late payments](/blog/bank-commercial-credit-research-2026) and [household debt’s two-speed delinquency](/blog/consumer-finance-markets-research-2026).
+
+**Updated December 24, 2026:** moved from 2026 Q1 to 2026 Q3 using the Federal Reserve’s release last updated December 1, 2026, which also revised some earlier quarters by 0.01 or 0.02 points.`,
     category: "Finance",
     themeId: "bank-commercial-credit",
-    imageUrl: "/images/finance-bank-loan-chargeoffs-2026-hero.png",
-    imageAlt: "Dark navy chart of US bank loan charge-off rates by category",
+    imageUrl: "/images/finance-bank-loan-chargeoffs-2026-q3-hero.png",
+    imageAlt: "Bar chart of US bank net charge-off rates in 2026 Q3: credit cards 3.64%, other consumer 1.35%, business loans 0.55%, commercial real estate 0.12%",
     publishedAt: "2026-07-31T17:30:00Z",
     featured: true,
     visualization: "bank-loan-chargeoffs",
