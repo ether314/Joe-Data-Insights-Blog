@@ -108,3 +108,14 @@ test("lane2's light-theme data colors are overridden for marks and swatches alik
     assert.match(css, new RegExp(`path[^{]*\\[(fill|stroke)="${color}"\\]`), `mark ${color}`);
   }
 });
+
+test("the pressed-toggle color applies to buttons only, not to dark panels or links", () => {
+  const selectors = [...css.matchAll(/^(\S*\.bg-slate-[89]00\.text-white)\b/gm)].map(([, s]) => s);
+  assert.deepEqual(selectors, ["button.bg-slate-900.text-white", "button.bg-slate-800.text-white"]);
+});
+
+test("the assembly-site map draws ocean and land in different tokens", () => {
+  const map = read("src/components/visualizations/CommercialAircraftFinalAssemblyGeography2026Dashboard.tsx");
+  assert.match(map, /<rect width="100" height="56" fill="var\(--surface-1\)"/);
+  assert.match(map, /fill="var\(--surface-4\)" stroke="var\(--line-strong\)"/);
+});

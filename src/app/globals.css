@@ -182,8 +182,8 @@
 }
 
 /* A pressed toggle (bg-slate-900 text-white) must stand out from a dark card. */
-.bg-slate-900.text-white,
-.bg-slate-800.text-white {
+button.bg-slate-900.text-white,
+button.bg-slate-800.text-white {
   background-color: var(--surface-active);
 }
 
