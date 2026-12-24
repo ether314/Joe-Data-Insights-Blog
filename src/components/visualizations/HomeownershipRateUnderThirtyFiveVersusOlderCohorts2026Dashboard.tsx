@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { Bar, BarChart, CartesianGrid, Legend, Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
 import { GAP, LATEST, SOURCE_NOTE, YEARLY } from "@/data/homeownership-rate-under-thirty-five-versus-older-cohorts-2026-data";
+import { seriesName } from "@/lib/series-name";
 
 type Panel = {
   label: string;
@@ -62,7 +63,7 @@ export function HomeownershipRateUnderThirtyFiveVersusOlderCohorts2026Dashboard(
                 <Tooltip contentStyle={TOOLTIP} />
                 <Legend />
                 {current.series.map(([key, color]) => (
-                  <Line key={key} dataKey={key} stroke={color} strokeWidth={2} dot={false} />
+                  <Line key={key} dataKey={key} name={seriesName(key)} stroke={color} strokeWidth={2} dot={false} />
                 ))}
               </LineChart>
             ) : (
@@ -85,7 +86,7 @@ export function HomeownershipRateUnderThirtyFiveVersusOlderCohorts2026Dashboard(
                 <Tooltip contentStyle={TOOLTIP} />
                 <Legend />
                 {current.series.map(([key, color]) => (
-                  <Bar key={key} dataKey={key} fill={color} />
+                  <Bar key={key} dataKey={key} name={seriesName(key)} fill={color} />
                 ))}
               </BarChart>
             )}

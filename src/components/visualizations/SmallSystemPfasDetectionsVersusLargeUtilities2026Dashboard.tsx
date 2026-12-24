@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { Bar, BarChart, CartesianGrid, Legend, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
 import { CHEMICALS, SIZE, SOURCE_NOTE } from "@/data/small-system-pfas-detections-versus-large-utilities-2026-data";
+import { seriesName } from "@/lib/series-name";
 
 type Panel = {
   label: string;
@@ -73,7 +74,7 @@ export function SmallSystemPfasDetectionsVersusLargeUtilities2026Dashboard() {
                 <Tooltip contentStyle={TOOLTIP} />
                 <Legend />
                 {current.series.map(([key, color]) => (
-                  <Bar key={key} dataKey={key} fill={color} />
+                  <Bar key={key} dataKey={key} name={seriesName(key)} fill={color} />
                 ))}
               </BarChart>
             )}

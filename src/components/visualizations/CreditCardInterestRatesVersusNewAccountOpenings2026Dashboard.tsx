@@ -267,16 +267,14 @@ export function CreditCardInterestRatesVersusNewAccountOpenings2026Dashboard() {
                 <Tooltip
                   formatter={(value, name) => {
                     const n = Number(value);
-                    if (name === "apr") return [fmtPct(n), aprLabel];
-                    if (name === "accounts") return [fmtM(n), "New accounts"];
-                    return [String(value), String(name)];
+                    return [name === "New accounts" ? fmtM(n) : fmtPct(n), String(name)];
                   }}
                 />
                 <Legend />
                 <Bar
                   yAxisId="acct"
                   dataKey="accounts"
-                  name="accounts"
+                  name="New accounts"
                   fill={TEAL}
                   opacity={0.55}
                   radius={[3, 3, 0, 0]}
@@ -285,7 +283,7 @@ export function CreditCardInterestRatesVersusNewAccountOpenings2026Dashboard() {
                   yAxisId="apr"
                   type="monotone"
                   dataKey="apr"
-                  name="apr"
+                  name={aprLabel}
                   stroke={ROSE}
                   strokeWidth={2.5}
                   dot={false}

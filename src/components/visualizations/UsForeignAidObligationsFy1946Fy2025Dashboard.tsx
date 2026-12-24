@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { Bar, BarChart, CartesianGrid, Legend, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
 import { ANNUAL, RECENT, REGIONS, SOURCE_NOTE, TOP } from "@/data/us-foreign-aid-obligations-fy1946-fy2025-data";
+import { seriesName } from "@/lib/series-name";
 
 type Panel = {
   label: string;
@@ -75,7 +76,7 @@ export function UsForeignAidObligationsFy1946Fy2025Dashboard() {
                 <Tooltip contentStyle={TOOLTIP} />
                 <Legend />
                 {current.series.map(([key, color]) => (
-                  <Bar key={key} dataKey={key} fill={color} />
+                  <Bar key={key} dataKey={key} name={seriesName(key)} fill={color} />
                 ))}
               </BarChart>
             )}

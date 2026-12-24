@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { Bar, BarChart, CartesianGrid, Legend, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
 import { FACILITIES, REGIONS, SOURCE_NOTE, STARTS, USES } from "@/data/pivotal-trial-sites-by-country-2026-data";
+import { seriesName } from "@/lib/series-name";
 
 type Panel = {
   label: string;
@@ -75,7 +76,7 @@ export function PivotalTrialSitesByCountry2026Dashboard() {
                 <Tooltip contentStyle={TOOLTIP} />
                 <Legend />
                 {current.series.map(([key, color]) => (
-                  <Bar key={key} dataKey={key} fill={color} />
+                  <Bar key={key} dataKey={key} name={seriesName(key)} fill={color} />
                 ))}
               </BarChart>
             )}
