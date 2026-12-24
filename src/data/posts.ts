@@ -3276,110 +3276,110 @@ The agency gives these as "more than 1,000" and, for New York, "more than 1,700,
     id: "state-prison-population-versus-violent-crime-rates-2026",
     slug: "state-prison-population-versus-violent-crime-rates-2026",
     title:
-      "State Prison Rates Fell 29% After 2010 — Violent Crime Did Not Follow",
+      "U.S. Imprisonment Fell 28% After 2010 — Violent Crime Did Not Follow",
     excerpt:
-      "Imprisonment fell from 500 to 355 per 100,000 in 2010–2022. Nineteen states cut custody as reported violence rose, partly due to a new rape definition.",
+      "Imprisonment fell from 500 to 360 per 100,000 in 2010–2023. Fourteen states cut prison rates as reported violence rose; 20 cut both.",
     category: "Politics",
     themeId: "incarceration-crime-gap",
     imageUrl:
-      "/images/politics-state-prison-population-versus-violent-crime-rates-2026-v2-hero.png",
+      "/images/politics-state-prison-population-versus-violent-crime-rates-2026-v3-hero.png",
     imageAlt:
-      "Bar chart of state imprisonment and violent crime rates in 2010 and 2022",
+      "Bar chart of state imprisonment and violent crime rates in 2010 and 2023",
     publishedAt: "2026-08-26T09:00:00Z",
     updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "state-prison-population-versus-violent-crime-rates-2026",
     layout: "default",
-    content: `At year-end **2010**, the Bureau of Justice Statistics counted **500** sentenced prisoners per 100,000 U.S. residents — roughly one in 200 people under a sentence of more than one year. By year-end **2022**, that national imprisonment rate had fallen to **355** per 100,000: a **29%** decline on the BJS National Prisoner Statistics (NPS) series. FBI estimated violent-crime rates — murder, rape, robbery, and aggravated assault — moved far less. The national violent rate was about **404.5** per 100,000 in 2010 and **380.7** in 2022, a decline of roughly **6%** after a mid-decade trough, a 2020 spike, and a partial retreat. Part of the small size of that decline comes from a change in how the FBI defines rape, explained below.
+    content: `At year-end **2010**, the Bureau of Justice Statistics counted **500** sentenced prisoners per 100,000 U.S. residents under state or federal jurisdiction — roughly one in 200 people under a sentence of more than one year. By year-end **2023**, that national imprisonment rate had fallen to **360** per 100,000: a **28%** decline on the BJS National Prisoner Statistics (NPS) series. FBI estimated violent-crime rates — murder, rape, robbery, and aggravated assault — moved far less. The national violent rate was about **404.5** per 100,000 in 2010 and **379.5** in 2023, a decline of roughly **6%**. Part of the small size of that decline comes from a change in how the FBI defines rape, explained below.
 
-That gap between custody and reported violence is the core puzzle. If prison stocks and violent offending moved in lockstep, a near-30% custody cut would imply a large violent-crime drop. It did not. The interactive dashboard above joins BJS state imprisonment rates to FBI state violent rates for **2010** and **2022**, classifies each state into a path bucket (±5% as "flat"), and tracks the national dual series year by year.
+That gap between custody and reported violence is the core puzzle. If prison stocks and violent offending moved in lockstep, a custody cut of more than a quarter would imply a large violent-crime drop. It did not. The interactive dashboard above joins BJS imprisonment rates for prisoners under each state's jurisdiction to FBI state violent rates for **2010** and **2023**, classifies each state into a path bucket (±5% as "flat"), and tracks the national dual series year by year.
 
 ## The national dual path after 2010
 
-Imprisonment rates began easing before the pandemic. BJS shows the combined state-and-federal sentenced rate sliding from **500** in 2010 to the low **400s** by 2019, then plunging in **2020** as admissions collapsed and emergency releases accelerated. The 2022 rate (**355**) sits only slightly above the 2021 trough (**350**), still far below the 2010 peak decade.
+Imprisonment rates began easing before the pandemic. BJS shows the combined state-and-federal sentenced rate sliding from **500** in 2010 to **419** in 2019, then dropping to **357** in **2020** as admissions collapsed and emergency releases accelerated. It reached **350** in 2021, then rose to **355** in 2022 and **360** in 2023.
 
-Violent crime did not mirror that glide path. FBI estimated rates fell to about **362** in 2014, rose to the high **390s** by 2016 under the wider definition, eased to about **381** by 2019, jumped in **2020** (**398.5**), then eased to **380.7** in 2022. In other words: custody trended down for a decade; violence oscillated inside a narrower band and finished the window only modestly below its 2010 level.
+Violent crime did not mirror that glide path. FBI estimated rates fell to about **362** in 2014, rose to the high **390s** by 2016 under the wider definition, eased to about **381** by 2019, jumped in **2020** (**398.5**), then measured **387.0** in 2021, **388.7** in 2022 and **379.5** in 2023. In other words: custody trended down for a decade and then ticked up; violence moved inside a narrower band and finished the window only modestly below its 2010 level.
 
 The dashboard's **national dual path** panel puts both series on one chart with separate axes so the shapes — not the absolute scales — can be compared. The visual punchline is timing, not a claim that one series "caused" the other.
 
-## Nineteen states cut prison as violence rose
+## Fourteen states cut prison as violence rose
 
-Using a ±5% flat band on 2010→2022 percentage changes, **19** states land in the **prison down / crime up** bucket. Their imprisonment rates fell at least 5% while violent rates rose at least 5%. That set includes large systems such as **California** (prison −43%, violent +14%), **New York** (prison −45%, violent +9%), **Colorado** (prison −35%, violent +52%), **Washington** (prison −35%, violent +20%), and **Oregon** (prison −18%, violent +36%).
+Using a ±5% flat band on 2010→2023 percentage changes, **14** states land in the **prison down / crime up** bucket. Their imprisonment rates fell at least 5% while violent rates rose at least 5%. That set includes **California** (prison −44%, violent +15%), **Colorado** (prison −35%, violent +50%), **Washington** (prison −33%, violent +15%), **Oregon** (prison −19%, violent +32%), and **Vermont** (prison −53%, violent +65%).
 
-These are **descriptive** paths, not verdicts on reform statutes. California's Realignment and Proposition 47, New York's bail and discovery debates, and Western property-crime politics all sit in the background of the custody numbers — but the panel only measures year-end sentenced rates and UCR/NIBRS violent rates. A state can cut prison stocks through admissions policy, sentence length, parole, or demographic change; the NPS rate does not diagnose which lever moved.
+These are **descriptive** paths, not verdicts on reform statutes. California's Realignment and Proposition 47 and Western property-crime politics sit in the background of the custody numbers — but the panel only measures year-end sentenced rates and estimated violent rates. A state can cut prison stocks through admissions policy, sentence length, parole, or demographic change; the NPS rate does not diagnose which lever moved.
 
-Still, the bucket count matters for national narrative. Nearly two-fifths of states reduced custody intensity while reported violence climbed. That is the opposite of a simple "crime follows incarceration" storyline for the post-2010 decade.
+Still, the bucket count matters for national narrative. More than a quarter of states reduced custody while reported violence climbed. That is the opposite of a simple "crime follows incarceration" storyline for the years since 2010.
 
-## Nineteen other states cut both
+## Twenty states cut both
 
-Another **19** states sit in **both down**: imprisonment and violent rates each fell at least 5%. **Florida** (prison −32%, violent −52%), **Maryland** (prison −35%, violent −27%), **Connecticut** (prison −55%, violent −47%), **New Jersey** (prison −52%, violent −34%), and **Delaware** (prison −39%, violent −38%) illustrate aligned declines — with the caveat that Florida, Illinois, Maryland, and Pennsylvania face **NIBRS coverage** issues in 2021–2022, so their late-window violent rates are flagged estimated in the data module.
+Another **20** states sit in **both down**: imprisonment and violent rates each fell at least 5%. **Florida** (prison −31%, violent −46%), **Maryland** (prison −33%, violent −19%), **Connecticut** (prison −51%, violent −46%), **New Jersey** (prison −56%, violent −27%), and **Delaware** (prison −38%, violent −37%) illustrate aligned declines. All of these violent rates are FBI estimates, which fill in for agencies that did not report, and coverage was uneven during the FBI's 2021 switch to a new reporting system.
 
-Aligned declines do not prove that lower custody "worked." They do show that prison reduction and violence reduction **coexisted** in a large minority of states. The national average therefore mixes two very different state experiences: simultaneous cuts versus custody cuts paired with violence increases.
+Aligned declines do not prove that lower custody "worked." They do show that prison reduction and violence reduction **coexisted** in two-fifths of states. The national average therefore mixes very different state experiences: simultaneous cuts, and custody cuts paired with violence increases.
 
 ## Custody intensity: prison rate divided by violent rate
 
-A useful desk index is the **custody-to-violence ratio**: imprisonment rate divided by violent-crime rate. In 2010, **Louisiana** ran near **1.6** prisoners per reported violent offense (rate-on-rate), while **Massachusetts** sat near **0.4**. By 2022, most states' ratios compressed because prison rates fell faster than violence. High-ratio states in 2022 still cluster in the Deep South and Plains — **Mississippi**, **Louisiana**, **Oklahoma**, **Arkansas** — even after large absolute prison declines from extremely high 2010 baselines.
+A useful desk index is the **custody-to-violence ratio**: imprisonment rate divided by violent-crime rate. In 2010, **Louisiana** ran near **1.6** prisoners per reported violent offense (rate-on-rate), while **Massachusetts** sat near **0.4**. By 2023 the ratio was lower than in 2010 in **42** of the 50 states, because prison rates generally fell faster than violence. The highest ratios in 2023 are in **Mississippi** (3.2), then **Idaho**, **Wyoming** and **Kentucky** (each about 2).
 
-The ratio is **not** an elasticity and **not** a clearance or conviction rate. It simply asks: for a given reported violence level, how much sentenced custody does the state hold? States that cut prison sharply while violence rose show the steepest ratio declines; that is mechanical, but it clarifies why "tough on crime" rhetoric and "soft on crime" rhetoric can both find a state that looks confirming.
+The ratio is **not** an elasticity and **not** a clearance or conviction rate. It simply asks: for a given reported violence level, how much sentenced custody does the state hold? A state that cuts prison while violence rises will see its ratio fall; that is arithmetic, but it clarifies why "tough on crime" rhetoric and "soft on crime" rhetoric can both find a state that looks confirming.
 
 ## Regional means hide the fracture
 
-Census-region averages of state percentage changes show **Northeast** and **West** prison rates falling hard (often −30% to −40% means) while violent changes are mixed-to-positive in the West and milder in the Northeast. The **South** still houses the highest absolute imprisonment rates in 2022 — Mississippi at **661**, Louisiana **596**, Arkansas **574**, Oklahoma **563** per 100,000 — yet several Southern states still posted double-digit prison declines from 2010 peaks above 600–800.
+Averages of state percentage changes by Census region differ widely. The **Northeast** cut prison rates the most (**−40.7%**), and its violent rates fell too (**−16.5%**). The **West** (**−22.6%**) and **South** (**−22.8%**) cut prison rates by about the same amount, but violent rates rose **14.7%** on average in the West, where 7 of 13 states are prison down / crime up, and fell **8.5%** in the South. The **Midwest** cut prison rates least (**−11.1%**), with violent rates up **5.3%**. The South still has the highest imprisonment rates in 2023 — Mississippi at **652**, Louisiana **617**, Arkansas **596**, Oklahoma **545** per 100,000.
 
 Mean regional deltas understate within-region splits. The Midwest, for example, contains both Illinois-style both-down paths and Minnesota-style prison-down / crime-up paths. Region filters on the dashboard exist precisely because a single U.S. storyline is the wrong unit of analysis.
 
 ## A change in definition affects the comparison
 
-The FBI widened its definition of rape in 2013. The 2010 rates here use the old definition and the 2022 rates use the new one, so violent crime looks higher in 2022, relative to 2010, than a like-for-like count would show. In 2016 the national rate was **386.6** on the old definition and **397.5** on the new one.
+The FBI widened its definition of rape in 2013. The 2010 rates here use the old definition and the 2023 rates use the new one, so violent crime looks higher in 2023, relative to 2010, than a like-for-like count would show. In 2016 the national rate was **386.6** on the old definition and **397.5** on the new one.
 
-As a rough test, we took the gap between the two definitions in each state in 2016 and subtracted it from that state’s 2022 rate. Seven states then change groups. Alabama, Iowa, Missouri and Virginia move from prison down / crime up to flat crime, Idaho moves from rising to flat crime, and Hawaii and Texas move from flat to falling crime. Prison down / crime up would hold **15** states instead of 19, and both down **21** instead of 19. Nationally, the fall in violent crime would be about **9%** instead of 6%. The charts and tables show the published rates, without this adjustment.
+As a rough test, we took the gap between the two definitions in each state in 2016 and subtracted it from that state’s 2023 rate. Five states then change groups. Indiana and Utah move from prison down / crime up to flat crime, Idaho moves from rising to flat crime, and Ohio and Wyoming move from flat to falling crime. Prison down / crime up would hold **12** states instead of 14, and both down **21** instead of 20. Nationally, the fall in violent crime would be about **9%** instead of 6%. The charts and tables show the published rates, without this adjustment.
 
-## What the 2010–2022 window cannot settle
+## What the 2010–2023 window cannot settle
 
 Several caveats belong in the foreground.
 
 **First**, imprisonment rates count people sentenced to more than one year under jurisdiction, not jails, not community supervision, and not the full "correctional control" stock. Jail churn and probation can move opposite the prison series.
 
-**Second**, FBI violent rates are reported offenses, not victimizations (NCVS) and not arrests. Reporting propensity, definition changes (especially rape), and the **SRS to NIBRS** transition distort 2021–2022 comparisons for incomplete states.
+**Second**, FBI violent rates are reported offenses, not victimizations (NCVS) and not arrests. Reporting propensity, definition changes (especially rape), and the **SRS to NIBRS** transition can distort comparisons for states with incomplete reporting.
 
-**Third**, crime and custody are **lagged** systems. Today's prison stock reflects admissions and time served from prior years; today's violence reflects street conditions, policing, demographics, and economics. A 2010→2022 stock comparison is a long difference, not a same-year correlation.
+**Third**, crime and custody are **lagged** systems. Today's prison stock reflects admissions and time served from prior years; today's violence reflects street conditions, policing, demographics, and economics. A 2010→2023 stock comparison is a long difference, not a same-year correlation.
 
 **Fourth**, this desk does not estimate causal effects of specific reforms. Path buckets are arithmetic labels on published rates.
 
-## Selected state paths (2010 to 2022)
+## Selected state paths (2010 to 2023)
 
-| State | Prison /100k 2010 | Prison /100k 2022 | Prison %Δ | Violent /100k 2010 | Violent /100k 2022 | Violent %Δ | Path |
+| State | Prison /100k 2010 | Prison /100k 2023 | Prison %Δ | Violent /100k 2010 | Violent /100k 2023 | Violent %Δ | Path |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| California | 439 | 250 | −43.1% | 439.6 | 499.5 | +13.6% | Prison down / crime up |
-| New York | 288 | 159 | −44.8% | 394.4 | 429.3 | +8.8% | Prison down / crime up |
-| Colorado | 445 | 288 | −35.3% | 323.7 | 492.5 | +52.1% | Prison down / crime up |
-| Florida | 556 | 377 | −32.2% | 541.3 | 258.9 | −52.2% | Both down (est.) |
-| Connecticut | 376 | 170 | −54.8% | 282.0 | 150.0 | −46.8% | Both down |
-| Louisiana | 867 | 596 | −31.3% | 555.3 | 628.6 | +13.2% | Prison down / crime up |
-| Mississippi | 686 | 661 | −3.6% | 269.3 | 245.0 | −9.0% | Crime down / prison flat |
-| Texas | 648 | 452 | −30.2% | 448.4 | 431.9 | −3.7% | Prison down / crime flat |
-| New Jersey | 286 | 137 | −52.1% | 307.5 | 202.9 | −34.0% | Both down |
-| Washington | 269 | 174 | −35.3% | 313.5 | 375.6 | +19.8% | Prison down / crime up |
-
-Florida's 2022 violent rate carries an estimated flag under incomplete NIBRS coverage.
+| California | 439 | 246 | −44.0% | 439.6 | 506.9 | +15.3% | Prison down / crime up |
+| New York | 288 | 167 | −42.0% | 394.4 | 391.1 | −0.8% | Prison down / crime flat |
+| Colorado | 445 | 290 | −34.8% | 323.7 | 485.2 | +49.9% | Prison down / crime up |
+| Florida | 556 | 382 | −31.3% | 541.3 | 292.7 | −45.9% | Both down |
+| Connecticut | 376 | 183 | −51.3% | 282.0 | 152.4 | −46.0% | Both down |
+| Louisiana | 867 | 617 | −28.8% | 555.3 | 562.1 | +1.2% | Prison down / crime flat |
+| Mississippi | 686 | 652 | −5.0% | 269.3 | 201.9 | −25.0% | Crime down / prison flat |
+| Texas | 648 | 477 | −26.4% | 448.4 | 407.3 | −9.2% | Both down |
+| New Jersey | 286 | 125 | −56.3% | 307.5 | 225.3 | −26.7% | Both down |
+| Washington | 269 | 181 | −32.7% | 313.5 | 359.3 | +14.6% | Prison down / crime up |
 
 ## How to read the dashboard
 
-Use **path buckets** for the national split (19 / 19 and smaller residual classes). Use **delta scatter** to see the cloud of states in percentage-change space — the upper-left quadrant is the prison-down / crime-up set. **Region means** summarize Census regions; **custody intensity** ranks prison-to-violent ratios; **decouple leaders** lists the sharpest violence increases among prison-cutting states. Region and path filters apply across scatter and ratio panels.
+Use **path buckets** for the national split (14 / 20 and smaller residual classes). Use **delta scatter** to see the cloud of states in percentage-change space — the upper-left quadrant is the prison-down / crime-up set. **Region means** summarize Census regions; **custody intensity** ranks prison-to-violent ratios; **decouple leaders** lists the sharpest violence increases among prison-cutting states. Region and path filters apply across scatter and ratio panels.
 
 ## Bottom line for policy desks
 
-After 2010, the United States ran a large **imprisonment drawdown** that the violent-crime series did not match one-for-one. Nationally, custody fell about five times as much as violence in percentage terms on the published rates, and about three times as much after the rough adjustment for the change in definition. Across states, the map split: roughly equal blocs of **aligned declines** and **custody cuts with rising violence**, plus a thin set of flat or rising-prison paths. Any claim that "prison and crime moved together" after 2010 fails the state panel. Any claim that "cutting prison always raises violence" fails it too. The data support a narrower statement: **year-end custody and reported violence decoupled in a large share of states**, and the national averages hide that fracture.
+After 2010, the United States ran a large **imprisonment drawdown** that the violent-crime series did not match one-for-one. Nationally, imprisonment fell more than four times as much as violence in percentage terms on the published rates, and about three times as much after the rough adjustment for the change in definition. Across states, the map split: **20** states with aligned declines, **14** with custody cuts and rising violence, and the other 16 spread across flat or rising paths. Any claim that "prison and crime moved together" after 2010 fails the state panel. Any claim that "cutting prison always raises violence" fails it too. The data support a narrower statement: **year-end custody and reported violence moved apart in many states**, and the national averages hide that.
 
-Sources: BJS *Prisoners in 2010* and *Prisoners in 2022 – Statistical Tables* (NPS); FBI UCR / Crime Data Explorer estimated violent crime; Census resident population denominators as used by BJS and FBI.
+Sources: BJS *Prisoners in 2010* and *Prisoners in 2023 – Statistical Tables* (NPS); FBI *Crime in the United States 2011* and estimated crime file for 1979–2024.
 
 **Corrected December 23, 2026:** we fixed Hawaii’s 2010 violent crime rate and five years of the national imprisonment rate in the charts, and now cite the revised 2010 crime table. We have since checked the 2022 violent crime rates against the FBI’s 2022 estimates file: the national figure and all 50 states match. A later FBI file revises the national 2022 rate from 380.7 to 388.7. We also corrected the national violent crime rate for 2011, 2012, 2013, 2016 and 2017 in the charts, and added the note below on the change in definition.
+
+**Updated December 24, 2026:** the comparison now runs from 2010 to 2023, using the latest BJS tables we could download, instead of 2010 to 2022. The number of states that cut prison rates while violent rates rose changes from 19 to 14, and the number that cut both from 19 to 20. We also corrected the headline, which called this a state prison rate when the national figure covers state and federal prisoners together, and descriptions of the regional averages and of which states have the highest prison-to-violence ratios, which did not match the figures.
 `,
     keyPoints: [
-      "National imprisonment rate fell 29% from 500 to 355 per 100,000 (2010–2022)",
+      "National imprisonment rate fell 28% from 500 to 360 per 100,000 (2010–2023)",
       "National violent crime rate fell about 6% as published, or about 9% on a rough like-for-like basis",
-      "19 states cut prison rates while violent rates rose, or 15 after a rough adjustment for the FBI’s wider definition of rape",
-      "19 other states cut both rates — aligned declines, not a single national story",
+      "14 states cut prison rates while violent rates rose, or 12 after a rough adjustment for the FBI’s wider definition of rape",
+      "20 other states cut both rates — aligned declines, not a single national story",
     ],
   },
   {
@@ -11760,7 +11760,7 @@ Of the **155 versions that name a main chip**, **92 use NVIDIA** modules. Intel 
 
 RAM is rarer still: **57 versions disclose it**, with a median of **32 GB**, and **37 of those 57 figures are inferred** from the standard memory of a named module. Where AI compute is stated (75 versions), the median is **200 TOPS** and the maximum is 3,000, but TOPS are quoted under different precision and sparsity conventions, so compare within a chip family, not across vendors.
 
-Memory is getting pricier. NVIDIA raised Jetson module prices by **33% to 101% on July 22, 2026** and announced on April 30, 2026 that it will end its LPDDR4 modules, with last shipments in July 2027; Tesla's AI4 computer is reported to cost about twice as much; and Micron is quoted at more than 200 GB of memory per humanoid. No source gave a memory share of the bill of materials.
+Memory is getting pricier. NVIDIA raised Jetson module prices by **33% to 101% on July 22, 2026** and announced on April 30, 2026 that it will end its LPDDR4 modules, with last shipments in July 2027; Tesla's AI4 computer is reported to cost about twice what it used to; and Micron is quoted at more than 200 GB of memory per humanoid. No source gave a memory share of the bill of materials.
 
 ## Software and skills: open stacks, thin evidence
 
@@ -11774,7 +11774,7 @@ Count the versions that publish **price, runtime, battery capacity, main chip an
 
 ## Volume, valuations and the money
 
-Shipment counts depend on who is counting. For 2025, Omdia puts global humanoid shipments at **13,318**, IDC at **approaching 18,000** and Bank of America at about 20,000; the International Federation of Robotics counts about 7,000, but only full-size robots above 140 cm. For 2025 the interactive shows **AgiBot at an estimated 5,168**, **Unitree at 4,200 (estimate) to 5,500 (reported)**, **UBTech at 1,079 (official)** and Leju, Booster and Noetix at roughly 1,000 each (estimates).
+Shipment counts depend on who is counting. For 2025, Omdia puts global humanoid shipments at **about 13,000**, IDC at **approaching 18,000** and Bank of America at about 20,000; the International Federation of Robotics counts about 7,000, but only full-size robots above 140 cm. For 2025 the interactive shows **AgiBot at an estimated 5,168**, **Unitree at 4,200 (estimate) to 5,500 (reported)**, **UBTech at 1,079 (official)** and Leju, Booster and Noetix at roughly 1,000 each (estimates).
 
 In the first half of 2026, AgiBot shipped an estimated **8,400 to 9,700** and Unitree **5,900 to 7,000**, out of **19,000 to 25,000** worldwide. On a cumulative basis, Unitree says it has produced 18,000 bipeds through July 2026 and AgiBot says it has produced 20,000 units of all forms through September 2026 (both company-stated). Eight of the 26 shipment rows name a maker without a usable unit count, such as Tesla and Fourier for 2025, and they are flagged in the table rather than charted.
 
