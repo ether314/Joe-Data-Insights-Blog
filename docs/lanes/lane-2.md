@@ -144,4 +144,5 @@ NODE_OPTIONS="--import $PWD/scripts/lane2/use-system-chromium.mjs" node scripts/
 - Source hosts: census.gov and noaa.gov are usable (owner, Dec 24), except
   data.census.gov and repository.library.noaa.gov. Do not retry any host that
   refuses.
+- Batch 33: one post, airport checkpoint screenings (TSA daily counts).
 - Before each batch: merge `master` and read `docs/fact-check-log.md` (lane 3).

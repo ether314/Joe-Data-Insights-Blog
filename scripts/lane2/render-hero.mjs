@@ -44,6 +44,7 @@ const interestData = await load("interest");
 const co2Data = await load("co2");
 const populationData = await load("population");
 const saltLakeData = await load("salt-lake");
+const screeningsData = await load("screenings");
 const driverData = await load("drivers");
 const ecommerceData = await load("ecommerce");
 const homeSizeData = await load("home-size");
@@ -474,7 +475,22 @@ const saltLakeHero = () => {
   return frame("Great Salt Lake Near Its Record Low", "Water level each year, feet above sea level; dashed line is the healthy minimum", [["Highest", BLUE], ["Lowest", ORANGE]], body);
 };
 
+const screeningsHero = () => {
+  const last = screeningsData.DAYS.at(-1)[0];
+  const sum = (y, m) => screeningsData.DAYS.filter(([d]) => d.startsWith(`${y}-${m}`) && d.slice(5) <= last.slice(5)).reduce((s, [, v]) => s + v, 0);
+  const months = Array.from({ length: 12 }, (_, i) => String(i + 1).padStart(2, "0"));
+  const rows = months.map((m) => 100 * (sum(2026, m) / sum(2025, m) - 1));
+  const zero = TOP + 130;
+  const slot = WIDTH / 12;
+  const scale = (BOTTOM - zero - 10) / 5;
+  const names = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  const bars = rows.map((v, i) => `<rect x="${LEFT + i * slot + 10}" y="${v >= 0 ? zero - v * scale : zero}" width="${slot - 20}" height="${Math.max(Math.abs(v) * scale, 3)}" fill="${v < 0 ? ORANGE : BLUE}"/>` + text(LEFT + i * slot + slot / 2, BOTTOM + 44, names[i], 24, MUTED)).join("");
+  const body = bars + `<line x1="${LEFT}" y1="${zero}" x2="${LEFT + WIDTH}" y2="${zero}" stroke="${MUTED}" stroke-width="2"/>`;
+  return frame("Airport Screenings Slip in 2026", "Change from the same dates of 2025, by month; December to the 22nd", [["Up", BLUE], ["Down", ORANGE]], body);
+};
+
 const HEROES = {
+  "economics-us-airport-screenings-fell-in-2026-first-drop-since-2020": screeningsHero,
   "global-systems-great-salt-lake-fell-within-a-foot-of-record-low-in-2026": saltLakeHero,
   "economics-us-population-grew-record-low-as-net-migration-turned-negative": populationHero,
   "global-systems-carbon-dioxide-rising-nearly-three-times-as-fast-as-1960s": co2Hero,
