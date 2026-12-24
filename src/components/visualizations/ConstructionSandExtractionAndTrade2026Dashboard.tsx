@@ -15,8 +15,8 @@ type Panel = {
 };
 
 const PANELS: Panel[] = [
-  { label: "Importers", title: "Largest importers of natural sand, million tonnes", kind: "hbar", data: IMPORTS, category: "country", unit: "", series: [["2023", "#94a3b8"], ["2024", "#2563eb"]] },
-  { label: "U.S. output", title: "U.S. construction sand and gravel production, million tonnes", kind: "bar", data: US_OUTPUT, category: "year", unit: "", series: [["Million tonnes", "#f59e0b"]] },
+  { label: "Importers", title: "Largest importers of natural sand, million metric tons", kind: "hbar", data: IMPORTS, category: "country", unit: "", series: [["2023", "#94a3b8"], ["2024", "#2563eb"]] },
+  { label: "U.S. output", title: "U.S. construction sand and gravel production, million metric tons", kind: "bar", data: US_OUTPUT, category: "year", unit: "", series: [["Million metric tons", "#f59e0b"]] },
 ];
 
 const TICK = { fontSize: 11, fill: "#64748b" };

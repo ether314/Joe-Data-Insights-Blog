@@ -93,7 +93,7 @@ export type CountryAwardRow = {
   /** Years from award to coverage observation. */
   coverageLagYears: number;
   design: AwardDesign;
-  /** 0–3: coverage/buildout obligation intensity in licence terms. */
+  /** 0–3: coverage/buildout obligation intensity in license terms. */
   obligationScore: number;
   confidence: Confidence;
 };

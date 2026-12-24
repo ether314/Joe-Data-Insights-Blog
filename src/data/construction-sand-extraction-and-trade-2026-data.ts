@@ -58,23 +58,23 @@ export const IMPORTS = [
 export const US_OUTPUT = [
   {
     "year": "2021",
-    "Million tonnes": 939
+    "Million metric tons": 939
   },
   {
     "year": "2022",
-    "Million tonnes": 959
+    "Million metric tons": 959
   },
   {
     "year": "2023",
-    "Million tonnes": 967
+    "Million metric tons": 967
   },
   {
     "year": "2024",
-    "Million tonnes": 880
+    "Million metric tons": 880
   },
   {
     "year": "2025",
-    "Million tonnes": 870
+    "Million metric tons": 870
   }
 ];
 

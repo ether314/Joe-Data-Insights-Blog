@@ -75,52 +75,52 @@ export const REGION = [
 export const PRODUCERS = [
   {
     "country": "China",
-    "Million tonnes": 70.5,
+    "Million metric tons": 70.5,
     "Farmed share": 81.6
   },
   {
     "country": "India",
-    "Million tonnes": 18.37,
+    "Million metric tons": 18.37,
     "Farmed share": 65.8
   },
   {
     "country": "Indonesia",
-    "Million tonnes": 13.64,
+    "Million metric tons": 13.64,
     "Farmed share": 43.2
   },
   {
     "country": "Viet Nam",
-    "Million tonnes": 9.07,
+    "Million metric tons": 9.07,
     "Farmed share": 62.1
   },
   {
     "country": "Peru",
-    "Million tonnes": 5.86,
+    "Million metric tons": 5.86,
     "Farmed share": 2.0
   },
   {
     "country": "Russia",
-    "Million tonnes": 5.33,
+    "Million metric tons": 5.33,
     "Farmed share": 6.0
   },
   {
     "country": "Bangladesh",
-    "Million tonnes": 5.02,
+    "Million metric tons": 5.02,
     "Farmed share": 59.3
   },
   {
     "country": "United States",
-    "Million tonnes": 4.22,
+    "Million metric tons": 4.22,
     "Farmed share": 11.1
   },
   {
     "country": "Norway",
-    "Million tonnes": 3.82,
+    "Million metric tons": 3.82,
     "Farmed share": 43.6
   },
   {
     "country": "Chile",
-    "Million tonnes": 3.51,
+    "Million metric tons": 3.51,
     "Farmed share": 40.1
   }
 ];
