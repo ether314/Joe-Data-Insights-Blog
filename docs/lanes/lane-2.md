@@ -130,4 +130,7 @@ NODE_OPTIONS="--import $PWD/scripts/lane2/use-system-chromium.mjs" node scripts/
 - Batch 28 (02:17 UTC round, Dec 24): one post, the 2026 wildfire season
   (National Interagency Fire Center). Its acres-by-cause table does not add to
   its annual totals in 2014 and 2020, so only fire counts by cause are used.
+- Batch 29 (03:17 UTC round, Dec 24): one post, interest on the federal debt
+  (Treasury Fiscal Data). Also shortened two of this lane's descriptions that
+  ran over 160 characters (asteroids, earthquakes).
 - Before each batch: merge `master` and read `docs/fact-check-log.md` (lane 3).

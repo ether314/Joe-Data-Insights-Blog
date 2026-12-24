@@ -40,6 +40,7 @@ const bankruptcyData = await load("bankruptcy");
 const heatingData = await load("heating");
 const droughtData = await load("drought");
 const wildfireData = await load("wildfire");
+const interestData = await load("interest");
 const driverData = await load("drivers");
 const ecommerceData = await load("ecommerce");
 const homeSizeData = await load("home-size");
@@ -427,7 +428,20 @@ const wildfireHero = () => {
   return frame("9.5 Million Acres Burned", "U.S. wildfire acres by year; 2026 through December 11", [["Full years", BLUE], ["2026 to date", ORANGE]], body);
 };
 
+const interestHero = () => {
+  const rows = interestData.YEARS;
+  const max = Math.max(...rows.map((r) => r.publicInterest));
+  const slot = WIDTH / rows.length;
+  const bars = rows.map((r, i) => {
+    const h = (r.publicInterest / max) * (BOTTOM - TOP - 20);
+    return `<rect x="${LEFT + i * slot + 5}" y="${BOTTOM - h}" width="${slot - 10}" height="${h}" fill="${r === rows.at(-1) ? ORANGE : BLUE}"/>`;
+  }).join("");
+  const body = bars + text(LEFT + 36, BOTTOM + 44, "2011", 24, MUTED) + text(LEFT + WIDTH - 36, BOTTOM + 44, "2026", 24, MUTED);
+  return frame("Debt Interest Tops $1 Trillion", "Interest on publicly held U.S. debt by fiscal year", [["Earlier years", BLUE], ["Fiscal 2026", ORANGE]], body);
+};
+
 const HEROES = {
+  "finance-interest-on-us-debt-topped-one-trillion-in-fiscal-2026": interestHero,
   "global-systems-wildfires-burned-9-5-million-acres-in-2026": wildfireHero,
   "food-agriculture-drought-covered-half-the-lower-48-in-2026": droughtHero,
   "energy-heat-pumps-nearly-catch-furnaces-in-new-us-houses": heatingHero,
