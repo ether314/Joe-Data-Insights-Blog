@@ -1,7 +1,8 @@
 import fs from "fs";
+import { canvasPath } from "./lib/canvas-path.mjs";
 
 const src = fs.readFileSync(
-  "C:/Users/ether/.cursor/projects/empty-window/canvases/us-brokerage-investing-bonuses.canvas.tsx",
+  canvasPath("us-brokerage-investing-bonuses.canvas.tsx"),
   "utf8",
 );
 const m = src.match(/const OFFERS: Offer\[\] = \[([\s\S]*?)\];\n\nconst CATEGORIES/);

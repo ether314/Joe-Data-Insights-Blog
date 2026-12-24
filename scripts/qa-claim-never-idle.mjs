@@ -30,7 +30,9 @@ assert(isOperatorRetryError("transport_kill"), "transport_kill retryable");
 assert(isOperatorRetryError("worker_exit_0"), "worker_exit_0 retryable");
 assert(isOperatorRetryError("worker_spawn_failed"), "worker_spawn_failed retryable");
 
-const before = fs.readFileSync(jobsFile, "utf8");
+// The ledger is local, git-ignored state: a fresh clone has none until the first claim.
+const readLedger = () => (fs.existsSync(jobsFile) ? fs.readFileSync(jobsFile, "utf8") : '{"jobs":[]}');
+const before = readLedger();
 const proc =
   process.platform === "win32"
     ? spawnSync(
@@ -46,7 +48,7 @@ if (proc.status !== 0) {
   console.error(proc.stderr || proc.stdout || proc.error?.message || "no claim output");
 }
 assert(proc.status === 0, `dry-run claim exit 0 (got ${proc.status})`);
-const after = fs.readFileSync(jobsFile, "utf8");
+const after = readLedger();
 // Byte-comparison races the live conveyor's heartbeats (agent-jobs.json mutates
 // every few seconds while workers run). Assert the real invariant instead:
 // the dry run added no jobs and flipped no job statuses.

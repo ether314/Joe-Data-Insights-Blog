@@ -7,6 +7,7 @@
     "build": "node scripts/make-image-variants.mjs && next build && node scripts/fix-segment-payloads.mjs && node scripts/sync-static-article-assets.mjs",
     "start": "next start",
     "lint": "eslint",
+    "check:paths": "node scripts/check-local-paths.mjs",
     "export": "node scripts/make-image-variants.mjs && next build",
     "deploy": "npm run build && node scripts/check-built-site.mjs && npx tsx scripts/test-all-costs.ts && node scripts/smoke-test-viz-posts.mjs && node scripts/qa-homepage-and-fullscreen.mjs",
     "deploy:hosting": "node --dns-result-order=ipv4first scripts/firebase-deploy-hosting.mjs",
