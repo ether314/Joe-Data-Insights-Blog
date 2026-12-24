@@ -440,6 +440,7 @@ These are FBI estimates of offenses known to police. The FBI estimates for agenc
     imageAlt:
       "Bar chart of large airtanker flight hours by contract type in 2021",
     publishedAt: "2026-09-01T12:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "federal-firefighting-contract-aviation-hours-2026",
     layout: "default",
@@ -540,6 +541,7 @@ The bottom line for CY2021: **exclusive-use contracts still carried four-fifths 
     imageAlt:
       "Dark navy cinematic split between a finished remediated landscape and an active containment site, teal and amber accents for construction-complete versus remaining construction",
     publishedAt: "2026-08-26T22:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization:
       "npl-sites-with-construction-complete-versus-remaining-construction-2026",
@@ -1062,6 +1064,7 @@ Veterans Benefits Administration, [Monday Morning Workload Reports](https://www.
     imageAlt:
       "Dark navy cinematic dual-path graphic with a rising rose APR curve over teal descending new-account bars and a translucent credit-card silhouette, Visual Capitalist-style editorial thumbnail",
     publishedAt: "2026-08-30T22:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "credit-card-interest-rates-versus-new-account-openings-2026",
     layout: "default",
@@ -1193,6 +1196,7 @@ U.S. Bureau of Labor Statistics through [DBnomics](https://api.db.nomics.world/v
     imageAlt:
       "Dark navy cinematic dual-path graphic with amber cable-TV dish silhouette and sky-blue streaming play icon flanking a teal closing-gap ribbon, Visual Capitalist-style thumbnail for streaming versus cable CPI",
     publishedAt: "2026-08-30T21:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "streaming-video-cpi-versus-cable-and-satellite-tv-cpi-2026",
     layout: "default",
@@ -1427,6 +1431,7 @@ National Center for Education Statistics, Digest of Education Statistics, [table
     imageAlt:
       "Dark navy cinematic split scene with teal shelter facade and amber street-bench glow flanking a stacked teal-over-amber ribbon, Visual Capitalist-style thumbnail for sheltered versus unsheltered PIT counts",
     publishedAt: "2026-08-30T20:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "hud-point-in-time-sheltered-versus-unsheltered-counts-2026",
     layout: "default",
@@ -1528,6 +1533,7 @@ Composition is a briefing tool for budgets, bed inventory, and street outreach �
     imageAlt:
       "Bar chart of federal disaster Public Assistance dollars by declaration year",
     publishedAt: "2026-08-30T20:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "fema-major-disaster-declarations-versus-public-assistance-dollars-2026",
     layout: "default",
@@ -1819,6 +1825,7 @@ U.S. Census Bureau, [Housing Vacancies and Homeownership, Table 19](https://www.
     imageAlt:
       "Dark navy cinematic border-horizon graphic with a tall crimson peak bar falling to a thin teal floor line, Visual Capitalist-style editorial thumbnail for southwest land-border encounter peaks",
     publishedAt: "2026-08-30T18:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "cbp-southwest-land-border-encounters-versus-prior-peaks-2026",
     layout: "default",
@@ -2053,6 +2060,7 @@ U.S. Census Bureau, [Table MS-2, median age at first marriage](https://www2.cens
     imageAlt:
       "Bar chart of the annualized share of credit card balances turning 90 or more days late: 5.32% in 2019 Q4, 3.04% in 2022 Q1, 7.18% in 2024 Q2 and 6.87% in 2026 Q3",
     publishedAt: "2026-08-30T16:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "credit-card-90-day-delinquency-versus-revolving-balances-2026",
     layout: "default",
@@ -2773,6 +2781,7 @@ U.S. Environmental Protection Agency, [UCMR 5 Data Summary, July 2026](https://w
     imageAlt:
       "Dark navy cinematic forest ridgeline with towering charcoal suppression-cost columns beside a low amber fuels-treatment ridge, Visual Capitalist-style editorial",
     publishedAt: "2026-08-26T07:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization:
       "forest-service-suppression-spend-versus-fuels-acres-treated-2026",
@@ -3277,6 +3286,7 @@ The agency gives these as "more than 1,000" and, for New York, "more than 1,700,
     imageAlt:
       "Bar chart of state imprisonment and violent crime rates in 2010 and 2022",
     publishedAt: "2026-08-26T09:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "state-prison-population-versus-violent-crime-rates-2026",
     layout: "default",
@@ -3464,10 +3474,13 @@ U.S. Children's Bureau, AFCARS reports for [2019](https://acf.gov/sites/default/
     imageAlt:
       "Dark navy cinematic view of dry-cask spent fuel storage pads at a decommissioned reactor site under dusk light",
     publishedAt: "2026-08-26T10:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "stranded-spent-fuel-at-shutdown-reactor-sites-2026",
     layout: "default",
     content: `*Note added December 23, 2026: the counts here are as of December 31, 2022. Palisades, one of the 20 sites, [returned to operational status](https://world-nuclear-news.org/articles/palisades-re-enters-operational-status) in August 2025. We also corrected one share below from 13.5% to 13.6%.*
+
+*Note added December 24, 2026: a [newer Idaho National Laboratory inventory](https://curie.pnnl.gov/system/files/FY25%20Inventory%20Report_INL_RPT-25-88353%20Rev.%20002.pdf) counts 10,673 metric tons of uranium at 18 fully shut sites, with 23 reactors, at the end of 2024. Palisades and Three Mile Island Unit 1 are no longer in that group because both are planned to restart. Everything below remains as of the end of 2022.*
 
 When a US power reactor permanently shuts down, the electricity stops. The used fuel usually does not leave. Until the federal government opens a geologic repository — or an accepted consolidated interim storage facility that can actually take commercial canisters — that inventory stays on the former generating campus, increasingly in dry casks on an Independent Spent Fuel Storage Installation (ISFSI).
 
@@ -4704,6 +4717,7 @@ USDA National Agricultural Statistics Service, [Land Values 2026 Summary](https:
     imageAlt:
       "Dark navy cinematic illustration of three unequal coverage pillars for gig, small-firm, and large-firm workers with a glowing offer-rate gap",
     publishedAt: "2026-08-25T16:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "coverage-gaps-in-gig-and-small-firm-work-2026",
     layout: "default",
@@ -5791,6 +5805,7 @@ The database covers 68 police and fire plans and 43 teacher plans with figures f
     imageAlt:
       "Dark navy cinematic illustration of apartment silhouettes under a descending teal social-housing share bar chart, Visual Capitalist-style data editorial",
     publishedAt: "2026-08-26T12:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "social-housing-stock-share-in-oecd-2026",
     layout: "default",
@@ -6770,21 +6785,21 @@ The Loadstar, [Post-CNY demand looks weak after transpacific capacity shuffle](h
     id: "four-firm-beefpacking-share-2026",
     slug: "four-firm-beefpacking-share-2026",
     title:
-      "Charted: Four Firms Slaughtered 81% of U.S. Fed Cattle in 2021",
+      "Charted: Four Firms Slaughtered 81% of U.S. Fed Cattle in 2025",
     excerpt:
       "In some cattle regions buyers are far more concentrated than the national figure suggests, and cash sales have become a small share of the market.",
     category: "Food & Agriculture",
     themeId: "cattle-beef-squeeze",
     imageUrl:
-      "/images/food-agriculture-four-firm-beefpacking-share-2026-v2-hero.png",
+      "/images/food-agriculture-four-firm-beefpacking-share-2026-v3-hero.png",
     imageAlt:
       "Line chart of the four largest packers' share of cattle slaughter",
     publishedAt: "2026-08-23T21:00:00Z",
-    updatedAt: "2026-12-23T00:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "four-firm-beefpacking-share-2026",
     layout: "default",
-    content: `Four companies slaughtered **81%** of U.S. steers and heifers in 2021, the cattle that supply most steaks and roasts. In 1980 the figure was **35.7%**.
+    content: `Four companies slaughtered **81%** of U.S. steers and heifers in 2025, the cattle that supply most steaks and roasts. In 1980 the figure was **35.7%**.
 
 ## National concentration
 
@@ -6800,12 +6815,16 @@ The Loadstar, [Post-CNY demand looks weak after transpacific capacity shuffle](h
 | 2019 | 85 | 50 |
 | 2020 | 81 | 46 |
 | 2021 | 81 | 47 |
+| 2022 | 80 | 45 |
+| 2023 | 77 | 43 |
+| 2024 | 82 | 47 |
+| 2025 | 81 | 43 |
 
-The share for steers and heifers had reached 79.3% by 1995 and stayed in the low-to-mid 80s through 2021. Cow and bull slaughter is much less concentrated.
+The share for steers and heifers had reached 79.3% by 1995. From 2012 to 2025 it ran between 77% and 85%. Cow and bull slaughter is much less concentrated.
 
 ## Regions are tighter than the nation
 
-Cattle are usually sold to plants within trucking distance, so national figures understate how few buyers a seller may have. A concentration index (HHI) rises as fewer firms hold more of a market. For steers and heifers it was **1,687** nationally in 2021. USDA reports that regional values ran from 2,200 to 2,400 in Kansas and Nebraska and above 3,200 in Texas, Oklahoma and New Mexico.
+Cattle are usually sold to plants within trucking distance, so national figures understate how few buyers a seller may have. A concentration index (HHI) rises as fewer firms hold more of a market. For steers and heifers it was **1,716** nationally in 2025. USDA’s latest regional figures used here are for 2021, when they ran from 2,200 to 2,400 in Kansas and Nebraska and above 3,200 in Texas, Oklahoma and New Mexico.
 
 ## Fewer cattle sold for cash
 
@@ -6830,9 +6849,11 @@ These are estimates by Sterling Marketing, as reported by the Meat Institute, a 
 
 ## Sources
 
-U.S. Department of Agriculture, [Packers and Stockyards report to Congress, 2021 to 2022](https://www.ams.usda.gov/sites/default/files/media/PackersandStockyards2021_2022ReporttoCongress.pdf). USDA, [advance notice on cattle price discovery, Federal Register, October 11, 2024](https://www.govinfo.gov/content/pkg/FR-2024-10-11/pdf/2024-23528.pdf). Meat Institute, [beef cattle market update](https://www.meatinstitute.org/sites/default/files/documents/MI_BeefCattleMarketUpdate.pdf).
+U.S. Department of Agriculture, [Packers and Stockyards Division annual report, 2025](https://www.ams.usda.gov/sites/default/files/media/PSD2025AnnualReport.pdf) (2021 to 2025) and [report to Congress, 2021 to 2022](https://www.ams.usda.gov/sites/default/files/media/PackersandStockyards2021_2022ReporttoCongress.pdf) (earlier years). USDA, [advance notice on cattle price discovery, Federal Register, October 11, 2024](https://www.govinfo.gov/content/pkg/FR-2024-10-11/pdf/2024-23528.pdf). Meat Institute, [beef cattle market update](https://www.meatinstitute.org/sites/default/files/documents/MI_BeefCattleMarketUpdate.pdf).
 
-**Corrected December 23, 2026:** an earlier version plotted concentration values for Colorado and Iowa-Minnesota that had no source, had three yearly shares wrong and included plant-size and weekly margin figures we could not check.`,
+**Corrected December 23, 2026:** an earlier version plotted concentration values for Colorado and Iowa-Minnesota that had no source, had three yearly shares wrong and included plant-size and weekly margin figures we could not check.
+
+**Updated December 24, 2026:** added 2022 to 2025.`,
   },
   {
     id: "women-and-men-in-apprentice-trades-2026",
@@ -7827,21 +7848,21 @@ Sources:
     id: "admitted-homeowners-insurers-exiting-coastal-states-2026",
     slug: "admitted-homeowners-insurers-exiting-coastal-states-2026",
     title:
-      "Charted: Home Insurers of Last Resort Gained Ground in Florida and California",
+      "Charted: Florida's Insurer of Last Resort Fell From 18% to 4% of Home Premiums",
     excerpt:
-      "Florida's Citizens went from 7% of residential premiums in 2018 to 17% in 2023. California's FAIR Plan went from 1.6% to 3.7% of new and renewed policies.",
+      "Florida's Citizens took 18% of home insurance premiums in 2022 and 4% in 2025. California's FAIR Plan rose to 3.7% of policies by 2023.",
     category: "Finance",
     themeId: "property-insurance-retreat",
     imageUrl:
-      "/images/finance-admitted-homeowners-insurers-exiting-coastal-states-2026-v2-hero.png",
+      "/images/finance-admitted-homeowners-insurers-exiting-coastal-states-2026-v3-hero.png",
     imageAlt:
-      "Bar chart of the Citizens share of Florida residential premiums from 2018 to 2023",
+      "Bar chart of the Citizens share of Florida residential premiums from 2018 to 2025",
     publishedAt: "2026-08-23T09:00:00Z",
-    updatedAt: "2026-12-23T00:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "admitted-homeowners-insurers-exiting-coastal-states-2026",
     layout: "default",
-    content: `When ordinary insurers will not write a home, owners in some states turn to an insurer of last resort. In Florida, that insurer, **Citizens**, took **7%** of personal residential premiums in 2018 and **17%** in 2023. In California, the **FAIR Plan** went from **1.6%** of new and renewed residential policies in 2018 to **3.7%** in 2023.
+    content: `When ordinary insurers will not write a home, owners in some states turn to an insurer of last resort. In Florida, that insurer, **Citizens**, took **7%** of personal residential premiums in 2018, **18%** in 2022 and **4%** in 2025. In California, the **FAIR Plan** went from **1.6%** of new and renewed residential policies in 2018 to **3.7%** in 2023, the last year in the figures used here.
 
 ## Florida, share of premiums
 
@@ -7853,8 +7874,10 @@ Sources:
 | 2021 | 12.1% | 81.7% | 6.2% | 754,475 |
 | 2022 | 17.8% | 76.1% | 6.1% | 1,139,374 |
 | 2023 | 16.7% | 77.8% | 5.5% | 1,215,186 |
+| 2024 | 12.0% | 82.5% | 5.5% | 924,732 |
+| 2025 | 4.2% | 90.3% | 5.5% | 389,157 |
 
-Admitted insurers, the ordinary state-regulated companies, lost share but not premium: theirs rose from $9.6 billion to $15.5 billion, while Citizens' rose from $783 million to $3.3 billion. Surplus lines insurers, which are less tightly regulated, did not gain share.
+Admitted insurers, the ordinary state-regulated companies, wrote $9.6 billion of premiums in 2018 and $20.1 billion in 2025. Citizens' premiums rose from $783 million to $3.3 billion in 2023, then fell to $936 million. Surplus lines insurers, which are less tightly regulated, had a smaller share in 2025 than in 2018. Citizens kept shrinking in 2026, to 250,845 policies at the end of September. These figures do not show why.
 
 ## California, share of new and renewed policies
 
@@ -7874,13 +7897,15 @@ The California figures cover insurers writing at least $5 million in premium, ab
 
 ## How current this is
 
-Both series end in 2023. We could not get year-end figures for later years, and the Florida market in particular may look different now. The two states measure different things, premiums in one and policy counts in the other, so their percentages should not be compared with each other.
+The Florida table runs to the end of 2025. The California series ends in 2023; we did not find a later figure measured the same way, and that market may look different now. The two states measure different things, premiums in one and policy counts in the other, so their percentages should not be compared with each other.
 
 ## Sources
 
-Citizens Property Insurance Corporation, [Florida Residential Property Market Share, September 30, 2024](https://www.citizensfla.com/documents/20702/93160/20240930+Market+Share+Report.pdf). California Department of Insurance, [Summary on Residential Insurance Policies and the FAIR Plan](https://www.insurance.ca.gov/01-consumers/200-wrr/upload/CDI-Fact-Sheet-Summary-on-Residential-Insurance-Policies-and-the-FAIR-Plan-v-011325.pdf), January 2025.
+Citizens Property Insurance Corporation, [Florida Residential Property Market Share, September 30, 2026](https://www.citizensfla.com/documents/20702/93160/20260930+Market+Share+Report.pdf). California Department of Insurance, [Summary on Residential Insurance Policies and the FAIR Plan](https://www.insurance.ca.gov/01-consumers/200-wrr/upload/CDI-Fact-Sheet-Summary-on-Residential-Insurance-Policies-and-the-FAIR-Plan-v-011325.pdf), January 2025.
 
-**Rewritten December 23, 2026:** an earlier version overstated Florida's Citizens premiums and share, showed surplus lines rising much faster than they did, and included Louisiana and estimated figures that our sources do not support. It also framed the change as premium leaving admitted insurers, whose Florida premiums in fact grew.`,
+**Rewritten December 23, 2026:** an earlier version overstated Florida's Citizens premiums and share, showed surplus lines rising much faster than they did, and included Louisiana and estimated figures that our sources do not support. It also framed the change as premium leaving admitted insurers, whose Florida premiums in fact grew.
+
+**Updated December 24, 2026:** added Florida’s 2024 and 2025 year-end figures, which reverse the direction of the earlier headline.`,
   },
   {
     id: "us-traffic-deaths-per-vmt-vs-peer-countries-2026",
@@ -8152,6 +8177,7 @@ Robbie Andrew, Global Carbon Project, [Global CO2 emissions from cement producti
     imageAlt:
       "Dark navy Colorado River canyon with turquoise flow line below an amber compact-allocation reference at 16.4 maf",
     publishedAt: "2026-08-23T08:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "colorado-river-compact-vs-actual-flows-2026",
     layout: "default",
@@ -9500,6 +9526,7 @@ Related reading: [natural graphite mine concentration](/blog/natural-graphite-mi
     imageAlt:
       "Bar chart of 2025 copper shares: China 7.8% of mining and 48.3% of refining, Chile 23.0% and 5.9%",
     publishedAt: "2026-08-01T06:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "copper-mine-vs-refinery-geography-2026",
     layout: "default",
@@ -10555,6 +10582,7 @@ Related reading: [bank lending and late payments](/blog/bank-commercial-credit-r
     imageUrl: "/images/finance-bank-loan-chargeoffs-2026-q3-hero.png",
     imageAlt: "Bar chart of US bank net charge-off rates in 2026 Q3: credit cards 3.64%, other consumer 1.35%, business loans 0.55%, commercial real estate 0.12%",
     publishedAt: "2026-07-31T17:30:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "bank-loan-chargeoffs",
     layout: "default",
@@ -11338,7 +11366,7 @@ Chief executive's remarks on Alphabet results: [Q3 2025](https://blog.google/com
     imageAlt:
       "Bar chart of tokens per minute through Google's model APIs by quarter",
     publishedAt: "2026-07-10T18:00:00Z",
-    updatedAt: "2026-11-16T18:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "ai-token-consumption",
   },
@@ -11661,6 +11689,7 @@ Several forces reshaped the map:
     imageAlt:
       "Bar chart of the five largest refugee hosts at the end of 2024",
     publishedAt: "2026-07-10T23:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "refugee-hosting-burden",
     layout: "canvas",
