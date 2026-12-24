@@ -127,4 +127,7 @@ NODE_OPTIONS="--import $PWD/scripts/lane2/use-system-chromium.mjs" node scripts/
   Drought Monitor). eia.gov refused automated requests (403). Screen topics
   against every slug, not only quoted titles: a title grep missed an existing
   post and a duplicate draft had to be discarded.
+- Batch 28 (02:17 UTC round, Dec 24): one post, the 2026 wildfire season
+  (National Interagency Fire Center). Its acres-by-cause table does not add to
+  its annual totals in 2014 and 2020, so only fire counts by cause are used.
 - Before each batch: merge `master` and read `docs/fact-check-log.md` (lane 3).

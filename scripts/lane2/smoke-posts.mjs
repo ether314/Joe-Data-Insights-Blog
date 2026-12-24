@@ -29,6 +29,7 @@ export const LANE2_SMOKE_POSTS = [
   { slug: "business-bankruptcies-above-2019-personal-filings-are-not", marker: "Who is filing for bankruptcy" },
   { slug: "heat-pumps-nearly-catch-furnaces-in-new-us-houses", marker: "How new American homes are heated" },
   { slug: "drought-covered-half-the-lower-48-in-2026", marker: "Drought in the lower 48" },
+  { slug: "wildfires-burned-9-5-million-acres-in-2026", marker: "U.S. wildfires, year by year" },
   { slug: "fewer-16-year-olds-hold-drivers-licenses", marker: "Who holds a driver's license" },
   { slug: "online-share-of-us-retail-sales", marker: "Online share of U.S. retail" },
   { slug: "new-homes-are-smaller-than-in-2015", marker: "Size of new American homes" },

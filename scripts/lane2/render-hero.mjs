@@ -39,6 +39,7 @@ const beerData = await load("beer");
 const bankruptcyData = await load("bankruptcy");
 const heatingData = await load("heating");
 const droughtData = await load("drought");
+const wildfireData = await load("wildfire");
 const driverData = await load("drivers");
 const ecommerceData = await load("ecommerce");
 const homeSizeData = await load("home-size");
@@ -413,7 +414,21 @@ const droughtHero = () => {
   return frame("2026: Half the Lower 48 in Drought", "Share of area by week, lower 48 states, 2000 to mid-December 2026", [["Moderate or worse", ORANGE], ["Extreme or worse", BLUE]], body);
 };
 
+const wildfireHero = () => {
+  const now = wildfireData.TO_DATE.at(-1);
+  const rows = [...wildfireData.ANNUAL.filter((r) => r.year >= 1985), now];
+  const max = Math.max(...rows.map((r) => r.acres));
+  const slot = WIDTH / rows.length;
+  const bars = rows.map((r, i) => {
+    const h = (r.acres / max) * (BOTTOM - TOP - 20);
+    return `<rect x="${LEFT + i * slot + 2}" y="${BOTTOM - h}" width="${slot - 4}" height="${h}" fill="${r === now ? ORANGE : BLUE}"/>`;
+  }).join("");
+  const body = bars + text(LEFT + 36, BOTTOM + 44, "1985", 24, MUTED) + text(LEFT + WIDTH - 36, BOTTOM + 44, "2026", 24, MUTED);
+  return frame("9.5 Million Acres Burned", "U.S. wildfire acres by year; 2026 through December 11", [["Full years", BLUE], ["2026 to date", ORANGE]], body);
+};
+
 const HEROES = {
+  "global-systems-wildfires-burned-9-5-million-acres-in-2026": wildfireHero,
   "food-agriculture-drought-covered-half-the-lower-48-in-2026": droughtHero,
   "energy-heat-pumps-nearly-catch-furnaces-in-new-us-houses": heatingHero,
   "finance-business-bankruptcies-above-2019-personal-filings-are-not": bankruptcyHero,
