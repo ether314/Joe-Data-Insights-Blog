@@ -1,6 +1,6 @@
 # What deploying current `master` would change
 
-December 24, 2026. Compares `79856ad` ("the live site's source as of 2026-11-17") with `master` at `9beec22`. The live site itself was not opened, so anything else put there after November 17 without being committed would also be lost.
+December 24, 2026. Compares `79856ad` ("the live site's source as of 2026-11-17") with `master` at `b6436ff` (pull request 6 merged). The live site itself was not opened, so anything else put there after November 17 without being committed would also be lost.
 
 ## Lost unless you act first
 
@@ -12,12 +12,16 @@ December 24, 2026. Compares `79856ad` ("the live site's source as of 2026-11-17"
 | --- | --- |
 | Posts in the baseline | 341 |
 | Existing posts that stay live (154 edited, 6 unchanged) | 160 |
-| New posts | 21 |
-| **Live after deploy** | **181** |
+| New posts | 38 |
+| **Live after deploy** | **198** |
 | Withdrawn: the URL shows a notice with the reason, is left out of listings and is marked noindex | 47 |
 | Redirected (301): 132 merged duplicates and 2 others, into 22 live posts | 134 |
 
-Redirects are in `firebase.json`; all their destinations are live posts. Withdrawals and their evidence are in `fact-check-log.md`. Nothing on pull request 6 is included, since it is not merged.
+Redirects are in `firebase.json`; all their destinations are live posts. Withdrawals and their evidence are in `fact-check-log.md`.
+
+## The 17 posts added by pull request 6
+
+All were fact-checked before the merge (`lane3-review-pr6.md`): Americans moving, Arctic sea ice, household size, business bankruptcies, computing degrees, drought, teen driver's licenses, heat pumps, federal debt interest, laser strikes, $100 bills, new home size, online retail, business applications, spirits and beer, pilot certificates and wildfires.
 
 ## Largest corrections (what the live site says now, then what it would say)
 
@@ -43,5 +47,7 @@ Sixty-six headlines have different figures. Some are newer data rather than erro
 
 ## Other effects
 
-- The charts were rebuilt around current posts: 149 visualization files removed, 23 added, 140 changed.
+- The charts were rebuilt around current posts: 149 visualization files removed, 40 added, 140 changed.
+- Long search descriptions on older posts were shortened, and 13 withdrawal notices reworded.
+- On December 24, `b6436ff` built and passed the smoke test (196 chart posts) and the homepage checks.
 - Publishing is `npm run deploy:firebase`. Merging does not publish.
