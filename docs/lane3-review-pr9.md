@@ -17,3 +17,26 @@ No wrong figures found.
 1. Intro: "which are reported a little differently from earlier years" says more than the evidence. The agency only omits the note on the 2026 page. Suggest: "which may not yet include everything the archived years do".
 2. "For the year to draw level with no day busier than the record ... revised up by 0.4%" assumes all nine remaining days equal the record. Suggest saying so: "Even if all nine remaining days matched the record, the count so far would need to rise 0.4%."
 3. Optional: the leap-day sentence gives only 2024 against 2023. The same effect lowers the table's 2025 against 2024 change (+0.2%; +0.5% without February 29).
+
+# Third post: federal tax refunds
+
+Checked December 24, 2026, at head bf52ee3. Read-only.
+
+## Confirmed
+
+- All 23 weekly IRS tables were fetched (no refusals). The data file's returns, refunds, totals and averages match them, and the weeks chosen match the IRS index, with no October table for 2017.
+- October 2020: the page reports about 13.8 million interest-only refunds and nearly $249 million of interest. Removing both gives 109.6 million refunds, $305.3 billion and a $2,785 average. Lane 2's adjustment is right.
+- The Taxpayer Advocate figures, the three deductions shown, the August 2025 withholding notice and the Publication 505 statement match their pages.
+- The screenings post edit (412de6c) applies both earlier suggestions correctly.
+
+## To fix
+
+1. "The new deductions" table and its chart leave out a fourth one on the same Treasury page: car loan interest, over 1.4 million filers, average deduction over $1,800.
+2. "Both were pandemic years" follows a sentence comparing 2021 with 2026, so it reads as those two. Suggest "2020 and 2021 were both pandemic years".
+3. "Far more of them produced a refund" goes further than the tables. Spring 2026 counts are marked current-year returns only; the October table has no note, so its refunds may include earlier years' returns. Suggest "Far more refunds were issued", and the same care with "refunds for every 100 returns".
+
+## Not verified
+
+The consumer price figures were not checked: sdmx.oecd.org was not requested, because oecd.org refused this lane. That covers every inflation-adjusted figure, including the title, excerpt, one takeaway, both table columns, the chart and the hero image.
+
+The series is the U.S. consumer price index, which comes from the Bureau of Labor Statistics. bls.gov also refused this lane. Whether using the OECD copy is acceptable is the owner's decision, as for the posts in lane3-refused-source-posts.md.
