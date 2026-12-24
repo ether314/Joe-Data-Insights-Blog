@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/Link";
 import { useRouter } from "next/navigation";
 import {
   useCallback,
@@ -74,8 +74,11 @@ function SearchIcon({ className }: { className?: string }) {
   );
 }
 
-export function SiteSearch({ posts }: { posts: PostSearchRecord[] }) {
+export function SiteSearch() {
   const router = useRouter();
+  const [posts, setPosts] = useState<PostSearchRecord[]>([]);
+  const [indexState, setIndexState] = useState<"loading" | "ready" | "failed">("loading");
+  const requested = useRef(false);
   const inputId = useId();
   const listId = useId();
   const containerRef = useRef<HTMLDivElement>(null);
@@ -86,6 +89,26 @@ export function SiteSearch({ posts }: { posts: PostSearchRecord[] }) {
   const [open, setOpen] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [activeIndex, setActiveIndex] = useState(0);
+
+  // The index covers the whole library, so it is fetched only when someone goes to search.
+  const loadIndex = useCallback(() => {
+    if (requested.current) return;
+    requested.current = true;
+    setIndexState("loading");
+    fetch("/search-index.json")
+      .then((response) => {
+        if (!response.ok) throw new Error(String(response.status));
+        return response.json();
+      })
+      .then((records: PostSearchRecord[]) => {
+        setPosts(records);
+        setIndexState("ready");
+      })
+      .catch(() => {
+        requested.current = false;
+        setIndexState("failed");
+      });
+  }, []);
 
   useEffect(() => {
     const timer = window.setTimeout(() => setDebounced(query), DEBOUNCE_MS);
@@ -233,7 +256,10 @@ export function SiteSearch({ posts }: { posts: PostSearchRecord[] }) {
               setQuery(event.target.value);
               setOpen(true);
             }}
-            onFocus={() => setOpen(true)}
+            onFocus={() => {
+              loadIndex();
+              setOpen(true);
+            }}
             onKeyDown={onInputKeyDown}
             className="h-9 w-full rounded-xl bg-white/10 py-1.5 pl-8 pr-8 text-sm text-white placeholder:text-slate-400 ring-1 ring-white/15 transition focus:bg-white/15 focus:outline-none focus:ring-cyan-400/50 sm:w-44 md:w-52 lg:w-64"
           />
@@ -269,7 +295,11 @@ export function SiteSearch({ posts }: { posts: PostSearchRecord[] }) {
         >
           {results.length === 0 ? (
             <li role="status" className="px-3 py-3 text-sm text-slate-400">
-              No matching posts
+              {indexState === "ready"
+                ? "No matching posts"
+                : indexState === "loading"
+                  ? "Loading…"
+                  : "Search is unavailable right now"}
             </li>
           ) : (
             results.map((post, index) => (

@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import { SITE_LINKTREE, SITE_LINKTREE_LABEL, SITE_NAME, SITE_TAGLINE } from "@/lib/site";
 
 function LinktreeIcon({ className = "" }: { className?: string }) {
@@ -59,12 +59,12 @@ export function Footer() {
             </a>
           </div>
 
-          <FooterColumn title="Publication" links={EXPLORE_LINKS} />
+          <FooterColumn title="Publication" links={EXPLORE_LINKS} feed />
           <FooterColumn title="The desk" links={DESK_LINKS} />
           <FooterColumn title="Legal" links={LEGAL_LINKS} />
         </div>
 
-        <div className="mt-10 border-t border-white/10 pt-6 text-xs leading-relaxed text-slate-500">
+        <div className="mt-10 border-t border-white/10 pt-6 text-xs leading-relaxed text-slate-400">
           <p>
             © {year} {SITE_NAME}. Independent research publication. This site uses cookies for
             Google Analytics and Google AdSense.{" "}
@@ -82,13 +82,16 @@ export function Footer() {
 function FooterColumn({
   title,
   links,
+  feed = false,
 }: {
   title: string;
   links: readonly { href: string; label: string }[];
+  /** Also list the RSS feed, a plain file rather than a page. */
+  feed?: boolean;
 }) {
   return (
     <div>
-      <p className="text-xs font-semibold uppercase tracking-widest text-slate-500">{title}</p>
+      <p className="text-xs font-semibold uppercase tracking-widest text-slate-400">{title}</p>
       <ul className="mt-3 space-y-2">
         {links.map((link) => (
           <li key={link.href}>
@@ -100,6 +103,13 @@ function FooterColumn({
             </Link>
           </li>
         ))}
+        {feed && (
+          <li>
+            <a href="/feed.xml" className="text-sm text-slate-300 transition hover:text-cyan-300">
+              RSS feed
+            </a>
+          </li>
+        )}
       </ul>
     </div>
   );

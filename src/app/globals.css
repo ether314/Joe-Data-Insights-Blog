@@ -1,4 +1,6 @@
 @import "tailwindcss";
+/* Backups outside the site: their class names must not reach the stylesheet. */
+@source not "../../recovered";
 
 :root {
   --background: #f8fafc;

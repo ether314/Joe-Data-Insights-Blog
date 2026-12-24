@@ -50,7 +50,7 @@ export function OgallalaAquiferSaturatedThicknessDecline2026Dashboard() {
       </div>
 
       <div className="w-full min-w-0 overflow-hidden rounded-xl border border-slate-200 bg-white p-4 shadow-sm sm:p-6">
-        <h3 className="mb-3 text-lg font-bold text-slate-900">{current.title}</h3>
+        <h2 className="mb-3 text-lg font-bold text-slate-900">{current.title}</h2>
         <div className={`w-full min-w-0 ${tall ? "h-[760px]" : "h-[420px]"}`}>
           <ResponsiveContainer width="100%" height="100%">
             {(

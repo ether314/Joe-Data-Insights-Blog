@@ -1,5 +1,3 @@
-import Image from "next/image";
-
 interface PostImageProps {
   src: string;
   alt: string;
@@ -11,7 +9,16 @@ interface PostImageProps {
   sizes?: string;
 }
 
-/** Renders SVGs with a native img tag — Next.js Image blocks SVGs by default. */
+/** PNG/JPG heroes have small WebP copies, made by scripts/make-image-variants.mjs. */
+const HERO = /^\/images\/([^/]+)\.(?:png|jpe?g)$/i;
+const WIDTHS = [480, 720, 960, 1200, 1536];
+
+/** The small JPEG copy used for link previews (same script). */
+export function shareImagePath(src: string): string {
+  const name = HERO.exec(src)?.[1];
+  return name ? `/images/variants/${name}-share.jpg` : src;
+}
+
 export function PostImage({
   src,
   alt,
@@ -20,43 +27,24 @@ export function PostImage({
   className = "h-auto w-full",
   priority,
   fill,
-  sizes,
+  sizes = "100vw",
 }: PostImageProps) {
-  if (src.endsWith(".svg")) {
-    if (fill) {
-      return (
-        // eslint-disable-next-line @next/next/no-img-element
-        <img src={src} alt={alt} className={`absolute inset-0 h-full w-full object-cover ${className}`} />
-      );
-    }
-    return (
-      // eslint-disable-next-line @next/next/no-img-element
-      <img
-        src={src}
-        alt={alt}
-        width={width}
-        height={height}
-        className={className}
-        loading={priority ? "eager" : "lazy"}
-      />
-    );
-  }
-
-  if (fill) {
-    return (
-      <Image src={src} alt={alt} fill className={className} sizes={sizes} priority={priority} unoptimized />
-    );
-  }
+  const name = HERO.exec(src)?.[1];
+  const copy = (w: number) => `/images/variants/${name}-${w}.webp`;
 
   return (
-    <Image
-      src={src}
+    // eslint-disable-next-line @next/next/no-img-element
+    <img
+      src={name ? copy(960) : src}
+      srcSet={name ? WIDTHS.map((w) => `${copy(w)} ${w}w`).join(", ") : undefined}
+      sizes={name ? sizes : undefined}
       alt={alt}
-      width={width}
-      height={height}
-      className={className}
-      priority={priority}
-      unoptimized
+      width={fill ? undefined : width}
+      height={fill ? undefined : height}
+      className={fill ? `absolute inset-0 h-full w-full object-cover ${className}` : className}
+      loading={priority ? "eager" : "lazy"}
+      fetchPriority={priority ? "high" : undefined}
+      decoding="async"
     />
   );
 }

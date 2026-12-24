@@ -1,0 +1,2000 @@
+{
+ "1x-eve": {
+  "i": "20GHG-R9eFI",
+  "t": "Humanoid EVE for Real World Manipulation | by 1X",
+  "ch": "1X",
+  "k": "official"
+ },
+ "1x-neo-beta": {
+  "i": "bUrLuUxv9gE",
+  "t": "Introducing NEO Beta | A Humanoid Robot for the Home",
+  "ch": "1X",
+  "k": "official"
+ },
+ "1x-neo-gamma": {
+  "i": "uVcBa6NXAbk",
+  "t": "Introducing NEO Gamma | Another Step Closer to Home",
+  "ch": "1X",
+  "k": "official"
+ },
+ "1x-neo-early-access": {
+  "i": "LTYMWadOW7c",
+  "t": "NEO The Home Robot | Order Today",
+  "ch": "1X",
+  "k": "official"
+ },
+ "1x-neo-standard-subscription": {
+  "i": "f3c4mQty_so",
+  "t": "I Tried the First Humanoid Home Robot. It Got Weird. | WSJ",
+  "ch": "The Wall Street Journal",
+  "k": "press"
+ },
+ "addverb-elixis-w": {
+  "i": "m1gC6cEvRw4",
+  "t": "Addverb At LogiMat India 2026",
+  "ch": "Addverb ",
+  "k": "official"
+ },
+ "addverb-elixis": {
+  "i": "m1gC6cEvRw4",
+  "t": "Addverb At LogiMat India 2026",
+  "ch": "Addverb ",
+  "k": "official"
+ },
+ "addverb-elixis-biped": {
+  "i": "m1gC6cEvRw4",
+  "t": "Addverb At LogiMat India 2026",
+  "ch": "Addverb ",
+  "k": "official"
+ },
+ "aeirobot-alice-m1": {
+  "i": "EaGM6SizoAI",
+  "t": "Working with ALICE M1 | AeiROBOT [ENG]",
+  "ch": "[AeiROBOT] 에이로봇",
+  "k": "official"
+ },
+ "aeirobot-aimy": {
+  "i": "jvQRfT8pfKc",
+  "t": "웰컴로봇 AIMY 홍보영상",
+  "ch": "[AeiROBOT] 에이로봇",
+  "k": "official"
+ },
+ "aeirobot-alice-4": {
+  "i": "EaGM6SizoAI",
+  "t": "Working with ALICE M1 | AeiROBOT [ENG]",
+  "ch": "[AeiROBOT] 에이로봇",
+  "k": "official"
+ },
+ "aeolus-aeo": {
+  "i": "TFeLxmytlYg",
+  "t": "Meet aeo. The future is now.",
+  "ch": "Aeolus Robotics",
+  "k": "official"
+ },
+ "agibot-a1-raise": {
+  "i": "sLQWA_oVHkU",
+  "t": "RAISE-1 AI Robot Demos 49 Axes Humanoid Using This New Tech (“AGI-BOT” ANDROID, EL BRAIN)",
+  "ch": "AI News",
+  "k": "other"
+ },
+ "agibot-g1": {
+  "i": "XXLBK4ONJcY",
+  "t": "AGIBOT’s Genie-1 is making new progress.",
+  "ch": "AGIBOT",
+  "k": "official"
+ },
+ "agibot-a2-ultra": {
+  "i": "hZ3naA_5010",
+  "t": "AGIBOT A2 | Your Next-Gen Interactive Service Partner",
+  "ch": "AGIBOT",
+  "k": "official"
+ },
+ "agibot-a2-max": {
+  "i": "hZ3naA_5010",
+  "t": "AGIBOT A2 | Your Next-Gen Interactive Service Partner",
+  "ch": "AGIBOT",
+  "k": "official"
+ },
+ "agibot-g1-max": {
+  "i": "wM2Jp2hX428",
+  "t": "Exciting News: Launch of Our A2-W Wheeled Robot for Market Expansion!",
+  "ch": "AGIBOT",
+  "k": "official"
+ },
+ "agibot-x1": {
+  "i": "Le_CfVZvU_U",
+  "t": "AGIBot Lingxi X1 robot demos flexibility in permforming human actions",
+  "ch": "CodersVoice (CodersVoice)",
+  "k": "other"
+ },
+ "agibot-x2-pro-2025": {
+  "i": "x2TcfXf8LKg",
+  "t": "AGIBOT X2 Ultra | 30-DoF Humanoid Robot for Embodied AI & Autonomous Navigation",
+  "ch": "Generation Robots",
+  "k": "other"
+ },
+ "agibot-x2-flagship-2025": {
+  "i": "x2TcfXf8LKg",
+  "t": "AGIBOT X2 Ultra | 30-DoF Humanoid Robot for Embodied AI & Autonomous Navigation",
+  "ch": "Generation Robots",
+  "k": "other"
+ },
+ "agibot-x2-youth-2025": {
+  "i": "R1UWYfM2l7I",
+  "t": "AGIBOT X2 | The world's first humanoid robot masters the Webster Flip",
+  "ch": "AGIBOT",
+  "k": "official"
+ },
+ "agibot-g2": {
+  "i": "PPlnLFLJWZ4",
+  "t": "AGIBOT G2 | The New-generation Industrial-grade Interactive Embodied Operation Robot",
+  "ch": "AGIBOT",
+  "k": "official"
+ },
+ "agibot-a2-lite": {
+  "i": "hZ3naA_5010",
+  "t": "AGIBOT A2 | Your Next-Gen Interactive Service Partner",
+  "ch": "AGIBOT",
+  "k": "official"
+ },
+ "agibot-g2-standard-compute": {
+  "i": "PPlnLFLJWZ4",
+  "t": "AGIBOT G2 | The New-generation Industrial-grade Interactive Embodied Operation Robot",
+  "ch": "AGIBOT",
+  "k": "official"
+ },
+ "agibot-x2-rec": {
+  "i": "x2TcfXf8LKg",
+  "t": "AGIBOT X2 Ultra | 30-DoF Humanoid Robot for Embodied AI & Autonomous Navigation",
+  "ch": "Generation Robots",
+  "k": "other"
+ },
+ "agibot-a3-developer": {
+  "i": "ZUTbu4gGHTQ",
+  "t": "Meet AGIBOT A3! The Humanoid Robot That Moves Like a Human",
+  "ch": "DPCcars",
+  "k": "press"
+ },
+ "agibot-a3": {
+  "i": "ZUTbu4gGHTQ",
+  "t": "Meet AGIBOT A3! The Humanoid Robot That Moves Like a Human",
+  "ch": "DPCcars",
+  "k": "press"
+ },
+ "agibot-a3-ultra": {
+  "i": "hYZDcfc_Yow",
+  "t": "AGIBOT A3 Ultra is a commercial-grade,full-size,general-purpose humanoid robot #agibot  #embodiedai",
+  "ch": "AGIBOT A3",
+  "k": "other"
+ },
+ "agibot-g2-max": {
+  "i": "zuxMFMSn1DY",
+  "t": "China's Agibot unveils GO-3 AI model and G2 Max robot as embodied AI enters real-world deployment",
+  "ch": "ShanghaiEye魔都眼",
+  "k": "press"
+ },
+ "agibot-x2-edu": {
+  "i": "x2TcfXf8LKg",
+  "t": "AGIBOT X2 Ultra | 30-DoF Humanoid Robot for Embodied AI & Autonomous Navigation",
+  "ch": "Generation Robots",
+  "k": "other"
+ },
+ "agibot-x2-neo": {
+  "i": "x2TcfXf8LKg",
+  "t": "AGIBOT X2 Ultra | 30-DoF Humanoid Robot for Embodied AI & Autonomous Navigation",
+  "ch": "Generation Robots",
+  "k": "other"
+ },
+ "agibot-x2-ultra-new": {
+  "i": "Nf4q5uxCTKQ",
+  "t": "AgiBot X2 Ultra Humanoid Robot Unboxing 🤖 Kung Fu & Dance Test",
+  "ch": "KhanFlicks",
+  "k": "other"
+ },
+ "agile-one": {
+  "i": "1iM6oe4D66w",
+  "t": "Meet Agile ONE.",
+  "ch": "Agile Robots SE",
+  "k": "official"
+ },
+ "agile-one-s-sn": {
+  "i": "WqhI7C_3_a0",
+  "t": "Meet Agile ONE SN",
+  "ch": "Agile Robots SE",
+  "k": "official"
+ },
+ "agility-digit-v1": {
+  "i": "tnXRmNUYjWg",
+  "t": "Ford teams up with Agility Robotics to create a delivery bot",
+  "ch": "CNBC Television",
+  "k": "press"
+ },
+ "agility-digit-v2-v3": {
+  "i": "tnXRmNUYjWg",
+  "t": "Ford teams up with Agility Robotics to create a delivery bot",
+  "ch": "CNBC Television",
+  "k": "press"
+ },
+ "agility-digit-v4": {
+  "i": "rnFZAB9ogEE",
+  "t": "The Next Generation of Digit: Enabling Humans to be More Human",
+  "ch": "Agility",
+  "k": "official"
+ },
+ "agility-digit-v5": {
+  "i": "oyq9BOwK5XI",
+  "t": "Introducing Digit 5",
+  "ch": "Agility",
+  "k": "official"
+ },
+ "ai2-alphabot-2": {
+  "i": "U2KAV2XNBCo",
+  "t": "A next-generation of  General Purpose Robots AlphaBot 2",
+  "ch": "AI² Robotics",
+  "k": "official"
+ },
+ "akinrobotics-akinci-earlier": {
+  "i": "L3SiUKI0Zio",
+  "t": "AKINSOFT İNSANSI ROBOT AKINCI - 2",
+  "ch": "AKINROBOTICS",
+  "k": "official"
+ },
+ "akinrobotics-akinci-5": {
+  "i": "pQa0B5OS4jI",
+  "t": "AKINCI-5, the first humanoid robot from Türkiye’s first humanoid robot factory...",
+  "ch": "AKINROBOTICS",
+  "k": "official"
+ },
+ "androidtech-fedor": {
+  "i": "H6FuX5f7BXs",
+  "t": "Russia sends 'Fedor' its first humanoid robot into space | AFP",
+  "ch": "AFP News Agency",
+  "k": "press"
+ },
+ "andromeda-abi": {
+  "i": "jyKGYHE5qSM",
+  "t": "Building Abi | Andromeda Robotics' humanoid companion for aged care & assisted living",
+  "ch": "Andromeda Robotics",
+  "k": "official"
+ },
+ "robbyant-r1": {
+  "i": "50tyJvDgbbo",
+  "t": "Robbyant R1 - Cooking Robot at IFA25",
+  "ch": "Notebookcheck Additional Content",
+  "k": "press"
+ },
+ "apptronik-apollo-1": {
+  "i": "uJOA5IDaL5g",
+  "t": "Hello Apollo",
+  "ch": "Apptronik",
+  "k": "official"
+ },
+ "apptronik-apollo-2-biped": {
+  "i": "iPyxwELiD9Q",
+  "t": "Welcome to Robot Park, where Apptronik is building the future with Apollo 2",
+  "ch": "Apptronik",
+  "k": "official"
+ },
+ "apptronik-apollo-2-wheeled": {
+  "i": "iPyxwELiD9Q",
+  "t": "Welcome to Robot Park, where Apptronik is building the future with Apollo 2",
+  "ch": "Apptronik",
+  "k": "official"
+ },
+ "apptronik-apollo-3": {
+  "i": "iPyxwELiD9Q",
+  "t": "Welcome to Robot Park, where Apptronik is building the future with Apollo 2",
+  "ch": "Apptronik",
+  "k": "official"
+ },
+ "astribot-t1": {
+  "i": "qVdGU1-YkxY",
+  "t": "Astribot T1 is here. Create freely. Shine anywhere.",
+  "ch": "Astribot",
+  "k": "official"
+ },
+ "astribot-s1": {
+  "i": "6X-s4Qsn1z4",
+  "t": "Astribot S1: Launch",
+  "ch": "Astribot",
+  "k": "official"
+ },
+ "asus-gallop": {
+  "i": "sfLTF5fmc4I",
+  "t": "GALLOP: ASUS'S FIRST ROBOT",
+  "ch": "Robotics Central",
+  "k": "other"
+ },
+ "avatar-robot": {
+  "i": "hd2uj_tDzxI",
+  "t": "Avatar Robotics G1 - Demo",
+  "ch": "Avatar Robotics",
+  "k": "official"
+ },
+ "xhumanoid-tiangong-ultra": {
+  "i": "-Ytr6VOiojk",
+  "t": "8.64 seconds! The fastest robot ever! TianGong Ultra!",
+  "ch": "TianGong Robotics",
+  "k": "official"
+ },
+ "xhumanoid-tien-kung-3-0": {
+  "i": "d3ewOBXPBb4",
+  "t": "Dance cam of TianGong 3.0 at the concert is here!",
+  "ch": "TianGong Robotics",
+  "k": "official"
+ },
+ "xhumanoid-tien-kung-2-0": {
+  "i": "8cAPQ_9TnDY",
+  "t": "🇨🇳 北京发布天工2.0：续航更久、用途多样的人形机器人！🤖Beijing Unveils Tiangong 2.0! #HumanoidRobots #AI #robotics",
+  "ch": "XRoboHub",
+  "k": "other"
+ },
+ "xhumanoid-tiangong-1-0": {
+  "i": "GlbiH5IFTJ8",
+  "t": "How does China’s first self-developed general humanoid robot Tiangong work?",
+  "ch": "CGTN Europe",
+  "k": "press"
+ },
+ "xhumanoid-tiangong-omni-basic": {
+  "i": "GOyjNwyhh0Q",
+  "t": "45.66 seconds! TianGong Omni takes gold in the 400m, clinching a stunning victory!",
+  "ch": "TianGong Robotics",
+  "k": "official"
+ },
+ "xhumanoid-tiangong-omni-flagship": {
+  "i": "GOyjNwyhh0Q",
+  "t": "45.66 seconds! TianGong Omni takes gold in the 400m, clinching a stunning victory!",
+  "ch": "TianGong Robotics",
+  "k": "official"
+ },
+ "xhumanoid-tiangong-omni-standard": {
+  "i": "GOyjNwyhh0Q",
+  "t": "45.66 seconds! TianGong Omni takes gold in the 400m, clinching a stunning victory!",
+  "ch": "TianGong Robotics",
+  "k": "official"
+ },
+ "xhumanoid-tiangong-pro": {
+  "i": "Ipl4qdpzucg",
+  "t": "Say Hi to TienKung 3.0 ：More open / More Dexterous / More Practical 🙌🙌🙌🤖🤖🤖",
+  "ch": "TianGong Robotics",
+  "k": "official"
+ },
+ "xhumanoid-tianyi-2-0": {
+  "i": "7M-KF3mpuVs",
+  "t": "WHRG ｜Tianyi 2.0 takes the first and second place in material organization #embodied  #tienkung",
+  "ch": "TianGong Robotics",
+  "k": "official"
+ },
+ "booster-t1-basic": {
+  "i": "d9SUoBGYEt4",
+  "t": "Chinese Booster Robotics puts T1 humanoid through brutal tests",
+  "ch": "CGTN Europe",
+  "k": "press"
+ },
+ "booster-t1-dexterous": {
+  "i": "d9SUoBGYEt4",
+  "t": "Chinese Booster Robotics puts T1 humanoid through brutal tests",
+  "ch": "CGTN Europe",
+  "k": "press"
+ },
+ "booster-t1-grippers": {
+  "i": "d9SUoBGYEt4",
+  "t": "Chinese Booster Robotics puts T1 humanoid through brutal tests",
+  "ch": "CGTN Europe",
+  "k": "press"
+ },
+ "booster-t1-standard": {
+  "i": "fNKPdvkGzLg",
+  "t": "🤖Booster T1 Standard Version V1.1 Firmware Officially Released!",
+  "ch": "Booster Robotics",
+  "k": "official"
+ },
+ "booster-k1-edu": {
+  "i": "zzARPU6asrc",
+  "t": "Watch our Booster K1 humanoid robots play a full 5 vs 5 soccer match completely autonomously!",
+  "ch": "Booster Robotics",
+  "k": "official"
+ },
+ "booster-k1-geek": {
+  "i": "xUfkFKLCZ_I",
+  "t": "Booster K1 Humanoid Robot (Geek): Unboxing and First Steps",
+  "ch": "Martin Cooney",
+  "k": "other"
+ },
+ "booster-k1-pro": {
+  "i": "SiXZYbIDvRw",
+  "t": "The future is open. Meet Booster K1: The humanoid robot platform #BoosterK1 #EmbodiedAI #Robotics",
+  "ch": "Booster Robotics",
+  "k": "official"
+ },
+ "booster-t2-education": {
+  "i": "lZSl1dk07g8",
+  "t": "See Booster T2 in action with advanced whole-body teleoperation. 🤖",
+  "ch": "Booster Robotics",
+  "k": "official"
+ },
+ "booster-t2-professional": {
+  "i": "zposNtrLlPY",
+  "t": "Booster T2 On Patrol",
+  "ch": "Booster Robotics",
+  "k": "official"
+ },
+ "booster-k1-air": {
+  "i": "SiXZYbIDvRw",
+  "t": "The future is open. Meet Booster K1: The humanoid robot platform #BoosterK1 #EmbodiedAI #Robotics",
+  "ch": "Booster Robotics",
+  "k": "official"
+ },
+ "bostondynamics-atlas-hydraulic-2013": {
+  "i": "w40e1u0T1yg",
+  "t": "Atlas Revealed: Boston Dynamics' DARPA Robot",
+  "ch": "IEEE Spectrum",
+  "k": "press"
+ },
+ "bostondynamics-atlas-hydraulic-2016": {
+  "i": "rVlhMGQgDkY",
+  "t": "Atlas, The Next Generation",
+  "ch": "Boston Dynamics",
+  "k": "official"
+ },
+ "bostondynamics-atlas-hydraulic-parkour-2017-2024": {
+  "i": "LikxFZZO2sk",
+  "t": "Parkour Atlas",
+  "ch": "Boston Dynamics",
+  "k": "official"
+ },
+ "bostondynamics-atlas-electric-prototype-2024": {
+  "i": "29ECwExc-_M",
+  "t": "All New Atlas | Boston Dynamics",
+  "ch": "Boston Dynamics",
+  "k": "official"
+ },
+ "bostondynamics-atlas-production-2026": {
+  "i": "sd8ivhpjI6g",
+  "t": "The Beginning of Your Tomorrow I Boston Dynamics",
+  "ch": "Boston Dynamics",
+  "k": "official"
+ },
+ "bxi-elf-3": {
+  "i": "58ORpQzP18w",
+  "t": "BXI Robotics ELF v3 Humanoid Robot Demonstration at HKTDC Fair",
+  "ch": "Charbax",
+  "k": "other"
+ },
+ "bxi-elf-2": {
+  "i": "cqeKlJ0_Rb0",
+  "t": "Real Humanoid Robot Dance & Push Recovery Test | Built for Real-World Robotics",
+  "ch": "BXI Robotics",
+  "k": "official"
+ },
+ "cartwheel-yogi": {
+  "i": "XaSXltB_I1A",
+  "t": "Meet Yogi",
+  "ch": "Cartwheel Robotics",
+  "k": "official"
+ },
+ "aimoga-mobo": {
+  "i": "xycPwF8whXQ",
+  "t": "Chery AiMOGA Mobo: Home Humanoid Robot Opens Global Pre-Orders",
+  "ch": "Future Skill 365",
+  "k": "other"
+ },
+ "aimoga-mornine-m1": {
+  "i": "qxrSgHpZ2dc",
+  "t": "Chery Just Released a $41,400 Humanoid: The AiMOGA Mornine M1 is Finally Here!",
+  "ch": "OTOFOOTAGE",
+  "k": "other"
+ },
+ "clone-alpha": {
+  "i": "AoYbIvMfO1o",
+  "t": "This Robot Has LIVING Muscles That Move Like Humans | Meet Clone Alpha",
+  "ch": "Julia McCoy",
+  "k": "other"
+ },
+ "clone-protoclone-v1": {
+  "i": "BdTwbdj7qWo",
+  "t": "Protoclone in 4K | Synthetic Human with Artificial Muscles",
+  "ch": "Clone",
+  "k": "official"
+ },
+ "dexmate-vega-1-pro": {
+  "i": "Pfd3sZbLhGE",
+  "t": "Meet Vega 1 Pro: One Robot for the Whole Job | Dexmate",
+  "ch": "Dexmate",
+  "k": "official"
+ },
+ "dexmate-vega-1-u": {
+  "i": "PecqfiJNwQI",
+  "t": "Introducing Vega",
+  "ch": "Dexmate",
+  "k": "official"
+ },
+ "dexterity-mech": {
+  "i": "cNbGmvtKjuM",
+  "t": "Introducing Mech",
+  "ch": "Dexterity",
+  "k": "official"
+ },
+ "dobot-atom": {
+  "i": "fRAv7ELOouE",
+  "t": "DOBOT ATOM on the Move at Automate 2025!",
+  "ch": "Dobot Robotics",
+  "k": "official"
+ },
+ "dobot-atom-d": {
+  "i": "CrDyoVR2dnk",
+  "t": "✨ Dobot Atom: Our First Humanoid Robot! 🤖",
+  "ch": "Dobot Robotics",
+  "k": "official"
+ },
+ "dobot-atom-max": {
+  "i": "fRAv7ELOouE",
+  "t": "DOBOT ATOM on the Move at Automate 2025!",
+  "ch": "Dobot Robotics",
+  "k": "official"
+ },
+ "donut-cinnamon-1": {
+  "i": "1vBI0GYjAKM",
+  "t": "cinnamon 1",
+  "ch": "donutrobotics Co., Ltd.",
+  "k": "official"
+ },
+ "enchanted-mirokai": {
+  "i": "uWLe4_X6kXw",
+  "t": "From Movement 💨 to Grasping 🦾 See the Mirokaï in Action",
+  "ch": "Enchanted Tools",
+  "k": "official"
+ },
+ "engineai-t800-basic": {
+  "i": "J5L3Y-Qtdaw",
+  "t": "🤖#EngineAI T800 Full-Size General Humanoid Robot Officially Launched to Disrupt! #robotics #t800",
+  "ch": "XRoboHub",
+  "k": "press"
+ },
+ "engineai-t800-max": {
+  "i": "J5L3Y-Qtdaw",
+  "t": "🤖#EngineAI T800 Full-Size General Humanoid Robot Officially Launched to Disrupt! #robotics #t800",
+  "ch": "XRoboHub",
+  "k": "press"
+ },
+ "engineai-t800-open-source": {
+  "i": "J5L3Y-Qtdaw",
+  "t": "🤖#EngineAI T800 Full-Size General Humanoid Robot Officially Launched to Disrupt! #robotics #t800",
+  "ch": "XRoboHub",
+  "k": "press"
+ },
+ "engineai-t800-pro": {
+  "i": "J5L3Y-Qtdaw",
+  "t": "🤖#EngineAI T800 Full-Size General Humanoid Robot Officially Launched to Disrupt! #robotics #t800",
+  "ch": "XRoboHub",
+  "k": "press"
+ },
+ "engineai-pm01": {
+  "i": "j-uMnH_f7cU",
+  "t": "Introducing ENGINEAI PM01 – The Ultimate Embodied Intelligent Humanoid Hardware",
+  "ch": "Engineai Robot",
+  "k": "official"
+ },
+ "engineai-se01": {
+  "i": "I7Oh-ma4o1A",
+  "t": "Introducing the World's Coolest Humanoid Robot — EngineAI SE01！",
+  "ch": "Engineai Robot",
+  "k": "official"
+ },
+ "ea-ameca-gen1": {
+  "i": "RCi3dib4u4c",
+  "t": "Human-like robot \"wakes up\" as UK company unveils android Ameca",
+  "ch": "Global News",
+  "k": "press"
+ },
+ "ea-ameca-gen2-6": {
+  "i": "IPukuYb9xWw",
+  "t": "Ameca Humanoid Robot AI Platform",
+  "ch": "Engineered Arts",
+  "k": "official"
+ },
+ "ea-ameca-desktop-gen3": {
+  "i": "tcOURoa9ZI8",
+  "t": "‘An amazing place’: Ameca Desktop AI on a world with human and robot coexistence",
+  "ch": "News24",
+  "k": "press"
+ },
+ "ea-mesmer": {
+  "i": "WxFAQ0BQPnY",
+  "t": "Mesmer: Beyond Animatronics",
+  "ch": "Engineered Arts",
+  "k": "official"
+ },
+ "ea-robothespian": {
+  "i": "HnJb0uYpxlw",
+  "t": "Back Stage with RoboThespian the humanoid robot",
+  "ch": "Engineered Arts",
+  "k": "official"
+ },
+ "fauna-sprout-creator": {
+  "i": "kn_tP26nXFY",
+  "t": "Introducing Sprout",
+  "ch": "The Robot Report",
+  "k": "press"
+ },
+ "feather-standard": {
+  "i": "3TeEwk3wK8w",
+  "t": "Introducing Feather",
+  "ch": "Feather",
+  "k": "official"
+ },
+ "figure-f01": {
+  "i": "-4erYt2t7Bs",
+  "t": "Figure 01 Dynamic Walking",
+  "ch": "Figure",
+  "k": "official"
+ },
+ "figure-f02": {
+  "i": "0SRVJaOg9Co",
+  "t": "Introducing Figure 02",
+  "ch": "Figure",
+  "k": "official"
+ },
+ "figure-f03": {
+  "i": "Eu5mYMavctM",
+  "t": "Introducing Figure 03",
+  "ch": "Figure",
+  "k": "official"
+ },
+ "foundation-phantom-mk1": {
+  "i": "Y0XgYSIFqWA",
+  "t": "Phantom MK1 Defuses a Bomb",
+  "ch": "Foundation Robotics",
+  "k": "official"
+ },
+ "foundation-phantom-mkii": {
+  "i": "XBhmupXELX0",
+  "t": "The World's Strongest Humanoid - Phantom MK2",
+  "ch": "Foundation Robotics",
+  "k": "official"
+ },
+ "foundation-boardwalk-alex": {
+  "i": "tD3FNZUG2kQ",
+  "t": "Meet Alex | Boardwalk Robotics",
+  "ch": "Boardwalk Robotics",
+  "k": "official"
+ },
+ "fourier-gr-1": {
+  "i": "KoAEaZm1Hw4",
+  "t": "Fourier Intelligence's GR-1: Igniting a New Wave of General-Purpose Humanoid Robots",
+  "ch": "Fourier",
+  "k": "official"
+ },
+ "fourier-gr-2": {
+  "i": "B-ebMigAHzQ",
+  "t": "📣 Say hello to GR-2! 📣",
+  "ch": "Fourier",
+  "k": "official"
+ },
+ "fourier-n1": {
+  "i": "b94_W7JiR-8",
+  "t": "Fourier N1 | Street Dance Bot",
+  "ch": "Fourier",
+  "k": "official"
+ },
+ "fourier-gr-3": {
+  "i": "bkzXjzlEKrU",
+  "t": "Fourier GR-3：A Caring and Capable Companion",
+  "ch": "Fourier",
+  "k": "official"
+ },
+ "gac-gomate-gen1-2": {
+  "i": "LIfXrjzm0AA",
+  "t": "GAC Group introduces humanoid robot 'GoMate'",
+  "ch": "Gasgoo Auto News",
+  "k": "press"
+ },
+ "gac-gomate-gen3": {
+  "i": "LIfXrjzm0AA",
+  "t": "GAC Group introduces humanoid robot 'GoMate'",
+  "ch": "Gasgoo Auto News",
+  "k": "press"
+ },
+ "gac-gomate-mini": {
+  "i": "LIfXrjzm0AA",
+  "t": "GAC Group introduces humanoid robot 'GoMate'",
+  "ch": "Gasgoo Auto News",
+  "k": "press"
+ },
+ "galaxea-kengo": {
+  "i": "z-CJuCldCTk",
+  "t": "Galaxea Dynamics Kengo: Insanely Advanced New Humanoid Robot",
+  "ch": "Zoom Vantage",
+  "k": "other"
+ },
+ "galaxea-nexo": {
+  "i": "t5jQGPa-prs",
+  "t": "Meet NEXO, Galaxea’s next-generation mobile manipulator, unveiled at WRC 2026.",
+  "ch": "Galaxea",
+  "k": "official"
+ },
+ "galaxea-r1-lite": {
+  "i": "-klUXU3XfY0",
+  "t": "Galaxea Dynamics' R1 Lite powers Physical Intelligence's π-0.5 model!",
+  "ch": "Galaxea",
+  "k": "official"
+ },
+ "galaxea-r1-pro": {
+  "i": "LzaGvmGvGGA",
+  "t": "Galaxea R1 Pro—the high-degree-of-freedom humanoid robot has evolved!",
+  "ch": "Galaxea",
+  "k": "official"
+ },
+ "galbot-et1-flagship": {
+  "i": "1nopOx83KTs",
+  "t": "Meet GALBOT ET1.",
+  "ch": "Galbot",
+  "k": "official"
+ },
+ "galbot-et1-pro": {
+  "i": "1nopOx83KTs",
+  "t": "Meet GALBOT ET1.",
+  "ch": "Galbot",
+  "k": "official"
+ },
+ "galbot-et1-standard": {
+  "i": "1nopOx83KTs",
+  "t": "Meet GALBOT ET1.",
+  "ch": "Galbot",
+  "k": "official"
+ },
+ "galbot-g1": {
+  "i": "9ML9mOcHSQA",
+  "t": "Galbot G1: Our First Embodied AI Product Embodying the Future of Industrial and Home Autopilot",
+  "ch": "Galbot",
+  "k": "official"
+ },
+ "galbot-s1": {
+  "i": "3ezq-WJbPJw",
+  "t": "Galbot S1: Heavy-Duty Robot",
+  "ch": "Galbot",
+  "k": "official"
+ },
+ "geekplus-gino-1": {
+  "i": "GFYhyjurf_U",
+  "t": "Introducing Gino 1: Geek+ General-Purpose Warehouse Robot",
+  "ch": "Geekplus - Logistics & Warehouse Automation",
+  "k": "official"
+ },
+ "genbionics-gene01": {
+  "i": "mGF142yepjc",
+  "t": "[Six-Month Update]: GENE.01 Comes to Life",
+  "ch": "Generative Bionics",
+  "k": "official"
+ },
+ "genesis-eno": {
+  "i": "zab62_u-a5U",
+  "t": "Meet Eno",
+  "ch": "Genesis AI",
+  "k": "official"
+ },
+ "haier-hiva-haiwa": {
+  "i": "YrhiRBuY_vQ",
+  "t": "Not Just a Machine, But a Member of the Home: A Day with HIVA.",
+  "ch": "Haierobots",
+  "k": "official"
+ },
+ "hanson-sophia": {
+  "i": "BhU9hOo5Cuc",
+  "t": "Sophia the Robot by Hanson Robotics",
+  "ch": "Hanson Robotics Limited",
+  "k": "official"
+ },
+ "hexagon-aeon": {
+  "i": "ytPGe63TtOg",
+  "t": "It’s time for AEON",
+  "ch": "Hexagon",
+  "k": "official"
+ },
+ "hexagon-aeon-wheeled": {
+  "i": "ytPGe63TtOg",
+  "t": "It’s time for AEON",
+  "ch": "Hexagon",
+  "k": "official"
+ },
+ "hiwonder-ainex-standard": {
+  "i": "Oizs08q8_9g",
+  "t": "AiNex - ROS AI Educational Walking Humanoid Robot Raspberry Pi Competition Robot",
+  "ch": "Hiwonder",
+  "k": "official"
+ },
+ "hiwonder-ainex-starter": {
+  "i": "Oizs08q8_9g",
+  "t": "AiNex - ROS AI Educational Walking Humanoid Robot Raspberry Pi Competition Robot",
+  "ch": "Hiwonder",
+  "k": "official"
+ },
+ "hiwonder-tonypi-pro": {
+  "i": "Qx_r0U1kwZI",
+  "t": "TonyPi Pro -- AI Vision Humanoid Robot",
+  "ch": "Hiwonder",
+  "k": "official"
+ },
+ "holiday-friday": {
+  "i": "iUNat-40BeM",
+  "t": "Introducing FRIDAY - the first humanoid robot from Holiday Robotics.",
+  "ch": "Holiday Robotics",
+  "k": "official"
+ },
+ "honor-a1": {
+  "i": "K26Oj-lOrZ0",
+  "t": "We Made History in Malaysia with HONOR Humanoid Robots",
+  "ch": "HONOR",
+  "k": "official"
+ },
+ "honor-d1": {
+  "i": "8fNUgniwKYo",
+  "t": "We’re officially leading the pack | HONOR Robot",
+  "ch": "HONOR",
+  "k": "official"
+ },
+ "hf-hopejr": {
+  "i": "ZTp5-Y4cvNE",
+  "t": "HOPEJr Open source robot, 7dof arm and 17dof hand now running with passive anti-gravity tendon!",
+  "ch": "therobotstudio",
+  "k": "official"
+ },
+ "pollen-reachy-2": {
+  "i": "yvxQM9c1ZAw",
+  "t": "Data Acquisition with Reachy 2",
+  "ch": "Pollen Robotics",
+  "k": "official"
+ },
+ "humanoid-hmnd01-alpha-wheeled": {
+  "i": "cFzahNGwAX0",
+  "t": "HMND 01 Alpha | UK’s First Humanoid for Industrial Use",
+  "ch": "Humanoid",
+  "k": "official"
+ },
+ "humanoid-hmnd01-alpha-bipedal": {
+  "i": "44WPYlAvIK0",
+  "t": "Meet HMND 01 Alpha Bipedal",
+  "ch": "Humanoid",
+  "k": "official"
+ },
+ "humanoid-hmnd01-beta": {
+  "i": "cFzahNGwAX0",
+  "t": "HMND 01 Alpha | UK’s First Humanoid for Industrial Use",
+  "ch": "Humanoid",
+  "k": "official"
+ },
+ "idol-aidol": {
+  "i": "s8hABHmA_NE",
+  "t": "Russia's first AI humanoid robot falls on stage",
+  "ch": "NBC News",
+  "k": "press"
+ },
+ "ihub-tara-gen1": {
+  "i": "mSPfVlQg7xI",
+  "t": "Meet TARA: India’s Most Advanced Semi Humanoid Robot by iHub Robotics",
+  "ch": "i Hub Robotics",
+  "k": "official"
+ },
+ "ihub-daksha-gen2": {
+  "i": "pAv_JkT2gEo",
+  "t": "Meet Daksha Gen 2: The Advanced Humanoid Robot by I Hub Robotics....  #roboticsfuture #robots",
+  "ch": "i Hub Robotics",
+  "k": "official"
+ },
+ "iit-icub": {
+  "i": "eLatoDWY4OI",
+  "t": "Learn Fast, Segment Well: Fast Object Segmentation Learning on the iCub Robot.",
+  "ch": "iCub HumanoidRobot",
+  "k": "official"
+ },
+ "kscale-stompy": {
+  "i": "P1nz9iRlddk",
+  "t": "Stompy",
+  "ch": "K-Scale Labs",
+  "k": "official"
+ },
+ "kscale-kbot-founders": {
+  "i": "qhZi9rtdEKg",
+  "t": "What’s Inside K-Bot? Full Hardware Breakdown",
+  "ch": "K-Scale Labs",
+  "k": "official"
+ },
+ "kawasaki-kaleido-9": {
+  "i": "iJffdB9EWPU",
+  "t": "【iREX2025】川崎重工 ヒューマノイドロボット RHP Kaleido 9｜Highlight",
+  "ch": "Kawasaki Robotics JP",
+  "k": "official"
+ },
+ "kawasaki-kaleido-8": {
+  "i": "iJffdB9EWPU",
+  "t": "【iREX2025】川崎重工 ヒューマノイドロボット RHP Kaleido 9｜Highlight",
+  "ch": "Kawasaki Robotics JP",
+  "k": "official"
+ },
+ "keenon-xman-r1": {
+  "i": "0etzQ8axty0",
+  "t": "Humanoid Robots Built for Real-World work",
+  "ch": "KEENON ROBOTICS",
+  "k": "official"
+ },
+ "kepler-k2-bumblebee": {
+  "i": "IAdq_1ULIRQ",
+  "t": "Kepler Robotics K2 Bumblebee Enters Mass Production",
+  "ch": "Kepler Humanoid Robot",
+  "k": "official"
+ },
+ "kepler-k3-bumblebee": {
+  "i": "IAdq_1ULIRQ",
+  "t": "Kepler Robotics K2 Bumblebee Enters Mass Production",
+  "ch": "Kepler Humanoid Robot",
+  "k": "official"
+ },
+ "kepler-k1-forerunner": {
+  "i": "do0RHW0ao5U",
+  "t": "The Kepler humanoid robot made its debut at CES 2024！",
+  "ch": "Kepler Humanoid Robot",
+  "k": "official"
+ },
+ "kind-mona": {
+  "i": "M5GyAMYafLg",
+  "t": "Kind Humanoid Mona taking her very first steps",
+  "ch": "Christoph Kohstall",
+  "k": "official"
+ },
+ "kinisi-kr1": {
+  "i": "5YdLZ54uNyY",
+  "t": "Infinite Pick Demo",
+  "ch": "Kinisi Robotics",
+  "k": "official"
+ },
+ "leju-kuavo-3": {
+  "i": "Rx1h59y01GY",
+  "t": "乐聚发布首款人形机器人KUAVO，搭载开源鸿蒙系统，年底开始交付！LEJUROBOT Unveils First Humanoid Robot KUAVO",
+  "ch": "XRoboHub",
+  "k": "press"
+ },
+ "leju-kuavo-4": {
+  "i": "tIuTn9iDvbQ",
+  "t": "A Day in the Life of the Kuavo Humanoid Robot Delivering Express Parcels.",
+  "ch": "Leju Robotics",
+  "k": "official"
+ },
+ "leju-kuavo-4-pro": {
+  "i": "T1lwJsVG1Bs",
+  "t": "\"🤖 Kuavo: The Future of Work is Here! Humanoid Robot Now Working at a Car Factory 🚗 | Leju Robotics\"",
+  "ch": "Aman Ai",
+  "k": "other"
+ },
+ "leju-kuavo-5": {
+  "i": "s-qfBqXx7zI",
+  "t": "🤖 Leju KUAVO 5/5-W: The Modular Robot with SWAPPABLE Legs/Hands for Factories!#humanoid #robotics",
+  "ch": "XRoboHub",
+  "k": "press"
+ },
+ "leju-kuavo-5-w": {
+  "i": "s-qfBqXx7zI",
+  "t": "🤖 Leju KUAVO 5/5-W: The Modular Robot with SWAPPABLE Legs/Hands for Factories!#humanoid #robotics",
+  "ch": "XRoboHub",
+  "k": "press"
+ },
+ "leju-kuavo-my": {
+  "i": "rFQo5dku2Bs",
+  "t": "XTRON KUAVO-MY: Advanced Humanoid Robot for Smart Cargo Handling & AI Research",
+  "ch": "Foxtech Robot",
+  "k": "other"
+ },
+ "lg-cloid-wheeled": {
+  "i": "Ec8VPboE1KE",
+  "t": "LG World Premiere - LG AI HOME & LG CLOiD : LG at CES 2026 | LG",
+  "ch": "LG Global",
+  "k": "official"
+ },
+ "lg-cloid-bipedal": {
+  "i": "Ec8VPboE1KE",
+  "t": "LG World Premiere - LG AI HOME & LG CLOiD : LG at CES 2026 | LG",
+  "ch": "LG Global",
+  "k": "official"
+ },
+ "limx-cl-1": {
+  "i": "sihIDeJ4Hmk",
+  "t": "LimX Dynamics Unveils Dynamic Testing of Humanoid Robot CL-1",
+  "ch": "LimX Dynamics",
+  "k": "official"
+ },
+ "limx-oli-edu": {
+  "i": "Ms5Mn2zHp4E",
+  "t": "LimX Oli丨Cross the Limits with Oli",
+  "ch": "LimX Dynamics",
+  "k": "official"
+ },
+ "limx-oli-lite": {
+  "i": "Ms5Mn2zHp4E",
+  "t": "LimX Oli丨Cross the Limits with Oli",
+  "ch": "LimX Dynamics",
+  "k": "official"
+ },
+ "limx-oli-super": {
+  "i": "Ms5Mn2zHp4E",
+  "t": "LimX Oli丨Cross the Limits with Oli",
+  "ch": "LimX Dynamics",
+  "k": "official"
+ },
+ "limx-luna": {
+  "i": "rCCOgsQCO14",
+  "t": "Introducing LimX Luna: Limitless Art, Fluid Motion.",
+  "ch": "LimX Dynamics",
+  "k": "official"
+ },
+ "magiclab-magicbot-z1-dev": {
+  "i": "zCsbNPQrFdY",
+  "t": "MagicLab Launches New Bipedal Humanoid Robot, MagicBot Z1, on July 8th.",
+  "ch": "Vision Effect TV",
+  "k": "other"
+ },
+ "magiclab-magicbot-z1-standard": {
+  "i": "qWG_T8eN04Y",
+  "t": "🤖中国人形机器人迎来重磅新品！MagicBot发布全新高动态双足机器人 Z1 |  MagicBot's New Z1 Humanoid Will BLOW YOUR MIND!  🇨🇳",
+  "ch": "XRoboHub",
+  "k": "press"
+ },
+ "magiclab-magicbot-gen1": {
+  "i": "RmNxrGo7tJs",
+  "t": "MagicLab Intelligent Guided Tour Solution",
+  "ch": "MagicLab",
+  "k": "official"
+ },
+ "magiclab-magicbot-x1": {
+  "i": "yTq2O5gcU3w",
+  "t": "MagicBot X1:  Magiclab's All-New Generation Full-Size Humanoid Robot",
+  "ch": "MagicLab",
+  "k": "official"
+ },
+ "maxtronics-nao-v3plus": {
+  "i": "qsRsrMQy64k",
+  "t": "Aldebaran's New Nao Robot Demo",
+  "ch": "IEEE Spectrum",
+  "k": "press"
+ },
+ "maxtronics-nao-v4": {
+  "i": "nNbj2G3GmAo",
+  "t": "NAO Next Gen : the new robot of Aldebaran Robotics",
+  "ch": "NAO by Maxtronics",
+  "k": "official"
+ },
+ "maxtronics-nao-v5": {
+  "i": "RD5U6FMuCT4",
+  "t": "NAO Evolution - Aldebaran Robotics",
+  "ch": "CampuStore",
+  "k": "other"
+ },
+ "maxtronics-pepper": {
+  "i": "lqlyxg1-gE0",
+  "t": "Meet Pepper, the Friendly Humanoid Robot",
+  "ch": "IEEE Spectrum",
+  "k": "press"
+ },
+ "maxtronics-nao6": {
+  "i": "IS1Ht9Rm-fk",
+  "t": "First Impression - SoftBank Robotics' Nao V6",
+  "ch": "RobotLAB Inc.",
+  "k": "other"
+ },
+ "maxtronics-nao7": {
+  "i": "xJvLZtc7080",
+  "t": "NAO7 Teaser",
+  "ch": "NAO by Maxtronics",
+  "k": "official"
+ },
+ "maxtronics-romeo": {
+  "i": "9SpekYGi-9w",
+  "t": "ROMEO PROJECT PRESENTATION (Romeo robot)",
+  "ch": "NAO by Maxtronics",
+  "k": "official"
+ },
+ "menlo-asimov": {
+  "i": "GpyB-VSjk4Q",
+  "t": "We're open-sourcing Asimov v1, a humanoid robot",
+  "ch": "Asimov",
+  "k": "official"
+ },
+ "mentee-menteebot-v3": {
+  "i": "sZPqfes6Gk8",
+  "t": "MenteeBot V3.0 Teaser",
+  "ch": "Menteebot by Mentee Robotics",
+  "k": "official"
+ },
+ "mentee-menteebot-v1-v2": {
+  "i": "zJTf4JhGSsI",
+  "t": "Menteebot by Mentee Robotics is agile",
+  "ch": "Menteebot by Mentee Robotics",
+  "k": "official"
+ },
+ "midea-miro": {
+  "i": "Ks1D3dmW_4M",
+  "t": "Six-Armed Robot! Midea MIRO U Humanoid With 6 Arms Unveiled in China",
+  "ch": "English World TV",
+  "k": "other"
+ },
+ "mirsee-mh1": {
+  "i": "n177Zja4E4o",
+  "t": "Our 3rd Generation of Humanoid Robots in 8 Years (designed and built completely in-house)",
+  "ch": "Mirsee Robotics",
+  "k": "official"
+ },
+ "mirsee-mh2": {
+  "i": "h0sN0nxFsk0",
+  "t": "Pharmaceutical Packing",
+  "ch": "Mirsee Robotics",
+  "k": "official"
+ },
+ "mirsee-mh3": {
+  "i": "n177Zja4E4o",
+  "t": "Our 3rd Generation of Humanoid Robots in 8 Years (designed and built completely in-house)",
+  "ch": "Mirsee Robotics",
+  "k": "official"
+ },
+ "muks-spaceo-m1": {
+  "i": "kjP8vx2iUig",
+  "t": "Introducing Spaceo M1 - Autonomous Intelligent Social Humanoid Robot",
+  "ch": "Muks Robotics",
+  "k": "official"
+ },
+ "muks-spaceo": {
+  "i": "2bEPscRkicc",
+  "t": "Mission SPACEO: The Physical Workforce for Earth and Beyond | Muks Robotics | Dr. Mukesh Bangar",
+  "ch": "Muks Robotics",
+  "k": "official"
+ },
+ "neura-4ne1-concept-2022": {
+  "i": "SGR-FTNeMAI",
+  "t": "NEURA Robotics' humanoid robot 4NE-1",
+  "ch": "NEURA Robotics",
+  "k": "official"
+ },
+ "neura-4ne1-prototype-2024": {
+  "i": "SGR-FTNeMAI",
+  "t": "NEURA Robotics' humanoid robot 4NE-1",
+  "ch": "NEURA Robotics",
+  "k": "official"
+ },
+ "neura-4ne1-gen3": {
+  "i": "KKQP3A6cwC8",
+  "t": "NEURA 4NE1 Gen 3 Just SHOCKED Everyone at Automatica 2025!",
+  "ch": "The AI Nexus",
+  "k": "other"
+ },
+ "neura-4ne1-gen3-5": {
+  "i": "mXx2sRUzP8c",
+  "t": "Neura Robotics Showcases 4NE1 Gen 3.5 Humanoid and New Product Lineup at CES 2026",
+  "ch": "Tech Through Time",
+  "k": "other"
+ },
+ "neura-4ne1-mini-pro": {
+  "i": "DJk1v21ugcU",
+  "t": "4NE1 Mini | Stress-Testing Cognitive AI in Las Vegas 🕺🤖",
+  "ch": "NEURA Robotics",
+  "k": "official"
+ },
+ "neura-4ne1-mini-standard": {
+  "i": "DJk1v21ugcU",
+  "t": "4NE1 Mini | Stress-Testing Cognitive AI in Las Vegas 🕺🤖",
+  "ch": "NEURA Robotics",
+  "k": "official"
+ },
+ "neura-4ne1-gen4": {
+  "i": "08sKNgE04h0",
+  "t": "NEURA Robotics has unveiled the 4NE1 Gen 4, the latest version of its humanoid robot",
+  "ch": "techniahqrobot",
+  "k": "other"
+ },
+ "noble-machines-general-purpose-moby": {
+  "i": "P15OF1kTJt4",
+  "t": "Adaptable Payload for Industrial Tasks - Demo Up to 50.3lbs",
+  "ch": "Noble Machines",
+  "k": "official"
+ },
+ "noetix-hobbs-w1": {
+  "i": "gVIWDhjpsOw",
+  "t": "🤖 #NOETIX Unveils #Hobbs W1: The Professional All-Rounder Service Bot. #robotics #humanoid",
+  "ch": "XRoboHub",
+  "k": "other"
+ },
+ "noetix-n2": {
+  "i": "xPSY3HaT1eY",
+  "t": "Starting at $7999 NOETIX ROBOTICS Unveils Backflipping Humanoid Robot N2",
+  "ch": "Noetix Robotics",
+  "k": "official"
+ },
+ "noetix-bumi": {
+  "i": "EWXdJYHAaIA",
+  "t": "Is The $1000 Humanoid Robot the Future? Meet NOETIX's Bumi! 🤖 #noetixrobotics #humanoidrobot",
+  "ch": "I, Robot",
+  "k": "other"
+ },
+ "noetix-boomy-edu": {
+  "i": "1ygSQnhBxXI",
+  "t": "Noetix Boomy Experience: The First Full-body Programmable Humanoid Robot We Want to Bring Home",
+  "ch": "gizmochina",
+  "k": "press"
+ },
+ "noetix-boomy-standard": {
+  "i": "O-ZAtWdYSSY",
+  "t": "🤖 Meet Noetix Boomy — Your First Programmable Humanoid Robot.",
+  "ch": "Noetix Robotics",
+  "k": "official"
+ },
+ "noetix-bumi-lite": {
+  "i": "-pbpxzSIlPE",
+  "t": "🤖The $1K Humanoid is HERE! Meet NOETIX's Bumi Robot ($9998 CNY). #noetixrobotics  #humanoid",
+  "ch": "XRoboHub",
+  "k": "other"
+ },
+ "nyu-mabel": {
+  "i": "PIWfLTpxSDI",
+  "t": "MABEL: an open-source mobile bimanual robot",
+  "ch": "Jerry Chéng",
+  "k": "other"
+ },
+ "oversonic-robee-f": {
+  "i": "DJI0qUxzke0",
+  "t": "RoBee's Applications_2025",
+  "ch": "Oversonic",
+  "k": "official"
+ },
+ "oversonic-robee-m": {
+  "i": "DJI0qUxzke0",
+  "t": "RoBee's Applications_2025",
+  "ch": "Oversonic",
+  "k": "official"
+ },
+ "oversonic-robee-r": {
+  "i": "DJI0qUxzke0",
+  "t": "RoBee's Applications_2025",
+  "ch": "Oversonic",
+  "k": "official"
+ },
+ "pal-reem-a": {
+  "i": "F5S7AMXQIwk",
+  "t": "Humanoid robot walking at Wired Nextfest",
+  "ch": "Davide Faconti",
+  "k": "other"
+ },
+ "pal-reem-b": {
+  "i": "av5ujJAyATE",
+  "t": "History of Robotics Video & The Introduction of Reem B",
+  "ch": "PALTechnology",
+  "k": "official"
+ },
+ "pal-reem-h1": {
+  "i": "ICbc8JrP-Wk",
+  "t": "REEM-H1",
+  "ch": "Plastic Pals",
+  "k": "press"
+ },
+ "pal-reem": {
+  "i": "17kKgEGIozw",
+  "t": "REEM - Humanoid Service Robot - PAL Robotics",
+  "ch": "PALRobotics",
+  "k": "official"
+ },
+ "pal-reemc": {
+  "i": "4HZIDpNSKyc",
+  "t": "Introducing REEM-C",
+  "ch": "PALRobotics",
+  "k": "official"
+ },
+ "pal-talos": {
+  "i": "SxdNvP2jKcc",
+  "t": "TALOS: High Performance humanoid robot",
+  "ch": "PALRobotics",
+  "k": "official"
+ },
+ "pal-ari": {
+  "i": "ii2f4LUxqJ8",
+  "t": "PAL Robotics - Social Robot ARI",
+  "ch": "PALRobotics",
+  "k": "official"
+ },
+ "pal-kangaroo": {
+  "i": "TU9q6j8KJGU",
+  "t": "PAL Robotics | KANGAROO Free Walking Demo",
+  "ch": "PALRobotics",
+  "k": "official"
+ },
+ "pal-kangaroo-pro": {
+  "i": "G7riD4yb1tg",
+  "t": "PAL Robotics | Kangaroo Pro",
+  "ch": "PALRobotics",
+  "k": "official"
+ },
+ "persona-ai-gen1": {
+  "i": "JAUG9-Hs2Ek",
+  "t": "Persona AI's Robot Welder",
+  "ch": "Chris Madden",
+  "k": "other"
+ },
+ "persona-ai-gen3": {
+  "i": "JAUG9-Hs2Ek",
+  "t": "Persona AI's Robot Welder",
+  "ch": "Chris Madden",
+  "k": "other"
+ },
+ "pndbotics-adam-lite": {
+  "i": "mubn2NR4eTE",
+  "t": "PNDbotics showcases its humanoid robot Adam series at the WRC World Robot Conference.",
+  "ch": "PNDbotics",
+  "k": "official"
+ },
+ "pndbotics-adam-sp": {
+  "i": "OBR6DncstbM",
+  "t": "PNDbotics Adam Robot: Stair Climbing",
+  "ch": "PNDbotics",
+  "k": "official"
+ },
+ "pndbotics-adam-u": {
+  "i": "FyakN3I-WFc",
+  "t": "Adam-U, an integrated platform specifically designed for data collection and operation training.",
+  "ch": "PNDbotics",
+  "k": "official"
+ },
+ "pndbotics-adam-u-ultra": {
+  "i": "JyPiC0aArPg",
+  "t": "Adam-U Ultra Launch: Smarter VLA, Seamless Out-of-the-Box Experience",
+  "ch": "PNDbotics",
+  "k": "official"
+ },
+ "pndbotics-adam": {
+  "i": "OBR6DncstbM",
+  "t": "PNDbotics Adam Robot: Stair Climbing",
+  "ch": "PNDbotics",
+  "k": "official"
+ },
+ "promobot-robo-c2": {
+  "i": "PXO0QGdC5AI",
+  "t": "Humanoid Robot Robo-C | Promobot",
+  "ch": "Promobot",
+  "k": "official"
+ },
+ "pudu-d7": {
+  "i": "CbA9wA9etGA",
+  "t": "PUDU D7 - The First-Generation Semi-Humanoid Robot by Pudu Robotics",
+  "ch": "Pudu Robotics",
+  "k": "official"
+ },
+ "pudu-flashbot-arm": {
+  "i": "WvhUxlcuZAI",
+  "t": "Introducing FlashBot Arm: Semi-Humanoid Embodied AI Service Robot | Pudu Robotics",
+  "ch": "Pudu Robotics",
+  "k": "official"
+ },
+ "rainbow-hubo-legacy": {
+  "i": "Y0P_Z6pFBNg",
+  "t": "HUBO 2 is a shiny show-off",
+  "ch": "Plastic Pals",
+  "k": "other"
+ },
+ "rainbow-rb-y1": {
+  "i": "JAlZ3QpPgIU",
+  "t": "Rainbow Robotics Wheeled Humanoid #RB-Y1 Product Introduction",
+  "ch": "레인보우로보틱스 (Rainbow Robotics)",
+  "k": "official"
+ },
+ "rainbow-rb-y1-mecanum": {
+  "i": "JAlZ3QpPgIU",
+  "t": "Rainbow Robotics Wheeled Humanoid #RB-Y1 Product Introduction",
+  "ch": "레인보우로보틱스 (Rainbow Robotics)",
+  "k": "official"
+ },
+ "rainbow-rb-y2": {
+  "i": "JAlZ3QpPgIU",
+  "t": "Rainbow Robotics Wheeled Humanoid #RB-Y1 Product Introduction",
+  "ch": "레인보우로보틱스 (Rainbow Robotics)",
+  "k": "official"
+ },
+ "realbotix-series1-fullbody": {
+  "i": "2HQ84TVcbMw",
+  "t": "Meet the Realbotix Robots: Less Robot, More Human",
+  "ch": "CNET",
+  "k": "press"
+ },
+ "realbotix-f-series": {
+  "i": "2HQ84TVcbMw",
+  "t": "Meet the Realbotix Robots: Less Robot, More Human",
+  "ch": "CNET",
+  "k": "press"
+ },
+ "reflex-wheeled-humanoid-gen2": {
+  "i": "ibaSW2xsIHs",
+  "t": "Reflex Robotics at MODEX 2024",
+  "ch": "Reflex Robotics",
+  "k": "official"
+ },
+ "richtech-dex": {
+  "i": "c7K3UgKBB-Y",
+  "t": "DEX Industrial Humanoid Robot | Dual-Arm Automation for Manufacturing & Logistics",
+  "ch": "Robotmall Official",
+  "k": "other"
+ },
+ "roboparty-roboto-origin": {
+  "i": "gxdKXrVlO9g",
+  "t": "ROBOTO Origin: Fully Open-Source Bipedal Humanoid Robot",
+  "ch": "RoboParty",
+  "k": "official"
+ },
+ "roboparty-rp1": {
+  "i": "xa6PkV6-Xsw",
+  "t": "RP1 Official Launch | RoboParty’s Fully Open-Source Humanoid Robotics Platform",
+  "ch": "RoboParty",
+  "k": "official"
+ },
+ "roboparty-rp1-pro": {
+  "i": "xa6PkV6-Xsw",
+  "t": "RP1 Official Launch | RoboParty’s Fully Open-Source Humanoid Robotics Platform",
+  "ch": "RoboParty",
+  "k": "official"
+ },
+ "robotera-l7": {
+  "i": "C-Dc21g_Ss8",
+  "t": "RobotEra unveils full-size bipedal humanoid robot L7, capable of dancing and folding clothes",
+  "ch": "NEWS NBD",
+  "k": "press"
+ },
+ "robotera-q5": {
+  "i": "BBoyMgeuWvI",
+  "t": "ROBOTERA Q5 sends its best wishes! Happy Teachers’ Day to all the teachers!",
+  "ch": "ROBOTERA",
+  "k": "official"
+ },
+ "robotera-star1": {
+  "i": "yNWYG9WYaBI",
+  "t": "Robot Era STAR1 debuts to support 2024 Xi'an Marathon",
+  "ch": "ROBOTERA",
+  "k": "official"
+ },
+ "robotis-ai-worker-ffw-bg2": {
+  "i": "DX7DEf9s3Eg",
+  "t": "\"ROBOTIS AI Worker Demo Showcase\" - 로보티즈 AI Worker 데모 시연 영상",
+  "ch": "로보티V  l  ROBOTV  l  ROBOTIS  l  로보티브이  l  로보티즈",
+  "k": "official"
+ },
+ "robotis-ai-worker-ffw-sg2": {
+  "i": "KS2cN4Fi4do",
+  "t": "AI Worker Teleoperation by 칸쵸 Moving a Pringles Can with the LG2 Leader ROBOTIS FFW SG2",
+  "ch": "hooney_skywalker",
+  "k": "other"
+ },
+ "robotis-ai-sapiens-k0": {
+  "i": "eFRftVHCwUs",
+  "t": "ROBOTIS HUMANOID AI Sapiens",
+  "ch": "ROBOTIS",
+  "k": "official"
+ },
+ "robotis-ai-sapiens-k1": {
+  "i": "_uav5s18CwQ",
+  "t": "AI Sapiens #6: OH! GYM! Students Bring Humanoid Motions from Simulation to Reality",
+  "ch": "ROBOTIS OpenSourceTeam",
+  "k": "official"
+ },
+ "robotis-op3": {
+  "i": "HqZa0LVjk2Y",
+  "t": "[ROBOTIS OP3] 두발로 걷는 로봇(ROBOT) 휴머노이드",
+  "ch": "ROBOTIS",
+  "k": "official"
+ },
+ "robros-igris-c": {
+  "i": "6_XhYzpBfsU",
+  "t": "IGRIS-C | A Humanoid Platform for Physical AI",
+  "ch": "ROBROS",
+  "k": "official"
+ },
+ "sanctuary-phoenix-gen6": {
+  "i": "Q10A8Zkfd_M",
+  "t": "Sanctuary AI Unveils General Purpose Humanoid Robot",
+  "ch": "Global Update",
+  "k": "other"
+ },
+ "sanctuary-phoenix-gen7": {
+  "i": "-HizP4UQvug",
+  "t": "Sanctuary AI Unveils the Next Generation of AI Robotics",
+  "ch": "Sanctuary AI",
+  "k": "official"
+ },
+ "sanctuary-phoenix-gen8": {
+  "i": "Q10A8Zkfd_M",
+  "t": "Sanctuary AI Unveils General Purpose Humanoid Robot",
+  "ch": "Global Update",
+  "k": "other"
+ },
+ "sber-green": {
+  "i": "Jn_4e_1Z9wc",
+  "t": "Sberbank Unveils 'Green' Humanoid Robot in Moscow, Dances for Putin | WION",
+  "ch": "WION",
+  "k": "press"
+ },
+ "sber-green-2": {
+  "i": "Jn_4e_1Z9wc",
+  "t": "Sberbank Unveils 'Green' Humanoid Robot in Moscow, Dances for Putin | WION",
+  "ch": "WION",
+  "k": "press"
+ },
+ "sber-yuni": {
+  "i": "Vy_KRti94Io",
+  "t": "Yuni Humanoid Robot Ice Skating | Sber’s 1,440° Spin Claim and Physical AI",
+  "ch": "techniahqrobot",
+  "k": "other"
+ },
+ "shanghai-qinglong": {
+  "i": "ilwG5zkNOz8",
+  "t": "China's Qinglong humanoid robot wows WAIC 2024 with running, jumping, and dexterous hands",
+  "ch": "ShanghaiEye魔都眼",
+  "k": "press"
+ },
+ "sharpa-north": {
+  "i": "2j63rnhsFPQ",
+  "t": "Sharpa North Fully Autonomous Ping Pong Rallies With Humans at CES 2026",
+  "ch": "Sharpa",
+  "k": "official"
+ },
+ "softbank-pepper-gen1": {
+  "i": "lqlyxg1-gE0",
+  "t": "Meet Pepper, the Friendly Humanoid Robot",
+  "ch": "IEEE Spectrum",
+  "k": "press"
+ },
+ "softbank-pepper-plus": {
+  "i": "88mU2RUAQIw",
+  "t": "AI接客ロボット「Pepper+」｜集客・接客・販促を支援するAI接客エージェント",
+  "ch": "ソフトバンクロボティクス(SoftBank Robotics)",
+  "k": "official"
+ },
+ "spirit-moz0": {
+  "i": "WjO5u6pZP4Y",
+  "t": "What if Your Assistant Was a Humanoid Robot? | Spirit AI’s Moz1",
+  "ch": "Spirit AI",
+  "k": "official"
+ },
+ "spirit-moz1": {
+  "i": "WjO5u6pZP4Y",
+  "t": "What if Your Assistant Was a Humanoid Robot? | Spirit AI’s Moz1",
+  "ch": "Spirit AI",
+  "k": "official"
+ },
+ "sunday-memo-beta": {
+  "i": "ERH-tMUHV1E",
+  "t": "Introducing Memo, from Sunday",
+  "ch": "Sunday Robotics",
+  "k": "official"
+ },
+ "syntheva-synthia": {
+  "i": "xKOH8TngKsU",
+  "t": "Offline humanoid robot Synthia: first-generation demo (SNT-01A, 2024)",
+  "ch": "Syntheva",
+  "k": "official"
+ },
+ "techman-tm-xplore-i": {
+  "i": "vL5EVyVJ-LA",
+  "t": "V1A095EN Humanoid Robot - TM Xplore I",
+  "ch": "Techman Robot",
+  "k": "official"
+ },
+ "tencent-xiao-liu": {
+  "i": "Y5-CzEAqzsM",
+  "t": "Tencent's Xiao Liu: The Humanoid Robot That Gives Professional Massages",
+  "ch": "Zoom Vantage",
+  "k": "other"
+ },
+ "tesla-tesla-bot-concept-2021": {
+  "i": "p_ubwnA9428",
+  "t": "Watch Elon Musk announce Tesla Bot in 10 minutes",
+  "ch": "CNET",
+  "k": "press"
+ },
+ "tesla-optimus-bumblebee-2022": {
+  "i": "g4xerDP75tU",
+  "t": "Elon Musk's robot 'Optimus' walks across stage | USA TODAY",
+  "ch": "USA TODAY",
+  "k": "press"
+ },
+ "tesla-optimus-gen1-2023": {
+  "i": "KW3iRzXs940",
+  "t": "Elon Musk Reveals New Optimus Robot Video! (2023 Tesla Shareholder Meeting)",
+  "ch": "CNET Highlights",
+  "k": "press"
+ },
+ "tesla-optimus-gen2-2023": {
+  "i": "cpraXaw7dyc",
+  "t": "Optimus - Gen 2 | Tesla",
+  "ch": "Tesla",
+  "k": "official"
+ },
+ "tesla-optimus-gen2-22dof-hand-2024": {
+  "i": "bTyidDR_qgo",
+  "t": "Tesla Next-Gen Tesla Bot (Optimus) Hand with 22 Degrees of Freedom #teslaoptimus",
+  "ch": "Gear Musk",
+  "k": "other"
+ },
+ "tesla-optimus-v2-5-2025": {
+  "i": "pu90qS_rGQk",
+  "t": "Tesla Optimus v2.5 Shows Kung Fu Skills — And It’s Terrifyingly Real!",
+  "ch": "The Best Picked",
+  "k": "other"
+ },
+ "tokyo-robotics-torobo-humanoid": {
+  "i": "Qv2bVnABMv0",
+  "t": "Language Conditioned Autonomous Pick-and-Place Demonstration by Humanoid Robot Torobo",
+  "ch": "Tokyo Robotics",
+  "k": "official"
+ },
+ "ubtech-walker-2018-2019": {
+  "i": "lWdcyWwQ4R0",
+  "t": "CES 2019: UBTECH Walker Demo",
+  "ch": "UBTECH Robotics",
+  "k": "official"
+ },
+ "ubtech-walker-x": {
+  "i": "akyhaNtPlWk",
+  "t": "Walker X at WAIC 2021",
+  "ch": "UBTECH Robotics",
+  "k": "official"
+ },
+ "ubtech-walker-c1": {
+  "i": "xQcSzHbYjtI",
+  "t": "UBTECH Walker C1: When humanoid robot meets elegance",
+  "ch": "UBTECH Robotics",
+  "k": "official"
+ },
+ "ubtech-walker-s2": {
+  "i": "TNryO2uasws",
+  "t": "Meet UBTECH New-Gen of Industrial Humanoid Robot——Walker S2",
+  "ch": "UBTECH Robotics",
+  "k": "official"
+ },
+ "ubtech-cruzr-s2": {
+  "i": "wc1UpmxkCwA",
+  "t": "UBTECH Debuts Five Humanoid Robots at #WRC2025: Swarm Intelligence Reshapes New Productive Forces!",
+  "ch": "UBTECH Robotics",
+  "k": "official"
+ },
+ "ubtech-u1-lite": {
+  "i": "8K2TeYVUTNY",
+  "t": "UBTECH U1 Pro Humanoid Robot Is Shockingly Real",
+  "ch": "DPCcars",
+  "k": "press"
+ },
+ "ubtech-u1-pro": {
+  "i": "8K2TeYVUTNY",
+  "t": "UBTECH U1 Pro Humanoid Robot Is Shockingly Real",
+  "ch": "DPCcars",
+  "k": "press"
+ },
+ "ubtech-u1-ultra": {
+  "i": "atMZreVWzYg",
+  "t": "Meet the UBTECH U1 Ultra Bionic Humanoid Robot",
+  "ch": "DPCcars",
+  "k": "press"
+ },
+ "ubtech-walker-s3": {
+  "i": "H_Wx7mvK_LM",
+  "t": "Meet Walker S3 — UBTECH’s new-generation humanoid robot.",
+  "ch": "UBTECH Robotics",
+  "k": "official"
+ },
+ "ubtech-cruzr-y1": {
+  "i": "jV_yEoMFTys",
+  "t": "【中国】UBTECH Robotics【Cruzr Y1】",
+  "ch": "世界のロボット企業ch",
+  "k": "other"
+ },
+ "ubtech-walker-s-lite": {
+  "i": "MCbGeC-kuBM",
+  "t": "UBTECH Humanoid Robot Walker S Lite: Working in Zeekr Intelligent Factory",
+  "ch": "UBTECH Robotics",
+  "k": "official"
+ },
+ "ubtech-walker-s1": {
+  "i": "UBbk18oZbTc",
+  "t": "Introducing UBTECH Humanoid Robot Walker S1: meet the generalization needs in industrial scenarios",
+  "ch": "UBTECH Robotics",
+  "k": "official"
+ },
+ "uma-northstar-v0": {
+  "i": "iM-TPWsGVfc",
+  "t": "Paris Based UMA Robotics Unveils Bipedal Humanoid Prototype After Just 9 Months",
+  "ch": "AIBot Hub ",
+  "k": "other"
+ },
+ "unitree-h1": {
+  "i": "83ShvgtyFAg",
+  "t": "Unitree H1 Breaking humanoid robot speed world record [full-size humanoid] Evolution V3.0",
+  "ch": "Unitree Robotics",
+  "k": "official"
+ },
+ "unitree-g1-base": {
+  "i": "Nkh6RUocD8c",
+  "t": "Movement creates intelligence - Unitree's G1 humanoid robot nails the world's first kip-up!😘",
+  "ch": "Unitree Robotics",
+  "k": "official"
+ },
+ "unitree-r1": {
+  "i": "mTMYfVD4zCw",
+  "t": "Unitree R1 | Price from $4,900, Ready Stock",
+  "ch": "Unitree Robotics",
+  "k": "official"
+ },
+ "unitree-h2": {
+  "i": "eUdBIFkMh-M",
+  "t": "Unitree Introducing | Unitree H2 Destiny Awakening!🥳",
+  "ch": "Unitree Robotics",
+  "k": "official"
+ },
+ "unitree-g1d-flagship": {
+  "i": "0hJoa4oQSjM",
+  "t": "Unitree G1-D: Teleoperation and Robot Data Collection Demo",
+  "ch": "RobotLAB Inc.",
+  "k": "other"
+ },
+ "unitree-g1d-standard": {
+  "i": "0hJoa4oQSjM",
+  "t": "Unitree G1-D: Teleoperation and Robot Data Collection Demo",
+  "ch": "RobotLAB Inc.",
+  "k": "other"
+ },
+ "unitree-r1-air": {
+  "i": "mTMYfVD4zCw",
+  "t": "Unitree R1 | Price from $4,900, Ready Stock",
+  "ch": "Unitree Robotics",
+  "k": "official"
+ },
+ "unitree-h2-plus": {
+  "i": "Rr9bzZmip-U",
+  "t": "Unitree H2 Plus with NVIDIA GR00T: The Most Powerful Open Humanoid Robot Yet",
+  "ch": "Zoom Vantage",
+  "k": "other"
+ },
+ "unitree-super-human": {
+  "i": "O7OkiZfIlS4",
+  "t": "Unitree New Robot Preview: “Superman” Breaking the Limits of Humanity",
+  "ch": "Unitree Robotics",
+  "k": "official"
+ },
+ "unitree-h2x": {
+  "i": "Y3zb4o47yqA",
+  "t": "Unitree Introducing: H2-X Kung Fu Legend Guardian",
+  "ch": "Unitree Robotics",
+  "k": "official"
+ },
+ "unitree-g1-plus": {
+  "i": "iVJ71M7pjoY",
+  "t": "Unitree Reveals the New G1+ Kung Fu Robot",
+  "ch": "NextGen Humanoids",
+  "k": "other"
+ },
+ "unitree-g1-boxing": {
+  "i": "3s26bmQbf1c",
+  "t": "This AI Robot Fights Like a Human? Unitree G1’s INSANE IRON FIST KING Upgrade!",
+  "ch": "TechnologyX AI",
+  "k": "other"
+ },
+ "unitree-g1-comp": {
+  "i": "M0KrTumJBFc",
+  "t": "Humanoid Soccer Demonstration by Unitree G1 | RoboCup League Partner",
+  "ch": "RCAP Academy",
+  "k": "other"
+ },
+ "unitree-h1-2": {
+  "i": "W803Plrfrdo",
+  "t": "Unitree H1-2 sim-to-real",
+  "ch": "Jensen Lavering",
+  "k": "other"
+ },
+ "unitree-h2d-flagship": {
+  "i": "o5ecYDgd-Aw",
+  "t": "Unitree H2-D Wheeled Robot: Adjustable Height and Reach Animation",
+  "ch": "RobotLAB Inc.",
+  "k": "other"
+ },
+ "unitree-h2d-standard": {
+  "i": "o5ecYDgd-Aw",
+  "t": "Unitree H2-D Wheeled Robot: Adjustable Height and Reach Animation",
+  "ch": "RobotLAB Inc.",
+  "k": "other"
+ },
+ "cast-surena-i": {
+  "i": "4bE9LyELTRs",
+  "t": "Iran's Humanoid Robot Surena 2 Walking",
+  "ch": "IEEE Spectrum",
+  "k": "press"
+ },
+ "cast-surena-ii": {
+  "i": "4bE9LyELTRs",
+  "t": "Iran's Humanoid Robot Surena 2 Walking",
+  "ch": "IEEE Spectrum",
+  "k": "press"
+ },
+ "cast-surena-iii": {
+  "i": "mR5IThJslkY",
+  "t": "Iran Demonstrates Humanoid Robot Surena III",
+  "ch": "IEEE Spectrum",
+  "k": "press"
+ },
+ "cast-surena-mini": {
+  "i": "U71STMsbwo8",
+  "t": "Meet Surena Mini, Iran's New Humanoid Robot",
+  "ch": "IEEE Spectrum",
+  "k": "press"
+ },
+ "cast-surena-iv": {
+  "i": "9TzeUk9jyw0",
+  "t": "Surena 4 (Surena IV - Iranian Humanoid Robot - 2019)",
+  "ch": "CAST, University of Tehran",
+  "k": "official"
+ },
+ "cast-surena-v": {
+  "i": "4bE9LyELTRs",
+  "t": "Iran's Humanoid Robot Surena 2 Walking",
+  "ch": "IEEE Spectrum",
+  "k": "press"
+ },
+ "unix-wanda-2": {
+  "i": "TgWpFgj7F-I",
+  "t": "Wanda 2.0, UniX Al's second-generation full-size humanoid robot",
+  "ch": "UniX AI",
+  "k": "official"
+ },
+ "unix-panther": {
+  "i": "d_mR9s73gLM",
+  "t": "UniX AI Panther: A Fully Autonomous Facility Patrol Robot for Diverse Scenarios",
+  "ch": "UniX AI",
+  "k": "official"
+ },
+ "vindynamics-dyno": {
+  "i": "SOH8KTbZAqM",
+  "t": "Vietnam’s First Humanoid Robot Dyno Is Here! | Robot News with RoboPhil",
+  "ch": "RoboPhil",
+  "k": "other"
+ },
+ "vinmotion-motion-2": {
+  "i": "V_XIjoSKxd0",
+  "t": "Introducing Motion 2",
+  "ch": "VinMotion",
+  "k": "official"
+ },
+ "vinmotion-motion-1": {
+  "i": "W3m3hgL6p_c",
+  "t": "Introducing Motion 1",
+  "ch": "VinMotion",
+  "k": "official"
+ },
+ "vinrobotics-vr-h3": {
+  "i": "AIRifsVKtyc",
+  "t": "VinRobotics Humanoid Robots Reaching Human-Level Walking Speed (12/2025)",
+  "ch": "VinRobotics",
+  "k": "official"
+ },
+ "walden-robot": {
+  "i": "fewvZrckA5c",
+  "t": "Walden Robotics: General-purpose robots that continuously learn & improve while performing real work",
+  "ch": "Walden Robotics",
+  "k": "official"
+ },
+ "wandercraft-calvin-40": {
+  "i": "YddS-aI097Q",
+  "t": "Introducing Calvin-40",
+  "ch": "Wandercraft",
+  "k": "official"
+ },
+ "weave-isaac-0": {
+  "i": "KhImSR8GuCE",
+  "t": "Announcing Isaac 0",
+  "ch": "Weave Robotics",
+  "k": "official"
+ },
+ "weave-isaac-1": {
+  "i": "m7pZr90BQw4",
+  "t": "Launching Isaac 1: our most capable home robot",
+  "ch": "Weave Robotics",
+  "k": "official"
+ },
+ "wirobotics-allex-upper-body": {
+  "i": "qT2UZ3oN4xI",
+  "t": "[WIRobotics] ALLEX | Human-Level Dexterity, First Look",
+  "ch": "WIRobotics",
+  "k": "official"
+ },
+ "wirobotics-mobile-allex": {
+  "i": "qT2UZ3oN4xI",
+  "t": "[WIRobotics] ALLEX | Human-Level Dexterity, First Look",
+  "ch": "WIRobotics",
+  "k": "official"
+ },
+ "xsquare-quanta-x1-pro": {
+  "i": "g-T-LtfEW5A",
+  "t": "X Square Robot  Quanta X1 Pro",
+  "ch": "X Square Robot Overseas Markets",
+  "k": "official"
+ },
+ "xsquare-quanta-x2": {
+  "i": "R02BCH3lyus",
+  "t": "Quanta X2 | A New Era of Physical Intelligence",
+  "ch": "X Square Robot",
+  "k": "official"
+ },
+ "xiaomi-cyberone-2022": {
+  "i": "CJhneBJIfOk",
+  "t": "Meet our friend CyberOne",
+  "ch": "Xiaomi",
+  "k": "official"
+ },
+ "xiaomi-cyberone-v2": {
+  "i": "3IdLLXNovFs",
+  "t": "Xiaomi CyberOne V2 Just Became a Florist… Completely Alone (WRC 2026)",
+  "ch": "OTOFOOTAGE",
+  "k": "other"
+ },
+ "xiaomi-tieda-2026": {
+  "i": "V_X7Wh08HJg",
+  "t": "Xiaomi Humanoid Robot Now Builds Cars With 98% Accuracy",
+  "ch": "DPCcars",
+  "k": "other"
+ },
+ "xpeng-iron-gen1-2024": {
+  "i": "cpX8rdHPwXg",
+  "t": "XPENG Humanoid Robot IRON at Auto Shanghai 2025",
+  "ch": "XPENG",
+  "k": "official"
+ },
+ "xpeng-iron-2025-prototype": {
+  "i": "6M6B2W8eqUU",
+  "t": "IRON Is Going Mass Production — From Vision to Reality",
+  "ch": "XPENG",
+  "k": "official"
+ },
+ "xpeng-iron-2026-production": {
+  "i": "9EvW9B72vT8",
+  "t": "XPENG IRON：ONE YEAR ON",
+  "ch": "XPENG",
+  "k": "official"
+ },
+ "xyz-deux": {
+  "i": "tqhQTiX0NPw",
+  "t": "일상 속 휴머노이드의 시작｜EVERYDAY HUMANOID, DEUX",
+  "ch": "XYZ(엑스와이지)",
+  "k": "official"
+ },
+ "zeroth-jupiter": {
+  "i": "1iHI1RMmnL0",
+  "t": "Zeroth Jupiter roadmap at #ces2026 from compact M1 companion to full-size teleop/autonomous humanoid",
+  "ch": "Charbax",
+  "k": "other"
+ },
+ "zeroth-m1": {
+  "i": "zrpcDJjNnBk",
+  "t": "Zeroth M1, a compact humanoid companion robot displayed at IFA 2026.",
+  "ch": "Cybernews",
+  "k": "press"
+ },
+ "zhejiang-navigator-2": {
+  "i": "yofozLEbf-A",
+  "t": "NAVIAI Navigator 2: The Future of Humanoid Robots",
+  "ch": "Zoom Vantage",
+  "k": "other"
+ },
+ "zhejiang-naviai-i3": {
+  "i": "LtPzJAeCr_o",
+  "t": "Making its debut! The NAVIAI-I3 Intelligent Mechanical Guardian",
+  "ch": "Zhejiang Humanoid",
+  "k": "official"
+ },
+ "zhejiang-naviai-i2": {
+  "i": "nvid2Bo1W6I",
+  "t": "NAVIAI Goes Global: China’s Humanoid Robot Debuts in Türkiye",
+  "ch": "Zhejiang Humanoid",
+  "k": "official"
+ },
+ "zhejiang-naviai-wa2": {
+  "i": "tQm9tPafX5Q",
+  "t": "NAVIAI-WA1/WA2 Wheeled Humanoid Robot | Trustworthy and Collaborative Intelligent Partners",
+  "ch": "IPLUSMOBOT",
+  "k": "other"
+ }
+}

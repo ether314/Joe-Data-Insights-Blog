@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/Link";
 import { PostCard } from "@/components/PostCard";
 import { getPostsByCategory } from "@/lib/posts";
 import { CATEGORIES, categorySlug, slugToCategory } from "@/types/post";
@@ -62,6 +62,7 @@ export default async function CategoryPage({ params }: PageProps) {
           </p>
         ) : (
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            <h2 className="sr-only">{category} articles</h2>
             {posts.map((post) => (
               <PostCard key={post.id} post={post} />
             ))}

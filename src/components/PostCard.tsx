@@ -1,57 +1,11 @@
-import Link from "next/link";
-import type { Post } from "@/types/post";
+import Link from "@/components/Link";
+import type { PostCardData } from "@/types/post";
 import { formatPostDate } from "@/lib/utils";
 import { PostImage } from "./PostImage";
-import { RefugeeHostingBurdenThumbnail } from "./visualizations/RefugeeHostingBurdenThumbnail";
 
 interface PostCardProps {
-  post: Post;
+  post: PostCardData;
   variant?: "default" | "compact" | "featured";
-}
-
-function PostThumbnail({
-  post,
-  className,
-  sizes,
-  priority,
-}: {
-  post: Post;
-  className?: string;
-  sizes?: string;
-  priority?: boolean;
-}) {
-  const useHeroImage =
-    post.imageUrl.endsWith(".png") ||
-    post.imageUrl.endsWith(".jpg") ||
-    post.imageUrl.endsWith(".jpeg") ||
-    post.imageUrl.endsWith(".webp");
-
-  if (useHeroImage) {
-    return (
-      <PostImage
-        src={post.imageUrl}
-        alt={post.imageAlt}
-        fill
-        className={className}
-        sizes={sizes}
-        priority={priority}
-      />
-    );
-  }
-
-  if (post.visualization === "refugee-hosting-burden") {
-    return <RefugeeHostingBurdenThumbnail />;
-  }
-  return (
-    <PostImage
-      src={post.imageUrl}
-      alt={post.imageAlt}
-      fill
-      className={className}
-      sizes={sizes}
-      priority={priority}
-    />
-  );
 }
 
 export function PostCard({ post, variant = "default" }: PostCardProps) {
@@ -62,10 +16,12 @@ export function PostCard({ post, variant = "default" }: PostCardProps) {
         className="group relative flex h-full min-h-[320px] flex-col overflow-hidden rounded-2xl bg-slate-900 shadow-xl transition hover:shadow-2xl hover:-translate-y-1"
       >
         <div className="relative aspect-[16/10] flex-1 overflow-hidden">
-          <PostThumbnail
-            post={post}
+          <PostImage
+            src={post.imageUrl}
+            alt={post.imageAlt}
+            fill
             className="object-cover transition duration-500 group-hover:scale-105"
-            sizes="(max-width: 768px) 100vw, 33vw"
+            sizes="(max-width: 767px) calc(100vw - 42px), (max-width: 1279px) 33vw, 426px"
             priority
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent" />
@@ -91,15 +47,15 @@ export function PostCard({ post, variant = "default" }: PostCardProps) {
         className="group flex gap-4 border-b border-slate-100 py-4 transition hover:bg-slate-50"
       >
         <div className="relative h-16 w-24 shrink-0 overflow-hidden rounded-lg">
-          <PostThumbnail post={post} className="object-cover" sizes="96px" />
+          <PostImage src={post.imageUrl} alt={post.imageAlt} fill className="object-cover" sizes="96px" />
         </div>
         <div className="min-w-0 flex-1">
-          <span className="text-xs font-medium uppercase tracking-wide text-cyan-600">
+          <span className="text-xs font-medium uppercase tracking-wide text-cyan-700">
             {post.category}
           </span>
-          <h4 className="mt-0.5 line-clamp-2 text-sm font-semibold text-slate-900 group-hover:text-cyan-700">
+          <h3 className="mt-0.5 line-clamp-2 text-sm font-semibold text-slate-900 group-hover:text-cyan-700">
             {post.title}
-          </h4>
+          </h3>
           <p className="mt-1 text-xs text-slate-500">
             Theta Scribe · {formatPostDate(post.publishedAt)}
           </p>
@@ -114,14 +70,16 @@ export function PostCard({ post, variant = "default" }: PostCardProps) {
       className="group flex flex-col overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm transition hover:border-cyan-200 hover:shadow-md"
     >
       <div className="relative aspect-[16/10] overflow-hidden">
-        <PostThumbnail
-          post={post}
+        <PostImage
+          src={post.imageUrl}
+          alt={post.imageAlt}
+          fill
           className="object-cover transition duration-300 group-hover:scale-105"
-          sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+          sizes="(max-width: 639px) calc(100vw - 42px), (max-width: 1023px) 50vw, (max-width: 1279px) 33vw, 424px"
         />
       </div>
       <div className="flex flex-1 flex-col p-5">
-        <span className="mb-2 w-fit text-xs font-semibold uppercase tracking-wide text-cyan-600">
+        <span className="mb-2 w-fit text-xs font-semibold uppercase tracking-wide text-cyan-700">
           {post.category}
         </span>
         <h3 className="line-clamp-2 text-lg font-bold leading-snug text-slate-900 group-hover:text-cyan-800">
@@ -130,7 +88,7 @@ export function PostCard({ post, variant = "default" }: PostCardProps) {
         <p className="mt-2 line-clamp-2 flex-1 text-sm leading-relaxed text-slate-600">
           {post.excerpt}
         </p>
-        <p className="mt-3 text-xs font-medium text-slate-400">
+        <p className="mt-3 text-xs font-medium text-slate-500">
           Theta Scribe · {formatPostDate(post.publishedAt)}
         </p>
       </div>

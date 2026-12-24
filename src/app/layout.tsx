@@ -3,22 +3,11 @@ import { GoogleAnalytics } from "@/components/GoogleAnalytics";
 import { Header } from "@/components/Header";
 import { SiteJsonLd } from "@/components/JsonLd";
 import { ADSENSE_CLIENT } from "@/lib/adsense";
-import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site";
+import { SITE_DESCRIPTION, SITE_LOGO_PATH, SITE_NAME, SITE_URL } from "@/lib/site";
 import type { Metadata } from "next";
-import { Source_Sans_3, Source_Serif_4 } from "next/font/google";
+import { preload } from "react-dom";
+import "./fonts.css";
 import "./globals.css";
-
-const sourceSans = Source_Sans_3({
-  variable: "--font-sans",
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-});
-
-const sourceSerif = Source_Serif_4({
-  variable: "--font-serif",
-  subsets: ["latin"],
-  weight: ["400", "600", "700"],
-});
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -30,17 +19,16 @@ export const metadata: Metadata = {
   authors: [{ name: SITE_NAME, url: SITE_URL }],
   creator: SITE_NAME,
   publisher: SITE_NAME,
+  // "./" resolves to each page's own path; the site also answers on its firebaseapp.com twin.
+  alternates: { canonical: "./", types: { "application/rss+xml": "/feed.xml" } },
   openGraph: {
     type: "website",
     siteName: SITE_NAME,
     locale: "en_US",
-    url: SITE_URL,
+    url: "./",
+    images: [{ url: SITE_LOGO_PATH, width: 1024, height: 1024, alt: SITE_NAME }],
     title: `${SITE_NAME} | Research & Visual Analytics`,
     description: SITE_DESCRIPTION,
-  },
-  icons: {
-    icon: [{ url: "/images/theta-scribe-icon.png", sizes: "512x512", type: "image/png" }],
-    apple: "/images/theta-scribe-icon.png",
   },
   other: {
     "google-adsense-account": ADSENSE_CLIENT,
@@ -52,8 +40,12 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  // Order matters: scripts/sync-static-article-assets.mjs matches these by position.
+  for (const font of ["source-sans-3-latin", "source-serif-4-latin"]) {
+    preload(`/fonts/${font}.woff2`, { as: "font", type: "font/woff2", crossOrigin: "anonymous" });
+  }
   return (
-    <html lang="en" className={`${sourceSans.variable} ${sourceSerif.variable} h-full`}>
+    <html lang="en" className="h-full">
       <head>
         <script
           async
@@ -65,8 +57,17 @@ export default function RootLayout({
       <body className="flex min-h-full w-full flex-col bg-slate-50 font-sans text-slate-900 antialiased">
         <SiteJsonLd />
         <GoogleAnalytics />
+        {/* Hidden until a keyboard user tabs to it. */}
+        <a
+          href="#main"
+          className="sr-only focus:not-sr-only focus:absolute focus:left-3 focus:top-3 focus:z-50 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-slate-900 focus:shadow-lg"
+        >
+          Skip to content
+        </a>
         <Header />
-        <main className="w-full min-w-0 flex-1">{children}</main>
+        <main id="main" tabIndex={-1} className="w-full min-w-0 flex-1 focus:outline-none">
+          {children}
+        </main>
         <Footer />
       </body>
     </html>

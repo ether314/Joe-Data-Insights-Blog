@@ -22,7 +22,7 @@ When creating or updating a blog post, **always generate a beautiful hero/thumbn
 4. Record in `artifacts/backend-manifest.json`: `heroImage` and `heroImageUrl`.
 5. Style: Visual Capitalist–inspired — dark navy palette, cinematic data-viz aesthetic, bold and readable at card thumbnail size, no clutter or illegible micro-text.
 
-`PostCard` uses PNG/JPG/WebP heroes directly on listing cards; SVG-only posts fall back to chart thumbnails instead of a custom image.
+Every post needs a PNG or JPG hero. Listing cards and articles serve small WebP copies of it, made by `scripts/make-image-variants.mjs` before each build (git-ignored, do not commit them).
 
 ## Content diversity (conveyor + interactive)
 

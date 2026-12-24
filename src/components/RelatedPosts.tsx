@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import type { Post } from "@/types/post";
 import { formatPostDate } from "@/lib/utils";
 
@@ -67,13 +67,13 @@ export function RelatedPosts({
             href={`/blog/${post.slug}`}
             className="group block rounded-xl border border-slate-200 bg-white p-4 transition hover:border-cyan-200 hover:shadow-md"
           >
-            <span className="block text-[11px] font-semibold uppercase tracking-wide text-cyan-600">
+            <span className="block text-[11px] font-semibold uppercase tracking-wide text-cyan-700">
               {post.category}
             </span>
             <h3 className="mt-1.5 text-[0.9375rem] font-semibold leading-snug text-slate-900 group-hover:text-cyan-800">
               {post.title}
             </h3>
-            <p className="mt-2 text-xs text-slate-400">
+            <p className="mt-2 text-xs text-slate-500">
               {formatPostDate(post.publishedAt)}
             </p>
           </Link>
