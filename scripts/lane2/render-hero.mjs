@@ -52,6 +52,7 @@ const campaignData = await load("campaign-money");
 const ordersData = await load("executive-orders");
 const bondData = await load("savings-bonds");
 const gamblingData = await load("gambling");
+const auditData = await load("irs-audits");
 const driverData = await load("drivers");
 const ecommerceData = await load("ecommerce");
 const homeSizeData = await load("home-size");
@@ -608,7 +609,23 @@ const gamblingHero = () => {
   return frame("Gambling's Share of Spending", "Gambling as a percent of U.S. consumer spending, net of winnings", [["Other years", BLUE], ["2006 peak and latest", ORANGE]], bars + ends);
 };
 
+const auditHero = () => {
+  const rows = auditData.YEARS.filter((r) => r.year <= 2021);
+  const slot = WIDTH / rows.length;
+  const rate = (r) => (100 * r.classes.all.examined) / r.classes.all.filed;
+  const max = Math.max(...rows.map(rate));
+  const bars = rows.map((r, i) => {
+    const h = (rate(r) / max) * (BOTTOM - TOP - 50);
+    const marked = r.year === 2010 || r.year === 2019;
+    const tag = marked ? text(LEFT + i * slot + slot / 2, BOTTOM - h - 16, `${rate(r).toFixed(2)}%`, 32, ORANGE) : "";
+    return `<rect x="${LEFT + i * slot + 7}" y="${BOTTOM - h}" width="${slot - 14}" height="${h}" fill="${marked ? ORANGE : BLUE}"/>${tag}`;
+  }).join("");
+  const ends = text(LEFT + 36, BOTTOM + 44, rows[0].year, 24, MUTED) + text(LEFT + WIDTH - 36, BOTTOM + 44, rows.at(-1).year, 24, MUTED);
+  return frame("IRS Audit Rates Fell", "Share of individual returns examined, by tax year", [["Other years", BLUE], ["2010 and 2019", ORANGE]], bars + ends);
+};
+
 const HEROES = {
+  "economics-irs-audit-rate-fell-from-1-in-100-to-1-in-300": auditHero,
   "economics-gambling-share-of-consumer-spending-below-2006-peak": gamblingHero,
   "finance-i-bond-sales-jumped-sevenfold-in-november-2026": bondHero,
   "politics-executive-orders-slowed-sharply-in-2026": ordersHero,

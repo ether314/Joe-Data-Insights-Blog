@@ -166,4 +166,7 @@ NODE_OPTIONS="--import $PWD/scripts/lane2/use-system-chromium.mjs" node scripts/
 - Batch 40: gambling spending (BEA flat files, DGAMRC and its three parts). The latest-year
   lottery figure is an early estimate and is flagged in the post. www.cpsc.gov answered 403
   on 2026-12-24 (e-bike injury data); not retried.
+- Batch 41: IRS audit rates (Data Book examination coverage tables, www.irs.gov).
+- Per the lane manager on 2026-12-24: no new requests to bea.gov or federalregister.gov
+  until the user decides whether lane 3's refusals cover them.
 - Before each batch: merge `master` and read `docs/fact-check-log.md` (lane 3).
