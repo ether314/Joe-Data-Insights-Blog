@@ -1,10 +1,12 @@
 # What deploying current `master` would change
 
-December 24, 2026. Compares `79856ad` ("the live site's source as of 2026-11-17") with `master` at `b6436ff` (pull request 6 merged). The live site itself was not opened, so anything else put there after November 17 without being committed would also be lost.
+December 24, 2026. Compares `79856ad` ("the live site's source as of 2026-11-17") with `master` at `d95d378` (pull request 6 and lane 1's branch merged). The live site itself was not opened, so anything else put there after November 17 without being committed would also be lost.
 
 ## Lost unless you act first
 
-**`humanoid-robot-platforms-compared-2026`** is on the live site but not in the repository. Its page would stop existing. Lane 1's branch holds a backup of the built page, not its source. Commit the article, or decide to drop it, before deploying. See also `lane3-review-humanoid.md` (six errors) and `lane3-humanoid-corrected-copy.md`.
+**`humanoid-robot-platforms-compared-2026`** is on the live site but not in the repository. Its page would stop existing. `recovered/` holds a backup of the built page, not its source, and it is not published. Commit the article, or decide to drop it, before deploying. See also `lane3-review-humanoid.md` (six errors) and `lane3-humanoid-corrected-copy.md`.
+
+The public fact-check audit page is also gone; lane 1 records that you asked for that.
 
 ## Posts
 
@@ -45,9 +47,13 @@ All were fact-checked before the merge (`lane3-review-pr6.md`): Americans moving
 
 Sixty-six headlines have different figures. Some are newer data rather than errors; each post's own note says which changes were corrections.
 
+## Site changes from lane 1
+
+Smaller images and less JavaScript, fonts served from the site, an RSS feed at `/feed.xml`, accessibility and search-preview fixes, security headers, and Next.js 16.2.12. Nothing has been tried on Firebase itself. `lane-1-summary.md` lists the risks and what to check by eye after deploying.
+
 ## Other effects
 
 - The charts were rebuilt around current posts: 149 visualization files removed, 40 added, 140 changed.
 - Long search descriptions on older posts were shortened, and 13 withdrawal notices reworded.
-- On December 24, `b6436ff` built and passed the smoke test (196 chart posts) and the homepage checks.
-- Publishing is `npm run deploy:firebase`. Merging does not publish.
+- On December 24, a fresh install of `d95d378` built and passed the link and redirect check (273 pages, 7,771 internal links, 138 redirects), the smoke test (196 chart posts) and the homepage checks.
+- Run `npm ci` first. Publishing is `npm run deploy:firebase`; merging does not publish.
