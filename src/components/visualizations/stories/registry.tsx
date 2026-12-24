@@ -13,4 +13,5 @@ const loading = () => (
 
 export const STORY_VISUALIZATIONS: Record<string, ComponentType> = {
   "story-great-earthquakes": dynamic(() => import("./GreatEarthquakesDashboard"), { ssr: false, loading }),
+  "story-mauna-loa-co2": dynamic(() => import("./MaunaLoaCo2Dashboard"), { ssr: false, loading }),
 };
