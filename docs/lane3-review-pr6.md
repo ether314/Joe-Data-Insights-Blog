@@ -43,3 +43,18 @@ Sea ice period averages for 1979–1988 came out as 16.18 and 7.00 against the a
 ## Merge
 
 `6fc4ee4` already contains `master` at `714a519` and merges without conflicts. I did not run the build or the tests.
+
+## Fourteenth post: heat pumps in new houses (head 819f4af)
+
+Checked December 24, 2026. Read-only toward the pull request; not built or tested.
+
+**No wrong figures found.** `census.gov` was not requested: `data.census.gov` had refused a request that day, and the rule now covers other hosts of the same site. So nothing here is checked against the Bureau's own files.
+
+Matched against independent reporting of the Census tables ([The HVAC Brief](https://thehvacbrief.com/heat-pumps-in-new-homes/), and [NAHB](https://eyeonhousing.org/2026/12/hvac-in-new-construction-in-2025/) for context): 2025 heat pump 48% and furnace 49%; 2000, 2021 to 2024 national shares; electric 56% and gas 42%; the 1974 to 1985 and 2023 onward electric lead; all four regions in 2025 and the West and Midwest trends; fuel by equipment (77/23 and 91/9); apartments 52% heat pump, 78% electric and the four regional heat pump shares. The California code date matches the [Energy Commission page](https://www.energy.ca.gov/programs-and-topics/programs/building-energy-efficiency-standards/2022-building-energy-efficiency). The sums in the data file and the picture agree.
+
+**Not verified:** that the Census category counts only ducted central units (and so leaves out mini-splits); apartment furnace share and apartment and regional standard errors; several older table values (1985, 2010).
+
+**Two suggestions, neither a wrong figure:**
+
+1. "The rise was already visible in 2022" (West, 17% to 25%) reads more firmly than the post's own standard error of about 9 points for the West allows. Suggest "the figure was already higher in 2022, 25%, though that change is within the margin of error".
+2. NAHB reported on December 7 that heat pumps **overtook** forced air in 2025 (49% to 47% of homes **started**), and trade news repeated it. The post counts homes **completed** and does not mention this, and its "next headline" section says such claims usually mean equipment shipments. One sentence on starts versus completions would stop it looking contradicted.
