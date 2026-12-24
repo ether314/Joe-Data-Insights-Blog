@@ -10658,38 +10658,46 @@ UK government, Statistics on International Development, final UK aid spend [2025
   {
     id: "money-market-funds-deposits",
     slug: "money-market-funds-vs-deposits-2026",
-    title: "Charted: Money Funds and Bank Deposits Both Grew Into Mid-2026",
-    excerpt: "Money market funds rose 11.7% in the year to June 2026 and bank deposits excluding large time deposits rose 6.2%.",
-    content: `U.S. money market funds held **US$8.4 trillion** at the end of June 2026, 11.7% more than a year earlier. Bank deposits, leaving out large time deposits, averaged **US$16.22 trillion** that month, up 6.2%.
+    title: "Charted: Money Funds and Bank Deposits Both Grew in the Year to November 2026",
+    excerpt: "Money market funds rose 7.0% in the year to November 2026 and bank deposits excluding large time deposits rose 6.6%.",
+    content: `U.S. money market funds held **US$8.63 trillion** at the end of November 2026, 7.0% more than a year earlier. Bank deposits, leaving out large time deposits, averaged **US$16.58 trillion** that month, up 6.6%.
 
-So money was not simply leaving banks for funds: both grew, with funds growing faster.
+So money was not simply leaving banks for funds: both grew, with funds growing slightly faster. In the year to June 2026 the gap was wider: funds were up 11.7% and deposits 6.3%.
 
 ## Month by month
 
 | Month | Money market funds, US$ trillion | Bank deposits, US$ trillion | Funds' share of the two, % |
 | --- | ---: | ---: | ---: |
 | Jun 2025 | 7.52 | 15.27 | 33.0 |
-| Dec 2025 | 8.31 | 15.59 | 34.8 |
-| Jan 2026 | 8.24 | 15.66 | 34.5 |
-| Feb 2026 | 8.35 | 15.8 | 34.6 |
-| Mar 2026 | 8.25 | 15.91 | 34.1 |
-| Apr 2026 | 8.17 | 16.0 | 33.8 |
-| May 2026 | 8.4 | 16.12 | 34.3 |
-| Jun 2026 | 8.4 | 16.22 | 34.1 |
+| Nov 2025 | 8.06 | 15.55 | 34.1 |
+| Dec 2025 | 8.31 | 15.60 | 34.7 |
+| Jan 2026 | 8.24 | 15.67 | 34.5 |
+| Feb 2026 | 8.35 | 15.81 | 34.6 |
+| Mar 2026 | 8.25 | 15.92 | 34.1 |
+| Apr 2026 | 8.17 | 16.00 | 33.8 |
+| May 2026 | 8.40 | 16.13 | 34.2 |
+| Jun 2026 | 8.40 | 16.23 | 34.1 |
+| Jul 2026 | 8.41 | 16.23 | 34.1 |
+| Aug 2026 | 8.53 | 16.33 | 34.3 |
+| Sep 2026 | 8.40 | 16.39 | 33.9 |
+| Oct 2026 | 8.47 | 16.48 | 34.0 |
+| Nov 2026 | 8.63 | 16.58 | 34.2 |
 
 Fund totals are month-end figures and deposits are monthly averages, so the two are not measured on exactly the same days. Deposits cover banks chartered in the United States and are seasonally adjusted. The fund total comes from the Office of Financial Research and is larger than the widely quoted Investment Company Institute total, so the two should not be mixed.
 
 ## Sources
 
-[Office of Financial Research money market fund total](https://data.financialresearch.gov/v1/series/timeseries?mnemonic=MMF-MMF_TOT-M) and the [Federal Reserve's H.8 release of August 7, 2026](https://www.federalreserve.gov/releases/h8/20260807/).
+[Office of Financial Research money market fund total](https://data.financialresearch.gov/v1/series/timeseries?mnemonic=MMF-MMF_TOT-M) and the [Federal Reserve's H.8 release of December 18, 2026](https://www.federalreserve.gov/releases/h8/current/default.htm).
+
+**Updated December 24, 2026:** extended from June to November 2026. All deposit figures now follow the December 18 release.
 
 **Corrected December 23, 2026:** an earlier version said deposits had stalled near US$15 trillion, which was wrong, and compared yields we could not check.`,
     category: "Consumer Finance",
     themeId: "consumer-finance-markets",
-    imageUrl: "/images/consumer-finance-money-market-funds-vs-deposits-2026-v2-hero.png",
+    imageUrl: "/images/consumer-finance-money-market-funds-vs-deposits-2026-v3-hero.png",
     imageAlt: "Bar chart of money market fund assets and bank deposits",
     publishedAt: "2026-07-31T16:00:00Z",
-    updatedAt: "2026-12-23T00:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "money-market-funds-deposits",
   },
