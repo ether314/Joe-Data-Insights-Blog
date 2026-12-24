@@ -52,7 +52,7 @@ try {
     if (all.length - dated.length > 5) throw new Error(`${all.length - dated.length} unreadable dates in ${year}`);
     const months = Array(12).fill(0);
     const colors = { green: 0, blue: 0, unknown: 0, other: 0 };
-    const altitude = { low: 0, mid: 0, high: 0, unknown: 0 };
+    const altitude = { low: 0, mid: 0, high: 0, noAltitude: 0 };
     let injuryYes = 0;
     let injuryUnstated = 0;
     for (const r of dated) {
@@ -70,7 +70,7 @@ try {
       // Altitude is in feet, or a flight level (hundreds of feet) written like FL200.
       const level = /^FL?\s*(\d+)$/i.exec(r.D ?? "");
       const feet = /^\d+$/.test(r.D ?? "") ? Number(r.D) : level ? Number(level[1]) * 100 : null;
-      altitude[feet === null ? "unknown" : feet <= 3000 ? "low" : feet <= 10000 ? "mid" : "high"] += 1;
+      altitude[feet === null ? "noAltitude" : feet <= 3000 ? "low" : feet <= 10000 ? "mid" : "high"] += 1;
       const injury = (r.G ?? "").toLowerCase();
       if (injury.startsWith("yes")) injuryYes += 1;
       else if (!injury.startsWith("no")) injuryUnstated += 1;
@@ -79,7 +79,11 @@ try {
         states.set(state, (states.get(state) ?? 0) + 1);
       }
     }
-    YEARS.push({ year, reports: dated.length, months, ...colors, ...altitude, injuryYes, injuryUnstated });
+    const row = { year, reports: dated.length, months, ...colors, ...altitude, injuryYes, injuryUnstated };
+    // Both breakdowns must cover every report once; this catches one overwriting the other.
+    if (row.green + row.blue + row.unknown + row.other !== row.reports) throw new Error(`colors do not add up in ${year}`);
+    if (row.low + row.mid + row.high + row.noAltitude !== row.reports) throw new Error(`altitudes do not add up in ${year}`);
+    YEARS.push(row);
     console.log(year, dated.length, all.length - dated.length, injuryYes);
   }
 } finally {
@@ -91,7 +95,7 @@ const STATES_2025 = [...states].filter(([s]) => s && !/^Unk/.test(s)).map(([stat
 writeDataModule("src/data/lane2/laser-strikes.data.ts", {
   script: "scripts/lane2/fetch-laser-strikes.mjs",
   types: `/** Reports in one calendar year; 2026 runs January to November. Altitude bands are in feet: low to 3,000, mid to 10,000, high above. */
-export type LaserYear = { year: number; reports: number; months: number[]; green: number; blue: number; unknown: number; other: number; low: number; mid: number; high: number; injuryYes: number; injuryUnstated: number };`,
+export type LaserYear = { year: number; reports: number; months: number[]; green: number; blue: number; unknown: number; other: number; low: number; mid: number; high: number; noAltitude: number; injuryYes: number; injuryUnstated: number };`,
   exports: {
     RETRIEVED: { value: today() },
     YEARS: { type: "LaserYear[]", value: YEARS },

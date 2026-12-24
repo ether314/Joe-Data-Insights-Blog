@@ -97,9 +97,11 @@ Adding all years from ${first.year} through ${last.year}, ${monthOrder[0].name} 
 
 ${colorTable}
 
-Green has been by far the most reported color throughout. Blue has grown from a very small share to a noticeable one.
+Green has been by far the most reported color throughout. Blue has grown from a very small share to a noticeable one. Rows do not add to 100% because other colors are not shown.
 
 The last column matters. In ${last.year}, ${pct(last.unknown, last.reports)}% of reports have no usable color, because the field is marked unknown in nearly every report from September through December. For January to August the figure is ${pct(GAP_2025.janAug.unknown, GAP_2025.janAug.reports)}%. The full-year ${last.year} color shares should not be compared with other years.
+
+**Correction, December 24, 2026:** an earlier version's "Not recorded" color column and chart line showed reports with no altitude, not reports with no color. The figures above are now the color figures.
 
 ## How high the aircraft were
 
