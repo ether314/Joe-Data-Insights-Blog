@@ -14,10 +14,10 @@ interface Props {
 }
 
 function scoreBadgeClass(score: number): string {
-  if (score >= 5) return "bg-emerald-600 text-white";
+  if (score >= 5) return "bg-emerald-700 text-white";
   if (score >= 4) return "bg-cyan-700 text-white";
   if (score >= 3) return "bg-slate-700 text-white";
-  if (score >= 2) return "bg-slate-400 text-white";
+  if (score >= 2) return "bg-slate-600 text-white";
   return "bg-slate-200 text-slate-700";
 }
 

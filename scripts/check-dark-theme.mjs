@@ -99,7 +99,9 @@ function audit() {
     const style = getComputedStyle(el);
     const fill = rgba(style.backgroundColor);
     const gray = Math.max(...fill.slice(0, 3)) - Math.min(...fill.slice(0, 3)) < 40;
-    if (fill[3] > 0.5 && gray && luminance(fill.slice(0, 3)) > 0.5 && box.width * box.height > 600) {
+    // A labeled cell with an inline background is a data color (heat map), not a surface.
+    const data = el.style.background !== "" && el.hasAttribute("aria-label");
+    if (!data && fill[3] > 0.5 && gray && luminance(fill.slice(0, 3)) > 0.5 && box.width * box.height > 600) {
       light.add(describe(el));
     }
     const text = [...el.childNodes]

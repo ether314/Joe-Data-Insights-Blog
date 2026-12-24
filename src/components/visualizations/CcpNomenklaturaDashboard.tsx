@@ -351,7 +351,7 @@ function ExpandableDeptTree({
             <span
               className={`mt-0.5 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded border text-[10px] font-bold ${
                 isOpen
-                  ? "border-cyan-600 bg-cyan-600 text-white"
+                  ? "border-cyan-600 bg-cyan-700 text-white"
                   : "border-amber-400 bg-amber-100 text-amber-800"
               }`}
               aria-hidden

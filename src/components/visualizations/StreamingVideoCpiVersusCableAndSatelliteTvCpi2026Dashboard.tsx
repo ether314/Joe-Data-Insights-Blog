@@ -189,7 +189,7 @@ export function StreamingVideoCpiVersusCableAndSatelliteTvCpi2026Dashboard() {
             onClick={() => setOverlay(id)}
             className={`rounded-md px-2.5 py-1 text-xs font-medium ${
               overlay === id
-                ? "bg-sky-600 text-white"
+                ? "bg-sky-700 text-white"
                 : "bg-slate-900 text-slate-400 ring-1 ring-slate-700"
             }`}
           >

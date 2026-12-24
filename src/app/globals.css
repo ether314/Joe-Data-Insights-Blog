@@ -681,6 +681,59 @@ body.adsense-thin-page .google-auto-placed {
   fill: rgb(148 163 184 / 0.14);
 }
 
+/*
+ * The figures on the pre-rendered article in public/blog carry their own light
+ * <style> block; these selectors outrank it.
+ */
+html .tfig :is(.tfig-card, .xcard) {
+  background: var(--surface-1);
+  border-color: var(--line);
+}
+
+html .tfig :is(.tfig-chips button, .xseg button, .xsel select) {
+  background: var(--surface-2);
+  border-color: var(--line-strong);
+  color: var(--text);
+}
+
+html .tfig :is(.tfig-chips, .xseg) button[aria-pressed="true"] {
+  background: var(--surface-active);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+html .tfig :is(figcaption, details, .xcard-line, .xmix-leg) {
+  color: var(--text-body);
+}
+
+html .tfig :is(summary, .xcard-price) {
+  color: var(--accent-strong);
+}
+
+html .tfig :is(.xcard-name, .xmix-title) {
+  color: var(--text-strong);
+}
+
+html .tfig :is(.tfig-hint, .xcard-sub, .xcard-chk, .xgrp > span, .xnone) {
+  color: var(--text-muted);
+}
+
+html .tfig :is(.xcard-note, .xcard-tag) {
+  color: #fcd34d;
+}
+
+html .tfig .xmix-bar {
+  background: var(--surface-3);
+}
+
+html .tfig svg rect[fill="#fff"] {
+  fill: var(--surface-1);
+}
+
+html .tfig svg .hit.row:is(:hover, :focus, .act) .rowbg {
+  fill: var(--surface-3);
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

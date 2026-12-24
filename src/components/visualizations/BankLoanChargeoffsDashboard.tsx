@@ -102,7 +102,7 @@ function ToggleGroup<T extends string>({
 }
 
 function heatColor(v: number): string {
-  if (v <= 0) return "#e2e8f0";
+  if (v <= 0) return "var(--surface-3)";
   if (v < 0.25) return "#fef3c7";
   if (v < 0.75) return "#fde68a";
   if (v < 1.5) return "#fbbf24";
@@ -151,7 +151,7 @@ function HeatmapPanel() {
                       className="flex h-12 items-center justify-center rounded-md text-xs font-bold tabular-nums"
                       style={{
                         backgroundColor: heatColor(v),
-                        color: intensity > 0.55 ? "#fff" : "#1e293b",
+                        color: v <= 0 ? "var(--text)" : v >= 4 ? "#fff" : "#0f172a",
                       }}
                       title={`${row.category} ${y}: ${fmtPct(v)}`}
                     >
