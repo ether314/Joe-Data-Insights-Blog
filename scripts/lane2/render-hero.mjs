@@ -46,6 +46,7 @@ const populationData = await load("population");
 const saltLakeData = await load("salt-lake");
 const screeningsData = await load("screenings");
 const refundsData = await load("refunds");
+const corpData = await load("corporate-tax");
 const driverData = await load("drivers");
 const ecommerceData = await load("ecommerce");
 const homeSizeData = await load("home-size");
@@ -505,7 +506,23 @@ const refundsHero = () => {
   return frame("Tax Refunds Jumped in 2026", "Average federal refund, autumn of each year (none for 2017)", [["As paid", BLUE], [`In ${last.year} dollars`, ORANGE]], body);
 };
 
+const corporateTaxHero = () => {
+  const rows = corpData.YEARS;
+  const slot = WIDTH / rows.length;
+  const top = 600;
+  const bars = rows.map((r, i) => {
+    const h = (r.net / top) * (BOTTOM - TOP);
+    const x = LEFT + i * slot + 10;
+    const marked = r.fy >= 2025;
+    const label = marked ? text(x + (slot - 20) / 2, BOTTOM - h - 14, `$${Math.round(r.net)}B`, 28, "#ffffff") : "";
+    return `<rect x="${x}" y="${BOTTOM - h}" width="${slot - 20}" height="${h}" fill="${r.fy === 2026 ? ORANGE : BLUE}"/>${label}`;
+  }).join("");
+  const labels = rows.map((r, i) => text(LEFT + i * slot + slot / 2, BOTTOM + 44, String(r.fy), 24, MUTED)).join("");
+  return frame("Corporate Tax Receipts Fell", "Federal corporate income tax after refunds, by fiscal year", [["2015–2025", BLUE], ["2026", ORANGE]], bars + labels);
+};
+
 const HEROES = {
+  "finance-corporate-tax-receipts-fell-16-percent-in-fiscal-2026": corporateTaxHero,
   "finance-average-tax-refund-rose-in-2026-still-buys-less-than-2015": refundsHero,
   "economics-us-airport-screenings-fell-in-2026-first-drop-since-2020": screeningsHero,
   "global-systems-great-salt-lake-fell-within-a-foot-of-record-low-in-2026": saltLakeHero,

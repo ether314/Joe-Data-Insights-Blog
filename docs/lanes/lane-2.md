@@ -149,4 +149,7 @@ NODE_OPTIONS="--import $PWD/scripts/lane2/use-system-chromium.mjs" node scripts/
 - Refused publishers: do not use bls.gov or oecd.org data through any address or copy
   (lane 3's records, `docs/lane3-refused-source-posts.md` on its branch). Check those
   records before choosing a source.
+- Batch 35: corporate income tax receipts (Treasury, BEA, IRS). cbo.gov refused (403) on
+  2026-12-24: do not use it. Screen topics against post titles and bodies, not only slugs.
+  NIH addresses: ncbi.nlm.nih.gov refused lane 3, so leave nih.gov sources to the user's decision.
 - Before each batch: merge `master` and read `docs/fact-check-log.md` (lane 3).
