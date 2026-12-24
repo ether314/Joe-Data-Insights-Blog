@@ -154,4 +154,6 @@ NODE_OPTIONS="--import $PWD/scripts/lane2/use-system-chromium.mjs" node scripts/
   NIH addresses: ncbi.nlm.nih.gov refused lane 3, so leave nih.gov sources to the user's decision.
 - Batch 36: household wealth by wealth group (Federal Reserve Distributional Financial
   Accounts, first release using the 2025 survey).
+- Batch 37: money in 2026 House campaigns (FEC bulk files, BEA prices). Senate left out
+  on purpose: different seats each cycle.
 - Before each batch: merge `master` and read `docs/fact-check-log.md` (lane 3).

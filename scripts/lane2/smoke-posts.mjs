@@ -38,6 +38,7 @@ export const LANE2_SMOKE_POSTS = [
   { slug: "average-tax-refund-rose-in-2026-still-buys-less-than-2015", marker: "Federal income tax refunds" },
   { slug: "corporate-tax-receipts-fell-16-percent-in-fiscal-2026", marker: "Corporate income tax receipts" },
   { slug: "richest-10-percent-hold-two-thirds-of-us-household-wealth", marker: "Who holds U.S. household wealth" },
+  { slug: "candidates-own-money-hit-a-high-in-2026-house-races", marker: "Money in House campaigns" },
   { slug: "fewer-16-year-olds-hold-drivers-licenses", marker: "Who holds a driver's license" },
   { slug: "online-share-of-us-retail-sales", marker: "Online share of U.S. retail" },
   { slug: "new-homes-are-smaller-than-in-2015", marker: "Size of new American homes" },

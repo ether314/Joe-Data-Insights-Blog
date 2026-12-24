@@ -48,6 +48,7 @@ const screeningsData = await load("screenings");
 const refundsData = await load("refunds");
 const corpData = await load("corporate-tax");
 const wealthData = await load("wealth");
+const campaignData = await load("campaign-money");
 const driverData = await load("drivers");
 const ecommerceData = await load("ecommerce");
 const homeSizeData = await load("home-size");
@@ -546,7 +547,22 @@ const wealthHero = () => {
   return frame("Two-Thirds for the Top Tenth", "U.S. household wealth by group, third quarter of 2026", groups.map((g) => [g.name, g.color]), body);
 };
 
+const campaignHero = () => {
+  const rows = campaignData.CYCLES;
+  const slot = WIDTH / rows.length;
+  const top = 2800;
+  const bars = rows.map((r, i) => {
+    const x = LEFT + i * slot + 8;
+    const all = (r.receipts / r.price / top) * (BOTTOM - TOP);
+    const own = (r.own / r.price / top) * (BOTTOM - TOP);
+    const label = i % 2 === 0 ? text(LEFT + i * slot + slot / 2, BOTTOM + 44, String(r.year), 24, MUTED) : "";
+    return `<rect x="${x}" y="${BOTTOM - all}" width="${slot - 16}" height="${all - own}" fill="${BLUE}"/><rect x="${x}" y="${BOTTOM - all + (all - own)}" width="${slot - 16}" height="${own}" fill="${ORANGE}"/>${label}`;
+  }).join("");
+  return frame("More of It Their Own", "Money reported by House candidates per election cycle, adjusted for inflation", [["All other receipts", BLUE], ["Candidates' own", ORANGE]], bars);
+};
+
 const HEROES = {
+  "politics-candidates-own-money-hit-a-high-in-2026-house-races": campaignHero,
   "economics-richest-10-percent-hold-two-thirds-of-us-household-wealth": wealthHero,
   "finance-corporate-tax-receipts-fell-16-percent-in-fiscal-2026": corporateTaxHero,
   "finance-average-tax-refund-rose-in-2026-still-buys-less-than-2015": refundsHero,
