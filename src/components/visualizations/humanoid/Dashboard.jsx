@@ -841,7 +841,7 @@ function ScatterTip({ active: e, payload: o }) {
   ) : null;
 }
 let eV = (e) =>
-    function (o) {
+    function ScatterDot(o) {
       let { cx: a, cy: n } = o;
       return null == a || null == n ? (
         <g />
