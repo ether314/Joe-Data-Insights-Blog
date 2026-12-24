@@ -42,6 +42,7 @@ const droughtData = await load("drought");
 const wildfireData = await load("wildfire");
 const interestData = await load("interest");
 const co2Data = await load("co2");
+const populationData = await load("population");
 const driverData = await load("drivers");
 const ecommerceData = await load("ecommerce");
 const homeSizeData = await load("home-size");
@@ -450,7 +451,19 @@ const co2Hero = () => {
   return frame("Carbon Dioxide Is Speeding Up", "Mauna Loa monthly carbon dioxide, parts per million, 1958 to November 2026", [["Monthly", ORANGE], ["Season removed", BLUE]], body);
 };
 
+const populationHero = () => {
+  const rows = populationData.US;
+  const max = Math.max(...rows.map((r) => Math.max(r.natural, r.international)));
+  const zero = BOTTOM - 24;
+  const scale = (zero - TOP - 10) / max;
+  const slot = WIDTH / rows.length;
+  const bar = (i, k, v, color) => `<rect x="${LEFT + i * slot + 22 + k * ((slot - 44) / 2)}" y="${v >= 0 ? zero - v * scale : zero}" width="${(slot - 44) / 2 - 4}" height="${Math.max(Math.abs(v) * scale, 3)}" fill="${color}"/>`;
+  const body = rows.map((r, i) => bar(i, 0, r.natural, BLUE) + bar(i, 1, r.international, ORANGE) + text(LEFT + i * slot + slot / 2, BOTTOM + 44, String(r.year), 24, MUTED)).join("") + `<line x1="${LEFT}" y1="${zero}" x2="${LEFT + WIDTH}" y2="${zero}" stroke="${MUTED}" stroke-width="2"/>`;
+  return frame("U.S. Growth Hits a Record Low", "Population change by source, years to July 1", [["Births minus deaths", BLUE], ["Net international migration", ORANGE]], body);
+};
+
 const HEROES = {
+  "economics-us-population-grew-record-low-as-net-migration-turned-negative": populationHero,
   "global-systems-carbon-dioxide-rising-nearly-three-times-as-fast-as-1960s": co2Hero,
   "finance-interest-on-us-debt-topped-one-trillion-in-fiscal-2026": interestHero,
   "global-systems-wildfires-burned-9-5-million-acres-in-2026": wildfireHero,

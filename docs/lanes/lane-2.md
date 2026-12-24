@@ -136,4 +136,7 @@ NODE_OPTIONS="--import $PWD/scripts/lane2/use-system-chromium.mjs" node scripts/
 - PR #6 (17 posts, batches 11-29) was merged; nothing deployed by this lane.
   Batch 30 on: new pull request.
 - Batch 30: one post, carbon dioxide at Mauna Loa (NOAA GML).
+- Batch 31: one post, U.S. population estimates (Census Vintage 2026).
+- Cloud containers: run the local check with
+  `PW_EXECUTABLE_PATH=/opt/pw-browsers/chromium`.
 - Before each batch: merge `master` and read `docs/fact-check-log.md` (lane 3).
