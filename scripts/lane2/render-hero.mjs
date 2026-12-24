@@ -47,6 +47,7 @@ const saltLakeData = await load("salt-lake");
 const screeningsData = await load("screenings");
 const refundsData = await load("refunds");
 const corpData = await load("corporate-tax");
+const wealthData = await load("wealth");
 const driverData = await load("drivers");
 const ecommerceData = await load("ecommerce");
 const homeSizeData = await load("home-size");
@@ -521,7 +522,32 @@ const corporateTaxHero = () => {
   return frame("Corporate Tax Receipts Fell", "Federal corporate income tax after refunds, by fiscal year", [["2015–2025", BLUE], ["2026", ORANGE]], bars + labels);
 };
 
+const wealthHero = () => {
+  const q = wealthData.QUARTERS.at(-1);
+  // Two bars on the same groups: how many households, and how much of the wealth.
+  const groups = [
+    { name: "Top 10%", households: 10, wealth: q.wealth[0] + q.wealth[1], color: ORANGE },
+    { name: "Next 40%", households: 40, wealth: q.wealth[2], color: BLUE },
+    { name: "Bottom 50%", households: 50, wealth: q.wealth[3], color: MUTED },
+  ];
+  const height = 120;
+  const bar = (key, y, title) => {
+    let x = LEFT;
+    const parts = groups.map((g) => {
+      const w = (g[key] / 100) * WIDTH;
+      const label = w > 60 ? text(x + w / 2, y + height / 2 + 12, `${Math.round(g[key])}%`, w > 150 ? 40 : 30, "#ffffff") : "";
+      const out = `<rect x="${x}" y="${y}" width="${w - 4}" height="${height}" fill="${g.color}"/>${label}`;
+      x += w;
+      return out;
+    }).join("");
+    return text(LEFT + WIDTH / 2, y - 22, title, 30, MUTED) + parts;
+  };
+  const body = bar("households", TOP + 50, "Share of households") + bar("wealth", TOP + 270, "Share of net worth");
+  return frame("Two-Thirds for the Top Tenth", "U.S. household wealth by group, third quarter of 2026", groups.map((g) => [g.name, g.color]), body);
+};
+
 const HEROES = {
+  "economics-richest-10-percent-hold-two-thirds-of-us-household-wealth": wealthHero,
   "finance-corporate-tax-receipts-fell-16-percent-in-fiscal-2026": corporateTaxHero,
   "finance-average-tax-refund-rose-in-2026-still-buys-less-than-2015": refundsHero,
   "economics-us-airport-screenings-fell-in-2026-first-drop-since-2020": screeningsHero,

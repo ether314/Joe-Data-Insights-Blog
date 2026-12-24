@@ -152,4 +152,6 @@ NODE_OPTIONS="--import $PWD/scripts/lane2/use-system-chromium.mjs" node scripts/
 - Batch 35: corporate income tax receipts (Treasury, BEA, IRS). cbo.gov refused (403) on
   2026-12-24: do not use it. Screen topics against post titles and bodies, not only slugs.
   NIH addresses: ncbi.nlm.nih.gov refused lane 3, so leave nih.gov sources to the user's decision.
+- Batch 36: household wealth by wealth group (Federal Reserve Distributional Financial
+  Accounts, first release using the 2025 survey).
 - Before each batch: merge `master` and read `docs/fact-check-log.md` (lane 3).
