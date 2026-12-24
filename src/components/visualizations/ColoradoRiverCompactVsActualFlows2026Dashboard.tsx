@@ -195,6 +195,11 @@ export function ColoradoRiverCompactVsActualFlows2026Dashboard() {
             { id: "from2015", label: "2015+" },
           ]}
         />
+        {view !== "flows" && (
+          <p className="text-xs text-slate-500">
+            Window sets the header tiles only; this panel always uses the full record.
+          </p>
+        )}
       </div>
 
       {view === "flows" && (
