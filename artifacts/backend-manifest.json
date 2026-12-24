@@ -1,14 +1,14 @@
 {
-  "slug": "major-earthquakes-since-1900",
-  "visualizationKey": "story-great-earthquakes",
-  "heroImage": "public/images/global-systems-major-earthquakes-since-1900-hero.png",
-  "heroImageUrl": "/images/global-systems-major-earthquakes-since-1900-hero.png",
+  "slug": "solar-cycles-since-1996",
+  "visualizationKey": "story-sunspot-cycles",
+  "heroImage": "public/images/global-systems-solar-cycles-since-1996-hero.png",
+  "heroImageUrl": "/images/global-systems-solar-cycles-since-1996-hero.png",
   "postsEntry": {
-    "file": "src/data/stories/posts/major-earthquakes-since-1900.ts",
-    "id": "major-earthquakes-since-1900"
+    "file": "src/data/stories/posts/solar-cycles-since-1996.ts",
+    "id": "solar-cycles-since-1996"
   },
   "typesEntry": {
     "file": "src/types/post.ts",
-    "visualizationKey": "story-great-earthquakes"
+    "visualizationKey": "story-sunspot-cycles"
   }
 }
