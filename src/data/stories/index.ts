@@ -5,5 +5,6 @@
  */
 import type { Post } from "@/types/post";
 import { post as majorEarthquakes } from "./posts/major-earthquakes-since-1900.ts";
+import { post as solarCycles } from "./posts/solar-cycles-since-1996.ts";
 
-export const STORY_POSTS: Post[] = [majorEarthquakes];
+export const STORY_POSTS: Post[] = [majorEarthquakes, solarCycles];
