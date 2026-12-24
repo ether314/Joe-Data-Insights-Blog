@@ -85,3 +85,11 @@ One omission to fix: the period table runs 1985–1994, 1995–2004, 2005–2014
 | 2016–2025 | 63,405 | 7.0 million | 111 |
 
 The key point would then read "40 in 1986–1995, 111 in 2016–2025", and the sentence about where the comparison starts needs the new year.
+
+## Debt interest post (`interest-on-us-debt-topped-one-trillion-in-fiscal-2026`, head 6ae594d), checked December 24, 2026
+
+Downloaded interest expense, average rates, debt to the penny, Monthly Treasury Statement tables 1 and 9 and MSPD table 1 from Treasury's Fiscal Data API. All 16 fiscal-year rows, the two-month year-to-date figures and all 1,242 rate values match `interest.data.ts`. The computed statements agree, and the "excluding TIPS and floating-rate notes" label checks out against the outstanding amounts.
+
+**One wrong statement.** Under "How to read a debt headline": "public issues, the total including government accounts, or net interest in the budget. They differ by hundreds of billions of dollars." In fiscal 2026 public issues were $1,068.5 billion and net interest (MTS table 9) was $1,051.8 billion, about $17 billion apart. Only the total, $1,360.4 billion, is hundreds of billions away. Suggested: "Adding government accounts puts about $292 billion on top. Net interest in the budget, $1.05 trillion in fiscal 2026, happens to land close to the public-issues figure."
+
+**Wording to fix.** The title ("Publicly Held U.S. Debt") and hero picture ("publicly held U.S. debt") use the name of a measure the post says is not the same: it distinguishes "public issues" from "debt held by the public". Suggested: "Interest on Publicly Issued U.S. Debt Topped $1 Trillion in Fiscal 2026", with the picture's subtitle to match.
