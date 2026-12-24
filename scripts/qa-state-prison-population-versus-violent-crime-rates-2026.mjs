@@ -71,7 +71,7 @@ async function main() {
     await clickBtn(page, "West");
     await clickBtn(page, "Prison↓ / crime↑");
     await clickBtn(page, "Decouple only");
-    await clickBtn(page, "2022 levels");
+    await clickBtn(page, "2023 levels");
     await clickBtn(page, "Custody intensity");
     await clickBtn(page, "Decouple leaders");
     await clickBtn(page, "National dual path");
