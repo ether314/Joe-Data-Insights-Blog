@@ -50,7 +50,7 @@ export function PostCard({ post, variant = "default" }: PostCardProps) {
           <PostImage src={post.imageUrl} alt={post.imageAlt} fill className="object-cover" sizes="96px" />
         </div>
         <div className="min-w-0 flex-1">
-          <span className="text-xs font-medium uppercase tracking-wide text-cyan-600">
+          <span className="text-xs font-medium uppercase tracking-wide text-cyan-700">
             {post.category}
           </span>
           <h3 className="mt-0.5 line-clamp-2 text-sm font-semibold text-slate-900 group-hover:text-cyan-700">
@@ -79,7 +79,7 @@ export function PostCard({ post, variant = "default" }: PostCardProps) {
         />
       </div>
       <div className="flex flex-1 flex-col p-5">
-        <span className="mb-2 w-fit text-xs font-semibold uppercase tracking-wide text-cyan-600">
+        <span className="mb-2 w-fit text-xs font-semibold uppercase tracking-wide text-cyan-700">
           {post.category}
         </span>
         <h3 className="line-clamp-2 text-lg font-bold leading-snug text-slate-900 group-hover:text-cyan-800">
@@ -88,7 +88,7 @@ export function PostCard({ post, variant = "default" }: PostCardProps) {
         <p className="mt-2 line-clamp-2 flex-1 text-sm leading-relaxed text-slate-600">
           {post.excerpt}
         </p>
-        <p className="mt-3 text-xs font-medium text-slate-400">
+        <p className="mt-3 text-xs font-medium text-slate-500">
           Theta Scribe · {formatPostDate(post.publishedAt)}
         </p>
       </div>

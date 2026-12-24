@@ -64,7 +64,7 @@ export function Footer() {
           <FooterColumn title="Legal" links={LEGAL_LINKS} />
         </div>
 
-        <div className="mt-10 border-t border-white/10 pt-6 text-xs leading-relaxed text-slate-500">
+        <div className="mt-10 border-t border-white/10 pt-6 text-xs leading-relaxed text-slate-400">
           <p>
             © {year} {SITE_NAME}. Independent research publication. This site uses cookies for
             Google Analytics and Google AdSense.{" "}
@@ -91,7 +91,7 @@ function FooterColumn({
 }) {
   return (
     <div>
-      <p className="text-xs font-semibold uppercase tracking-widest text-slate-500">{title}</p>
+      <p className="text-xs font-semibold uppercase tracking-widest text-slate-400">{title}</p>
       <ul className="mt-3 space-y-2">
         {links.map((link) => (
           <li key={link.href}>

@@ -117,7 +117,7 @@ export function DataTable({ summary, head, rows, open }: { summary: string; head
   return (
     <details open={open} className="text-xs">
       <summary className="cursor-pointer font-semibold text-slate-600">{summary}</summary>
-      <div className="mt-2 max-h-72 overflow-auto">
+      <div className="mt-2 max-h-72 overflow-auto" tabIndex={0} role="group" aria-label="Data table">
         <table className="w-full border-collapse tabular-nums">
           <thead>
             <tr>

@@ -22,7 +22,7 @@ export function CategorySection({ category, posts }: CategorySectionProps) {
         </div>
         <Link
           href={`/category/${categorySlug(category as Parameters<typeof categorySlug>[0])}`}
-          className="text-sm font-semibold text-cyan-600 transition hover:text-cyan-800"
+          className="text-sm font-semibold text-cyan-700 transition hover:text-cyan-800"
         >
           View all →
         </Link>

@@ -305,8 +305,9 @@ function renderTable(block: string, key: number): ReactNode {
   const headerCells = parseTableRow(lines[0]);
   const bodyRows = lines.slice(2);
 
+  // Focusable so that keyboard users can scroll a table wider than the screen.
   return (
-    <div className="table-scroll" key={key}>
+    <div className="table-scroll" key={key} tabIndex={0} role="group" aria-label="Table">
     <table>
       <thead>
         <tr>
