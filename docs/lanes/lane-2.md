@@ -169,4 +169,7 @@ NODE_OPTIONS="--import $PWD/scripts/lane2/use-system-chromium.mjs" node scripts/
 - Batch 41: IRS audit rates (Data Book examination coverage tables, www.irs.gov).
 - Per the lane manager on 2026-12-24: no new requests to bea.gov or federalregister.gov
   until the user decides whether lane 3's refusals cover them.
+- Batch 42: drone sighting reports (FAA quarterly spreadsheets, www.faa.gov). The fiscal 2023
+  Q1–Q3 files are at extensionless /uas/sightings-reports/fy23-qN addresses: a saved response
+  that looks like a page may be a spreadsheet, so check the file type.
 - Before each batch: merge `master` and read `docs/fact-check-log.md` (lane 3).

@@ -53,6 +53,7 @@ const ordersData = await load("executive-orders");
 const bondData = await load("savings-bonds");
 const gamblingData = await load("gambling");
 const auditData = await load("irs-audits");
+const droneData = await load("drone-sightings");
 const driverData = await load("drivers");
 const ecommerceData = await load("ecommerce");
 const homeSizeData = await load("home-size");
@@ -624,7 +625,22 @@ const auditHero = () => {
   return frame("IRS Audit Rates Fell", "Share of individual returns examined, by tax year", [["Other years", BLUE], ["2010 and 2019", ORANGE]], bars + ends);
 };
 
+const droneHero = () => {
+  const rows = droneData.MONTHS.slice(-24);
+  const slot = WIDTH / rows.length;
+  const max = Math.max(...rows.map((r) => r.count));
+  const bars = rows.map((r, i) => {
+    const h = (r.count / max) * (BOTTOM - TOP - 50);
+    const latest = i >= rows.length - 12;
+    const tag = r.count === max ? text(LEFT + i * slot + slot / 2, BOTTOM - h - 16, `${r.count}`, 32, ORANGE) : "";
+    return `<rect x="${LEFT + i * slot + 5}" y="${BOTTOM - h}" width="${slot - 10}" height="${h}" fill="${latest ? ORANGE : BLUE}"/>${tag}`;
+  }).join("");
+  const ends = text(LEFT + 50, BOTTOM + 44, "Oct 2024", 24, MUTED) + text(LEFT + WIDTH - 50, BOTTOM + 44, "Sep 2026", 24, MUTED);
+  return frame("Drone Sighting Reports", "Reports published by the FAA each month", [["Fiscal 2025", BLUE], ["Fiscal 2026", ORANGE]], bars + ends);
+};
+
 const HEROES = {
+  "global-systems-drone-sighting-reports-fell-in-fiscal-2026": droneHero,
   "economics-irs-audit-rate-fell-from-1-in-100-to-1-in-300": auditHero,
   "economics-gambling-share-of-consumer-spending-below-2006-peak": gamblingHero,
   "finance-i-bond-sales-jumped-sevenfold-in-november-2026": bondHero,

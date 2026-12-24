@@ -43,6 +43,7 @@ export const LANE2_SMOKE_POSTS = [
   { slug: "i-bond-sales-jumped-sevenfold-in-november-2026", marker: "Who is buying I bonds" },
   { slug: "gambling-share-of-consumer-spending-below-2006-peak", marker: "Gambling in U.S. consumer spending" },
   { slug: "irs-audit-rate-fell-from-1-in-100-to-1-in-300", marker: "How often the IRS audits returns" },
+  { slug: "drone-sighting-reports-fell-in-fiscal-2026", marker: "Drone sightings reported to the FAA" },
   { slug: "fewer-16-year-olds-hold-drivers-licenses", marker: "Who holds a driver's license" },
   { slug: "online-share-of-us-retail-sales", marker: "Online share of U.S. retail" },
   { slug: "new-homes-are-smaller-than-in-2015", marker: "Size of new American homes" },
