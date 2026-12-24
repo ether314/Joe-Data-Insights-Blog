@@ -71,7 +71,7 @@ claim(ANNOUNCED.every((a) => a.archived > a.announced) && revision < 0.03 && clo
 const content = `
 Transportation Security Administration checkpoints screened ${millions(nowTotal)} people from January 1 to ${day(LAST)}. That is ${Math.abs(drop).toFixed(1)}% fewer than over the same dates of ${YEAR - 1}.
 
-It would be the first annual fall since 2020. The 2026 counts are the agency's current figures, which are reported a little differently from earlier years, as explained below. To match ${YEAR - 1}, checkpoints would need about ${millions(neededPerDay)} people a day for the rest of December, more than on any day in this data.
+It would be the first annual fall since 2020. The 2026 counts are the agency's current figures, which may not yet include everything the archived years do, as explained below. To match ${YEAR - 1}, checkpoints would need about ${millions(neededPerDay)} people a day for the rest of December, more than on any day in this data.
 
 ## Year by year
 
@@ -141,7 +141,7 @@ To see how much an update has mattered before, compare record counts reported at
 
 ${announcedTable}
 
-Both differences are tiny beside a fall of ${Math.abs(drop).toFixed(1)}%. For the year to draw level with no day busier than the record, the ${YEAR} count so far would have to be revised up by ${closing.toFixed(1)}%.
+Both differences are tiny beside a fall of ${Math.abs(drop).toFixed(1)}%. Suppose all ${daysLeft} remaining days equaled the record. The year would still draw level only if the ${YEAR} count so far were revised up by ${closing.toFixed(1)}%.
 
 Two record days do not prove that every day is revised this little. It is the main reason to read the ${YEAR} figures as current rather than final.
 
