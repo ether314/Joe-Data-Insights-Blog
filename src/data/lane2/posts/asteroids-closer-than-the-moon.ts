@@ -140,7 +140,7 @@ export const post: Post = {
   id: "l2-asteroids-closer-than-the-moon",
   slug: "asteroids-closer-than-the-moon",
   title: "Asteroids Closer Than the Moon: 2026's Passes, and How Many We Saw Coming",
-  excerpt: `NASA lists ${total} known asteroids passing inside the Moon's distance in 2026 through December 22. For ${now.after} of them, the first observation on record came only after closest approach.`,
+  excerpt: `NASA lists ${total} known asteroids passing closer than the Moon in 2026 to December 22. For ${now.after}, the first observation on record came only after closest approach.`,
   content,
   category: "Technology",
   themeId: "measurement-science",

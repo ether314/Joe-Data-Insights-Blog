@@ -91,5 +91,46 @@ NODE_OPTIONS="--import $PWD/scripts/lane2/use-system-chromium.mjs" node scripts/
 - 2026-12-23: batch 11, one post (consumer product recalls), also in PR #4.
 - 2026-12-23: batch 12, one post (September contract spending), also in PR #4.
 - 2026-12-23: batch 13, one post (U.S. mail volume), also in PR #4.
-- PR #4 (batches 9-13) merged. Batch 14: lightning deaths, in the next PR.
+- PR #4 (batches 9-13) merged. Batch 14: lightning deaths, PR #5.
+- PR #5 (lightning) merged. Batch 15 (user asked): laser strikes, Arctic sea ice,
+  degrees by field, in the next PR.
+  travel.state.gov, usmint.gov and ssa.gov refuse automated fetches.
+  Launch cadence was dropped: master already has orbital-launch-cadence-by-operator-2026.
+  Screen new topics against every slug AND title on master plus lane 2.
+- Batch 16 (hourly round): one post, household size (Census), added to the same PR
+  as batch 15 while it waits.
+- Batch 17 (hourly round): one post, how often Americans move (Census table A-1).
+  Columns in its hero are survey years; the 1970s gap years are simply absent.
+- Batch 18 (hourly round): one post, business applications (Census BFS).
+  Annual totals are sums of unadjusted months.
+- Batch 19 (hourly round): one post, U.S. banknotes by denomination (Federal
+  Reserve tables; needs `pdftotext` for the overseas estimate).
+- Batch 20 (hourly round): one post, size of new single-family homes (Census
+  Characteristics of New Housing; needs LibreOffice to read the workbooks).
+- Batch 21 (19:17 UTC round): one post, online share of retail sales (Census
+  quarterly e-commerce; needs LibreOffice to read the workbooks).
+- Batch 22 (20:17 UTC round): one post, driver's licenses by age (FHWA tables
+  DL-20 and DL-220). FHWA's statistics index page refuses scripts (403); the
+  table pages load.
+- Batch 23 (21:17 UTC round): one post, U.S. pilot certificates (FAA Civil
+  Airmen Statistics; needs LibreOffice to read the workbook).
+- Batch 24 (22:17 UTC round): one post, spirits against beer (NIAAA per
+  capita report and data file, TTB beer statistics; needs pdftotext and
+  LibreOffice).
+- Batch 25 (23:17 UTC round): one post, bankruptcy filings (U.S. Courts table
+  F-2, years to September 30, 2007 to 2026; older tables use another column
+  layout; needs LibreOffice).
+- Batch 26 (00:17 UTC round, Dec 24): one post, heating in new homes (Census
+  Characteristics of New Housing; needs LibreOffice). cdc.gov refused the
+  births report (403), and the BLS API daily limit was still reached.
+- Batch 27 (01:17 UTC round, Dec 24): one post, drought in 2026 (U.S.
+  Drought Monitor). eia.gov refused automated requests (403). Screen topics
+  against every slug, not only quoted titles: a title grep missed an existing
+  post and a duplicate draft had to be discarded.
+- Batch 28 (02:17 UTC round, Dec 24): one post, the 2026 wildfire season
+  (National Interagency Fire Center). Its acres-by-cause table does not add to
+  its annual totals in 2014 and 2020, so only fire counts by cause are used.
+- Batch 29 (03:17 UTC round, Dec 24): one post, interest on the federal debt
+  (Treasury Fiscal Data). Also shortened two of this lane's descriptions that
+  ran over 160 characters (asteroids, earthquakes).
 - Before each batch: merge `master` and read `docs/fact-check-log.md` (lane 3).

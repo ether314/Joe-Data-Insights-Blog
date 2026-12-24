@@ -120,7 +120,7 @@ export const post: Post = {
   id: "l2-are-earthquakes-getting-more-frequent",
   slug: "are-earthquakes-getting-more-frequent",
   title: "Are Earthquakes Getting More Frequent? What 53 Years of Records Can and Cannot Show",
-  excerpt: `The catalog lists nearly four times as many magnitude 2.5+ earthquakes as in the 1970s. The rise is concentrated in small quakes, and the yardstick for large ones changed.`,
+  excerpt: `The catalog lists nearly four times as many magnitude 2.5+ quakes as in the 1970s. The rise is mostly in small ones, and the yardstick for large ones changed.`,
   content,
   category: "Global Systems",
   themeId: "measurement-science",
