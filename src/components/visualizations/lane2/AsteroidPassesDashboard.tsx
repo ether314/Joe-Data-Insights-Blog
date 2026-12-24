@@ -72,7 +72,7 @@ export default function AsteroidPassesDashboard() {
       <Stats
         items={[
           { label: `Passes in ${HEADLINE.focusYear}`, value: String(HEADLINE.passes), note: "inside the Moon's distance" },
-          { label: "First seen afterwards", value: String(HEADLINE.after), note: `${HEADLINE.afterPct}% of passes` },
+          { label: "First seen afterward", value: String(HEADLINE.after), note: `${HEADLINE.afterPct}% of passes` },
           { label: "Two days' record or less", value: `${latePct}%`, note: "including those seen after" },
           { label: "Median size", value: `${HEADLINE.medianSizeM} m`, note: `${HEADLINE.medianSizeLowM}–${HEADLINE.medianSizeHighM} m by reflectivity` },
         ]}
