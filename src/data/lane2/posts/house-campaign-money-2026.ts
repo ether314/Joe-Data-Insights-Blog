@@ -28,6 +28,7 @@ const midterms = CYCLES.filter((c) => c.year % 4 === 2);
 const higherReal = prior.filter((c) => real(c, c.receipts) > now.receipts);
 
 claim(Math.abs(change(average(now), average(mid))) < 2 && now.candidates > mid.candidates, "about the same average, more campaigns");
+claim(share(now.loans, now.own) > 50, "most self-funding is loans");
 claim(Y === 2026 && first.year === 1998 && CYCLES.length === 15, "15 cycles, 1998 to 2026");
 claim(prior.every((c) => c.receipts < now.receipts), "highest in dollars");
 claim(higherReal.length === 1 && higherReal[0].year === 2020 && change(real(higherReal[0], higherReal[0].receipts), now.receipts) < 3, "only 2020 higher after inflation, and narrowly");
@@ -101,7 +102,7 @@ The money is concentrated. The ten largest self-funders account for ${COVERAGE.t
 
 ## Loans can come back
 
-Much self-funding arrives as loans, which a campaign can later repay. Campaigns reported ${mn(now.repaid)} of loan repayments to candidates this cycle.
+Most self-funding arrives as loans, ${share(now.loans, now.own).toFixed(0)}% of it this cycle. A campaign can later repay a loan. Campaigns reported ${mn(now.repaid)} of loan repayments to candidates this cycle.
 
 Subtracting repayments, own money was ${one(netShare(now))} of receipts. That is still higher than in any earlier cycle in the series.
 

@@ -37,6 +37,7 @@ const parse = (r) => ({
   receipts: money(r[5]) - (money(r[8]) > 0 ? money(r[6]) : 0),
   transfers: money(r[8]) > 0 ? 0 : money(r[6]),
   own: money(r[11]) + money(r[12]),
+  loans: money(r[12]),
   repaid: money(r[14]),
   people: money(r[17]),
   pacs: money(r[25]),
@@ -77,6 +78,7 @@ for (let year = FIRST; year <= LAST; year += 2) {
     candidates: list.filter((c) => c.receipts > 0).length,
     receipts: millions(sum(list, (c) => c.receipts)),
     own: millions(sum(list, (c) => c.own)),
+    loans: millions(sum(list, (c) => c.loans)),
     repaid: millions(sum(list, (c) => c.repaid)),
     people: millions(sum(list, (c) => c.people)),
     pacs: millions(sum(list, (c) => c.pacs)),
@@ -111,7 +113,7 @@ for (const wording of ["regardless of when they are up for election", "If there 
 
 writeDataModule("src/data/lane2/campaign-money.data.ts", {
   script: "scripts/lane2/fetch-campaign-money.mjs",
-  types: `export type HouseCycle = { year: number; candidates: number; receipts: number; own: number; repaid: number; people: number; pacs: number; transfers: number; dem: number; rep: number; overMillion: number; bigSelf: number; overMillionReal: number; bigSelfReal: number; price: number };`,
+  types: `export type HouseCycle = { year: number; candidates: number; receipts: number; own: number; loans: number; repaid: number; people: number; pacs: number; transfers: number; dem: number; rep: number; overMillion: number; bigSelf: number; overMillionReal: number; bigSelfReal: number; price: number };`,
   exports: {
     RETRIEVED: { value: today() },
     PRICE_MONTH: { value: latestPriceMonth },
