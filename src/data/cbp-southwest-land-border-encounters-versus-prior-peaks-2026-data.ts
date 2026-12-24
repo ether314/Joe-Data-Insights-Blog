@@ -7,40 +7,36 @@
  * (Title 8 apprehensions + Title 42 expulsions while active). Full CBP
  * encounters (USBP + OFO) are shown for peak-era context where published.
  *
- * Anchors: CBP Southwest Land Border Encounters; CBP Nationwide Encounters
- * FY2024–FY2026 tables; Pew Research Center compilation of CBP monthly USBP
- * figures; Johnston archive Table 1 (USBP+OFO) through mid-2024.
+ * Monthly values: CBP Nationwide Encounters data files for FY2021-24, FY2023-26
+ * and FY2024-27 (through November 2026), newest file for each month.
+ * Pew Research Center is used for the comparison back to 1970.
  */
 
 export type Confidence = "disclosed" | "estimated" | "carried";
 
 export const SOURCE_NOTE =
-  "Monthly Border Patrol (USBP) southwest land-border encounters are taken from CBP nationwide / southwest land-border statistics and the Pew Research Center compilation of those CBP releases (through Dec 2025), with FY2026 months Oct 2025–Jul 2026 from CBP Nationwide Encounters (last modified Aug 14, 2026). Full CBP southwest land-border encounters (USBP + Office of Field Operations) for Oct 2021–Jun 2024 follow the Johnston archive Table 1 compilation of CBP demographic totals; Dec 2023 full-encounter peak is cross-checked against CBP’s Dec 2023 operational update (~302k). Encounters count events, not unique people; some individuals are encountered more than once. Title 42 expulsions ended May 11, 2023. Live CBP extracts remain subject to revision until fiscal-year close.";
+  "Southwest land-border encounters by month, for the Border Patrol (USBP) and for the Border Patrol plus the Office of Field Operations, summed from CBP's Nationwide Encounters data files for fiscal 2021 through November 2026, using the newest file for each month. The comparison back to 1970 follows Pew Research Center. Encounters count events, not unique people; some individuals are encountered more than once. Title 42 expulsions ended May 11, 2023. CBP revises its files.";
 
 export const SOURCES = [
   {
-    label: "CBP — Southwest Land Border Encounters",
-    url: "https://www.cbp.gov/newsroom/stats/southwest-land-border-encounters",
-  },
-  {
-    label: "CBP — Nationwide Encounters (FY2026 monthly)",
+    label: "CBP — Nationwide Encounters",
     url: "https://www.cbp.gov/newsroom/stats/nationwide-encounters",
   },
   {
-    label: "CBP — Nationwide Encounters FY2024 archive",
-    url: "https://www.cbp.gov/newsroom/stats/nationwide-encounters-fy2024",
+    label: "CBP data file, FY2024–FY2027 (through November 2026)",
+    url: "https://www.cbp.gov/sites/default/files/2026-12/nationwide-encounters-fy24-fy27-nov-aor.csv",
   },
   {
-    label: "CBP — December 2023 monthly operational update",
-    url: "https://www.cbp.gov/newsroom/national-media-release/cbp-releases-december-2023-monthly-update",
+    label: "CBP data file, FY2023–FY2026",
+    url: "https://www.cbp.gov/sites/default/files/2026-10/nationwide-encounters-fy23-fy26-sep-aor.csv",
+  },
+  {
+    label: "CBP data file, FY2021–FY2024",
+    url: "https://www.cbp.gov/sites/default/files/2024-10/nationwide-encounters-fy21-fy24-aor.csv",
   },
   {
     label: "Pew Research Center — SW border encounters (Feb 2026)",
     url: "https://www.pewresearch.org/short-reads/2026/02/02/migrant-encounters-at-the-us-mexico-border-are-at-their-lowest-level-in-more-than-50-years/",
-  },
-  {
-    label: "Johnston archive — monthly SW border enforcement tables",
-    url: "https://johnstonsarchive.net/policy/border_appreh_stats_monthly.html",
   },
 ] as const;
 
@@ -48,27 +44,28 @@ export const HEADLINE = {
   peakUsbp: 249_740,
   peakUsbpMonth: "2023-12",
   peakUsbpLabel: "Dec 2023",
-  peakTotal: 301_982,
+  peakTotal: 301_981,
   peakTotalMonth: "2023-12",
   peakTotalLabel: "Dec 2023",
   springPeakUsbp: 224_370,
   springPeakMonth: "2022-05",
-  latestUsbp: 9_295,
-  latestMonth: "2026-07",
-  latestLabel: "Jul 2026",
-  latestShareOfPeakPct: 3.7,
+  latestUsbp: 8_867,
+  latestMonth: "2026-11",
+  latestLabel: "Nov 2026",
+  latestShareOfPeakPct: 3.6,
   troughUsbp: 4_592,
   troughMonth: "2025-07",
   fy2022Usbp: 2_206_436,
   fy2023Usbp: 2_045_838,
   fy2024Usbp: 1_530_523,
   fy2025Usbp: 237_538,
-  fy2026YtdUsbp: 80_882,
-  fy2026YtdMonths: 10,
-  dropFromPeakPct: 96.3,
-  sameMonthJul2022: 181_834,
-  sameMonthJul2023: 132_642,
-  jul2026VsJul2022Pct: 5.1,
+  fy2026Usbp: 98_705,
+  fy2027YtdUsbp: 17_145,
+  fy2027YtdMonths: 2,
+  dropFromPeakPct: 96.4,
+  sameMonthNov2022: 207_680,
+  sameMonthNov2023: 191_106,
+  nov2026VsNov2022Pct: 4.3,
 } as const;
 
 export const VIZ_MARKERS = [
@@ -91,11 +88,11 @@ export type MonthRow = {
   confidence: Confidence;
 };
 
-/** Continuous USBP SW series; total (USBP+OFO) where Johnston/CBP published. */
+/** Monthly USBP series and the USBP+OFO total, from CBP data files. */
 export const MONTHLY: MonthRow[] = [
-  { date: "2021-10", label: "Oct 21", fiscalYear: 2022, monthIndex: 10, usbp: 159_113, phase: "buildup", confidence: "disclosed" },
-  { date: "2021-11", label: "Nov 21", fiscalYear: 2022, monthIndex: 11, usbp: 167_015, phase: "buildup", confidence: "disclosed" },
-  { date: "2021-12", label: "Dec 21", fiscalYear: 2022, monthIndex: 12, usbp: 170_602, phase: "buildup", confidence: "disclosed" },
+  { date: "2021-10", label: "Oct 21", fiscalYear: 2022, monthIndex: 10, usbp: 159_113, total: 164_837, phase: "buildup", confidence: "disclosed" },
+  { date: "2021-11", label: "Nov 21", fiscalYear: 2022, monthIndex: 11, usbp: 167_015, total: 174_845, phase: "buildup", confidence: "disclosed" },
+  { date: "2021-12", label: "Dec 21", fiscalYear: 2022, monthIndex: 12, usbp: 170_602, total: 179_253, phase: "buildup", confidence: "disclosed" },
   { date: "2022-01", label: "Jan 22", fiscalYear: 2022, monthIndex: 1, usbp: 147_877, total: 154_874, phase: "buildup", confidence: "disclosed" },
   { date: "2022-02", label: "Feb 22", fiscalYear: 2022, monthIndex: 2, usbp: 159_170, total: 166_010, phase: "buildup", confidence: "disclosed" },
   { date: "2022-03", label: "Mar 22", fiscalYear: 2022, monthIndex: 3, usbp: 211_181, total: 222_574, phase: "peak", confidence: "disclosed" },
@@ -117,49 +114,53 @@ export const MONTHLY: MonthRow[] = [
   { date: "2023-07", label: "Jul 23", fiscalYear: 2023, monthIndex: 7, usbp: 132_642, total: 183_479, phase: "easing", confidence: "disclosed" },
   { date: "2023-08", label: "Aug 23", fiscalYear: 2023, monthIndex: 8, usbp: 181_054, total: 232_963, phase: "peak", confidence: "disclosed" },
   { date: "2023-09", label: "Sep 23", fiscalYear: 2023, monthIndex: 9, usbp: 218_763, total: 269_735, phase: "peak", confidence: "disclosed" },
-  { date: "2023-10", label: "Oct 23", fiscalYear: 2024, monthIndex: 10, usbp: 188_749, total: 240_930, phase: "peak", confidence: "disclosed" },
+  { date: "2023-10", label: "Oct 23", fiscalYear: 2024, monthIndex: 10, usbp: 188_749, total: 240_927, phase: "peak", confidence: "disclosed" },
   { date: "2023-11", label: "Nov 23", fiscalYear: 2024, monthIndex: 11, usbp: 191_106, total: 242_399, phase: "peak", confidence: "disclosed" },
-  { date: "2023-12", label: "Dec 23", fiscalYear: 2024, monthIndex: 12, usbp: 249_740, total: 301_982, phase: "peak", confidence: "disclosed" },
-  { date: "2024-01", label: "Jan 24", fiscalYear: 2024, monthIndex: 1, usbp: 124_215, total: 176_196, phase: "easing", confidence: "disclosed" },
-  { date: "2024-02", label: "Feb 24", fiscalYear: 2024, monthIndex: 2, usbp: 140_641, total: 189_911, phase: "easing", confidence: "disclosed" },
+  { date: "2023-12", label: "Dec 23", fiscalYear: 2024, monthIndex: 12, usbp: 249_740, total: 301_981, phase: "peak", confidence: "disclosed" },
+  { date: "2024-01", label: "Jan 24", fiscalYear: 2024, monthIndex: 1, usbp: 124_215, total: 176_195, phase: "easing", confidence: "disclosed" },
+  { date: "2024-02", label: "Feb 24", fiscalYear: 2024, monthIndex: 2, usbp: 140_641, total: 189_913, phase: "easing", confidence: "disclosed" },
   { date: "2024-03", label: "Mar 24", fiscalYear: 2024, monthIndex: 3, usbp: 137_473, total: 189_359, phase: "easing", confidence: "disclosed" },
-  { date: "2024-04", label: "Apr 24", fiscalYear: 2024, monthIndex: 4, usbp: 128_895, total: 179_741, phase: "easing", confidence: "disclosed" },
-  { date: "2024-05", label: "May 24", fiscalYear: 2024, monthIndex: 5, usbp: 117_905, total: 170_715, phase: "easing", confidence: "disclosed" },
-  { date: "2024-06", label: "Jun 24", fiscalYear: 2024, monthIndex: 6, usbp: 83_532, total: 130_419, phase: "easing", confidence: "disclosed" },
-  { date: "2024-07", label: "Jul 24", fiscalYear: 2024, monthIndex: 7, usbp: 56_400, phase: "collapse", confidence: "disclosed" },
-  { date: "2024-08", label: "Aug 24", fiscalYear: 2024, monthIndex: 8, usbp: 58_009, phase: "collapse", confidence: "disclosed" },
-  { date: "2024-09", label: "Sep 24", fiscalYear: 2024, monthIndex: 9, usbp: 53_858, phase: "collapse", confidence: "disclosed" },
-  { date: "2024-10", label: "Oct 24", fiscalYear: 2025, monthIndex: 10, usbp: 56_515, phase: "collapse", confidence: "disclosed" },
-  { date: "2024-11", label: "Nov 24", fiscalYear: 2025, monthIndex: 11, usbp: 46_609, phase: "collapse", confidence: "disclosed" },
-  { date: "2024-12", label: "Dec 24", fiscalYear: 2025, monthIndex: 12, usbp: 47_320, phase: "collapse", confidence: "disclosed" },
-  { date: "2025-01", label: "Jan 25", fiscalYear: 2025, monthIndex: 1, usbp: 29_105, phase: "collapse", confidence: "disclosed" },
-  { date: "2025-02", label: "Feb 25", fiscalYear: 2025, monthIndex: 2, usbp: 8_349, phase: "floor", confidence: "disclosed" },
-  { date: "2025-03", label: "Mar 25", fiscalYear: 2025, monthIndex: 3, usbp: 7_179, phase: "floor", confidence: "disclosed" },
-  { date: "2025-04", label: "Apr 25", fiscalYear: 2025, monthIndex: 4, usbp: 8_376, phase: "floor", confidence: "disclosed" },
-  { date: "2025-05", label: "May 25", fiscalYear: 2025, monthIndex: 5, usbp: 8_724, phase: "floor", confidence: "disclosed" },
-  { date: "2025-06", label: "Jun 25", fiscalYear: 2025, monthIndex: 6, usbp: 6_066, phase: "floor", confidence: "disclosed" },
-  { date: "2025-07", label: "Jul 25", fiscalYear: 2025, monthIndex: 7, usbp: 4_592, phase: "floor", confidence: "disclosed" },
-  { date: "2025-08", label: "Aug 25", fiscalYear: 2025, monthIndex: 8, usbp: 6_317, phase: "floor", confidence: "disclosed" },
-  { date: "2025-09", label: "Sep 25", fiscalYear: 2025, monthIndex: 9, usbp: 8_386, phase: "floor", confidence: "disclosed" },
-  { date: "2025-10", label: "Oct 25", fiscalYear: 2026, monthIndex: 10, usbp: 7_988, phase: "floor", confidence: "disclosed" },
-  { date: "2025-11", label: "Nov 25", fiscalYear: 2026, monthIndex: 11, usbp: 7_353, phase: "floor", confidence: "disclosed" },
-  { date: "2025-12", label: "Dec 25", fiscalYear: 2026, monthIndex: 12, usbp: 6_476, phase: "floor", confidence: "disclosed" },
-  { date: "2026-01", label: "Jan 26", fiscalYear: 2026, monthIndex: 1, usbp: 6_076, phase: "floor", confidence: "disclosed" },
-  { date: "2026-02", label: "Feb 26", fiscalYear: 2026, monthIndex: 2, usbp: 6_599, phase: "floor", confidence: "disclosed" },
-  { date: "2026-03", label: "Mar 26", fiscalYear: 2026, monthIndex: 3, usbp: 8_269, phase: "floor", confidence: "disclosed" },
-  { date: "2026-04", label: "Apr 26", fiscalYear: 2026, monthIndex: 4, usbp: 8_964, phase: "floor", confidence: "disclosed" },
-  { date: "2026-05", label: "May 26", fiscalYear: 2026, monthIndex: 5, usbp: 10_007, phase: "floor", confidence: "disclosed" },
-  { date: "2026-06", label: "Jun 26", fiscalYear: 2026, monthIndex: 6, usbp: 9_855, phase: "floor", confidence: "disclosed" },
-  { date: "2026-07", label: "Jul 26", fiscalYear: 2026, monthIndex: 7, usbp: 9_295, phase: "floor", confidence: "disclosed" },
+  { date: "2024-04", label: "Apr 24", fiscalYear: 2024, monthIndex: 4, usbp: 128_895, total: 179_737, phase: "easing", confidence: "disclosed" },
+  { date: "2024-05", label: "May 24", fiscalYear: 2024, monthIndex: 5, usbp: 117_905, total: 170_716, phase: "easing", confidence: "disclosed" },
+  { date: "2024-06", label: "Jun 24", fiscalYear: 2024, monthIndex: 6, usbp: 83_532, total: 130_415, phase: "easing", confidence: "disclosed" },
+  { date: "2024-07", label: "Jul 24", fiscalYear: 2024, monthIndex: 7, usbp: 56_400, total: 104_100, phase: "collapse", confidence: "disclosed" },
+  { date: "2024-08", label: "Aug 24", fiscalYear: 2024, monthIndex: 8, usbp: 58_009, total: 107_473, phase: "collapse", confidence: "disclosed" },
+  { date: "2024-09", label: "Sep 24", fiscalYear: 2024, monthIndex: 9, usbp: 53_858, total: 101_790, phase: "collapse", confidence: "disclosed" },
+  { date: "2024-10", label: "Oct 24", fiscalYear: 2025, monthIndex: 10, usbp: 56_515, total: 106_316, phase: "collapse", confidence: "disclosed" },
+  { date: "2024-11", label: "Nov 24", fiscalYear: 2025, monthIndex: 11, usbp: 46_609, total: 94_183, phase: "collapse", confidence: "disclosed" },
+  { date: "2024-12", label: "Dec 24", fiscalYear: 2025, monthIndex: 12, usbp: 47_320, total: 96_033, phase: "collapse", confidence: "disclosed" },
+  { date: "2025-01", label: "Jan 25", fiscalYear: 2025, monthIndex: 1, usbp: 29_105, total: 61_445, phase: "collapse", confidence: "disclosed" },
+  { date: "2025-02", label: "Feb 25", fiscalYear: 2025, monthIndex: 2, usbp: 8_349, total: 11_710, phase: "floor", confidence: "disclosed" },
+  { date: "2025-03", label: "Mar 25", fiscalYear: 2025, monthIndex: 3, usbp: 7_179, total: 11_011, phase: "floor", confidence: "disclosed" },
+  { date: "2025-04", label: "Apr 25", fiscalYear: 2025, monthIndex: 4, usbp: 8_376, total: 12_023, phase: "floor", confidence: "disclosed" },
+  { date: "2025-05", label: "May 25", fiscalYear: 2025, monthIndex: 5, usbp: 8_724, total: 12_450, phase: "floor", confidence: "disclosed" },
+  { date: "2025-06", label: "Jun 25", fiscalYear: 2025, monthIndex: 6, usbp: 6_066, total: 9_300, phase: "floor", confidence: "disclosed" },
+  { date: "2025-07", label: "Jul 25", fiscalYear: 2025, monthIndex: 7, usbp: 4_592, total: 7_822, phase: "floor", confidence: "disclosed" },
+  { date: "2025-08", label: "Aug 25", fiscalYear: 2025, monthIndex: 8, usbp: 6_317, total: 9_731, phase: "floor", confidence: "disclosed" },
+  { date: "2025-09", label: "Sep 25", fiscalYear: 2025, monthIndex: 9, usbp: 8_386, total: 11_647, phase: "floor", confidence: "disclosed" },
+  { date: "2025-10", label: "Oct 25", fiscalYear: 2026, monthIndex: 10, usbp: 7_987, total: 11_703, phase: "floor", confidence: "disclosed" },
+  { date: "2025-11", label: "Nov 25", fiscalYear: 2026, monthIndex: 11, usbp: 7_353, total: 10_960, phase: "floor", confidence: "disclosed" },
+  { date: "2025-12", label: "Dec 25", fiscalYear: 2026, monthIndex: 12, usbp: 6_476, total: 9_992, phase: "floor", confidence: "disclosed" },
+  { date: "2026-01", label: "Jan 26", fiscalYear: 2026, monthIndex: 1, usbp: 6_077, total: 9_730, phase: "floor", confidence: "disclosed" },
+  { date: "2026-02", label: "Feb 26", fiscalYear: 2026, monthIndex: 2, usbp: 6_599, total: 9_613, phase: "floor", confidence: "disclosed" },
+  { date: "2026-03", label: "Mar 26", fiscalYear: 2026, monthIndex: 3, usbp: 8_271, total: 11_736, phase: "floor", confidence: "disclosed" },
+  { date: "2026-04", label: "Apr 26", fiscalYear: 2026, monthIndex: 4, usbp: 8_969, total: 12_859, phase: "floor", confidence: "disclosed" },
+  { date: "2026-05", label: "May 26", fiscalYear: 2026, monthIndex: 5, usbp: 10_011, total: 13_544, phase: "floor", confidence: "disclosed" },
+  { date: "2026-06", label: "Jun 26", fiscalYear: 2026, monthIndex: 6, usbp: 9_856, total: 12_904, phase: "floor", confidence: "disclosed" },
+  { date: "2026-07", label: "Jul 26", fiscalYear: 2026, monthIndex: 7, usbp: 9_296, total: 12_732, phase: "floor", confidence: "disclosed" },
+  { date: "2026-08", label: "Aug 26", fiscalYear: 2026, monthIndex: 8, usbp: 8_874, total: 12_246, phase: "floor", confidence: "disclosed" },
+  { date: "2026-09", label: "Sep 26", fiscalYear: 2026, monthIndex: 9, usbp: 8_936, total: 11_964, phase: "floor", confidence: "disclosed" },
+  { date: "2026-10", label: "Oct 26", fiscalYear: 2027, monthIndex: 10, usbp: 8_278, total: 11_315, phase: "floor", confidence: "disclosed" },
+  { date: "2026-11", label: "Nov 26", fiscalYear: 2027, monthIndex: 11, usbp: 8_867, total: 11_859, phase: "floor", confidence: "disclosed" },
 ];
 
 export type WindowId = "all" | "peak" | "post" | "fy26";
 
 export const WINDOW_OPTIONS: { id: WindowId; label: string }[] = [
-  { id: "all", label: "Oct 21–Jul 26" },
+  { id: "all", label: "Oct 21–Nov 26" },
   { id: "peak", label: "Peak era FY22–23" },
   { id: "post", label: "Since Jan 2024" },
-  { id: "fy26", label: "FY2026 YTD" },
+  { id: "fy26", label: "FY2026" },
 ];
 
 export type MetricId = "usbp" | "total" | "shareOfPeak";
@@ -281,22 +282,21 @@ export const PEAK_MIX = [
     id: "dec23",
     label: "Dec 2023",
     usbp: 249_740,
-    ofo: 301_982 - 249_740,
-    total: 301_982,
+    ofo: 301_981 - 249_740,
+    total: 301_981,
   },
   {
-    id: "jul26",
-    label: "Jul 2026*",
-    usbp: 9_295,
-    ofo: null as number | null,
-    total: null as number | null,
-    note: "USBP only; OFO not broken out on FY2026 nationwide table",
+    id: "nov26",
+    label: "Nov 2026",
+    usbp: 8_867,
+    ofo: 11_859 - 8_867,
+    total: 11_859,
   },
 ] as const;
 
 export const PEAK_MIX_PIE = [
   { name: "USBP (between POEs)", value: 249_740, fill: "#0f172a" },
-  { name: "OFO (at ports)", value: 301_982 - 249_740, fill: "#38bdf8" },
+  { name: "OFO (at ports)", value: 301_981 - 249_740, fill: "#38bdf8" },
 ] as const;
 
 export type FyRow = {
@@ -311,7 +311,8 @@ export const FY_TOTALS: FyRow[] = [
   { fy: "FY2023", usbp: 2_045_838, note: "Second consecutive 2M+ year", complete: true },
   { fy: "FY2024", usbp: 1_530_523, note: "Still above pre-2021 norms", complete: true },
   { fy: "FY2025", usbp: 237_538, note: "Lowest since FY1970 (Pew/CBP)", complete: true },
-  { fy: "FY2026 YTD", usbp: 80_882, note: "Oct 2025–Jul 2026 (10 months)", complete: false },
+  { fy: "FY2026", usbp: 98_705, note: "Less than half of FY2025", complete: true },
+  { fy: "FY2027 YTD", usbp: 17_145, note: "Oct–Nov 2026 (2 months)", complete: false },
 ];
 
 /** Calendar-month overlay: peak-year path vs latest floor year. */
@@ -331,7 +332,7 @@ export const COMPARISON_TABLE = [
   {
     month: "Dec 2023 (peak)",
     usbp: 249_740,
-    total: 301_982,
+    total: 301_981,
     shareOfPeak: "100%",
     note: "Highest USBP month in modern CBP tables",
   },
@@ -350,32 +351,32 @@ export const COMPARISON_TABLE = [
     note: "Post–Title 42 autumn surge",
   },
   {
-    month: "Jul 2022",
-    usbp: 181_834,
-    total: 200_162,
-    shareOfPeak: "72.8%",
+    month: "Nov 2022",
+    usbp: 207_680,
+    total: 235_173,
+    shareOfPeak: "83.2%",
     note: "Same calendar month, peak era",
   },
   {
-    month: "Jul 2023",
-    usbp: 132_642,
-    total: 183_479,
-    shareOfPeak: "53.1%",
+    month: "Nov 2023",
+    usbp: 191_106,
+    total: 242_399,
+    shareOfPeak: "76.5%",
     note: "Same calendar month, mid-easing",
   },
   {
-    month: "Jul 2026 (latest)",
-    usbp: 9_295,
-    total: null as number | null,
-    shareOfPeak: "3.7%",
-    note: "CBP Nationwide FY2026 table",
+    month: "Nov 2026 (latest)",
+    usbp: 8_867,
+    total: 11_859 as number | null,
+    shareOfPeak: "3.6%",
+    note: "CBP FY2027 data",
   },
 ] as const;
 
-/** Early FY2021–22 totals for Oct–Dec used above — verify Oct 2021 totals from Johnston if present. */
+/** The headline figures must agree with the monthly series. */
 export function validateHeadlineInvariants(): boolean {
   const peak = MONTHLY.find((m) => m.date === "2023-12");
-  const latest = MONTHLY.find((m) => m.date === "2026-07");
+  const latest = MONTHLY.find((m) => m.date === HEADLINE.latestMonth);
   if (!peak || !latest) return false;
   if (peak.usbp !== HEADLINE.peakUsbp) return false;
   if (latest.usbp !== HEADLINE.latestUsbp) return false;
