@@ -133,4 +133,7 @@ NODE_OPTIONS="--import $PWD/scripts/lane2/use-system-chromium.mjs" node scripts/
 - Batch 29 (03:17 UTC round, Dec 24): one post, interest on the federal debt
   (Treasury Fiscal Data). Also shortened two of this lane's descriptions that
   ran over 160 characters (asteroids, earthquakes).
+- PR #6 (17 posts, batches 11-29) was merged; nothing deployed by this lane.
+  Batch 30 on: new pull request.
+- Batch 30: one post, carbon dioxide at Mauna Loa (NOAA GML).
 - Before each batch: merge `master` and read `docs/fact-check-log.md` (lane 3).

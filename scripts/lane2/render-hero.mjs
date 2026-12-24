@@ -41,6 +41,7 @@ const heatingData = await load("heating");
 const droughtData = await load("drought");
 const wildfireData = await load("wildfire");
 const interestData = await load("interest");
+const co2Data = await load("co2");
 const driverData = await load("drivers");
 const ecommerceData = await load("ecommerce");
 const homeSizeData = await load("home-size");
@@ -440,7 +441,17 @@ const interestHero = () => {
   return frame("Debt Interest Tops $1 Trillion", "Interest on publicly issued U.S. debt by fiscal year", [["Earlier years", BLUE], ["Fiscal 2026", ORANGE]], body);
 };
 
+const co2Hero = () => {
+  const rows = co2Data.MONTHLY;
+  const x = (i) => LEFT + (i / (rows.length - 1)) * WIDTH;
+  const y = (v) => BOTTOM - ((v - 310) / 125) * (BOTTOM - TOP - 20);
+  const line = (key, color, w) => `<polyline points="${rows.map((r, i) => `${x(i)},${y(r[key])}`).join(" ")}" fill="none" stroke="${color}" stroke-width="${w}" stroke-linejoin="round"/>`;
+  const body = line("ppm", ORANGE, 3) + line("trend", BLUE, 6) + text(LEFT + 36, BOTTOM + 44, "1958", 24, MUTED) + text(LEFT + WIDTH - 36, BOTTOM + 44, "2026", 24, MUTED);
+  return frame("Carbon Dioxide Is Speeding Up", "Mauna Loa monthly carbon dioxide, parts per million, 1958 to November 2026", [["Monthly", ORANGE], ["Season removed", BLUE]], body);
+};
+
 const HEROES = {
+  "global-systems-carbon-dioxide-rising-nearly-three-times-as-fast-as-1960s": co2Hero,
   "finance-interest-on-us-debt-topped-one-trillion-in-fiscal-2026": interestHero,
   "global-systems-wildfires-burned-9-5-million-acres-in-2026": wildfireHero,
   "food-agriculture-drought-covered-half-the-lower-48-in-2026": droughtHero,
