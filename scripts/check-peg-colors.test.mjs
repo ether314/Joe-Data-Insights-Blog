@@ -36,13 +36,13 @@ check("nine map extras are present in the data module", () => {
   for (const n of NINE) assert.ok(MAP_EXTRAS[n], `${n} missing from MAP_EXTRAS`);
 });
 check("hard map extras bucket as no-tender, not floating", () => {
-  for (const n of ["Puerto Rico", "Guam", "U.S. Virgin Is.", "American Samoa", "N. Mariana Is.", "Greenland"]) {
+  for (const n of ["Puerto Rico", "Guam", "U.S. Virgin Is.", "American Samoa", "N. Mariana Is."]) {
     assert.equal(MAP_EXTRAS[n].kind, "Hard", `${n} expected Hard`);
     assert.equal(imfBucket(null, MAP_EXTRAS[n]), "no-tender", n);
   }
 });
 check("soft map extras bucket as conventional, not floating", () => {
-  for (const n of ["Guernsey", "Jersey", "Isle of Man"]) {
+  for (const n of ["Greenland", "Guernsey", "Jersey", "Isle of Man"]) {
     assert.equal(MAP_EXTRAS[n].kind, "Soft", `${n} expected Soft`);
     assert.equal(imfBucket(null, MAP_EXTRAS[n]), "conventional", n);
   }

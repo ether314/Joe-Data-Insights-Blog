@@ -397,7 +397,7 @@ function DetailTable({ rows }: { rows: Peg[] }) {
     return (
       <th
         aria-sort={sortKey === k ? (sortDir === "asc" ? "ascending" : "descending") : "none"}
-        className={`sticky top-0 px-2 py-1.5 text-[11px] font-semibold uppercase tracking-wider ${align === "right" ? "text-right" : "text-left"}`}
+        className={`sticky top-0 p-0 text-[11px] font-semibold uppercase tracking-wider ${align === "right" ? "text-right" : "text-left"}`}
         style={{ color: INK_MUTED, background: NAVY_DEEP, borderBottom: `1px solid ${NAVY_BORDER}` }}
       >
         <button
@@ -409,7 +409,7 @@ function DetailTable({ rows }: { rows: Peg[] }) {
               setSortDir("asc");
             }
           }}
-          className="cursor-pointer select-none rounded-sm bg-transparent p-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400"
+          className={`block w-full cursor-pointer select-none rounded-sm bg-transparent px-2 py-1.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-cyan-400 ${align === "right" ? "text-right" : "text-left"}`}
           style={{ color: "inherit", font: "inherit", letterSpacing: "inherit", textTransform: "inherit" }}
         >
           {label}
