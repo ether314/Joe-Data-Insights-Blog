@@ -71,3 +71,7 @@ Receipts, payments, refunds, shares of GDP and of all receipts, monthly figures,
 - "The other low stretch began in fiscal 2018" reads as though 2026 is part of a stretch. Suggest "An earlier low stretch".
 - The worked example's equipment is bought "in 2025"; the 100% rate needs it acquired after January 19, 2025.
 - The sentence on disaster filing postponements has no source in the list.
+
+# Fifth post: household wealth
+
+Checked December 24, 2026, at head cd6c48f, against dfa.zip, the announcements page and the methods paper from www.federalreserve.gov (no refusals). No errors found. The corporate tax post fixes at this head are in.
