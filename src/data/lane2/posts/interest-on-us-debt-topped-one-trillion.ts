@@ -1,5 +1,5 @@
 import type { Post } from "@/types/post";
-import { RATES, RETRIEVED, TO_DATE, YEARS } from "../interest.data";
+import { NET_INTEREST, RATES, RETRIEVED, TO_DATE, YEARS } from "../interest.data";
 import { claim, mdTable } from "./util";
 
 const year = (y: number) => YEARS.find((r) => r.year === y)!;
@@ -41,6 +41,7 @@ const rateTable = mdTable(
 );
 
 claim(last.year === 2026, "latest full fiscal year is 2026");
+claim(NET_INTEREST.year === last.year && Math.abs(NET_INTEREST.value - last.publicInterest) < 30, "net interest close to public issues");
 claim(last.publicInterest > 1000 && YEARS.slice(0, -1).every((r) => r.publicInterest < 1000), "first year above one trillion");
 claim(last.publicInterest / low.publicInterest > 2.5 && last.publicInterest / low.publicInterest < 3, "nearly tripled since 2021");
 claim(last.debtPublic / low.debtPublic < 1.6 && last.rate / low.rate > 2, "rate rose more than debt");
@@ -137,7 +138,7 @@ These tables do not divide the interest among them. Some of what is paid to the 
 
 ## How to read a debt headline
 
-Check which interest figure is used: public issues, the total including government accounts, or net interest in the budget. They differ by hundreds of billions of dollars.
+Check which interest figure is used: public issues, the total including government accounts, or net interest in the budget. Adding government accounts puts about ${bn(last.accountInterest)} on top of public issues. Net interest in the budget, ${bn(NET_INTEREST.value)} in fiscal ${NET_INTEREST.year}, happens to land close to the public-issues figure.
 
 Then check the year. Fiscal years run from October to September, so "${last.year}" here ends three months before the calendar year does.
 
@@ -157,7 +158,7 @@ Sources:
 export const post: Post = {
   id: "l2-interest",
   slug: "interest-on-us-debt-topped-one-trillion-in-fiscal-2026",
-  title: "Interest on Publicly Held U.S. Debt Topped $1 Trillion in Fiscal 2026",
+  title: "Interest on Publicly Issued U.S. Debt Topped $1 Trillion in Fiscal 2026",
   excerpt: `${bn(last.publicInterest)} in fiscal ${last.year}, up from ${bn(low.publicInterest)} in ${low.year}. The average rate rose much faster than the debt did.`,
   content,
   category: "Finance",

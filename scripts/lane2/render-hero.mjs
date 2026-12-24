@@ -437,7 +437,7 @@ const interestHero = () => {
     return `<rect x="${LEFT + i * slot + 5}" y="${BOTTOM - h}" width="${slot - 10}" height="${h}" fill="${r === rows.at(-1) ? ORANGE : BLUE}"/>`;
   }).join("");
   const body = bars + text(LEFT + 36, BOTTOM + 44, "2011", 24, MUTED) + text(LEFT + WIDTH - 36, BOTTOM + 44, "2026", 24, MUTED);
-  return frame("Debt Interest Tops $1 Trillion", "Interest on publicly held U.S. debt by fiscal year", [["Earlier years", BLUE], ["Fiscal 2026", ORANGE]], body);
+  return frame("Debt Interest Tops $1 Trillion", "Interest on publicly issued U.S. debt by fiscal year", [["Earlier years", BLUE], ["Fiscal 2026", ORANGE]], body);
 };
 
 const HEROES = {

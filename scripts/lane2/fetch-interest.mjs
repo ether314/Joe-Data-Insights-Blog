@@ -63,11 +63,17 @@ const blanks = RATES.filter((r) => Object.keys(r).length !== 5).map((r) => `${r.
 if (blanks.length > 3) throw new Error(`rates missing: ${blanks.join(", ")}`);
 console.log("months with a blank class:", blanks);
 
+// The budget's own "net interest" line for the latest fiscal year, for comparison.
+const functions = await all(`v1/accounting/mts/mts_table_9?filter=record_date:eq:${LAST_FY}-09-30`);
+const netRow = functions.find((r) => r.classification_desc === "Net Interest");
+if (!netRow) throw new Error("no net interest line");
+const NET_INTEREST = { year: LAST_FY, value: billions(Number(netRow.current_fytd_rcpt_outly_amt)) };
+
 writeDataModule("src/data/lane2/interest.data.ts", {
   script: "scripts/lane2/fetch-interest.mjs",
   types: `export type Year = { year: number; publicInterest: number; accountInterest: number; debtPublic: number; rate: number; receipts: number | null };
 export type Rate = { date: string; marketable?: number; bills?: number; notes?: number; bonds?: number };
 export type ToDate = { year: number; through: string; publicInterest: number; earlier: number };`,
-  exports: { RETRIEVED: { value: today() }, YEARS: { type: "Year[]", value: YEARS }, TO_DATE: { type: "ToDate", value: TO_DATE }, RATES: { type: "Rate[]", value: RATES } },
+  exports: { RETRIEVED: { value: today() }, NET_INTEREST: { type: "{ year: number; value: number }", value: NET_INTEREST }, YEARS: { type: "Year[]", value: YEARS }, TO_DATE: { type: "ToDate", value: TO_DATE }, RATES: { type: "Rate[]", value: RATES } },
 });
 console.log(YEARS, TO_DATE, RATES.at(-1), RATES[0], Math.min(...RATES.filter((r) => r.marketable).map((r) => r.marketable)));
