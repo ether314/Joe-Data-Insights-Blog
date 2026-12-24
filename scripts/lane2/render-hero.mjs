@@ -50,6 +50,7 @@ const corpData = await load("corporate-tax");
 const wealthData = await load("wealth");
 const campaignData = await load("campaign-money");
 const ordersData = await load("executive-orders");
+const bondData = await load("savings-bonds");
 const driverData = await load("drivers");
 const ecommerceData = await load("ecommerce");
 const homeSizeData = await load("home-size");
@@ -577,7 +578,22 @@ const ordersHero = () => {
   return frame("A Fast Start, Then a Slowdown", "Executive orders signed, running total by day of each presidential term since 1997", [["Term that began in 2025", ORANGE], ["Earlier terms", BLUE]], lines + end + years);
 };
 
+const bondHero = () => {
+  const rows = bondData.MONTHS.slice(-24);
+  const slot = WIDTH / rows.length;
+  const max = Math.max(...rows.map((r) => r.i));
+  const bars = rows.map((r, i) => {
+    const h = (r.i / max) * (BOTTOM - TOP - 50);
+    const latest = i === rows.length - 1;
+    const tag = latest ? text(LEFT + i * slot + slot / 2 - 20, BOTTOM - h - 16, `$${Math.round(r.i / 1e6)}M`, 34, ORANGE) : "";
+    return `<rect x="${LEFT + i * slot + 5}" y="${BOTTOM - h}" width="${slot - 10}" height="${h}" fill="${latest ? ORANGE : BLUE}"/>${tag}`;
+  }).join("");
+  const ends = text(LEFT + 40, BOTTOM + 44, rows[0].month.slice(0, 4), 24, MUTED) + text(LEFT + WIDTH - 40, BOTTOM + 44, "Nov 2026", 24, MUTED);
+  return frame("I Bonds Jump in November", "Monthly I bond purchases through TreasuryDirect, last 24 months", [["Earlier months", BLUE], ["November 2026", ORANGE]], bars + ends);
+};
+
 const HEROES = {
+  "finance-i-bond-sales-jumped-sevenfold-in-november-2026": bondHero,
   "politics-executive-orders-slowed-sharply-in-2026": ordersHero,
   "politics-candidates-own-money-hit-a-high-in-2026-house-races": campaignHero,
   "economics-richest-10-percent-hold-two-thirds-of-us-household-wealth": wealthHero,
