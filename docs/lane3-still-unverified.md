@@ -32,7 +32,7 @@ If you download any of these, tell lane 3 where you put them and I will check th
 | `streaming-video-cpi-versus-cable-and-satellite-tv-cpi-2026` | That the cable index leaves out standalone streaming services | BLS factsheet on the residential telecommunications price index | bls.gov |
 | `world-currency-pegs` | Each country's exchange rate arrangement (spot checks only) | IMF, Annual Report on Exchange Arrangements and Exchange Restrictions, 2023 | www.imf.org |
 
-`colorado-river-compact-vs-actual-flows-2026` also has one unchecked input, the 16.4 million acre-feet the 1922 compact assumed. The source was not opened, not refused: [Reclamation's compact text](https://www.usbr.gov/lc/region/g1000/pdfiles/crcompct.pdf) and natural flow tables.
+The Colorado River post's 16.4 million acre-feet was checked later on December 24 against the compact text and an American Geophysical Union article; it is the river flow assumed in 1922, not an allocation, and the thumbnail and summary are corrected on `master`.
 
 ## 3. Lane 2's newer posts
 
