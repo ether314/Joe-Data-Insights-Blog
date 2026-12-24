@@ -18,10 +18,12 @@ const read = (name) => fs.readFileSync(path.join(dir, name), "utf8");
 // The control (or caption) must follow its gate within a short distance, so the
 // gate wraps it and not some other element.
 function assertGated(src, gate, marker, label) {
-  const at = src.indexOf(gate);
+  const found = src.indexOf(marker);
+  assert.ok(found >= 0, `${label}: missing ${marker}`);
+  const at = src.lastIndexOf(gate, found);
   assert.ok(at >= 0, `${label}: missing gate ${gate}`);
-  const found = src.indexOf(marker, at);
-  assert.ok(found >= 0 && found - at < 400, `${label}: ${marker} is not inside ${gate}`);
+  // The gate must open this element: no earlier element closes between them.
+  assert.ok(!src.slice(at, found).includes(")}"), `${label}: ${marker} is not inside ${gate}`);
 }
 
 test("Colorado River: Window stays reachable on every panel and says what it drives", () => {
