@@ -2,7 +2,7 @@
 // Run: npx tsx scripts/check-inline-code-spans.tsx
 import React from "react";
 import { renderToStaticMarkup } from "react-dom/server";
-import { renderInlineMarkdown } from "../src/lib/markdown";
+import { renderInlineMarkdown, renderListItemContent } from "../src/lib/markdown";
 
 const exact: Array<[string, string]> = [
   ["Count `TERMCBCCALLNS` rows.", "Count <code>TERMCBCCALLNS</code> rows."],
@@ -24,7 +24,21 @@ const contains: Array<[string, string]> = [
   ["[see `x_y`](https://example.com/a)", 'href="https://example.com/a"'],
 ];
 
+// List items split "title — detail" on a dash; a dash or star inside a code span must not split.
+const listItems: Array<[string, string]> = [
+  ["`a — b` is a demo — detail", '<span class="block text-slate-900"><code>a — b</code> is a demo</span>'],
+  ["`a — b` only", "<code>a — b</code> only"],
+  ["Use `*x` and title — detail", '<span class="block text-slate-900">Use <code>*x</code> and title</span>'],
+];
+
 let failures = 0;
+for (const [input, fragment] of listItems) {
+  const got = renderToStaticMarkup(<>{renderListItemContent(input)}</>);
+  if (!got.includes(fragment)) {
+    failures += 1;
+    console.error(`FAIL list item\n  input:    ${input}\n  fragment: ${fragment}\n  got:      ${got}`);
+  }
+}
 for (const [input, expected] of exact) {
   const got = renderToStaticMarkup(<>{renderInlineMarkdown(input)}</>);
   if (got !== expected) {
@@ -40,7 +54,7 @@ for (const [input, fragment] of contains) {
   }
 }
 
-const total = exact.length + contains.length;
+const total = exact.length + contains.length + listItems.length;
 if (failures > 0) {
   console.error(`${failures} of ${total} inline code span checks failed`);
   process.exitCode = 1;

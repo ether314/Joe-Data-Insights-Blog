@@ -250,13 +250,16 @@ export function renderInlineMarkdown(text: string): ReactNode {
 }
 
 /** Splits "title — detail" list items into a stacked title + muted detail. */
-function renderListItemContent(text: string): ReactNode {
-  let dashIndex = text.indexOf(" — ");
+export function renderListItemContent(text: string): ReactNode {
+  // Search a masked copy so a dash, bracket or star inside a code span cannot drive the split.
+  // Masking keeps offsets identical, so the slices below still come from `text`.
+  const masked = maskCodeSpans(text);
+  let dashIndex = masked.indexOf(" — ");
   // A dash inside a link's text belongs to the link; splitting there breaks it.
   while (dashIndex !== -1) {
-    const lead = text.slice(0, dashIndex);
+    const lead = masked.slice(0, dashIndex);
     if (lead.lastIndexOf("[") <= lead.lastIndexOf("]")) break;
-    dashIndex = text.indexOf(" — ", dashIndex + 1);
+    dashIndex = masked.indexOf(" — ", dashIndex + 1);
   }
   if (dashIndex === -1) {
     return renderInlineMarkdown(text);
@@ -264,7 +267,7 @@ function renderListItemContent(text: string): ReactNode {
 
   // Do not split when the dash sits inside unclosed **bold** or *italic*
   // (e.g. **Title — 45%**). Splitting would leave literal markers in the DOM.
-  const before = text.slice(0, dashIndex);
+  const before = masked.slice(0, dashIndex);
   const boldMarkersBefore = before.match(/\*\*/g)?.length ?? 0;
   if (boldMarkersBefore % 2 === 1) {
     return renderInlineMarkdown(text);
