@@ -40,6 +40,7 @@ Built on December 24, 2026 from the session and agent logs and the repository, w
 ## Weaker cases
 
 - us-generic-sterile-injectable-shortages-2026: figures from trade coverage and a copy of a USP release after www.usp.org refused.
+- ai-power-grid-research-2026: the International Energy Agency's pages refused; checks of some figures (for example 485 TWh for 2025) rest on search-result summaries.
 - Some figures were only ever compared with search-result summaries of pages that refused (for example the EIA prices behind the electric-car cost post). No page was fetched.
 - Checked against a copy, but the published figures did not come from it: airline fares, streaming video, work stoppages (DBnomics), FEMA declarations (Hugging Face copies), dam emergency plans (CRS copy).
 
