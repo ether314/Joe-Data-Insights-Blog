@@ -13,6 +13,7 @@ import {
   type MapFeat,
   type Peg,
 } from "@/data/world-currency-pegs-2026-data";
+import { imfBucket } from "./world-currency-pegs-buckets.mjs";
 
 // viz-types: anchor-currency choropleth, IMF-class choropleth, country detail table | layout: default
 // smoke-marker: World currency pegs — anchor view
@@ -51,24 +52,6 @@ function ancFill(anc: string): string {
   if (anc === "GBP") return COL_GBP;
   if (anc === "Basket") return COL_BASKET;
   return COL_OTHER;
-}
-
-function imfBucket(peg: Peg | null, name: string): "no-tender" | "board" | "conventional" | "crawl" | "dirty" | "other" | "float" {
-  if (!peg) {
-    if (EURO_SET.has(name)) return "float";
-    return "float";
-  }
-  const imf = (peg.imf ?? "").toLowerCase();
-  if (imf.includes("no separate legal")) return "no-tender";
-  if (imf.includes("currency board")) return "board";
-  if (imf.includes("crawl-like")) return "crawl";
-  if (imf.includes("crawling peg") || imf.includes("crawling band") || imf.includes("crawl")) return "crawl";
-  if (imf.includes("stabilized")) return "dirty";
-  if (imf.includes("conventional peg")) return "conventional";
-  if (imf.includes("horizontal band")) return "dirty";
-  if (imf.includes("other managed") || imf.includes("not an imf")) return "other";
-  if (imf.includes("exited") || imf.includes("free floating")) return "float";
-  return peg.kind === "Hard" ? "no-tender" : peg.kind === "Soft" ? "conventional" : peg.kind === "Crawl" ? "crawl" : peg.kind === "Dirty" ? "dirty" : "other";
 }
 
 function imfFill(b: ReturnType<typeof imfBucket>): string {
@@ -180,7 +163,7 @@ function PegChoropleth({
             if (mode === "anc") {
               fill = ancFill(paint.anc);
             } else {
-              const b = imfBucket(paint.peg, f.n);
+              const b = imfBucket(paint.peg, MAP_EXTRAS[f.n]);
               if (isEuro || isFloatingUnion) fill = COL_FLOAT;
               else fill = imfFill(b);
             }
@@ -242,7 +225,7 @@ function PegChoropleth({
                 cx={p.x}
                 cy={p.y}
                 r={isHov ? 4 : 3}
-                fill={mode === "anc" ? ancFill(paint.anc) : imfFill(imfBucket(paint.peg, p.n))}
+                fill={mode === "anc" ? ancFill(paint.anc) : imfFill(imfBucket(paint.peg, MAP_EXTRAS[p.n]))}
                 stroke={isHov ? "#fbbf24" : "#0a1020"}
                 strokeWidth={0.9}
                 style={{ cursor: "pointer" }}
@@ -306,13 +289,14 @@ function AncLegend() {
     { c: COL_GBP, l: "GBP anchor" },
     { c: COL_BASKET, l: "Basket (USD+EUR+others)" },
     { c: COL_OTHER, l: "Other / multi-anchor" },
-    { c: COL_FLOAT, l: "Euro-area (floating bloc)" },
+    // The map paints the euro area as a faded EUR fill (floating union, 0.55 opacity).
+    { c: COL_EUR, l: "Euro-area (floating bloc)", o: 0.55 },
   ];
   return (
     <div className="flex flex-wrap gap-x-4 gap-y-2 text-xs" style={{ color: INK_MUTED }}>
       {items.map((i) => (
         <span key={i.l} className="inline-flex items-center gap-1.5">
-          <span className="inline-block h-3 w-3 rounded-sm" style={{ background: i.c, opacity: 0.95 }} />
+          <span className="inline-block h-3 w-3 rounded-sm" style={{ background: i.c, opacity: i.o ?? 0.95 }} />
           {i.l}
         </span>
       ))}
@@ -409,18 +393,25 @@ function DetailTable({ rows }: { rows: Peg[] }) {
   function header(k: SortKey, label: string, align: "left" | "right" = "left") {
     return (
       <th
-        className={`sticky top-0 cursor-pointer select-none px-2 py-1.5 text-[11px] font-semibold uppercase tracking-wider ${align === "right" ? "text-right" : "text-left"}`}
+        aria-sort={sortKey === k ? (sortDir === "asc" ? "ascending" : "descending") : "none"}
+        className={`sticky top-0 px-2 py-1.5 text-[11px] font-semibold uppercase tracking-wider ${align === "right" ? "text-right" : "text-left"}`}
         style={{ color: INK_MUTED, background: NAVY_DEEP, borderBottom: `1px solid ${NAVY_BORDER}` }}
-        onClick={() => {
-          if (sortKey === k) setSortDir((d) => (d === "asc" ? "desc" : "asc"));
-          else {
-            setSortKey(k);
-            setSortDir("asc");
-          }
-        }}
       >
-        {label}
-        {sortKey === k ? (sortDir === "asc" ? " ▲" : " ▼") : ""}
+        <button
+          type="button"
+          onClick={() => {
+            if (sortKey === k) setSortDir((d) => (d === "asc" ? "desc" : "asc"));
+            else {
+              setSortKey(k);
+              setSortDir("asc");
+            }
+          }}
+          className="cursor-pointer select-none rounded-sm bg-transparent p-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400"
+          style={{ color: "inherit", font: "inherit", letterSpacing: "inherit", textTransform: "inherit" }}
+        >
+          {label}
+          {sortKey === k ? (sortDir === "asc" ? " ▲" : " ▼") : ""}
+        </button>
       </th>
     );
   }
