@@ -28,7 +28,7 @@ const NAVY_PANEL = "#131c33";
 const NAVY_BORDER = "#1f2a44";
 const INK = "#e2e8f0";
 const INK_MUTED = "#94a3b8";
-const INK_DIM = "#64748b";
+const INK_DIM = "#8b9ab5";
 
 // Anchor palette
 const COL_USD = "#3b82f6";
@@ -236,6 +236,9 @@ function PegChoropleth({
                 y={p.y + 3}
                 fill={isHov ? "#fbbf24" : INK_MUTED}
                 fontSize={6}
+                stroke={NAVY_DEEP}
+                strokeWidth={2}
+                paintOrder="stroke"
                 style={{ pointerEvents: "none" }}
               >
                 {p.n}
@@ -547,7 +550,7 @@ function MapCard({ title, subtitle, mode }: { title: string; subtitle: string; m
 
 export function WorldCurrencyPegs2026Dashboard() {
   return (
-    <div className="flex flex-col gap-6" style={{ color: INK }}>
+    <div data-chart-raw className="flex flex-col gap-6" style={{ color: INK }}>
       <div className="grid gap-4 lg:grid-cols-2">
         <div className="rounded-xl border p-4 shadow-sm" style={{ background: NAVY_BG, borderColor: NAVY_BORDER }}>
           <MapCard

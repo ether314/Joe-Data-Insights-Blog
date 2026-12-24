@@ -4,7 +4,7 @@ import { Header } from "@/components/Header";
 import { SiteJsonLd } from "@/components/JsonLd";
 import { ADSENSE_CLIENT } from "@/lib/adsense";
 import { SITE_DESCRIPTION, SITE_LOGO_PATH, SITE_NAME, SITE_URL } from "@/lib/site";
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { preload } from "react-dom";
 import "./fonts.css";
 import "./globals.css";
@@ -35,6 +35,11 @@ export const metadata: Metadata = {
   },
 };
 
+export const viewport: Viewport = {
+  colorScheme: "dark",
+  themeColor: "#070c18",
+};
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -54,13 +59,13 @@ export default function RootLayout({
           data-overlays="bottom"
         />
       </head>
-      <body className="flex min-h-full w-full flex-col bg-slate-50 font-sans text-slate-900 antialiased">
+      <body className="flex min-h-full w-full flex-col bg-background font-sans text-foreground antialiased">
         <SiteJsonLd />
         <GoogleAnalytics />
         {/* Hidden until a keyboard user tabs to it. */}
         <a
           href="#main"
-          className="sr-only focus:not-sr-only focus:absolute focus:left-3 focus:top-3 focus:z-50 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-slate-900 focus:shadow-lg"
+          className="sr-only focus:not-sr-only focus:absolute focus:left-3 focus:top-3 focus:z-50 focus:rounded-lg focus:bg-cyan-300 focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-slate-950 focus:shadow-lg"
         >
           Skip to content
         </a>

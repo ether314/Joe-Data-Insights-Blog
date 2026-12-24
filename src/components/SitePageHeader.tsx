@@ -6,10 +6,10 @@ interface SitePageHeaderProps {
   lede: string;
 }
 
-/** Navy masthead used on About, methodology, legal, and archive pages. */
+/** Dark masthead used on About, methodology, legal, and archive pages. */
 export function SitePageHeader({ eyebrow, title, lede }: SitePageHeaderProps) {
   return (
-    <div className="relative overflow-hidden bg-[#0f1629] text-white">
+    <div className="relative overflow-hidden border-b border-white/10 bg-band text-white">
       <div className="pointer-events-none absolute inset-0 opacity-30">
         <div className="absolute -left-20 top-0 h-96 w-96 rounded-full bg-cyan-500 blur-3xl" />
         <div className="absolute -right-20 bottom-0 h-72 w-72 rounded-full bg-indigo-600 blur-3xl" />

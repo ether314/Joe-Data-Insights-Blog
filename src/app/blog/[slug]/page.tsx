@@ -105,7 +105,7 @@ export default async function BlogPostPage({ params }: PageProps) {
       <FullscreenShell>
         <ArticleJsonLd post={post} />
         <article className="flex h-full min-h-0 w-full flex-col">
-          <div className="blog-header-compact shrink-0 w-full border-b border-white/10 bg-[#0f1629] text-white">
+          <div className="blog-header-compact shrink-0 w-full border-b border-white/10 bg-band text-white">
             <div className="site-container">
               <div className="flex items-center justify-between gap-3">
                 <div className="flex min-w-0 flex-wrap items-baseline gap-x-2 gap-y-0">
@@ -152,7 +152,7 @@ export default async function BlogPostPage({ params }: PageProps) {
   return (
     <article className="w-full">
       <ArticleJsonLd post={post} />
-      <div className="w-full bg-[#0f1629] text-white">
+      <div className="w-full bg-band text-white">
         <div className="blog-header site-container">
           <div className="flex flex-wrap items-center gap-2">
             <Link
