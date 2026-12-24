@@ -7827,21 +7827,21 @@ Sources:
     id: "admitted-homeowners-insurers-exiting-coastal-states-2026",
     slug: "admitted-homeowners-insurers-exiting-coastal-states-2026",
     title:
-      "Charted: Home Insurers of Last Resort Gained Ground in Florida and California",
+      "Charted: Florida's Insurer of Last Resort Fell From 18% to 4% of Home Premiums",
     excerpt:
-      "Florida's Citizens went from 7% of residential premiums in 2018 to 17% in 2023. California's FAIR Plan went from 1.6% to 3.7% of new and renewed policies.",
+      "Florida's Citizens took 18% of home insurance premiums in 2022 and 4% in 2025. California's FAIR Plan rose to 3.7% of policies by 2023.",
     category: "Finance",
     themeId: "property-insurance-retreat",
     imageUrl:
-      "/images/finance-admitted-homeowners-insurers-exiting-coastal-states-2026-v2-hero.png",
+      "/images/finance-admitted-homeowners-insurers-exiting-coastal-states-2026-v3-hero.png",
     imageAlt:
-      "Bar chart of the Citizens share of Florida residential premiums from 2018 to 2023",
+      "Bar chart of the Citizens share of Florida residential premiums from 2018 to 2025",
     publishedAt: "2026-08-23T09:00:00Z",
-    updatedAt: "2026-12-23T00:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "admitted-homeowners-insurers-exiting-coastal-states-2026",
     layout: "default",
-    content: `When ordinary insurers will not write a home, owners in some states turn to an insurer of last resort. In Florida, that insurer, **Citizens**, took **7%** of personal residential premiums in 2018 and **17%** in 2023. In California, the **FAIR Plan** went from **1.6%** of new and renewed residential policies in 2018 to **3.7%** in 2023.
+    content: `When ordinary insurers will not write a home, owners in some states turn to an insurer of last resort. In Florida, that insurer, **Citizens**, took **7%** of personal residential premiums in 2018, **18%** in 2022 and **4%** in 2025. In California, the **FAIR Plan** went from **1.6%** of new and renewed residential policies in 2018 to **3.7%** in 2023, the last year in the figures used here.
 
 ## Florida, share of premiums
 
@@ -7853,8 +7853,10 @@ Sources:
 | 2021 | 12.1% | 81.7% | 6.2% | 754,475 |
 | 2022 | 17.8% | 76.1% | 6.1% | 1,139,374 |
 | 2023 | 16.7% | 77.8% | 5.5% | 1,215,186 |
+| 2024 | 12.0% | 82.5% | 5.5% | 924,732 |
+| 2025 | 4.2% | 90.3% | 5.5% | 389,157 |
 
-Admitted insurers, the ordinary state-regulated companies, lost share but not premium: theirs rose from $9.6 billion to $15.5 billion, while Citizens' rose from $783 million to $3.3 billion. Surplus lines insurers, which are less tightly regulated, did not gain share.
+Admitted insurers, the ordinary state-regulated companies, wrote $9.6 billion of premiums in 2018 and $20.1 billion in 2025. Citizens' premiums rose from $783 million to $3.3 billion in 2023, then fell to $936 million. Surplus lines insurers, which are less tightly regulated, had a smaller share in 2025 than in 2018. Citizens kept shrinking in 2026, to 250,845 policies at the end of September. These figures do not show why.
 
 ## California, share of new and renewed policies
 
@@ -7874,13 +7876,15 @@ The California figures cover insurers writing at least $5 million in premium, ab
 
 ## How current this is
 
-Both series end in 2023. We could not get year-end figures for later years, and the Florida market in particular may look different now. The two states measure different things, premiums in one and policy counts in the other, so their percentages should not be compared with each other.
+The Florida table runs to the end of 2025. The California series ends in 2023; we did not find a later figure measured the same way, and that market may look different now. The two states measure different things, premiums in one and policy counts in the other, so their percentages should not be compared with each other.
 
 ## Sources
 
-Citizens Property Insurance Corporation, [Florida Residential Property Market Share, September 30, 2024](https://www.citizensfla.com/documents/20702/93160/20240930+Market+Share+Report.pdf). California Department of Insurance, [Summary on Residential Insurance Policies and the FAIR Plan](https://www.insurance.ca.gov/01-consumers/200-wrr/upload/CDI-Fact-Sheet-Summary-on-Residential-Insurance-Policies-and-the-FAIR-Plan-v-011325.pdf), January 2025.
+Citizens Property Insurance Corporation, [Florida Residential Property Market Share, September 30, 2026](https://www.citizensfla.com/documents/20702/93160/20260930+Market+Share+Report.pdf). California Department of Insurance, [Summary on Residential Insurance Policies and the FAIR Plan](https://www.insurance.ca.gov/01-consumers/200-wrr/upload/CDI-Fact-Sheet-Summary-on-Residential-Insurance-Policies-and-the-FAIR-Plan-v-011325.pdf), January 2025.
 
-**Rewritten December 23, 2026:** an earlier version overstated Florida's Citizens premiums and share, showed surplus lines rising much faster than they did, and included Louisiana and estimated figures that our sources do not support. It also framed the change as premium leaving admitted insurers, whose Florida premiums in fact grew.`,
+**Rewritten December 23, 2026:** an earlier version overstated Florida's Citizens premiums and share, showed surplus lines rising much faster than they did, and included Louisiana and estimated figures that our sources do not support. It also framed the change as premium leaving admitted insurers, whose Florida premiums in fact grew.
+
+**Updated December 24, 2026:** added Florida’s 2024 and 2025 year-end figures, which reverse the direction of the earlier headline.`,
   },
   {
     id: "us-traffic-deaths-per-vmt-vs-peer-countries-2026",

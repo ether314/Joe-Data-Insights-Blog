@@ -1,5 +1,5 @@
 /**
- * Residual home insurance markets. Built December 23, 2026 from Citizens and California Department of Insurance reports.
+ * Residual home insurance markets. Built December 24, 2026 from Citizens and California Department of Insurance reports.
  */
 
 export const FLORIDA = [
@@ -56,6 +56,24 @@ export const FLORIDA = [
     "policies": 1215186,
     "citizens": 3324,
     "admitted": 15481
+  },
+  {
+    "year": "2024",
+    "Citizens": 12.0,
+    "Admitted insurers": 82.5,
+    "Surplus lines": 5.5,
+    "policies": 924732,
+    "citizens": 2586,
+    "admitted": 17759
+  },
+  {
+    "year": "2025",
+    "Citizens": 4.2,
+    "Admitted insurers": 90.3,
+    "Surplus lines": 5.5,
+    "policies": 389157,
+    "citizens": 936,
+    "admitted": 20124
   }
 ];
 
@@ -89,6 +107,16 @@ export const PREMIUM = [
     "year": "2023",
     "Citizens": 3324,
     "Admitted insurers": 15481
+  },
+  {
+    "year": "2024",
+    "Citizens": 2586,
+    "Admitted insurers": 17759
+  },
+  {
+    "year": "2025",
+    "Citizens": 936,
+    "Admitted insurers": 20124
   }
 ];
 
@@ -141,4 +169,4 @@ export const CALIFORNIA = [
 ];
 
 export const SOURCE_NOTE =
-  "Sources: Citizens market share report (Florida, year end 2018 to 2023); California Department of Insurance fact sheet (2015 to 2023).";
+  "Sources: Citizens market share report (Florida, year end 2018 to 2025); California Department of Insurance fact sheet (2015 to 2023).";
