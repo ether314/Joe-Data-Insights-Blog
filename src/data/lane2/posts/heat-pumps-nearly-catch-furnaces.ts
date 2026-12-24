@@ -47,6 +47,10 @@ Heat pumps have nearly caught forced-air furnaces in new American houses. Of sin
 
 A one-point gap is smaller than the survey's margin of error, so the two are best read as level. The heat pump share is the highest in a series that starts in the 1970s. It was ${sys("us", 2000).heatPump}% in 2000.
 
+## Finished homes, not started ones
+
+The figures here count houses completed during the year. The National Association of Home Builders, working from the same Census survey, reported in December that heat pumps slightly outnumbered forced-air systems among homes started in ${last.year}. The two findings describe different groups of houses, and both gaps are small.
+
 ## What the two machines do
 
 A furnace makes heat, by burning a fuel or with electric elements, and a fan pushes warm air through ducts. A heat pump moves heat instead of making it, drawing it from outdoor air or from the ground, and can run in reverse to cool the house.
@@ -79,7 +83,7 @@ The Northeast's rise since 2021 and the South's are too small, given their sampl
 
 The South has used heat pumps widely for decades, and its share in ${last.year} was the same as in 2015. It is also the region that builds the most new houses, so it pulls the national figure toward its own level.
 
-The largest recent change is in the West, where the share went from ${sys("west", 2021).heatPump}% in 2021 to ${sys("west", last.year).heatPump}% in ${last.year}, although the regional estimate is rough, with a standard error of about 9 points. California's 2022 energy code, which applies to permits sought from the start of 2023, encourages electric heat pumps. These tables give no state detail, so they cannot show how much of the West's change comes from that. The rise was already visible in 2022, when the share was ${sys("west", 2022).heatPump}%, before the code could have applied to most finished homes.
+The largest recent change is in the West, where the share went from ${sys("west", 2021).heatPump}% in 2021 to ${sys("west", last.year).heatPump}% in ${last.year}, although the regional estimate is rough, with a standard error of about 9 points. California's 2022 energy code, which applies to permits sought from the start of 2023, encourages electric heat pumps. These tables give no state detail, so they cannot show how much of the West's change comes from that. The figure was already higher in 2022, at ${sys("west", 2022).heatPump}%, before the code could have applied to most finished homes, although a change of that size is within the margin of error.
 
 The Midwest has gone the other direction over a longer span. Its share was ${sys("midwest", 2015).heatPump}% in 2015, ${sys("midwest", 2021).heatPump}% in 2021 and ${sys("midwest", last.year).heatPump}% in ${last.year}, and furnaces remain the standard there. The data does not record why builders choose.
 
@@ -139,6 +143,7 @@ Sources:
 [Census-Apartment-System]: U.S. Census Bureau — Heating systems in new multifamily units https://www.census.gov/construction/chars/xls/mfu_heatsystem_cust.xls
 [Census-Apartment-Fuel]: U.S. Census Bureau — Heating fuel in new multifamily units https://www.census.gov/construction/chars/xls/mfu_heatingfuel_cust.xls
 [Census-Definitions]: U.S. Census Bureau — Survey of Construction definitions https://www.census.gov/construction/soc/definitions.html
+[NAHB-Starts]: National Association of Home Builders — HVAC in New Construction in 2025 (homes started) https://eyeonhousing.org/2026/12/hvac-in-new-construction-in-2025/
 [CEC-2022]: California Energy Commission — 2022 Building Energy Efficiency Standards https://www.energy.ca.gov/programs-and-topics/programs/building-energy-efficiency-standards/2022-building-energy-efficiency
 `.trim();
 
