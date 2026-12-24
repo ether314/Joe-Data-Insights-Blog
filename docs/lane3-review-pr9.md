@@ -83,3 +83,11 @@ Checked December 24, 2026, at head e3d620b. All 15 FEC files (1998 to 2026) and 
 The FEC download links redirect to an Amazon government-cloud storage host (s3-us-gov-west-1). s3.amazonaws.com is on the refused list; this is a different host holding the FEC own files, and it did not refuse.
 
 Optional: "Much self-funding arrives as loans" understates it: $333 million of $374 million was loans.
+
+# Seventh post: executive orders
+
+Checked December 24, 2026, at head 34a9007, against the Federal Register API, www.presidency.ucsb.edu and www.archives.gov (no refusals). All counts, the earlier-term totals, the quoted wording, the hero chart and the campaign post loan line reproduce.
+
+## To fix
+
+- "Slower, but still above earlier terms": the text says "The second column below covers the days from then to the same point". In that table the second column is "First 365 days"; the days described are the third (last) column.
