@@ -15,9 +15,9 @@ type Panel = {
 };
 
 const PANELS: Panel[] = [
-  { label: "Tonnage", title: "U.S. crushed stone and construction sand and gravel, million tonnes", kind: "bar", data: TONS, category: "year", unit: "", series: [["Crushed stone", "#2563eb"], ["Sand and gravel", "#f59e0b"]] },
+  { label: "Tonnage", title: "U.S. crushed stone and construction sand and gravel, million metric tons", kind: "bar", data: TONS, category: "year", unit: "", series: [["Crushed stone", "#2563eb"], ["Sand and gravel", "#f59e0b"]] },
   { label: "Spending", title: "Construction put in place, $ billion", kind: "bar", data: SPEND, category: "year", unit: "", series: [["Current dollars", "#94a3b8"], ["2019 dollars", "#0d9488"]] },
-  { label: "Per dollar", title: "Million tonnes per $1 billion of construction (2019 dollars)", kind: "line", data: INTENSITY, category: "year", unit: "", series: [["Tonnes per $1B", "#2563eb"]] },
+  { label: "Per dollar", title: "Million metric tons per $1 billion of construction (2019 dollars)", kind: "line", data: INTENSITY, category: "year", unit: "", series: [["Metric tons per $1B", "#2563eb"]] },
 ];
 
 const TICK = { fontSize: 11, fill: "#64748b" };

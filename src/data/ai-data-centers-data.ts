@@ -40,7 +40,7 @@ export type Site = {
 export const SITES: Site[] = [
 
   // ── US: Stargate ──
-  { site: "Stargate Abilene (flagship)", country: "USA", developer: "OpenAI / Oracle / SoftBank / Crusoe", costUsd: "~$400B program", powerMw: 1200, completion: "4 of 8 halls live (~0.3–0.6 GW); full 1.2 GW targeted Q4 2026. 600 MW expansion cancelled Mar 2026", status: "Partially Live", region: "North America", stage: "Phased live" },
+  { site: "Stargate Abilene (flagship)", country: "USA", developer: "OpenAI / Oracle / SoftBank / Crusoe", costUsd: "~$400B program", powerMw: 1200, completion: "4 of 8 halls live (~0.3–0.6 GW); full 1.2 GW targeted Q4 2026. 600 MW expansion canceled Mar 2026", status: "Partially Live", region: "North America", stage: "Phased live" },
   { site: "Stargate Shackelford / Vantage Frontier", country: "USA", developer: "Vantage / OpenAI / Oracle", costUsd: "$25B+", powerMw: 1400, completion: "Bldg 1: H2 2026; full build-out TBD", status: "Under Construction", region: "North America" },
   { site: "Stargate Michigan (Saline Township / The Barn)", country: "USA", developer: "OpenAI / Oracle / Related Digital", costUsd: "~$10B", powerMw: 1000, completion: "2026 (construction begun)", status: "Under Construction", region: "North America" },
   { site: "Vantage Lighthouse (Port Washington, WI)", country: "USA", developer: "Vantage / OpenAI / Oracle", costUsd: "Part of Stargate", powerMw: 1000, completion: "2028", status: "Under Construction", region: "North America" },

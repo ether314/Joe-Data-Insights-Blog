@@ -549,7 +549,7 @@ export function AiDataCentersDashboard() {
             <strong>Industry scale:</strong> McKinsey/JLL estimate ~97–100 GW of new data center
             capacity by 2030 (~$7T spend). BNEF counted ~23.1 GW under construction across 831
             sites as of Sep 2025. Announced GW ≠ energized GW — Stargate Abilene’s extra 600 MW was
-            cancelled in March 2026 even as halls 1–4 ramped.
+            canceled in March 2026 even as halls 1–4 ramped.
           </p>
         </div>
       </details>

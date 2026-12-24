@@ -25,7 +25,7 @@ type Panel = "ships" | "ownership" | "steel";
 const PANELS: Record<Panel, { label: string; title: string }> = {
   ships: { label: "Shipbuilding", title: "Share of new ship tonnage delivered, %" },
   ownership: { label: "Built vs owned", title: "Ships built (2025) and fleet owned (2026), world share %" },
-  steel: { label: "Steel", title: "Crude steel output, 2025, million tonnes" },
+  steel: { label: "Steel", title: "Crude steel output, 2025, million metric tons" },
 };
 
 const BUILDERS = [
