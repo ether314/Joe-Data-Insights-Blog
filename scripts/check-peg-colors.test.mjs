@@ -78,7 +78,9 @@ check("Map 1 euro legend swatch is the faded EUR fill the map paints", () => {
 
 // 5. Sortable headers are keyboard reachable and announce the sort state.
 check("sortable header labels are buttons and the th carries aria-sort", () => {
-  const headerFn = dashSrc.slice(dashSrc.indexOf("function header("), dashSrc.indexOf("return (", dashSrc.indexOf("function header(")));
+  const start = dashSrc.indexOf("function header(");
+  const headerFn = dashSrc.slice(start, dashSrc.indexOf("\n  return (", start));
+  assert.ok(headerFn.length > 200, "header() body not located");
   assert.match(headerFn, /<th\s[\s\S]*aria-sort=\{/, "th has no aria-sort");
   assert.match(headerFn, /<button\s+type="button"/, "label is not a button");
   assert.doesNotMatch(headerFn, /<th[^>]*onClick/, "onClick still on the th");
