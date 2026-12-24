@@ -97,3 +97,7 @@ Downloaded interest expense, average rates, debt to the penny, Monthly Treasury 
 ## Heat pumps: Census tables opened (December 24, 2026, later)
 
 The heat pump data at pull request 7's head matches the Census tables: 3,175 values across single-family and apartment systems and fuels. The only rows left out are the two Northeast rows the article says it omits (1978 and 1997, which do not add to 100). The standard errors quoted and the ducted heat pump definition also match. No errors found; this replaces the unverified items for this post above.
+
+# Laser strikes color and altitude tables, checked December 24, 2026
+
+Recounted from the FAA spreadsheets (www.faa.gov, no refusals). Altitude, green and blue shares match. **Error:** the color "Not recorded" figures are the share of reports missing altitude, because `unknown` is a key in both the color and altitude counts in `scripts/lane2/fetch-laser-strikes.mjs`. Correct color shares: 2010 1%, 2015 2%, 2020 2%, 2023 4%, 2025 43%, 2026 12%. Sent to the lane manager; not edited.
