@@ -10,6 +10,7 @@ import path from "node:path";
 import { chromium } from "playwright";
 import { startStaticServer, stopStaticServer } from "./lib/static-server.mjs";
 import { browserPath } from "./lib/browser-path.mjs";
+import { blockAds } from "./lib/block-ads.mjs";
 import { LANE2_SMOKE_POSTS } from "./lane2/smoke-posts.mjs";
 
 const root = process.cwd();
@@ -887,18 +888,8 @@ async function main() {
   });
   async function openPage() {
     const page = await browser.newPage();
-    // AdSense / GTM occasionally throw opaque pageerrors (e.g. "int64") unrelated to viz.
-    await page.route("**/*", (route) => {
-      const u = route.request().url();
-      if (
-        /googlesyndication|pagead2|doubleclick|googletagmanager|google-analytics|adsbygoogle|fundingchoicesmessages/i.test(
-          u,
-        )
-      ) {
-        return route.abort();
-      }
-      return route.continue();
-    });
+    // Blocking ads also avoids their occasional opaque pageerrors (e.g. "int64").
+    await blockAds(page);
     return page;
   }
 
