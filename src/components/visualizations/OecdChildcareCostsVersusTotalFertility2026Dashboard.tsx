@@ -236,8 +236,12 @@ export function OecdChildcareCostsVersusTotalFertility2026Dashboard() {
           </>
         ) : (
           <p className="text-xs leading-relaxed text-slate-500">
-            This panel is not filtered. The earner, sample and region filters
-            apply to the scatter only.
+            {view === "bands"
+              ? "This panel is not filtered: it shows all 33 countries on the dual-earner basis."
+              : view === "regions"
+                ? "This panel is not filtered: it shows all 33 countries, grouped by region, on the dual-earner basis."
+                : "This panel is not filtered: it shows the selected countries on the dual-earner basis."}{" "}
+            The earner, sample and region filters apply to the scatter only.
           </p>
         )}
       </div>
