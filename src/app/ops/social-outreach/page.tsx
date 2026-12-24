@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/Link";
 import { DisableAutoAds } from "@/components/DisableAutoAds";
 import { SocialOutreachDesk } from "@/components/SocialOutreachDesk";
 import { SOCIAL_METRICS } from "@/data/social-metrics";

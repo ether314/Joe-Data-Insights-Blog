@@ -43,7 +43,10 @@ async function main() {
   }
   const port = Number(process.env.SMOKE_PORT || 4181);
   const server = await startStaticServer(outDir, port);
-  const browser = await chromium.launch({ headless: true });
+  const browser = await chromium.launch({
+    headless: true,
+    executablePath: process.env.PW_EXECUTABLE_PATH || undefined,
+  });
   const page = await browser.newPage();
   try {
     await page.goto(`http://127.0.0.1:${port}/blog/${slug}.html`, {

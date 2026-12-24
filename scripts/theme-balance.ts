@@ -2,7 +2,7 @@
 /**
  * Print theme/lane balance from posts.ts for autonomous production.
  */
-import { readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import {
@@ -19,6 +19,13 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const postsSrc = readFileSync(join(root, "src/data/posts.ts"), "utf8");
 
 const blocks = postsSrc.split(/\n\s*},\s*\n\s*{/);
+// Lane posts live one per file (lanes/README.md).
+const laneDir = join(root, "src/content/posts");
+for (const file of existsSync(laneDir) ? readdirSync(laneDir) : []) {
+  if (file.endsWith(".ts") && file !== "index.ts") {
+    blocks.push(readFileSync(join(laneDir, file), "utf8"));
+  }
+}
 const pairs: Array<{ slug: string; themeId?: string }> = [];
 
 for (const block of blocks) {

@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/Link";
 import { useMemo, useState } from "react";
 import type { SocialOutreachRow } from "@/lib/social-outreach";
 import { POST_STYLE_LABEL } from "@/lib/social-outreach";

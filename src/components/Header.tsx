@@ -1,13 +1,11 @@
-import Link from "next/link";
-import { getPostSearchIndex } from "@/lib/posts";
+import Link from "@/components/Link";
 import { CATEGORIES, categorySlug } from "@/types/post";
 import { SiteSearch } from "./SiteSearch";
 import { ThetaScribeLogo } from "./ThetaScribeLogo";
 
 const PRIMARY_NAV_CATEGORIES = CATEGORIES.slice(0, 2);
 
-export async function Header() {
-  const searchIndex = await getPostSearchIndex();
+export function Header() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-white/10 bg-[#0f1629] text-white shadow-lg">
@@ -70,7 +68,7 @@ export async function Header() {
         </nav>
 
         <div className="flex shrink-0 items-center gap-2 sm:gap-3">
-          <SiteSearch posts={searchIndex} />
+          <SiteSearch />
         </div>
       </div>
     </header>

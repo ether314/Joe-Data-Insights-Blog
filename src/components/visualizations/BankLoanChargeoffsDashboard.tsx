@@ -119,7 +119,7 @@ function HeatmapPanel() {
   );
 
   return (
-    <div className="overflow-x-auto">
+    <div className="overflow-x-auto" tabIndex={0} role="group" aria-label="Data table">
       <table className="w-full min-w-[520px] border-collapse text-sm">
         <thead>
           <tr>

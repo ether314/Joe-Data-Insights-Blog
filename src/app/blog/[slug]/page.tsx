@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import Link from "next/link";
+import Link from "@/components/Link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { AnalysisNote } from "@/components/AnalysisNote";
@@ -8,7 +8,7 @@ import { ArticleTrustFooter } from "@/components/ArticleTrustFooter";
 import { Byline } from "@/components/Byline";
 import { FullscreenShell } from "@/components/FullscreenShell";
 import { ArticleJsonLd } from "@/components/JsonLd";
-import { PostImage } from "@/components/PostImage";
+import { PostImage, shareImagePath } from "@/components/PostImage";
 import { PostVisualization } from "@/components/PostVisualization";
 import { RelatedPosts } from "@/components/RelatedPosts";
 import { countCitedSources, renderPostContent } from "@/lib/markdown";
@@ -43,18 +43,25 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     return { title: post.title, description: post.excerpt, robots: { index: false, follow: true } };
   }
 
+  // Search results cut titles off at about 60 characters, so the " | Theta Scribe"
+  // ending is only added where it fits.
+  const fitsSiteName = `${post.title} | ${SITE_NAME}`.length <= 60;
+
   return {
-    title: post.title,
+    title: fitsSiteName ? post.title : { absolute: post.title },
     description: post.excerpt,
     authors: [{ name: SITE_NAME }],
     publisher: SITE_NAME,
     openGraph: {
       type: "article",
+      url: "./",
+      siteName: SITE_NAME,
+      locale: "en_US",
       title: post.title,
       description: post.excerpt,
       publishedTime: post.publishedAt,
       authors: [SITE_NAME],
-      images: [{ url: post.imageUrl, alt: post.imageAlt }],
+      images: [{ url: shareImagePath(post.imageUrl), alt: post.imageAlt }],
     },
   };
 }
@@ -86,6 +93,10 @@ export default async function BlogPostPage({ params }: PageProps) {
   const hasVisualization = Boolean(post.visualization);
   const isFullscreenLayout = post.layout === "fullscreen";
   const isCanvasLayout = post.layout === "canvas" || isFullscreenLayout;
+  const showsTakeaways = Boolean(post.keyPoints?.length) && !isCanvasLayout;
+  // Most dashboards title their charts with h3. Without the takeaways heading above
+  // them that skips a level, so screen readers get an h2 to hang them from.
+  const chartsHeading = <h2 className="sr-only">Charts</h2>;
   const sourceCount = countCitedSources(post.content);
   const readingMinutes = estimateReadingMinutes(post.content);
 
@@ -125,6 +136,7 @@ export default async function BlogPostPage({ params }: PageProps) {
             </div>
           </div>
           <div className="site-viz-frame site-content flex min-h-0 flex-1 flex-col site-container py-2">
+            {chartsHeading}
             <PostVisualization type={post.visualization!} />
           </div>
           <div className="shrink-0 border-t border-slate-200 bg-white">
@@ -209,6 +221,7 @@ export default async function BlogPostPage({ params }: PageProps) {
           <div
             className={`site-viz-frame site-content w-full min-w-0 ${isCanvasLayout ? "mb-8" : "mb-12"}`}
           >
+            {showsTakeaways ? null : chartsHeading}
             <PostVisualization type={post.visualization!} embedded={isCanvasLayout} />
           </div>
         ) : (
@@ -241,7 +254,7 @@ export default async function BlogPostPage({ params }: PageProps) {
           <RelatedPosts current={post} posts={allPosts} />
           <Link
             href="/blog"
-            className="inline-flex items-center gap-2 text-sm font-semibold text-cyan-600 hover:text-cyan-800"
+            className="inline-flex items-center gap-2 text-sm font-semibold text-cyan-700 hover:text-cyan-800"
           >
             ← Back to the archive
           </Link>

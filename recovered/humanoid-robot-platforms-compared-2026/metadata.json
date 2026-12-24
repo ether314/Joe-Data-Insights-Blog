@@ -1,0 +1,76 @@
+{
+ "slug": "humanoid-robot-platforms-compared-2026",
+ "title": "Charted: The Whole History of Humanoid Robots, 361 Versions Since 2005 and Only 91 Shipping Today",
+ "description": "Every humanoid robot version on record, from the 2005 research walkers to 100 new versions unveiled in 2026: 361 versions from 125 makers, 91 shipping today, a median orderable price near $26.1k, and only 22 that disclose five core specs. Filter by year, browse photos and demo videos by type, and sort every spec in the dashboard.",
+ "publishedTime": "2026-12-09T12:00:00Z",
+ "heroImage": "https://ether-data-insights-blog.web.app/images/technology-humanoid-robot-platforms-compared-2026-hero.jpg",
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": [
+      "Organization",
+      "NewsMediaOrganization"
+     ],
+     "@id": "https://ether-data-insights-blog.web.app/#organization",
+     "name": "Theta Scribe",
+     "url": "https://ether-data-insights-blog.web.app",
+     "logo": "https://ether-data-insights-blog.web.app/images/theta-scribe-icon.png",
+     "sameAs": [
+      "https://linktr.ee/ether690"
+     ],
+     "description": "Theta Scribe is an independent research desk that builds original interactive charts from public datasets and writes the analysis those figures support. Sources are cited to the agencies that publish the numbers.",
+     "publishingPrinciples": "https://ether-data-insights-blog.web.app/methodology",
+     "ethicsPolicy": "https://ether-data-insights-blog.web.app/methodology",
+     "correctionsPolicy": "https://ether-data-insights-blog.web.app/methodology",
+     "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "editorial",
+      "url": "https://ether-data-insights-blog.web.app/contact"
+     }
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://ether-data-insights-blog.web.app/#website",
+     "name": "Theta Scribe",
+     "url": "https://ether-data-insights-blog.web.app",
+     "description": "Theta Scribe is an independent research desk that builds original interactive charts from public datasets and writes the analysis those figures support. Sources are cited to the agencies that publish the numbers.",
+     "publisher": {
+      "@id": "https://ether-data-insights-blog.web.app/#organization"
+     },
+     "inLanguage": "en-US",
+     "about": {
+      "@type": "Thing",
+      "name": "Public-data visual analysis and research essays"
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "headline": "Charted: The Whole History of Humanoid Robots, 361 Versions Since 2005 and Only 91 Shipping Today",
+   "description": "Every humanoid robot version on record, from the 2005 research walkers to 100 new versions unveiled in 2026: 361 versions from 125 makers, 91 shipping today, a median orderable price near $26.1k, and only 22 that disclose five core specs. Filter by year, browse photos and demo videos by type, and sort every spec in the dashboard.",
+   "datePublished": "2026-12-09T12:00:00Z",
+   "image": "https://ether-data-insights-blog.web.app/images/technology-humanoid-robot-platforms-compared-2026-hero.jpg",
+   "mainEntityOfPage": "https://ether-data-insights-blog.web.app/blog/humanoid-robot-platforms-compared-2026",
+   "inLanguage": "en-US",
+   "author": {
+    "@type": "Organization",
+    "name": "Theta Scribe",
+    "url": "https://ether-data-insights-blog.web.app"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Theta Scribe",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://ether-data-insights-blog.web.app/images/theta-scribe-icon.png"
+    }
+   },
+   "isAccessibleForFree": true,
+   "about": "Technology"
+  }
+ ]
+}

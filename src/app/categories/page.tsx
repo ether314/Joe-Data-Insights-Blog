@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/Link";
 import { CategoryLandingCard } from "@/components/CategoryLandingCard";
 import { getPostsGroupedByCategory } from "@/lib/posts";
 import { CATEGORIES } from "@/types/post";

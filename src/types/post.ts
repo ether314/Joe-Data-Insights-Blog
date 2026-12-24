@@ -36,6 +36,8 @@ export interface Post {
   featured?: boolean;
   /** Renders an interactive visualization instead of static images */
   visualization?:
+    /** Lane posts (src/content/visualizations.tsx) */
+    | `lane-${string}`
     | "gdp-analysis"
     | "subsidies-tariffs"
     | "china-fiscal-revenue"
@@ -205,6 +207,19 @@ export interface Post {
   keyPoints?: string[];
 }
 
+
+/** What a listing card needs. Client components get this, never whole posts with their bodies. */
+export type PostCardData = Pick<
+  Post,
+  | "id"
+  | "slug"
+  | "title"
+  | "excerpt"
+  | "category"
+  | "publishedAt"
+  | "imageUrl"
+  | "imageAlt"
+>;
 
 /** Lightweight fields for client-side site search (no full content body). */
 export type PostSearchRecord = Pick<

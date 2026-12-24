@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import type { Post } from "@/types/post";
 import { categorySlug } from "@/types/post";
 
@@ -26,7 +26,7 @@ export function WithdrawnNotice({
         </p>
         <p className="mt-3 leading-relaxed text-slate-700">{withdrawn.reason}</p>
       </div>
-      <p className="mt-6 flex flex-wrap gap-4 text-sm font-semibold text-cyan-600">
+      <p className="mt-6 flex flex-wrap gap-4 text-sm font-semibold text-cyan-700">
         <Link href={`/category/${categorySlug(post.category)}`}>More in {post.category}</Link>
         <Link href="/methodology">How we work</Link>
         <Link href="/contact">Contact us</Link>
