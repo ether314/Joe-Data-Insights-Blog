@@ -51,3 +51,5 @@ The post now uses the Bureau of Economic Analysis price index for consumer spend
 - The hero image matches the new values.
 
 Still open at 4d59f09: the three fixes above.
+
+Confirmed at c4e129c: all three fixes applied; the car loan figures match the Treasury page.
