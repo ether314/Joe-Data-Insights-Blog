@@ -1,5 +1,5 @@
 import { HeroDataBackground } from "@/components/HeroDataBackground";
-import Link from "next/link";
+import Link from "@/components/Link";
 
 export function Hero() {
   return (

@@ -13,7 +13,7 @@ const SLUGS = [
   },
   {
     slug: "deflationary-growth-economies-2025",
-    expectedCellText: "Vietnam",
+    expectedCellText: "Niger",
   },
 ];
 

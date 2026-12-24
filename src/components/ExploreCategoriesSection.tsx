@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import type { Category } from "@/types/post";
 import { CATEGORIES, categorySlug } from "@/types/post";
 import { CATEGORY_THEMES } from "@/lib/category-themes";
@@ -50,7 +50,7 @@ function CategoryExploreCard({
         >
           {count} {count === 1 ? "story" : "stories"}
         </span>
-        <span className="flex items-center gap-1 text-sm font-semibold text-cyan-600 opacity-0 transition-all duration-300 group-hover:opacity-100 group-hover:translate-x-0 -translate-x-1">
+        <span className="flex items-center gap-1 text-sm font-semibold text-cyan-700 opacity-0 transition-all duration-300 group-hover:opacity-100 group-hover:translate-x-0 -translate-x-1">
           Explore
           <svg className="h-4 w-4" viewBox="0 0 16 16" fill="none" aria-hidden>
             <path

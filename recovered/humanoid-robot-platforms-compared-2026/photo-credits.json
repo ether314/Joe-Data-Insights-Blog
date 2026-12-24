@@ -1,0 +1,2839 @@
+{
+ "1x-eve": {
+  "f": "eve.webp",
+  "a": "Nicholas-halodi (cropped)",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "u": "https://commons.wikimedia.org/wiki/Halodi_Robotics'_Perception_Engineer_With_a_Humanoid_Collaborative_Robot.jpg",
+  "k": "family",
+  "inThisFolder": true
+ },
+ "1x-neo-beta": {
+  "f": "m-379c65ed7a4a.webp",
+  "a": "1X Technologies",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.1x.tech/order",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "1x-neo-gamma": {
+  "f": "m-379c65ed7a4a.webp",
+  "a": "1X Technologies",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.1x.tech/order",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "1x-neo-early-access": {
+  "f": "m-379c65ed7a4a.webp",
+  "a": "1X Technologies",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.1x.tech/order",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "1x-neo-standard-subscription": {
+  "f": "m-379c65ed7a4a.webp",
+  "a": "1X Technologies",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.1x.tech/order",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "addverb-elixis-w": {
+  "f": "m-c5918451c85f.webp",
+  "a": "Addverb Technologies",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://addverb.ai/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "addverb-elixis": {
+  "f": "m-c5918451c85f.webp",
+  "a": "Addverb Technologies",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://addverb.ai/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "addverb-elixis-biped": {
+  "f": "m-c5918451c85f.webp",
+  "a": "Addverb Technologies",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://addverb.ai/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "aeirobot-alice-m1": {
+  "f": "m-bcb8303eacb3.webp",
+  "a": "advantech.com",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://www.advantech.com/emt/resources/news/arobot-advantech",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "aeirobot-aimy": {
+  "f": "m-df9a071c166e.webp",
+  "a": "originofbots.com",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://www.originofbots.com/robot/aimy-by-aei-robot-details-specifications-rating",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "aeirobot-alice-4": {
+  "f": "m-bcb8303eacb3.webp",
+  "a": "advantech.com",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://www.advantech.com/emt/resources/news/arobot-advantech",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "aeolus-aeo": {
+  "f": "m-b9a92ba69194.webp",
+  "a": "prnewswire.com",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://www.prnewswire.com/news-releases/aeolus-debuts-autonomous-dual-arm-humanoid-robot-at-ces-301713109.html",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "agibot-a1-raise": {
+  "f": "m-53ac3108ac97.webp",
+  "a": "AgiBot",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.agibot.com/products/A1",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "agibot-g1": {
+  "f": "m-006f69002915.webp",
+  "a": "AgiBot",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.agibot.com/products/G1",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "agibot-a2-ultra": {
+  "f": "m-258a75c04929.webp",
+  "a": "AgiBot",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.agibot.com.cn/products/A2_Ultra",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "agibot-a2-max": {
+  "f": "m-9891125e0a81.webp",
+  "a": "humanoid.guide",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://humanoid.guide/product/a2-max/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "agibot-g1-max": {
+  "f": "m-10b8e2d30fb9.webp",
+  "a": "AgiBot",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.agibot.com.cn/products/G1_Max",
+  "k": "family",
+  "inThisFolder": false
+ },
+ "agibot-x1": {
+  "f": "m-e1da3dfdb779.webp",
+  "a": "AgiBot",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.agibot.com/products/X1",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "agibot-x1-w": {
+  "f": "m-c3ecac57f800.webp",
+  "a": "AgiBot",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://jp.agibot.com/article/188/detail/27.html",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "agibot-x2-pro-2025": {
+  "f": "agibot-x2.webp",
+  "a": "JJxFile",
+  "l": "CC BY 4.0",
+  "lu": "https://creativecommons.org/licenses/by/4.0/",
+  "u": "https://commons.wikimedia.org/wiki/AGIBOT-X2-_by_JxFile_MWC26.jpg",
+  "k": "exact",
+  "inThisFolder": true
+ },
+ "agibot-x2-flagship-2025": {
+  "f": "agibot-x2.webp",
+  "a": "JJxFile",
+  "l": "CC BY 4.0",
+  "lu": "https://creativecommons.org/licenses/by/4.0/",
+  "u": "https://commons.wikimedia.org/wiki/AGIBOT-X2-_by_JxFile_MWC26.jpg",
+  "k": "exact",
+  "inThisFolder": true
+ },
+ "agibot-x2-youth-2025": {
+  "f": "agibot-x2.webp",
+  "a": "JJxFile",
+  "l": "CC BY 4.0",
+  "lu": "https://creativecommons.org/licenses/by/4.0/",
+  "u": "https://commons.wikimedia.org/wiki/AGIBOT-X2-_by_JxFile_MWC26.jpg",
+  "k": "exact",
+  "inThisFolder": true
+ },
+ "agibot-g2": {
+  "f": "m-6976e663d205.webp",
+  "a": "AgiBot",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://store.agibot.com/products/g2",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "agibot-a2-lite": {
+  "f": "m-258a75c04929.webp",
+  "a": "AgiBot",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.agibot.com.cn/products/A2_Ultra",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "agibot-g2-standard-compute": {
+  "f": "m-6976e663d205.webp",
+  "a": "AgiBot",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://store.agibot.com/products/g2",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "agibot-x2-rec": {
+  "f": "agibot-x2.webp",
+  "a": "JJxFile",
+  "l": "CC BY 4.0",
+  "lu": "https://creativecommons.org/licenses/by/4.0/",
+  "u": "https://commons.wikimedia.org/wiki/AGIBOT-X2-_by_JxFile_MWC26.jpg",
+  "k": "exact",
+  "inThisFolder": true
+ },
+ "agibot-a3-developer": {
+  "f": "agibot-a3.webp",
+  "a": "Runawaymo",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "u": "https://commons.wikimedia.org/wiki/AGIBot_A3_at_2026_Web_Summit.jpg",
+  "k": "exact",
+  "inThisFolder": true
+ },
+ "agibot-a3": {
+  "f": "agibot-a3.webp",
+  "a": "Runawaymo",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "u": "https://commons.wikimedia.org/wiki/AGIBot_A3_at_2026_Web_Summit.jpg",
+  "k": "exact",
+  "inThisFolder": true
+ },
+ "agibot-a3-ultra": {
+  "f": "agibot-a3.webp",
+  "a": "Runawaymo",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "u": "https://commons.wikimedia.org/wiki/AGIBot_A3_at_2026_Web_Summit.jpg",
+  "k": "exact",
+  "inThisFolder": true
+ },
+ "agibot-g2-max": {
+  "f": "m-711b376a5280.webp",
+  "a": "AgiBot",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://store.agibot.com/products/g2-max",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "agibot-x2-edu": {
+  "f": "agibot-x2.webp",
+  "a": "JJxFile",
+  "l": "CC BY 4.0",
+  "lu": "https://creativecommons.org/licenses/by/4.0/",
+  "u": "https://commons.wikimedia.org/wiki/AGIBOT-X2-_by_JxFile_MWC26.jpg",
+  "k": "exact",
+  "inThisFolder": true
+ },
+ "agibot-x2-neo": {
+  "f": "agibot-x2.webp",
+  "a": "JJxFile",
+  "l": "CC BY 4.0",
+  "lu": "https://creativecommons.org/licenses/by/4.0/",
+  "u": "https://commons.wikimedia.org/wiki/AGIBOT-X2-_by_JxFile_MWC26.jpg",
+  "k": "exact",
+  "inThisFolder": true
+ },
+ "agibot-x2-ultra-new": {
+  "f": "agibot-x2.webp",
+  "a": "JJxFile",
+  "l": "CC BY 4.0",
+  "lu": "https://creativecommons.org/licenses/by/4.0/",
+  "u": "https://commons.wikimedia.org/wiki/AGIBOT-X2-_by_JxFile_MWC26.jpg",
+  "k": "exact",
+  "inThisFolder": true
+ },
+ "agile-one": {
+  "f": "m-a5617acaa637.webp",
+  "a": "Agile Robots SE",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.agile-robots.com/en/news/detail/agile-robots-launches-humanoid-robot-for-industry-agile-one/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "agile-one-s-sn": {
+  "f": "m-38d281959857.webp",
+  "a": "Agile Robots SE",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.agile-robots.com/en/products/humanoid-robots/agile-one-sn/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "agility-digit-v1": {
+  "f": "m-c8e26e9c3ae1.webp",
+  "a": "Agility Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.agilityrobotics.com/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "agility-digit-v2-v3": {
+  "f": "m-c8e26e9c3ae1.webp",
+  "a": "Agility Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.agilityrobotics.com/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "agility-digit-v4": {
+  "f": "m-c8e26e9c3ae1.webp",
+  "a": "Agility Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.agilityrobotics.com/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "agility-digit-v5": {
+  "f": "m-c8e26e9c3ae1.webp",
+  "a": "Agility Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.agilityrobotics.com/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "ai2-alphabot-2": {
+  "f": "m-1f3bdb8f501d.webp",
+  "a": "AI2 Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://ai2robotics.com/en/about/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "akinrobotics-akinci-earlier": {
+  "f": "m-a47b2dc8b7d9.webp",
+  "a": "AKINROBOTICS",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.dailysabah.com/turkey/2017/10/18/androids-of-anatolia-mass-production-of-locally-made-robots-begins",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "akinrobotics-akinci-5": {
+  "f": "m-73dbd2c0cf17.webp",
+  "a": "humanoid.guide",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://humanoid.guide/product/akinci-5/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "androidtech-fedor": {
+  "f": "m-cbf7a77a5337.webp",
+  "a": "space.com",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://www.space.com/space/articles/cXJb48VJhqWzpngjxtwXaC",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "andromeda-abi": {
+  "f": "m-1e32a549b798.webp",
+  "a": "Andromeda Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://andromedarobotics.ai/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "robbyant-r1": {
+  "f": "m-ceb5354d69b7.webp",
+  "a": "Ant Group",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.notebookcheck.net/Robots-for-everyday-life-Robbyant-presents-humanoid-robot-R1-with-embodied-AI.1102821.0.html",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "robbyant-r2": {
+  "f": "m-d89c7f04b8be.webp",
+  "a": "Ant Group",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.robbyant.com/product/R2?robbyant_lang=en-US",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "apptronik-apollo-1": {
+  "f": "m-260e2d3fa28d.webp",
+  "a": "Apptronik",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://apptronik.com/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "apptronik-apollo-2-biped": {
+  "f": "m-260e2d3fa28d.webp",
+  "a": "Apptronik",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://apptronik.com/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "apptronik-apollo-2-wheeled": {
+  "f": "m-260e2d3fa28d.webp",
+  "a": "Apptronik",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://apptronik.com/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "apptronik-apollo-3": {
+  "f": "m-d871be06c8c7.webp",
+  "a": "Apptronik",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://apptronik.com/company/press-releases",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "astribot-t1": {
+  "f": "m-a801cbaa29a4.webp",
+  "a": "Astribot",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.astribot.com/product",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "astribot-s1": {
+  "f": "m-a801cbaa29a4.webp",
+  "a": "Astribot",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.astribot.com/product",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "asus-gallop": {
+  "f": "m-064b4ad3f704.webp",
+  "a": "ASUS",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://press.asus.com/blog/factory-proven-physical-ai-asus-gallop-humanoid-robot/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "avatar-robot": {
+  "f": "m-e1ecb11de874.webp",
+  "a": "Avatar Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.avatarrobotics.com/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "avic-fengxing-001": {
+  "f": "m-a101cc06daea.webp",
+  "a": "humanoid.guide",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://humanoid.guide/product/fengxing-001/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "xhumanoid-tiangong-ultra": {
+  "f": "m-99c43db48dcd.webp",
+  "a": "Beijing Humanoid Robot Innovation Center",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.x-humanoid.com/news-view-313.html",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "xhumanoid-tien-kung-3-0": {
+  "f": "m-2b5eb9170bea.webp",
+  "a": "en.prnasia.com",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://en.prnasia.com/releases/global/x-humanoid-introduces-embodied-tien-kung-3-0-a-more-open-and-practical-humanoid-robotics-platform-522618.shtml",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "xhumanoid-tien-kung-2-0": {
+  "f": "m-97a20e288482.webp",
+  "a": "Beijing Humanoid Robot Innovation Center",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.x-humanoid.com/en",
+  "k": "family",
+  "inThisFolder": false
+ },
+ "xhumanoid-tiangong-1-0": {
+  "f": "m-9764ceffb8b1.webp",
+  "a": "Beijing Humanoid Robot Innovation Center",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://heise.de/en/news/China-shows-humanoid-open-source-robot-Tiangong-9702913.html",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "xhumanoid-tiangong-omni-basic": {
+  "f": "m-ad4750aa9ca5.webp",
+  "a": "Beijing Humanoid Robot Innovation Center",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.x-humanoid.com/detail/omni.html",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "xhumanoid-tiangong-omni-flagship": {
+  "f": "m-ad4750aa9ca5.webp",
+  "a": "Beijing Humanoid Robot Innovation Center",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.x-humanoid.com/detail/omni.html",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "xhumanoid-tiangong-omni-standard": {
+  "f": "m-ad4750aa9ca5.webp",
+  "a": "Beijing Humanoid Robot Innovation Center",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.x-humanoid.com/detail/omni.html",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "xhumanoid-tiangong-pro": {
+  "f": "m-cfe22ee68dc7.webp",
+  "a": "Beijing Humanoid Robot Innovation Center",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.x-humanoid.com/news-view-36.html",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "xhumanoid-tianyi-2-0": {
+  "f": "m-21b68fc67b67.webp",
+  "a": "Beijing Humanoid Robot Innovation Center",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.x-humanoid.com/detail/tianyi.html",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "booster-t1-basic": {
+  "f": "m-fe08deab2e4b.webp",
+  "a": "Booster Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.booster.tech/booster-t1/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "booster-t1-dexterous": {
+  "f": "m-fe08deab2e4b.webp",
+  "a": "Booster Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.booster.tech/booster-t1/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "booster-t1-grippers": {
+  "f": "m-fe08deab2e4b.webp",
+  "a": "Booster Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.booster.tech/booster-t1/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "booster-t1-standard": {
+  "f": "m-fe08deab2e4b.webp",
+  "a": "Booster Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.booster.tech/booster-t1/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "booster-k1-edu": {
+  "f": "m-f064434d5ee9.webp",
+  "a": "Booster Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.booster.tech/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "booster-k1-geek": {
+  "f": "m-f064434d5ee9.webp",
+  "a": "Booster Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.booster.tech/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "booster-k1-pro": {
+  "f": "m-f064434d5ee9.webp",
+  "a": "Booster Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.booster.tech/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "booster-t2-education": {
+  "f": "m-203b72ceb9fe.webp",
+  "a": "Booster Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.booster.tech/cn/booster-t2",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "booster-t2-professional": {
+  "f": "m-203b72ceb9fe.webp",
+  "a": "Booster Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.booster.tech/cn/booster-t2",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "booster-k1-air": {
+  "f": "m-dc25b7d54c01.webp",
+  "a": "Booster Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.booster.tech/booster-k1/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "bostondynamics-atlas-hydraulic-2013": {
+  "f": "atlas.webp",
+  "a": "DARPA",
+  "l": "Public domain",
+  "u": "https://commons.wikimedia.org/wiki/Atlas_during_testing.jpg",
+  "k": "family",
+  "inThisFolder": true
+ },
+ "bostondynamics-atlas-hydraulic-2016": {
+  "f": "atlas.webp",
+  "a": "DARPA",
+  "l": "Public domain",
+  "u": "https://commons.wikimedia.org/wiki/Atlas_during_testing.jpg",
+  "k": "family",
+  "inThisFolder": true
+ },
+ "bostondynamics-atlas-hydraulic-parkour-2017-2024": {
+  "f": "atlas.webp",
+  "a": "DARPA",
+  "l": "Public domain",
+  "u": "https://commons.wikimedia.org/wiki/Atlas_during_testing.jpg",
+  "k": "family",
+  "inThisFolder": true
+ },
+ "bostondynamics-atlas-electric-prototype-2024": {
+  "f": "atlas.webp",
+  "a": "DARPA",
+  "l": "Public domain",
+  "u": "https://commons.wikimedia.org/wiki/Atlas_during_testing.jpg",
+  "k": "family",
+  "inThisFolder": true
+ },
+ "bostondynamics-atlas-production-2026": {
+  "f": "atlas.webp",
+  "a": "DARPA",
+  "l": "Public domain",
+  "u": "https://commons.wikimedia.org/wiki/Atlas_during_testing.jpg",
+  "k": "family",
+  "inThisFolder": true
+ },
+ "bxi-elf-3": {
+  "f": "m-92e119adf17f.webp",
+  "a": "BXI Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.bxirobotics.com/robots/humanoid-robot",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "byd-xiao-di": {
+  "f": "m-7dcbe1a33e1b.webp",
+  "a": "cnevpost.com",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://cnevpost.com/2026/10/09/byd-humanoid-robot-design-emerges/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "cartwheel-yogi": {
+  "f": "m-47047d796c38.webp",
+  "a": "Cartwheel Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://heise.de/-10381779",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "aimoga-mobo": {
+  "f": "m-0a014aaeb6e5.webp",
+  "a": "Chery",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://mediahouse.cheryinternational.com/media-assets/9154",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "aimoga-mornine-m1": {
+  "f": "m-369420f7fc9b.webp",
+  "a": "Chery",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.aimoga-robot.com/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "clone-alpha": {
+  "f": "m-18ea4cea6aa6.webp",
+  "a": "Clone Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://clonerobotics.com/android/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "clone-protoclone-v1": {
+  "f": "m-69fe721ec443.webp",
+  "a": "Clone Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://clonerobotics.com/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "clone-neoclone": {
+  "f": "m-195c50dbff77.webp",
+  "a": "Clone Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://clonerobotics.com/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "dexmate-vega-1-pro": {
+  "f": "m-6a4b02fd32d8.webp",
+  "a": "Dexmate",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.dexmate.com/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "dexmate-vega-1-u": {
+  "f": "m-6a4b02fd32d8.webp",
+  "a": "Dexmate",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.dexmate.com/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "dexterity-mech": {
+  "f": "m-36a1146147c2.webp",
+  "a": "Dexterity",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.dexterity.ai/blog/meet-the-mech",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "dobot-atom": {
+  "f": "m-8c2e78f25cad.webp",
+  "a": "Dobot",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://dobot-robots.com/products/humanoid-robots/atom.html",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "dobot-atom-d": {
+  "f": "m-8c2e78f25cad.webp",
+  "a": "Dobot",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://dobot-robots.com/products/humanoid-robots/atom.html",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "dobot-atom-max": {
+  "f": "m-8c2e78f25cad.webp",
+  "a": "Dobot",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://dobot-robots.com/products/humanoid-robots/atom.html",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "dongfeng-xiaodong": {
+  "f": "m-1dd85a809d51.webp",
+  "a": "cnevpost.com",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://cnevpost.com/2026/09/20/dongfeng-trial-produce-humanoid-robots-year-end/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "donut-cinnamon-1": {
+  "f": "m-dbe7d7828815.webp",
+  "a": "originofbots.com",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://originofbots.com/news/donut-robotics-unveils-cinnamon-1-the-first-mass-produced-gesture-controlled-humanoid-from-a-japanese-brand",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "enchanted-mirokai": {
+  "f": "m-ff56ca0f8f5d.webp",
+  "a": "Enchanted Tools",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://enchanted.tools/buy-mirokai",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "engineai-t800-basic": {
+  "f": "m-744c22cecb55.webp",
+  "a": "EngineAI",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://en.engineai.com.cn/product-t800",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "engineai-t800-max": {
+  "f": "m-744c22cecb55.webp",
+  "a": "EngineAI",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://en.engineai.com.cn/product-t800",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "engineai-t800-open-source": {
+  "f": "m-744c22cecb55.webp",
+  "a": "EngineAI",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://en.engineai.com.cn/product-t800",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "engineai-t800-pro": {
+  "f": "m-744c22cecb55.webp",
+  "a": "EngineAI",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://en.engineai.com.cn/product-t800",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "engineai-pm01": {
+  "f": "m-8417118f07bc.webp",
+  "a": "EngineAI",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://en.engineai.com.cn/product-pm01.html",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "engineai-se01": {
+  "f": "m-1f610ff76acc.webp",
+  "a": "EngineAI",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://en.engineai.com.cn/product-se01.html",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "ea-ameca-gen1": {
+  "f": "ameca.webp",
+  "a": "Willy Jackson",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "u": "https://commons.wikimedia.org/wiki/Ameca_Generation_1.jpg",
+  "k": "exact",
+  "inThisFolder": true
+ },
+ "ea-ameca-gen2-6": {
+  "f": "ameca.webp",
+  "a": "Willy Jackson",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "u": "https://commons.wikimedia.org/wiki/Ameca_Generation_1.jpg",
+  "k": "exact",
+  "inThisFolder": true
+ },
+ "ea-ameca-desktop-gen3": {
+  "f": "m-7e939b696103.webp",
+  "a": "Engineered Arts",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://engineeredarts.com/us/robots/ameca-desktop",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "ea-robothespian": {
+  "f": "m-c4a2b3cb7c81.webp",
+  "a": "Engineered Arts",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://wiki.engineeredarts.co.uk/RoboThespian_At_a_Glance",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "fauna-sprout-creator": {
+  "f": "m-a86afce91d3e.webp",
+  "a": "Fauna Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://faunarobotics.com/product",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "feather-standard": {
+  "f": "m-d676dc44840c.webp",
+  "a": "Feather Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://feather.dev/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "figure-f01": {
+  "f": "m-0ca1685b726f.webp",
+  "a": "Figure AI",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.figure.ai/company",
+  "k": "family",
+  "inThisFolder": false
+ },
+ "figure-f02": {
+  "f": "m-229aec8db10e.webp",
+  "a": "newsroom.bmwgroup.com",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://newsroom.bmwgroup.com/global/bmw-group-advances-the-use-of-physical-ai-in-production-with-figure-03-project-in-spartanburg",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "figure-f03": {
+  "f": "m-1c6ddcec83b6.webp",
+  "a": "Figure AI",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.figure.ai/figure",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "foundation-phantom-mk1": {
+  "f": "phantom.webp",
+  "a": "Waves1234",
+  "l": "CC0",
+  "lu": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "u": "https://commons.wikimedia.org/wiki/Foundation_Future_Industries_Phantom_mk1.jpg",
+  "k": "exact",
+  "inThisFolder": true
+ },
+ "foundation-phantom-mkii": {
+  "f": "phantom.webp",
+  "a": "Waves1234",
+  "l": "CC0",
+  "lu": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "u": "https://commons.wikimedia.org/wiki/Foundation_Future_Industries_Phantom_mk1.jpg",
+  "k": "exact",
+  "inThisFolder": true
+ },
+ "foundation-boardwalk-alex": {
+  "f": "m-6a6676e9f634.webp",
+  "a": "Foundation Future Industries",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.boardwalkrobotics.com",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "fourier-gr-1": {
+  "f": "m-378170d7f8c7.webp",
+  "a": "humanoid.guide",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://humanoid.guide/product/gr-1/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "fourier-gr-2": {
+  "f": "m-6bf4dd8920a6.webp",
+  "a": "therobotreport.com",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://www.therobotreport.com/fourier-launches-gr-2-humanoid-software-platform/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "fourier-n1": {
+  "f": "m-aa1ff793fc70.webp",
+  "a": "Fourier",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://fftai.com/en",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "fourier-gr-3": {
+  "f": "m-d73eaf82902c.webp",
+  "a": "Fourier",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://support.fftai.com/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "gac-gomate-gen1-2": {
+  "f": "m-8d30f316946e.webp",
+  "a": "cnevpost.com",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://cnevpost.com/2024/12/26/gac-unveils-humanoid-robot-gomate/",
+  "k": "family",
+  "inThisFolder": false
+ },
+ "gac-gomate-gen3": {
+  "f": "m-8d30f316946e.webp",
+  "a": "cnevpost.com",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://cnevpost.com/2024/12/26/gac-unveils-humanoid-robot-gomate/",
+  "k": "family",
+  "inThisFolder": false
+ },
+ "gac-gomate-mini": {
+  "f": "m-f8baa48463e2.webp",
+  "a": "humanoid.guide",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://humanoid.guide/product/gomate-mini/",
+  "k": "family",
+  "inThisFolder": false
+ },
+ "galaxea-kengo": {
+  "f": "m-4b1eaa5d20d5.webp",
+  "a": "Galaxea Dynamics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://galaxea-dynamics.com/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "galaxea-nexo": {
+  "f": "m-4e8bd5c5f418.webp",
+  "a": "humanoidroboticstechnology.com",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://humanoidroboticstechnology.com/industry-news/galaxea-ai-unveiled-nexo-humanoid-robot-at-wrc-2026/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "galaxea-r1-lite": {
+  "f": "m-54a6bf640044.webp",
+  "a": "Galaxea Dynamics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://galaxea-dynamics.com/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "galaxea-r1-pro": {
+  "f": "m-bf5bb03e5a94.webp",
+  "a": "Galaxea Dynamics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://galaxea-dynamics.com/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "galbot-et1-flagship": {
+  "f": "m-5df0b663a8b1.webp",
+  "a": "Galbot",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.galbot.com/et1/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "galbot-et1-pro": {
+  "f": "m-5df0b663a8b1.webp",
+  "a": "Galbot",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.galbot.com/et1/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "galbot-et1-standard": {
+  "f": "m-5df0b663a8b1.webp",
+  "a": "Galbot",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.galbot.com/et1/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "galbot-g1": {
+  "f": "m-610a4d9f7675.webp",
+  "a": "Galbot",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.galbot.com/g1/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "galbot-s1": {
+  "f": "m-1e85d66ef8d3.webp",
+  "a": "Galbot",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.galbot.com/s1/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "geekplus-gino-1": {
+  "f": "m-6615b0b7773f.webp",
+  "a": "automatedwarehouseonline.com",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://www.automatedwarehouseonline.com/geek-unveils-gino-1-mobile-manipulator-for-warehouses/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "genbionics-gene01": {
+  "f": "m-b21f30d7200c.webp",
+  "a": "Generative Bionics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://en.ilsole24ore.com/art/generative-bionics-gene01-humanoid-robot-ready-AJXCHEQ",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "genesis-eno": {
+  "f": "m-3f8f5369c6e4.webp",
+  "a": "Genesis AI",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://genesis.ai/press/meet-eno",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "haier-hiva-haiwa": {
+  "f": "m-49907c12b7eb.webp",
+  "a": "Haier Group",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.haier.com/press-events/news/20260317_287919.shtml",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "hanson-sophia": {
+  "f": "sophia.webp",
+  "a": "SazzadHossain (cropped)",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "u": "https://commons.wikimedia.org/wiki/Sophia_with_her_creator_David_Hanson_at_Digital_World_2017_conference,_Dhaka,_Bangladesh_in_December_2017.jpg",
+  "k": "exact",
+  "inThisFolder": true
+ },
+ "hexagon-aeon": {
+  "f": "m-f0fa496392f5.webp",
+  "a": "Hexagon Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://robotics.hexagon.com/product/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "hexagon-aeon-wheeled": {
+  "f": "m-f0fa496392f5.webp",
+  "a": "Hexagon Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://robotics.hexagon.com/product/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "hiwonder-ainex-standard": {
+  "f": "m-74e738d7db18.webp",
+  "a": "Hiwonder",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.hiwonder.com/products/ainex",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "hiwonder-ainex-starter": {
+  "f": "m-74e738d7db18.webp",
+  "a": "Hiwonder",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.hiwonder.com/products/ainex",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "hiwonder-tonypi-pro": {
+  "f": "m-8fb9a3ece3b9.webp",
+  "a": "Hiwonder",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.hiwonder.com/products/tonypi-pro",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "holiday-friday": {
+  "f": "m-ab6a68e7b1d7.webp",
+  "a": "therobotreport.com",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://www.therobotreport.com/holiday-robotics-raises-105m-wheeled-humanoid-friday/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "honor-a1": {
+  "f": "m-d4e34284b3cc.webp",
+  "a": "HONOR Device",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.honor.com/global/events/honor-robot/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "honor-d1": {
+  "f": "m-2f668a4c84b8.webp",
+  "a": "HONOR Device",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.honor.com/global/events/honor-robot/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "hf-hopejr": {
+  "f": "m-e76704a690ac.webp",
+  "a": "gigazine.net",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://gigazine.net/gsc_news/en/20250530-hugging-face-humanoid-robot",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "pollen-reachy-2": {
+  "f": "m-469266099e2f.webp",
+  "a": "Hugging Face",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://pollen-robotics.com/reachy-2",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "humanoid-hmnd01-alpha-wheeled": {
+  "f": "m-a1ea2dbd8a33.webp",
+  "a": "Humanoid",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://thehumanoid.ai/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "humanoid-hmnd01-alpha-bipedal": {
+  "f": "m-a1ea2dbd8a33.webp",
+  "a": "Humanoid",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://thehumanoid.ai/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "humanoid-hmnd01-beta": {
+  "f": "m-a1ea2dbd8a33.webp",
+  "a": "Humanoid",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://thehumanoid.ai/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "idol-aidol": {
+  "f": "m-46870c8d7aeb.webp",
+  "a": "Idol",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.slashgear.com/2030882/russian-ai-powered-robot-debut-fail",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "ihub-tara-gen1": {
+  "f": "m-0897c7950ce0.webp",
+  "a": "iHUB Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.ihubrobotics.com/blog/tara-gen1-indias-most-advanced-humanoid-robot",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "ihub-daksha-gen2": {
+  "f": "m-90d994097d61.webp",
+  "a": "iHUB Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.ihubrobotics.com/news",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "iit-icub": {
+  "f": "icub.webp",
+  "a": "Jll",
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "u": "https://commons.wikimedia.org/wiki/Icub_full_body.JPG",
+  "k": "exact",
+  "inThisFolder": true
+ },
+ "kscale-stompy": {
+  "f": "m-0b142ad18ffe.webp",
+  "a": "K-Scale Labs",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://hiretop.com/articles-archive/k-scale-labs-open-source-humanoid-robots/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "kscale-kbot-founders": {
+  "f": "m-2b3c8ddf59c0.webp",
+  "a": "K-Scale Labs",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://github.com/kscalelabs/kbot",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "kawasaki-kaleido-9": {
+  "f": "m-07eec4a94106.webp",
+  "a": "Kawasaki Heavy Industries",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://kawasakirobotics.com/in/blog/20260316_kaleido9/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "kawasaki-kaleido-8": {
+  "f": "m-07eec4a94106.webp",
+  "a": "Kawasaki Heavy Industries",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://kawasakirobotics.com/in/blog/20260316_kaleido9/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "keenon-xman-r1": {
+  "f": "m-71848ffc99af.webp",
+  "a": "Keenon Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.keenon.com/en/product/XMAN-R1",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "kepler-k2-bumblebee": {
+  "f": "m-2f7d25ec7a94.webp",
+  "a": "Kepler Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://gotokepler.com/productDetailK2",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "kepler-k1-forerunner": {
+  "f": "m-cbbfecbd7d0d.webp",
+  "a": "Kepler Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://gotokepler.com/productDetailK1",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "kind-mona": {
+  "f": "m-57b1175e7930.webp",
+  "a": "Kind Humanoid",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.dezeen.com/2024/10/08/ai-robot-fuseproject-kind-humanoid/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "kinisi-kr1": {
+  "f": "m-763dd0c768e7.webp",
+  "a": "Kinisi Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.kinisi.com/meetkr1",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "leju-kuavo-3": {
+  "f": "m-8f2479a51d7a.webp",
+  "a": "Leju Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://tech.ifeng.com/c/8axtP0QxHDB",
+  "k": "family",
+  "inThisFolder": false
+ },
+ "leju-kuavo-4": {
+  "f": "m-d32c49462787.webp",
+  "a": "Leju Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://beta.www.lejurobot.com/",
+  "k": "family",
+  "inThisFolder": false
+ },
+ "leju-kuavo-4-pro": {
+  "f": "m-cf721611a439.webp",
+  "a": "Leju Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.lejubfm.lejurobot.com/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "leju-kuavo-5": {
+  "f": "m-a2d855d09c2e.webp",
+  "a": "Leju Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.lejurobot.com/en/products/kuavo-5",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "leju-kuavo-5-w": {
+  "f": "m-7be18ebae56f.webp",
+  "a": "Leju Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.lejurobot.com/en/products/kuavo-5",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "leju-kuavo-my": {
+  "f": "m-24cbd2999595.webp",
+  "a": "Leju Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.lejurobot.com/en/products/kuavo-my",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "lg-cloid-wheeled": {
+  "f": "m-d80b44f9456c.webp",
+  "a": "LG Electronics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.lg.com/global/newsroom/news/home-appliance-solution/lg-electronics-presents-lg-cloid-home-robot-to-demonstrate-zero-labor-home-at-ces-2026/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "lg-cloid-bipedal": {
+  "f": "m-d80b44f9456c.webp",
+  "a": "LG Electronics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.lg.com/global/newsroom/news/home-appliance-solution/lg-electronics-presents-lg-cloid-home-robot-to-demonstrate-zero-labor-home-at-ces-2026/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "limx-cl-1": {
+  "f": "m-947a92e8a67f.webp",
+  "a": "therobotreport.com",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://www.therobotreport.com/limx-dynamics-shows-off-its-cl-1-humanoids-stair-climbing-abilities/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "limx-oli-edu": {
+  "f": "m-d2df4b786844.webp",
+  "a": "LimX Dynamics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.limxdynamics.com/en/products/oli",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "limx-oli-lite": {
+  "f": "m-d2df4b786844.webp",
+  "a": "LimX Dynamics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.limxdynamics.com/en/products/oli",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "limx-oli-super": {
+  "f": "m-d2df4b786844.webp",
+  "a": "LimX Dynamics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.limxdynamics.com/en/products/oli",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "limx-luna": {
+  "f": "luna.webp",
+  "a": "Enric",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "u": "https://commons.wikimedia.org/wiki/044_MNACTEC_(Terrassa),_exposici%C3%B3_temporal_Robots,_robot_androide_LimX_Luna.jpg",
+  "k": "exact",
+  "inThisFolder": true
+ },
+ "magiclab-magicbot-z1-dev": {
+  "f": "m-2492a5de5a07.webp",
+  "a": "MagicLab",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.magiclab.top/en/z1",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "magiclab-magicbot-z1-standard": {
+  "f": "m-2492a5de5a07.webp",
+  "a": "MagicLab",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.magiclab.top/en/z1",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "magiclab-magicbot-gen1": {
+  "f": "m-637581126533.webp",
+  "a": "MagicLab",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.magiclab.top/news/54",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "magiclab-magicbot-x1": {
+  "f": "m-a8019f9e4ab9.webp",
+  "a": "originofbots.com",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://www.originofbots.com/robot/magicbot-x1-by-magiclab",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "maxtronics-nao-v3plus": {
+  "f": "nao.webp",
+  "a": "Softbank Robotics Europe",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "u": "https://commons.wikimedia.org/wiki/NAO_Robot_.jpg",
+  "k": "exact",
+  "inThisFolder": true
+ },
+ "maxtronics-nao-v4": {
+  "f": "nao.webp",
+  "a": "Softbank Robotics Europe",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "u": "https://commons.wikimedia.org/wiki/NAO_Robot_.jpg",
+  "k": "exact",
+  "inThisFolder": true
+ },
+ "maxtronics-nao-v5": {
+  "f": "nao.webp",
+  "a": "Softbank Robotics Europe",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "u": "https://commons.wikimedia.org/wiki/NAO_Robot_.jpg",
+  "k": "exact",
+  "inThisFolder": true
+ },
+ "maxtronics-pepper": {
+  "f": "pepper.webp",
+  "a": "Tokumeigakarinoaoshima",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "u": "https://commons.wikimedia.org/wiki/Softbank_Pepper_in_PALO_Kyobashi_store.jpg",
+  "k": "exact",
+  "inThisFolder": true
+ },
+ "maxtronics-nao6": {
+  "f": "nao.webp",
+  "a": "Softbank Robotics Europe",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "u": "https://commons.wikimedia.org/wiki/NAO_Robot_.jpg",
+  "k": "exact",
+  "inThisFolder": true
+ },
+ "maxtronics-nao7": {
+  "f": "nao.webp",
+  "a": "Softbank Robotics Europe",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "u": "https://commons.wikimedia.org/wiki/NAO_Robot_.jpg",
+  "k": "exact",
+  "inThisFolder": true
+ },
+ "maxtronics-romeo": {
+  "f": "m-3ff795d9ba70.webp",
+  "a": "spectrum.ieee.org",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://spectrum.ieee.org/aldebaran-robotics-introduces-romeo-finally",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "menlo-asimov": {
+  "f": "m-d37820342f08.webp",
+  "a": "Menlo Research",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://asimov.inc/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "mentee-menteebot-v3": {
+  "f": "m-6cf51628ee97.webp",
+  "a": "Mentee Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.menteebot.com/bot/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "mentee-menteebot-v1-v2": {
+  "f": "m-6cf51628ee97.webp",
+  "a": "Mentee Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.menteebot.com/bot/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "midea-miro": {
+  "f": "m-b87ce77beb87.webp",
+  "a": "Midea Group",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.midea.com.cn/zh/about-midea/news/_16",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "mirsee-mh1": {
+  "f": "m-d9c6436a5704.webp",
+  "a": "Mirsee Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.mirsee.com/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "mirsee-mh2": {
+  "f": "m-63a27d0ad26d.webp",
+  "a": "Mirsee Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://mirsee.com/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "mirsee-mh3": {
+  "f": "m-bb4a2664bdbd.webp",
+  "a": "Mirsee Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://mirsee.com/",
+  "k": "family",
+  "inThisFolder": false
+ },
+ "muks-spaceo-m1": {
+  "f": "m-d34b8289297a.webp",
+  "a": "Muks Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://muksrobotics.com/spaceo-m1",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "muks-spaceo": {
+  "f": "m-731e2fb046f4.webp",
+  "a": "Muks Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://muksrobotics.com/spaceo-pro",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "neura-4ne1-concept-2022": {
+  "f": "m-66506faecb8a.webp",
+  "a": "NEURA Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://neura-robotics.com/products/4ne1/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "neura-4ne1-prototype-2024": {
+  "f": "m-66506faecb8a.webp",
+  "a": "NEURA Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://neura-robotics.com/products/4ne1/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "neura-4ne1-gen3": {
+  "f": "m-66506faecb8a.webp",
+  "a": "NEURA Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://neura-robotics.com/products/4ne1/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "neura-4ne1-gen3-5": {
+  "f": "m-66506faecb8a.webp",
+  "a": "NEURA Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://neura-robotics.com/products/4ne1/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "neura-4ne1-mini-pro": {
+  "f": "m-66506faecb8a.webp",
+  "a": "NEURA Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://neura-robotics.com/products/4ne1/",
+  "k": "family",
+  "inThisFolder": false
+ },
+ "neura-4ne1-mini-standard": {
+  "f": "m-66506faecb8a.webp",
+  "a": "NEURA Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://neura-robotics.com/products/4ne1/",
+  "k": "family",
+  "inThisFolder": false
+ },
+ "neura-4ne1-gen4": {
+  "f": "m-66506faecb8a.webp",
+  "a": "NEURA Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://neura-robotics.com/products/4ne1/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "noble-machines-general-purpose-moby": {
+  "f": "m-bb99770126b3.webp",
+  "a": "Noble Machines",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://moby.noblemachines.ai/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "noetix-hobbs-w1": {
+  "f": "m-91d28de570c6.webp",
+  "a": "humanoid.guide",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://humanoid.guide/product/hobbs-w1/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "noetix-e1": {
+  "f": "m-3f8dea8f4ff3.webp",
+  "a": "Noetix Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://noetixrobotics.com/en/e1",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "noetix-n2": {
+  "f": "m-b0f1cc2c320f.webp",
+  "a": "Noetix Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://en.tmtpost.com/post/7497178",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "noetix-bumi": {
+  "f": "m-17f8e7ba7f77.webp",
+  "a": "Noetix Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.noetixrobotics.com/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "noetix-boomy-edu": {
+  "f": "m-85902a2b5f0e.webp",
+  "a": "Noetix Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://boomy.noetixrobotics.com/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "noetix-boomy-standard": {
+  "f": "m-85902a2b5f0e.webp",
+  "a": "Noetix Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://boomy.noetixrobotics.com/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "noetix-bumi-lite": {
+  "f": "m-9d86796973d0.webp",
+  "a": "Noetix Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.noetixrobotics.com/",
+  "k": "family",
+  "inThisFolder": false
+ },
+ "nyu-mabel": {
+  "f": "m-588cf4d9aa55.webp",
+  "a": "humanoidsdaily.com",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://humanoidsdaily.com/news/mabel-open-source-mobile-bimanual-robot-nyu",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "oversonic-robee-f": {
+  "f": "robee.webp",
+  "a": "Runawaymo",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "u": "https://commons.wikimedia.org/wiki/Oversonic_Robotics_RoBee_R_at_2026_Web_Summit.jpg",
+  "k": "exact",
+  "inThisFolder": true
+ },
+ "oversonic-robee-m": {
+  "f": "robee.webp",
+  "a": "Runawaymo",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "u": "https://commons.wikimedia.org/wiki/Oversonic_Robotics_RoBee_R_at_2026_Web_Summit.jpg",
+  "k": "exact",
+  "inThisFolder": true
+ },
+ "oversonic-robee-r": {
+  "f": "robee.webp",
+  "a": "Runawaymo",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "u": "https://commons.wikimedia.org/wiki/Oversonic_Robotics_RoBee_R_at_2026_Web_Summit.jpg",
+  "k": "exact",
+  "inThisFolder": true
+ },
+ "pal-reem-a": {
+  "f": "reem-a.webp",
+  "a": "Facontidavide (Davide Faconti)",
+  "l": "Public domain",
+  "u": "https://commons.wikimedia.org/wiki/REEM-A_humanoid_robot.jpg",
+  "k": "exact",
+  "inThisFolder": true
+ },
+ "pal-reem-b": {
+  "f": "reem-b.webp",
+  "a": "Facontidavide (Davide Faconti)",
+  "l": "Public domain",
+  "u": "https://commons.wikimedia.org/wiki/REEM-B_humanoid_robot.jpg",
+  "k": "exact",
+  "inThisFolder": true
+ },
+ "pal-reem-h1": {
+  "f": "m-47f9ba938825.webp",
+  "a": "PAL Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://pal-robotics.com/timeline",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "pal-reem": {
+  "f": "reem.webp",
+  "a": "Enric",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "u": "https://commons.wikimedia.org/wiki/225_MNACTEC_(Terrassa),_exposici%C3%B3_temporal_Robots,_humanoide_REEM_(2010).jpg",
+  "k": "exact",
+  "inThisFolder": true
+ },
+ "pal-reemc": {
+  "f": "reem-c.webp",
+  "a": "JosepPAL",
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "u": "https://commons.wikimedia.org/wiki/REEMC.jpg",
+  "k": "exact",
+  "inThisFolder": true
+ },
+ "pal-talos": {
+  "f": "m-d97b6db7f465.webp",
+  "a": "PAL Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://pal-robotics.com/robot/talos/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "pal-ari": {
+  "f": "ari.webp",
+  "a": "Enric",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "u": "https://commons.wikimedia.org/wiki/202_MNACTEC_(Terrassa),_ARI,_robot_d'assist%C3%A8ncia_de_Pal_Robotics,_amb_l'%C3%80gora_al_fons.jpg",
+  "k": "exact",
+  "inThisFolder": true
+ },
+ "pal-kangaroo": {
+  "f": "m-5d7004b3dce7.webp",
+  "a": "PAL Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://pal-robotics.com/robot/kangaroo/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "pal-kangaroo-pro": {
+  "f": "m-d6cd3d140069.webp",
+  "a": "PAL Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://pal-robotics.com/timeline",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "perceptyne-pr-omni": {
+  "f": "m-898a85817a50.webp",
+  "a": "Perceptyne",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.perceptyne.com/product/omni",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "persona-ai-gen1": {
+  "f": "m-730f8c0c0d75.webp",
+  "a": "Persona AI",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://persona.ai/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "persona-ai-gen3": {
+  "f": "m-730f8c0c0d75.webp",
+  "a": "Persona AI",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://persona.ai/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "pndbotics-adam-lite": {
+  "f": "m-f08eb7480db9.webp",
+  "a": "originofbots.com",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://www.originofbots.com/robot/adam-lite-pndbotics",
+  "k": "family",
+  "inThisFolder": false
+ },
+ "pndbotics-adam-sp": {
+  "f": "m-ad198fc71a7c.webp",
+  "a": "originofbots.com",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://www.originofbots.com/robot/adam-sp-pndbotics",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "pndbotics-adam-u": {
+  "f": "m-b8b7234a1d83.webp",
+  "a": "originofbots.com",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://www.originofbots.com/news/pndbotics-pushes-adam-u-as-a-stationary-humanoid-built-for-manipulation-data-teleoperation-training",
+  "k": "family",
+  "inThisFolder": false
+ },
+ "pndbotics-adam-u-ultra": {
+  "f": "m-3656d564a827.webp",
+  "a": "originofbots.com",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://www.originofbots.com/news/pndbotics-adam-u-ultra-masters-tasks-in-hours",
+  "k": "family",
+  "inThisFolder": false
+ },
+ "pndbotics-adam": {
+  "f": "m-c2e1ea935170.webp",
+  "a": "robozaps.com",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://robozaps.com/products/adam",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "promobot-robo-c2": {
+  "f": "m-f13996bd8edd.webp",
+  "a": "Promobot",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://promo-bot.ai/robots/robo-c/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "pudu-d7": {
+  "f": "m-61d4d04e58da.webp",
+  "a": "Pudu Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.pudurobotics.com/en/news/pudu-d7-industrial-humanoid-robot-launch",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "pudu-flashbot-arm": {
+  "f": "m-e552287aa9e0.webp",
+  "a": "Pudu Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.pudurobotics.com/en/products/flashbot-arm",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "rainbow-hubo-legacy": {
+  "f": "hubo.webp",
+  "a": "John F. Williams, U.S. Navy",
+  "l": "Public domain",
+  "u": "https://commons.wikimedia.org/wiki/2015_DARPA_Robotics_Challenge_150605-N-PO203-866.jpg",
+  "k": "family",
+  "inThisFolder": true
+ },
+ "rainbow-rb-y1": {
+  "f": "m-492c9a3f4347.webp",
+  "a": "Rainbow Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://rainbow-robotics.com/en/products/rb-y1/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "rainbow-rb-y1-mecanum": {
+  "f": "m-492c9a3f4347.webp",
+  "a": "Rainbow Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://rainbow-robotics.com/en/products/rb-y1/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "rainbow-rb-y2": {
+  "f": "m-c9bfb40d13a6.webp",
+  "a": "Rainbow Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://rainbow-robotics.com/",
+  "k": "family",
+  "inThisFolder": false
+ },
+ "realbotix-series1-fullbody": {
+  "f": "m-65212e61b725.webp",
+  "a": "Realbotix",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.realbotix.com",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "realbotix-f-series": {
+  "f": "m-b3c50d0877a5.webp",
+  "a": "Realbotix",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.realbotix.com",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "reflex-wheeled-humanoid-gen2": {
+  "f": "m-93827b5202f6.webp",
+  "a": "Reflex Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://reflexrobotics.com",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "richtech-dex": {
+  "f": "m-7a998d61b88e.webp",
+  "a": "robotics247.com",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://www.robotics247.com/article/richtech_robotics_launches_dex_mobile_humanoid_robot",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "roboparty-roboto-origin": {
+  "f": "m-f3b4a70fce33.webp",
+  "a": "RoboParty",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://roboparty.com/products/RPO",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "roboparty-rp1": {
+  "f": "m-9d176375af65.webp",
+  "a": "koreaherald.com",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://www.koreaherald.com/article/10892739",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "roboparty-rp1-pro": {
+  "f": "m-f38515e56519.webp",
+  "a": "RoboParty",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://roboparty.com/products/RP1",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "robotera-l7": {
+  "f": "m-3f41a07d39a0.webp",
+  "a": "Robotera",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://docs.cloud.robotera.com/en/manuals/L7/v1.8.0/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "robotera-q5": {
+  "f": "m-bd3edc100575.webp",
+  "a": "Robotera",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.homecrux.com/robotera-unveils-l7-q5-humanoids-and-xhand1/357381/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "robotera-star1": {
+  "f": "m-25d0903c225b.webp",
+  "a": "Robotera",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.livescience.com/technology/robotics/chinese-scientists-build-fastest-humanoid-robot-in-the-world-watch-it-run-across-the-gobi-desert",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "robotis-ai-worker-ffw-bg2": {
+  "f": "m-f371cf785c3e.webp",
+  "a": "ROBOTIS",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://ai.robotis.com/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "robotis-ai-worker-ffw-sg2": {
+  "f": "m-f371cf785c3e.webp",
+  "a": "ROBOTIS",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://ai.robotis.com/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "robotis-ai-sapiens-k0": {
+  "f": "m-1b8542fc5de2.webp",
+  "a": "discourse.openrobotics.org",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://discourse.openrobotics.org/t/open-source-humanoid-robot-project-ai-sapiens/55728",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "robotis-ai-sapiens-k1": {
+  "f": "m-1b8542fc5de2.webp",
+  "a": "discourse.openrobotics.org",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://discourse.openrobotics.org/t/open-source-humanoid-robot-project-ai-sapiens/55728",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "robotis-op3": {
+  "f": "m-890111c6fa27.webp",
+  "a": "ROBOTIS",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://emanual.robotis.com/docs/en/platform/op3/introduction/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "robros-igris-c": {
+  "f": "m-007a255deaab.webp",
+  "a": "Robros",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.robros.co.kr/en/news/10667f47-29f2-473d-b316-026b38c78515",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "sanctuary-phoenix-gen6": {
+  "f": "m-61f5f6a7f90a.webp",
+  "a": "Sanctuary AI",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://sanctuary.ai/news/sanctuary-ai-unveils-phoenix-a-humanoid-general-purpose-robot-designed-for-work/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "sanctuary-phoenix-gen7": {
+  "f": "m-61f5f6a7f90a.webp",
+  "a": "Sanctuary AI",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://sanctuary.ai/news/sanctuary-ai-unveils-phoenix-a-humanoid-general-purpose-robot-designed-for-work/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "sanctuary-phoenix-gen8": {
+  "f": "m-61f5f6a7f90a.webp",
+  "a": "Sanctuary AI",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://sanctuary.ai/news/sanctuary-ai-unveils-phoenix-a-humanoid-general-purpose-robot-designed-for-work/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "sber-green": {
+  "f": "m-b220f88b5b95.webp",
+  "a": "Sber",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://sber.ru/robocenter/en/green",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "sber-worker": {
+  "f": "m-51422bb6e0ee.webp",
+  "a": "Sber",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://sber.ru/robocenter/en/worker",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "sber-green-2": {
+  "f": "m-b220f88b5b95.webp",
+  "a": "Sber",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://sber.ru/robocenter/en/green",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "sber-yuni": {
+  "f": "m-b730aba9d725.webp",
+  "a": "Sber",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://sber.ru/robocenter",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "shanghai-qinglong": {
+  "f": "m-c1c0f187416a.webp",
+  "a": "Shanghai National-Local Co-Built Humanoid Robot Innovation Center",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.openloong.org.cn/en/projects/openloong",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "sharpa-north": {
+  "f": "m-85c8ca440b75.webp",
+  "a": "Sharpa",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.sharpa.com/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "siasun-songxing": {
+  "f": "m-7d3c34bfa5b5.webp",
+  "a": "humanoid.guide",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://humanoid.guide/product/songxing/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "softbank-pepper-gen1": {
+  "f": "pepper.webp",
+  "a": "Tokumeigakarinoaoshima",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "u": "https://commons.wikimedia.org/wiki/Softbank_Pepper_in_PALO_Kyobashi_store.jpg",
+  "k": "exact",
+  "inThisFolder": true
+ },
+ "softbank-pepper-plus": {
+  "f": "pepper.webp",
+  "a": "Tokumeigakarinoaoshima",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "u": "https://commons.wikimedia.org/wiki/Softbank_Pepper_in_PALO_Kyobashi_store.jpg",
+  "k": "family",
+  "inThisFolder": true
+ },
+ "spirit-moz1": {
+  "f": "m-dc18ec7cd8a6.webp",
+  "a": "Spirit AI",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.roboticgizmos.com/moz1-wheeled-humanoid-robot-with-26dof/amp",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "sunday-memo-beta": {
+  "f": "m-ac4da948f620.webp",
+  "a": "Sunday Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.sunday.ai/blog/beta",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "syntheva-synthia": {
+  "f": "m-c8ef9eec53b4.webp",
+  "a": "Syntheva Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://robotics.syntheva.no/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "techman-tm-xplore-i": {
+  "f": "m-56021990a493.webp",
+  "a": "Techman Robot",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.tm-robot.com/en/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "tencent-xiao-liu": {
+  "f": "m-7d07244770d4.webp",
+  "a": "humanoid.guide",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://humanoid.guide/product/xiao-liu/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "tesla-tesla-bot-concept-2021": {
+  "f": "m-ba6dc9686c1e.webp",
+  "a": "Tesla, Inc.",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://electrek.co/2021/08/19/tesla-bot-humanoid-robot/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "tesla-optimus-bumblebee-2022": {
+  "f": "m-3307b8853064.webp",
+  "a": "spectrum.ieee.org",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://spectrum.ieee.org/tesla-optimus-robot",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "tesla-optimus-gen1-2023": {
+  "f": "m-21c9c6ff8d8f.webp",
+  "a": "yourstory.com",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://yourstory.com/2023/09/tesla-optimus-robot-yoga-adaptability",
+  "k": "family",
+  "inThisFolder": false
+ },
+ "tesla-optimus-gen2-2023": {
+  "f": "optimus.webp",
+  "a": "Ulkl",
+  "l": "Public domain",
+  "u": "https://commons.wikimedia.org/wiki/StockholmOptimusRight01.jpg",
+  "k": "family",
+  "inThisFolder": true
+ },
+ "tesla-optimus-gen2-22dof-hand-2024": {
+  "f": "optimus.webp",
+  "a": "Ulkl",
+  "l": "Public domain",
+  "u": "https://commons.wikimedia.org/wiki/StockholmOptimusRight01.jpg",
+  "k": "family",
+  "inThisFolder": true
+ },
+ "tesla-optimus-v2-5-2025": {
+  "f": "optimus.webp",
+  "a": "Ulkl",
+  "l": "Public domain",
+  "u": "https://commons.wikimedia.org/wiki/StockholmOptimusRight01.jpg",
+  "k": "family",
+  "inThisFolder": true
+ },
+ "tokyo-robotics-torobo-humanoid": {
+  "f": "m-897ce5b804d3.webp",
+  "a": "Tokyo Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://robotics.tokyo/technologies/torobo",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "topstar-xiao-tuo": {
+  "f": "m-75341d38a397.webp",
+  "a": "humanoid.guide",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://humanoid.guide/product/xiao-tuo/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "ubtech-walker-2018-2019": {
+  "f": "m-9e44a978bf90.webp",
+  "a": "UBTech Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.ubtrobot.com/en/humanoid/products/walker",
+  "k": "family",
+  "inThisFolder": false
+ },
+ "ubtech-walker-x": {
+  "f": "m-c8b510a53ba1.webp",
+  "a": "UBTech Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.ubtrobot.com/en/humanoid/products/walker-x",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "ubtech-walker-c1": {
+  "f": "m-7e228ed93bc4.webp",
+  "a": "UBTech Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.ubtrobot.com/en/humanoid/products/walker-c",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "ubtech-walker-s2": {
+  "f": "m-d3f3673ef68e.webp",
+  "a": "prnewswire.com",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://www.prnewswire.com/news-releases/ubtech-humanoid-robot-walker-s2-begins-mass-production-and-delivery-with-orders-exceeding-800-million-yuan-302616924.html",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "ubtech-cruzr-s2": {
+  "f": "cruzr-s2.webp",
+  "a": "Runawaymo",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "u": "https://commons.wikimedia.org/wiki/Cruzr_S2_of_UBTech_at_2026_Web_Summit.jpg",
+  "k": "exact",
+  "inThisFolder": true
+ },
+ "ubtech-u1-lite": {
+  "f": "m-de5904ed2ef2.webp",
+  "a": "digitaltrends.com",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://www.digitaltrends.com/cool-tech/chinas-ubtech-unveils-eerily-lifelike-companion-robots-and-yes-they-want-to-move-in-with-you/",
+  "k": "family",
+  "inThisFolder": false
+ },
+ "ubtech-u1-pro": {
+  "f": "m-de5904ed2ef2.webp",
+  "a": "digitaltrends.com",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://www.digitaltrends.com/cool-tech/chinas-ubtech-unveils-eerily-lifelike-companion-robots-and-yes-they-want-to-move-in-with-you/",
+  "k": "family",
+  "inThisFolder": false
+ },
+ "ubtech-u1-ultra": {
+  "f": "m-de5904ed2ef2.webp",
+  "a": "digitaltrends.com",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://www.digitaltrends.com/cool-tech/chinas-ubtech-unveils-eerily-lifelike-companion-robots-and-yes-they-want-to-move-in-with-you/",
+  "k": "family",
+  "inThisFolder": false
+ },
+ "ubtech-walker-s3": {
+  "f": "m-d4c67b8d6ce0.webp",
+  "a": "UBTech Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.ubtrobot.com/en/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "ubtech-cruzr-y1": {
+  "f": "m-6374b5605b1b.webp",
+  "a": "UBTech Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.ubtrobot.com/en/humanoid/products/cruzr-y1",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "ubtech-walker-s-lite": {
+  "f": "m-e6b7bf163b8c.webp",
+  "a": "UBTech Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.ubtrobot.com/en/humanoid/products/walker-s",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "ubtech-walker-s1": {
+  "f": "m-5eef11088687.webp",
+  "a": "UBTech Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.ubtrobot.com/en/humanoid/products/walker-s1",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "uma-northstar-v0": {
+  "f": "m-5affe81f8aa8.webp",
+  "a": "UMA",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://electrek.co/2026/07/07/tesla-optimus-scientist-uma-humanoid-robot",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "unitree-h1": {
+  "f": "m-4466c8e883ac.webp",
+  "a": "Unitree Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.unitree.com/h1",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "unitree-g1-base": {
+  "f": "unitree-g1.webp",
+  "a": "Sayanesy",
+  "l": "CC0",
+  "lu": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "u": "https://commons.wikimedia.org/wiki/Unitree_G1.jpg",
+  "k": "exact",
+  "inThisFolder": true
+ },
+ "unitree-r1": {
+  "f": "m-9e9701c93955.webp",
+  "a": "Unitree Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.unitree.com/R1",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "unitree-h2": {
+  "f": "m-4243bd0bb1f4.webp",
+  "a": "Unitree Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.unitree.com/H2",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "unitree-g1d-flagship": {
+  "f": "m-4398c7defdd2.webp",
+  "a": "Unitree Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.unitree.com/G1-D",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "unitree-g1d-standard": {
+  "f": "m-4398c7defdd2.webp",
+  "a": "Unitree Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.unitree.com/G1-D",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "unitree-r1-air": {
+  "f": "m-9e9701c93955.webp",
+  "a": "Unitree Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.unitree.com/R1",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "unitree-r1a-smart-ultimate-reseller": {
+  "f": "m-408bf0630711.webp",
+  "a": "Unitree Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.unitree.com/R1-D",
+  "k": "family",
+  "inThisFolder": false
+ },
+ "unitree-r1-a5": {
+  "f": "m-408bf0630711.webp",
+  "a": "Unitree Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.unitree.com/R1-D",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "unitree-r1-a5d-l2": {
+  "f": "m-408bf0630711.webp",
+  "a": "Unitree Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.unitree.com/R1-D",
+  "k": "family",
+  "inThisFolder": false
+ },
+ "unitree-r1-a5d-mid360": {
+  "f": "m-408bf0630711.webp",
+  "a": "Unitree Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.unitree.com/R1-D",
+  "k": "family",
+  "inThisFolder": false
+ },
+ "unitree-r1-a7": {
+  "f": "m-fa0e9ae76b7a.webp",
+  "a": "Unitree Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://shop.unitree.com/products/unitree-r1-d",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "unitree-r1-a7d-l2": {
+  "f": "m-364d69439d3a.webp",
+  "a": "Unitree Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://shop.unitree.com/products/unitree-r1-d",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "unitree-r1-a7d-mid360": {
+  "f": "m-364d69439d3a.webp",
+  "a": "Unitree Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://shop.unitree.com/products/unitree-r1-d",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "unitree-h2-plus": {
+  "f": "m-8794d3f22b24.webp",
+  "a": "Unitree Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://shop.unitree.com/products/unitree-h2-plus",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "unitree-super-human": {
+  "f": "m-970359344b20.webp",
+  "a": "interestingengineering.com",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://interestingengineering.com/ai-robotics/china-superman-humanoid-speed-records",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "unitree-h2x": {
+  "f": "m-6a130619848f.webp",
+  "a": "Unitree Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.unitree.com/H2-X",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "unitree-g1-plus": {
+  "f": "unitree-g1.webp",
+  "a": "Sayanesy",
+  "l": "CC0",
+  "lu": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "u": "https://commons.wikimedia.org/wiki/Unitree_G1.jpg",
+  "k": "family",
+  "inThisFolder": true
+ },
+ "unitree-g1-boxing": {
+  "f": "unitree-g1.webp",
+  "a": "Sayanesy",
+  "l": "CC0",
+  "lu": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "u": "https://commons.wikimedia.org/wiki/Unitree_G1.jpg",
+  "k": "family",
+  "inThisFolder": true
+ },
+ "unitree-g1-comp": {
+  "f": "unitree-g1.webp",
+  "a": "Sayanesy",
+  "l": "CC0",
+  "lu": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "u": "https://commons.wikimedia.org/wiki/Unitree_G1.jpg",
+  "k": "family",
+  "inThisFolder": true
+ },
+ "unitree-h1-2": {
+  "f": "m-4466c8e883ac.webp",
+  "a": "Unitree Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.unitree.com/h1",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "unitree-h2d-flagship": {
+  "f": "m-4c6bc934ccb7.webp",
+  "a": "Unitree Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.unitree.com/H2-D",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "unitree-h2d-standard": {
+  "f": "m-4c6bc934ccb7.webp",
+  "a": "Unitree Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.unitree.com/H2-D",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "cast-surena-i": {
+  "f": "surena4.webp",
+  "a": "Salehisahel",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "u": "https://commons.wikimedia.org/wiki/Surena_4.jpg",
+  "k": "family",
+  "inThisFolder": true
+ },
+ "cast-surena-ii": {
+  "f": "surena4.webp",
+  "a": "Salehisahel",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "u": "https://commons.wikimedia.org/wiki/Surena_4.jpg",
+  "k": "family",
+  "inThisFolder": true
+ },
+ "cast-surena-iii": {
+  "f": "surena4.webp",
+  "a": "Salehisahel",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "u": "https://commons.wikimedia.org/wiki/Surena_4.jpg",
+  "k": "family",
+  "inThisFolder": true
+ },
+ "cast-surena-mini": {
+  "f": "m-5afd3e06bd58.webp",
+  "a": "spectrum.ieee.org",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://spectrum.ieee.org/iran-surena-mini",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "cast-surena-iv": {
+  "f": "surena4.webp",
+  "a": "Salehisahel",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "u": "https://commons.wikimedia.org/wiki/Surena_4.jpg",
+  "k": "family",
+  "inThisFolder": true
+ },
+ "cast-surena-v": {
+  "f": "surena4.webp",
+  "a": "Salehisahel",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "u": "https://commons.wikimedia.org/wiki/Surena_4.jpg",
+  "k": "family",
+  "inThisFolder": true
+ },
+ "unix-martian": {
+  "f": "m-3686fd10751a.webp",
+  "a": "UniX AI",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://unix-group.ai/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "unix-wanda-2": {
+  "f": "m-b393f6f54d68.webp",
+  "a": "UniX AI",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://unix-group.ai/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "unix-panther": {
+  "f": "m-621573b44929.webp",
+  "a": "UniX AI",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.unix-group.ai/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "vesoma-vesoma-1": {
+  "f": "m-1b7f5b594df2.webp",
+  "a": "Vesoma",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://vesoma.com/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "vindynamics-dyno": {
+  "f": "m-768fa2fa5f2d.webp",
+  "a": "VinDynamics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://vingroup.net/linh-vuc-hoat-dong/cong-nghe-br-cong-nghiep/4851/vindynamics",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "vinmotion-motion-2": {
+  "f": "m-a6e77846f5da.webp",
+  "a": "VinMotion",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://vinmotion.net/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "vinmotion-motion-1": {
+  "f": "m-ec74ac58aafa.webp",
+  "a": "VinMotion",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://vinmotion.net/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "vinrobotics-vr-h3": {
+  "f": "m-cde4f8540acc.webp",
+  "a": "originofbots.com",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://originofbots.com/news/vinrobotics-vr-h3-hits-human-level-walking-speed",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "walden-robot": {
+  "f": "m-ebb8b7c54035.webp",
+  "a": "Walden Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.waldenrobotics.com/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "wandercraft-calvin-40": {
+  "f": "m-73b4509de40c.webp",
+  "a": "renaultgroup.com",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://www.renaultgroup.com/en/magazine/technology/calvin-a-new-generation-robot-is-born/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "weave-isaac-0": {
+  "f": "m-043441acbf83.webp",
+  "a": "Weave Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.weaverobotics.com/isaac-0",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "weave-isaac-1": {
+  "f": "m-043441acbf83.webp",
+  "a": "Weave Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.weaverobotics.com/isaac-0",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "wirobotics-allex-upper-body": {
+  "f": "m-f546bffb744a.webp",
+  "a": "WIRobotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.wirobotics.com/media/newsDetail?pageType=01&idx=75&page=1",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "wirobotics-mobile-allex": {
+  "f": "m-f546bffb744a.webp",
+  "a": "WIRobotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.wirobotics.com/media/newsDetail?pageType=01&idx=75&page=1",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "xsquare-quanta-x1-pro": {
+  "f": "m-353fc1e8ca9f.webp",
+  "a": "X Square Robot",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://x2robot.com/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "xsquare-quanta-x2": {
+  "f": "m-cbe956b95446.webp",
+  "a": "X Square Robot",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://x2robot.com/product/quantum2",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "xiaomi-cyberone-2022": {
+  "f": "m-98b73f2b9e61.webp",
+  "a": "designboom.com",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://www.designboom.com/technology/xiaomi-humanoid-robot-cyberone-artificial-intelligence-08-15-2022/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "xiaomi-cyberone-v2": {
+  "f": "m-8043c3e335f4.webp",
+  "a": "humanoidsdaily.com",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://www.humanoidsdaily.com/news/xiaomi-debuts-cyberone-v2-at-investor-day-moving-beyond-the-factory-floor",
+  "k": "family",
+  "inThisFolder": false
+ },
+ "xiaomi-tieda-2026": {
+  "f": "m-03c8bd6f3490.webp",
+  "a": "Xiaomi",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.ithome.com/0/991/662.htm",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "xpeng-iron-gen1-2024": {
+  "f": "xpeng-iron.webp",
+  "a": "Tim Wu",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "u": "https://commons.wikimedia.org/wiki/XPeng_Iron_at_Auto_Guangzhou_2025_20251123.jpg",
+  "k": "exact",
+  "inThisFolder": true
+ },
+ "xpeng-iron-2025-prototype": {
+  "f": "xpeng-iron.webp",
+  "a": "Tim Wu",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "u": "https://commons.wikimedia.org/wiki/XPeng_Iron_at_Auto_Guangzhou_2025_20251123.jpg",
+  "k": "exact",
+  "inThisFolder": true
+ },
+ "xpeng-iron-2026-production": {
+  "f": "xpeng-iron.webp",
+  "a": "Tim Wu",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "u": "https://commons.wikimedia.org/wiki/XPeng_Iron_at_Auto_Guangzhou_2025_20251123.jpg",
+  "k": "exact",
+  "inThisFolder": true
+ },
+ "xyz-deux": {
+  "f": "m-04791b972938.webp",
+  "a": "originofbots.com",
+  "l": "Press or third-party image; all rights reserved",
+  "u": "https://www.originofbots.com/robot/deux-xyz",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "zeroth-jupiter": {
+  "f": "m-94749b70702b.webp",
+  "a": "Zeroth Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://zeroth0.com/products/jupiter",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "zeroth-m1": {
+  "f": "m-34692a0449a9.webp",
+  "a": "Zeroth Robotics",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://zeroth0.com/products/m1",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "zhejiang-navigator-2": {
+  "f": "m-ffda4146eede.webp",
+  "a": "Zhejiang Humanoid Robot Innovation Center",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://us.zj-humanoid.com/",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "zhejiang-naviai-i3": {
+  "f": "m-020888e204b9.webp",
+  "a": "Zhejiang Humanoid Robot Innovation Center",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.zj-humanoid.com/product/2",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "zhejiang-naviai-i2": {
+  "f": "m-e2ef88b2db01.webp",
+  "a": "Zhejiang Humanoid Robot Innovation Center",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://www.zj-humanoid.com/product/2",
+  "k": "exact",
+  "inThisFolder": false
+ },
+ "zhejiang-naviai-wa2": {
+  "f": "m-ae7e546b37d0.webp",
+  "a": "Zhejiang Humanoid Robot Innovation Center",
+  "l": "Maker's own image; all rights reserved",
+  "u": "https://us.zj-humanoid.com/zujian/10",
+  "k": "exact",
+  "inThisFolder": false
+ }
+}

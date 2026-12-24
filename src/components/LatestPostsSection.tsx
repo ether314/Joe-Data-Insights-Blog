@@ -1,14 +1,16 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/Link";
 import { useState } from "react";
 import { PostCard } from "@/components/PostCard";
-import type { Post } from "@/types/post";
+import type { PostCardData } from "@/types/post";
 
 const PAGE_SIZE = 6;
 
 interface LatestPostsSectionProps {
-  posts: Post[];
+  posts: PostCardData[];
+  /** Size of the whole library when `posts` holds only the first few. */
+  totalCount?: number;
   title?: string;
   description?: string;
   pageSize?: number;
@@ -20,6 +22,7 @@ interface LatestPostsSectionProps {
 
 export function LatestPostsSection({
   posts,
+  totalCount = posts.length,
   title = "Latest",
   description = "Most recent data stories and visualizations",
   pageSize = PAGE_SIZE,
@@ -35,7 +38,7 @@ export function LatestPostsSection({
   const remainingOnPage = Math.max(ceiling - visibleCount, 0);
   const hasMoreOnPage = remainingOnPage > 0;
   const nextBatch = Math.min(pageSize, remainingOnPage);
-  const archiveRemainder = archiveHref ? Math.max(posts.length - ceiling, 0) : 0;
+  const archiveRemainder = archiveHref ? Math.max(totalCount - ceiling, 0) : 0;
 
   return (
     <section id="latest" className="py-12">

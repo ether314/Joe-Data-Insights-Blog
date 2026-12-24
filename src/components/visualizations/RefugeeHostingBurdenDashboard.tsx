@@ -441,7 +441,7 @@ export function RefugeeHostingBurdenDashboard() {
         title="Country comparison table"
         subtitle={`${filtered.length} countries · click a bar to inspect`}
       >
-        <div className="overflow-x-auto">
+        <div className="overflow-x-auto" tabIndex={0} role="group" aria-label="Data table">
           <table className="w-full min-w-[640px] text-left text-sm">
             <thead>
               <tr className="border-b border-slate-200 text-xs uppercase tracking-wide text-slate-500">

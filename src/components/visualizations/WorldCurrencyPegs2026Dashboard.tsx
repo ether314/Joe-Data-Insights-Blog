@@ -351,6 +351,7 @@ function FilterChip({ label, value, options, onChange }: { label: string; value:
     <div className="flex items-center gap-1.5">
       <span className="text-[10px] font-semibold uppercase tracking-wider" style={{ color: INK_DIM }}>{label}</span>
       <select
+        aria-label={label}
         value={value}
         onChange={(e) => onChange(e.target.value)}
         className="rounded border px-1.5 py-0.5 text-xs"
@@ -453,7 +454,7 @@ function DetailTable({ rows }: { rows: Peg[] }) {
         />
         <span className="ml-auto text-[11px]" style={{ color: INK_DIM }}>{sorted.length} rows</span>
       </div>
-      <div className="max-h-[640px] overflow-auto rounded-md border" style={{ borderColor: NAVY_BORDER }}>
+      <div tabIndex={0} role="group" aria-label="Country table" className="max-h-[640px] overflow-auto rounded-md border" style={{ borderColor: NAVY_BORDER }}>
         <table className="w-full border-collapse text-[12px]">
           <thead>
             <tr>
@@ -524,7 +525,7 @@ function MapCard({ title, subtitle, mode }: { title: string; subtitle: string; m
     <div className="flex flex-col gap-3">
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div>
-          <h4 className="text-base font-semibold" style={{ color: INK }}>{title}</h4>
+          <h3 className="text-base font-semibold" style={{ color: INK }}>{title}</h3>
           <p className="text-xs" style={{ color: INK_MUTED }}>{subtitle}</p>
         </div>
         <div className="flex flex-wrap items-center gap-2">
@@ -570,7 +571,7 @@ export function WorldCurrencyPegs2026Dashboard() {
         </div>
       </div>
       <div className="rounded-xl border p-4 shadow-sm" style={{ background: NAVY_BG, borderColor: NAVY_BORDER }}>
-        <h4 className="mb-1 text-base font-semibold" style={{ color: INK }}>Country table</h4>
+        <h3 className="mb-1 text-base font-semibold" style={{ color: INK }}>Country table</h3>
         <p className="mb-3 text-xs" style={{ color: INK_MUTED }}>
           {PEGS.length} rows. Sort by clicking any header; filter by anchor, kind, status, or region.
         </p>

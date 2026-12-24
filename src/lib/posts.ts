@@ -1,14 +1,17 @@
+import { lanePosts } from "@/content/posts";
 import { samplePosts } from "@/data/posts";
-import type { Category, Post, PostSearchRecord } from "@/types/post";
+import type { Category, Post, PostCardData, PostSearchRecord } from "@/types/post";
 import { categorySlug } from "@/types/post";
 
 /**
- * Static-export blog: posts always come from local `samplePosts`.
+ * Static-export blog: posts always come from local `samplePosts` and `lanePosts`.
  * Live Firestore is intentionally not used at build/export time (API may be
  * disabled; static hosting must not depend on it).
  */
 
-const published = samplePosts.filter((p) => !p.withdrawn);
+/** Every entry, including withdrawn ones, which keep their URL. */
+const everyPost: Post[] = [...lanePosts, ...samplePosts];
+const published = everyPost.filter((p) => !p.withdrawn);
 
 function sortByDate(posts: Post[]): Post[] {
   return [...posts].sort(
@@ -23,7 +26,7 @@ export async function getAllPosts(): Promise<Post[]> {
 
 /** Every URL that needs a page, including withdrawn posts that now show a notice. */
 export async function getAllPostSlugs(): Promise<string[]> {
-  return samplePosts.map((p) => p.slug);
+  return everyPost.map((p) => p.slug);
 }
 
 export async function getRecentPosts(limit = 8): Promise<Post[]> {
@@ -42,7 +45,7 @@ export async function getPostsByCategory(category: Category): Promise<Post[]> {
 }
 
 export async function getPostBySlug(slug: string): Promise<Post | undefined> {
-  return samplePosts.find((p) => p.slug === slug);
+  return everyPost.find((p) => p.slug === slug);
 }
 
 export async function getPostsGroupedByCategory(): Promise<
@@ -59,6 +62,11 @@ export async function getPostsGroupedByCategory(): Promise<
   return grouped;
 }
 
+
+export function toCardData(post: Post): PostCardData {
+  const { id, slug, title, excerpt, category, publishedAt, imageUrl, imageAlt } = post;
+  return { id, slug, title, excerpt, category, publishedAt, imageUrl, imageAlt };
+}
 
 export async function getPostSearchIndex(): Promise<PostSearchRecord[]> {
   const posts = await getAllPosts();

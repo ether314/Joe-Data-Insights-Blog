@@ -88,6 +88,13 @@ function parseArgs(argv) {
 function loadSlugThemePairs() {
   const postsSrc = fs.readFileSync(path.join(REPO_ROOT, "src/data/posts.ts"), "utf8");
   const blocks = postsSrc.split(/\n\s*},\s*\n\s*{/);
+  // Lane posts live one per file (lanes/README.md).
+  const laneDir = path.join(REPO_ROOT, "src/content/posts");
+  for (const file of fs.existsSync(laneDir) ? fs.readdirSync(laneDir) : []) {
+    if (file.endsWith(".ts") && file !== "index.ts") {
+      blocks.push(fs.readFileSync(path.join(laneDir, file), "utf8"));
+    }
+  }
   const pairs = [];
   for (const block of blocks) {
     const slug = block.match(/slug:\s*"([^"]+)"/)?.[1];

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/Link";
 import { ContactForm } from "@/components/ContactForm";
 import { SitePageHeader } from "@/components/SitePageHeader";
 import { SITE_LINKTREE, SITE_LINKTREE_LABEL, SITE_NAME } from "@/lib/site";

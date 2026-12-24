@@ -9,6 +9,7 @@ import {
   getAllPosts,
   getFeaturedPosts,
   getPostsGroupedByCategory,
+  toCardData,
 } from "@/lib/posts";
 import { CATEGORIES } from "@/types/post";
 
@@ -50,7 +51,8 @@ export default async function HomePage() {
       )}
 
       <LatestPostsSection
-        posts={allPosts}
+        posts={allPosts.slice(0, 9).map(toCardData)}
+        totalCount={allPosts.length}
         title="From the desk"
         description="Newest original stories. The homepage is a magazine front — the full catalog is the archive."
         maxVisible={9}

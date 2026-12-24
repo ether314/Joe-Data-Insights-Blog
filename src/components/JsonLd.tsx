@@ -61,6 +61,7 @@ export function ArticleJsonLd({ post }: { post: Post }) {
         headline: post.title,
         description: post.excerpt,
         datePublished: post.publishedAt,
+        dateModified: post.updatedAt ?? post.publishedAt,
         image: absoluteUrl(post.imageUrl),
         mainEntityOfPage: absoluteUrl(`/blog/${post.slug}`),
         inLanguage: "en-US",

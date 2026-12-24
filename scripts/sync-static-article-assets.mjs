@@ -27,7 +27,8 @@ const refFile = fs
 if (!refFile) throw new Error("sync-static-article-assets: no generated post page to use as reference");
 const refHtml = fs.readFileSync(path.join(outBlog, refFile), "utf8");
 
-const FONT_RE = /<link[^>]*href="(\/_next\/static\/media\/[^"]+\.woff2)"[^>]*>/g;
+// Older captures link the fonts next/font/google hashed into _next; builds now serve /fonts/.
+const FONT_RE = /<link[^>]*href="(\/(?:_next\/static\/media|fonts)\/[^"]+\.woff2)"[^>]*>/g;
 const CSS_RE = /<link[^>]*rel="stylesheet"[^>]*href="(\/_next\/static\/chunks\/[^"]+\.css)"[^>]*>/g;
 const hrefs = (html, re) => [...html.matchAll(re)].map((m) => m[1]);
 
