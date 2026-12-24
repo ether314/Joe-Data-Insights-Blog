@@ -38,6 +38,7 @@ const pilotData = await load("pilots");
 const beerData = await load("beer");
 const bankruptcyData = await load("bankruptcy");
 const heatingData = await load("heating");
+const droughtData = await load("drought");
 const driverData = await load("drivers");
 const ecommerceData = await load("ecommerce");
 const homeSizeData = await load("home-size");
@@ -403,7 +404,17 @@ const heatingHero = () => {
   return frame("Heat Pumps Close the Gap", "Share of new U.S. single-family houses, 1978 to 2025", [["Heat pump", BLUE], ["Forced-air furnace", ORANGE]], body);
 };
 
+const droughtHero = () => {
+  const rows = droughtData.WEEKS;
+  const x = (i) => LEFT + (i / (rows.length - 1)) * WIDTH;
+  const y = (v) => BOTTOM - (v / 70) * (BOTTOM - TOP - 20);
+  const area = (key, color) => `<polygon points="${LEFT},${BOTTOM} ${rows.map((r, i) => `${x(i)},${y(r[key])}`).join(" ")} ${LEFT + WIDTH},${BOTTOM}" fill="${color}"/>`;
+  const body = area("d1", ORANGE) + area("d3", BLUE) + text(LEFT + 36, BOTTOM + 44, "2000", 24, MUTED) + text(LEFT + WIDTH - 36, BOTTOM + 44, "2026", 24, MUTED);
+  return frame("Half the Lower 48 in Drought", "Share of area by week, contiguous U.S., 2000 to 2026", [["Moderate or worse", ORANGE], ["Extreme or worse", BLUE]], body);
+};
+
 const HEROES = {
+  "food-agriculture-drought-covered-half-the-lower-48-in-2026": droughtHero,
   "energy-heat-pumps-nearly-catch-furnaces-in-new-us-houses": heatingHero,
   "finance-business-bankruptcies-above-2019-personal-filings-are-not": bankruptcyHero,
   "food-agriculture-did-spirits-pass-beer-depends-on-assumed-strength": beerHero,

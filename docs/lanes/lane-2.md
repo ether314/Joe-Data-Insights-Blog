@@ -123,4 +123,8 @@ NODE_OPTIONS="--import $PWD/scripts/lane2/use-system-chromium.mjs" node scripts/
 - Batch 26 (00:17 UTC round, Dec 24): one post, heating in new homes (Census
   Characteristics of New Housing; needs LibreOffice). cdc.gov refused the
   births report (403), and the BLS API daily limit was still reached.
+- Batch 27 (01:17 UTC round, Dec 24): one post, drought in 2026 (U.S.
+  Drought Monitor). eia.gov refused automated requests (403). Screen topics
+  against every slug, not only quoted titles: a title grep missed an existing
+  post and a duplicate draft had to be discarded.
 - Before each batch: merge `master` and read `docs/fact-check-log.md` (lane 3).
