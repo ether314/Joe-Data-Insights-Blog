@@ -87,10 +87,6 @@ export const BOTTOM = [
     "US$ per person": 29.82
   },
   {
-    "state": "Maryland",
-    "US$ per person": 31.48
-  },
-  {
     "state": "Arizona",
     "US$ per person": 35.03
   },
@@ -101,6 +97,10 @@ export const BOTTOM = [
   {
     "state": "Pennsylvania",
     "US$ per person": 36.38
+  },
+  {
+    "state": "Montana",
+    "US$ per person": 40.31
   }
 ];
 

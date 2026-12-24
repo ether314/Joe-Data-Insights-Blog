@@ -15,7 +15,7 @@ type Panel = {
 };
 
 const PANELS: Panel[] = [
-  { label: "Since 2019", title: "Jail population and property crime rate, 2019 = 100", kind: "line", data: INDEX, category: "year", unit: "", series: [["Jail population", "#2563eb"], ["Property crime rate", "#f59e0b"]] },
+  { label: "Since 2019", title: "Jail rate and property crime rate, 2019 = 100", kind: "line", data: INDEX, category: "year", unit: "", series: [["Jail rate", "#2563eb"], ["Property crime rate", "#f59e0b"]] },
   { label: "Jails", title: "Average daily jail population", kind: "bar", data: ADP, category: "year", unit: "", series: [["People", "#2563eb"]] },
   { label: "Offenses", title: "Property offenses per 100,000 residents", kind: "bar", data: TYPES, category: "type", unit: "", series: [["2019", "#94a3b8"], ["2024", "#0d9488"], ["2025", "#2563eb"]] },
 ];
