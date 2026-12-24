@@ -203,6 +203,8 @@ html {
 }
 
 .prose-content {
+  /* Long identifiers (XBRL tags) must not widen a phone page. */
+  overflow-wrap: break-word;
   width: 100%;
   max-width: none;
   font-size: 1.0625rem;
@@ -657,6 +659,55 @@ body.adsense-thin-page .google-auto-placed {
     [fill="#0f172a"], [fill="#0f1629"], [fill="#1e293b"], [fill="#334155"], [fill="#475569"], [fill="#64748b"], [fill="#666"]
   ) {
   fill: var(--text-muted);
+}
+
+/* Series colors used as label text: the same hue, light enough to read on dark. */
+:is(.site-viz-frame, .tfig) svg :is(text, tspan):is([fill="#0e7490"]) {
+  fill: #22d3ee;
+}
+
+:is(.site-viz-frame, .tfig) svg :is(text, tspan):is([fill="#0369a1"], [fill="#0284c7"]) {
+  fill: #38bdf8;
+}
+
+:is(.site-viz-frame, .tfig) svg :is(text, tspan):is([fill="#1d4ed8"], [fill="#2563eb"]) {
+  fill: #60a5fa;
+}
+
+:is(.site-viz-frame, .tfig) svg :is(text, tspan):is([fill="#4f46e5"]) {
+  fill: #818cf8;
+}
+
+:is(.site-viz-frame, .tfig) svg :is(text, tspan):is([fill="#7c3aed"]) {
+  fill: #a78bfa;
+}
+
+:is(.site-viz-frame, .tfig) svg :is(text, tspan):is([fill="#0f766e"]) {
+  fill: #2dd4bf;
+}
+
+:is(.site-viz-frame, .tfig) svg :is(text, tspan):is([fill="#059669"]) {
+  fill: #34d399;
+}
+
+:is(.site-viz-frame, .tfig) svg :is(text, tspan):is([fill="#a16207"]) {
+  fill: #eab308;
+}
+
+:is(.site-viz-frame, .tfig) svg :is(text, tspan):is([fill="#b45309"]) {
+  fill: #f59e0b;
+}
+
+:is(.site-viz-frame, .tfig) svg :is(text, tspan):is([fill="#c2410c"]) {
+  fill: #fb923c;
+}
+
+:is(.site-viz-frame, .tfig) svg :is(text, tspan):is([fill="#dc2626"], [fill="#b91c1c"]) {
+  fill: #f87171;
+}
+
+:is(.site-viz-frame, .tfig) svg :is(text, tspan):is([fill="#e11d48"], [fill="#be123c"], [fill="#9f1239"]) {
+  fill: #fb7185;
 }
 
 .site-viz-frame .recharts-line-curve {

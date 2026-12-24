@@ -39,9 +39,9 @@ import {
 type ViewId = "dual" | "index" | "products" | "scatter";
 
 const SLUG = "credit-card-90-day-delinquency-versus-revolving-balances-2026";
-const STRESS = "#f97316";
-const STOCK = "#14b8a6";
-const MUTED = "#8b9ab5";
+const STRESS = "#c2410c";
+const STOCK = "#0f766e";
+const MUTED = "#64748b";
 const GRID = "#e2e8f0";
 
 const VIEWS: { id: ViewId; label: string; marker: string }[] = [

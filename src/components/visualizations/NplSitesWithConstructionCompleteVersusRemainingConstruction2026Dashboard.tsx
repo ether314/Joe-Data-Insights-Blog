@@ -335,7 +335,7 @@ export function NplSitesWithConstructionCompleteVersusRemainingConstruction2026D
                   name="Remaining construction"
                   stackId="a"
                   fill="#fed7aa"
-                  stroke="#f97316"
+                  stroke="#c2410c"
                 />
                 <Line
                   yAxisId="right"
@@ -388,7 +388,7 @@ export function NplSitesWithConstructionCompleteVersusRemainingConstruction2026D
                   type="monotone"
                   dataKey="sitewideCc"
                   name="Sitewide CC (sites)"
-                  stroke="#f97316"
+                  stroke="#c2410c"
                   strokeWidth={2.5}
                   dot={{ r: 4 }}
                 />

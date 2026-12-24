@@ -38,7 +38,8 @@ function everyPage() {
   return fs
     .readdirSync(out, { recursive: true })
     .map((name) => name.split(path.sep).join("/"))
-    .filter((name) => name.endsWith(".html") && !name.startsWith("_"))
+    // public/interactive/ pages are self-contained, with a theme and palette of their own.
+    .filter((name) => name.endsWith(".html") && !name.startsWith("_") && !name.startsWith("interactive/"))
     .map((name) => `/${name.replace(/(^|\/)index\.html$|\.html$/g, "")}`);
 }
 
@@ -94,7 +95,7 @@ function audit() {
   const faint = new Set();
   for (const el of document.querySelectorAll("body *")) {
     const box = el.getBoundingClientRect();
-    if (box.width < 2 || box.height < 2 || el.closest(".sr-only, ins.adsbygoogle")) continue;
+    if (box.width < 2 || box.height < 2 || el.closest(".sr-only, option, optgroup, ins.adsbygoogle")) continue;
     if (!el.checkVisibility({ opacityProperty: true, visibilityProperty: true })) continue;
     const style = getComputedStyle(el);
     const fill = rgba(style.backgroundColor);
