@@ -157,6 +157,7 @@ export const post: Post = {
   imageUrl: "/images/transport-logistics-laser-strikes-on-aircraft-fall-from-peak-hero.png",
   imageAlt: "Reports of lasers aimed at aircraft per year from 2010 to 2025",
   publishedAt: "2026-12-23",
+  updatedAt: "2026-12-24",
   visualization: "l2-laser-strikes",
   format: "data-story",
   tags: ["aviation safety", "lasers", "FAA", "pilots", "air travel"],
