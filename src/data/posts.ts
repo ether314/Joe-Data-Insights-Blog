@@ -4453,6 +4453,8 @@ In plain numbers, visits went from 3.95 to 2.47 per resident and electronic circ
 
 The two measures are not interchangeable: a digital loan does not replace a visit for programs, computers or a place to sit. Fiscal years differ among states, and 2020 and 2021 include pandemic closures. The survey's public files include some estimated values where libraries did not report.
 
+The [fiscal 2024 files](https://www.imls.gov/sites/default/files/2026-06/pls_fy2024_csv.zip) are out. On the same method, visits per resident were 34% below fiscal 2019, still down in all 50 states and the District of Columbia. The comparison above stops at 2023 because Florida, Iowa, Massachusetts and Oregon have no electronic circulation total for 2024.
+
 ## Sources
 
 Institute of Museum and Library Services, [Public Libraries Survey](https://www.imls.gov/research-evaluation/surveys/public-libraries-survey-pls), with data files for [fiscal 2019](https://www.imls.gov/sites/default/files/2021-05/pls_fy2019_csv.zip) and [fiscal 2023](https://www.imls.gov/sites/default/files/2025-08/pls_fy2023_csv.zip). State and national ratios are ours, leaving out territories.
@@ -6578,7 +6580,7 @@ A launch is counted once whether it carries one small satellite or many tons. Fa
 | 2024 | 1,478 | 1,525 |
 | 2025 | 1,432 | 1,047 |
 
-Single years swing widely because the household figures come from a sample survey. The change was 3,056 thousand in 2020 and 691 thousand in 2021. Totals over several years are more dependable than any one of them.
+Single years swing widely because the household figures come from a sample survey. The change was 3,056 thousand in 2020 and 691 thousand in 2021. Totals over several years are more dependable than any one of them. The 2025 figure averages 11 months: the survey collected no data in October 2025 because federal funding had lapsed.
 
 ## Reading the gap
 
@@ -11180,46 +11182,48 @@ China Daily, [report citing the China Communications and Transportation Associat
   {
     id: "china-fiscal-revenue",
     slug: "china-fiscal-revenue-all-budgets-2024",
-    title: "Charted: China's Four Government Budgets Took In 41 Trillion Yuan in 2024",
+    title: "Charted: China's Four Government Budgets Took In 41 Trillion Yuan in 2025",
     excerpt:
-      "The general public budget took in 21.97 trillion yuan and social insurance 11.89 trillion.",
-    content: `China's four government budgets took in **40.75 trillion yuan** in 2024, adding them together. The general public budget, which holds most taxes, was 21.97 trillion.
+      "The general public budget took in 21.60 trillion yuan, down 1.7%, and social insurance 12.60 trillion.",
+    content: `China's four government budgets took in **40.83 trillion yuan** in 2025, adding them together. The general public budget, which holds most taxes, was 21.60 trillion, down 1.7% from 2024.
 
 ## Four budgets
 
-| Budget | 2024 revenue, trillion yuan |
+| Budget | 2025 revenue, trillion yuan |
 | --- | ---: |
-| General public budget | 21.97 |
-| Social insurance funds | 11.89 |
-| Government funds | 6.21 |
-| State capital | 0.68 |
+| General public budget | 21.60 |
+| Social insurance funds | 12.60 |
+| Government funds | 5.77 |
+| State capital | 0.85 |
 
-The total is a simple sum, not a consolidated one. Some money is counted twice: for example, government subsidies of 2.69 trillion yuan appear in social insurance revenue. Of the government funds, 4.87 trillion came from selling land-use rights, down 16%.
+The total is a simple sum, not a consolidated one. Some money is counted twice: government subsidies paid into social insurance funds, 2.69 trillion yuan in 2024, are one example. Of the government funds, 4.15 trillion came from selling land-use rights, down 14.7%.
 
 ## Taxes
 
-| Tax revenue in the general budget, 2024 | Trillion yuan |
+| Tax revenue in the general budget, 2025 | Trillion yuan |
 | --- | ---: |
-| Value-added tax | 6.67 |
-| Corporate income tax | 4.09 |
-| Import VAT and consumption tax | 1.92 |
-| Consumption tax | 1.65 |
-| Individual income tax | 1.45 |
-| All other taxes | 3.65 |
-| Export tax rebates | -1.93 |
+| Value-added tax | 6.89 |
+| Corporate income tax | 4.13 |
+| Import VAT and consumption tax | 1.83 |
+| Consumption tax | 1.69 |
+| Individual income tax | 1.62 |
+| All other taxes | 3.61 |
+| Export tax rebates | -2.13 |
 
-Net tax revenue was 17.50 trillion yuan and non-tax revenue 4.47 trillion. Rebates to exporters are subtracted as their own line, so the other lines are shown before rebates. Domestic value-added tax alone equals 38% of net tax revenue.
+Net tax revenue was 17.64 trillion yuan, up 0.8%, and non-tax revenue 3.97 trillion, down 11.3%. The ministry links the non-tax fall to one-off payments from central government units that had raised the 2024 figure. Rebates to exporters are subtracted as their own line, so the other lines are shown before rebates. Domestic value-added tax alone equals 39% of net tax revenue.
 
 ## Sources
 
-[Finance Ministry's 2024 revenue release, as reprinted by Xinhua Finance](https://www.cnfin.com/hg-lb/detail/20250124/4179886_1.html), and [the budget report published by Xinhua](https://www.news.cn/politics/20250313/7878688a4d6c4be0b41f2e6980d9c061/c.html).
+[Finance Ministry's 2025 revenue release, as reprinted by China News Service](https://www.chinanews.com.cn/cj/2026/01-30/10562505.shtml), and [the budget report published by Xinhua](https://www.news.cn/politics/20260306/b85cbee45e21475da3c53c70606c7c7f/c.html).
 
-**Corrected December 23, 2026:** an earlier version gave totals in the wrong unit, ten times too large, and understated several taxes by spreading the export rebate across them.`,
+**Corrected December 23, 2026:** an earlier version gave totals in the wrong unit, ten times too large, and understated several taxes by spreading the export rebate across them.
+
+**Updated December 24, 2026:** moved from 2024 to 2025 figures.`,
     category: "Politics",
-    imageUrl: "/images/politics-china-fiscal-revenue-all-budgets-2024-v2-hero.png",
+    imageUrl: "/images/politics-china-fiscal-revenue-all-budgets-2024-v3-hero.png",
     imageAlt: "Bar chart of China's government revenue by budget",
     publishedAt: "2026-07-06T01:00:00Z",
-    updatedAt: "2026-12-23T00:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "china-fiscal-revenue",
   },
