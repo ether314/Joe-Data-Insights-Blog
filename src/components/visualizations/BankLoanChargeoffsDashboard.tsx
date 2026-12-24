@@ -112,12 +112,6 @@ function heatColor(v: number): string {
 }
 
 function HeatmapPanel() {
-  const maxAbs = Math.max(
-    ...YEAR_END_HEAT.flatMap((r) =>
-      HEAT_YEARS.map((y) => Math.abs(heatValue(r, y))),
-    ),
-  );
-
   return (
     <div className="overflow-x-auto" tabIndex={0} role="group" aria-label="Data table">
       <table className="w-full min-w-[520px] border-collapse text-sm">
@@ -144,7 +138,6 @@ function HeatmapPanel() {
               </td>
               {HEAT_YEARS.map((y) => {
                 const v = heatValue(row, y as HeatYear);
-                const intensity = Math.min(1, Math.abs(v) / maxAbs);
                 return (
                   <td key={y} className="px-1 py-1">
                     <div
