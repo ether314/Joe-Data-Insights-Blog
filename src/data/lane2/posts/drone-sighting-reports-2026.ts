@@ -62,7 +62,7 @@ const stateTable = mdTable(
 );
 const cityTable = mdTable(
   ["City named in report", "Fiscal 2026 reports"],
-  CITIES.slice(0, 8).map((c) => [`${c.city}, ${c.state}`, num(c.count)]),
+  CITIES.map((c) => [`${c.city}, ${c.state}`, num(c.count)]),
 );
 
 const content = `
@@ -70,7 +70,7 @@ The Federal Aviation Administration's files for fiscal year 2026, which ran from
 
 It is still more than in fiscal 2024, and far below the ${num(peak.count)} of fiscal ${peak.year}, the highest of the seven years counted.
 
-These are reports, not confirmed drones. Most come from pilots and air traffic controllers who describe something they saw.
+These are reports, not confirmed drones. The FAA says sighting reports come from pilots, citizens and law enforcement. In many entries, an air traffic facility passes on what a pilot described.
 
 ## What gets reported
 

@@ -97,7 +97,9 @@ const stateYears = [2025, 2026].map((y) => tally(inStates.filter((r) => fiscalYe
 const title = (s) => s.toLowerCase().replace(/(^|[ -])\w/g, (c) => c.toUpperCase()).replace(/\bOf\b/g, "of");
 const STATES = [...stateYears[1]].sort((a, b) => b[1] - a[1]).slice(0, 12).map(([name, count]) => ({ state: title(name), fy2026: count, fy2025: stateYears[0].get(name) ?? 0 }));
 const cities = tally(reports.filter((r) => fiscalYear(r.date) === 2026), (r) => `${r.city}|${r.state}`);
-const CITIES = [...cities].sort((a, b) => b[1] - a[1]).slice(0, 10).map(([k, count]) => ({ city: title(k.split("|")[0]), state: title(k.split("|")[1]), count }));
+// The ten busiest, plus any city tied with the tenth.
+const ranked = [...cities].sort((a, b) => b[1] - a[1]);
+const CITIES = ranked.filter(([, count]) => count >= ranked[9][1]).map(([k, count]) => ({ city: title(k.split("|")[0]), state: title(k.split("|")[1]), count }));
 
 const timed = reports.filter((r) => r.clock && Number(r.clock[1].slice(0, 2)) < 24);
 const hours = tally(timed, (r) => Number(r.clock[1].slice(0, 2)));
