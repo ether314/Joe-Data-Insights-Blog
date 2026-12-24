@@ -24,10 +24,10 @@ const CURRENT = CYCLES[CYCLES.length - 1];
 const FROM = sharedFrom(CYCLES);
 const NOW = lastT(CURRENT);
 const END = Math.max(...CYCLES.map(lastT));
-const DIAL: Dial = { cx: 300, cy: 300, inner: 46, outer: 262, months: dialMonths(CYCLES), max: 250 };
-const RINGS = [0, 50, 100, 150, 200, 250];
+const DIAL: Dial = { cx: 300, cy: 300, inner: 46, outer: 258, months: dialMonths(CYCLES), max: 200 };
+const RINGS = [0, 50, 100, 150, 200];
 const SPOKES = Array.from({ length: DIAL.months / 12 }, (_, year) => year);
-const LINE = { left: 46, right: 590, top: 10, bottom: 226, max: 200 };
+const LINE = { left: 46, right: 578, top: 10, bottom: 226, max: 200 };
 const FOCUS = "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-300";
 
 const onDial = (t: number, value: number) => dialXY(DIAL, t, value);
@@ -128,14 +128,14 @@ export default function SunspotCyclesDashboard() {
           return (
             <g key={year}>
               <line x1={x1} y1={y1} x2={x2} y2={y2} stroke="#35588f" strokeOpacity={0.35} />
-              <text x={x} y={y} textAnchor="middle" dominantBaseline="middle" fontSize={17} fill="#94a3b8">
+              <text x={x} y={y} textAnchor="middle" dominantBaseline="middle" fontSize={19} fill="#94a3b8">
                 {year === 0 ? "start" : `${year}y`}
               </text>
             </g>
           );
         })}
         {RINGS.slice(1).map((value) => (
-          <text key={value} x={DIAL.cx + 4} y={onDial(0, value)[1] + 16} fontSize={15} fill="#cbd5e1">
+          <text key={value} x={DIAL.cx + 4} y={onDial(0, value)[1] + 16} fontSize={18} fill="#cbd5e1">
             {value}
           </text>
         ))}
@@ -195,15 +195,15 @@ export default function SunspotCyclesDashboard() {
 
       <div className="border-t border-white/10 px-4 py-5 sm:px-6">
         <h3 className="text-sm font-semibold text-white">Laid flat: 13-month average by months into the cycle</h3>
-        <svg viewBox="0 0 600 258" role="img" aria-label={`Line chart of ${described}.`} className="mt-3 block w-full">
+        <svg viewBox="0 0 600 258" role="img" aria-label={`Line chart of ${described}.`} className="mx-auto mt-3 block w-full max-w-2xl">
           {[0, 50, 100, 150, 200].map((value) => (
             <g key={value}>
               <line x1={LINE.left} x2={LINE.right} y1={onLine(0, value)[1]} y2={onLine(0, value)[1]} stroke="#35588f" strokeOpacity={0.4} />
-              <text x={LINE.left - 8} y={onLine(0, value)[1] + 5} textAnchor="end" fontSize={17} fill="#94a3b8">{value}</text>
+              <text x={LINE.left - 8} y={onLine(0, value)[1] + 5} textAnchor="end" fontSize={19} fill="#94a3b8">{value}</text>
             </g>
           ))}
           {[0, 24, 48, 72, 96, 120, 144].map((month) => (
-            <text key={month} x={onLine(month, 0)[0]} y={250} textAnchor="middle" fontSize={17} fill="#94a3b8">{month}</text>
+            <text key={month} x={onLine(month, 0)[0]} y={250} textAnchor="middle" fontSize={19} fill="#94a3b8">{month}</text>
           ))}
           <line x1={onLine(t, 0)[0]} x2={onLine(t, 0)[0]} y1={LINE.top} y2={LINE.bottom} stroke="#ffffff" strokeOpacity={0.45} strokeDasharray="4 4" />
           {shown.map((c) => (
