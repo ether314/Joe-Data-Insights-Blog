@@ -68,6 +68,11 @@ const NOW = {
   peak: high(south),
   first: south[0].date,
 };
+// The low is one day's value, so also record the three days either side of it.
+const at = south.findIndex((r) => r.date === NOW.low2026.date);
+const near = [...south.slice(at - 3, at), ...south.slice(at + 1, at + 4)].map((r) => r.feet);
+if (near.length !== 6) throw new Error("low: too few neighboring days");
+NOW.near = { min: Math.min(...near), max: Math.max(...near) };
 // Every reading at or below this year's low, outside this year.
 NOW.asLow = [...new Set(south.filter((r) => r.feet <= NOW.low2026.feet && !r.date.startsWith("2026")).map((r) => r.date.slice(0, 4)))].map(Number);
 

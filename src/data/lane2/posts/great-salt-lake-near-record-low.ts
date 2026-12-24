@@ -48,6 +48,7 @@ claim(year(2000).high > PLAN.healthyLow, "above the healthy minimum in 2000");
 claim(season.peak > before.peak && season.low > before.low, "2026 started higher than 2022 and ended above it");
 claim(YEAR === 2026 && NOW.low2026.date === "2026-10-10", "2026 low on October 10");
 claim(NOW.low2026.feet - NOW.record.feet < 1 && NOW.record.date.startsWith("2022-11"), "within a foot of the 2022 record");
+claim(NOW.near.min > NOW.low2026.feet && NOW.near.min - NOW.record.feet < 1.5, "the low was a brief dip near the record");
 claim(NOW.asLow.length === 2 && NOW.asLow.includes(2022) && NOW.asLow.includes(2023), "only 2022-23 readings as low");
 claim(NOW.first.startsWith("1847"), "record starts 1847");
 claim([1872, 1873, 1986].every((y) => year(y).high === NOW.peak.feet), "record high in 1872, 1873 and 1986");
@@ -59,7 +60,9 @@ claim(NOW.north < NOW.south, "north arm lower");
 claim(Math.abs([PLAN.agriculture, PLAN.cities, PLAN.wetlands, PLAN.minerals, PLAN.reservoirs].reduce((a, b) => a + b, 0) / PLAN.totalDepletion - 1) < 0.02, "uses add to the total");
 
 const content = `
-Great Salt Lake fell to ${feet(NOW.low2026.feet)} feet above sea level on ${day(NOW.low2026.date)}. That was ${gap(NOW.low2026.feet, NOW.record.feet)} feet above its record low, set in November ${NOW.record.date.slice(0, 4)}.
+Great Salt Lake fell to ${feet(NOW.low2026.feet)} feet above sea level on ${day(NOW.low2026.date)}. That was the lowest daily reading of ${YEAR}, ${gap(NOW.low2026.feet, NOW.record.feet)} feet above the record low set in November ${NOW.record.date.slice(0, 4)}.
+
+It was a brief dip. In the three days on either side, the gauge read ${feet(NOW.near.min)} to ${feet(NOW.near.max)} feet, ${gap(NOW.near.min, NOW.record.feet)} to ${gap(NOW.near.max, NOW.record.feet)} feet above the record.
 
 The U.S. Geological Survey's record of the lake starts in ${NOW.first.slice(0, 4)}. Apart from ${YEAR}, the only years with a reading that low are 2022 and 2023.
 
@@ -80,6 +83,8 @@ ${seasonTable}
 The lake rises with spring runoff and falls through summer and autumn. In ${YEAR} it rose ${season.rise.toFixed(1)} feet from the previous autumn to its peak on ${monthDay(season.peakDate)}.
 
 It then fell ${season.fall.toFixed(1)} feet. That ties 2018 for the largest spring-to-autumn drop since 1991.
+
+These are measured between single daily readings, which can sit a few tenths of a foot from the days around them.
 
 The lake also began low, at ${feet(SEASONS[SEASONS.length - 2].low)} feet in autumn ${YEAR - 1}. A modest ${season.rise.toFixed(1)}-foot rise and a deep ${season.fall.toFixed(1)}-foot fall then left it at ${feet(season.low)}.
 
