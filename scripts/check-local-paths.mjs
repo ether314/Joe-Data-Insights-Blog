@@ -22,17 +22,20 @@ const NAME = String.raw`([A-Za-z0-9_][A-Za-z0-9._-]*)`;
 const PATTERNS = [
   // C:\Users\<name>
   new RegExp(String.raw`(?<![A-Za-z0-9])[A-Za-z](?::|%3[Aa])${SEP}[Uu]sers${SEP}${NAME}`, "g"),
-  // The same folder flattened into a workspace or file name: c__Users_<name>_, C--Users-<name>-
-  /(?<![A-Za-z0-9])[A-Za-z](?:__|--)Users[_-]([A-Za-z0-9]+)/g,
-  // /Users/<name>/, /home/<name>/, /c/Users/<name>/, but not the same words inside a web address
-  new RegExp(String.raw`(?<![A-Za-z0-9._~%/-])(?:file://)?(?:(?:/mnt)?/[a-z])?/(?:Users|home)/${NAME}(?=/)`, "g"),
+  // The same folder flattened into a workspace or file name: c__Users_<name>_, C--Users-<name>-, C-Users-<name>-
+  /(?<![A-Za-z0-9])[A-Za-z](?:__|--?)Users[_-]([A-Za-z0-9]+)/g,
+  // /Users/<name>, /home/<name>, /c/Users/<name>, but not the same words inside a web address
+  new RegExp(String.raw`(?<![A-Za-z0-9._~%/-])(?:file://)?(?:(?:/mnt)?/[a-z])?/(?:Users|home)/${NAME}`, "g"),
 ];
+
+// A sentence's closing period is not part of the name.
+const accountName = (match) => match.replace(/\.+$/, "").toLowerCase();
 
 /** The 1-based numbers of the lines of `text` that hold a personal path. */
 export function personalPathLines(text) {
   if (!/users|home/i.test(text)) return [];
   const isPersonal = (line) =>
-    PATTERNS.some((re) => [...line.matchAll(re)].some((m) => !NOT_PEOPLE.has(m[1].toLowerCase())));
+    PATTERNS.some((re) => [...line.matchAll(re)].some((m) => !NOT_PEOPLE.has(accountName(m[1]))));
   return text.split("\n").flatMap((line, i) => (isPersonal(line) ? [i + 1] : []));
 }
 
