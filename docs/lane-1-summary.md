@@ -1,6 +1,8 @@
 # What merging `claude/zealous-rubin-538sq1` changes
 
-Written 2026-12-24 by lane 1 (site code, speed, SEO). Nothing here has been merged or deployed.
+Written 2026-12-24 by lane 1 (site code, speed, SEO). Update the same day: this was merged into
+`master` (commit `d95d378`, after pull request #6). Nothing has been deployed; the live site was
+last updated 2026-12-10. One later change, readable chart legend names, is still on the branch.
 
 ## Before you deploy anything from git
 
