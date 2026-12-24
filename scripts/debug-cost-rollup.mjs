@@ -1,6 +1,4 @@
 import { readFileSync } from "fs";
-import { pathToFileURL } from "url";
-import { createRequire } from "module";
 
 // Dynamic import won't work easily for TS - parse manually from compiled or duplicate logic
 const src = readFileSync("src/data/ai-data-centers-data.ts", "utf8");

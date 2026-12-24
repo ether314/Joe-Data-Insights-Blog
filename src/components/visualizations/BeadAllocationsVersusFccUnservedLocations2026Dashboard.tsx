@@ -18,7 +18,6 @@ import {
 import {
   FORMULA,
   HEADLINE,
-  JURISDICTIONS,
   REGION_AVG,
   SOURCE_NOTE,
   VIZ_MARKERS,

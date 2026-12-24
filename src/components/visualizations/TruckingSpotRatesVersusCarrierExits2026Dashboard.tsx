@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { Bar, BarChart, CartesianGrid, Legend, Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
-import { ANNUAL, QUARTERS, SOURCE_NOTE } from "@/data/trucking-spot-rates-versus-carrier-exits-2026-data";
+import { QUARTERS, SOURCE_NOTE } from "@/data/trucking-spot-rates-versus-carrier-exits-2026-data";
 
 type Panel = {
   label: string;

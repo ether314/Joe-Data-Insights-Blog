@@ -1,5 +1,4 @@
-import { readFileSync } from "fs";
-import { pathToFileURL } from "url";
+
 
 // Dynamic import compiled - use tsx or duplicate. Run via build check instead.
 // Quick inline test by evaling key cases from source patterns.

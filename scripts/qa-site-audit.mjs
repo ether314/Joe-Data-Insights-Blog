@@ -218,7 +218,7 @@ function classifyIssues(rec) {
   if (rec.gotoError && !String(rec.gotoError).includes("(retry domcontentloaded ok)")) {
     issues.push("goto_failed");
   }
-  for (const e of rec.pageErrors) issues.push("js_page_error");
+  rec.pageErrors.forEach(() => issues.push("js_page_error"));
   const resourceLoadNoise = rec.consoleErrors.filter(
     (e) =>
       e.includes("Failed to load resource") ||

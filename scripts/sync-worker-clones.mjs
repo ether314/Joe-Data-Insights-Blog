@@ -7,7 +7,6 @@
  */
 import { spawnSync } from "node:child_process";
 import fs from "node:fs";
-import path from "node:path";
 import { REPO_ROOT } from "./lib/agent-jobs.mjs";
 import {
   WORKER_SLOT_IDS,
@@ -76,7 +75,7 @@ function syncOne({ id, excludeId, mergedBranch, main }) {
   if (!isIndependentClone(dir)) {
     // Linked worktree shares main .git — fetch is a no-op; reset parking branch.
     const parking = `worktree/worker-${id}`;
-    git(dir, ["fetch", "origin"]).code;
+    git(dir, ["fetch", "origin"]);
     const on = currentBranch(dir);
     if (on && on !== parking && on !== main && mergedBranch && on === mergedBranch) {
       git(dir, ["checkout", "--detach", "HEAD"]);

@@ -11,7 +11,7 @@
  *   node scripts/prune-post-branches.mjs --dry-run
  *   node scripts/prune-post-branches.mjs --apply
  */
-import { execFileSync, execSync } from "node:child_process";
+import { execFileSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";

@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Scratch scripts and run records; no part of the site.
+    "artifacts/**",
   ]),
 ]);
 

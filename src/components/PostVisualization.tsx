@@ -2440,7 +2440,6 @@ const WorldCurrencyPegs2026Dashboard = dynamic(
 
 export function PostVisualization({
   type,
-  embedded = false,
 }: {
   type: NonNullable<import("@/types/post").Post["visualization"]>;
   embedded?: boolean;

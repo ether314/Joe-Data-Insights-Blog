@@ -3,7 +3,6 @@
 import { useMemo, useState } from "react";
 import {
   EURO_SET,
-  EUROZONE,
   MAP_EXTRAS,
   MAP_POINTS,
   MAP_REGIONS,

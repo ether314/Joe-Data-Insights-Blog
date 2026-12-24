@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { Bar, BarChart, CartesianGrid, Legend, Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
-import { DWELL, QUARTERS, SOURCE_NOTE, SPEED } from "@/data/freight-rail-velocity-versus-shipper-rates-2026-data";
+import { DWELL, QUARTERS, SOURCE_NOTE } from "@/data/freight-rail-velocity-versus-shipper-rates-2026-data";
 
 type Panel = {
   label: string;

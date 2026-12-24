@@ -153,7 +153,6 @@ export async function detectChartProfile(chart) {
     ].map((t) => t.textContent?.trim() ?? "");
 
     const numericTicks = tickTexts.filter((t) => Number.isFinite(parseNum(t)));
-    const labelTicks = tickTexts.filter((t) => !Number.isFinite(parseNum(t)));
 
     const barRects = [...el.querySelectorAll("path.recharts-rectangle, .recharts-bar-rectangle")];
     let horizontalBars = false;

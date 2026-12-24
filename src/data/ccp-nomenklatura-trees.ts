@@ -21,7 +21,6 @@ export type HierarchyNode = {
 };
 
 export const DATA_DATE = "April–July 2026";
-const CCP_TOTAL_MEMBERS = "~100.3M"; // ~100.27M at end of 2024 (CCP Organization Dept)
 
 export const HIERARCHY_NODES: HierarchyNode[] = [
   { id: "nc", office: "National Congress", incumbent: "~2,300 delegates", summary: "Meets every 5 years; ratifies pre-selected leadership slate.", layer: "congress" },
@@ -746,17 +745,6 @@ export function defaultExpandedForNode(nodeId: string): string[] {
   }
 }
 
-/** Maps PSC rank → hierarchy node when clicking a PSC member name. */
-const PSC_NODE_MAP: Record<number, string> = {
-  1: "psc",
-  2: "sc",
-  3: "npc",
-  4: "cppcc",
-  5: "sec",
-  6: "sc",
-  7: "ccdi",
-};
-
 const MFA_SUBDEPTS: ExpandableDept[] = [
   { id: "mfa-admin", name: "Diplomatic management 外交管理事务", head: "—", function: "Embassy and consular administration", employees: "~20,000", employeeNote: "Embassy/consular staff worldwide (est.)" },
   { id: "mfa-aid", name: "Foreign aid 对外援助", head: "—", function: "Global development cooperation", employees: "~1,200", employeeNote: "Central aid administration (est.)" },
@@ -1061,24 +1049,6 @@ function buildPartyDeptTree(): ExpandableDept[] {
   return buildSecretariatTree();
 }
 
-function buildCcdiTree(): ExpandableDept[] {
-  return [
-    toExpandable(
-      "ccdi-root",
-      {
-        name: "CCDI + National Supervisory Commission 中央纪委国家监委",
-        head: "Li Xi 李希",
-        function: "Party discipline and state anti-corruption; fused since 2018",
-      },
-      CCDI_DEPARTMENTS.map((d, i) => toExpandable(`ccdi-${i}`, d))
-    ),
-  ];
-}
-
-function buildCmcTree(): ExpandableDept[] {
-  return CMC_DEPARTMENTS.map((d, i) => toExpandable(`cmc-${i}`, d));
-}
-
 function buildXiTree(): ExpandableDept[] {
   return XI_COMMISSIONS.map((c, i) => {
     const id = `xi-${i}`;
@@ -1285,21 +1255,6 @@ const XI_COMMISSIONS: DeptRow[] = [
   { name: "Central Leading Group for Taiwan Affairs 对台办", head: "Xi Jinping", function: "Cross-strait policy (under Foreign Affairs cluster)" },
   { name: "Central Leading Group for Hong Kong and Macao Affairs 港澳办", head: "Xi Jinping", function: "HK/Macau policy (one institution, two names with State Council)" },
 ];
-
-function buildOrgTree(): ExpandableDept[] {
-  const bureaus = PARTY_DEPT_INTERNALS["Organization Department 组织部"] ?? [];
-  return [
-    toExpandable(
-      "org-root",
-      {
-        name: "Central Organization Department 中央组织部",
-        head: "Li Ganjie 李干杰 (Politburo)",
-        function: "Nomenklatura appointments for ~5,000 key positions",
-      },
-      bureaus.map((u, j) => toExpandable(`org-bureau-${j}`, u))
-    ),
-  ];
-}
 
 function buildPolitburoTree(): ExpandableDept[] {
   return POLITBURO.map((l, i) =>

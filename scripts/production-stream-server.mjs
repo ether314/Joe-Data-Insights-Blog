@@ -29,7 +29,6 @@ const PROD_PID_FILE = path.join(REPO_ROOT, "artifacts", "blog-production.pid");
 const ORCH_PID_FILE = path.join(REPO_ROOT, "artifacts", "blog-orchestrator.pid");
 const WATCHDOG_PID_FILE = path.join(REPO_ROOT, "artifacts", "cursor-watchdog-loop.pid");
 const STREAM_PID_FILE = path.join(REPO_ROOT, "artifacts", "production-stream.pid");
-const JOBS_FILE = path.join(REPO_ROOT, "artifacts", "agent-jobs.json");
 const UI_FILE = path.join(__dirname, "production-stream-ui.html");
 const SHIP_HISTORY_FILE = path.join(REPO_ROOT, "artifacts", "production-ship-history.json");
 const POSTS_FILE = path.join(REPO_ROOT, "src", "data", "posts.ts");
@@ -97,32 +96,6 @@ function isMixedWorkerLogName(name) {
   return /^worker-[1-5]-.+\.log$/i.test(name) && !/\.(cot\.log|ndjson)$/i.test(name);
 }
 
-/** Latest N log sessions per worker (oldest→newest list, take the tail). */
-function listLatestWorkerLogs(perWorker = 3) {
-  /** @type {Map<string, string[]>} */
-  const byWorker = new Map();
-  for (const filePath of listLogsByPattern(/^worker-([1-5])-.*\.log$/)) {
-    const name = path.basename(filePath);
-    if (!isMixedWorkerLogName(name)) continue;
-    const m = name.match(/^worker-([1-5])-/);
-    if (!m) continue;
-    const id = m[1];
-    if (!byWorker.has(id)) byWorker.set(id, []);
-    byWorker.get(id).push(filePath);
-  }
-  const out = [];
-  for (const files of byWorker.values()) {
-    out.push(...files.slice(-perWorker));
-  }
-  return out.sort((a, b) => {
-    try {
-      return fs.statSync(a).mtimeMs - fs.statSync(b).mtimeMs;
-    } catch {
-      return 0;
-    }
-  });
-}
-
 /** Pure CoT files only (thought/tool) — never the mixed worker .log with git/harness. */
 function listLatestCotLogs(perWorker = 4) {
   /** @type {Map<string, string[]>} */
@@ -171,16 +144,6 @@ function listCotPathsForWorker(workerId) {
   return listLogsByPattern(new RegExp(`^worker-${workerId}-.*\\.log$`))
     .filter((p) => isMixedWorkerLogName(path.basename(p)))
     .slice(-3);
-}
-
-function listAgentTranscriptFiles() {
-  if (!fs.existsSync(LOG_DIR)) return [];
-  return fs
-    .readdirSync(LOG_DIR)
-    .filter((n) => /^agent-transcript-.*\.(txt|log)$/i.test(n))
-    .map((n) => path.join(LOG_DIR, n))
-    .sort((a, b) => fs.statSync(a).mtimeMs - fs.statSync(b).mtimeMs)
-    .slice(-8);
 }
 
 const STREAMS = {
@@ -765,87 +728,6 @@ function pickInterestingLogLine(lines) {
     if (row.score >= 60) return row.line;
   }
   return ranked[0].line;
-}
-
-/** @type {{ at: number, byParent: Map<number, string[]> } | null} */
-let childCmdCache = null;
-
-function listChildCommands(parentPids) {
-  const ids = [...new Set(parentPids.filter((p) => Number.isFinite(p) && p > 0))];
-  if (!ids.length || process.platform !== "win32") return [];
-
-  const now = Date.now();
-  if (childCmdCache && now - childCmdCache.at < 2500) {
-    const out = [];
-    for (const id of ids) {
-      const rows = childCmdCache.byParent.get(id);
-      if (rows) out.push(...rows);
-    }
-    return [...new Set(out)];
-  }
-
-  try {
-    // One CIM scan: return parent->command pairs for all matching parents (+1 hop).
-    const idList = ids.join(",");
-    const script = `
-$ErrorActionPreference = 'SilentlyContinue'
-$roots = @(${idList}) | ForEach-Object { [int]$_ }
-$want = New-Object 'System.Collections.Generic.HashSet[int]'
-foreach ($r in $roots) { [void]$want.Add($r) }
-$procs = @(Get-CimInstance Win32_Process | Where-Object { $_.CommandLine })
-foreach ($p in $procs) {
-  if ($p.ParentProcessId -and $want.Contains([int]$p.ParentProcessId)) {
-    [void]$want.Add([int]$p.ProcessId)
-  }
-}
-$out = foreach ($p in $procs) {
-  if ($p.ParentProcessId -and $want.Contains([int]$p.ParentProcessId)) {
-    $cmd = ([string]$p.CommandLine) -replace '\\s+', ' '
-    if ($cmd.Length -gt 200) { $cmd = $cmd.Substring(0,200) + '…' }
-    [PSCustomObject]@{ ParentProcessId = [int]$p.ParentProcessId; CommandLine = $cmd }
-  }
-}
-$out | ConvertTo-Json -Compress -Depth 3
-`.trim();
-    const raw = execFileSync(
-      "powershell.exe",
-      ["-NoProfile", "-ExecutionPolicy", "Bypass", "-Command", script],
-      {
-        encoding: "utf8",
-        timeout: 10000,
-        windowsHide: true,
-        maxBuffer: 4 * 1024 * 1024,
-      },
-    ).trim();
-
-    const byParent = new Map();
-    if (raw) {
-      const parsed = JSON.parse(raw);
-      const rows = Array.isArray(parsed) ? parsed : [parsed];
-      for (const row of rows) {
-        const ppid = Number(row.ParentProcessId);
-        const cmd = row.CommandLine;
-        if (!ppid || !cmd) continue;
-        if (!byParent.has(ppid)) byParent.set(ppid, []);
-        byParent.get(ppid).push(cmd);
-      }
-    }
-    childCmdCache = { at: now, byParent };
-
-    const out = [];
-    for (const id of ids) {
-      // collect commands whose parent is id or whose parent is a child of id
-      for (const [ppid, cmds] of byParent.entries()) {
-        if (ppid === id || ids.includes(ppid)) out.push(...cmds);
-      }
-    }
-    // Also include all cmds under the expanded want set for these roots
-    for (const cmds of byParent.values()) out.push(...cmds);
-    return [...new Set(out)];
-  } catch {
-    childCmdCache = { at: now, byParent: new Map() };
-    return [];
-  }
 }
 
 

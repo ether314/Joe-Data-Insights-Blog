@@ -113,12 +113,10 @@ function ToggleGroup<T extends string>({
 
 /** Horizontal dumbbell: mine share (copper) vs refine share (teal) */
 function DumbbellPanel({
-  rows,
   mode,
   highlight,
   onSelect,
 }: {
-  rows: CopperCountry[];
   mode: RankMode;
   highlight: string | null;
   onSelect: (c: string) => void;
@@ -132,7 +130,7 @@ function DumbbellPanel({
       refinePct: refineShare2025(c),
       color: COLORS[i % COLORS.length],
     }));
-  }, [mode, rows]);
+  }, [mode]);
 
   const maxPct = Math.max(
     ...data.flatMap((d) => [d.minePct, d.refinePct]),
@@ -549,7 +547,6 @@ export function CopperMineVsRefineryGeographyDashboard() {
           subtitle="Dumbbell of world mine share (orange) vs refine share (teal), 2025e"
         >
           <DumbbellPanel
-            rows={COUNTRIES}
             mode={rankMode}
             highlight={highlight}
             onSelect={onSelect}

@@ -85,22 +85,6 @@ export type CountryStockRow = {
   note?: string;
 };
 
-function sizeBand(share: number, isAgg: boolean): SizeBand {
-  if (isAgg) return "aggregate";
-  if (share >= 20) return "large";
-  if (share >= 10) return "moderate";
-  if (share >= 2) return "small";
-  return "minimal";
-}
-
-function trendBand(change: number | null): TrendBand {
-  if (change == null) return "no-pair";
-  if (change <= -2) return "sharp-decline";
-  if (change <= -0.25) return "moderate-decline";
-  if (change < 0) return "small-decline";
-  return "stable-or-up";
-}
-
 /** Country panel — OECD PH4.2 Figure 1 + Annex A1 (rounded for display). */
 export const COUNTRY_STOCK: CountryStockRow[] = [
   {

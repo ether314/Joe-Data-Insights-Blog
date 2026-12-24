@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { Bar, BarChart, CartesianGrid, Legend, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
-import { MINE, SHARE, SOURCE_NOTE, US_IMPORTS } from "@/data/natural-graphite-mine-concentration-2024-data";
+import { MINE, SOURCE_NOTE, US_IMPORTS } from "@/data/natural-graphite-mine-concentration-2024-data";
 
 type Panel = {
   label: string;
