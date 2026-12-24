@@ -1,56 +1,56 @@
 /**
- * China's revenue. Built December 23, 2026 from official releases.
+ * China's revenue. Built December 24, 2026 from official releases.
  */
 
 export const BUDGETS = [
   {
     "budget": "General public budget",
-    "Trillion yuan": 21.97
+    "Trillion yuan": 21.6
   },
   {
     "budget": "Social insurance funds",
-    "Trillion yuan": 11.89
+    "Trillion yuan": 12.6
   },
   {
     "budget": "Government funds",
-    "Trillion yuan": 6.21
+    "Trillion yuan": 5.77
   },
   {
     "budget": "State capital",
-    "Trillion yuan": 0.68
+    "Trillion yuan": 0.85
   }
 ];
 
 export const TAXES = [
   {
     "item": "Value-added tax",
-    "Trillion yuan": 6.67
+    "Trillion yuan": 6.89
   },
   {
     "item": "Corporate income tax",
-    "Trillion yuan": 4.09
+    "Trillion yuan": 4.13
   },
   {
     "item": "Import VAT and consumption tax",
-    "Trillion yuan": 1.92
+    "Trillion yuan": 1.83
   },
   {
     "item": "Consumption tax",
-    "Trillion yuan": 1.65
+    "Trillion yuan": 1.69
   },
   {
     "item": "Individual income tax",
-    "Trillion yuan": 1.45
+    "Trillion yuan": 1.62
   },
   {
     "item": "All other taxes",
-    "Trillion yuan": 3.65
+    "Trillion yuan": 3.61
   },
   {
     "item": "Export tax rebates",
-    "Trillion yuan": -1.93
+    "Trillion yuan": -2.13
   }
 ];
 
 export const SOURCE_NOTE =
-  "Sources: Ministry of Finance 2024 revenue release (Xinhua Finance reprint) and budget report (Xinhua).";
+  "Sources: Ministry of Finance 2025 revenue release (China News Service reprint) and budget report (Xinhua).";
