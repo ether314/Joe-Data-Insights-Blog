@@ -53,7 +53,7 @@ Smaller images and less JavaScript, fonts served from the site, an RSS feed at `
 
 ## Other effects
 
-- The charts were rebuilt around current posts: 149 visualization files removed, 40 added, 140 changed.
+- The charts were rebuilt around current posts: 162 visualization files removed, 40 added, 142 changed.
 - Long search descriptions on older posts were shortened, and 13 withdrawal notices reworded.
 - On December 24, a fresh install of `d95d378` built and passed the link and redirect check (273 pages, 7,771 internal links, 138 redirects), the smoke test (196 chart posts) and the homepage checks.
 - Run `npm ci` first. Publishing is `npm run deploy:firebase`; merging does not publish.
