@@ -5,6 +5,7 @@
  *   node scripts/smoke-test-viz-posts.mjs --live    # test production after deploy
  */
 import fs from "node:fs";
+import os from "node:os";
 import path from "node:path";
 import { chromium } from "playwright";
 import { startStaticServer, stopStaticServer } from "./lib/static-server.mjs";
@@ -853,7 +854,7 @@ async function main() {
   if (!live) {
     const outDir = path.join(root, "out");
     if (!fs.existsSync(outDir)) {
-      console.error("Γ£ù Missing out/ ΓÇö run npm run build first");
+      console.error("✗ Missing out/ — run npm run build first");
       process.exit(1);
     }
   }
@@ -884,43 +885,79 @@ async function main() {
     headless: true,
     executablePath: browserPath,
   });
-  const page = await browser.newPage();
-  // AdSense / GTM occasionally throw opaque pageerrors (e.g. "int64") unrelated to viz.
-  await page.route("**/*", (route) => {
-    const u = route.request().url();
-    if (
-      /googlesyndication|pagead2|doubleclick|googletagmanager|google-analytics|adsbygoogle|fundingchoicesmessages/i.test(
-        u,
-      )
-    ) {
-      return route.abort();
-    }
-    return route.continue();
-  });
+  async function openPage() {
+    const page = await browser.newPage();
+    // AdSense / GTM occasionally throw opaque pageerrors (e.g. "int64") unrelated to viz.
+    await page.route("**/*", (route) => {
+      const u = route.request().url();
+      if (
+        /googlesyndication|pagead2|doubleclick|googletagmanager|google-analytics|adsbygoogle|fundingchoicesmessages/i.test(
+          u,
+        )
+      ) {
+        return route.abort();
+      }
+      return route.continue();
+    });
+    return page;
+  }
 
+  // Several tabs at once; SMOKE_WORKERS=1 goes back to one. The live site is visited one page at a time.
+  const workers = Math.max(
+    1,
+    Number(process.env.SMOKE_WORKERS) || (live ? 1 : Math.min(4, os.availableParallelism())),
+  );
   let failed = 0;
-  try {
-    for (const post of targets) {
-      const result = await smokePost(page, post);
-      const ok =
-        !result.stuck && result.pageErrors.length === 0 && result.consoleErrors.length === 0;
 
-      console.log(ok ? "Γ£ô" : "Γ£ù", post.slug);
-      if (result.stuck) {
-        console.log("  Dashboard stuck on loading spinner");
-        failed++;
+  function report(post, result) {
+    if (result.error) {
+      console.log("✗", post.slug);
+      console.log("   ", String(result.error.message || result.error).split("\n")[0].slice(0, 300));
+      failed++;
+      return;
+    }
+    const ok =
+      !result.stuck && result.pageErrors.length === 0 && result.consoleErrors.length === 0;
+
+    console.log(ok ? "✓" : "✗", post.slug);
+    if (result.stuck) {
+      console.log("  Dashboard stuck on loading spinner");
+      failed++;
+    }
+    if (result.pageErrors.length) {
+      console.log("  Page errors:");
+      for (const e of result.pageErrors) console.log("   ", e.slice(0, 300));
+      failed++;
+    }
+    if (result.consoleErrors.length) {
+      console.log("  Console errors:");
+      for (const e of result.consoleErrors) console.log("   ", e.slice(0, 300));
+      failed++;
+    }
+  }
+
+  // Results print in the order of the list, whichever tab finishes first.
+  const results = new Array(targets.length);
+  let next = 0;
+  let printed = 0;
+  async function worker() {
+    const page = await openPage();
+    while (next < targets.length) {
+      const i = next++;
+      try {
+        results[i] = await smokePost(page, targets[i]);
+      } catch (error) {
+        results[i] = { error };
       }
-      if (result.pageErrors.length) {
-        console.log("  Page errors:");
-        for (const e of result.pageErrors) console.log("   ", e.slice(0, 300));
-        failed++;
-      }
-      if (result.consoleErrors.length) {
-        console.log("  Console errors:");
-        for (const e of result.consoleErrors) console.log("   ", e.slice(0, 300));
-        failed++;
+      while (printed < targets.length && results[printed]) {
+        report(targets[printed], results[printed]);
+        printed++;
       }
     }
+  }
+
+  try {
+    await Promise.all(Array.from({ length: Math.min(workers, targets.length) }, worker));
   } finally {
     await browser.close();
     await stopStaticServer(server);
@@ -937,7 +974,7 @@ main().catch((err) => {
   if (String(err).includes("Executable doesn't exist")) {
     console.error("Playwright browsers missing. Run: npx playwright install chromium");
   } else if (err.name === "TimeoutError") {
-    console.error("Smoke test timed out ΓÇö dashboard likely stuck on loading or JS error.");
+    console.error("Smoke test timed out — dashboard likely stuck on loading or JS error.");
     console.error("Debug: npx tsx scripts/test-all-costs.ts && node scripts/debug-smoke.mjs");
     console.error(err.message);
   } else {
