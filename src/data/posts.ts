@@ -1819,6 +1819,7 @@ U.S. Census Bureau, [Housing Vacancies and Homeownership, Table 19](https://www.
     imageAlt:
       "Dark navy cinematic border-horizon graphic with a tall crimson peak bar falling to a thin teal floor line, Visual Capitalist-style editorial thumbnail for southwest land-border encounter peaks",
     publishedAt: "2026-08-30T18:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "cbp-southwest-land-border-encounters-versus-prior-peaks-2026",
     layout: "default",
@@ -2053,6 +2054,7 @@ U.S. Census Bureau, [Table MS-2, median age at first marriage](https://www2.cens
     imageAlt:
       "Bar chart of the annualized share of credit card balances turning 90 or more days late: 5.32% in 2019 Q4, 3.04% in 2022 Q1, 7.18% in 2024 Q2 and 6.87% in 2026 Q3",
     publishedAt: "2026-08-30T16:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "credit-card-90-day-delinquency-versus-revolving-balances-2026",
     layout: "default",
@@ -9512,6 +9514,7 @@ Related reading: [natural graphite mine concentration](/blog/natural-graphite-mi
     imageAlt:
       "Bar chart of 2025 copper shares: China 7.8% of mining and 48.3% of refining, Chile 23.0% and 5.9%",
     publishedAt: "2026-08-01T06:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "copper-mine-vs-refinery-geography-2026",
     layout: "default",
@@ -10567,6 +10570,7 @@ Related reading: [bank lending and late payments](/blog/bank-commercial-credit-r
     imageUrl: "/images/finance-bank-loan-chargeoffs-2026-q3-hero.png",
     imageAlt: "Bar chart of US bank net charge-off rates in 2026 Q3: credit cards 3.64%, other consumer 1.35%, business loans 0.55%, commercial real estate 0.12%",
     publishedAt: "2026-07-31T17:30:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "bank-loan-chargeoffs",
     layout: "default",
