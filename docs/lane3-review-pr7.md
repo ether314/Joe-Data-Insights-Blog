@@ -30,3 +30,12 @@ NOAA's growth-rate and global annual values, the notes on preliminary data, the 
 - Hero picture and chart labels agree with the text.
 
 **Not verified:** individual state figures, the 1900 to 1999 table and the totals with troops overseas, and that the migration figure includes removals.
+
+## Source files opened (December 24, 2026, later)
+
+The lane manager reported that the owner allowed the census.gov and noaa.gov addresses that had not refused. `data.census.gov` and `repository.library.noaa.gov` were not requested. This replaces the "not verified" notes above.
+
+**No errors found.**
+
+- **Carbon dioxide:** all 825 monthly values and trends, 67 annual means, 67 growth rates and 47 global means match NOAA's four files. The Maunakea dates and Scripps period match the file notes.
+- **Population:** national and state values for all six years and both historical series match `NST-EST2026-ALLDATA.csv` and `popclockest.txt`. Census articles confirm the record-low wording, most states losing since 1945, that the 2026 figure includes removals, 1933 without removals, 1954, the 321,000 projection and the five months of decline.

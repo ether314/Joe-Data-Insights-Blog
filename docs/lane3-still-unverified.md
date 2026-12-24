@@ -1,6 +1,6 @@
 # What is still unverified
 
-Written December 24, 2026 from my earlier check notes. No outside requests were made for this list, so file addresses are as cited or recorded then and may have moved.
+Written December 24, 2026 from my earlier check notes. No outside requests were made for this list, so file addresses are as cited or recorded then and may have moved. Section 3 was updated later the same day.
 
 "Posts" means what is on `master`. Nothing has been deployed, so the live site still shows older versions.
 
@@ -39,11 +39,8 @@ If you download any of these, tell lane 3 where you put them and I will check th
 | Post | Not verified | Download | Refused by |
 | --- | --- | --- | --- |
 | `fewer-16-year-olds-hold-drivers-licenses` | Everything except that the text agrees with itself | FHWA tables DL-20 ([2000](https://www.fhwa.dot.gov/policyinformation/statistics/2000/dl20.cfm), [2024](https://www.fhwa.dot.gov/policyinformation/statistics/2024/dl20.cfm)) and [DL-220](https://www.fhwa.dot.gov/policyinformation/statistics/2024/dl220.cfm) | www.fhwa.dot.gov |
-| `heat-pumps-nearly-catch-furnaces-in-new-us-houses` | Checked against trade reporting only, not the Census files | Census `heatfuelbysystem_cust.xls`, `heatingfuel_cust.xls`, `heatsystem_cust.xls` from [Characteristics of New Housing](https://www.census.gov/construction/chars/current.html) | census.gov |
-| Carbon dioxide at Mauna Loa (pull request 7, not merged when checked) | NOAA's exact values. Scripps' separate record agrees | `co2_mm_mlo.csv`, `co2_annmean_mlo.csv`, `co2_gr_mlo.csv`, `co2_annmean_gl.csv` from gml.noaa.gov | Another noaa.gov site |
-| U.S. population estimates (pull request 7, not merged when checked) | State figures and the 1900 to 1999 table. National totals match news coverage | `NST-EST2026-ALLDATA.csv` and `popclockest.txt` from www2.census.gov | census.gov |
 
-Five more posts (household size, moving, business applications, new home size, online sales) matched the files on `www.census.gov`. After `data.census.gov` refused a request, a stricter rule covered the whole site. If you apply it to those checks, treat these five as unverified too.
+Since this list was first written, the heat pump post and both posts on pull request 7 were matched to the Census and NOAA files, after you allowed the addresses that had not refused. The five other Census posts (household size, moving, business applications, new home size, online sales) also stand as checked.
 
 ## 4. Not in the repository
 

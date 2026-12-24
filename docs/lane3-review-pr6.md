@@ -93,3 +93,7 @@ Downloaded interest expense, average rates, debt to the penny, Monthly Treasury 
 **One wrong statement.** Under "How to read a debt headline": "public issues, the total including government accounts, or net interest in the budget. They differ by hundreds of billions of dollars." In fiscal 2026 public issues were $1,068.5 billion and net interest (MTS table 9) was $1,051.8 billion, about $17 billion apart. Only the total, $1,360.4 billion, is hundreds of billions away. Suggested: "Adding government accounts puts about $292 billion on top. Net interest in the budget, $1.05 trillion in fiscal 2026, happens to land close to the public-issues figure."
 
 **Wording to fix.** The title ("Publicly Held U.S. Debt") and hero picture ("publicly held U.S. debt") use the name of a measure the post says is not the same: it distinguishes "public issues" from "debt held by the public". Suggested: "Interest on Publicly Issued U.S. Debt Topped $1 Trillion in Fiscal 2026", with the picture's subtitle to match.
+
+## Heat pumps: Census tables opened (December 24, 2026, later)
+
+The heat pump data at pull request 7's head matches the Census tables: 3,175 values across single-family and apartment systems and fuels. The only rows left out are the two Northeast rows the article says it omits (1978 and 1997, which do not add to 100). The standard errors quoted and the ducted heat pump definition also match. No errors found; this replaces the unverified items for this post above.
