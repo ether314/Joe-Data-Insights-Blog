@@ -94,7 +94,7 @@ ${yearTable}
 
 ## Slower, but still above earlier terms
 
-Each term can also be split at its first anniversary. The second column below covers the days from then to the same point the current term has reached.
+Each term can also be split at its first anniversary. The last column below covers the days from then to the same point the current term has reached.
 
 ${restTable}
 
