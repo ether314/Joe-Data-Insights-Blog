@@ -39,6 +39,7 @@ export const LANE2_SMOKE_POSTS = [
   { slug: "corporate-tax-receipts-fell-16-percent-in-fiscal-2026", marker: "Corporate income tax receipts" },
   { slug: "richest-10-percent-hold-two-thirds-of-us-household-wealth", marker: "Who holds U.S. household wealth" },
   { slug: "candidates-own-money-hit-a-high-in-2026-house-races", marker: "Money in House campaigns" },
+  { slug: "executive-orders-slowed-sharply-in-2026", marker: "Counting executive orders" },
   { slug: "fewer-16-year-olds-hold-drivers-licenses", marker: "Who holds a driver's license" },
   { slug: "online-share-of-us-retail-sales", marker: "Online share of U.S. retail" },
   { slug: "new-homes-are-smaller-than-in-2015", marker: "Size of new American homes" },

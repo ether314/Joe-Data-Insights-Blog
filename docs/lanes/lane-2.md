@@ -156,4 +156,6 @@ NODE_OPTIONS="--import $PWD/scripts/lane2/use-system-chromium.mjs" node scripts/
   Accounts, first release using the 2025 survey).
 - Batch 37: money in 2026 House campaigns (FEC bulk files, BEA prices). Senate left out
   on purpose: different seats each cycle.
+- Batch 38: executive orders since 1997 (Federal Register API; completeness checked by the
+  unbroken order numbers).
 - Before each batch: merge `master` and read `docs/fact-check-log.md` (lane 3).

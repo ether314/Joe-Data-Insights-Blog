@@ -49,6 +49,7 @@ const refundsData = await load("refunds");
 const corpData = await load("corporate-tax");
 const wealthData = await load("wealth");
 const campaignData = await load("campaign-money");
+const ordersData = await load("executive-orders");
 const driverData = await load("drivers");
 const ecommerceData = await load("ecommerce");
 const homeSizeData = await load("home-size");
@@ -561,7 +562,23 @@ const campaignHero = () => {
   return frame("More of It Their Own", "Money reported by House candidates per election cycle, adjusted for inflation", [["All other receipts", BLUE], ["Candidates' own", ORANGE]], bars);
 };
 
+const ordersHero = () => {
+  const rows = ordersData.CURVE;
+  const now = ordersData.TERMS.at(-1);
+  const x = (day) => LEFT + (day / 1462) * (WIDTH - 150);
+  const y = (n) => BOTTOM - (n / 320) * (BOTTOM - TOP);
+  const lines = ordersData.TERMS.map((t) => {
+    const points = rows.filter((r) => r[`t${t.start}`] !== undefined).map((r) => `${x(r.day)},${y(r[`t${t.start}`])}`).join(" ");
+    const current = t === now;
+    return `<polyline points="${points}" fill="none" stroke="${current ? ORANGE : BLUE}" stroke-width="${current ? 8 : 3}" opacity="${current ? 1 : 0.6}"/>`;
+  }).join("");
+  const end = text(x(ordersData.WINDOW_DAYS) + 62, y(now.total) + 10, String(now.total), 36, ORANGE);
+  const years = [1, 2, 3, 4].map((n) => text(x(n * 365 - 182), BOTTOM + 44, `Year ${n}`, 24, MUTED)).join("");
+  return frame("A Fast Start, Then a Slowdown", "Executive orders signed, running total by day of each presidential term since 1997", [["Term that began in 2025", ORANGE], ["Earlier terms", BLUE]], lines + end + years);
+};
+
 const HEROES = {
+  "politics-executive-orders-slowed-sharply-in-2026": ordersHero,
   "politics-candidates-own-money-hit-a-high-in-2026-house-races": campaignHero,
   "economics-richest-10-percent-hold-two-thirds-of-us-household-wealth": wealthHero,
   "finance-corporate-tax-receipts-fell-16-percent-in-fiscal-2026": corporateTaxHero,
