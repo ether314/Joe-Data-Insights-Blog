@@ -1,0 +1,73 @@
+// node --test scripts/thumbs/overrides.test.mjs
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
+import { test } from "node:test";
+import { applyToStaticArticle, checkOverrides } from "./overrides.mjs";
+
+const good = (slug) => ({
+  title: "A headline",
+  imageUrl: `/images/thumbs/${slug}.jpg`,
+  imageAlt: "Illustration: a picture",
+});
+
+/** A throwaway repo root with these batch files and thumbnails. */
+function fixture(t, batches, images = [], imported = Object.keys(batches)) {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), "overrides-"));
+  t.after(() => fs.rmSync(root, { recursive: true, force: true }));
+  const dir = path.join(root, "src", "data", "clickbait");
+  fs.mkdirSync(dir, { recursive: true });
+  fs.mkdirSync(path.join(root, "public", "images", "thumbs"), { recursive: true });
+  for (const [file, batch] of Object.entries(batches)) {
+    fs.writeFileSync(path.join(dir, file), JSON.stringify(batch));
+  }
+  fs.writeFileSync(path.join(dir, "index.ts"), imported.map((file) => `import x from "./${file}";`).join("\n"));
+  for (const slug of images) fs.writeFileSync(path.join(root, "public", "images", "thumbs", `${slug}.jpg`), "x");
+  return root;
+}
+
+test("a complete override for a published post passes", (t) => {
+  const root = fixture(t, { "batch-01.json": { a: good("a") }, "batch-02.json": {} }, ["a"]);
+  assert.deepEqual(checkOverrides(root, ["a"]), []);
+});
+
+test("unknown slug and missing image are reported", (t) => {
+  const root = fixture(t, { "batch-01.json": { gone: good("gone") } });
+  const problems = checkOverrides(root, ["a"]).join("\n");
+  assert.match(problems, /gone: no published post has this slug/);
+  assert.match(problems, /gone: missing image/);
+});
+
+test("duplicates, extra fields, blank fields and unimported files are reported", (t) => {
+  const root = fixture(
+    t,
+    {
+      "batch-01.json": { a: { ...good("a"), slug: "b" } },
+      "batch-02.json": { a: { ...good("a"), title: " " } },
+    },
+    ["a"],
+    ["batch-01.json"],
+  );
+  const problems = checkOverrides(root, ["a"]).join("\n");
+  assert.match(problems, /"slug" cannot be overridden/);
+  assert.match(problems, /also in batch-01\.json/);
+  assert.match(problems, /needs title/);
+  assert.match(problems, /batch-02\.json is not imported/);
+});
+
+test("a hand-built article takes the headline, preview image and alt text", () => {
+  const html = [
+    "<title>Old &amp; dull</title>",
+    '<meta property="og:title" content="Old &amp; dull"/>',
+    '<meta property="og:image" content="https://example.test/images/old-hero.jpg"/>',
+    '<meta property="og:image:alt" content="old alt"/>',
+    '<meta name="twitter:image:alt" content="older alt"/>',
+    '<h1 class="x">Old &amp; dull</h1>',
+  ].join("");
+  const result = applyToStaticArticle(html, { ...good("a"), title: "New & loud" });
+  assert.doesNotMatch(result, /dull|old-hero|old alt|older alt/);
+  assert.match(result, /<h1 class="x">New &amp; loud<\/h1>/);
+  assert.match(result, /content="https:\/\/example\.test\/images\/variants\/thumbs\/a-share\.jpg"/);
+  assert.equal(result.match(/content="Illustration: a picture"/g).length, 2);
+});

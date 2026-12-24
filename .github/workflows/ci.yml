@@ -37,6 +37,9 @@ jobs:
         continue-on-error: true
         run: npm run lint
 
+      - name: Test headline override checks
+        run: node --test scripts/thumbs/overrides.test.mjs
+
       - name: Build
         run: npm run build
 

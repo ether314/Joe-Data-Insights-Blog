@@ -1,4 +1,5 @@
 import { lanePosts } from "@/content/posts";
+import { clickbait } from "@/data/clickbait";
 import { samplePosts } from "@/data/posts";
 import type { Category, Post, PostCardData, PostSearchRecord } from "@/types/post";
 import { categorySlug } from "@/types/post";
@@ -9,8 +10,16 @@ import { categorySlug } from "@/types/post";
  * disabled; static hosting must not depend on it).
  */
 
+/** Lays the headline and thumbnail from src/data/clickbait/ over a post. */
+function withOverride(post: Post): Post {
+  const override = clickbait[post.slug];
+  if (!override) return post;
+  const { title, imageUrl, imageAlt } = override;
+  return { ...post, title, imageUrl, imageAlt };
+}
+
 /** Every entry, including withdrawn ones, which keep their URL. */
-const everyPost: Post[] = [...lanePosts, ...samplePosts];
+const everyPost: Post[] = [...lanePosts, ...samplePosts].map(withOverride);
 const published = everyPost.filter((p) => !p.withdrawn);
 
 function sortByDate(posts: Post[]): Post[] {
