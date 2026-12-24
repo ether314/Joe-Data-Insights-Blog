@@ -5,7 +5,7 @@
  */
 
 export const SOURCE_NOTE =
-  "Mine production, refinery production, and reserves from USGS Mineral Commodity Summaries 2026 (February 2026), Copper chapter. 2025 figures are USGS estimates (e). Shares use USGS rounded world totals (mine 23,000 kt; refinery 27,000 kt; reserves 980,000 kt). Refinery totals include primary and secondary refined copper. US import-source shares are USGS 2020–23 averages for refined copper.";
+  "Mine production, refinery production, and reserves from USGS Mineral Commodity Summaries 2026 (February 2026), Copper chapter. 2025 figures are USGS estimates (e). Shares use USGS rounded world totals (mine 23,000 kt; refinery 29,000 kt; reserves 980,000 kt). Refinery totals include primary and secondary refined copper. US import-source shares are USGS 2021–24 averages for refined copper.";
 
 export const USGS_MCS_URL =
   "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf";
