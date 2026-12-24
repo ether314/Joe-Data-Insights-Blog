@@ -11782,8 +11782,8 @@
   },
   {
    "metric": "Global humanoid shipments",
-   "value": "13,318",
-   "num": 13318,
+   "value": "about 13,000",
+   "num": 13000,
    "unit": "units",
    "year": 2025,
    "by": "Omdia",
@@ -11860,12 +11860,12 @@
   },
   {
    "metric": "Global shipments implied from growth rates",
-   "value": "~2,960 (IDC) / ~2,300 (Omdia)",
+   "value": "~2,960 (IDC) / ~2,200 (Omdia)",
    "num": 2960,
    "unit": "units",
    "year": 2024,
    "by": "own arithmetic",
-   "note": "18,000/(1+5.08) and 13,318/(1+4.80); INFERRED, not published 2024 figures",
+   "note": "18,000/(1+5.08) and 13,000/(1+4.80); INFERRED, not published 2024 figures",
    "src": [
     "IT Brief: IDC 2025 humanoid shipments",
     "https://itbrief.com.au/story/chinese-vendors-dominate-humanoid-robot-market-in-2025"
@@ -13941,7 +13941,7 @@
   },
   {
    "item": "Tesla chip memory, 27 Nov 2026",
-   "detail": "AI4 costs about 2x because of memory and storage prices; AI4.5 RAM cut from 32 to 24 GB with a move to LPDDR5X; AI5 RAM reportedly cut from 144 to 72 GB then raised to 96 GB; Musk: 'RAM is super expensive'.",
+   "detail": "AI4 costs about 2x what it used to because of memory and storage prices; AI4.5 RAM cut from 32 to 24 GB with a move to LPDDR5X; AI5 RAM reportedly cut from 144 to 72 GB then raised to 96 GB; Musk: 'RAM is super expensive'.",
    "src": [
     "Electrek: Tesla AI5 and Optimus",
     "https://electrek.co/2026/11/27/tesla-ai5-optimus-real-reason-tsmc-3nm/"
