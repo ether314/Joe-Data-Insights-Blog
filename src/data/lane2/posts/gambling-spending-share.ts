@@ -167,7 +167,8 @@ Shares divide gambling by total consumer spending in the same period. Inflation 
 Data retrieved on ${monthDay(RETRIEVED)}, ${RETRIEVED.slice(0, 4)}.
 
 Sources:
-[BEA-Data]: Bureau of Economic Analysis — National Income and Product Accounts, flat files https://apps.bea.gov/national/Release/TXT/
+[BEA-Data]: Bureau of Economic Analysis — National Income and Product Accounts, annual data file https://apps.bea.gov/national/Release/TXT/NipaDataA.txt
+[BEA-Monthly]: Bureau of Economic Analysis — National Income and Product Accounts, monthly data file https://apps.bea.gov/national/Release/TXT/NipaDataM.txt
 [BEA-Method]: Bureau of Economic Analysis — NIPA Handbook, chapter 5 https://www.bea.gov/resources/methodologies/nipa-handbook/pdf/chapter-05.pdf
 [BEA-Illegal]: Survey of Current Business — Including Illegal Market Activity in the U.S. National Economic Accounts https://apps.bea.gov/scb/issues/2021/02-february/0221-illegal-activity.htm
 `.trim();
