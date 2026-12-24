@@ -13,7 +13,8 @@ const average = (from: number, to: number, key: "fires" | "acres") => {
   return v.reduce((s, r) => s + r[key], 0) / v.length;
 };
 const perFire = (from: number, to: number) => Math.round(average(from, to, "acres") / average(from, to, "fires"));
-const PERIODS: [number, number][] = [[1985, 1994], [1995, 2004], [2005, 2014], [2016, 2025]];
+// Four ten-year blocks with no gap, ending in the last complete year.
+const PERIODS: [number, number][] = [[1986, 1995], [1996, 2005], [2006, 2015], [2016, 2025]];
 const bigger = ANNUAL.filter((r) => r.acres > now.acres).sort((a, b) => b.acres - a.acres);
 const acresAbove = Math.round((now.acres / AVERAGE.acres - 1) * 100);
 const firesAbove = Math.round((now.fires / AVERAGE.fires - 1) * 100);
@@ -59,9 +60,11 @@ claim(earlier.every((r) => r.fires < now.fires), "most fires to this date in the
 claim(Math.abs(meanAcres / AVERAGE.acres - 1) < 0.01 && Math.abs(meanFires / AVERAGE.fires - 1) < 0.01, "stated average within 1% of the rows");
 claim(Math.min(...gapFires) > 1500 && Math.max(...gapFires) < 15000 && Math.min(...gapAcres) < 0 && Math.min(...gapAcres) > -100000, "year to date against final");
 claim(priorFull.fires > now.fires && prior.fires > AVERAGE.fires && prior.acres < AVERAGE.acres, "2025 contrast");
+claim(PERIODS.every(([a, b], i) => b - a === 9 && (i === 0 || a === PERIODS[i - 1][1] + 1)) && PERIODS[3][1] === ANNUAL[ANNUAL.length - 1].year, "four ten-year blocks with no gap");
+claim(PERIODS.every(([a, b], i) => i === 0 || perFire(a, b) > perFire(...PERIODS[i - 1])), "acres per fire rose each block");
 claim(bigger.length === 4, "only four full years burned more");
-claim(perFire(2016, 2025) > 2 * perFire(1985, 1994), "acres per fire more than doubled");
-claim(average(2016, 2025, "fires") < average(1985, 1994, "fires"), "fewer fires than in the first period");
+claim(perFire(2016, 2025) > 2 * perFire(1986, 1995), "acres per fire more than doubled");
+claim(average(2016, 2025, "fires") < average(1986, 1995, "fires"), "fewer fires than in the first period");
 claim(humanShare > 80, "people start most fires");
 claim(prior.year === 2025 && now.fires / prior.fires < 1.15 && now.acres / prior.acres > 1.8, "similar fire count, far more land than 2025");
 
@@ -102,11 +105,11 @@ Those years are all recent: the earliest is ${Math.min(...bigger.map((r) => r.ye
 
 ${periodTable}
 
-The average fire in ${PERIODS[3][0]} to ${PERIODS[3][1]} burned ${perFire(2016, 2025)} acres, compared with ${perFire(1985, 1994)} in ${PERIODS[0][0]} to ${PERIODS[0][1]}. The number of fires did not rise between those periods. The acres did.
+The average fire in ${PERIODS[3][0]} to ${PERIODS[3][1]} burned ${perFire(2016, 2025)} acres, compared with ${perFire(1986, 1995)} in ${PERIODS[0][0]} to ${PERIODS[0][1]}. The number of fires did not rise between those periods. The acres did.
 
 An average like this can be moved by a small number of very large fires, so it should not be read as the size of a typical fire. These tables do not show how fire sizes are distributed.
 
-The early years deserve caution. The counts for 1983 and 1984 are so far below the years around them that this comparison starts in 1985.
+The early years deserve caution. The counts for 1983 and 1984 are far below the years around them. The table uses four ten-year blocks ending in ${PERIODS[3][1]}, which start in ${PERIODS[0][0]} and so leave those two years out.
 
 ## The year-to-year swings are large
 
@@ -186,7 +189,7 @@ export const post: Post = {
   keyPoints: [
     `${millions(now.acres)} million acres burned through ${THROUGH}, ${acresAbove}% above the ${AVERAGE.from}–${AVERAGE.to} average.`,
     `Only ${bigger.length} complete years since 1983 burned more.`,
-    `Acres per fire: ${perFire(1985, 1994)} in 1985–1994, ${perFire(2016, 2025)} in 2016–2025.`,
+    `Acres per fire: ${perFire(1986, 1995)} in 1986–1995, ${perFire(2016, 2025)} in 2016–2025.`,
     `People caused ${humanShare}% of fires from 2016 to 2025.`,
   ],
 };
