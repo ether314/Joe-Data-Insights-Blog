@@ -86,7 +86,6 @@ test("dashboards drawn dark keep their own shape colors, so maps match legends",
   for (const rule of remaps) assert.match(rule, /:not\(\[data-chart-raw\] \*\)/);
   for (const name of [
     "AirlineFaresCpiVersusJetFuelPrices2026",
-    "IssuerCountInMunicipalDistressVersusGoRatings2026",
     "StreamingVideoCpiVersusCableAndSatelliteTvCpi2026",
     "WorldCurrencyPegs2026",
   ]) {

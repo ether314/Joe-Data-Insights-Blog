@@ -166,7 +166,6 @@ export function IssuerCountInMunicipalDistressVersusGoRatings2026Dashboard() {
   return (
     <div
       className="overflow-hidden rounded-xl border border-slate-200 bg-slate-950 text-slate-100 shadow-sm"
-      data-chart-raw
       data-viz="issuer-count-in-municipal-distress-versus-go-ratings-2026"
     >
       <div className="border-b border-slate-800 px-4 py-3 sm:px-5">
