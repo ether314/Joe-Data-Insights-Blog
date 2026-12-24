@@ -1022,3 +1022,19 @@ Looked for the class of error behind the Maryland library figure: total or repea
 - **Checked, no change:** chart data of all 156 posts that have it, for total and region rows (those found are labeled and intended); transit trips by agency size (same-agency index matches the all-agency 81.3, and partial 2025 reporters carry 0.08% of trips); PFAS state shares (one count per system); smoke days (one row per metro and day); deflation economies (all countries); sand importers; business applications per new employer (matched cohorts); child care state prices (published figures).
 - **Not rechecked from raw rows:** posts whose figures are published totals, and trucking revocations, police and fire pension plans and orbital objects, where only the article's stated method was read.
 
+
+## Round 43: withdrawal notices read against the evidence (December 24, 2026)
+
+All 47 notices that a visitor can reach were read. Thirteen were rewritten: overstated wording ("not real") or unclear terms ("composites", "synthetic", "constructed", "modeled"), "counts of people" where the series was person-days, and a clearer statement of the nurse turnover link.
+
+Evidence behind figures in notices that the tables above record only as a verdict (from the original check reports, not looked up again):
+
+| Post | Article showed | Source showed |
+| --- | --- | --- |
+| heat deaths, Maricopa County 2018–2023 | 648 | 2,088 (Arizona Department of Health Services) |
+| unclaimed property, Florida returns | $110 million | $428.7 million in claim payments, FY2023-24 |
+| road deaths, Thailand 2010, per 100,000 | 32.0 | 45.8 (WHO) |
+| smoke, person-days 2023 | 4.2 billion | about 611 million, recount from EPA county air quality records (all PM2.5 sources) |
+| container spot rates, May 2025 | falling | SCFI to U.S. West Coast $3,275 (May 23) to $5,172 (May 30) |
+| aircraft assembly | deliveries by site, all A220s in Mobile | no published split for A320 or A220; Mirabel omitted |
+| remote sales tax | $48.6 billion at 11.4% (implies $426 billion) | Census: $292.6 billion for the same 12 states |

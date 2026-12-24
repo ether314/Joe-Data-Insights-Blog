@@ -206,7 +206,7 @@ World Bank, [official exchange rates, 2025](https://api.worldbank.org/v2/country
     withdrawn: {
       date: "2026-12-23",
       reason:
-        "The metro death counts were not real. Arizona's health department reports about three times as many heat-related deaths in Maricopa County over 2018 to 2023 as we showed.",
+        "The metro death counts did not match official figures. Arizona’s health department reports about three times as many heat-related deaths in Maricopa County over 2018 to 2023 as we showed.",
     },
   },
   {
@@ -418,7 +418,7 @@ These are FBI estimates of offenses known to police. The FBI estimates for agenc
     withdrawn: {
       date: "2026-12-23",
       reason:
-        "Nearly all the unserved location counts were worked backwards from each state's funding, so the ranking meant nothing.",
+        "Nearly all the unserved location counts were calculated backward from each state’s funding, so the ranking said nothing beyond the funding itself.",
     },
   },
   {
@@ -3237,7 +3237,7 @@ The agency gives these as "more than 1,000" and, for New York, "more than 1,700,
     withdrawn: {
       date: "2026-12-23",
       reason:
-        "The article's state staffing ratings did not match CMS data. It gave Montana an average of 2.35 stars, while CMS reports about 3.5. Its headline correlation between turnover and ratings was not supported.",
+        "The article’s state staffing ratings did not match CMS data. It gave Montana an average of 2.35 stars, while CMS reports about 3.5. The link it reported between nurse aide turnover and staffing ratings was also much stronger than CMS state figures show.",
     },
   },
   {
@@ -3693,7 +3693,7 @@ Idaho National Laboratory, [spent fuel and reprocessing waste inventory, as of D
     withdrawn: {
       date: "2026-12-23",
       reason:
-        "The office and region figures were unsupported estimates, some yearly totals were worked backward, and we could not confirm the rest against Social Security's own tables.",
+        "The office and region figures were unsupported estimates, some yearly totals were calculated backward from other numbers, and we could not confirm the rest against Social Security’s own tables.",
     },
   },
   {
@@ -3902,7 +3902,7 @@ Postal Regulatory Commission, [Annual Compliance Determination for fiscal 2025](
     withdrawn: {
       date: "2026-12-23",
       reason:
-        "The national medians and state ranking were modeled, and no source publishes the series the article showed.",
+        "The national medians and state ranking were estimates produced by a model, and no source publishes the series the article showed.",
     },
   },
   {
@@ -4171,7 +4171,7 @@ Denver's remaining figure is the utility's own estimate. The last column assumes
     withdrawn: {
       date: "2026-12-23",
       reason:
-        "The lock-by-lock hours in the main chart were composites that we could not trace to a source.",
+        "We could not trace the lock-by-lock closure hours in the main chart to any source.",
     },
   },
   {
@@ -4187,7 +4187,7 @@ Denver's remaining figure is the utility's own estimate. The last column assumes
     withdrawn: {
       date: "2026-12-23",
       reason:
-        "The counts of people exposed to smoke were estimates presented as data. Our own recount from Environmental Protection Agency air quality records could not support totals near that size.",
+        "The smoke exposure totals were estimates presented as data. For 2023 the article showed about 4.2 billion person-days (one person exposed for one day). Our recount from Environmental Protection Agency county air quality records, counting fine particles from every source, found about 611 million.",
     },
   },
   {
@@ -5111,7 +5111,7 @@ USDA National Agricultural Statistics Service, [Land Values 2026 summary](https:
     withdrawn: {
       date: "2026-12-23",
       reason:
-        "The first-time buyer and investor shares for individual metro areas were not real, and the national figures we showed did not match the published data.",
+        "The first-time buyer and investor shares for individual metro areas had no published source, and the national figures we showed did not match the published data.",
     },
   },
   {
@@ -6142,7 +6142,7 @@ The store price is the Bureau of Labor Statistics average for a dozen large grad
     withdrawn: {
       date: "2026-12-23",
       reason:
-        "The price indexes and exit counts were composites with no source.",
+        "We found no source for the price indexes or the counts of manufacturers leaving the market.",
     },
   },
   {
@@ -6388,7 +6388,7 @@ Food and Agriculture Organization, [The State of World Fisheries and Aquaculture
     withdrawn: {
       date: "2026-12-23",
       reason:
-        "The article's headline split of retail payment value by rail, and the chart series behind it, were estimates presented as data. The cited central bank brief contains no such shares.",
+        "The article’s headline split of retail payment value by payment system, and the chart series behind it, were estimates presented as data. The cited central bank brief contains no such shares.",
     },
   },
   {
@@ -6404,7 +6404,7 @@ Food and Agriculture Organization, [The State of World Fisheries and Aquaculture
     withdrawn: {
       date: "2026-12-23",
       reason:
-        "The regional trial counts could not be reproduced and the patient shares were constructed.",
+        "We could not reproduce the regional trial counts, and the patient shares were put together by us rather than taken from a published source.",
     },
   },
   {
@@ -7996,7 +7996,7 @@ CDC, [Motor Vehicle Crash Deaths, United States and 28 Other High-Income Countri
     withdrawn: {
       date: "2026-12-23",
       reason:
-        "The chart meant to answer the article's central question was synthetic rather than observed data, and the article did not say so. Tuition and endowment shares it gave for named universities did not match their financial reports.",
+        "The chart meant to answer the article’s central question used generated values, not observed data, and the article did not say so. Tuition and endowment shares it gave for named universities did not match their financial reports.",
     },
   },
   {
@@ -8927,7 +8927,7 @@ These measure different things. A guarantee is only a cost if borrowers default 
     withdrawn: {
       date: "2026-12-23",
       reason:
-        "The delivery counts for each assembly site were not real. The largest aircraft family is assembled at several sites, and we found no published count of its deliveries by site.",
+        "The delivery counts by assembly site had no published source. Airbus assembles its A320 and A220 families at more than one site, and we found no published split of those deliveries. The article also put every A220 in Mobile, Alabama, leaving out the main line in Mirabel, Canada.",
     },
   },
   {
