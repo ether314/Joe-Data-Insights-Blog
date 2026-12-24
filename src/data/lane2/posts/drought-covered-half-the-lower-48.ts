@@ -71,7 +71,7 @@ ${classTable}
 
 The year began with ${pc(first.d1)} of the area in drought. It peaked at ${pc(peak.d1)} on ${monthDay(peak.date)} and stood at ${pc(latest.d1)} on ${monthDay(latest.date)}.
 
-It eased to ${pc(dip.d1)} in ${monthDay(dip.date).split(" ")[0]}, climbed back to ${pc(rebound.d1)} in late September, then fell sharply. It has not gone: about a third of the lower 48 was still in it at the last reading.
+It eased to ${pc(dip.d1)} in ${monthDay(dip.date).split(" ")[0]}, climbed back to ${pc(rebound.d1)} in late September, then fell sharply. It has not gone: about a third of the lower 48 was still in it on ${monthDay(latest.date)}.
 
 ## How ${YEAR} compares
 
@@ -101,7 +101,7 @@ California averaged ${pc(state("CA").year)} in drought, against ${pc(state("CA")
 
 This is a reminder that a national or regional figure can hide large differences. Any one reader's conditions may have been far from the average.
 
-## Where the year ended
+## Where drought stood in mid-December
 
 Here are the states with the widest drought on ${monthDay(latest.date)}, beside their average for the year and their worst week.
 

@@ -410,7 +410,7 @@ const droughtHero = () => {
   const y = (v) => BOTTOM - (v / 70) * (BOTTOM - TOP - 20);
   const area = (key, color) => `<polygon points="${LEFT},${BOTTOM} ${rows.map((r, i) => `${x(i)},${y(r[key])}`).join(" ")} ${LEFT + WIDTH},${BOTTOM}" fill="${color}"/>`;
   const body = area("d1", ORANGE) + area("d3", BLUE) + text(LEFT + 36, BOTTOM + 44, "2000", 24, MUTED) + text(LEFT + WIDTH - 36, BOTTOM + 44, "2026", 24, MUTED);
-  return frame("Half the Lower 48 in Drought", "Share of area by week, contiguous U.S., 2000 to 2026", [["Moderate or worse", ORANGE], ["Extreme or worse", BLUE]], body);
+  return frame("2026: Half the Lower 48 in Drought", "Share of area by week, lower 48 states, 2000 to mid-December 2026", [["Moderate or worse", ORANGE], ["Extreme or worse", BLUE]], body);
 };
 
 const HEROES = {
