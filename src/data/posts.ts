@@ -9,7 +9,7 @@ export const samplePosts: Post[] = [
     title:
       "Charted: AI Models Tied for First in Voice and Video Cost 7× to 12× Apart",
     excerpt:
-      "On blind-vote leaderboards, seven video models and seven voice models, leaders included, are statistically tied for first, at tracked prices 7× and 12× apart. Across 75 voice models, price barely predicts quality (rank correlation 0.12).",
+      "Seven video models and seven voice models, leaders included, tie statistically for first on blind votes, at tracked prices 7× and 12× apart.",
     category: "Technology",
     themeId: "ai-media-price-vs-quality",
     imageUrl:
@@ -427,7 +427,7 @@ These are FBI estimates of offenses known to police. The FBI estimates for agenc
     title:
       "Federal Firefighting Contract Aviation Hours: 81% of LAT/VLAT Time Ran Exclusive-Use in 2021 — CWN Rates Still 54% Higher per Day",
     excerpt:
-      "USDA Forest Service calendar-year billing shows large airtanker hours split 81% exclusive-use vs 19% call-when-needed in CY2021 after a 2020 surge year when CWN carried nearly half of LAT/VLAT flight time. Published contract benchmarks still price CWN daily availability 54% above EU.",
+      "Forest Service billing: large airtanker hours were 81% exclusive-use in calendar 2021, after call-when-needed flew nearly half in the 2020 surge.",
     category: "Global Systems",
     themeId: "wildfire-suppression-budget",
     imageUrl:
@@ -527,7 +527,7 @@ The bottom line for CY2021: **exclusive-use contracts still carried four-fifths 
     title:
       "58.7% of Final NPL Sites Are Construction Complete, and About 555 Are Not Yet",
     excerpt:
-      "At end FY2025, EPA’s final National Priorities List held 1,343 sites. About 788 are estimated past sitewide construction completion; roughly 555 still have unfinished remedial construction. The on-final CC share has clung near 59% since FY2019.",
+      "Of 1,343 sites on EPA’s final Superfund list at end FY2025, about 788 are estimated past sitewide construction completion and roughly 555 are not.",
     category: "Global Systems",
     themeId: "epa-superfund-npl",
     imageUrl:
@@ -1049,7 +1049,7 @@ Veterans Benefits Administration, [Monday Morning Workload Reports](https://www.
     title:
       "20.94% Card APR, and New Accounts 18% Below the 2022 Peak in Early 2026",
     excerpt:
-      "Commercial-bank all-accounts credit-card APRs print at 20.94% in May 2026 — 6.4 points above the 2021 trough — while large-bank new accounts in 2026 Q1 remain 17.9% below the 2022 quarterly peak.",
+      "All-account card APRs at commercial banks: 20.94% in May 2026. New accounts at large banks in Q1 2026: 17.9% below the 2022 quarterly peak.",
     category: "Consumer Finance",
     themeId: "credit-card-delinquency-fed",
     imageUrl:
@@ -1180,7 +1180,7 @@ U.S. Bureau of Labor Statistics through [DBnomics](https://api.db.nomics.world/v
     title:
       "11 Points Closed: Streaming Video CPI Versus Cable and Satellite TV Since 2019",
     excerpt:
-      "Cable, satellite, and live-streaming TV CPI is up 27.6% since 2019, while purchase/subscription/rental-of-video CPI is up 14.2%. The stream−cable gap bottomed at −24.4 pp in March 2023 and has closed 11 points to −13.4 as of July 2026.",
+      "From 2019 to July 2026, the CPI for cable, satellite and live-streaming TV rose 27.6%; for video purchases, subscriptions and rentals, 14.2%.",
     category: "Economics",
     themeId: "streaming-versus-cable-cpi",
     imageUrl:
@@ -1414,7 +1414,7 @@ National Center for Education Statistics, Digest of Education Statistics, [table
     title:
       "85% Sheltered: How the 2024 HUD PIT Increase Split Between Shelter and the Street",
     excerpt:
-      "Of the 118,376 people added to the January 2024 Point-in-Time count, 100,762 were sheltered and 17,614 were unsheltered — about 85% of the jump was emergency shelter, transitional housing, or safe havens.",
+      "Of 118,376 people added to the January 2024 Point-in-Time count, 100,762 (about 85%) were sheltered and 17,614 were unsheltered.",
     category: "Politics",
     themeId: "hud-pit-homelessness",
     imageUrl:
@@ -1515,7 +1515,7 @@ Composition is a briefing tool for budgets, bed inventory, and street outreach �
     title:
       "88 Declarations, Not 88 Equal Bills: FEMA Major Disasters vs Public Assistance Dollars",
     excerpt:
-      "Leaving out COVID-19, FEMA major disaster declarations doubled from 44 in FY2015 to 88 in FY2024, but federal Public Assistance dollars did not climb with them. Two declaration years (FY2017 hurricanes at $66B and FY2020 COVID PA at $105B) dominate the decade’s obligations.",
+      "Leaving out COVID-19, major disaster declarations doubled from 44 in FY2015 to 88 in FY2024, but Public Assistance dollars did not climb with them.",
     category: "Politics",
     themeId: "fema-disaster-declarations",
     imageUrl:
@@ -1806,7 +1806,7 @@ U.S. Census Bureau, [Housing Vacancies and Homeownership, Table 19](https://www.
     title:
       "3.7% of Peak: CBP Southwest Land-Border Encounters Versus 2022–2023 Highs",
     excerpt:
-      "U.S. Border Patrol southwest land-border encounters in July 2026 were 9,295 — about 3.7% of the December 2023 peak of 249,740. The interactive below maps monthly totals against those prior highs by calendar month and fiscal year.",
+      "U.S. Border Patrol southwest land-border encounters in July 2026 were 9,295, about 3.7% of the December 2023 peak of 249,740.",
     category: "Politics",
     themeId: "cbp-southwest-encounters",
     imageUrl:
@@ -2040,7 +2040,7 @@ U.S. Census Bureau, [Table MS-2, median age at first marriage](https://www2.cens
     title:
       "6.97% vs $1.35T: Card Balances Turning 90+ Days Late Versus Revolving Credit",
     excerpt:
-      "NY Fed credit-card transitions into 90+ day delinquency sit near 7% while Fed G.19 revolving credit outstanding climbs to $1.35 trillion — stress stayed elevated even as the revolving stock kept expanding.",
+      "NY Fed: card balances turning 90+ days late sit near 7% while Fed revolving credit outstanding climbs to $1.35 trillion.",
     category: "Consumer Finance",
     themeId: "credit-card-delinquency-fed",
     imageUrl:
@@ -2281,7 +2281,7 @@ U.S. Bureau of Labor Statistics through [DBnomics](https://api.db.nomics.world/v
     title:
       "Airline Fares CPI vs Jet-Fuel Prices: How Closely Do Tickets Track Gulf Coast Fuel Since 2019?",
     excerpt:
-      "On a 2019 = 100 scale, July 2026 airline fares sit at 117 while U.S. Gulf Coast jet fuel is at 181 — a 64-point gap, with fuel leading fares by about one month (r ≈ 0.77).",
+      "On a 2019 = 100 scale, July 2026 airline fares are 117 and Gulf Coast jet fuel 181, with fuel leading fares by about one month (r ≈ 0.77).",
     category: "Transport & Logistics",
     themeId: "airline-fares-jet-fuel",
     imageUrl:
@@ -2611,7 +2611,7 @@ These 95,762 properties were protected through federal hazard mitigation grants.
     title:
       "700 CSO Communities Still Stand — The Last National Overflow Estimate Is 850 Billion Gallons",
     excerpt:
-      "EPA still counts about 700 combined-sewer communities, mostly in the Northeast and Great Lakes. The agency’s last national overflow volume — 850 billion gallons in a typical year — dates to 2004. CWNS 2022 books $36.5 billion for Category V CSO correction, 39% less than in 2012.",
+      "EPA counts about 700 combined-sewer communities. Its last national overflow estimate, 850 billion gallons in a typical year, dates to 2004.",
     category: "Global Systems",
     themeId: "epa-combined-sewer-overflows",
     imageUrl:
@@ -2758,7 +2758,7 @@ U.S. Environmental Protection Agency, [UCMR 5 Data Summary, July 2026](https://w
     title:
       "Forest Service Suppression Spend Versus Fuels Acres Treated: Dollars Climbed 4.7× While Treatment Acres Rose Only 19%",
     excerpt:
-      "From FY2010 to FY2023, USDA Forest Service wildfire suppression outlays rose from $578M to $2.7B (peak $3.74B in FY2021), while hazardous-fuels acres treated moved from 3.26M to 3.89M — so suppression dollars per treated acre jumped from $177 to $693.",
+      "Forest Service fire suppression outlays rose from $578M in FY2010 to $2.7B in FY2023, while hazardous-fuels acres treated went from 3.26M to 3.89M.",
     category: "Global Systems",
     themeId: "wildfire-suppression-budget",
     imageUrl:
@@ -3262,7 +3262,7 @@ The agency gives these as "more than 1,000" and, for New York, "more than 1,700,
     title:
       "State Prison Rates Fell 29% After 2010 — Violent Crime Did Not Follow",
     excerpt:
-      "BJS imprisonment rates dropped from 500 to 355 per 100,000 while FBI violent crime eased only about 6% as published. Nineteen states cut prison custody as reported violence rose, though a change in the FBI’s definition of rape accounts for part of that; nineteen cut both. The custody-to-violence map fractured after 2010.",
+      "Imprisonment fell from 500 to 355 per 100,000 in 2010–2022. Nineteen states cut custody as reported violence rose, partly due to a new rape definition.",
     category: "Politics",
     themeId: "incarceration-crime-gap",
     imageUrl:
@@ -3449,7 +3449,7 @@ U.S. Children's Bureau, AFCARS reports for [2019](https://acf.gov/sites/default/
     title:
       "Stranded Spent Fuel: 20 Shutdown US Sites Held 12,310 MTU at the End of 2022",
     excerpt:
-      "PNNL’s end-2022 inventory puts about 12,310 metric tons of uranium at 20 all-shutdown reactor campuses. Eighteen of those sites are dry-storage-only; six EIA-flagged ISFSI-only LWR licenses still hold roughly 1,729 MTU of the oldest stranded fuel while Yucca Mountain and consolidated interim storage remain closed paths.",
+      "PNNL’s end-2022 inventory puts about 12,310 metric tons of uranium at 20 all-shutdown reactor sites, 18 of them dry-storage-only.",
     category: "Energy",
     themeId: "spent-nuclear-fuel-storage",
     imageUrl:
@@ -3532,7 +3532,7 @@ Site masses, cask counts, and Group A / A1 / A2 labels come from PNNL-33938 Rev.
     title:
       "Charted: Kidney Waits Fell After the 2021 Rule, but Transplant Centers Still Differ Widely",
     excerpt:
-      "Waiting time for recipients went from 61 to 58 months after kidney offers moved to 250-mile circles. Most remaining geographic variation is between centers in the same area.",
+      "Recipients’ waiting time went from 61 to 58 months after kidney offers moved to 250-mile circles. Most remaining variation is between centers in one area.",
     category: "Health Economics",
     themeId: "organ-waitlist-unos",
     imageUrl:
@@ -4487,7 +4487,7 @@ Institute of Museum and Library Services, [Public Libraries Survey](https://www.
     title:
       "Charted: Rent Burden in Inland Metros Has Nearly Caught Up With the Coasts",
     excerpt:
-      "The gap between the typical coastal and inland metro in this comparison shrank from 3.3 points in 2019 to 0.5 in 2024. The share of burdened renters rose in all 20.",
+      "The gap between typical coastal and inland metros here shrank from 3.3 points in 2019 to 0.5 in 2024. Renter burden rose in all 20.",
     category: "Real Estate",
     themeId: "rent-burden-acs",
     imageUrl:
@@ -4687,7 +4687,7 @@ USDA National Agricultural Statistics Service, [Land Values 2026 Summary](https:
     title:
       "Coverage Gaps in Gig and Small-Firm Work: A 38-Point Offer-Rate Divide",
     excerpt:
-      "KFF 2025 firm offer rates run 97% at large employers versus 59% at small firms — a 38-point gap — while MEPS-IC enrollment and Fed SHED gig insurance show how payroll size and platform work reshape employer-coverage access.",
+      "In KFF’s 2025 survey, 97% of large employers offer health coverage against 59% of small firms, a 38-point gap.",
     category: "Health Economics",
     themeId: "coverage-gap-unwinding",
     imageUrl:
@@ -5207,7 +5207,7 @@ Federation of Tax Administrators, [state taxation of services, 2017](https://tax
     title:
       "Charted: How Much Gig Platform Workers Relied on the Apps for Income",
     excerpt:
-      "Bank records from 2012 to 2015 show one in four active labor platform workers got most of their income from the apps. A 2024 Federal Reserve survey adds how gig workers feel about it.",
+      "Bank records from 2012 to 2015: one in four active labor platform workers got most of their income from the apps. Plus a 2024 Fed survey.",
     category: "Consumer Finance",
     themeId: "gig-income-volatility",
     imageUrl:
@@ -5774,7 +5774,7 @@ The database covers 68 police and fire plans and 43 teacher plans with figures f
     title:
       "Charted: Social Rental Housing Still Tops 20% of Dwellings in Only Three OECD Countries",
     excerpt:
-      "OECD PH4.2 puts social rental dwellings at ~7.1% of the OECD housing stock on average. The Netherlands (34%), Austria (24%), and Denmark (21%) still clear 20% — while 18 of 23 countries with a decade pair saw the relative stock shrink.",
+      "Social rentals average about 7.1% of OECD housing. The share shrank in 18 of 23 countries with data a decade apart.",
     category: "Economics",
     themeId: "housing-permits-supply",
     imageUrl:
@@ -6891,7 +6891,7 @@ Across all occupations, the median woman completing an apprenticeship reported a
     title:
       "Charted: 90,300 Apartments Are in the Pipeline From Former Offices, and New York Leads",
     excerpt:
-      "RentCafe counted 28% more units in the conversion pipeline at the start of 2026 than a year earlier. The markets with the most empty office space are not the same ones.",
+      "RentCafe counted 28% more units in the conversion pipeline at the start of 2026 than a year earlier. The emptiest office markets are not the same ones.",
     category: "Real Estate",
     themeId: "office-conversions",
     imageUrl:
@@ -7632,7 +7632,7 @@ USDA Foreign Agricultural Service, [Production, Supply and Distribution database
     title:
       "Charted: Manufacturing Led 2024 Idle Days at 7.7% Density — Utilities at 17.8% Logged Zero",
     excerpt:
-      "BLS major-work-stoppage idle days do not simply track where union coverage is already high. In 2024, manufacturing posted 1.32M idle days at 7.7% membership while utilities — the densest large private industry at 17.8% — had no major-idle table entry.",
+      "In 2024, major stoppages idled 1.32M days in manufacturing (7.7% union members). None were listed for utilities (17.8%).",
     category: "Economics",
     themeId: "organized-labor",
     imageUrl:
@@ -7721,7 +7721,7 @@ Sources:
     title:
       "Charted: Top 5 States Hold 55% of U.S. Public Pension Unfunded Liability",
     excerpt:
-      "Equable end-2025 estimates put the national funded ratio at 82.5% with $1.27T still unfunded. California and Illinois alone account for ~36% of that shortfall — while seven jurisdictions sit at or above full funding.",
+      "Equable puts the national pension funded ratio at an estimated 82.5% at end-2025, with $1.27T unfunded. California and Illinois hold about 36% of that.",
     category: "Finance",
     themeId: "pension-funding",
     imageUrl:
@@ -8005,7 +8005,7 @@ CDC, [Motor Vehicle Crash Deaths, United States and 28 Other High-Income Countri
     title:
       "Charted: OECD Net Childcare Costs vs Fertility — The Scatter Is a Cloud, Not a Slope",
     excerpt:
-      "The family-policy slogan says cheaper childcare means more babies. Across 33 countries, dual-earner net childcare averages about 12.5% of average wage while the correlation with TFR is a soft r = 0.24 — and the cheapest-care countries average lower fertility than the most expensive ones.",
+      "Across 33 countries, cheaper childcare did not go with more births: the link between dual-earner net cost and fertility is weak (r = 0.24).",
     category: "Economics",
     themeId: "fertility-childcare",
     imageUrl:
@@ -8135,7 +8135,7 @@ Robbie Andrew, Global Carbon Project, [Global CO2 emissions from cement producti
     slug: "colorado-river-compact-vs-actual-flows-2026",
     title: "Charted: Colorado River Compact Allocations vs Actual Flows",
     excerpt:
-      "The river keeps the books now. Since 2000, Lees Ferry natural flow has averaged about 12.4 maf — roughly 4.0 maf (24%) below the ~16.4 maf supply the 1922 Compact still budgets against, while paper claims of 16.5 maf leave an even wider gap against millennial-drought hydrology.",
+      "Since 2000, Lees Ferry natural flow has averaged about 12.4 maf, roughly 24% below the ~16.4 maf the 1922 Compact still budgets against.",
     category: "Global Systems",
     themeId: "freshwater-basins",
     imageUrl:
@@ -8619,7 +8619,7 @@ Food and Agriculture Organization of the United Nations, [FishStat global produc
     title:
       "Charted: Two in Five Sites Recruiting for Phase III Cancer Trials Are in the US",
     excerpt:
-      "A preprint mapping 6,634 research facilities puts the US at 39.6%, China at 7.0% and Germany at 5.8%. Across all diseases, China's share of trial activity is rising.",
+      "A preprint mapping 6,634 research facilities puts the US at 39.6%, China at 7.0% and Germany at 5.8%. China’s overall trial share is rising.",
     category: "Global Systems",
     themeId: "clinical-development",
     imageUrl:
@@ -8751,7 +8751,7 @@ Marketing Research Bureau, [Global plasma collection: is there enough?](https://
     title:
       "Charted: China Delivers 54% of the World's New Ship Tonnage",
     excerpt:
-      "China, South Korea and Japan built 94% of new merchant ship tonnage in 2025. Ownership is a different map: Greece builds almost none but owns 16% of world capacity.",
+      "China, South Korea and Japan built 94% of new merchant ship tonnage in 2025. Greece builds almost none but owns 16% of world capacity.",
     themeId: "heavy-industrial-capacity",
     content: `China delivered **53.8%** of the world's new merchant ship tonnage in 2025, South Korea **27.3%** and Japan **13.1%**. Together that is **94%**. All of Europe built 3.0%.
 
@@ -8844,7 +8844,7 @@ Airbus delivered 793 commercial aircraft in 2025 and Boeing 600. Those are compa
     title:
       "Charted: US Tax Breaks Are Worth About $2.3 Trillion, More Than Social Security",
     excerpt:
-      "Tax breaks, trust funds and federal guarantees in one place. Tax expenditures are about $2.3 trillion in fiscal 2026, and Social Security's retirement fund is projected to use up its reserves in late 2032.",
+      "Tax expenditures are about $2.3 trillion in fiscal 2026, and Social Security’s retirement fund is projected to use up its reserves in late 2032.",
     themeId: "fiscal-plumbing",
     content: `Federal tax breaks are estimated at about **$2.3 trillion** in fiscal year 2026. That is more than Social Security spent that year, which was **$1.67 trillion**. Much of what the US government does with money shows up outside the annual budget debate: in the tax code, in trust funds and in loans and guarantees.
 
@@ -8936,7 +8936,7 @@ These measure different things. A guarantee is only a cost if borrowers default 
     title:
       "Charted: Banks Tighten on Commercial Property Again as Late Payments Hold Steady",
     excerpt:
-      "The Fed's October 2026 survey shows banks tightening on all three kinds of commercial property loan after easing in July. Delinquency on those loans was 1.48%, no higher than a year earlier.",
+      "The Fed’s October 2026 survey shows banks tightening on all three kinds of commercial property loan. Delinquency was 1.48%, no higher than a year ago.",
     content: `US banks turned more cautious on commercial property lending in the autumn, one survey after they had eased. In the Federal Reserve's October 2026 survey of loan officers, more banks reported tightening than easing for all three kinds of property loan. Yet the share of commercial property loans already behind on payments is no higher than a year ago.
 
 ## Who tightened
@@ -9003,7 +9003,7 @@ Federal Reserve data on FRED: [lending standards for nonresidential property](ht
     title:
       "Charted: US Household Debt Reaches $19.1 Trillion",
     excerpt:
-      "Households owed $19.1 trillion in September 2026. Credit cards have the highest share of balances 90 days late, at 12.9%, and student loans have climbed to 10.9%.",
+      "Households owed $19.1 trillion in September 2026. Credit cards have the highest share of balances 90 days late, 12.9%; student loans are at 10.9%.",
     content: `American households owed **$19.1 trillion** at the end of September 2026, according to the Federal Reserve Bank of New York. That is $5.0 trillion more than at the end of 2019.
 
 ## What makes up the debt
@@ -9141,7 +9141,7 @@ Electricity can be much cleaner than a country's total energy use, because trans
     title:
       "Charted: Adaptation Needs of $305 Billion a Year Dwarf the $28 to $32 Billion That Flowed",
     excerpt:
-      "UNEP estimates developing countries will need about $305 billion a year by 2035 to adapt to climate change. International public adaptation finance to them was $28 to $32 billion in 2024.",
+      "UNEP: developing countries will need about $305 billion a year by 2035 to adapt to climate change. Public international finance was $28–32 billion in 2024.",
     content: `Developing countries will need about **$305 billion a year** by 2035 to adapt to climate change, on the central estimate of the UN Environment Programme's 2026 Adaptation Gap Report. International public finance for adaptation reaching them was **$28 to $32 billion** in 2024, about $1 billion more than the year before.
 
 The estimate of need largely leaves out what the private sector must spend for itself, which UNEP says could almost double the figure.
@@ -9211,7 +9211,7 @@ For a set of US projects approved between 2010 and 2022 that published a benefit
     title:
       "Charted: China Leads Production in 16 of 29 Mineral Stages",
     excerpt:
-      "USGS estimates for 2025 put China first in 16 of 29 mineral and metal stages, with at least half of world output in 11. The full table shows each leader and how much the US relies on imports.",
+      "USGS estimates for 2025 put China first in 16 of 29 mineral and metal stages, with at least half of world output in 11.",
     content: `China is the largest producer in **16 of 29** mineral and metal stages that we ranked from the US Geological Survey's 2026 data. In **11** of them it makes at least half of the world's supply.
 
 The shares below are for 2025, which USGS still labels as estimates. Each one is a country's output divided by the USGS world total for that stage. Mining and refining are counted separately where USGS reports both.
@@ -9295,7 +9295,7 @@ The US relies on net imports for all of its consumption of gallium (primary), ni
     title:
       "Charted: The US Holds 16.5% of IMF Votes, Enough to Block Major Decisions",
     excerpt:
-      "IMF and World Bank voting shares set against economic weight. China has 6.1% of IMF votes and 19.6% of world GDP, and Russia cast the most Security Council vetoes since 2011.",
+      "China has 6.1% of IMF votes but 19.6% of world GDP, and Russia cast the most Security Council vetoes since 2011.",
     content: `The United States holds **16.49%** of the votes at the International Monetary Fund. The most important decisions need **85%**, so it can block them on its own. China has **6.08%** of the votes and **19.6%** of world GDP measured at purchasing power parity.
 
 ## Votes and economic weight
@@ -9412,7 +9412,7 @@ Japan Ship Exporters' Association, [current status of the shipbuilding industry,
     title:
       "Charted: China Refines 44% of World Copper — and Mines Only 8%",
     excerpt:
-      "USGS MCS 2025: China refined ~12 Mt of copper in 2024 (~44% of world) while mining only ~1.8 Mt (~8%). Chile digs 23% of mine tons but refines 7%. The chokepoint is midstream, not the pit.",
+      "USGS: in 2024 China refined about 44% of the world’s copper but mined only about 8%. Chile digs 23% of mine tons but refines 7%.",
     content: `Copper headlines usually start with **Chile**, the **DRC**, or a COMEX spike. Those are mine and price stories. The U.S. Geological Survey’s Mineral Commodity Summaries 2025 tells a different geography story once you put **mine production** next to **refinery production**. In **2024**, the world mined about **23 million metric tons** of copper (copper content) and refined about **27 million tons**. **China** accounted for roughly **1.8 Mt** of mine output — about **8%** of the dug total — and **12 Mt** of refined metal — about **44%** of the refined total. China’s refine share is roughly **5.7×** its mine share.
 
 That gap is the core answer to the question this post asks: **who digs copper versus who refines it?** The interactive dashboard above maps dumbbells of mine vs refine shares, percentage-point gaps, a scatter of the two axes, and US refined-import sources. Pair it with our [natural graphite mine concentration](/blog/natural-graphite-mine-concentration-2024) piece — a one-country *mine* monopoly — and with [phosphate fertilizer export dependence](/blog/phosphate-fertilizer-export-dependence-2026), where the binding constraint is often processed product trade rather than rock alone. Copper’s chokepoint sits in the **smelter–refinery layer**.
@@ -9675,7 +9675,7 @@ National Science Foundation: [R&D and international comparisons](https://ncses.n
     title:
       "Charted: US Tax Expenditures Run About 7.2% of GDP — Hidden Spending via Credits",
     excerpt:
-      "JCT projects $2.3 trillion in federal tax expenditures for FY2026 — about 7.2% of GDP. Credits in the top-10 catalog alone (CTC, ACA, EITC) total $300B. The off-budget ledger is larger than Social Security.",
+      "JCT projects $2.3 trillion in federal tax expenditures for FY2026, about 7.2% of GDP and more than Social Security.",
     content: `Congress argues endlessly about discretionary appropriations and the debt ceiling. A parallel ledger rarely gets a floor vote: **tax expenditures** — revenue the federal government deliberately does not collect because the tax code carves out exclusions, deductions, preferential rates, deferrals, and credits. The Joint Committee on Taxation (JCT) projects those provisions will cost about **$2.3 trillion in FY2026**, up from **$2.2 trillion in FY2025**, or **$11.7 trillion over 2025–2029**. Against FY2026 GDP of about **$31.8 trillion**, as implied by CBO's February 2026 baseline, that is about **7.2% of GDP**.
 
 That share is the core answer to the question this post asks: **how large is hidden spending via the tax code — especially credits?** The interactive catalog above maps the JCT top-10 ranking, Treasury’s published FY2026 headline items, an Urban Institute–anchored path of tax expenditures as a percent of GDP, and a radar that puts the tax-code ledger next to Social Security, discretionary spending, and corporate tax receipts.
@@ -9872,7 +9872,7 @@ Most displaced people never cross a border: they are displaced inside their own 
     slug: "fiscal-industrial-policy-research-2026",
     title: "Charted: Subsidy Use Spread as Industrial Policy Went Global",
     excerpt:
-      "IMF–Global Trade Alert NIPO data: jurisdictions using trade-distorting subsidies rose from 36% in 2009 to 59% in 2023. Over 2,500 measures in 2023 alone — and the toolkit is tilting from grants toward coercive trade tools.",
+      "IMF–Global Trade Alert data: jurisdictions using trade-distorting subsidies rose from 36% in 2009 to 59% in 2023.",
     content: `*Note added December 23, 2026: we could not check the figures here against the International Monetary Fund papers they come from. Chart values for 2012, 2015 and 2018 are filled in between known points, and a few others are our own estimates.*
 
 Industrial policy never left. What changed is **who** uses it, **how often**, and **which instruments** do the work. The IMF’s collaboration with the Global Trade Alert — the New Industrial Policy Observatory (NIPO) and its Historical extension (H-NIPO) — turns that anecdote into a countable ledger: **34,248** distinct interventions from **2009 through 2023**, of which **85%** were trade-distorting. China, the European Union, and the United States alone account for roughly **53%** of the historical stock.
@@ -9977,7 +9977,7 @@ Related reading: [US industrial subsidies vs tariffs (30 years)](/blog/us-indust
     title:
       "Charted: Data Centers Hit 415 TWh in 2024 — Can the Grid Keep Pace to 945 TWh?",
     excerpt:
-      "IEA Energy and AI: global data-center electricity doubles to ~945 TWh by 2030 in the Base Case. Renewables meet ~half the incremental load; ~20% of planned projects sit at grid-delay risk. The constraint is local queues and clusters, not global averages.",
+      "IEA base case: data center electricity use doubles to about 945 TWh by 2030, and about 20% of planned projects are at risk of grid delays.",
     content: `The AI buildout is often framed as a race for chips. It is equally a race for **electrons that arrive on time**. The International Energy Agency’s *Energy and AI* assessment puts a hard global meter on the load: data centers consumed about **415 TWh** in **2024** — roughly **1.5%** of world electricity — and the Base Case roughly **doubles** that to about **945 TWh** by **2030** (just under **3%** of global demand). An IEA follow-up (*Key Questions on Energy and AI*) already sees **485 TWh** in **2025**, with AI-focused sites growing faster than the sector average.
 
 That is the wrong number to panic over if you stop at the global share. Three percent of world electricity is still smaller than the stories about “AI eating the grid” imply. The right number is **where** those terawatt-hours land, **how fast** generation and wires can follow, and **which fuels** fill the gap while transmission queues crawl. This post is the global IEA frame for that question. For who is installing renewable gigawatts while local grids choke, pair this with [IRENA’s 2024 renewable capacity record](/blog/irena-renewable-capacity-record-2024).
@@ -10077,7 +10077,7 @@ Related reading: [record renewable capacity additions in 2024](/blog/irena-renew
     slug: "ai-financing-research-2026",
     title: "Charted: Big Tech's Spending Has Overtaken the Cash Its Businesses Bring In",
     excerpt:
-      "Amazon, Microsoft, Alphabet, Meta and Oracle spent $560B on property and equipment in the first nine months of 2026, 103% of operating cash flow, and sold $289B of bonds by mid-December.",
+      "Five tech giants spent $560B on property and equipment in January–September 2026, 103% of operating cash flow, and sold $289B of bonds by mid-December.",
     content: `In the first nine months of 2026, Amazon, Microsoft, Alphabet, Meta and Oracle spent **$560 billion** on property and equipment. Their operations brought in **$543 billion**. In 2023 the same spending took 41% of operating cash flow. It now takes **103%**.
 
 ## Cash flow against spending
@@ -10469,7 +10469,7 @@ U.S. Geological Survey, [Mineral Commodity Summaries 2026, graphite](https://pub
     id: "bank-loan-chargeoffs",
     slug: "bank-loan-chargeoffs-2026",
     title: "Charted: Card Charge-Off Rates Run 23× Those on Commercial Real Estate",
-    excerpt: "Fed SA data for 2026 Q1: net charge-offs hit 3.84% on credit cards versus 0.17% on CRE. Delinquency headlines about office loans miss the loss ledger — cards still dominate realized bank credit costs.",
+    excerpt: "Fed seasonally adjusted data for Q1 2026: net charge-offs were 3.84% on credit cards versus 0.17% on commercial real estate.",
     content: `Banking commentary still orbits **commercial real estate**. Office vacancies, regional-bank CRE shares, and “extend and pretend” dominate the narrative. The Federal Reserve’s own charge-off table tells a different loss story. In **2026 Q1**, seasonally adjusted **net charge-offs** on credit cards were **3.84%** of average card loans. On commercial real estate loans booked in domestic offices, the same meter printed **0.17%**. Cards write off roughly **23×** what CRE does.
 
 Unlike our [bank lending roundup](/blog/bank-commercial-credit-research-2026), which charts *past-due* rates, this post focuses on **realized losses**: net charge-offs (charge-offs minus recoveries, annualized). Unlike our [household debt delinquency split](/blog/consumer-finance-markets-research-2026) — NY Fed borrower-side transitions — this is the **bank Call Report** loss ledger that hits provision expense and capital.
@@ -10795,7 +10795,7 @@ SEC EDGAR filings of [Microsoft](https://www.sec.gov/cgi-bin/browse-edgar?action
     slug: "ai-capex-spend-research-2026",
     title: "Charted: Five Tech Giants Spent $560B on Capital Projects in Nine Months",
     excerpt:
-      "Amazon, Microsoft, Alphabet, Meta and Oracle paid $560B for property and equipment from January through September 2026, about double the $281B of a year earlier, according to their SEC filings.",
+      "SEC filings: Amazon, Microsoft, Alphabet, Meta and Oracle paid $560B for property and equipment in January–September 2026, about double a year earlier.",
     content: `Amazon, Microsoft, Alphabet, Meta and Oracle paid **$560B** for property and equipment from January through September 2026. In the same nine months of 2025 they paid **$281B**. The new total is already larger than the $412B the five spent in all of 2025.
 
 Every figure here comes from the companies' own quarterly and annual reports to the Securities and Exchange Commission. It is money that has been spent, not guidance or an analyst forecast.
@@ -11557,7 +11557,7 @@ Of these, Norway had the highest low-carbon share and South Africa relied most o
     slug: "global-refugee-hosting-burden-2024",
     title: "Mapped: Who Actually Hosts the World's Refugees — Not Where Headlines Point",
     excerpt:
-      "73% of refugees live in low- and middle-income countries — Iran, Türkiye, Colombia, and Uganda outrank the US. Lebanon hosts 1 in 8 residents; Germany is the only top host with no border crisis next door.",
+      "73% of refugees live in low- and middle-income countries. Iran, Türkiye, Colombia and Uganda host more than the US.",
     content: `*Note added December 23, 2026: we could not check these figures against the UN Refugee Agency's publication. We fixed three statements that contradicted the post's own numbers.*
 
 ## The narrative gap
