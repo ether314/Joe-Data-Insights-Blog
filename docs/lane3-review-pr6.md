@@ -58,3 +58,15 @@ Matched against independent reporting of the Census tables ([The HVAC Brief](htt
 
 1. "The rise was already visible in 2022" (West, 17% to 25%) reads more firmly than the post's own standard error of about 9 points for the West allows. Suggest "the figure was already higher in 2022, 25%, though that change is within the margin of error".
 2. NAHB reported on December 7 that heat pumps **overtook** forced air in 2025 (49% to 47% of homes **started**), and trade news repeated it. The post counts homes **completed** and does not mention this, and its "next headline" section says such claims usually mean equipment shipments. One sentence on starts versus completions would stop it looking contradicted.
+
+## Fifteenth post: drought in the lower 48 (head 5203ecf)
+
+Checked December 24, 2026. Read-only toward the pull request; not built or tested.
+
+**No errors found.** All 1,407 national weeks and all 48 state figures in the data file match my own download from the Drought Monitor's data service. The rank (second to 2022), yearly means, extreme-drought comparison, state counts, West comparison and keypoints were recomputed and agree. The credit line matches the [permission page](https://droughtmonitor.unl.edu/About/Permission.aspx). Both heat pump suggestions are fixed.
+
+**Notes, none a wrong figure:**
+
+1. Maps come out on Thursdays, so the December 22 map is due on December 24, the post's date. Re-running the script will trip the post's own check that the series ends December 15; the "latest" wording then needs updating.
+2. The picture's headline, "Half the Lower 48 in Drought", reads as current, while the latest figure is 32.7%. Suggest adding "in 2026".
+3. The theme is `measurement-science`, which looks unrelated and may affect related links.
