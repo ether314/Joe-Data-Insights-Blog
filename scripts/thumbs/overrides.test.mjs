@@ -4,7 +4,7 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { test } from "node:test";
-import { applyToStaticArticle, checkOverrides } from "./overrides.mjs";
+import { applyToStaticArticle, applyToStaticCards, checkOverrides } from "./overrides.mjs";
 
 const good = (slug) => ({
   title: "A headline",
@@ -84,4 +84,24 @@ test("every hand-built article in public/blog/ can take an override", () => {
     assert.match(result, /<h1[^>]*>A new headline<\/h1>/);
     assert.match(result, /og:image" content="[^"]*\/images\/variants\/thumbs\/a-share\.jpg"/);
   }
+});
+
+test("JSON-LD takes the headline as a JSON string, not as HTML", () => {
+  const ld = JSON.stringify({ "@type": "Article", headline: "Old" });
+  const html = [
+    '<meta property="og:title" content="Old"/>',
+    '<meta property="og:image" content="https://example.test/images/old-hero.jpg"/>',
+    `<script type="application/ld+json">${ld}</script>`,
+  ].join("");
+  const title = `Florida's "$&" boom </script> & bust`;
+  const result = applyToStaticArticle(html, { ...good("a"), title });
+  const json = /<script type="application\/ld\+json">([\s\S]*?)<\/script>/.exec(result)[1];
+  assert.equal(JSON.parse(json).headline, title);
+  assert.match(result, /og:title" content="Florida&#x27;s &quot;\$&amp;&quot; boom/);
+});
+
+test("related-post cards take the other posts' headlines", () => {
+  const card = (slug) => `<a class="c" href="/blog/${slug}"><span>Topic</span><h3 class="t">Old ${slug}</h3></a>`;
+  const result = applyToStaticCards(card("a") + card("b"), [{ slug: "b", value: { ...good("b"), title: "B's new" } }]);
+  assert.equal(result, card("a") + card("b").replace("Old b", "B&#x27;s new"));
 });

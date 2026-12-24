@@ -22,6 +22,10 @@ export const escapeHtml = (value) =>
     .replace(/"/g, "&quot;")
     .replace(/'/g, "&#x27;");
 
+/** A hand-built article's related-post card for `slug`: (up to the headline)(headline)(</h3>). */
+const cardPattern = (slug) =>
+  new RegExp(`(<a [^>]*href="/blog/${slug}"[^>]*>(?:(?!</a>)[\\s\\S])*?<h3[^>]*>)([^<]*)(</h3>)`, "g");
+
 /** Every override as {file, slug, value}, in batch file order. */
 export function readBatches(root) {
   return fs
@@ -50,7 +54,7 @@ export function checkOverrides(root, slugs) {
     const report = (text) => problems.push(`${file}: ${slug}: ${text}`);
     if (seen.has(slug)) report(`also in ${seen.get(slug)}`);
     seen.set(slug, file);
-    if (!known.has(slug)) report("no published post has this slug");
+    if (!known.has(slug)) report("no published post has this slug (remove the override of a withdrawn post)");
 
     const keys = Object.keys(value ?? {});
     for (const key of keys) if (!FIELDS.includes(key)) report(`"${key}" cannot be overridden`);
@@ -94,6 +98,17 @@ export function checkBuiltOverrides(root) {
     const feedTitle = value.title.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
     if (item && !item.includes(`<title>${feedTitle}</title>`)) report("feed.xml");
   }
+
+  const staticDir = path.join(root, "public", "blog");
+  const handBuilt = fs.existsSync(staticDir) ? fs.readdirSync(staticDir).filter((name) => name.endsWith(".html")) : [];
+  for (const file of handBuilt) {
+    const page = read(path.join("blog", file));
+    for (const { slug, value } of readBatches(root)) {
+      if ([...page.matchAll(cardPattern(slug))].some((card) => card[2] !== escapeHtml(value.title))) {
+        problems.push(`${slug}: the related-post card in blog/${file} does not show the override`);
+      }
+    }
+  }
   return problems;
 }
 
@@ -106,13 +121,30 @@ export function applyToStaticArticle(html, override) {
   if (!oldTitle || !oldImage) throw new Error("hand-built article has no og:title or og:image");
 
   const oldImagePath = oldImage.replace(/^https?:\/\/[^/]+/, "");
+  // Script text is not entity-decoded: JSON-LD gets a JSON string, never the HTML-escaped title.
+  const jsonTitle = JSON.stringify(override.title).replace(/</g, "\\u003c");
   let result = html
-    .split(oldTitle)
-    .join(escapeHtml(override.title))
+    .split(/(<script\b[^>]*>[\s\S]*?<\/script>)/)
+    .map((part, i) => {
+      // Odd parts are the captured <script> elements.
+      if (i % 2 === 0) return part.split(oldTitle).join(escapeHtml(override.title));
+      if (!/^<script\b[^>]*application\/ld\+json/.test(part)) return part;
+      return part.replace(/("headline"\s*:\s*)"(?:[^"\\]|\\.)*"/g, (_, key) => key + jsonTitle);
+    })
+    .join("")
     .split(oldImagePath)
     .join(sharePath(override.imageUrl));
   for (const name of ["og:image:alt", "twitter:image:alt"]) {
     result = result.replace(meta(name), (_, open, __, close) => open + escapeHtml(override.imageAlt) + close);
   }
   return result;
+}
+
+/** A hand-built article whose related-post cards show the other posts' override headlines. */
+export function applyToStaticCards(html, overrides) {
+  return overrides.reduce(
+    (result, { slug, value }) =>
+      result.replace(cardPattern(slug), (_, open, __, close) => open + escapeHtml(value.title) + close),
+    html,
+  );
 }

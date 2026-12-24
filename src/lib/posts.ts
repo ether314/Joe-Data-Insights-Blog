@@ -10,10 +10,13 @@ import { categorySlug } from "@/types/post";
  * disabled; static hosting must not depend on it).
  */
 
-/** Lays the headline and thumbnail from src/data/clickbait/ over a post. */
+/**
+ * Lays the headline and thumbnail from src/data/clickbait/ over a post. A withdrawn post keeps
+ * its neutral notice.
+ */
 function withOverride(post: Post): Post {
   const override = clickbait[post.slug];
-  if (!override) return post;
+  if (!override || post.withdrawn) return post;
   const { title, imageUrl, imageAlt } = override;
   return { ...post, title, imageUrl, imageAlt };
 }

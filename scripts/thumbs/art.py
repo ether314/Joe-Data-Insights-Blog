@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Text-free thumbnail art from a small local model (SDXS-512 DreamShaper), on CPU. Offline: downloads nothing.
 
-    /home/user/blog-art/venv/bin/python -I /home/user/blog-art/bin/art.py jobs.json OUT_DIR
+    $BLOG_ART/venv/bin/python -I $BLOG_ART/bin/art.py jobs.json OUT_DIR
 
 jobs.json: [{"name": "bees", "prompt": "...", "seeds": [1, 2, 3, 4]}]
 Writes OUT_DIR/<name>-<seed>.png (896x504) and OUT_DIR/<name>-sheet.png with the candidates numbered by seed:

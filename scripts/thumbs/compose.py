@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Turn art plus a hook and a real number into a loud 1600x900 thumbnail. Many layouts, so a listing never repeats.
 
-    /home/user/blog-art/venv/bin/python -I /home/user/blog-art/bin/compose.py jobs.json OUT_DIR [--sheet sheet.png]
+    $BLOG_ART/venv/bin/python -I $BLOG_ART/bin/compose.py jobs.json OUT_DIR [--sheet sheet.png]
 
 jobs.json is a list, newest post first. Each job:
   {"name": "slug",                      output is OUT_DIR/<name>.jpg

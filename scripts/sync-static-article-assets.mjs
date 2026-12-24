@@ -8,7 +8,7 @@
  */
 import fs from "node:fs";
 import path from "node:path";
-import { applyToStaticArticle, readBatches } from "./thumbs/overrides.mjs";
+import { applyToStaticArticle, applyToStaticCards, readBatches } from "./thumbs/overrides.mjs";
 
 const root = process.cwd();
 const outBlog = path.join(root, "out", "blog");
@@ -36,12 +36,14 @@ const hrefs = (html, re) => [...html.matchAll(re)].map((m) => m[1]);
 const refFonts = hrefs(refHtml, FONT_RE);
 const refCss = hrefs(refHtml, CSS_RE);
 
-const overrides = new Map(readBatches(root).map(({ slug, value }) => [`${slug}.html`, value]));
+const batches = readBatches(root);
+const overrides = new Map(batches.map(({ slug, value }) => [`${slug}.html`, value]));
 
 for (const file of staticFiles) {
   const target = path.join(outBlog, file);
   let html = fs.readFileSync(target, "utf8");
   if (overrides.has(file)) html = applyToStaticArticle(html, overrides.get(file));
+  html = applyToStaticCards(html, batches);
   let changed = 0;
   for (const [re, refs, label] of [
     [FONT_RE, refFonts, "font"],

@@ -14,11 +14,12 @@ Posts get a new headline and thumbnail without changing their slug or their entr
 
 `art.py` (text-free art from a small local model) and `compose.py` (hook, number and subline
 on the art) are copies, kept for the record. They run from the machine that holds the model
-and fonts (`/home/user/blog-art`), offline; this repo does not install or contain either.
+and fonts, offline; this repo does not install or contain either. Set `BLOG_ART` to that
+tool folder.
 
 ```sh
-/home/user/blog-art/venv/bin/python -I /home/user/blog-art/bin/art.py art-jobs.json OUT
-/home/user/blog-art/venv/bin/python -I /home/user/blog-art/bin/compose.py thumbs.json OUT --sheet sheet.png
+"$BLOG_ART"/venv/bin/python -I "$BLOG_ART"/bin/art.py art-jobs.json OUT
+"$BLOG_ART"/venv/bin/python -I "$BLOG_ART"/bin/compose.py thumbs.json OUT --sheet sheet.png
 ```
 
 Their docstrings describe the input files. Look at every art sheet and every finished
