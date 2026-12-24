@@ -36,13 +36,13 @@ check("nine map extras are present in the data module", () => {
   for (const n of NINE) assert.ok(MAP_EXTRAS[n], `${n} missing from MAP_EXTRAS`);
 });
 check("hard map extras bucket as no-tender, not floating", () => {
-  for (const n of ["Puerto Rico", "Guam", "U.S. Virgin Is.", "American Samoa", "N. Mariana Is."]) {
+  for (const n of ["Puerto Rico", "Guam", "U.S. Virgin Is.", "American Samoa", "N. Mariana Is.", "Greenland"]) {
     assert.equal(MAP_EXTRAS[n].kind, "Hard", `${n} expected Hard`);
     assert.equal(imfBucket(null, MAP_EXTRAS[n]), "no-tender", n);
   }
 });
 check("soft map extras bucket as conventional, not floating", () => {
-  for (const n of ["Greenland", "Guernsey", "Jersey", "Isle of Man"]) {
+  for (const n of ["Guernsey", "Jersey", "Isle of Man"]) {
     assert.equal(MAP_EXTRAS[n].kind, "Soft", `${n} expected Soft`);
     assert.equal(imfBucket(null, MAP_EXTRAS[n]), "conventional", n);
   }
@@ -69,6 +69,11 @@ check("dashboard passes the MAP_EXTRAS entry to imfBucket", () => {
   assert.doesNotMatch(dashSrc, /imfBucket\(paint\.peg, [fp]\.n\)/, "old two-argument call still present");
   assert.match(dashSrc, /imfBucket\(paint\.peg, MAP_EXTRAS\[f\.n\]\)/);
   assert.match(dashSrc, /imfBucket\(paint\.peg, MAP_EXTRAS\[p\.n\]\)/);
+});
+check("Map 2 floating-union legend swatch is the faded fill the map paints", () => {
+  assert.match(dashSrc, /c: COL_FLOAT, l: "Floating union \(euro area, USD\)", o: 0\.55/);
+  assert.match(dashSrc, /c: COL_FLOAT, l: "Floating", o: 0\.95/);
+  assert.doesNotMatch(dashSrc, /c: COL_FLOAT, l: "Floating \/ floating union"/);
 });
 check("Map 1 euro legend swatch is the faded EUR fill the map paints", () => {
   assert.doesNotMatch(dashSrc, /c: COL_FLOAT, l: "Euro-area \(floating bloc\)"/);

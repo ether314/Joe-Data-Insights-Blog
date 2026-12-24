@@ -312,13 +312,15 @@ function ImfLegend() {
     { c: COL_CRAWL, l: "Crawl / crawl-like" },
     { c: COL_DIRTY, l: "Stabilized / dirty float" },
     { c: COL_OTHER_IMF, l: "Other managed" },
-    { c: COL_FLOAT, l: "Floating / floating union" },
+    // The map paints the euro area and the US (floating union) at 0.55 opacity; other floaters at 0.95.
+    { c: COL_FLOAT, l: "Floating union (euro area, USD)", o: 0.55 },
+    { c: COL_FLOAT, l: "Floating", o: 0.95 },
   ];
   return (
     <div className="flex flex-wrap gap-x-4 gap-y-2 text-xs" style={{ color: INK_MUTED }}>
       {items.map((i) => (
         <span key={i.l} className="inline-flex items-center gap-1.5">
-          <span className="inline-block h-3 w-3 rounded-sm" style={{ background: i.c, opacity: 0.95 }} />
+          <span className="inline-block h-3 w-3 rounded-sm" style={{ background: i.c, opacity: i.o ?? 0.95 }} />
           {i.l}
         </span>
       ))}
