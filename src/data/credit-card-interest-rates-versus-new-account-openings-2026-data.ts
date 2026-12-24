@@ -47,7 +47,7 @@ export const SOURCES = [
   },
   {
     label: "CFPB — The Consumer Credit Card Market (2025 report)",
-    url: "https://www.consumerfinance.gov/data-research/research-reports/consumer-credit-card-market-report/",
+    url: "https://www.consumerfinance.gov/data-research/research-reports/the-consumer-credit-card-market-2025/",
   },
 ] as const;
 
