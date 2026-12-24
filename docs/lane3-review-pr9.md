@@ -75,3 +75,11 @@ Receipts, payments, refunds, shares of GDP and of all receipts, monthly figures,
 # Fifth post: household wealth
 
 Checked December 24, 2026, at head cd6c48f, against dfa.zip, the announcements page and the methods paper from www.federalreserve.gov (no refusals). No errors found. The corporate tax post fixes at this head are in.
+
+# Sixth post: House campaign money
+
+Checked December 24, 2026, at head e3d620b. All 15 FEC files (1998 to 2026) and the file description from www.fec.gov, with the BEA monthly file fetched earlier. Every value in the data file reproduces, and the text, hero chart and description wording agree. No errors found.
+
+The FEC download links redirect to an Amazon government-cloud storage host (s3-us-gov-west-1). s3.amazonaws.com is on the refused list; this is a different host holding the FEC own files, and it did not refuse.
+
+Optional: "Much self-funding arrives as loans" understates it: $333 million of $374 million was loans.
