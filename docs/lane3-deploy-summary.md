@@ -1,0 +1,47 @@
+# What deploying current `master` would change
+
+December 24, 2026. Compares `79856ad` ("the live site's source as of 2026-11-17") with `master` at `9beec22`. The live site itself was not opened, so anything else put there after November 17 without being committed would also be lost.
+
+## Lost unless you act first
+
+**`humanoid-robot-platforms-compared-2026`** is on the live site but not in the repository. Its page would stop existing. Lane 1's branch holds a backup of the built page, not its source. Commit the article, or decide to drop it, before deploying. See also `lane3-review-humanoid.md` (six errors) and `lane3-humanoid-corrected-copy.md`.
+
+## Posts
+
+| | Count |
+| --- | --- |
+| Posts in the baseline | 341 |
+| Existing posts that stay live (154 edited, 6 unchanged) | 160 |
+| New posts | 21 |
+| **Live after deploy** | **181** |
+| Withdrawn: the URL shows a notice with the reason, is left out of listings and is marked noindex | 47 |
+| Redirected (301): 132 merged duplicates and 2 others, into 22 live posts | 134 |
+
+Redirects are in `firebase.json`; all their destinations are live posts. Withdrawals and their evidence are in `fact-check-log.md`. Nothing on pull request 6 is included, since it is not merged.
+
+## Largest corrections (what the live site says now, then what it would say)
+
+**Conclusion reversed or gone**
+- Trade pay: electricians out-earn biology majors by $12,800 (modeled) → biology graduates out-earn electricians by about $10,900.
+- School buses: average age fell to 8.3 years → it rose to 8.5.
+- Soft drinks: prices trailed pay (the series used was beer) → they rose faster.
+- Car insurance: still rising in 2026 → prices fell.
+- Freight rail: yard dwell rose about 4.7 hours by 2019 → it fell from 2017 to 2019.
+- Police and fire pensions: a 30-point funding gap with teacher plans → no such gap.
+- Jail and property crime: jail recovery lagged → 87% of 2019 against 85%.
+
+**Numbers far off**
+- Services taxed by the middle state: 40 → 63.
+- U.S. strike days per 1,000 employees, 2024: 12 → 21.
+- Cement emissions index for 2023 (1990 = 100): 214 → 315.
+- Institutional share of single-family rentals, nationally: 10.7% → about 3%.
+- Amazon 2025 capital spending: $104B → $132B.
+- U.S. share of source plasma: 68% → removed, no source.
+- Foreign aid since 1946: $3.76 trillion, without South Vietnam → $3.92 trillion.
+
+Sixty-six headlines have different figures. Some are newer data rather than errors; each post's own note says which changes were corrections.
+
+## Other effects
+
+- The charts were rebuilt around current posts: 149 visualization files removed, 23 added, 140 changed.
+- Publishing is `npm run deploy:firebase`. Merging does not publish.
