@@ -36,7 +36,7 @@ test("Colorado River: Window stays reachable on every panel and says what it dri
 
 test("Card delinquency: Range is hidden on the products panel", () => {
   const src = read("CreditCard90DayDelinquencyVersusRevolvingBalances2026Dashboard.tsx");
-  assertGated(src, 'view !== "products" && (', 'aria-label="Time range"', "Delinquency Range");
+  assertGated(src, 'view !== "products" && (', 'ml-auto flex items-center gap-2', "Delinquency Range");
 });
 
 test("Card APR: APR series shows on the path panel only", () => {
