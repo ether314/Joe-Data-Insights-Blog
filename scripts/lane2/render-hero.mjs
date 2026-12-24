@@ -43,6 +43,13 @@ const wildfireData = await load("wildfire");
 const interestData = await load("interest");
 const co2Data = await load("co2");
 const populationData = await load("population");
+const saltLakeData = await load("salt-lake");
+const screeningsData = await load("screenings");
+const refundsData = await load("refunds");
+const corpData = await load("corporate-tax");
+const wealthData = await load("wealth");
+const campaignData = await load("campaign-money");
+const ordersData = await load("executive-orders");
 const driverData = await load("drivers");
 const ecommerceData = await load("ecommerce");
 const homeSizeData = await load("home-size");
@@ -462,7 +469,122 @@ const populationHero = () => {
   return frame("U.S. Growth Hits a Record Low", "Population change by source, years to July 1", [["Births minus deaths", BLUE], ["Net international migration", ORANGE]], body);
 };
 
+const saltLakeHero = () => {
+  const rows = saltLakeData.ANNUAL;
+  const [first, last] = [rows[0].year, rows.at(-1).year];
+  const x = (year) => LEFT + ((year - first) / (last - first)) * WIDTH;
+  const y = (v) => BOTTOM - ((v - 4186) / 28) * (BOTTOM - TOP - 20);
+  const line = (key, color) => `<polyline points="${rows.map((r) => `${x(r.year)},${y(r[key])}`).join(" ")}" fill="none" stroke="${color}" stroke-width="5" stroke-linejoin="round"/>`;
+  const healthy = `<line x1="${LEFT}" y1="${y(saltLakeData.PLAN.healthyLow)}" x2="${LEFT + WIDTH}" y2="${y(saltLakeData.PLAN.healthyLow)}" stroke="${MUTED}" stroke-width="2" stroke-dasharray="10 10"/>`;
+  const body = healthy + line("high", BLUE) + line("low", ORANGE) + text(LEFT + 36, BOTTOM + 44, String(first), 24, MUTED) + text(LEFT + WIDTH - 36, BOTTOM + 44, String(last), 24, MUTED);
+  return frame("Great Salt Lake Near Its Record Low", "Water level each year, feet above sea level; dashed line is the healthy minimum", [["Highest", BLUE], ["Lowest", ORANGE]], body);
+};
+
+const screeningsHero = () => {
+  const last = screeningsData.DAYS.at(-1)[0];
+  const sum = (y, m) => screeningsData.DAYS.filter(([d]) => d.startsWith(`${y}-${m}`) && d.slice(5) <= last.slice(5)).reduce((s, [, v]) => s + v, 0);
+  const months = Array.from({ length: 12 }, (_, i) => String(i + 1).padStart(2, "0"));
+  const rows = months.map((m) => 100 * (sum(2026, m) / sum(2025, m) - 1));
+  const zero = TOP + 130;
+  const slot = WIDTH / 12;
+  const scale = (BOTTOM - zero - 10) / 5;
+  const names = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  const bars = rows.map((v, i) => `<rect x="${LEFT + i * slot + 10}" y="${v >= 0 ? zero - v * scale : zero}" width="${slot - 20}" height="${Math.max(Math.abs(v) * scale, 3)}" fill="${v < 0 ? ORANGE : BLUE}"/>` + text(LEFT + i * slot + slot / 2, BOTTOM + 44, names[i], 24, MUTED)).join("");
+  const body = bars + `<line x1="${LEFT}" y1="${zero}" x2="${LEFT + WIDTH}" y2="${zero}" stroke="${MUTED}" stroke-width="2"/>`;
+  return frame("Airport Screenings Slip in 2026", "Change from the same dates of 2025, by month; December to the 22nd", [["Up", BLUE], ["Down", ORANGE]], body);
+};
+
+const refundsHero = () => {
+  const price = new Map(refundsData.PRICES);
+  const rows = refundsData.WEEKS.filter((w) => w.season === "autumn");
+  const last = rows.at(-1);
+  const years = Array.from({ length: last.year - rows[0].year + 1 }, (_, i) => rows[0].year + i);
+  const x = (year) => LEFT + ((year - years[0]) / (years.length - 1)) * WIDTH;
+  const y = (v) => BOTTOM - ((v - 2000) / 2100) * (BOTTOM - TOP);
+  const line = (value, color) => `<polyline fill="none" stroke="${color}" stroke-width="7" points="${rows.map((w) => `${x(w.year)},${y(value(w))}`).join(" ")}"/>`;
+  const body =
+    line((w) => (w.average * price.get(last.year)) / price.get(w.year), ORANGE) +
+    line((w) => w.average, BLUE) +
+    years.filter((yr) => yr % 2 === 0).map((yr) => text(x(yr), BOTTOM + 44, String(yr), 24, MUTED)).join("");
+  return frame("Tax Refunds Jumped in 2026", "Average federal refund, autumn of each year (none for 2017)", [["As paid", BLUE], [`In ${last.year} dollars`, ORANGE]], body);
+};
+
+const corporateTaxHero = () => {
+  const rows = corpData.YEARS;
+  const slot = WIDTH / rows.length;
+  const top = 600;
+  const bars = rows.map((r, i) => {
+    const h = (r.net / top) * (BOTTOM - TOP);
+    const x = LEFT + i * slot + 10;
+    const marked = r.fy >= 2025;
+    const label = marked ? text(x + (slot - 20) / 2, BOTTOM - h - 14, `$${Math.round(r.net)}B`, 28, "#ffffff") : "";
+    return `<rect x="${x}" y="${BOTTOM - h}" width="${slot - 20}" height="${h}" fill="${r.fy === 2026 ? ORANGE : BLUE}"/>${label}`;
+  }).join("");
+  const labels = rows.map((r, i) => text(LEFT + i * slot + slot / 2, BOTTOM + 44, String(r.fy), 24, MUTED)).join("");
+  return frame("Corporate Tax Receipts Fell", "Federal corporate income tax after refunds, by fiscal year", [["2015–2025", BLUE], ["2026", ORANGE]], bars + labels);
+};
+
+const wealthHero = () => {
+  const q = wealthData.QUARTERS.at(-1);
+  // Two bars on the same groups: how many households, and how much of the wealth.
+  const groups = [
+    { name: "Top 10%", households: 10, wealth: q.wealth[0] + q.wealth[1], color: ORANGE },
+    { name: "Next 40%", households: 40, wealth: q.wealth[2], color: BLUE },
+    { name: "Bottom 50%", households: 50, wealth: q.wealth[3], color: MUTED },
+  ];
+  const height = 120;
+  const bar = (key, y, title) => {
+    let x = LEFT;
+    const parts = groups.map((g) => {
+      const w = (g[key] / 100) * WIDTH;
+      const label = w > 60 ? text(x + w / 2, y + height / 2 + 12, `${Math.round(g[key])}%`, w > 150 ? 40 : 30, "#ffffff") : "";
+      const out = `<rect x="${x}" y="${y}" width="${w - 4}" height="${height}" fill="${g.color}"/>${label}`;
+      x += w;
+      return out;
+    }).join("");
+    return text(LEFT + WIDTH / 2, y - 22, title, 30, MUTED) + parts;
+  };
+  const body = bar("households", TOP + 50, "Share of households") + bar("wealth", TOP + 270, "Share of net worth");
+  return frame("Two-Thirds for the Top Tenth", "U.S. household wealth by group, third quarter of 2026", groups.map((g) => [g.name, g.color]), body);
+};
+
+const campaignHero = () => {
+  const rows = campaignData.CYCLES;
+  const slot = WIDTH / rows.length;
+  const top = 2800;
+  const bars = rows.map((r, i) => {
+    const x = LEFT + i * slot + 8;
+    const all = (r.receipts / r.price / top) * (BOTTOM - TOP);
+    const own = (r.own / r.price / top) * (BOTTOM - TOP);
+    const label = i % 2 === 0 ? text(LEFT + i * slot + slot / 2, BOTTOM + 44, String(r.year), 24, MUTED) : "";
+    return `<rect x="${x}" y="${BOTTOM - all}" width="${slot - 16}" height="${all - own}" fill="${BLUE}"/><rect x="${x}" y="${BOTTOM - all + (all - own)}" width="${slot - 16}" height="${own}" fill="${ORANGE}"/>${label}`;
+  }).join("");
+  return frame("More of It Their Own", "Money reported by House candidates per election cycle, adjusted for inflation", [["All other receipts", BLUE], ["Candidates' own", ORANGE]], bars);
+};
+
+const ordersHero = () => {
+  const rows = ordersData.CURVE;
+  const now = ordersData.TERMS.at(-1);
+  const x = (day) => LEFT + (day / 1462) * (WIDTH - 150);
+  const y = (n) => BOTTOM - (n / 320) * (BOTTOM - TOP);
+  const lines = ordersData.TERMS.map((t) => {
+    const points = rows.filter((r) => r[`t${t.start}`] !== undefined).map((r) => `${x(r.day)},${y(r[`t${t.start}`])}`).join(" ");
+    const current = t === now;
+    return `<polyline points="${points}" fill="none" stroke="${current ? ORANGE : BLUE}" stroke-width="${current ? 8 : 3}" opacity="${current ? 1 : 0.6}"/>`;
+  }).join("");
+  const end = text(x(ordersData.WINDOW_DAYS) + 62, y(now.total) + 10, String(now.total), 36, ORANGE);
+  const years = [1, 2, 3, 4].map((n) => text(x(n * 365 - 182), BOTTOM + 44, `Year ${n}`, 24, MUTED)).join("");
+  return frame("A Fast Start, Then a Slowdown", "Executive orders signed, running total by day of each presidential term since 1997", [["Term that began in 2025", ORANGE], ["Earlier terms", BLUE]], lines + end + years);
+};
+
 const HEROES = {
+  "politics-executive-orders-slowed-sharply-in-2026": ordersHero,
+  "politics-candidates-own-money-hit-a-high-in-2026-house-races": campaignHero,
+  "economics-richest-10-percent-hold-two-thirds-of-us-household-wealth": wealthHero,
+  "finance-corporate-tax-receipts-fell-16-percent-in-fiscal-2026": corporateTaxHero,
+  "finance-average-tax-refund-rose-in-2026-still-buys-less-than-2015": refundsHero,
+  "economics-us-airport-screenings-fell-in-2026-first-drop-since-2020": screeningsHero,
+  "global-systems-great-salt-lake-fell-within-a-foot-of-record-low-in-2026": saltLakeHero,
   "economics-us-population-grew-record-low-as-net-migration-turned-negative": populationHero,
   "global-systems-carbon-dioxide-rising-nearly-three-times-as-fast-as-1960s": co2Hero,
   "finance-interest-on-us-debt-topped-one-trillion-in-fiscal-2026": interestHero,

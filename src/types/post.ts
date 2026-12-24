@@ -197,6 +197,7 @@ export interface Post {
     | "pit-homelessness-versus-rental-vacancy-in-large-cocs-2026"
     | "world-currency-pegs"
     | "us-foreign-aid-obligations-fy1946-fy2025"
+    | "humanoid-robot-platforms-compared-2026"
     // Lane 2 charts are registered in components/visualizations/lane2/registry.tsx
     | `l2-${string}`;
   /** Canvas-style posts: viz is the page body, minimal prose */
