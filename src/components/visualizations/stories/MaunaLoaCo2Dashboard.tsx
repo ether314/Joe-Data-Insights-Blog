@@ -52,7 +52,7 @@ function Spiral({ index, ring }: { index: number; ring: number | null }) {
       {MONTH_NAMES.map((name, i) => {
         const angle = (i / 12) * 2 * Math.PI;
         return (
-          <text key={name} x={270 * Math.sin(angle)} y={-270 * Math.cos(angle) + 5} textAnchor="middle" fontSize="15" fill="#cbd5e1">
+          <text key={name} x={270 * Math.sin(angle)} y={-270 * Math.cos(angle) + 5} textAnchor="middle" fill="#cbd5e1" className="text-[22px] sm:text-[15px]">
             {name.slice(0, 3)}
           </text>
         );
@@ -74,7 +74,7 @@ function Spiral({ index, ring }: { index: number; ring: number | null }) {
       {ring === null ? null : <circle data-testid="ring" r={radius(ring)} fill="none" stroke="#ffffff" strokeWidth="1.5" strokeDasharray="5 5" />}
       {/* Above the loops, with a dark edge, so the levels stay readable where lines cross them. */}
       {RINGS.map((level) => (
-        <text key={level} y={-radius(level) + 4} textAnchor="middle" fontSize="13" fill="#e2e8f0" stroke="#070d1f" strokeWidth="4" paintOrder="stroke">
+        <text key={level} y={-radius(level) + 4} textAnchor="middle" className="text-[20px] sm:text-[13px]" fill="#e2e8f0" stroke="#070d1f" strokeWidth="4" paintOrder="stroke">
           {level} ppm
         </text>
       ))}
@@ -103,11 +103,11 @@ function Season({ index }: { index: number }) {
         {[-4, -2, 0, 2, 4].map((value) => (
           <g key={value}>
             <line x1="46" x2={WIDTH - 16} y1={y(value)} y2={y(value)} stroke="#35588f" strokeOpacity={value === 0 ? 1 : 0.45} />
-            <text x="38" y={y(value) + 4} textAnchor="end" fontSize="13" fill="#94a3b8">{value > 0 ? `+${value}` : value}</text>
+            <text x="38" y={y(value) + 4} textAnchor="end" fill="#94a3b8" className="text-[22px] sm:text-[13px]">{value > 0 ? `+${value}` : value}</text>
           </g>
         ))}
         {MONTH_NAMES.map((name, i) => (
-          <text key={name} x={x(i + 1)} y={HEIGHT - 6} textAnchor="middle" fontSize="13" fill="#cbd5e1">{name.slice(0, 3)}</text>
+          <text key={name} x={x(i + 1)} y={HEIGHT - 6} textAnchor="middle" fill="#cbd5e1" className="text-[22px] sm:text-[13px]">{name.slice(0, 3)}</text>
         ))}
         {DECADES.map((d) => (
           <polyline key={d.decade} points={line(d.values.map((v, i) => [i + 1, v]))} fill="none" stroke={yearColor(d.decade + 5)} strokeWidth="2" />
@@ -119,7 +119,8 @@ function Season({ index }: { index: number }) {
         {DECADES.map((d) => (
           <li key={d.decade}>
             <span aria-hidden className="mr-1.5 inline-block h-1 w-4 align-middle" style={{ background: yearColor(d.decade + 5) }} />
-            {d.decade}s{d.decade + 9 >= LAST_YEAR ? "*" : ""}
+            {/* The first decade on the chart holds a single full year, so it is named for that year. */}
+            {d.decade < CYCLES[0].year ? CYCLES[0].year : `${d.decade}s${d.decade + 9 >= LAST_YEAR ? "*" : ""}`}
           </li>
         ))}
         <li><span aria-hidden className="mr-1.5 inline-block w-4 border-t-2 border-dashed border-white align-middle" />{year}</li>
