@@ -11,21 +11,21 @@ import { auditVizInteractions } from "./lib/viz-interaction-qa.mjs";
 import {
   HEADLINE,
   COUNTRIES,
-  WORLD_MINE_2024,
-  WORLD_REFINE_2024,
-  mineShare2024,
-  refineShare2024,
+  WORLD_MINE_2025,
+  WORLD_REFINE_2025,
+  mineShare2025,
+  refineShare2025,
 } from "../src/data/copper-mine-vs-refinery-geography-2026-data.ts";
 
 assert.ok(HEADLINE.chinaRefineSharePct > 40);
 assert.ok(HEADLINE.chinaMineSharePct < 12);
 assert.ok(HEADLINE.chinaRefineOverMineRatio > 4);
-assert.equal(WORLD_MINE_2024, 23_000);
-assert.equal(WORLD_REFINE_2024, 27_000);
+assert.equal(WORLD_MINE_2025, 23_000);
+assert.equal(WORLD_REFINE_2025, 29_000);
 const china = COUNTRIES.find((c) => c.iso === "CN");
 assert.ok(china);
-assert.equal(china.refine2024Kt, 12_000);
-assert.ok(refineShare2024(china) > mineShare2024(china) * 4);
+assert.equal(china.refine2025Kt, 14_000);
+assert.ok(refineShare2025(china) > mineShare2025(china) * 4);
 
 const root = process.cwd();
 const slug = "copper-mine-vs-refinery-geography-2026";

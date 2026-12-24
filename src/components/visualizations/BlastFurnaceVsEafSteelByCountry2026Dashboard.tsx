@@ -15,8 +15,8 @@ type Panel = {
 };
 
 const PANELS: Panel[] = [
-  { label: "Route mix", title: "Share of crude steel by process, 2023, %", kind: "hbar", data: COUNTRIES, category: "country", unit: "%", series: [["Oxygen", "#f59e0b"], ["Electric", "#2563eb"]] },
-  { label: "Output", title: "Crude steel, million metric tons, 2023", kind: "hbar", data: COUNTRIES, category: "country", unit: "", series: [["crude", "#0d9488"]] },
+  { label: "Route mix", title: "Share of crude steel by process, 2025, %", kind: "hbar", data: COUNTRIES, category: "country", unit: "%", series: [["Oxygen", "#f59e0b"], ["Electric", "#2563eb"]] },
+  { label: "Output", title: "Crude steel, million metric tons, 2025", kind: "hbar", data: COUNTRIES, category: "country", unit: "", series: [["crude", "#0d9488"]] },
 ];
 
 const TICK = { fontSize: 11, fill: "#64748b" };

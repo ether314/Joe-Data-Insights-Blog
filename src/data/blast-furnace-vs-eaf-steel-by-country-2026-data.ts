@@ -1,93 +1,93 @@
 /**
- * Steel routes. Built December 23, 2026 from worldsteel figures.
+ * Steel routes. Built December 24, 2026 from worldsteel figures.
  */
 
 export const COUNTRIES = [
   {
     "country": "China",
-    "crude": 1019.1,
-    "Oxygen": 90.1,
-    "Electric": 9.9
+    "crude": 960.8,
+    "Oxygen": 89.4,
+    "Electric": 10.6
   },
   {
     "country": "India",
-    "crude": 140.8,
-    "Oxygen": 43.6,
-    "Electric": 56.4
-  },
-  {
-    "country": "Japan",
-    "crude": 87.0,
-    "Oxygen": 73.8,
-    "Electric": 26.2
+    "crude": 164.9,
+    "Oxygen": 42.3,
+    "Electric": 57.7
   },
   {
     "country": "United States",
-    "crude": 81.4,
-    "Oxygen": 31.7,
-    "Electric": 68.3
+    "crude": 81.9,
+    "Oxygen": 28.7,
+    "Electric": 71.3
+  },
+  {
+    "country": "Japan",
+    "crude": 80.7,
+    "Oxygen": 74.2,
+    "Electric": 25.8
   },
   {
     "country": "Russia",
-    "crude": 76.0,
-    "Oxygen": 65.1,
-    "Electric": 32.0
+    "crude": 67.9,
+    "Oxygen": 64.9,
+    "Electric": 33.0
   },
   {
     "country": "South Korea",
-    "crude": 66.7,
-    "Oxygen": 70.5,
-    "Electric": 29.5
-  },
-  {
-    "country": "Germany",
-    "crude": 35.4,
-    "Oxygen": 72.3,
-    "Electric": 27.7
+    "crude": 62.2,
+    "Oxygen": 73.0,
+    "Electric": 27.0
   },
   {
     "country": "T\u00fcrkiye",
-    "crude": 33.7,
-    "Oxygen": 28.4,
-    "Electric": 71.6
+    "crude": 38.1,
+    "Oxygen": 27.8,
+    "Electric": 72.2
+  },
+  {
+    "country": "Germany",
+    "crude": 34.1,
+    "Oxygen": 69.4,
+    "Electric": 30.6
   },
   {
     "country": "Brazil",
-    "crude": 31.8,
-    "Oxygen": 76.2,
-    "Electric": 22.5
+    "crude": 33.4,
+    "Oxygen": 76.0,
+    "Electric": 22.9
   },
   {
     "country": "Iran",
-    "crude": 31.0,
-    "Oxygen": 7.9,
-    "Electric": 92.1
+    "crude": 32.0,
+    "Oxygen": 8.1,
+    "Electric": 91.9
   },
   {
     "country": "Italy",
-    "crude": 21.1,
-    "Oxygen": 14.2,
-    "Electric": 85.8
+    "crude": 20.7,
+    "Oxygen": 9.9,
+    "Electric": 90.1
   },
   {
     "country": "Taiwan",
-    "crude": 19.1,
-    "Oxygen": 59.2,
-    "Electric": 40.8
+    "crude": 17.2,
+    "Oxygen": 60.3,
+    "Electric": 39.7
   },
   {
     "country": "Mexico",
-    "crude": 16.2,
-    "Oxygen": 6.6,
-    "Electric": 93.4
+    "crude": 13.5,
+    "Oxygen": 4.1,
+    "Electric": 95.9
   },
   {
     "country": "France",
-    "crude": 10.0,
-    "Oxygen": 59.2,
-    "Electric": 40.8
+    "crude": 9.9,
+    "Oxygen": 63.6,
+    "Electric": 36.4
   }
 ];
 
 export const SOURCE_NOTE =
-  "Source: World Steel Association, World Steel in Figures 2024. Data for 2023.";
+  "Source: World Steel Association, World Steel in Figures 2026. Data for 2025.";

@@ -6025,19 +6025,19 @@ Surface Transportation Board, [Class I railroad employment data](https://www.stb
     title:
       "Charted: China Makes Most of Its Steel With Oxygen Converters, the US With Electric Furnaces",
     excerpt:
-      "Oxygen converters made 90.1% of China's steel in 2023, against 31.7% in the United States and 71.1% worldwide.",
+      "Oxygen converters made 89.4% of China's steel in 2025, against 28.7% in the United States and 69.4% worldwide.",
     category: "Industry",
     themeId: "heavy-materials-carbon",
     imageUrl:
-      "/images/industry-blast-furnace-vs-eaf-steel-by-country-2026-v2-hero.png",
+      "/images/industry-blast-furnace-vs-eaf-steel-by-country-2026-v3-hero.png",
     imageAlt:
       "Bar chart of the oxygen converter share of steelmaking by country",
     publishedAt: "2026-08-23T12:00:00Z",
-    updatedAt: "2026-12-23T00:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "blast-furnace-vs-eaf-steel-by-country-2026",
     layout: "default",
-    content: `China made **90.1%** of its steel in oxygen converters in 2023. The United States made **68.3%** of its steel in electric furnaces. Worldwide, oxygen converters accounted for 71.1% and electric furnaces for 28.6%, out of 1,892 million metric tons.
+    content: `China made **89.4%** of its steel in oxygen converters in 2025. The United States made **71.3%** of its steel in electric furnaces. Across the countries in the association’s table, which cover almost all world output, oxygen converters accounted for 69.4% and electric furnaces for 30.3%, out of 1,849 million metric tons.
 
 Oxygen converters are fed mainly with iron from blast furnaces, so the oxygen share is a close stand-in for the blast furnace route. It is not a direct measurement of it. Electric furnaces melt scrap, directly reduced iron or both.
 
@@ -6045,22 +6045,22 @@ Oxygen converters are fed mainly with iron from blast furnaces, so the oxygen sh
 
 | Country | Crude steel, million metric tons | Oxygen converter | Electric furnace |
 | --- | ---: | ---: | ---: |
-| China | 1,019.1 | 90.1% | 9.9% |
-| India | 140.8 | 43.6% | 56.4% |
-| Japan | 87.0 | 73.8% | 26.2% |
-| United States | 81.4 | 31.7% | 68.3% |
-| Russia | 76.0 | 65.1% | 32.0% |
-| South Korea | 66.7 | 70.5% | 29.5% |
-| Germany | 35.4 | 72.3% | 27.7% |
-| Türkiye | 33.7 | 28.4% | 71.6% |
-| Brazil | 31.8 | 76.2% | 22.5% |
-| Iran | 31.0 | 7.9% | 92.1% |
-| Italy | 21.1 | 14.2% | 85.8% |
-| Taiwan | 19.1 | 59.2% | 40.8% |
-| Mexico | 16.2 | 6.6% | 93.4% |
-| France | 10.0 | 59.2% | 40.8% |
+| China | 960.8 | 89.4% | 10.6% |
+| India | 164.9 | 42.3% | 57.7% |
+| United States | 81.9 | 28.7% | 71.3% |
+| Japan | 80.7 | 74.2% | 25.8% |
+| Russia | 67.9 | 64.9% | 33.0% |
+| South Korea | 62.2 | 73.0% | 27.0% |
+| Türkiye | 38.1 | 27.8% | 72.2% |
+| Germany | 34.1 | 69.4% | 30.6% |
+| Brazil | 33.4 | 76.0% | 22.9% |
+| Iran | 32.0 | 8.1% | 91.9% |
+| Italy | 20.7 | 9.9% | 90.1% |
+| Taiwan | 17.2 | 60.3% | 39.7% |
+| Mexico | 13.5 | 4.1% | 95.9% |
+| France | 9.9 | 63.6% | 36.4% |
 
-Russia and Brazil also report small amounts from other processes, so their two columns add to less than 100%. For the 27 countries of the European Union together, the split was 55.2% oxygen and 44.8% electric.
+Russia and Brazil also report small amounts from other processes, so their two columns add to less than 100%. China’s figures are estimates, as are those for the United States, Russia, France, Italy and Iran. For the 27 countries of the European Union together, the split was 54.2% oxygen and 45.8% electric.
 
 ## Why the route matters
 
@@ -6068,11 +6068,11 @@ The blast furnace route uses coal to turn ore into iron and generally emits much
 
 ## The global mix does change
 
-The oxygen converter share was 74.3% in 2015, according to the same association's statistical yearbook, compared with 71.1% in 2023.
+The oxygen converter share was 74.3% in 2015, according to the same association's statistical yearbook, compared with 69.4% in 2025.
 
 ## Sources
 
-World Steel Association, [World Steel in Figures 2024](https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2024.pdf) and [Steel Statistical Yearbook 2017](https://worldsteel.org/wp-content/uploads/Steel-Statistical-Yearbook-2017.pdf).
+World Steel Association, [World Steel in Figures 2026](https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2026.pdf) and [Steel Statistical Yearbook 2017](https://worldsteel.org/wp-content/uploads/Steel-Statistical-Yearbook-2017.pdf).
 
 **Corrected December 23, 2026:** the chart in an earlier version showed wrong shares for India, Mexico and Iran, included Vietnam, for which the source gives no split, and showed an emissions series with no source. The article also said the global share had held at 70 to 72% since 2010, which was wrong. These have been corrected or removed.`,
   },
@@ -9412,87 +9412,86 @@ Japan Ship Exporters' Association, [current status of the shipbuilding industry,
     id: "copper-mine-vs-refinery-geography-2026",
     slug: "copper-mine-vs-refinery-geography-2026",
     title:
-      "Charted: China Refines 44% of World Copper — and Mines Only 8%",
+      "Charted: China Refines 48% of World Copper — and Mines Only 8%",
     excerpt:
-      "USGS: in 2024 China refined about 44% of the world’s copper but mined only about 8%. Chile digs 23% of mine tons but refines 7%.",
-    content: `Copper headlines usually start with **Chile**, the **DRC**, or a COMEX spike. Those are mine and price stories. The U.S. Geological Survey’s Mineral Commodity Summaries 2025 tells a different geography story once you put **mine production** next to **refinery production**. In **2024**, the world mined about **23 million metric tons** of copper (copper content) and refined about **27 million tons**. **China** accounted for roughly **1.8 Mt** of mine output — about **8%** of the dug total — and **12 Mt** of refined metal — about **44%** of the refined total. China’s refine share is roughly **5.7×** its mine share.
+      "USGS: in 2025 China refined about 48% of the world’s copper but mined only about 8%. Chile digs 23% of mine tons but refines 6%.",
+    content: `Copper headlines usually start with **Chile**, the **DRC**, or a COMEX spike. Those are mine and price stories. The U.S. Geological Survey’s Mineral Commodity Summaries 2026 shows a different geography once you put **mine production** next to **refinery production**. In **2025**, the world mined about **23 million metric tons** of copper (copper content) and refined about **29 million**. **China** accounted for roughly **1.8 million** of mine output, about **8%** of the total, and **14 million** of refined metal, about **48%**. China’s refining share is roughly **6 times** its mining share.
 
-That gap is the core answer to the question this post asks: **who digs copper versus who refines it?** The interactive dashboard above maps dumbbells of mine vs refine shares, percentage-point gaps, a scatter of the two axes, and US refined-import sources. Pair it with our [natural graphite mine concentration](/blog/natural-graphite-mine-concentration-2024) piece — a one-country *mine* monopoly — and with [phosphate fertilizer export dependence](/blog/phosphate-fertilizer-export-dependence-2026), where the binding constraint is often processed product trade rather than rock alone. Copper’s chokepoint sits in the **smelter–refinery layer**.
+That gap answers the question this post asks: **who digs copper and who refines it?** The dashboard above compares mine and refinery shares, the gaps between them and U.S. refined copper import sources. Pair it with our [natural graphite mine concentration](/blog/natural-graphite-mine-concentration-2024) post and with [phosphate fertilizer export dependence](/blog/phosphate-fertilizer-export-dependence-2026). Copper’s chokepoint sits in the **smelter and refinery layer**.
 
 ## The dig-versus-refine split, in one table
 
-| Country (2024e, USGS) | Mine (kt) | Mine share | Refine (kt) | Refine share | Gap (pp) |
+| Country (2025, USGS estimates) | Mine (thousand t) | Mine share | Refinery (thousand t) | Refinery share | Gap (points) |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| China | 1,800 | ~7.8% | 12,000 | ~44.4% | **+36.6** |
-| Chile | 5,300 | ~23.0% | 1,900 | ~7.0% | −16.0 |
-| Congo (Kinshasa) | 3,300 | ~14.3% | 2,500 | ~9.3% | −5.1 |
-| Peru | 2,600 | ~11.3% | 390 | ~1.4% | −9.9 |
-| Japan | 0 | 0% | 1,600 | ~5.9% | +5.9 |
-| United States | 1,100 | ~4.8% | 890 | ~3.3% | −1.5 |
-| World (rounded) | 23,000 | 100% | 27,000 | 100% | — |
+| China | 1,800 | 7.8% | 14,000 | 48.3% | **+40.4** |
+| Chile | 5,300 | 23.0% | 1,700 | 5.9% | −17.2 |
+| Congo (Kinshasa) | 3,200 | 13.9% | 2,800 | 9.7% | −4.3 |
+| Peru | 2,700 | 11.7% | 340 | 1.2% | −10.6 |
+| Japan | 0 | 0% | 1,400 | 4.8% | +4.8 |
+| United States | 1,000 | 4.3% | 850 | 2.9% | −1.4 |
+| World (rounded) | 23,000 | 100% | 29,000 | 100% | — |
 
-Shares use USGS rounded world totals. The refinery world total exceeds the mine total because USGS refinery figures include **secondary** (scrap) refining. That does not erase the China story: even allowing for scrap, no other country comes close to a **12 Mt** refine print while sitting under **2 Mt** of mine output.
+Shares use the USGS rounded world totals. The refinery total exceeds the mine total because USGS refinery figures include **secondary** (scrap) refining. That does not erase the China story: no other country comes close to **14 million tons** of refined output.
 
 ## Why mine maps alone mislead
 
-If you ranked countries by mine tons alone, the podium is **Chile → DRC → Peru**. Those three together mined about **11.2 Mt** in 2024 — roughly **49%** of world mine output. That is concentrated, but it is a *plural* concentration across two continents, not a single-jurisdiction monopoly like [natural graphite](/blog/natural-graphite-mine-concentration-2024)’s ~79% Chinese mine share.
+By mine output, the top three are **Chile, the DRC and Peru**. Together they mined about **11.2 million tons** in 2025, roughly **49%** of the world total. That is concentrated, but spread over two continents.
 
-Refine the same metal and the podium flips. **China alone** prints **~44%** of world refined copper. Add the DRC and Chile and the top three refine share rises toward **~61%**. Japan, South Korea, and Germany appear on the refine list with **zero** domestic mine tons in the USGS table — pure concentrate (and scrap) import hubs. Peru’s asymmetry is almost as stark as China’s, mirrored: **~11%** of mines, **~1.4%** of refining. The metal leaves the Andes as concentrate; cathode and rod stories happen elsewhere.
+Refine the same metal and the ranking changes. **China alone** produced about **48%** of the world’s refined copper. Add the DRC and Chile and the top three reach about **64%**. Japan, South Korea and Germany appear on the refining list with **no** mine output in the USGS table: they refine imported concentrate and scrap. Peru is the mirror image of China, with about **12%** of mining and about **1%** of refining.
 
-Policy debates that cite “critical copper” while pointing only at Chilean pits or Congolese expansions are therefore incomplete. **Concentrate trade and Asian smelting capacity** are the valves that convert dug copper into usable metal for wire rod, brass mills, and EV windings.
+A policy debate that points only at Chilean pits or Congolese expansions is therefore incomplete. **Concentrate trade and Asian smelting capacity** decide how mined copper becomes usable metal.
 
-## What moved from 2023 to 2024
+## What moved from 2024 to 2025
 
-World mine output edged up from about **22.6 Mt** to **23.0 Mt**. The interesting motion is country-level:
+World mine output was flat at about **23.0 million tons**. The changes were underneath:
 
-- **DRC** jumped from **2.93 Mt** to **3.30 Mt** (+370 kt) — the largest absolute mine gain among large producers.
-- **Indonesia** rose from **0.91 Mt** to **1.10 Mt**, with refine output also climbing (**225 → 350 kt**), consistent with a policy push to keep more metal onshore.
-- **Chile** held the mine lead (**5.25 → 5.30 Mt**) while refine output slipped (**2.08 → 1.90 Mt**).
-- **China’s** mine estimate was roughly flat (**1.82 → 1.80 Mt**); refine held at **12.0 Mt**.
-- **Mexico’s** refine print fell sharply (**509 → 350 kt**) against stable mine tons — a reminder that midstream capacity can move faster than pits.
-
-The dashboard’s gap view sorts countries by refine-share minus mine-share. China’s **+37 pp** lead is not a rounding artifact. Chile’s **−16 pp** and Peru’s **−10 pp** are the mine-heavy mirrors. Those gaps are the shareable geometry: **same metal, two maps**.
+- **China’s** refinery output rose from **12.4 to 14.0 million tons**, while the world total rose from 27.6 to 29.0 million.
+- **Russia** mined more (**1.02 to 1.30 million tons**), the largest gain in the table, followed by the **DRC** (**2.99 to 3.20 million**).
+- **Indonesia’s** mine output fell from **1.01 million to 710,000 tons**, while its refining rose from 349,000 to 400,000.
+- **Chile** kept the mining lead, but both its mine output (**5.51 to 5.30 million**) and its refining (**1.94 to 1.70 million**) slipped.
 
 ## Reserves are not the chokepoint
 
-USGS world copper reserves total about **980 Mt**. Chile holds roughly **190 Mt** (~19%), Peru and Australia about **100 Mt** each, the DRC and Russia about **80 Mt** each. China holds about **41 Mt** — under **5%** of reserves — while refining **~44%** of annual metal. Reserve geography and refine geography barely rhyme.
+USGS puts world copper reserves at about **980 million tons**. Chile holds roughly **180 million** (18%), Australia **100 million**, Peru **85 million**, and the DRC and Russia **80 million** each. China holds about **41 million**, about **4%**, while refining nearly half of annual metal.
 
-That mismatch matters for threat models. If your worry is “the world is running out of copper in the ground,” the reserve table says otherwise relative to annual mine rates. If your worry is “usable cathode depends on a narrow set of smelting and refining jurisdictions — especially China — plus seaborne concentrate logistics,” the production table agrees. Reserves are options. **Operating smelters and refineries are capacity.**
+If the worry is running out of copper in the ground, reserves are large relative to annual mining. If the worry is that usable metal depends on a few refining countries, above all China, the production table supports it.
 
 ## Who is exposed: the United States
 
-The United States mined about **1.1 Mt** and refined about **0.89 Mt** in 2024. Apparent consumption of primary refined copper plus old scrap was about **1.8 Mt**. USGS puts **net import reliance at 45%** of apparent consumption — up from the low-40s in 2022–23. Refined copper import sources (2020–23 average) were **Chile 65%**, **Canada 17%**, **Mexico 9%**, **Peru 6%**, and other **3%**.
+The United States mined about **1.0 million tons** and refined about **850,000** in 2025. Apparent consumption of primary refined copper and old scrap was about **2.2 million tons**, and USGS puts **net import reliance at 57%**, up from 45% in 2024. Imports of refined copper rose from about 900,000 tons to **1.7 million**, and year-end stocks from 123,000 to **450,000 tons**, so consumption on this measure includes metal that went into storage. USGS reports uncertainty about tariffs as the main reason analysts gave for higher U.S. prices.
 
-Two implications follow. First, US refined imports are **Andean-heavy**, not China-heavy — a different exposure profile than battery graphite. Second, the US still sits inside a global market where **Chinese refining sets marginal midstream capacity**. A shock to Chinese smelter utilization, concentrate import demand, or scrap flows still moves LME/COMEX prices that US consumers pay, even when the shipping documents say Chile.
+U.S. refined copper import sources (2021–24) were **Chile 68%**, **Canada 16%**, **Peru 7%**, **Mexico 6%** and other **3%**. That is a very different exposure from battery graphite: direct imports come from the Americas, though Chinese refining still shapes the world market.
 
-USGS notes that US mine output slipped in 2024 on lower grades and geotechnical constraints at several operations, while the Kennecott smelter–refinery complex returned toward normal after 2023 rebuilds. Domestic midstream can move — but it does not rewrite the global **44% vs 8%** China split.
+## What would change the map
 
-## Who wins, who loses, and what would change the map
-
-**Exposed:** fabricators and OEMs that treat refined copper as a globally fungible commodity without modeling smelter bottlenecks; Andes-focused miners whose offtake depends on Asian custom smelting terms; any “friendshoring” plan that funds mines but not refining. **Relative winners under current geography:** Chinese smelters and refiners running imported concentrate and scrap; Japan/Korea/Germany custom-smelting hubs; DRC projects that can place both mine and refine tons on the table.
-
-**What would change the story:** sustained multi-megaton refine capacity outside China that shows up in USGS tables; Indonesian and other producer-country refine ramps that close their own gaps; scrap-collection and secondary-refine growth that reduces primary concentrate dependence; or a demand shock (construction, grid, EVs) that shrinks the call on refined metal. Announced projects matter only when they print as **kt in the MCS table**.
+Sustained new refining capacity outside China that shows up in USGS tables, faster refining growth in producer countries such as Indonesia and the DRC, or more recovery of copper from scrap would all narrow the gap. Announced projects matter once they appear as output.
 
 ## Caveats and methodology
 
-- **2024 figures are USGS estimates (e).** Minerals Yearbook revisions can move country tons and world totals; shares will shift slightly.
-- **Refinery ≠ mine.** World refine (27 Mt) exceeds world mine (23 Mt) because secondary refining is included. Do not interpret the gap as “missing mine tons.”
-- **Copper content basis.** Figures are copper content, not ore tonnage. Concentrate trade is invisible in the country mine/refine rows except through the dig–refine mismatch.
-- **World totals are rounded.** Country shares are computed against USGS rounded worlds and may not sum to 100% if every row is re-added.
-- **US import-source shares are 2020–23 averages** for refined copper — structural dependence, not a 2024 snapshot.
-- **Smelting vs electrolytic refining** are collapsed into USGS “refinery production.” Process-route detail is outside this dashboard.
+- **2025 figures are USGS estimates.** Later editions revise country totals: this edition puts China’s 2024 refinery output at 12.4 million tons, above the 12.0 million estimated a year earlier.
+- **Refinery is not mine.** World refining (29 million) exceeds world mining (23 million) partly because scrap refining is included.
+- **Copper content.** Figures are copper content, not ore tonnage.
+- **World totals are rounded**, so country shares may not add to exactly 100%.
+- **Import-source shares are a 2021–24 average**, not a 2025 snapshot.
+- **Smelting and electrolytic refining** are combined in USGS refinery production.
 
 ## The shareable takeaway
 
-In **2024**, China refined about **44%** of the world’s copper metal while mining only about **8%** of the dug tons — a **~37 percentage-point** midstream surplus. Chile still leads the mine map at **~23%** but refines only **~7%**. Copper’s chokepoint is not only who owns the pit. It is **who turns concentrate into cathode**.
+In **2025**, China refined about **48%** of the world’s copper while mining about **8%**, a gap of about **40 points**. Chile still leads mining at **23%** but refines about **6%**. Copper’s chokepoint is not only who owns the pit. It is **who turns concentrate into metal**.
+
+## Source
+
+U.S. Geological Survey, [Mineral Commodity Summaries 2026, copper](https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf).
+
+**Updated December 24, 2026:** moved from the 2025 edition (2024 data) to the 2026 edition (2025 data).
 
 Related reading: [natural graphite mine concentration](/blog/natural-graphite-mine-concentration-2024) and [phosphate fertilizer export dependence](/blog/phosphate-fertilizer-export-dependence-2026).`,
     category: "Global Systems",
     themeId: "chokepoint-commodities",
     imageUrl:
-      "/images/global-systems-copper-mine-vs-refinery-geography-2026-hero.png",
+      "/images/global-systems-copper-mine-vs-refinery-geography-2026-v2-hero.png",
     imageAlt:
-      "Dark navy data-viz of copper flowing from orange mine geography to teal refining hubs",
+      "Bar chart of 2025 copper shares: China 7.8% of mining and 48.3% of refining, Chile 23.0% and 5.9%",
     publishedAt: "2026-08-01T06:00:00Z",
     featured: true,
     visualization: "copper-mine-vs-refinery-geography-2026",
