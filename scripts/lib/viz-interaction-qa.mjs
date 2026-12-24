@@ -521,10 +521,11 @@ export async function auditVizInteractions(page, { slug, maxCharts = 4, maxButto
   const controls = root.locator(
     'button:visible, [role="tab"]:visible, [role="button"]:visible',
   );
-  const btnCount = await controls.count();
   const seen = new Set();
 
-  for (let i = 0; i < Math.min(btnCount, maxButtons); i++) {
+  // Recount on every pass: switching a view can remove controls, and waiting on a
+  // control that is gone costs a full Playwright timeout each time.
+  for (let i = 0; i < maxButtons && i < (await controls.count()); i++) {
     const btn = controls.nth(i);
     const label = ((await btn.innerText().catch(() => "")) || `control-${i}`).trim().slice(0, 60);
     if (!label || seen.has(label)) continue;
