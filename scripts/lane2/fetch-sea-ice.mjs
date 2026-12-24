@@ -47,7 +47,7 @@ for (let year = FIRST; year <= LAST; year++) {
 
 writeDataModule("src/data/lane2/sea-ice.data.ts", {
   script: "scripts/lane2/fetch-sea-ice.mjs",
-  types: `/** Extent in million square kilometres. min and max are five-day trailing averages; months are means of daily values. */
+  types: `/** Extent in million square kilometers. min and max are five-day trailing averages; months are means of daily values. */
 export type IceYear = { year: number; min: number; minDay: string; max: number; maxDay: string; months: (number | null)[] };`,
   exports: {
     RETRIEVED: { value: today() },
