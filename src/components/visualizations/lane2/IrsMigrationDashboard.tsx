@@ -145,7 +145,7 @@ export default function IrsMigrationDashboard() {
         open
         summary={`Table: largest state-to-state routes, ${HEADLINE.latestYear}`}
         head={["From", "To", "Households", "Income ($bn)"]}
-        rows={TOP_FLOWS.map((f) => [f.from, f.to, f.returns.toLocaleString("en-US"), f.agiBn])}
+        rows={TOP_FLOWS.map((f) => [f.from, f.to, f.returns.toLocaleString("en-US"), f.agiBn.toFixed(3)])}
       />
       <DataTable
         summary={`Table: every state, ${YEARS[yearIndex]}`}

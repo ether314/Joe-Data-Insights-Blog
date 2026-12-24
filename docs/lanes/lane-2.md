@@ -160,4 +160,5 @@ NODE_OPTIONS="--import $PWD/scripts/lane2/use-system-chromium.mjs" node scripts/
   unbroken order numbers).
 - Fixed (lane 3 report): laser post showed missing altitude as missing color, because two tallies
   shared the key `unknown`. When spreading two tallies into one row, assert each still adds up.
+- Store source values unrounded and round once, where shown (double rounding has slipped through twice).
 - Before each batch: merge `master` and read `docs/fact-check-log.md` (lane 3).
