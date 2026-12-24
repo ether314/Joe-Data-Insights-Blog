@@ -25,12 +25,12 @@ import {
   US_SALIENT,
   fmtKt,
   fmtPct,
-  gapPp2024,
-  mineShare2024,
-  rankedGaps2024,
-  rankedMiners2024,
-  rankedRefiners2024,
-  refineShare2024,
+  gapPp2025,
+  mineShare2025,
+  rankedGaps2025,
+  rankedMiners2025,
+  rankedRefiners2025,
+  refineShare2025,
   type CopperCountry,
 } from "@/data/copper-mine-vs-refinery-geography-2026-data";
 
@@ -125,11 +125,11 @@ function DumbbellPanel({
 }) {
   const data = useMemo(() => {
     const ranked =
-      mode === "mine" ? rankedMiners2024() : rankedRefiners2024();
+      mode === "mine" ? rankedMiners2025() : rankedRefiners2025();
     return ranked.slice(0, 12).map((c, i) => ({
       ...c,
-      minePct: mineShare2024(c),
-      refinePct: refineShare2024(c),
+      minePct: mineShare2025(c),
+      refinePct: refineShare2025(c),
       color: COLORS[i % COLORS.length],
     }));
   }, [mode, rows]);
@@ -204,12 +204,12 @@ function GapPanel({
   onSelect: (c: string) => void;
 }) {
   const data = useMemo(() => {
-    let rows = rankedGaps2024().map((c) => ({
+    let rows = rankedGaps2025().map((c) => ({
       label: c.shortLabel,
       country: c.country,
-      gap: gapPp2024(c),
-      minePct: mineShare2024(c),
-      refinePct: refineShare2024(c),
+      gap: gapPp2025(c),
+      minePct: mineShare2025(c),
+      refinePct: refineShare2025(c),
     }));
     if (sort === "refineHeavy") rows = rows.sort((a, b) => b.gap - a.gap);
     else if (sort === "mineHeavy") rows = rows.sort((a, b) => a.gap - b.gap);
@@ -297,12 +297,12 @@ function ScatterPanel({
 }) {
   const points = useMemo(
     () =>
-      COUNTRIES.filter((c) => c.mine2024Kt > 0 || c.refine2024Kt > 0).map(
+      COUNTRIES.filter((c) => c.mine2025Kt > 0 || c.refine2025Kt > 0).map(
         (c, i) => ({
           ...c,
-          x: mineShare2024(c),
-          y: refineShare2024(c),
-          z: Math.max(c.mine2024Kt, c.refine2024Kt),
+          x: mineShare2025(c),
+          y: refineShare2025(c),
+          z: Math.max(c.mine2025Kt, c.refine2025Kt),
           color: COLORS[i % COLORS.length],
         }),
       ),
@@ -351,10 +351,10 @@ function ScatterPanel({
                 <div className="rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm shadow-md">
                   <p className="font-bold text-slate-900">{row.country}</p>
                   <p className="text-slate-600">
-                    Mine {fmtPct(row.x)} · {fmtKt(row.mine2024Kt)}
+                    Mine {fmtPct(row.x)} · {fmtKt(row.mine2025Kt)}
                   </p>
                   <p className="text-slate-600">
-                    Refine {fmtPct(row.y)} · {fmtKt(row.refine2024Kt)}
+                    Refine {fmtPct(row.y)} · {fmtKt(row.refine2025Kt)}
                   </p>
                 </div>
               );
@@ -409,35 +409,35 @@ function UsPanel() {
     <div className="grid gap-6 md:grid-cols-2 min-h-[280px]">
       <div>
         <p className="mb-3 text-sm text-slate-600">
-          US mined <strong>{fmtKt(US_SALIENT.mine2024Kt)}</strong> and refined{" "}
-          <strong>{fmtKt(US_SALIENT.refine2024Kt)}</strong> in 2024e. Net import
+          US mined <strong>{fmtKt(US_SALIENT.mine2025Kt)}</strong> and refined{" "}
+          <strong>{fmtKt(US_SALIENT.refine2025Kt)}</strong> in 2025e. Net import
           reliance: <strong>{US_SALIENT.netImportReliancePct}%</strong> of apparent
-          consumption (~{fmtKt(US_SALIENT.apparentConsumption2024Kt)}).
+          consumption (~{fmtKt(US_SALIENT.apparentConsumption2025Kt)}).
         </p>
         <ul className="space-y-2 text-sm text-slate-700">
           <li>
             Mine share of world:{" "}
             <span className="font-semibold">
-              {fmtPct(mineShare2024(COUNTRIES.find((c) => c.iso === "US")!))}
+              {fmtPct(mineShare2025(COUNTRIES.find((c) => c.iso === "US")!))}
             </span>
           </li>
           <li>
             Refine share of world:{" "}
             <span className="font-semibold">
-              {fmtPct(refineShare2024(COUNTRIES.find((c) => c.iso === "US")!))}
+              {fmtPct(refineShare2025(COUNTRIES.find((c) => c.iso === "US")!))}
             </span>
           </li>
           <li>
-            COMEX avg 2024e:{" "}
+            COMEX avg 2025e:{" "}
             <span className="font-semibold">
-              ${US_SALIENT.priceComex2024Cpl / 100}/lb
+              ${US_SALIENT.priceComex2025Cpl / 100}/lb
             </span>
           </li>
         </ul>
       </div>
       <div className="h-64">
         <p className="mb-2 text-center text-xs font-semibold uppercase tracking-wide text-slate-500">
-          US refined copper import sources (2020–23 avg)
+          US refined copper import sources (2021–24 avg)
         </p>
         <ResponsiveContainer width="100%" height="90%">
           <PieChart>
@@ -493,7 +493,7 @@ export function CopperMineVsRefineryGeographyDashboard() {
           Refine share is ~{HEADLINE.chinaRefineOverMineRatio}× mine share (+
           {HEADLINE.chinaRefineMinusMinePp} pp gap). Chile digs{" "}
           {HEADLINE.chileMineSharePct}% but refines {HEADLINE.chileRefineSharePct}
-          %. USGS MCS 2025 · 2024e.
+          %. USGS MCS 2026 · 2025e.
         </p>
       </div>
 
@@ -546,7 +546,7 @@ export function CopperMineVsRefineryGeographyDashboard() {
       {tab === "split" && (
         <ChartCard
           title="Who digs vs who refines"
-          subtitle="Dumbbell of world mine share (orange) vs refine share (teal), 2024e"
+          subtitle="Dumbbell of world mine share (orange) vs refine share (teal), 2025e"
         >
           <DumbbellPanel
             rows={COUNTRIES}
