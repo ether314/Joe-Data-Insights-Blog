@@ -7,6 +7,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { chromium } from "playwright";
 import { startStaticServer, stopStaticServer } from "./lib/static-server.mjs";
+import { browserPath } from "./lib/browser-path.mjs";
 import { auditVizInteractions } from "./lib/viz-interaction-qa.mjs";
 import {
   HEADLINE,
@@ -45,7 +46,7 @@ async function main() {
   const server = await startStaticServer(outDir, port);
   const browser = await chromium.launch({
     headless: true,
-    executablePath: process.env.PW_EXECUTABLE_PATH || undefined,
+    executablePath: browserPath,
   });
   const page = await browser.newPage();
   try {

@@ -8,6 +8,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { chromium } from "playwright";
 import { startStaticServer, stopStaticServer } from "./lib/static-server.mjs";
+import { browserPath } from "./lib/browser-path.mjs";
 import { LANE2_SMOKE_POSTS } from "./lane2/smoke-posts.mjs";
 
 const root = process.cwd();
@@ -881,7 +882,7 @@ async function main() {
 
   const browser = await chromium.launch({
     headless: true,
-    executablePath: process.env.PW_EXECUTABLE_PATH || undefined,
+    executablePath: browserPath,
   });
   const page = await browser.newPage();
   // AdSense / GTM occasionally throw opaque pageerrors (e.g. "int64") unrelated to viz.

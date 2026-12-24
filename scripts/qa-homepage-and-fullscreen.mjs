@@ -8,6 +8,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { chromium } from "playwright";
 import { startStaticServerBound, stopStaticServer } from "./lib/static-server.mjs";
+import { browserPath } from "./lib/browser-path.mjs";
 import { findUnresolvedMarkdownMarkers } from "./lib/markdown-formatting-qa.mjs";
 import { auditPageScroll } from "./lib/viz-interaction-qa.mjs";
 
@@ -79,7 +80,7 @@ async function main() {
   }
 
   const browser = await chromium.launch({
-    executablePath: process.env.PW_EXECUTABLE_PATH || undefined,
+    executablePath: browserPath,
   });
   const page = await browser.newPage({ viewport: { width: 1280, height: 800 } });
 
