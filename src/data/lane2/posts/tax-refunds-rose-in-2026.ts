@@ -68,7 +68,7 @@ It is the highest autumn figure in these tables back to ${FIRST}. After adjustin
 
 ${compareTable}
 
-Almost the same number of returns arrived. Far more of them produced a refund, and each refund was larger on average.
+Almost the same number of returns arrived. Far more refunds were issued, and each was larger on average.
 
 That combination lifted the total refunded by ${billions(autumn.amount - autumn.amountBefore)}. There were ${rate.toFixed(0)} refunds for every 100 returns received, up from ${rateBefore.toFixed(0)}.
 
@@ -104,7 +104,7 @@ The October 2020 table includes about ${millions(y2020.interestOnly!)} interest-
 
 Left in, they would put that year's average at ${dollars(y2020.published!.average)} instead of ${dollars(y2020.average)}. The 2020 count of returns also includes millions filed only to claim stimulus payments.
 
-Through late October 2021 the IRS counted ${millions(week(2021, "autumn").refunds)} refunds, well above the ${millions(autumn.refunds)} of ${LATEST}. Both were pandemic years, and a poor yardstick for an ordinary season.
+Through late October 2021 the IRS counted ${millions(week(2021, "autumn").refunds)} refunds, well above the ${millions(autumn.refunds)} of ${LATEST}. Both 2020 and 2021 were pandemic years, and a poor yardstick for an ordinary season.
 
 ## After inflation
 

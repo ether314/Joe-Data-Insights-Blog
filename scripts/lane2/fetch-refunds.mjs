@@ -120,6 +120,7 @@ const DEDUCTIONS = [
   { name: "Enhanced deduction for seniors", ...claimed(/Over ([\d.]+) million seniors have claimed the Enhanced Deduction for Seniors\s*, with an average deduction of over \$([\d,]+)/i, "seniors") },
   { name: "Overtime pay", ...claimed(/Over ([\d.]+) million filers have claimed No Tax on Overtime\s*, with an average deduction of over \$([\d,]+)/i, "overtime") },
   { name: "Tips", ...claimed(/Over ([\d.]+) million filers have claimed No Tax on Tips\s*, with an average deduction of over \$([\d,]+)/i, "tips") },
+  { name: "Car loan interest", ...claimed(/Over ([\d.]+) million filers have claimed No Tax on Car Loan Interest[^,]*, with an average deduction of over \$([\d,]+)/i, "car loans") },
 ];
 
 const advocate = await text("https://www.taxpayeradvocate.irs.gov/reports/2027-objectives-report-to-congress/filing-season-review-27");

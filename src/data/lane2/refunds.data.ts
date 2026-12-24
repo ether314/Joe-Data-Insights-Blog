@@ -7,6 +7,6 @@ export const WEEKS: FilingWeek[] = [{"year":2015,"season":"spring","date":"2015-
 
 export const PRICES: [year: number, aprilIndex: number][] = [[2015,97.094],[2016,97.993],[2017,99.725],[2018,101.766],[2019,103.36],[2020,103.838],[2021,107.553],[2022,114.688],[2023,119.886],[2024,123.289],[2025,126.163],[2026,130.672]];
 
-export const DEDUCTIONS: { name: string; filers: number; average: number }[] = [{"name":"Enhanced deduction for seniors","filers":35000000,"average":7500},{"name":"Overtime pay","filers":29000000,"average":3100},{"name":"Tips","filers":7500000,"average":7000}];
+export const DEDUCTIONS: { name: string; filers: number; average: number }[] = [{"name":"Enhanced deduction for seniors","filers":35000000,"average":7500},{"name":"Overtime pay","filers":29000000,"average":3100},{"name":"Tips","filers":7500000,"average":7000},{"name":"Car loan interest","filers":1400000,"average":1800}];
 
 export const PAYMENTS = {"paperNow":2200000,"paperBefore":8400000,"depositShare":98,"depositBefore":94};
