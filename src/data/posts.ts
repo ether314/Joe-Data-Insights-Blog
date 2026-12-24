@@ -11804,10 +11804,5 @@ A **year filter** at the top (from year, to year, and whether to include the 92 
     visualization: "humanoid-robot-platforms-compared-2026",
     format: "data-story",
     tags: ["history of humanoid robots", "humanoid robots", "robotics", "Unitree", "AgiBot", "Figure AI", "NVIDIA Jetson", "robot prices", "embodied AI", "bill of materials"],
-    keyPoints: [
-      "The dataset's 269 dated versions run from 2005 to 2026, and 217 of them (81%) were unveiled in 2024, 2025 or 2026: 38, 79 and 100 new versions a year, against 16 in all of 2005 to 2014.",
-      "Of 361 humanoid robot versions from 125 profiled makers, 91 ship to customers today; 67 are pilots, 21 are preorders, 59 are announcements, 72 are prototypes and 51 are retired.",
-      "The 62 versions with an orderable list or preorder price run from $1,149.99 to $290,000, with a median near $26.1k: $53.7k for full-size bipeds, $21.5k for wheeled bases and $14.8k for small, consumer and education models.",
-    ],
   },
 ];

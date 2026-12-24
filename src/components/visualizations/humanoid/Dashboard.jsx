@@ -148,7 +148,12 @@ function DataTable({
           {1 === g.length ? "" : "s"}
         </span>
       </div>
-      <div className="overflow-x-auto rounded-lg border border-slate-200">
+      <div
+        className="overflow-x-auto rounded-lg border border-slate-200"
+        role="group"
+        aria-label={n}
+        tabIndex={0}
+      >
         <table className="min-w-full border-collapse text-left text-sm">
           <caption className="sr-only">{n}</caption>
           <thead className="bg-slate-100 text-xs uppercase tracking-wide text-slate-600">
@@ -477,7 +482,7 @@ function MediaCard({ m: e, statusText: o, playing: a, onPlay: n }) {
             className="h-full w-full object-cover"
           />
         ) : (
-          <div className="flex h-full items-center justify-center px-4 text-center text-sm text-slate-500">
+          <div className="flex h-full items-center justify-center px-4 text-center text-sm text-slate-600">
             No openly licensed photo to show
           </div>
         )}
@@ -573,6 +578,12 @@ let INK = "#0f172a",
     B: SKY,
     W: TEAL,
     S: AMBER,
+  },
+  // Darker shades of CLASS_COLOR, so white label text on them stays readable.
+  CLASS_PILL = {
+    B: "#0369a1",
+    W: "#0f766e",
+    S: "#b45309",
   },
   CLASS_SHORT = {
     B: "Full-size",
@@ -862,7 +873,7 @@ let eV = (e) =>
     <span
       className="inline-block rounded-full px-2 py-0.5 text-xs font-medium text-white"
       style={{
-        background: CLASS_COLOR[e],
+        background: CLASS_PILL[e],
       }}
     >
       {CLASS_SHORT[e]}
