@@ -50,6 +50,8 @@ try {
 
     const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
     assert.ok(overflow <= 0, `sideways scroll of ${overflow}px at ${width}px`);
+    const hidden = await page.$$eval(".prose-content .table-scroll", (boxes) => boxes.map((b) => b.scrollWidth - b.clientWidth));
+    assert.ok(hidden.length >= 2 && hidden.every((px) => px <= 0), `tables cut off by ${hidden}px at ${width}px`);
     assert.deepEqual(errors, []);
     if (process.env.STORY_SHOTS) {
       await slider.fill("83");

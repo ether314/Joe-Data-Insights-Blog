@@ -48,9 +48,6 @@ export function smoothedPeak(cycle: Cycle): Point & { smoothed: number } {
   return known.reduce((best, p) => (p.smoothed > best.smoothed ? p : best));
 }
 
-export const highestMonth = (cycle: Cycle) =>
-  cycle.points.reduce((best, p) => (p.observed > best.observed ? p : best));
-
 /** Mean monthly count from month `from` through month `to`; null if the cycle has not got that far. */
 export function averageBetween(cycle: Cycle, from: number, to: number): number | null {
   if (to < from || lastT(cycle) < to) return null;

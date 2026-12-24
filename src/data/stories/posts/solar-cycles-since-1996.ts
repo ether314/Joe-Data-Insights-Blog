@@ -3,7 +3,6 @@ import { claim } from "../claim.ts";
 import { CYCLE_STARTS, MONTHLY, RETRIEVED, SOURCE_URL } from "../sunspots.data.ts";
 import {
   averageBetween,
-  highestMonth,
   lastT,
   longMonth,
   monthsAhead,
@@ -37,6 +36,7 @@ const swing = c25.points
 
 claim(cycles.length === 3 && c25.number === 25, "the file covers cycles 23, 24 and 25");
 claim(peak25.smoothed > peak24.smoothed && peak25.smoothed < peak23.smoothed, "cycle 25 peaked between cycles 24 and 23");
+claim(peak23.t === peak24.t && peak25.t < peak23.t, "cycle 25 peaked sooner than the two before, which took equally long");
 claim(avg25 > avg24 && avg25 < avg23, "cycle 25 has averaged between cycles 24 and 23 at the same age");
 claim(lead.ahead > lead.compared / 2, "cycle 25 was ahead of cycle 24 in most months");
 claim(offPeak > 10, "the current cycle is well off its smoothed peak");
@@ -44,8 +44,7 @@ claim(offPeak > 10, "the current cycle is well off its smoothed peak");
 const peakRows = cycles
   .map((c) => {
     const peak = smoothedPeak(c);
-    const high = highestMonth(c);
-    return `| ${c.number}${c === c25 ? " (so far)" : ""} | ${longMonth(c.start)} | ${one(peak.smoothed)} | ${longMonth(peak.month)} | ${peak.t} | ${one(high.observed)} in ${longMonth(high.month)} |`;
+    return `| ${c.number}${c === c25 ? " (so far)" : ""} | ${longMonth(c.start)} | ${one(peak.smoothed)} | ${longMonth(peak.month)} |`;
   })
   .join("\n");
 
@@ -58,9 +57,11 @@ Drag the slider above to stop all three cycles at the same age.
 
 A single month is noisy, so the usual measure of a cycle's peak is a 13-month average of the monthly counts. NOAA publishes that average alongside its counts.
 
-| Cycle | Began | Highest 13-month average | Reached | Months to get there | Highest single month |
-| --- | --- | ---: | --- | ---: | --- |
+| Cycle | Began | Peak average | Reached |
+| --- | --- | ---: | --- |
 ${peakRows}
+
+Cycle 25 got to its peak ${peak25.t} months after it began, sooner than the ${peak23.t} months that Cycles 23 and 24 each took.
 
 ## The same age, side by side
 
