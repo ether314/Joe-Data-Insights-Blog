@@ -33,6 +33,7 @@ export const LANE2_SMOKE_POSTS = [
   { slug: "interest-on-us-debt-topped-one-trillion-in-fiscal-2026", marker: "What the federal debt costs in interest" },
   { slug: "carbon-dioxide-rising-nearly-three-times-as-fast-as-1960s", marker: "Carbon dioxide in the air" },
   { slug: "us-population-grew-record-low-as-net-migration-turned-negative", marker: "How the U.S. population changed" },
+  { slug: "great-salt-lake-fell-within-a-foot-of-record-low-in-2026", marker: "Great Salt Lake's water level" },
   { slug: "fewer-16-year-olds-hold-drivers-licenses", marker: "Who holds a driver's license" },
   { slug: "online-share-of-us-retail-sales", marker: "Online share of U.S. retail" },
   { slug: "new-homes-are-smaller-than-in-2015", marker: "Size of new American homes" },

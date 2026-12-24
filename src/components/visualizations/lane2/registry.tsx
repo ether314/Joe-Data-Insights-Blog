@@ -43,6 +43,7 @@ export const LANE2_VISUALIZATIONS: Record<string, ComponentType> = {
   "l2-interest": dynamic(() => import("./InterestDashboard"), { ssr: false, loading }),
   "l2-co2": dynamic(() => import("./Co2Dashboard"), { ssr: false, loading }),
   "l2-population": dynamic(() => import("./PopulationDashboard"), { ssr: false, loading }),
+  "l2-salt-lake": dynamic(() => import("./SaltLakeDashboard"), { ssr: false, loading }),
   "l2-moving": dynamic(() => import("./MovingDashboard"), { ssr: false, loading }),
   "l2-households": dynamic(() => import("./HouseholdsDashboard"), { ssr: false, loading }),
   "l2-degrees": dynamic(() => import("./DegreesDashboard"), { ssr: false, loading }),

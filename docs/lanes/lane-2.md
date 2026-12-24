@@ -139,4 +139,9 @@ NODE_OPTIONS="--import $PWD/scripts/lane2/use-system-chromium.mjs" node scripts/
 - Batch 31: one post, U.S. population estimates (Census Vintage 2026).
 - Cloud containers: run the local check with
   `PW_EXECUTABLE_PATH=/opt/pw-browsers/chromium`.
+- PR #7 (carbon dioxide, population) was merged. Batch 32 on: new pull request.
+- Batch 32: one post, Great Salt Lake (USGS gauges, state 2024 plan).
+- Source hosts: census.gov and noaa.gov are usable (owner, Dec 24), except
+  data.census.gov and repository.library.noaa.gov. Do not retry any host that
+  refuses.
 - Before each batch: merge `master` and read `docs/fact-check-log.md` (lane 3).

@@ -43,6 +43,7 @@ const wildfireData = await load("wildfire");
 const interestData = await load("interest");
 const co2Data = await load("co2");
 const populationData = await load("population");
+const saltLakeData = await load("salt-lake");
 const driverData = await load("drivers");
 const ecommerceData = await load("ecommerce");
 const homeSizeData = await load("home-size");
@@ -462,7 +463,19 @@ const populationHero = () => {
   return frame("U.S. Growth Hits a Record Low", "Population change by source, years to July 1", [["Births minus deaths", BLUE], ["Net international migration", ORANGE]], body);
 };
 
+const saltLakeHero = () => {
+  const rows = saltLakeData.ANNUAL;
+  const [first, last] = [rows[0].year, rows.at(-1).year];
+  const x = (year) => LEFT + ((year - first) / (last - first)) * WIDTH;
+  const y = (v) => BOTTOM - ((v - 4186) / 28) * (BOTTOM - TOP - 20);
+  const line = (key, color) => `<polyline points="${rows.map((r) => `${x(r.year)},${y(r[key])}`).join(" ")}" fill="none" stroke="${color}" stroke-width="5" stroke-linejoin="round"/>`;
+  const healthy = `<line x1="${LEFT}" y1="${y(saltLakeData.PLAN.healthyLow)}" x2="${LEFT + WIDTH}" y2="${y(saltLakeData.PLAN.healthyLow)}" stroke="${MUTED}" stroke-width="2" stroke-dasharray="10 10"/>`;
+  const body = healthy + line("high", BLUE) + line("low", ORANGE) + text(LEFT + 36, BOTTOM + 44, String(first), 24, MUTED) + text(LEFT + WIDTH - 36, BOTTOM + 44, String(last), 24, MUTED);
+  return frame("Great Salt Lake Near Its Record Low", "Water level each year, feet above sea level; dashed line is the healthy minimum", [["Highest", BLUE], ["Lowest", ORANGE]], body);
+};
+
 const HEROES = {
+  "global-systems-great-salt-lake-fell-within-a-foot-of-record-low-in-2026": saltLakeHero,
   "economics-us-population-grew-record-low-as-net-migration-turned-negative": populationHero,
   "global-systems-carbon-dioxide-rising-nearly-three-times-as-fast-as-1960s": co2Hero,
   "finance-interest-on-us-debt-topped-one-trillion-in-fiscal-2026": interestHero,
