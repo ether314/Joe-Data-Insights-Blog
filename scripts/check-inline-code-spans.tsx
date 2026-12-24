@@ -1,5 +1,6 @@
 // Checks that inline backtick code spans render as <code> with literal text.
-// Run: npx tsx scripts/check-inline-code-spans.ts
+// Run: npx tsx scripts/check-inline-code-spans.tsx
+import React from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { renderInlineMarkdown } from "../src/lib/markdown";
 
