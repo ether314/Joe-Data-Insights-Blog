@@ -19,14 +19,14 @@ import {
   VIZ_MARKERS,
 } from "../src/data/credit-card-90-day-delinquency-versus-revolving-balances-2026-data.ts";
 
-assert.equal(HEADLINE.card90FlowPct, 6.97);
-assert.equal(HEADLINE.revolvingBn, 1351.1);
+assert.equal(HEADLINE.card90FlowPct, 6.87);
+assert.equal(HEADLINE.revolvingBn, 1364.2);
 assert.equal(HEADLINE.card90PeakPct, 7.18);
 assert.equal(HEADLINE.card90TroughPct, 3.04);
-assert.equal(HEADLINE.latestLabel, "2026Q2");
+assert.equal(HEADLINE.latestLabel, "2026Q3");
 assert.ok(QUARTERS.length >= 30);
-assert.equal(QUARTERS.at(-1)?.label, "2026Q2");
-assert.equal(QUARTERS.at(-1)?.card90Flow, 6.97);
+assert.equal(QUARTERS.at(-1)?.label, "2026Q3");
+assert.equal(QUARTERS.at(-1)?.card90Flow, 6.87);
 assert.ok(PRODUCT_COMPARE.length >= 4);
 assert.ok(ERA_SNAPSHOTS.length >= 4);
 assert.ok(REFERENCE_TABLE.length >= 8);

@@ -1,5 +1,5 @@
 /**
- * Credit-card 90-day delinquency versus revolving balances (2018–2026Q2).
+ * Credit-card 90-day delinquency versus revolving balances (2018–2026Q3).
  *
  * Core question: How far have NY Fed credit-card transition-into-90+ day
  * delinquency rates risen while Fed G.19 revolving credit outstanding
@@ -12,7 +12,7 @@
  * bridge — CCP cards are a large subset of revolving, not identical.
  * Indexes rebase 2019Q4 = 100. Divergence gap = revolving index −
  * inverted delinquency index (higher when stock climbs while stress stays
- * elevated). Confidence: disclosed NY Fed HHDC 2026Q2 workbook + G.19 /
+ * elevated). Confidence: disclosed NY Fed HHDC 2026Q3 workbook + G.19 /
  * FRED REVOLSL; derived indexes and gaps.
  */
 
@@ -25,8 +25,8 @@ export const SOURCES = [
     url: "https://www.newyorkfed.org/microeconomics/hhdc",
   },
   {
-    label: "NY Fed — Household Debt and Credit Q2 2026 release",
-    url: "https://www.newyorkfed.org/newsevents/news/research/2026/20260811",
+    label: "NY Fed — Household Debt and Credit Q3 2026 release",
+    url: "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
   },
   {
     label: "Federal Reserve — G.19 Consumer Credit",
@@ -39,29 +39,29 @@ export const SOURCES = [
 ] as const;
 
 export const HEADLINE = {
-  latestLabel: "2026Q2",
-  card90FlowPct: 6.97,
+  latestLabel: "2026Q3",
+  card90FlowPct: 6.87,
   card90PeakPct: 7.18,
   card90PeakLabel: "2024Q2",
   card90TroughPct: 3.04,
   card90TroughLabel: "2022Q1",
   card90PrePandemicPct: 5.32,
   card90PrePandemicLabel: "2019Q4",
-  revolvingBn: 1351.1,
+  revolvingBn: 1364.2,
   revolvingPreBn: 1092.0,
   revolvingTroughBn: 952.1,
   revolvingTroughLabel: "2021Q1",
-  ccpCardTn: 1.263,
+  ccpCardTn: 1.285,
   ccpCardPreTn: 0.927,
-  revolvingIndex: 123.7,
-  card90Index: 131.0,
-  divergenceGap: 54.7,
-  riseFromTroughPp: 3.93,
-  revolvingRiseFromTroughPct: 41.9,
-  revolvingRiseFromPrePct: 23.7,
-  auto90FlowPct: 3.0,
-  mortgage90FlowPct: 1.52,
-  stock90CardPct: 12.92,
+  revolvingIndex: 124.9,
+  card90Index: 129.1,
+  divergenceGap: 54.0,
+  riseFromTroughPp: 3.83,
+  revolvingRiseFromTroughPct: 43.3,
+  revolvingRiseFromPrePct: 24.9,
+  auto90FlowPct: 3.02,
+  mortgage90FlowPct: 1.6,
+  stock90CardPct: 12.9,
 } as const;
 
 export const VIZ_MARKERS = [
@@ -142,8 +142,9 @@ const RAW: Raw[] = [
   { label: "2025Q2", card90: 6.93, auto90: 2.93, mort90: 1.29, revolBn: 1301.7, ccpTn: 1.209 },
   { label: "2025Q3", card90: 7.05, auto90: 2.99, mort90: 1.28, revolBn: 1312.7, ccpTn: 1.233 },
   { label: "2025Q4", card90: 7.13, auto90: 2.95, mort90: 1.38, revolBn: 1324.3, ccpTn: 1.277 },
-  { label: "2026Q1", card90: 7.1, auto90: 2.97, mort90: 1.48, revolBn: 1338.0, ccpTn: 1.242 },
-  { label: "2026Q2", card90: 6.97, auto90: 3.0, mort90: 1.52, revolBn: 1351.1, ccpTn: 1.263 },
+  { label: "2026Q1", card90: 7.1, auto90: 2.97, mort90: 1.48, revolBn: 1338.2, ccpTn: 1.242 },
+  { label: "2026Q2", card90: 6.97, auto90: 3.0, mort90: 1.52, revolBn: 1354.4, ccpTn: 1.263 },
+  { label: "2026Q3", card90: 6.87, auto90: 3.02, mort90: 1.6, revolBn: 1364.2, ccpTn: 1.285 },
 ];
 
 export const QUARTERS: QuarterRow[] = RAW.map((d) => {
@@ -175,13 +176,13 @@ export type ProductCompareRow = {
   color: string;
 };
 
-/** 2026Q2 product flow into 90+ (annualized %) */
+/** 2026Q3 product flow into 90+ (annualized %) */
 export const PRODUCT_COMPARE: ProductCompareRow[] = [
-  { product: "Credit cards", short: "Cards", flow90: 6.97, color: "#c2410c" },
-  { product: "Other consumer", short: "Other", flow90: 5.19, color: "#a16207" },
-  { product: "Auto loans", short: "Auto", flow90: 3.0, color: "#0369a1" },
-  { product: "Mortgage", short: "Mortgage", flow90: 1.52, color: "#0f766e" },
-  { product: "HELOC", short: "HELOC", flow90: 1.15, color: "#64748b" },
+  { product: "Credit cards", short: "Cards", flow90: 6.87, color: "#c2410c" },
+  { product: "Other consumer", short: "Other", flow90: 5.13, color: "#a16207" },
+  { product: "Auto loans", short: "Auto", flow90: 3.02, color: "#0369a1" },
+  { product: "Mortgage", short: "Mortgage", flow90: 1.6, color: "#0f766e" },
+  { product: "HELOC", short: "HELOC", flow90: 1.17, color: "#64748b" },
 ];
 
 export type EraRow = {
@@ -216,10 +217,10 @@ export const ERA_SNAPSHOTS: EraRow[] = [
   },
   {
     era: "Latest",
-    detail: "2026Q2",
-    card90: 6.97,
-    revolvingBn: 1351.1,
-    ccpCardTn: 1.263,
+    detail: "2026Q3",
+    card90: 6.87,
+    revolvingBn: 1364.2,
+    ccpCardTn: 1.285,
   },
 ];
 
