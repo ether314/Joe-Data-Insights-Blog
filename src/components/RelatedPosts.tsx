@@ -54,7 +54,7 @@ export function RelatedPosts({
 
   return (
     <section className="related-posts mt-12 border-t border-slate-200 pt-8">
-      <h2 className="text-lg font-bold text-[color:var(--brand-navy)]">
+      <h2 className="text-lg font-bold text-slate-900">
         Elsewhere in the archive
       </h2>
       <p className="mt-1 text-sm text-slate-500">

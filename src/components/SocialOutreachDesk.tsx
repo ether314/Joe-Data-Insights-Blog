@@ -55,7 +55,7 @@ export function SocialOutreachDesk({ rows, topFive, categories, siteUrl }: Props
             >
               <div className="min-w-0">
                 <div className="flex flex-wrap items-center gap-2">
-                  <span className="inline-flex h-7 w-7 items-center justify-center rounded-full bg-[#0f1629] text-sm font-bold text-white">
+                  <span className="inline-flex h-7 w-7 items-center justify-center rounded-full bg-cyan-300 text-sm font-bold text-slate-950">
                     {i + 1}
                   </span>
                   <span

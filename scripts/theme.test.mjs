@@ -1,0 +1,80 @@
+// Checks on the dark theme's source. Run: node --test scripts/theme.test.mjs
+// The rendered pages are checked by scripts/check-dark-theme.mjs after a build.
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import test from "node:test";
+
+const read = (file) => fs.readFileSync(new URL(`../${file}`, import.meta.url), "utf8");
+const css = read("src/app/globals.css");
+const root = css.match(/^:root \{([\s\S]*?)^\}/m)[1];
+const tokens = Object.fromEntries(
+  [...root.matchAll(/--([\w-]+):\s*(#[0-9a-f]{6});/g)].map(([, name, hex]) => [name, hex]),
+);
+
+function luminance(hex) {
+  const [r, g, b] = [1, 3, 5].map((i) => {
+    const c = parseInt(hex.slice(i, i + 2), 16) / 255;
+    return c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;
+  });
+  return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+}
+
+function contrast(a, b) {
+  const [hi, lo] = [luminance(a), luminance(b)].sort((x, y) => y - x);
+  return (hi + 0.05) / (lo + 0.05);
+}
+
+function assertReadable(text, surface) {
+  assert.ok(tokens[surface], `missing token --${surface}`);
+  const ratio = contrast(text, tokens[surface]);
+  assert.ok(ratio >= 4.5, `${text} on --${surface} is ${ratio.toFixed(2)}:1`);
+}
+
+const SURFACES = ["background", "band", "surface-1", "surface-2", "surface-3"];
+const TEXT = ["foreground", "text-strong", "text", "text-soft", "text-body", "text-muted", "accent", "accent-strong"];
+
+test("every surface is dark and every text token reads on it at 4.5:1 or better", () => {
+  for (const surface of [...SURFACES, "surface-4"]) {
+    assert.ok(luminance(tokens[surface] ?? "#ffffff") < 0.05, `--${surface} is not a dark color`);
+  }
+  for (const name of TEXT) {
+    assert.ok(tokens[name], `missing token --${name}`);
+    for (const surface of SURFACES) assertReadable(tokens[name], surface);
+  }
+  assertReadable("#ffffff", "surface-active");
+});
+
+test("each category accent is its own readable token", () => {
+  const source = read("src/lib/category-themes.ts");
+  const names = [...source.matchAll(/accent: "var\(--(cat-[a-z-]+)\)"/g)].map((m) => m[1]);
+  const categories = [...source.matchAll(/^ {4}tagline: /gm)].length;
+  assert.equal(names.length, categories, "a category accent is not a token");
+  assert.equal(new Set(names.map((name) => tokens[name])).size, categories, "two categories share a color");
+  for (const name of names) assertReadable(tokens[name], "surface-1");
+});
+
+test("the shell draws from the tokens, not from light-theme or hard-coded colors", () => {
+  const shell = [
+    "src/app/layout.tsx",
+    "src/app/not-found.tsx",
+    "src/app/categories/page.tsx",
+    "src/app/category/[slug]/page.tsx",
+    "src/app/blog/[slug]/page.tsx",
+    "src/components/Header.tsx",
+    "src/components/HeaderShell.tsx",
+    "src/components/Footer.tsx",
+    "src/components/SitePageHeader.tsx",
+  ];
+  for (const file of shell) {
+    assert.doesNotMatch(read(file), /bg-\[#0f1629\]|bg-slate-50 font-sans/, file);
+  }
+});
+
+test("prose, tables and sources carry no light-theme hex colors", () => {
+  const prose = css.slice(css.indexOf(".prose-content {"), css.indexOf('html[data-layout="fullscreen"]'));
+  assert.doesNotMatch(prose, /#(f8fafc|ffffff|e2e8f0|ecfeff|0f172a|1e293b|475569)\b/i);
+});
+
+test("motion stops for people who ask for reduced motion", () => {
+  assert.match(css, /@media \(prefers-reduced-motion: reduce\)[\s\S]*transition-duration/);
+});
