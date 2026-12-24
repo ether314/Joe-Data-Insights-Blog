@@ -2420,8 +2420,8 @@ const UsForeignAidObligationsFy1946Fy2025Dashboard = dynamic(
 
 const HumanoidRobotPlatformsCompared2026Dashboard = dynamic(
   () =>
-    import("@/components/visualizations/humanoid/Dashboard").then(
-      (m) => m.HumanoidRobotPlatformsCompared2026Dashboard,
+    import("@/components/visualizations/HumanoidRobotPlatformsEmbed").then(
+      (m) => m.HumanoidRobotPlatformsEmbed,
     ),
   {
     ssr: false,
