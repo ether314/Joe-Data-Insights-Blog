@@ -12,6 +12,7 @@ import {
   coordinates,
   energyShare,
   fireballsInView,
+  formatTotalKt,
   largest,
   mapPoint,
   median,
@@ -35,6 +36,12 @@ test("the biggest come first and their share is of energy", () => {
   const list = [fireball("1990-01-01 00:00", 1), fireball("1991-01-01 00:00", 3)];
   assert.equal(largest(list, 1)[0][3], 3);
   assert.equal(energyShare(list, 1), 0.75);
+});
+
+test("a small total keeps its decimals", () => {
+  assert.equal(formatTotalKt(0.13 + 0.092), "0.22");
+  assert.equal(formatTotalKt(0), "0");
+  assert.equal(formatTotalKt(1234.6), "1,235");
 });
 
 test("the scrubber shows one year or everything up to it", () => {

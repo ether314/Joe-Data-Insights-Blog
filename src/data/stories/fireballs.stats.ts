@@ -7,6 +7,9 @@ export const isLocated = (fireball: Fireball) => fireball[1] !== null && firebal
 
 export const totalKt = (list: Fireball[]) => list.reduce((sum, fireball) => sum + fireball[3], 0);
 
+/** A total for the header: small ones keep decimals, so fireballs in view never read as 0 kt. */
+export const formatTotalKt = (value: number) => value.toLocaleString("en-US", { maximumFractionDigits: value < 10 ? 2 : 0 });
+
 /** Most energetic first; equal energies keep date order. */
 export const largest = (list: Fireball[], count: number) =>
   [...list].sort((a, b) => b[3] - a[3] || a[0].localeCompare(b[0])).slice(0, count);

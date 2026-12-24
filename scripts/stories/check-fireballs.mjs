@@ -46,6 +46,10 @@ try {
     assert.equal(await read("shown"), 0);
     await page.getByText("None listed for this year.").waitFor();
 
+    // A year of small fireballs still has a total.
+    await page.getByRole("button", { name: /^1993:/ }).click();
+    assert.equal(await page.getByTestId("total").textContent(), "0.22");
+
     await page.getByRole("button", { name: "Play the years" }).click();
     await page.waitForFunction(() => Number(document.querySelector('[data-testid="year"]').textContent) > 1991);
     await page.getByRole("button", { name: "Pause" }).click();

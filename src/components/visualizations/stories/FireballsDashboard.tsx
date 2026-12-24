@@ -6,6 +6,7 @@ import {
   coordinates,
   dayOf,
   fireballsInView,
+  formatTotalKt,
   isLocated,
   largest,
   mapPoint,
@@ -211,7 +212,7 @@ export default function FireballsDashboard() {
           </div>
           <div>
             <dt className="text-xs uppercase tracking-wide text-slate-400">Total kt</dt>
-            <dd className="font-serif text-3xl font-bold tabular-nums text-rose-300">{Math.round(totalKt(visible)).toLocaleString("en-US")}</dd>
+            <dd data-testid="total" className="font-serif text-3xl font-bold tabular-nums text-rose-300">{formatTotalKt(totalKt(visible))}</dd>
           </div>
         </dl>
       </div>
