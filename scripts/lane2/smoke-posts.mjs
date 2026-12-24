@@ -27,6 +27,7 @@ export const LANE2_SMOKE_POSTS = [
   { slug: "student-certificates-drive-us-pilot-growth", marker: "Who holds a U.S. pilot certificate" },
   { slug: "did-spirits-pass-beer-depends-on-assumed-strength", marker: "Beer, spirits and how strong they are" },
   { slug: "business-bankruptcies-above-2019-personal-filings-are-not", marker: "Who is filing for bankruptcy" },
+  { slug: "heat-pumps-nearly-catch-furnaces-in-new-us-houses", marker: "How new American homes are heated" },
   { slug: "fewer-16-year-olds-hold-drivers-licenses", marker: "Who holds a driver's license" },
   { slug: "online-share-of-us-retail-sales", marker: "Online share of U.S. retail" },
   { slug: "new-homes-are-smaller-than-in-2015", marker: "Size of new American homes" },

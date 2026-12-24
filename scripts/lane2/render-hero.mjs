@@ -37,6 +37,7 @@ const movingData = await load("moving");
 const pilotData = await load("pilots");
 const beerData = await load("beer");
 const bankruptcyData = await load("bankruptcy");
+const heatingData = await load("heating");
 const driverData = await load("drivers");
 const ecommerceData = await load("ecommerce");
 const homeSizeData = await load("home-size");
@@ -393,7 +394,17 @@ const bankruptcyHero = () => {
   return frame("Who Is Filing?", "U.S. bankruptcy cases, years to September 30", [["Earlier years", BLUE], [String(rows.at(-1).year), ORANGE]], body);
 };
 
+const heatingHero = () => {
+  const rows = heatingData.SYSTEM.us.filter((r) => r.year >= 1978);
+  const x = (i) => LEFT + (i / (rows.length - 1)) * WIDTH;
+  const y = (v) => BOTTOM - (v / 80) * (BOTTOM - TOP - 20);
+  const line = (key, color) => `<polyline points="${rows.map((r, i) => `${x(i)},${y(r[key])}`).join(" ")}" fill="none" stroke="${color}" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>`;
+  const body = line("furnace", ORANGE) + line("heatPump", BLUE) + text(LEFT + 36, BOTTOM + 44, String(rows[0].year), 24, MUTED) + text(LEFT + WIDTH - 36, BOTTOM + 44, String(rows.at(-1).year), 24, MUTED);
+  return frame("Heat Pumps Close the Gap", "Share of new U.S. single-family houses, 1978 to 2025", [["Heat pump", BLUE], ["Forced-air furnace", ORANGE]], body);
+};
+
 const HEROES = {
+  "energy-heat-pumps-nearly-catch-furnaces-in-new-us-houses": heatingHero,
   "finance-business-bankruptcies-above-2019-personal-filings-are-not": bankruptcyHero,
   "food-agriculture-did-spirits-pass-beer-depends-on-assumed-strength": beerHero,
   "transport-logistics-student-certificates-drive-us-pilot-growth": pilotHero,

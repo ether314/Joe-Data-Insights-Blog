@@ -120,4 +120,7 @@ NODE_OPTIONS="--import $PWD/scripts/lane2/use-system-chromium.mjs" node scripts/
 - Batch 25 (23:17 UTC round): one post, bankruptcy filings (U.S. Courts table
   F-2, years to September 30, 2007 to 2026; older tables use another column
   layout; needs LibreOffice).
+- Batch 26 (00:17 UTC round, Dec 24): one post, heating in new homes (Census
+  Characteristics of New Housing; needs LibreOffice). cdc.gov refused the
+  births report (403), and the BLS API daily limit was still reached.
 - Before each batch: merge `master` and read `docs/fact-check-log.md` (lane 3).
