@@ -3,6 +3,7 @@
 import dynamic from "next/dynamic";
 import { laneDashboards } from "@/content/visualizations";
 import { LANE2_VISUALIZATIONS } from "@/components/visualizations/lane2/registry";
+import { STORY_VISUALIZATIONS } from "@/components/visualizations/stories/registry";
 
 const GdpInteractiveDashboard = dynamic(
   () =>
@@ -2449,6 +2450,8 @@ export function PostVisualization({
   if (LaneDashboard) return <LaneDashboard />;
   const Lane2Visualization = LANE2_VISUALIZATIONS[type];
   if (Lane2Visualization) return <Lane2Visualization />;
+  const StoryVisualization = STORY_VISUALIZATIONS[type];
+  if (StoryVisualization) return <StoryVisualization />;
 
   if (type === "gdp-analysis") {
     return <GdpInteractiveDashboard />;
