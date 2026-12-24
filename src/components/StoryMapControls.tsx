@@ -1,0 +1,141 @@
+"use client";
+
+import {
+  useEffect,
+  useRef,
+  useState,
+  type FocusEvent,
+  type KeyboardEvent,
+  type MouseEvent,
+  type PointerEvent,
+  type ReactNode,
+} from "react";
+import { clickAction, keyTarget, nearestPoint } from "@/lib/story-map.mjs";
+
+type Selected = { href: string; title: string; desk: string; color: string };
+
+const dotsIn = (root: Element | null) =>
+  root ? Array.from(root.querySelectorAll<SVGAElement>("a.story-dot")) : [];
+
+/** The dot under or nearest to a screen position. */
+function dotAt(root: Element, x: number, y: number, reach: number) {
+  const dots = dotsIn(root);
+  const centers = dots.map((dot) => {
+    const box = dot.querySelector("circle:last-of-type")!.getBoundingClientRect();
+    return { x: box.x + box.width / 2, y: box.y + box.height / 2 };
+  });
+  return dots[nearestPoint(centers, x, y, reach)];
+}
+
+export function StoryMapControls({ children }: { children: ReactNode }) {
+  const mapRef = useRef<HTMLDivElement>(null);
+  const activeRef = useRef<SVGAElement | null>(null);
+  const pointerRef = useRef("");
+  const armedRef = useRef("");
+  const [selected, setSelected] = useState<Selected | null>(null);
+
+  // One tab stop for the whole map; arrow keys move between stories.
+  useEffect(() => {
+    dotsIn(mapRef.current).forEach((dot, i) => dot.setAttribute("tabindex", i ? "-1" : "0"));
+  }, []);
+
+  const select = (dot: SVGAElement) => {
+    if (activeRef.current === dot) return;
+    activeRef.current?.removeAttribute("data-active");
+    dot.setAttribute("data-active", "");
+    activeRef.current = dot;
+    setSelected({
+      href: dot.getAttribute("href")!,
+      title: dot.dataset.story!,
+      desk: dot.dataset.desk!,
+      color: getComputedStyle(dot).color,
+    });
+  };
+
+  const storyDot = (target: EventTarget) =>
+    (target as Element).closest<SVGAElement>("a.story-dot");
+
+  const onPointerMove = (event: PointerEvent<HTMLDivElement>) => {
+    if (event.pointerType !== "mouse") return;
+    const dot = storyDot(event.target) ?? dotAt(event.currentTarget, event.clientX, event.clientY, 14);
+    event.currentTarget.style.cursor = dot ? "pointer" : "";
+    if (dot) select(dot);
+  };
+
+  const onClick = (event: MouseEvent<HTMLDivElement>) => {
+    const pointerType = pointerRef.current;
+    pointerRef.current = "";
+    if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    const link = (event.target as Element).closest("a");
+    if (link && !link.classList.contains("story-dot")) return;
+    const reach = pointerType === "mouse" ? 14 : 22;
+    // A keyboard click has no position: take the link itself.
+    const dot =
+      storyDot(event.target) ??
+      (pointerType ? dotAt(event.currentTarget, event.clientX, event.clientY, reach) : undefined);
+    if (!dot) return;
+    const href = dot.getAttribute("href")!;
+    if (clickAction(pointerType, href, armedRef.current) === "select") {
+      event.preventDefault();
+      armedRef.current = href;
+      select(dot);
+    } else if (dot !== link) {
+      window.location.assign(href);
+    }
+  };
+
+  const onFocus = (event: FocusEvent<HTMLDivElement>) => {
+    const dot = storyDot(event.target);
+    if (dot) select(dot);
+  };
+
+  const onKeyDown = (event: KeyboardEvent<HTMLDivElement>) => {
+    const dot = storyDot(event.target);
+    if (!dot || event.metaKey || event.ctrlKey || event.altKey) return;
+    const dots = dotsIn(event.currentTarget);
+    const next = keyTarget(event.key, dots.indexOf(dot), dots.length);
+    if (next === null) return;
+    event.preventDefault();
+    dot.setAttribute("tabindex", "-1");
+    dots[next].setAttribute("tabindex", "0");
+    dots[next].focus();
+  };
+
+  return (
+    <div>
+      <div className="flex min-h-[6.5rem] flex-col justify-center rounded-xl border border-white/10 bg-surface-1/80 px-4 py-3 sm:min-h-[5.5rem]">
+        {selected ? (
+          <a href={selected.href} data-story-readout className="group block">
+            <span
+              className="block text-xs font-semibold uppercase tracking-widest"
+              style={{ color: selected.color }}
+            >
+              {selected.desk}
+            </span>
+            <span className="mt-1 line-clamp-3 font-serif text-base font-bold leading-snug text-white group-hover:underline sm:line-clamp-2 sm:text-lg">
+              {selected.title} <span aria-hidden>→</span>
+            </span>
+          </a>
+        ) : (
+          <p className="text-sm text-slate-300">
+            Each dot is one story, grouped by desk, newest at the center. Point at or tap a dot to
+            find its title, then open it.
+          </p>
+        )}
+      </div>
+      <div
+        ref={mapRef}
+        className="story-map mt-6"
+        onPointerMove={onPointerMove}
+        onPointerDown={(event) => {
+          pointerRef.current = event.pointerType;
+        }}
+        onClick={onClick}
+        onFocus={onFocus}
+        onKeyDown={onKeyDown}
+      >
+        {children}
+      </div>
+    </div>
+  );
+}

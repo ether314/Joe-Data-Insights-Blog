@@ -1,0 +1,125 @@
+#!/usr/bin/env node
+/**
+ * Opens the built home page and checks the story map: one link per published
+ * story, counts that match, no-JavaScript and reduced-motion fallbacks, hover,
+ * touch, keyboard, and no sideways scrolling on a phone.
+ * Run after `npm run build`:  node scripts/check-home-hero.mjs
+ */
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import path from "node:path";
+import { chromium } from "playwright";
+import { startStaticServerBound, stopStaticServer } from "./lib/static-server.mjs";
+
+const out = path.join(process.cwd(), "out");
+assert.ok(fs.existsSync(path.join(out, "index.html")), "no site in out/: run `npm run build` first");
+const published = JSON.parse(fs.readFileSync(path.join(out, "search-index.json"), "utf8"));
+const desks = new Set(published.map((post) => post.category)).size;
+
+const { server, url } = await startStaticServerBound(out, 4178);
+const browser = await chromium.launch({ executablePath: process.env.PW_EXECUTABLE_PATH || undefined });
+
+async function open(options = {}) {
+  const context = await browser.newContext({ viewport: { width: 1440, height: 900 }, ...options });
+  const page = await context.newPage();
+  const errors = [];
+  page.on("pageerror", (error) => errors.push(error.message));
+  page.on("console", (message) => {
+    // Blocked third-party scripts are not this page's errors.
+    const text = message.text();
+    if (message.type() === "error" && !text.startsWith("Failed to load resource")) errors.push(text);
+  });
+  await page.goto(`${url}/`, { waitUntil: "networkidle" });
+  return { context, page, errors };
+}
+
+const dotCenter = async (dot) => {
+  await dot.scrollIntoViewIfNeeded();
+  const box = await dot.locator("circle").last().boundingBox();
+  return [box.x + box.width / 2, box.y + box.height / 2];
+};
+const animation = (page) =>
+  page.locator(".story-drift").first().evaluate((el) => getComputedStyle(el).animationName);
+const noSidewaysScroll = async (page) =>
+  assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), "sideways scroll");
+
+try {
+  // Without JavaScript: every story is a link with a title, and the counts are there.
+  {
+    const { context, page } = await open({ javaScriptEnabled: false });
+    const dots = await page.locator("a.story-dot").evaluateAll((links) =>
+      links.map((a) => [a.getAttribute("href"), a.querySelector("title")?.textContent]),
+    );
+    assert.deepEqual(
+      dots.map(String).sort(),
+      published.map((post) => String([`/blog/${post.slug}`, post.title])).sort(),
+    );
+    assert.equal(await page.locator('[data-count="stories"]').innerText(), String(published.length));
+    assert.equal(await page.locator('[data-count="desks"]').innerText(), String(desks));
+    assert.equal(await page.locator("a[data-spotlight]").getAttribute("href"), `/blog/${published[0].slug}`);
+    const first = page.locator("a.story-dot").first();
+    const href = await first.getAttribute("href");
+    await page.mouse.click(...(await dotCenter(first)));
+    await page.waitForURL(`${url}${href}`);
+    await context.close();
+    console.log(`OK: without JavaScript, ${dots.length} story links on ${desks} desks`);
+  }
+
+  // Mouse, keyboard and motion.
+  {
+    const { context, page, errors } = await open();
+    assert.notEqual(await animation(page), "none");
+    const readout = page.locator("[data-story-readout]");
+    const dot = page.locator("a.story-dot").nth(3);
+    await page.mouse.move(...(await dotCenter(dot)));
+    assert.equal(await readout.getAttribute("href"), await dot.getAttribute("href"));
+    assert.ok((await readout.innerText()).includes(await dot.getAttribute("data-story")));
+
+    assert.equal(await page.locator('a.story-dot[tabindex="0"]').count(), 1, "the map is one tab stop");
+    await page.locator('a.story-dot[tabindex="0"]').focus();
+    await page.keyboard.press("ArrowRight");
+    const second = await page.locator("a.story-dot").nth(1).getAttribute("href");
+    assert.equal(await readout.getAttribute("href"), second);
+    await page.keyboard.press("Enter");
+    await page.waitForURL(`${url}${second}`);
+
+    await page.goto(`${url}/`, { waitUntil: "networkidle" });
+    const target = await dot.getAttribute("href");
+    await page.mouse.click(...(await dotCenter(dot)));
+    await page.waitForURL(`${url}${target}`);
+    assert.deepEqual(errors, []);
+    await context.close();
+    console.log("OK: hover shows the title; click and keyboard open the story");
+  }
+
+  // A phone: first tap shows the title, second tap opens.
+  {
+    const { context, page, errors } = await open({
+      viewport: { width: 390, height: 844 },
+      isMobile: true,
+      hasTouch: true,
+    });
+    await noSidewaysScroll(page);
+    const dot = page.locator("a.story-dot").nth(5);
+    const href = await dot.getAttribute("href");
+    const [x, y] = await dotCenter(dot);
+    await page.touchscreen.tap(x, y);
+    await page.locator(`[data-story-readout][href="${href}"]`).waitFor();
+    assert.equal(page.url(), `${url}/`, "the first tap must not leave the page");
+    await page.touchscreen.tap(x, y);
+    await page.waitForURL(`${url}${href}`);
+    assert.deepEqual(errors, []);
+    await context.close();
+    console.log("OK: at 390px nothing scrolls sideways; two taps open a story");
+  }
+
+  {
+    const { context, page } = await open({ reducedMotion: "reduce" });
+    assert.equal(await animation(page), "none");
+    await context.close();
+    console.log("OK: reduced motion stops the animation");
+  }
+} finally {
+  await browser.close();
+  await stopStaticServer(server);
+}

@@ -851,3 +851,49 @@ html .tfig svg .hit.row:is(:hover, :focus, .act) .rowbg {
     scroll-behavior: auto !important;
   }
 }
+
+/* Home hero story map (HeroStoryMap.tsx): one dot per story. */
+.story-map {
+  /* A second tap on a dot opens it; it must not zoom the page. */
+  touch-action: manipulation;
+}
+
+.story-dot:is(:hover, :focus-visible, [data-active]) > circle:last-of-type {
+  fill-opacity: 1;
+  stroke: #fff;
+  stroke-width: 2px;
+  vector-effect: non-scaling-stroke;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .story-drift {
+    animation: story-drift 9s ease-in-out infinite alternate;
+  }
+
+  .story-pulse {
+    animation: story-pulse 2.6s ease-in-out infinite alternate;
+  }
+
+  /* Hold still while someone is aiming at a dot. */
+  .story-map:is(:hover, :focus-within) :is(.story-drift, .story-pulse) {
+    animation-play-state: paused;
+  }
+}
+
+@keyframes story-drift {
+  from {
+    transform: translate(-1px, -1.5px);
+  }
+  to {
+    transform: translate(1px, 1.5px);
+  }
+}
+
+@keyframes story-pulse {
+  from {
+    stroke-opacity: 0.15;
+  }
+  to {
+    stroke-opacity: 0.9;
+  }
+}
