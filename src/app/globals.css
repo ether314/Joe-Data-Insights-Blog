@@ -615,7 +615,7 @@ body.adsense-thin-page .google-auto-placed {
  * presentation attributes, which any stylesheet rule overrides. Only the grays
  * and near-navy values that vanish or glare on dark are remapped.
  */
-.site-viz-frame svg :is(line, path, rect, circle, polygon):is(
+:is(.site-viz-frame, .tfig) svg :is(line, path, rect, circle, polygon):is(
     [stroke="#e2e8f0"], [stroke="#cbd5e1"], [stroke="#f1f5f9"], [stroke="#ccc"], [stroke="#1e293b"]
   ) {
   stroke: var(--chart-grid);
@@ -625,35 +625,35 @@ body.adsense-thin-page .google-auto-placed {
   stroke: var(--line-strong);
 }
 
-.site-viz-frame svg :is(line, path, rect, circle, polygon):is([stroke="#fff"], [stroke="#ffffff"], [stroke="white"], [stroke="#f8fafc"]) {
+:is(.site-viz-frame, .tfig) svg :is(line, path, rect, circle, polygon):is([stroke="#fff"], [stroke="#ffffff"], [stroke="white"], [stroke="#f8fafc"]) {
   stroke: var(--surface-1);
 }
 
-.site-viz-frame svg :is(line, path, circle, polygon):is([stroke="#0f172a"], [stroke="#334155"], [stroke="#475569"], [stroke="#0f1629"]) {
+:is(.site-viz-frame, .tfig) svg :is(line, path, circle, polygon):is([stroke="#0f172a"], [stroke="#334155"], [stroke="#475569"], [stroke="#0f1629"]) {
   stroke: #cbd5e1;
 }
 
-.site-viz-frame svg :is(path, rect, circle, polygon):is([fill="#0f172a"], [fill="#334155"], [fill="#475569"], [fill="#0f1629"]) {
+:is(.site-viz-frame, .tfig) svg :is(path, rect, circle, polygon):is([fill="#0f172a"], [fill="#334155"], [fill="#475569"], [fill="#0f1629"]) {
   fill: var(--chart-neutral);
 }
 
-.site-viz-frame svg :is(path, rect):is([fill="#f8fafc"], [fill="#f1f5f9"], [fill="#e2e8f0"]) {
+:is(.site-viz-frame, .tfig) svg :is(path, rect):is([fill="#f8fafc"], [fill="#f1f5f9"], [fill="#e2e8f0"]) {
   fill: var(--surface-3);
 }
 
-.site-viz-frame svg :is(path, rect, circle)[fill="#1e3a5f"] {
+:is(.site-viz-frame, .tfig) svg :is(path, rect, circle)[fill="#1e3a5f"] {
   fill: #5b8def;
 }
 
-.site-viz-frame svg :is(path, rect, circle)[fill="#7f1d1d"] {
+:is(.site-viz-frame, .tfig) svg :is(path, rect, circle)[fill="#7f1d1d"] {
   fill: #dc4c4c;
 }
 
-.site-viz-frame svg :is(path, rect, circle)[fill="#7c2d12"] {
+:is(.site-viz-frame, .tfig) svg :is(path, rect, circle)[fill="#7c2d12"] {
   fill: #c2602b;
 }
 
-.site-viz-frame svg :is(text, tspan):is(
+:is(.site-viz-frame, .tfig) svg :is(text, tspan):is(
     [fill="#0f172a"], [fill="#0f1629"], [fill="#1e293b"], [fill="#334155"], [fill="#475569"], [fill="#64748b"], [fill="#666"]
   ) {
   fill: var(--text-muted);
