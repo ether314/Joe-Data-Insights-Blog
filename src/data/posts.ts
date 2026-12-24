@@ -11752,7 +11752,7 @@ Of the **155 versions that name a main chip**, **92 use NVIDIA** modules. Intel 
 
 RAM is rarer still: **57 versions disclose it**, with a median of **32 GB**, and **37 of those 57 figures are inferred** from the standard memory of a named module. Where AI compute is stated (75 versions), the median is **200 TOPS** and the maximum is 3,000, but TOPS are quoted under different precision and sparsity conventions, so compare within a chip family, not across vendors.
 
-Memory is getting pricier. NVIDIA raised Jetson module prices by **33% to 101% on July 22, 2026** and announced on April 30, 2026 that it will end its LPDDR4 modules, with last shipments in July 2027; Tesla's AI4 computer is reported to cost about twice as much; and Micron is quoted at more than 200 GB of memory per humanoid. No source gave a memory share of the bill of materials.
+Memory is getting pricier. NVIDIA raised Jetson module prices by **33% to 101% on July 22, 2026** and announced on April 30, 2026 that it will end its LPDDR4 modules, with last shipments in July 2027; Tesla's AI4 computer is reported to cost about twice what it used to; and Micron is quoted at more than 200 GB of memory per humanoid. No source gave a memory share of the bill of materials.
 
 ## Software and skills: open stacks, thin evidence
 
@@ -11766,7 +11766,7 @@ Count the versions that publish **price, runtime, battery capacity, main chip an
 
 ## Volume, valuations and the money
 
-Shipment counts depend on who is counting. For 2025, Omdia puts global humanoid shipments at **13,318**, IDC at **approaching 18,000** and Bank of America at about 20,000; the International Federation of Robotics counts about 7,000, but only full-size robots above 140 cm. For 2025 the dashboard shows **AgiBot at an estimated 5,168**, **Unitree at 4,200 (estimate) to 5,500 (reported)**, **UBTech at 1,079 (official)** and Leju, Booster and Noetix at roughly 1,000 each (estimates).
+Shipment counts depend on who is counting. For 2025, Omdia puts global humanoid shipments at **about 13,000**, IDC at **approaching 18,000** and Bank of America at about 20,000; the International Federation of Robotics counts about 7,000, but only full-size robots above 140 cm. For 2025 the dashboard shows **AgiBot at an estimated 5,168**, **Unitree at 4,200 (estimate) to 5,500 (reported)**, **UBTech at 1,079 (official)** and Leju, Booster and Noetix at roughly 1,000 each (estimates).
 
 In the first half of 2026, AgiBot shipped an estimated **8,400 to 9,700** and Unitree **5,900 to 7,000**, out of **19,000 to 25,000** worldwide. On a cumulative basis, Unitree says it has produced 18,000 bipeds through July 2026 and AgiBot says it has produced 20,000 units of all forms through September 2026 (both company-stated). Eight of the 26 shipment rows name a maker without a usable unit count, such as Tesla and Fourier for 2025, and they are flagged in the table rather than charted.
 
