@@ -440,6 +440,7 @@ These are FBI estimates of offenses known to police. The FBI estimates for agenc
     imageAlt:
       "Bar chart of large airtanker flight hours by contract type in 2021",
     publishedAt: "2026-09-01T12:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "federal-firefighting-contract-aviation-hours-2026",
     layout: "default",
@@ -540,6 +541,7 @@ The bottom line for CY2021: **exclusive-use contracts still carried four-fifths 
     imageAlt:
       "Dark navy cinematic split between a finished remediated landscape and an active containment site, teal and amber accents for construction-complete versus remaining construction",
     publishedAt: "2026-08-26T22:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization:
       "npl-sites-with-construction-complete-versus-remaining-construction-2026",
@@ -1062,6 +1064,7 @@ Veterans Benefits Administration, [Monday Morning Workload Reports](https://www.
     imageAlt:
       "Dark navy cinematic dual-path graphic with a rising rose APR curve over teal descending new-account bars and a translucent credit-card silhouette, Visual Capitalist-style editorial thumbnail",
     publishedAt: "2026-08-30T22:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "credit-card-interest-rates-versus-new-account-openings-2026",
     layout: "default",
@@ -1193,6 +1196,7 @@ U.S. Bureau of Labor Statistics through [DBnomics](https://api.db.nomics.world/v
     imageAlt:
       "Dark navy cinematic dual-path graphic with amber cable-TV dish silhouette and sky-blue streaming play icon flanking a teal closing-gap ribbon, Visual Capitalist-style thumbnail for streaming versus cable CPI",
     publishedAt: "2026-08-30T21:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "streaming-video-cpi-versus-cable-and-satellite-tv-cpi-2026",
     layout: "default",
@@ -1427,6 +1431,7 @@ National Center for Education Statistics, Digest of Education Statistics, [table
     imageAlt:
       "Dark navy cinematic split scene with teal shelter facade and amber street-bench glow flanking a stacked teal-over-amber ribbon, Visual Capitalist-style thumbnail for sheltered versus unsheltered PIT counts",
     publishedAt: "2026-08-30T20:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "hud-point-in-time-sheltered-versus-unsheltered-counts-2026",
     layout: "default",
@@ -1528,6 +1533,7 @@ Composition is a briefing tool for budgets, bed inventory, and street outreach â
     imageAlt:
       "Bar chart of federal disaster Public Assistance dollars by declaration year",
     publishedAt: "2026-08-30T20:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "fema-major-disaster-declarations-versus-public-assistance-dollars-2026",
     layout: "default",
@@ -1819,6 +1825,7 @@ U.S. Census Bureau, [Housing Vacancies and Homeownership, Table 19](https://www.
     imageAlt:
       "Dark navy cinematic border-horizon graphic with a tall crimson peak bar falling to a thin teal floor line, Visual Capitalist-style editorial thumbnail for southwest land-border encounter peaks",
     publishedAt: "2026-08-30T18:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "cbp-southwest-land-border-encounters-versus-prior-peaks-2026",
     layout: "default",
@@ -2053,6 +2060,7 @@ U.S. Census Bureau, [Table MS-2, median age at first marriage](https://www2.cens
     imageAlt:
       "Bar chart of the annualized share of credit card balances turning 90 or more days late: 5.32% in 2019 Q4, 3.04% in 2022 Q1, 7.18% in 2024 Q2 and 6.87% in 2026 Q3",
     publishedAt: "2026-08-30T16:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "credit-card-90-day-delinquency-versus-revolving-balances-2026",
     layout: "default",
@@ -2773,6 +2781,7 @@ U.S. Environmental Protection Agency, [UCMR 5 Data Summary, July 2026](https://w
     imageAlt:
       "Dark navy cinematic forest ridgeline with towering charcoal suppression-cost columns beside a low amber fuels-treatment ridge, Visual Capitalist-style editorial",
     publishedAt: "2026-08-26T07:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization:
       "forest-service-suppression-spend-versus-fuels-acres-treated-2026",
@@ -3277,6 +3286,7 @@ The agency gives these as "more than 1,000" and, for New York, "more than 1,700,
     imageAlt:
       "Bar chart of state imprisonment and violent crime rates in 2010 and 2022",
     publishedAt: "2026-08-26T09:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "state-prison-population-versus-violent-crime-rates-2026",
     layout: "default",
@@ -3464,6 +3474,7 @@ U.S. Children's Bureau, AFCARS reports for [2019](https://acf.gov/sites/default/
     imageAlt:
       "Dark navy cinematic view of dry-cask spent fuel storage pads at a decommissioned reactor site under dusk light",
     publishedAt: "2026-08-26T10:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "stranded-spent-fuel-at-shutdown-reactor-sites-2026",
     layout: "default",
@@ -4706,6 +4717,7 @@ USDA National Agricultural Statistics Service, [Land Values 2026 Summary](https:
     imageAlt:
       "Dark navy cinematic illustration of three unequal coverage pillars for gig, small-firm, and large-firm workers with a glowing offer-rate gap",
     publishedAt: "2026-08-25T16:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "coverage-gaps-in-gig-and-small-firm-work-2026",
     layout: "default",
@@ -5793,6 +5805,7 @@ The database covers 68 police and fire plans and 43 teacher plans with figures f
     imageAlt:
       "Dark navy cinematic illustration of apartment silhouettes under a descending teal social-housing share bar chart, Visual Capitalist-style data editorial",
     publishedAt: "2026-08-26T12:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "social-housing-stock-share-in-oecd-2026",
     layout: "default",
@@ -8164,6 +8177,7 @@ Robbie Andrew, Global Carbon Project, [Global CO2 emissions from cement producti
     imageAlt:
       "Dark navy Colorado River canyon with turquoise flow line below an amber compact-allocation reference at 16.4 maf",
     publishedAt: "2026-08-23T08:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "colorado-river-compact-vs-actual-flows-2026",
     layout: "default",
@@ -9512,6 +9526,7 @@ Related reading: [natural graphite mine concentration](/blog/natural-graphite-mi
     imageAlt:
       "Bar chart of 2025 copper shares: China 7.8% of mining and 48.3% of refining, Chile 23.0% and 5.9%",
     publishedAt: "2026-08-01T06:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "copper-mine-vs-refinery-geography-2026",
     layout: "default",
@@ -10567,6 +10582,7 @@ Related reading: [bank lending and late payments](/blog/bank-commercial-credit-r
     imageUrl: "/images/finance-bank-loan-chargeoffs-2026-q3-hero.png",
     imageAlt: "Bar chart of US bank net charge-off rates in 2026 Q3: credit cards 3.64%, other consumer 1.35%, business loans 0.55%, commercial real estate 0.12%",
     publishedAt: "2026-07-31T17:30:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "bank-loan-chargeoffs",
     layout: "default",
@@ -11350,7 +11366,7 @@ Chief executive's remarks on Alphabet results: [Q3 2025](https://blog.google/com
     imageAlt:
       "Bar chart of tokens per minute through Google's model APIs by quarter",
     publishedAt: "2026-07-10T18:00:00Z",
-    updatedAt: "2026-11-16T18:00:00Z",
+    updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "ai-token-consumption",
   },
@@ -11673,6 +11689,7 @@ Several forces reshaped the map:
     imageAlt:
       "Bar chart of the five largest refugee hosts at the end of 2024",
     publishedAt: "2026-07-10T23:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "refugee-hosting-burden",
     layout: "canvas",
