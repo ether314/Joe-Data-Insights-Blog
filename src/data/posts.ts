@@ -8169,19 +8169,19 @@ Robbie Andrew, Global Carbon Project, [Global CO2 emissions from cement producti
     slug: "colorado-river-compact-vs-actual-flows-2026",
     title: "Charted: Colorado River Compact Allocations vs Actual Flows",
     excerpt:
-      "Since 2000, Lees Ferry natural flow has averaged about 12.4 maf, roughly 24% below the ~16.4 maf the 1922 Compact still budgets against.",
+      "Since 2000, Lees Ferry natural flow has averaged about 12.4 maf, roughly 24% below the ~16.4 maf a year the river was assumed to carry when the 1922 Compact was drawn up.",
     category: "Global Systems",
     themeId: "freshwater-basins",
     imageUrl:
       "/images/global-systems-colorado-river-compact-vs-actual-flows-2026-hero.png",
     imageAlt:
-      "Dark navy Colorado River canyon with turquoise flow line below an amber compact-allocation reference at 16.4 maf",
+      "Dark navy Colorado River canyon with turquoise flow line at 12.4 maf below an amber line for the 16.4 maf assumed in 1922",
     publishedAt: "2026-08-23T08:00:00Z",
     updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "colorado-river-compact-vs-actual-flows-2026",
     layout: "default",
-    content: `November 1922, Bishop's Lodge near Santa Fe. The light is thin, the whiskey is neat, and seven states are about to divide a river whose gauged record spans barely two decades — years hydrologists would later recognize as unusually wet. The bargain still governs the basin. At Lees Ferry — the Compact Point dividing Upper and Lower Basins — Reclamation's naturalized water-year series shows what the river actually delivers before storage operations and depletion accounting. Since **2000**, that natural flow has averaged about **12.4 million acre-feet (maf)** per year against the **~16.4 maf** supply the Compact-era planners assumed. The gap is about **4.0 maf per year, or 24%** — not a rounding error, and not a single dry winter. In this basin, the past is never dead; it's on the water ledger.
+    content: `November 1922, Bishop's Lodge near Santa Fe. The light is thin, the whiskey is neat, and seven states are about to divide a river whose gauged record spans barely two decades — years hydrologists would later recognize as unusually wet. The bargain still governs the basin. At Lees Ferry — the Compact Point dividing Upper and Lower Basins — Reclamation's naturalized water-year series shows what the river actually delivers before storage operations and depletion accounting. Since **2000**, that natural flow has averaged about **12.4 million acre-feet (maf)** per year against the **~16.4 maf** supply the Compact-era planners assumed [Eos compact]. The gap is about **4.0 maf per year, or 24%** — not a rounding error, and not a single dry winter. In this basin, the past is never dead; it's on the water ledger.
 
 The dashboard frames the problem as a **flow-versus-budget** comparison, with switchable views for natural-flow overlays, era gaps, paper claims, and use-versus-entitlement, and adjustable windows running from the full post-1964 Glen Canyon record down to the last decade. The structural point survives every window: **legal paper still adds to 16.5 maf while recent hydrology clears closer to 12–13**.
 
@@ -8241,9 +8241,12 @@ Natural-flow series are **model reconstructions**, revised when consumptive-use-
 Primary flow path: Reclamation natural-flow accounting as compiled in GCDAMP hydrology tables for Lees Ferry water-year naturalized volumes (1964–2025 sample used in the dashboard). Apportionments: 1922 Compact text; Boulder Canyon Project Act Lower Basin splits; 1944 Mexico Treaty. Era averages: Reclamation / CRS published summaries for 1906–2024 (~14.6), stress-test (~13.0), and millennial drought (~12.4). Gap percentages divide (16.4 − era mean) by 16.4. Use-versus-entitlement bars are illustrative recent levels for Upper Basin under-use versus Lower Basin near-full take — labeled as such in the data module.
 
 Sources:
+[Eos compact]: Eos (American Geophysical Union), “Fixing the Flawed Colorado River Compact” https://eos.org/features/fixing-the-flawed-colorado-river-compact
 [Colorado Compact 1922]: Colorado River Compact (1922), Article III — text via US Bureau of Reclamation. https://www.usbr.gov/lc/region/g1000/pdfiles/crcompct.pdf
 [Reclamation Natural Flow]: US Bureau of Reclamation — Lees Ferry naturalized flow accounting / GCDAMP hydrology tables. https://www.usbr.gov/lc/region/g4000/NaturalFlow/index.html
-[CRS Colorado River]: Congressional Research Service — Colorado River basin reports and 1906–2024 natural-flow summaries. https://www.congress.gov`,
+[CRS Colorado River]: Congressional Research Service — Colorado River basin reports and 1906–2024 natural-flow summaries. https://www.congress.gov
+
+**Corrected December 24, 2026:** the summary and thumbnail described 16.4 million acre-feet as the Compact’s own budget or allocation. The Compact apportions 7.5 million to each basin and lets the Lower Basin use a further 1 million; 16.4 million is the river flow assumed when it was drawn up.`,
   },
   {
     id: "public-dc-fast-chargers-vs-ev-stock-2026",

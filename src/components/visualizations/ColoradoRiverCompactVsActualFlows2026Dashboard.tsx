@@ -150,8 +150,8 @@ export function ColoradoRiverCompactVsActualFlows2026Dashboard() {
             {fmtMaf(HEADLINE.gapVsCompactAssumedMaf)} (
             {fmtPct(HEADLINE.gapVsCompactAssumedPct)})
           </span>{" "}
-          below the ~{HEADLINE.compactAssumedSupplyMaf} maf supply the 1922
-          Compact still budgets against. Paper claims (Upper + Lower + Mexico)
+          below the ~{HEADLINE.compactAssumedSupplyMaf} maf a year assumed when the
+          1922 Compact was drawn up. Paper claims (Upper + Lower + Mexico)
           total {HEADLINE.paperClaimsMaf} maf.
         </p>
         <div className="mt-4 flex flex-wrap gap-3 text-sm">
