@@ -2418,6 +2418,16 @@ const UsForeignAidObligationsFy1946Fy2025Dashboard = dynamic(
   },
 );
 
+const HumanoidRobotPlatformsCompared2026Dashboard = dynamic(
+  () =>
+    import("@/components/visualizations/humanoid/Dashboard").then(
+      (m) => m.HumanoidRobotPlatformsCompared2026Dashboard,
+    ),
+  {
+    ssr: false,
+  },
+);
+
 const WorldCurrencyPegs2026Dashboard = dynamic(
   () =>
     import(
@@ -3055,6 +3065,10 @@ export function PostVisualization({
 
   if (type === "us-foreign-aid-obligations-fy1946-fy2025") {
     return <UsForeignAidObligationsFy1946Fy2025Dashboard />;
+  }
+
+  if (type === "humanoid-robot-platforms-compared-2026") {
+    return <HumanoidRobotPlatformsCompared2026Dashboard />;
   }
 
   if (type === "world-currency-pegs") {
