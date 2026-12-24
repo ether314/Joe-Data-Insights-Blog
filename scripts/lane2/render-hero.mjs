@@ -45,6 +45,7 @@ const co2Data = await load("co2");
 const populationData = await load("population");
 const saltLakeData = await load("salt-lake");
 const screeningsData = await load("screenings");
+const refundsData = await load("refunds");
 const driverData = await load("drivers");
 const ecommerceData = await load("ecommerce");
 const homeSizeData = await load("home-size");
@@ -489,7 +490,23 @@ const screeningsHero = () => {
   return frame("Airport Screenings Slip in 2026", "Change from the same dates of 2025, by month; December to the 22nd", [["Up", BLUE], ["Down", ORANGE]], body);
 };
 
+const refundsHero = () => {
+  const price = new Map(refundsData.PRICES);
+  const rows = refundsData.WEEKS.filter((w) => w.season === "autumn");
+  const last = rows.at(-1);
+  const years = Array.from({ length: last.year - rows[0].year + 1 }, (_, i) => rows[0].year + i);
+  const x = (year) => LEFT + ((year - years[0]) / (years.length - 1)) * WIDTH;
+  const y = (v) => BOTTOM - ((v - 2000) / 2100) * (BOTTOM - TOP);
+  const line = (value, color) => `<polyline fill="none" stroke="${color}" stroke-width="7" points="${rows.map((w) => `${x(w.year)},${y(value(w))}`).join(" ")}"/>`;
+  const body =
+    line((w) => (w.average * price.get(last.year)) / price.get(w.year), ORANGE) +
+    line((w) => w.average, BLUE) +
+    years.filter((yr) => yr % 2 === 0).map((yr) => text(x(yr), BOTTOM + 44, String(yr), 24, MUTED)).join("");
+  return frame("Tax Refunds Jumped in 2026", "Average federal refund, autumn of each year (none for 2017)", [["As paid", BLUE], [`In ${last.year} dollars`, ORANGE]], body);
+};
+
 const HEROES = {
+  "finance-average-tax-refund-rose-in-2026-still-buys-less-than-2015": refundsHero,
   "economics-us-airport-screenings-fell-in-2026-first-drop-since-2020": screeningsHero,
   "global-systems-great-salt-lake-fell-within-a-foot-of-record-low-in-2026": saltLakeHero,
   "economics-us-population-grew-record-low-as-net-migration-turned-negative": populationHero,

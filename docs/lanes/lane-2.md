@@ -145,4 +145,5 @@ NODE_OPTIONS="--import $PWD/scripts/lane2/use-system-chromium.mjs" node scripts/
   data.census.gov and repository.library.noaa.gov. Do not retry any host that
   refuses.
 - Batch 33: one post, airport checkpoint screenings (TSA daily counts).
+- Batch 34: one post, federal tax refunds (IRS weekly filing statistics).
 - Before each batch: merge `master` and read `docs/fact-check-log.md` (lane 3).

@@ -31,6 +31,7 @@ import { post as co2 } from "./posts/carbon-dioxide-rising-faster";
 import { post as population } from "./posts/us-population-growth-record-low";
 import { post as saltLake } from "./posts/great-salt-lake-near-record-low";
 import { post as screenings } from "./posts/us-airport-screenings-fell";
+import { post as refunds } from "./posts/tax-refunds-rose-in-2026";
 import { post as moving } from "./posts/americans-move-less";
 import { post as households } from "./posts/average-household-smallest";
 import { post as degrees } from "./posts/computer-science-degrees-doubled";
@@ -43,4 +44,4 @@ import { post as tornadoes } from "./posts/us-tornado-reports-doubled";
 import { post as recalls } from "./posts/vehicle-recall-concentration";
 
 /** Lane 2 posts. Spread into `samplePosts` in src/data/posts.ts. */
-export const lane2Posts: Post[] = [asteroids, earthquakes, irsMigration, overdose, tariffs, noise, floods, recalls, exoplanets, tornadoes, parks, flights, banks, nobel, lakes, hurricanes, rules, cpsc, contracts, mail, lightning, lasers, seaIce, degrees, households, moving, applications, banknotes, homeSize, ecommerce, drivers, pilots, beer, bankruptcy, heating, drought, wildfire, interest, co2, population, saltLake, screenings];
+export const lane2Posts: Post[] = [asteroids, earthquakes, irsMigration, overdose, tariffs, noise, floods, recalls, exoplanets, tornadoes, parks, flights, banks, nobel, lakes, hurricanes, rules, cpsc, contracts, mail, lightning, lasers, seaIce, degrees, households, moving, applications, banknotes, homeSize, ecommerce, drivers, pilots, beer, bankruptcy, heating, drought, wildfire, interest, co2, population, saltLake, screenings, refunds];
