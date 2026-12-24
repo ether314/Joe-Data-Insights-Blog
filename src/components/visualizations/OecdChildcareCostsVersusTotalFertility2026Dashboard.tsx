@@ -240,7 +240,7 @@ export function OecdChildcareCostsVersusTotalFertility2026Dashboard() {
               ? "This panel is not filtered: it shows all 33 countries on the dual-earner basis."
               : view === "regions"
                 ? "This panel is not filtered: it shows all 33 countries, grouped by region, on the dual-earner basis."
-                : "This panel is not filtered: it shows the selected countries on the dual-earner basis."}{" "}
+                : "This panel is not filtered: it shows a fixed set of focus countries on the dual-earner basis."}{" "}
             The earner, sample and region filters apply to the scatter only.
           </p>
         )}
@@ -437,7 +437,7 @@ export function OecdChildcareCostsVersusTotalFertility2026Dashboard() {
       {view === "decomp" ? (
         <ChartCard
           title="Fee vs benefit decomposition"
-          subtitle="Selected countries: gross fee, benefit offset (absolute), and net cost (% AW)"
+          subtitle="Focus countries: gross fee, benefit offset (absolute), and net cost (% AW)"
         >
           <div className="h-[400px] w-full min-w-0">
             <ResponsiveContainer width="100%" height="100%">
