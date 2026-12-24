@@ -215,7 +215,7 @@ export function AiPowerGridResearchDashboard() {
           by 2030 (Base)
         </h2>
         <p className="mt-3 max-w-3xl text-sm leading-relaxed text-slate-300">
-          Data centres used about{" "}
+          Data centers used about{" "}
           <strong className="text-white">
             {fmtPct(HEADLINE.dcShare2024Pct, 1)}
           </strong>{" "}
@@ -288,7 +288,7 @@ export function AiPowerGridResearchDashboard() {
       {view === "path" && (
         <div className="grid gap-6 lg:grid-cols-2">
           <ChartCard
-            title="Global data-centre electricity — IEA scenarios"
+            title="Global data-center electricity — IEA scenarios"
             subtitle={`${focusMeta.label} reaches ${fmtTwh(focus2035)} in 2035. Only years the IEA publishes are shown.`}
           >
             <div className="h-80 min-h-[280px] w-full">
@@ -328,8 +328,8 @@ export function AiPowerGridResearchDashboard() {
               regionMetric === "deltaTwh"
                 ? "Absolute demand growth to 2030 (TWh)"
                 : regionMetric === "twh2030"
-                  ? "2030 data-centre electricity (TWh)"
-                  : "2024 data-centre electricity (TWh)"
+                  ? "2030 data-center electricity (TWh)"
+                  : "2024 data-center electricity (TWh)"
             }
             subtitle="Highest → lowest. US + China ≈ 80% of global growth to 2030."
           >
@@ -423,7 +423,7 @@ export function AiPowerGridResearchDashboard() {
           <ChartCard
             title={
               supplyMode === "stock2024"
-                ? "2024 physical supply mix for data centres"
+                ? "2024 physical supply mix for data centers"
                 : "Who meets the incremental TWh to 2030"
             }
             subtitle={
@@ -472,7 +472,7 @@ export function AiPowerGridResearchDashboard() {
           </ChartCard>
 
           <ChartCard
-            title="Generation dedicated to data centres"
+            title="Generation dedicated to data centers"
             subtitle="IEA: ~460 TWh of generation in 2024 → >1,000 TWh by 2030 (Base)."
           >
             <div className="h-72 min-h-[240px] w-full">

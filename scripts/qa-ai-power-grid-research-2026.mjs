@@ -31,7 +31,7 @@ const root = process.cwd();
 const slug = "ai-power-grid-research-2026";
 const markers = [
   "AI power & grid — IEA global frame",
-  "Global data-centre electricity — IEA scenarios",
+  "Global data-center electricity — IEA scenarios",
   "What drives the Base Case increase",
 ];
 

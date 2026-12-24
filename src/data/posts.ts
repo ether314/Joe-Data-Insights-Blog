@@ -1047,7 +1047,7 @@ Veterans Benefits Administration, [Monday Morning Workload Reports](https://www.
     id: "credit-card-interest-rates-versus-new-account-openings-2026",
     slug: "credit-card-interest-rates-versus-new-account-openings-2026",
     title:
-      "20.94% Card APR Versus New Accounts Still 18% Below the 2022 Peak",
+      "20.94% Card APR, and New Accounts 18% Below the 2022 Peak in Early 2026",
     excerpt:
       "Commercial-bank all-accounts credit-card APRs print at 20.94% in May 2026 — 6.4 points above the 2021 trough — while large-bank new accounts in 2026 Q1 remain 17.9% below the 2022 quarterly peak.",
     category: "Consumer Finance",
@@ -1412,7 +1412,7 @@ National Center for Education Statistics, Digest of Education Statistics, [table
     id: "hud-point-in-time-sheltered-versus-unsheltered-counts-2026",
     slug: "hud-point-in-time-sheltered-versus-unsheltered-counts-2026",
     title:
-      "85% Sheltered: How the Latest HUD PIT Increase Split Between Shelter and the Street",
+      "85% Sheltered: How the 2024 HUD PIT Increase Split Between Shelter and the Street",
     excerpt:
       "Of the 118,376 people added to the January 2024 Point-in-Time count, 100,762 were sheltered and 17,614 were unsheltered — about 85% of the jump was emergency shelter, transitional housing, or safe havens.",
     category: "Politics",
@@ -1852,7 +1852,7 @@ Same-month matching is the cleanest way to strip seasonality out of the narrativ
 
 The descent was not a single cliff. January 2024 opened at **124,215** USBP encounters — already half the prior month — then drifted through the spring in the 110k–140k band. By July 2024 the print was **56,400**. The second half of calendar 2024 stayed in the mid-tens of thousands. January 2025 printed **29,105**. February 2025 broke into single-digit thousands (**8,349**) and stayed there: every full month from February 2025 through July 2026 has been below **11,000** on the USBP southwest series, with a trough of **4,592** in July 2025.
 
-That floor is lower than the early-pandemic April 2020 USBP print of **16,182** that often served as the previous “how low can it go” reference. It is also lower than typical monthly prints from the late 2010s outside of brief enforcement shocks. Fiscal **2025** closed at **237,538** USBP southwest encounters — the lowest fiscal-year total since **1970** on the Pew/CBP historical compilation — after fiscal years **2022** (**2.21 million**) and **2023** (**2.05 million**) had each cleared two million.
+That floor is lower than the early-pandemic April 2020 USBP print of **16,182** that often served as the previous “how low can it go” reference. It is also lower than typical monthly prints from the late 2010s outside of brief enforcement shocks. Fiscal **2025** closed at **237,538** USBP southwest encounters — then the lowest fiscal-year total since **1970** on the Pew/CBP historical compilation (fiscal 2026 has since ended lower, at **98,705**) — after fiscal years **2022** (**2.21 million**) and **2023** (**2.05 million**) had each cleared two million.
 
 FY2026 year-to-date through July (ten months) sits near **81,000** USBP encounters. Even if the remaining two months doubled the recent monthly pace, the fiscal year would remain an order of magnitude below the 2022–2023 peaks.
 
@@ -1884,7 +1884,7 @@ Peak ratios are a briefing tool, not a policy verdict. They tell operations and 
     keyPoints: [
       "Jul 2026 USBP SW encounters: 9,295 — 3.7% of Dec 2023 peak (249,740)",
       "Dec 2023 full CBP SW encounters ~302k; May 2022 spring USBP peak 224,370",
-      "FY2025 USBP SW total 237,538 — lowest fiscal year since 1970 on Pew/CBP series",
+      "FY2025 USBP SW total 237,538, then the lowest since 1970; FY2026 ended lower, at 98,705",
       "Every full month Feb 2025–Jul 2026 printed below 11,000 USBP SW encounters",
     ],
   },
@@ -2038,7 +2038,7 @@ U.S. Census Bureau, [Table MS-2, median age at first marriage](https://www2.cens
     id: "credit-card-90-day-delinquency-versus-revolving-balances-2026",
     slug: "credit-card-90-day-delinquency-versus-revolving-balances-2026",
     title:
-      "6.97% vs $1.35T: Card 90+ Delinquency Versus Revolving Credit",
+      "6.97% vs $1.35T: Card Balances Turning 90+ Days Late Versus Revolving Credit",
     excerpt:
       "NY Fed credit-card transitions into 90+ day delinquency sit near 7% while Fed G.19 revolving credit outstanding climbs to $1.35 trillion — stress stayed elevated even as the revolving stock kept expanding.",
     category: "Consumer Finance",
@@ -4011,7 +4011,7 @@ U.S. Environmental Protection Agency, [AirData daily Air Quality Index files by 
     imageAlt:
       "Bar chart of public library revenue per person by state",
     publishedAt: "2026-08-26T03:00:00Z",
-    updatedAt: "2026-12-23T00:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "library-operating-revenue-per-capita-by-state-2026",
     layout: "default",
@@ -4046,12 +4046,14 @@ U.S. Environmental Protection Agency, [AirData daily Air Quality Index files by 
 | Alabama | 27.36 | 24.75 |
 | Hawaii | 29.24 | 26.47 |
 | North Carolina | 29.82 | 27.1 |
-| Maryland | 31.48 | 52.94 |
 | Arizona | 35.03 | 31.87 |
 | Delaware | 36.06 | 35.27 |
 | Pennsylvania | 36.38 | 32.23 |
+| Montana | 40.31 | 32.38 |
 
-Revenue per person rose in 50 of the 50 states and the District of Columbia between the two years, before adjusting for inflation.
+Revenue per person rose in all 50 states and the District of Columbia between the two years, before adjusting for inflation.
+
+**Maryland** needs an adjustment. The fiscal 2024 file adds a statewide Library for the Blind and Print Disabled whose population served is the whole state, so residents are counted twice. We leave that entry out, which puts Maryland at **$62.23**, up from $52.94.
 
 Colorado rose unusually fast. Much of the increase was reported by two library systems, Denver Public Library and High Plains Library District.
 
@@ -4059,13 +4061,15 @@ Colorado rose unusually fast. Much of the increase was reported by two library s
 
 Institute of Museum and Library Services, [Public Libraries Survey, fiscal 2024](https://www.imls.gov/sites/default/files/2026-06/pls_fy2024_csv.zip), and the fiscal 2022 file. State figures are total revenue divided by total population served, calculated by us.
 
-**Corrected December 23, 2026:** an earlier version used fiscal 2022 as the latest year although newer files were out.`,
+**Corrected December 23, 2026:** an earlier version used fiscal 2022 as the latest year although newer files were out.
+
+**Corrected December 24, 2026:** we had put Maryland at $31.48 and among the lowest states, by counting its population twice. It is $62.23.`,
     format: "data-story",
     keyPoints: [
       "Colorado: $113.59 per person in fiscal 2024",
       "Mississippi: $18.36 per person",
       "The gap is 6.19-fold",
-      "Revenue per person rose in 50 of 51 states and DC since fiscal 2022",
+      "Revenue per person rose in all 50 states and DC from fiscal 2022 to 2024",
     ],
   },
   {
@@ -6419,7 +6423,7 @@ Food and Agriculture Organization, [The State of World Fisheries and Aquaculture
     id: "us-crushed-stone-vs-construction-put-in-place-2026",
     slug: "us-crushed-stone-vs-construction-put-in-place-2026",
     title:
-      "Charted: U.S. Aggregate Tonnage Fell While Construction Spending Kept Rising",
+      "Charted: U.S. Aggregate Tonnage Fell 3% From 2021 as Construction Spending Rose 9%",
     excerpt:
       "Stone, sand and gravel output was 3.2% lower in 2025 than in 2021, while price-adjusted construction spending was 9.3% higher.",
     category: "Industry",
@@ -9494,8 +9498,8 @@ Related reading: [natural graphite mine concentration](/blog/natural-graphite-mi
     title:
       "Charted: Japan's Old-Age Ratio Is Nine Times Nigeria's",
     excerpt:
-      "Japan has 51 people aged 65 and over for every 100 of working age, Nigeria 5. Migrants sent an estimated $685 billion to poorer countries in 2024.",
-    content: `In 2024 Japan had **51** people aged 65 and over for every 100 people aged 15 to 64. Nigeria had **6**. Age shapes how much a country spends on pensions. Separately, money sent home by migrants is large for some younger economies.
+      "Japan has 51 people aged 65 and over for every 100 of working age, Nigeria 5.5. Migrants sent an estimated $685 billion to poorer countries in 2024.",
+    content: `In 2024 Japan had **51** people aged 65 and over for every 100 people aged 15 to 64. Nigeria had **5.5**. Age shapes how much a country spends on pensions. Separately, money sent home by migrants is large for some younger economies.
 
 ## Old age in 2024
 
@@ -9967,10 +9971,10 @@ Related reading: [US industrial subsidies vs tariffs (30 years)](/blog/us-indust
     id: "ai-power-grid-research-2026",
     slug: "ai-power-grid-research-2026",
     title:
-      "Charted: Data Centres Hit 415 TWh in 2024 — Can the Grid Keep Pace to 945 TWh?",
+      "Charted: Data Centers Hit 415 TWh in 2024 — Can the Grid Keep Pace to 945 TWh?",
     excerpt:
-      "IEA Energy and AI: global data-centre electricity doubles to ~945 TWh by 2030 in the Base Case. Renewables meet ~half the incremental load; ~20% of planned projects sit at grid-delay risk. The constraint is local queues and clusters, not global averages.",
-    content: `The AI buildout is often framed as a race for chips. It is equally a race for **electrons that arrive on time**. The International Energy Agency’s *Energy and AI* assessment puts a hard global meter on the load: data centres consumed about **415 TWh** in **2024** — roughly **1.5%** of world electricity — and the Base Case roughly **doubles** that to about **945 TWh** by **2030** (just under **3%** of global demand). An IEA follow-up (*Key Questions on Energy and AI*) already sees **485 TWh** in **2025**, with AI-focused sites growing faster than the sector average.
+      "IEA Energy and AI: global data-center electricity doubles to ~945 TWh by 2030 in the Base Case. Renewables meet ~half the incremental load; ~20% of planned projects sit at grid-delay risk. The constraint is local queues and clusters, not global averages.",
+    content: `The AI buildout is often framed as a race for chips. It is equally a race for **electrons that arrive on time**. The International Energy Agency’s *Energy and AI* assessment puts a hard global meter on the load: data centers consumed about **415 TWh** in **2024** — roughly **1.5%** of world electricity — and the Base Case roughly **doubles** that to about **945 TWh** by **2030** (just under **3%** of global demand). An IEA follow-up (*Key Questions on Energy and AI*) already sees **485 TWh** in **2025**, with AI-focused sites growing faster than the sector average.
 
 That is the wrong number to panic over if you stop at the global share. Three percent of world electricity is still smaller than the stories about “AI eating the grid” imply. The right number is **where** those terawatt-hours land, **how fast** generation and wires can follow, and **which fuels** fill the gap while transmission queues crawl. This post is the global IEA frame for that question. For who is installing renewable gigawatts while local grids choke, pair this with [IRENA’s 2024 renewable capacity record](/blog/irena-renewable-capacity-record-2024).
 
@@ -9992,29 +9996,29 @@ That is the wrong number to panic over if you stop at the global share. Three pe
 | US active generation in queues (end-2025) | 1,312 GW | LBNL Queued Up 2026 |
 | Median US IR → COD (2025 builds) | >5 years | LBNL Queued Up 2026 |
 
-The non-obvious cut is not “data centres use electricity.” It is **pace mismatch**: a sector that can stand up a campus in two to three years colliding with interconnection and transmission clocks measured in half-decades — while the fuel mix that actually serves those sites still leans on coal and gas for a large slice of both the stock and the growth.
+The non-obvious cut is not “data centers use electricity.” It is **pace mismatch**: a sector that can stand up a campus in two to three years colliding with interconnection and transmission clocks measured in half-decades — while the fuel mix that actually serves those sites still leans on coal and gas for a large slice of both the stock and the growth.
 
 ## Global demand doubles; local markets absorb the spike
 
-From 2017 through the early 2020s, data-centre electricity grew about **12% per year** — more than four times the growth rate of total electricity demand. The Base Case keeps the sector running hot at roughly **15% per year** from 2024 to 2030. Inside that aggregate, **accelerated servers** (the AI stack) grow about **30% per year**, while conventional servers grow closer to **9%**. Accelerated servers account for nearly half of the *net increase* in global data-centre electricity; cooling and site infrastructure take roughly another fifth; conventional servers another fifth; other IT the remainder.
+From 2017 through the early 2020s, data-center electricity grew about **12% per year** — more than four times the growth rate of total electricity demand. The Base Case keeps the sector running hot at roughly **15% per year** from 2024 to 2030. Inside that aggregate, **accelerated servers** (the AI stack) grow about **30% per year**, while conventional servers grow closer to **9%**. Accelerated servers account for nearly half of the *net increase* in global data-center electricity; cooling and site infrastructure take roughly another fifth; conventional servers another fifth; other IT the remainder.
 
-Regionally, the United States already held about **45%** of 2024 data-centre electricity, China **25%**, and Europe **15%**. Absolute growth to 2030 is similarly concentrated: the US adds about **240 TWh** (+130% from 2024), China about **175 TWh** (+170%), Europe more than **45 TWh** (+70%). Together the US and China deliver nearly **80%** of global growth. Japan’s absolute add is smaller (~**15 TWh**) but still an **80%** lift from a smaller base. Southeast Asia is flagged as a doubling market by 2030 around hubs such as Singapore and southern Malaysia.
+Regionally, the United States already held about **45%** of 2024 data-center electricity, China **25%**, and Europe **15%**. Absolute growth to 2030 is similarly concentrated: the US adds about **240 TWh** (+130% from 2024), China about **175 TWh** (+170%), Europe more than **45 TWh** (+70%). Together the US and China deliver nearly **80%** of global growth. Japan’s absolute add is smaller (~**15 TWh**) but still an **80%** lift from a smaller base. Southeast Asia is flagged as a doubling market by 2030 around hubs such as Singapore and southern Malaysia.
 
-Per-capita intensity makes the geography visceral. The IEA puts US data-centre electricity near **540 kWh per person** in 2024, rising above **1,200 kWh** by 2030 — on the order of **10%** of an American household’s annual electricity use, and an order of magnitude above other regions. Africa sits below **1 kWh** per capita today. Global averages flatten a story that is really a handful of metro clusters.
+Per-capita intensity makes the geography visceral. The IEA puts US data-center electricity near **540 kWh per person** in 2024, rising above **1,200 kWh** by 2030 — on the order of **10%** of an American household’s annual electricity use, and an order of magnitude above other regions. Africa sits below **1 kWh** per capita today. Global averages flatten a story that is really a handful of metro clusters.
 
 ## Supply can grow — but fossils still cover the near-term surge
 
-Generation dedicated to serving data centres rises from about **460 TWh** in 2024 to **over 1,000 TWh** by 2030 in the Base Case (and toward **1,300 TWh** by 2035). That is the supply twin of the demand doubling. The **physical** mix serving those loads today — not the contractual PPA mix operators advertise — still has **coal near 30%**, **renewables near 27%**, **natural gas near 26%**, and **nuclear near 15%**.
+Generation dedicated to serving data centers rises from about **460 TWh** in 2024 to **over 1,000 TWh** by 2030 in the Base Case (and toward **1,300 TWh** by 2035). That is the supply twin of the demand doubling. The **physical** mix serving those loads today — not the contractual PPA mix operators advertise — still has **coal near 30%**, **renewables near 27%**, **natural gas near 26%**, and **nuclear near 15%**.
 
-On the *incremental* path to 2030, renewables are the fastest-growing slice, expanding about **22% per year** in generation tied to data centres and meeting nearly **half** of additional demand. Natural gas and coal together still cover **over 40%** of the added megawatt-hours. After 2030, small modular reactors enter the narrative: hyperscalers have publicly backed plans north of **20 GW** of SMRs, but that is a 2030s baseload story, not a 2026 interconnection cure.
+On the *incremental* path to 2030, renewables are the fastest-growing slice, expanding about **22% per year** in generation tied to data centers and meeting nearly **half** of additional demand. Natural gas and coal together still cover **over 40%** of the added megawatt-hours. After 2030, small modular reactors enter the narrative: hyperscalers have publicly backed plans north of **20 GW** of SMRs, but that is a 2030s baseload story, not a 2026 interconnection cure.
 
-National colour matters. In the United States, gas is already the largest source for data-centre electricity (**over 40%**), with renewables about **24%** and nuclear and coal near **20%** and **15%**. Through 2030, gas adds over **130 TWh** of annual generation for US data centres; renewables add about **110 TWh**. In China, coal still dominates the stock (**near 70%**), and coal and renewables each add nearly **90 TWh** of annual generation for data centres by 2030. Europe is the cleaner incremental path: renewables plus nuclear are set to supply most of the additional electricity, with a combined share rising toward **85%** by 2030.
+National colour matters. In the United States, gas is already the largest source for data-center electricity (**over 40%**), with renewables about **24%** and nuclear and coal near **20%** and **15%**. Through 2030, gas adds over **130 TWh** of annual generation for US data centers; renewables add about **110 TWh**. In China, coal still dominates the stock (**near 70%**), and coal and renewables each add nearly **90 TWh** of annual generation for data centers by 2030. Europe is the cleaner incremental path: renewables plus nuclear are set to supply most of the additional electricity, with a combined share rising toward **85%** by 2030.
 
-CO₂ from electricity generation for data centres peaks around **320 Mt** by 2030 in the Base Case before a shallow decline toward **300 Mt** by 2035. Even after the doubling, data centres remain a small slice of global power-system emissions — the stress is operational and local, not a climate pie-chart takeover.
+CO₂ from electricity generation for data centers peaks around **320 Mt** by 2030 in the Base Case before a shallow decline toward **300 Mt** by 2035. Even after the doubling, data centers remain a small slice of global power-system emissions — the stress is operational and local, not a climate pie-chart takeover.
 
 ## Grid queues and clusters are the binding constraint
 
-A data centre can be useless without a firm interconnection. The IEA estimates that unless grid risks are addressed, around **20%** of planned data-centre projects could face delays. Building new transmission in advanced economies can take **four to eight years**. Wait times for transformers and cables have **doubled** in three years. Nearly **half** of US data-centre capacity sits in **five regional clusters**, and about **50%** of US data centres under development remain inside those pre-existing large clusters — exactly where local congestion risk compounds.
+A data center can be useless without a firm interconnection. The IEA estimates that unless grid risks are addressed, around **20%** of planned data-center projects could face delays. Building new transmission in advanced economies can take **four to eight years**. Wait times for transformers and cables have **doubled** in three years. Nearly **half** of US data-center capacity sits in **five regional clusters**, and about **50%** of US data centers under development remain inside those pre-existing large clusters — exactly where local congestion risk compounds.
 
 LBNL’s *Queued Up* 2026 edition (data through end-2025) shows the supply-side mirror: roughly **8,200** active projects seeking interconnection, representing about **1,312 GW** of generation and **749 GW** of storage. Median time from interconnection request to commercial operation exceeded **five years** for projects built in 2025. Only **13%** of capacity that entered queues from 2000–2020 had reached commercial operation by end-2025; most of the rest withdrew. That is the clock hyperscalers are racing against when they announce multi-gigawatt campuses on two-to-three-year construction schedules.
 
@@ -10025,7 +10029,7 @@ Flexibility is theoretically available — spare server capacity, backup generat
 Uncertainty after 2030 is large enough that a single line chart is propaganda. The IEA’s sensitivity cases sketch the fan:
 
 - **Base Case** — ~945 TWh in 2030, ~1,200 TWh in 2035.
-- **Lift-Off** — stronger AI uptake and fewer bottlenecks; 2035 demand around **45%** above Base, exceeding **1,700 TWh** (~**4.4%** of global electricity). Fossil generation for data centres rises faster; long connection queues push more of the upside onto gas and coal.
+- **Lift-Off** — stronger AI uptake and fewer bottlenecks; 2035 demand around **45%** above Base, exceeding **1,700 TWh** (~**4.4%** of global electricity). Fossil generation for data centers rises faster; long connection queues push more of the upside onto gas and coal.
 - **High Efficiency** — same digital services with sharper hardware/software/infrastructure efficiency; more than **15%** energy savings versus Base by 2035 (~**970 TWh**).
 - **Headwinds** — slower AI uptake and tighter bottlenecks; demand plateaus near **700 TWh**, keeping the sector under **2%** of global electricity by 2035.
 
@@ -10040,15 +10044,15 @@ Several developments would rewrite the interpretation. A sustained **collapse in
 ## Caveats and methodology
 
 - **Global share ≠ local stress.** A 3% world share can still dominate Northern Virginia, Dublin, or Frankfurt substations. Cluster concentration is the analytically relevant unit.
-- **Physical mix ≠ contractual mix.** Supply shares here follow the IEA’s physical generation serving data centres (grid fuel mix plus onsite), not corporate PPA claims.
+- **Physical mix ≠ contractual mix.** Supply shares here follow the IEA’s physical generation serving data centers (grid fuel mix plus onsite), not corporate PPA claims.
 - **Only published years are charted.** Disclosed anchors include 2024 (415 TWh), 2025 update (485 TWh), 2030 Base (~945 TWh), and 2035 case endpoints. No years in between are estimated.
 - **Regional residuals are estimated.** Japan and “rest of world” levels are reconciled to IEA growth deltas and 2024 share residuals; treat them as order-of-magnitude, not census counts.
 - **Queue GW ≠ built GW.** LBNL active queue volumes include projects that will withdraw. Completion rates historically are low; use queues as a congestion signal, not a capacity forecast.
-- **Generation vs consumption.** IEA reports both demand (~415 TWh in 2024) and generation serving data centres (~460 TWh); the gap reflects losses and accounting boundaries — do not force them to match digit-for-digit.
+- **Generation vs consumption.** IEA reports both demand (~415 TWh in 2024) and generation serving data centers (~460 TWh); the gap reflects losses and accounting boundaries — do not force them to match digit-for-digit.
 
 ## The shareable takeaway
 
-Data centres used **415 TWh** in 2024 and are on track, in the IEA Base Case, for about **945 TWh** by 2030 — a doubling that still leaves them near **3%** of global electricity. The binding constraint is not that global percentage. It is that **US and China drive ~80% of the growth**, **~half of US capacity sits in five clusters**, **renewables cover only about half of incremental supply** while gas and coal cover most of the rest, and **~20% of planned projects** sit at grid-delay risk while US interconnection medians stretch past **five years**. Electricity *can* be built for AI. The open question is whether wires, transformers, and interconnection processes will let it show up where the GPUs actually plug in.
+Data centers used **415 TWh** in 2024 and are on track, in the IEA Base Case, for about **945 TWh** by 2030 — a doubling that still leaves them near **3%** of global electricity. The binding constraint is not that global percentage. It is that **US and China drive ~80% of the growth**, **~half of US capacity sits in five clusters**, **renewables cover only about half of incremental supply** while gas and coal cover most of the rest, and **~20% of planned projects** sit at grid-delay risk while US interconnection medians stretch past **five years**. Electricity *can* be built for AI. The open question is whether wires, transformers, and interconnection processes will let it show up where the GPUs actually plug in.
 
 Related reading: [record renewable capacity additions in 2024](/blog/irena-renewable-capacity-record-2024).
 
@@ -10069,7 +10073,7 @@ Related reading: [record renewable capacity additions in 2024](/blog/irena-renew
     slug: "ai-financing-research-2026",
     title: "Charted: Big Tech's Spending Has Overtaken the Cash Its Businesses Bring In",
     excerpt:
-      "Amazon, Microsoft, Alphabet, Meta and Oracle spent $560B on property and equipment in the first nine months of 2026, 103% of operating cash flow, and sold $288B of bonds by mid-December.",
+      "Amazon, Microsoft, Alphabet, Meta and Oracle spent $560B on property and equipment in the first nine months of 2026, 103% of operating cash flow, and sold $289B of bonds by mid-December.",
     content: `In the first nine months of 2026, Amazon, Microsoft, Alphabet, Meta and Oracle spent **$560 billion** on property and equipment. Their operations brought in **$543 billion**. In 2023 the same spending took 41% of operating cash flow. It now takes **103%**.
 
 ## Cash flow against spending
@@ -10460,7 +10464,7 @@ U.S. Geological Survey, [Mineral Commodity Summaries 2026, graphite](https://pub
   {
     id: "bank-loan-chargeoffs",
     slug: "bank-loan-chargeoffs-2026",
-    title: "Charted: Credit-Card Charge-Offs Run 23× Commercial Real Estate",
+    title: "Charted: Card Charge-Off Rates Run 23× Those on Commercial Real Estate",
     excerpt: "Fed SA data for 2026 Q1: net charge-offs hit 3.84% on credit cards versus 0.17% on CRE. Delinquency headlines about office loans miss the loss ledger — cards still dominate realized bank credit costs.",
     content: `Banking commentary still orbits **commercial real estate**. Office vacancies, regional-bank CRE shares, and “extend and pretend” dominate the narrative. The Federal Reserve’s own charge-off table tells a different loss story. In **2026 Q1**, seasonally adjusted **net charge-offs** on credit cards were **3.84%** of average card loans. On commercial real estate loans booked in domestic offices, the same meter printed **0.17%**. Cards write off roughly **23×** what CRE does.
 
