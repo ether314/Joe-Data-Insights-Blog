@@ -186,6 +186,7 @@ export function IssuerCountInMunicipalDistressVersusGoRatings2026Dashboard() {
       <div className="flex flex-wrap gap-2 border-b border-slate-800 px-4 py-2.5 sm:px-5">
         {PANEL_BTNS.map((b) => (
           <button
+            aria-pressed={panel === b.id}
             key={b.id}
             type="button"
             onClick={() => setPanel(b.id)}

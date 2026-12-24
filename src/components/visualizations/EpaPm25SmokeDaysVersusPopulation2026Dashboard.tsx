@@ -112,6 +112,7 @@ function ToggleRow<T extends string>({
       <div className="flex flex-wrap gap-1">
         {options.map((o) => (
           <button
+            aria-pressed={value === o.id}
             key={o.id}
             type="button"
             onClick={() => onChange(o.id)}

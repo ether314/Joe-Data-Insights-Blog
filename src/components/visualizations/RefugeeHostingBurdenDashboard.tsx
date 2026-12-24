@@ -294,6 +294,7 @@ export function RefugeeHostingBurdenDashboard() {
           ] as const
         ).map(([label, key]) => (
           <button
+            aria-pressed={sortKey === key}
             key={key}
             type="button"
             onClick={() => handleSort(key)}

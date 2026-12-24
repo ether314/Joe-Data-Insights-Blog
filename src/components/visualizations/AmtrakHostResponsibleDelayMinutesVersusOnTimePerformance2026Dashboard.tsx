@@ -121,6 +121,7 @@ function Chip({
 }) {
   return (
     <button
+      aria-pressed={active}
       type="button"
       onClick={onClick}
       className={`rounded-full px-3 py-1 text-xs font-medium transition ${

@@ -160,6 +160,7 @@ export function StreamingVideoCpiVersusCableAndSatelliteTvCpi2026Dashboard() {
           ] as const
         ).map(([id, label]) => (
           <button
+            aria-pressed={panel === id}
             key={id}
             type="button"
             onClick={() => setPanel(id)}
@@ -184,6 +185,7 @@ export function StreamingVideoCpiVersusCableAndSatelliteTvCpi2026Dashboard() {
           ] as const
         ).map(([id, label]) => (
           <button
+            aria-pressed={overlay === id}
             key={id}
             type="button"
             onClick={() => setOverlay(id)}
@@ -205,6 +207,7 @@ export function StreamingVideoCpiVersusCableAndSatelliteTvCpi2026Dashboard() {
           ] as const
         ).map(([id, label]) => (
           <button
+            aria-pressed={windowKey === id}
             key={id}
             type="button"
             onClick={() => setWindowKey(id)}
