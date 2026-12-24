@@ -47,10 +47,7 @@ function Spiral({ index, ring }: { index: number; ring: number | null }) {
       className="mx-auto block w-full max-w-xl"
     >
       {RINGS.map((level) => (
-        <g key={level}>
-          <circle r={radius(level)} fill="none" stroke="#35588f" strokeWidth="1" strokeOpacity="0.7" />
-          <text y={-radius(level) - 3} textAnchor="middle" fontSize="13" fill="#94a3b8">{level} ppm</text>
-        </g>
+        <circle key={level} r={radius(level)} fill="none" stroke="#35588f" strokeWidth="1" strokeOpacity="0.7" />
       ))}
       {MONTH_NAMES.map((name, i) => {
         const angle = (i / 12) * 2 * Math.PI;
@@ -75,6 +72,12 @@ function Spiral({ index, ring }: { index: number; ring: number | null }) {
         ),
       )}
       {ring === null ? null : <circle data-testid="ring" r={radius(ring)} fill="none" stroke="#ffffff" strokeWidth="1.5" strokeDasharray="5 5" />}
+      {/* Above the loops, with a dark edge, so the levels stay readable where lines cross them. */}
+      {RINGS.map((level) => (
+        <text key={level} y={-radius(level) + 4} textAnchor="middle" fontSize="13" fill="#e2e8f0" stroke="#070d1f" strokeWidth="4" paintOrder="stroke">
+          {level} ppm
+        </text>
+      ))}
       <circle cx={dot.x * SIZE} cy={dot.y * SIZE} r="6" fill="#ffffff" stroke={yearColor(year)} strokeWidth="3" />
     </svg>
   );
