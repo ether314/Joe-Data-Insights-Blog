@@ -1,9 +1,0 @@
-{
-  "workerId": "1",
-  "status": "idle",
-  "pid": null,
-  "jobId": null,
-  "worktreePath": "C:\\Users\\ether\\AppData\\Local\\data-insights-blog-workers\\worker-1",
-  "smokePort": 4180,
-  "updatedAt": "2026-08-25T19:15:11.618Z"
-}
