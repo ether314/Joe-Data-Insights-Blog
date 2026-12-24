@@ -85,7 +85,7 @@ export function LatestPostsSection({
             >
               {archiveLabel}
               {archiveRemainder > 0 ? (
-                <span className="font-medium text-slate-300">({archiveRemainder} more)</span>
+                <span className="font-medium text-slate-950/80">({archiveRemainder} more)</span>
               ) : null}
             </Link>
           </div>

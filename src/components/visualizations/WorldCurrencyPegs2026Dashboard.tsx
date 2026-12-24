@@ -27,7 +27,7 @@ const NAVY_PANEL = "#131c33";
 const NAVY_BORDER = "#1f2a44";
 const INK = "#e2e8f0";
 const INK_MUTED = "#94a3b8";
-const INK_DIM = "#64748b";
+const INK_DIM = "#8b9ab5";
 
 // Anchor palette
 const COL_USD = "#3b82f6";

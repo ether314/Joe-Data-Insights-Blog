@@ -124,27 +124,33 @@ function audit() {
 const { server, url: base } = await startStaticServerBound(out);
 const browser = await chromium.launch();
 let failures = 0;
+/** Loads each route the queue hands out and records what the audit finds. */
+async function worker(width, queue) {
+  const page = await browser.newPage({ viewport: { width, height: 900 }, reducedMotion: "reduce" });
+  // Only the site itself: no ads or analytics from a test run.
+  await page.route("**/*", (route) =>
+    route.request().url().startsWith(base) ? route.continue() : route.abort(),
+  );
+  for (let route = queue.shift(); route; route = queue.shift()) {
+    await page.goto(`${base}${route}`, { waitUntil: "load" });
+    await page.waitForTimeout(250);
+    const { light, faint, wide } = await page.evaluate(audit);
+    const found = [
+      ...light.map((what) => `light block ${what}`),
+      ...faint.map((what) => `low contrast ${what}`),
+      ...(width < 500 && wide > 1 ? [`scrolls sideways by ${wide}px`] : []),
+    ];
+    failures += found.length;
+    for (const line of found.slice(0, 4)) console.error(`  ${width} ${route}: ${line}`);
+    if (found.length > 4) console.error(`  ${width} ${route}: and ${found.length - 4} more`);
+  }
+  await page.close();
+}
+
 try {
   for (const width of WIDTHS) {
-    const page = await browser.newPage({ viewport: { width, height: 900 }, reducedMotion: "reduce" });
-    // Only the site itself: no ads or analytics from a test run.
-    await page.route("**/*", (route) =>
-      route.request().url().startsWith(base) ? route.continue() : route.abort(),
-    );
-    for (const route of routes) {
-      await page.goto(`${base}${route}`, { waitUntil: "load" });
-      await page.waitForTimeout(250);
-      const { light, faint, wide } = await page.evaluate(audit);
-      const found = [
-        ...light.map((what) => `light block ${what}`),
-        ...faint.map((what) => `low contrast ${what}`),
-        ...(width < 500 && wide > 1 ? [`scrolls sideways by ${wide}px`] : []),
-      ];
-      failures += found.length;
-      for (const line of found.slice(0, 8)) console.error(`  ${width} ${route}: ${line}`);
-      if (found.length > 8) console.error(`  ${width} ${route}: and ${found.length - 8} more`);
-    }
-    await page.close();
+    const queue = [...routes];
+    await Promise.all(Array.from({ length: 4 }, () => worker(width, queue)));
   }
 } finally {
   await browser.close();
