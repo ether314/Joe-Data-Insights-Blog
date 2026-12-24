@@ -6770,21 +6770,21 @@ The Loadstar, [Post-CNY demand looks weak after transpacific capacity shuffle](h
     id: "four-firm-beefpacking-share-2026",
     slug: "four-firm-beefpacking-share-2026",
     title:
-      "Charted: Four Firms Slaughtered 81% of U.S. Fed Cattle in 2021",
+      "Charted: Four Firms Slaughtered 81% of U.S. Fed Cattle in 2025",
     excerpt:
       "In some cattle regions buyers are far more concentrated than the national figure suggests, and cash sales have become a small share of the market.",
     category: "Food & Agriculture",
     themeId: "cattle-beef-squeeze",
     imageUrl:
-      "/images/food-agriculture-four-firm-beefpacking-share-2026-v2-hero.png",
+      "/images/food-agriculture-four-firm-beefpacking-share-2026-v3-hero.png",
     imageAlt:
       "Line chart of the four largest packers' share of cattle slaughter",
     publishedAt: "2026-08-23T21:00:00Z",
-    updatedAt: "2026-12-23T00:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "four-firm-beefpacking-share-2026",
     layout: "default",
-    content: `Four companies slaughtered **81%** of U.S. steers and heifers in 2021, the cattle that supply most steaks and roasts. In 1980 the figure was **35.7%**.
+    content: `Four companies slaughtered **81%** of U.S. steers and heifers in 2025, the cattle that supply most steaks and roasts. In 1980 the figure was **35.7%**.
 
 ## National concentration
 
@@ -6800,12 +6800,16 @@ The Loadstar, [Post-CNY demand looks weak after transpacific capacity shuffle](h
 | 2019 | 85 | 50 |
 | 2020 | 81 | 46 |
 | 2021 | 81 | 47 |
+| 2022 | 80 | 45 |
+| 2023 | 77 | 43 |
+| 2024 | 82 | 47 |
+| 2025 | 81 | 43 |
 
-The share for steers and heifers had reached 79.3% by 1995 and stayed in the low-to-mid 80s through 2021. Cow and bull slaughter is much less concentrated.
+The share for steers and heifers had reached 79.3% by 1995. From 2012 to 2025 it ran between 77% and 85%. Cow and bull slaughter is much less concentrated.
 
 ## Regions are tighter than the nation
 
-Cattle are usually sold to plants within trucking distance, so national figures understate how few buyers a seller may have. A concentration index (HHI) rises as fewer firms hold more of a market. For steers and heifers it was **1,687** nationally in 2021. USDA reports that regional values ran from 2,200 to 2,400 in Kansas and Nebraska and above 3,200 in Texas, Oklahoma and New Mexico.
+Cattle are usually sold to plants within trucking distance, so national figures understate how few buyers a seller may have. A concentration index (HHI) rises as fewer firms hold more of a market. For steers and heifers it was **1,716** nationally in 2025. USDA’s latest regional figures used here are for 2021, when they ran from 2,200 to 2,400 in Kansas and Nebraska and above 3,200 in Texas, Oklahoma and New Mexico.
 
 ## Fewer cattle sold for cash
 
@@ -6830,9 +6834,11 @@ These are estimates by Sterling Marketing, as reported by the Meat Institute, a 
 
 ## Sources
 
-U.S. Department of Agriculture, [Packers and Stockyards report to Congress, 2021 to 2022](https://www.ams.usda.gov/sites/default/files/media/PackersandStockyards2021_2022ReporttoCongress.pdf). USDA, [advance notice on cattle price discovery, Federal Register, October 11, 2024](https://www.govinfo.gov/content/pkg/FR-2024-10-11/pdf/2024-23528.pdf). Meat Institute, [beef cattle market update](https://www.meatinstitute.org/sites/default/files/documents/MI_BeefCattleMarketUpdate.pdf).
+U.S. Department of Agriculture, [Packers and Stockyards Division annual report, 2025](https://www.ams.usda.gov/sites/default/files/media/PSD2025AnnualReport.pdf) (2021 to 2025) and [report to Congress, 2021 to 2022](https://www.ams.usda.gov/sites/default/files/media/PackersandStockyards2021_2022ReporttoCongress.pdf) (earlier years). USDA, [advance notice on cattle price discovery, Federal Register, October 11, 2024](https://www.govinfo.gov/content/pkg/FR-2024-10-11/pdf/2024-23528.pdf). Meat Institute, [beef cattle market update](https://www.meatinstitute.org/sites/default/files/documents/MI_BeefCattleMarketUpdate.pdf).
 
-**Corrected December 23, 2026:** an earlier version plotted concentration values for Colorado and Iowa-Minnesota that had no source, had three yearly shares wrong and included plant-size and weekly margin figures we could not check.`,
+**Corrected December 23, 2026:** an earlier version plotted concentration values for Colorado and Iowa-Minnesota that had no source, had three yearly shares wrong and included plant-size and weekly margin figures we could not check.
+
+**Updated December 24, 2026:** added 2022 to 2025.`,
   },
   {
     id: "women-and-men-in-apprentice-trades-2026",
