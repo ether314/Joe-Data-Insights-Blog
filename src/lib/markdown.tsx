@@ -140,24 +140,39 @@ function findSingleDelim(text: string, delim: "*" | "_"): DelimMatch | null {
   return null;
 }
 
-/** Renders `**bold**`, `*italic*` / `_italic_`, and `[label](url)` inline markdown. */
+const CODE_SPAN_RE = /`[^`\n]+`/;
+
+/** Same-length copy with code spans blanked out, so their delimiters cannot open or close other spans. */
+function maskCodeSpans(text: string): string {
+  return text.replace(/`[^`\n]+`/g, (span) => "\u0000".repeat(span.length));
+}
+
+/**
+ * Renders `**bold**`, `*italic*` / `_italic_`, `[label](url)` and `` `code` `` inline markdown.
+ * Code spans render as <code> with their text left literal: no markdown runs inside them.
+ */
 export function renderInlineMarkdown(text: string): ReactNode {
   const nodes: ReactNode[] = [];
   let remaining = text;
   let key = 0;
 
+  // Delimiters are searched in a masked copy; every slice still comes from `remaining`.
+  // Masking keeps offsets and lengths identical.
   while (remaining.length > 0) {
-    const boldStart = remaining.indexOf("**");
-    const linkMatch = remaining.match(LINK_PATTERN);
+    const masked = maskCodeSpans(remaining);
+    const codeMatch = remaining.match(CODE_SPAN_RE);
+    const boldStart = masked.indexOf("**");
+    const linkMatch = masked.match(LINK_PATTERN);
     const linkStart = linkMatch?.index ?? -1;
-    const italicStar = findSingleDelim(remaining, "*");
-    const italicUnder = findSingleDelim(remaining, "_");
+    const italicStar = findSingleDelim(masked, "*");
+    const italicUnder = findSingleDelim(masked, "_");
 
+    const nextCode = codeMatch?.index ?? Number.POSITIVE_INFINITY;
     const nextBold = boldStart === -1 ? Number.POSITIVE_INFINITY : boldStart;
     const nextLink = linkStart === -1 ? Number.POSITIVE_INFINITY : linkStart;
     const nextItalicStar = italicStar?.start ?? Number.POSITIVE_INFINITY;
     const nextItalicUnder = italicUnder?.start ?? Number.POSITIVE_INFINITY;
-    const next = Math.min(nextBold, nextLink, nextItalicStar, nextItalicUnder);
+    const next = Math.min(nextCode, nextBold, nextLink, nextItalicStar, nextItalicUnder);
 
     if (!Number.isFinite(next)) {
       nodes.push(remaining);
@@ -168,8 +183,15 @@ export function renderInlineMarkdown(text: string): ReactNode {
       nodes.push(remaining.slice(0, next));
     }
 
+    if (next === nextCode && codeMatch) {
+      const span = codeMatch[0];
+      nodes.push(<code key={key++}>{span.slice(1, -1)}</code>);
+      remaining = remaining.slice(next + span.length);
+      continue;
+    }
+
     if (next === nextBold) {
-      const end = remaining.indexOf("**", boldStart + 2);
+      const end = masked.indexOf("**", boldStart + 2);
       if (end === -1) {
         nodes.push(remaining.slice(boldStart));
         break;
@@ -184,8 +206,11 @@ export function renderInlineMarkdown(text: string): ReactNode {
       continue;
     }
 
-    if (next === nextLink) {
-      const [, label, href] = linkMatch!;
+    if (next === nextLink && linkMatch) {
+      const labelLength = linkMatch[1].length;
+      const hrefLength = linkMatch[2].length;
+      const label = remaining.slice(linkStart + 1, linkStart + 1 + labelLength);
+      const href = remaining.slice(linkStart + labelLength + 3, linkStart + labelLength + 3 + hrefLength);
       nodes.push(
         <a
           key={key++}
@@ -197,13 +222,13 @@ export function renderInlineMarkdown(text: string): ReactNode {
           {renderInlineMarkdown(label)}
         </a>,
       );
-      remaining = remaining.slice(linkStart + linkMatch![0].length);
+      remaining = remaining.slice(linkStart + linkMatch[0].length);
       continue;
     }
 
     if (next === nextItalicStar && italicStar) {
       nodes.push(
-        <em key={key++}>{renderInlineMarkdown(italicStar.inner)}</em>,
+        <em key={key++}>{renderInlineMarkdown(remaining.slice(italicStar.start + 1, italicStar.end))}</em>,
       );
       remaining = remaining.slice(italicStar.end + 1);
       continue;
@@ -211,7 +236,7 @@ export function renderInlineMarkdown(text: string): ReactNode {
 
     if (next === nextItalicUnder && italicUnder) {
       nodes.push(
-        <em key={key++}>{renderInlineMarkdown(italicUnder.inner)}</em>,
+        <em key={key++}>{renderInlineMarkdown(remaining.slice(italicUnder.start + 1, italicUnder.end))}</em>,
       );
       remaining = remaining.slice(italicUnder.end + 1);
       continue;
@@ -225,13 +250,16 @@ export function renderInlineMarkdown(text: string): ReactNode {
 }
 
 /** Splits "title — detail" list items into a stacked title + muted detail. */
-function renderListItemContent(text: string): ReactNode {
-  let dashIndex = text.indexOf(" — ");
+export function renderListItemContent(text: string): ReactNode {
+  // Search a masked copy so a dash, bracket or star inside a code span cannot drive the split.
+  // Masking keeps offsets identical, so the slices below still come from `text`.
+  const masked = maskCodeSpans(text);
+  let dashIndex = masked.indexOf(" — ");
   // A dash inside a link's text belongs to the link; splitting there breaks it.
   while (dashIndex !== -1) {
-    const lead = text.slice(0, dashIndex);
+    const lead = masked.slice(0, dashIndex);
     if (lead.lastIndexOf("[") <= lead.lastIndexOf("]")) break;
-    dashIndex = text.indexOf(" — ", dashIndex + 1);
+    dashIndex = masked.indexOf(" — ", dashIndex + 1);
   }
   if (dashIndex === -1) {
     return renderInlineMarkdown(text);
@@ -239,7 +267,7 @@ function renderListItemContent(text: string): ReactNode {
 
   // Do not split when the dash sits inside unclosed **bold** or *italic*
   // (e.g. **Title — 45%**). Splitting would leave literal markers in the DOM.
-  const before = text.slice(0, dashIndex);
+  const before = masked.slice(0, dashIndex);
   const boldMarkersBefore = before.match(/\*\*/g)?.length ?? 0;
   if (boldMarkersBefore % 2 === 1) {
     return renderInlineMarkdown(text);
