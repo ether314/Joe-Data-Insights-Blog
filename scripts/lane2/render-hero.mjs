@@ -93,7 +93,7 @@ function asteroidHero() {
   return frame(
     "Closer Than the Moon",
     `${asteroids.HEADLINE.passes} known asteroid passes in ${year}, through December 22`,
-    [["Seen only afterwards", ORANGE], ["Seen that day or earlier", BLUE]],
+    [["Seen only afterward", ORANGE], ["Seen that day or earlier", BLUE]],
     axes + dots,
   );
 }

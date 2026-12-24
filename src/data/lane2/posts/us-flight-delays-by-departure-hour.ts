@@ -31,14 +31,14 @@ claim(AIRPORTS.length === 40 && AIRPORTS.every((a) => a.eveningPct! > a.morningP
 claim(CARRIERS.every((c) => c.eveningPct! > c.morningPct!), "evening is worse at every reporting airline");
 claim(best.hour === 5 && worst.hour === 19, "5 a.m. is the best busy hour and 7 p.m. the worst");
 claim(share(5) < 20 && share(20) > 45, "late-arriving aircraft grows from a small to about half of delay minutes");
-claim(TOTAL.evening.cancelledPct! > TOTAL.morning.cancelledPct!, "evening flights were cancelled more often");
+claim(TOTAL.evening.cancelledPct! > TOTAL.morning.cancelledPct!, "evening flights were canceled more often");
 claim(TOTAL.evening.late60Pct! > 3 * TOTAL.morning.late60Pct!, "hour-long delays are more than three times as common");
 claim([...byMonth].sort((a, b) => b.evening - a.evening).slice(0, 2).map((m) => m.month).sort().join() === "July,June", "June and July had the worst evenings");
 claim(hour(23).latePct! < hour(21).latePct! && hour(21).latePct! < worst.latePct!, "the late share eases at night");
 claim(worstEvening.month === "July" && byMonth.every((m) => m.evening > m.morning), "July evenings worst; every month worse in the evening");
 
 const hourTable = mdTable(
-  ["Scheduled departure", "Flights", "Late 15+ minutes", "Late 60+ minutes", "Cancelled"],
+  ["Scheduled departure", "Flights", "Late 15+ minutes", "Late 60+ minutes", "Canceled"],
   [5, 7, 9, 11, 13, 15, 17, 19, 21].map((h) => [clock(h), num(hour(h).flights), `${hour(h).latePct}%`, `${hour(h).late60Pct}%`, `${hour(h).cancelledPct}%`]),
 );
 const airportTable = mdTable(
@@ -61,7 +61,7 @@ In ${YEAR}, U.S. domestic flights scheduled to leave between 5 and 9 a.m. arrive
 
 ## What counts as late
 
-The Bureau of Transportation Statistics considers a flight delayed when it arrives 15 or more minutes after its scheduled time. This article uses that line. Cancelled and diverted flights have no arrival delay, so they are counted separately and are not in the late share.
+The Bureau of Transportation Statistics considers a flight delayed when it arrives 15 or more minutes after its scheduled time. This article uses that line. Canceled and diverted flights have no arrival delay, so they are counted separately and are not in the late share.
 
 The hour is the scheduled departure time at the origin airport, in local time. A flight listed for 6 p.m. counts as a 6 p.m. flight even if it left at 9.
 
