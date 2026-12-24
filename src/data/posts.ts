@@ -1804,9 +1804,9 @@ U.S. Census Bureau, [Housing Vacancies and Homeownership, Table 19](https://www.
     id: "cbp-southwest-land-border-encounters-versus-prior-peaks-2026",
     slug: "cbp-southwest-land-border-encounters-versus-prior-peaks-2026",
     title:
-      "3.7% of Peak: CBP Southwest Land-Border Encounters Versus 2022–2023 Highs",
+      "3.6% of Peak: CBP Southwest Land-Border Encounters Versus 2022–2023 Highs",
     excerpt:
-      "U.S. Border Patrol southwest land-border encounters in July 2026 were 9,295, about 3.7% of the December 2023 peak of 249,740.",
+      "U.S. Border Patrol southwest land-border encounters in November 2026 were 8,867, about 3.6% of the December 2023 peak of 249,740.",
     category: "Politics",
     themeId: "cbp-southwest-encounters",
     imageUrl:
@@ -1817,7 +1817,7 @@ U.S. Census Bureau, [Housing Vacancies and Homeownership, Table 19](https://www.
     featured: true,
     visualization: "cbp-southwest-land-border-encounters-versus-prior-peaks-2026",
     layout: "default",
-    content: `The operational question for any desk watching southwest land-border enforcement is not whether recent months are “low” in the abstract. It is how low they are **relative to the last two peak years**. U.S. Customs and Border Protection (CBP) publishes monthly southwest land-border encounter totals that combine U.S. Border Patrol (USBP) Title 8 apprehensions between ports of entry with Office of Field Operations (OFO) Title 8 inadmissibles at ports — and, while it was active, Title 42 expulsions. The continuous series that travels cleanly from the 2022–2023 surge into fiscal year 2026 is the **Border Patrol** southwest land-border encounter count. On that series, **July 2026** printed **9,295** encounters. **December 2023**, the highest month in the modern tables used here, printed **249,740**. July sits at roughly **3.7%** of that peak — a **96%** decline on the same metric.
+    content: `The operational question for any desk watching southwest land-border enforcement is not whether recent months are “low” in the abstract. It is how low they are **relative to the last two peak years**. U.S. Customs and Border Protection (CBP) publishes monthly southwest land-border encounter totals that combine U.S. Border Patrol (USBP) Title 8 apprehensions between ports of entry with Office of Field Operations (OFO) Title 8 inadmissibles at ports — and, while it was active, Title 42 expulsions. The continuous series that travels cleanly from the 2022–2023 surge into fiscal year 2027 is the **Border Patrol** southwest land-border encounter count. On that series, **November 2026** printed **8,867** encounters. **December 2023**, the highest month in the modern tables used here, printed **249,740**. November sits at roughly **3.6%** of that peak — a **96%** decline on the same metric.
 
 Full CBP southwest land-border encounters (USBP + OFO) ran even higher at the crest: about **302,000** in December 2023 on the compiled demographic totals, consistent with CBP’s own operational update that month. Port-of-entry processing mattered at the peaks. It does not change the directional story for the latest prints: the floor that opened in early 2025 is a different regime from the 200k-per-month world of 2022 and late 2023.
 
@@ -1829,7 +1829,7 @@ CBP’s southwest land-border **encounter** concept is an **event** count. An in
 
 USBP encounters are primarily between ports of entry. OFO encounters are primarily at ports. Title 42 public-health expulsions ran from March 2020 through **May 11, 2023** and are folded into encounter totals for those months. After Title 42 ended, the mix shifted toward Title 8 processing even as volumes rebounded into the autumn 2023 surge. None of those definitional layers erase the December 2023 crest or the 2025–2026 floor; they do mean year-over-year comparisons across the May 2023 breakpoint should be read with the authority change in view.
 
-Live CBP extracts remain subject to revision until fiscal-year close. The figures here follow published monthly tables and widely used compilations of those tables (including Pew Research Center’s Border Patrol monthly series through late 2025 and CBP’s FY2026 nationwide table through July 2026).
+Live CBP extracts remain subject to revision until fiscal-year close. The monthly figures here are summed from CBP’s nationwide encounter data files for fiscal 2021 through November 2026, using the newest file for each month. The comparison back to 1970 follows Pew Research Center.
 
 ## The 2022–2023 peak months on one ladder
 
@@ -1839,53 +1839,53 @@ Selected months against the December 2023 USBP peak:
 
 | Month | USBP encounters | Full CBP (USBP+OFO) | Share of Dec 2023 USBP peak |
 | --- | ---: | ---: | ---: |
-| Dec 2023 (peak) | 249,740 | ~301,982 | 100% |
+| Dec 2023 (peak) | 249,740 | ~301,981 | 100% |
 | May 2022 (spring peak) | 224,370 | ~241,136 | 89.8% |
 | Sep 2023 | 218,763 | ~269,735 | 87.6% |
-| Jul 2022 | 181,834 | ~200,162 | 72.8% |
-| Jul 2023 | 132,642 | ~183,479 | 53.1% |
-| Jul 2026 (latest) | 9,295 | 12,732 | 3.7% |
+| Nov 2022 | 207,680 | ~235,173 | 83.2% |
+| Nov 2023 | 191,106 | ~242,399 | 76.5% |
+| Nov 2026 (latest) | 8,867 | 11,859 | 3.6% |
 
-Same-month matching is the cleanest way to strip seasonality out of the narrative. July 2026 is not merely lower than an arbitrary peak month; it is about **5%** of July 2022 and about **7%** of July 2023 on the USBP series. The same-month ladder in the dashboard extends that logic across the calendar.
+Same-month matching is the cleanest way to strip seasonality out of the narrative. November 2026 is not merely lower than an arbitrary peak month; it is about **4%** of November 2022 and about **5%** of November 2023 on the USBP series. The same-month ladder in the dashboard extends that logic across the calendar.
 
 ## From peak to floor: the path after December 2023
 
-The descent was not a single cliff. January 2024 opened at **124,215** USBP encounters — already half the prior month — then drifted through the spring in the 110k–140k band. By July 2024 the print was **56,400**. The second half of calendar 2024 stayed in the mid-tens of thousands. January 2025 printed **29,105**. February 2025 broke into single-digit thousands (**8,349**) and stayed there: every full month from February 2025 through July 2026 has been below **11,000** on the USBP southwest series, with a trough of **4,592** in July 2025.
+The descent was not a single cliff. January 2024 opened at **124,215** USBP encounters — already half the prior month — then drifted through the spring in the 110k–140k band. By July 2024 the print was **56,400**. The second half of calendar 2024 stayed in the mid-tens of thousands. January 2025 printed **29,105**. February 2025 broke into single-digit thousands (**8,349**) and stayed there: every full month from February 2025 through November 2026 was below **11,000** on the USBP southwest series, with a trough of **4,592** in July 2025.
 
 That floor is lower than the early-pandemic April 2020 USBP print of **16,182** that often served as the previous “how low can it go” reference. It is also lower than typical monthly prints from the late 2010s outside of brief enforcement shocks. Fiscal **2025** closed at **237,538** USBP southwest encounters — then the lowest fiscal-year total since **1970** on the Pew/CBP historical compilation (fiscal 2026 has since ended lower, at **98,705**) — after fiscal years **2022** (**2.21 million**) and **2023** (**2.05 million**) had each cleared two million.
 
-FY2026 year-to-date through July (ten months) sat near **81,000** USBP encounters. Even if the remaining two months doubled the recent monthly pace, the fiscal year would remain an order of magnitude below the 2022–2023 peaks.
+Fiscal 2026, which ended in September 2026, had **98,705** USBP southwest encounters, less than half the fiscal 2025 total. The first two months of fiscal 2027, October and November 2026, had **17,145**.
 
 ## USBP versus ports at the crest
 
 Full CBP southwest land-border encounters matter for resource and asylum-processing stories because OFO volume was not a rounding error at the peaks. In December 2023, OFO accounted for roughly **52,000** of the ~302,000 total — about **17%**. In September 2023 the OFO share was larger still relative to USBP. Stacked bars for May 2022, December 2022, September 2023, and December 2023 show Border Patrol still carrying the majority, but ports absorbing a material minority that pure “gotaways between the ports” rhetoric leaves out.
 
-The FY2026 nationwide table used here for the months through July 2026 highlights southwest **Border Patrol** apprehensions. Treating July 2026’s **9,295** as a USBP figure keeps the peak-ratio honest. Readers who need port-of-entry inadmissibles for the floor months should pull the southwest land-border encounters dashboard CSV from CBP’s document library when the OFO breakout is required for a separate claim.
+Ports still account for part of the much smaller total. In November 2026 there were **8,867** Border Patrol encounters and **2,992** at ports of entry, **11,859** in all. Keeping the peak ratio on Border Patrol figures alone compares like with like.
 
 ## Fiscal years compress the monthly drama
 
-Monthly charts show the spike and the collapse. Fiscal-year totals show the cumulative load on processing systems. FY2022’s **2.21 million** USBP southwest encounters remain the record in the modern encounter-definition era. FY2023 stayed above **2.0 million**. FY2024 fell to **1.53 million** — still elevated versus the 2010s — before FY2025’s collapse to **0.24 million**. The interactive fiscal-year panel is deliberately a bar stack of annual totals, not another monthly line: desks that staff detention, asylum, and court dockets inherit fiscal-year volumes even when the political conversation latches onto a single month.
+Monthly charts show the spike and the collapse. Fiscal-year totals show the cumulative load on processing systems. FY2022’s **2.21 million** USBP southwest encounters remain the record in the modern encounter-definition era. FY2023 stayed above **2.0 million**. FY2024 fell to **1.53 million** — still elevated versus the 2010s — before FY2025’s collapse to **0.24 million** and FY2026’s further fall to about **0.10 million**. The interactive fiscal-year panel is deliberately a bar stack of annual totals, not another monthly line: desks that staff detention, asylum, and court dockets inherit fiscal-year volumes even when the political conversation latches onto a single month.
 
 A useful ratio for briefings: FY2025’s entire year (**237,538**) is roughly equal to **one peak month** from late 2023. December 2023 alone exceeded that fiscal-year total.
 
 ## Caveats that should travel with every peak ratio
 
-Several caveats belong next to the 3.7% headline. First, **encounters ≠ unique people**; recidivism inflates event counts relative to individuals. Second, **Title 42’s end** in May 2023 changed processing pathways even as volumes later rebounded, so mechanism stories differ across the peak era. Third, **OFO-inclusive totals** are shown for peak months where compiled; the FY2026 nationwide extract used here, through July 2026, is USBP-forward for the southwest border line. Fourth, CBP’s live systems revise; final fiscal-year workbooks can differ slightly from mid-year dashboard extracts. Fifth, enforcement intensity, Mexican interdiction, asylum rule changes, and app-based scheduling all moved during 2024–2026 — this brief measures the **outcome series**, not a single causal weight.
+Several caveats belong next to the 3.6% headline. First, **encounters ≠ unique people**; recidivism inflates event counts relative to individuals. Second, **Title 42’s end** in May 2023 changed processing pathways even as volumes later rebounded, so mechanism stories differ across the peak era. Third, the headline ratio uses Border Patrol figures; totals that include ports of entry are shown separately. Fourth, CBP’s live systems revise; final fiscal-year workbooks can differ slightly from mid-year dashboard extracts. Fifth, enforcement intensity, Mexican interdiction, asylum rule changes, and app-based scheduling all moved during 2024–2026 — this brief measures the **outcome series**, not a single causal weight.
 
-None of those caveats restore a 200k-per-month reading to July 2026. On the published Border Patrol southwest land-border series, July 2026 was a few percent of the December 2023 peak, a few percent of the May 2022 spring crest on a same-month basis against 2022, and part of a fiscal-year path that no longer resembled the 2022–2023 load.
+None of those caveats restore a 200k-per-month reading to November 2026. On the published Border Patrol southwest land-border series, November 2026 was a few percent of the December 2023 peak, a few percent of the May 2022 spring crest on a same-month basis against 2022, and part of a fiscal-year path that no longer resembled the 2022–2023 load.
 
 ## What the peak comparison is for
 
-Peak ratios are a briefing tool, not a policy verdict. They tell operations and politics desks whether the current month is in the same statistical neighborhood as the last crisis window. On that narrow question, the answer is no: July 2026’s **9,295** USBP southwest encounters are **3.7%** of December 2023’s **249,740**, and the calendar overlay shows 2026 months lying almost flat against the 2022 and 2023 seasonal curves. Use the dashboard’s window and metric toggles to hold the peak era, the post-January 2024 descent, or FY2026 alone — and keep USBP and full-encounter claims labeled separately when OFO is in the numerator.
+Peak ratios are a briefing tool, not a policy verdict. They tell operations and politics desks whether the current month is in the same statistical neighborhood as the last crisis window. On that narrow question, the answer is no: November 2026’s **8,867** USBP southwest encounters are **3.6%** of December 2023’s **249,740**, and the calendar overlay shows 2026 months lying almost flat against the 2022 and 2023 seasonal curves. Use the dashboard’s window and metric toggles to hold the peak era, the post-January 2024 descent, or fiscal 2026 alone — and keep USBP and full-encounter claims labeled separately when OFO is in the numerator.
 
 
-**Updated December 23, 2026:** fiscal 2026 has since ended with 98,705 Border Patrol encounters on the southwest border, or 139,983 counting ports of entry. November 2026 had 8,867 Border Patrol encounters. The July 2026 total including ports, listed as unavailable before, was 12,732. [CBP data file](https://www.cbp.gov/sites/default/files/2026-12/nationwide-encounters-fy24-fy27-nov-aor.csv).`,
+**Updated December 24, 2026:** the monthly series and charts now run through November 2026. CBP’s revisions changed a few earlier months by small amounts; July 2026, first published here as 9,295, is 9,296. Fiscal 2026 ended with 98,705 Border Patrol encounters on the southwest border, or 139,983 counting ports of entry. [CBP data file](https://www.cbp.gov/sites/default/files/2026-12/nationwide-encounters-fy24-fy27-nov-aor.csv).`,
     format: "data-story",
     keyPoints: [
-      "Jul 2026 USBP SW encounters: 9,295 — 3.7% of Dec 2023 peak (249,740)",
+      "Nov 2026 USBP SW encounters: 8,867 — 3.6% of Dec 2023 peak (249,740)",
       "Dec 2023 full CBP SW encounters ~302k; May 2022 spring USBP peak 224,370",
       "FY2025 USBP SW total 237,538, then the lowest since 1970; FY2026 ended lower, at 98,705",
-      "Every full month Feb 2025–Jul 2026 printed below 11,000 USBP SW encounters",
+      "Every full month Feb 2025–Nov 2026 printed below 11,000 USBP SW encounters",
     ],
   },
   {

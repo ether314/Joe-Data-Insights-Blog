@@ -21,8 +21,8 @@ import {
 } from "../src/data/cbp-southwest-land-border-encounters-versus-prior-peaks-2026-data.ts";
 
 assert.equal(HEADLINE.peakUsbp, 249_740);
-assert.equal(HEADLINE.latestUsbp, 9_295);
-assert.equal(HEADLINE.latestShareOfPeakPct, 3.7);
+assert.equal(HEADLINE.latestUsbp, 8_867);
+assert.equal(HEADLINE.latestShareOfPeakPct, 3.6);
 assert.equal(HEADLINE.fy2025Usbp, 237_538);
 assert.ok(MONTHLY.length >= 50);
 assert.ok(SAME_MONTH_LADDER.length === 12);
@@ -74,9 +74,9 @@ async function main() {
     await clickBtn(page, "Fiscal-year stack");
     await clickBtn(page, "Calendar overlay");
     await clickBtn(page, "Peak path");
-    await clickBtn(page, "FY2026 YTD");
+    await clickBtn(page, "FY2026");
     await clickBtn(page, "% of Dec 2023 peak");
-    await clickBtn(page, "Oct 21–Jul 26");
+    await clickBtn(page, "Oct 21–Nov 26");
 
     const audit = await auditVizInteractions(page, slug);
     console.log("interaction audit", audit);
