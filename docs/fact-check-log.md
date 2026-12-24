@@ -1014,3 +1014,11 @@ All 160 live posts: a script flagged numbers in titles, excerpts, key points and
 - **Headlines or key points fixed:** border encounters (fiscal 2025 is no longer the lowest), card APR title (later data), crushed stone (price-adjusted spending fell in 2025), card delinquency title (a rate of new lateness, not a level), charge-off title (rates, not dollars), HUD count (names the year), Nigeria (5.5 everywhere), bond total ($289B), American spelling in the power grid post.
 - **Left as is:** the illustrated card delinquency thumbnail still says "90-day delinquency rate" for the flow figure.
 
+## Round 42: counting errors in posts built from row-level files (December 24, 2026)
+
+Looked for the class of error behind the Maryland library figure: total or repeated rows in rankings, different sets of entries across years, and mismatched population bases. No external requests.
+
+- **Fixed: jail population and property crime.** A head count of people in jail was indexed beside a crime rate per resident. Using the Bureau of Justice Statistics rate per 100,000 residents, jails were at 87% of 2019 (not 90%) against 85% for property crime.
+- **Checked, no change:** chart data of all 156 posts that have it, for total and region rows (those found are labeled and intended); transit trips by agency size (same-agency index matches the all-agency 81.3, and partial 2025 reporters carry 0.08% of trips); PFAS state shares (one count per system); smoke days (one row per metro and day); deflation economies (all countries); sand importers; business applications per new employer (matched cohorts); child care state prices (published figures).
+- **Not rechecked from raw rows:** posts whose figures are published totals, and trucking revocations, police and fire pension plans and orbital objects, where only the article's stated method was read.
+

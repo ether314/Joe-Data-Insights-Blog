@@ -3038,41 +3038,43 @@ Federal Transit Administration, [National Transit Database monthly ridership dat
     id: "jail-adp-versus-property-crime-after-2019-2026",
     slug: "jail-adp-versus-property-crime-after-2019-2026",
     title:
-      "Charted: Jail Populations Have Recovered More Than Property Crime, 90% vs. 85% of 2019",
+      "Charted: Jail Rates Have Recovered Slightly More Than Property Crime, 87% vs. 85% of 2019",
     excerpt:
-      "New figures for 2024 show the average jail population about 10% below its pre-pandemic level and the property crime rate about 15% below.",
+      "In 2024 the share of residents held in local jails was about 13% below its pre-pandemic level and the property crime rate about 15% below.",
     category: "Politics",
     themeId: "incarceration-crime-gap",
     imageUrl:
-      "/images/politics-jail-adp-versus-property-crime-after-2019-2026-v2-hero.png",
+      "/images/politics-jail-adp-versus-property-crime-after-2019-2026-v3-hero.png",
     imageAlt:
-      "Bar chart of jail population and property crime relative to 2019",
+      "Bar chart of the jail rate and property crime rate relative to 2019",
     publishedAt: "2026-08-26T14:00:00Z",
-    updatedAt: "2026-12-23T00:00:00Z",
+    updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
     visualization: "jail-adp-versus-property-crime-after-2019-2026",
     layout: "default",
-    content: `In 2024 the average number of people held in U.S. local jails was **90%** of its 2019 level. The rate of reported property crime was **85%** of its 2019 level. Compared with before the pandemic, jail populations had recovered **more** than property crime.
+    content: `In 2024 U.S. local jails held **194** people per 100,000 residents at midyear, **87%** of the 2019 rate of 224. The rate of reported property crime was **85%** of its 2019 level. Compared with before the pandemic, the jail rate had recovered **slightly more** than property crime.
 
 ## Both series, 2019 = 100
 
-| Year | Jail average daily population | Property crime rate |
+| Year | Jail incarceration rate | Property crime rate |
 | --- | ---: | ---: |
-| 2015 | 97.0 | 118.6 |
-| 2016 | 98.6 | 117.4 |
-| 2017 | 100.5 | 112.4 |
-| 2018 | 99.5 | 105.0 |
+| 2015 | 101.3 | 118.6 |
+| 2016 | 102.2 | 117.4 |
+| 2017 | 102.2 | 112.4 |
+| 2018 | 100.9 | 105.0 |
 | 2019 | 100.0 | 100.0 |
-| 2020 | 88.7 | 92.7 |
-| 2022 | 87.9 | 94.7 |
-| 2023 | 89.6 | 93.2 |
-| 2024 | 90.0 | 84.6 |
+| 2020 | 74.1 | 92.7 |
+| 2022 | 88.4 | 94.7 |
+| 2023 | 87.9 | 93.2 |
+| 2024 | 86.6 | 84.6 |
 
-A year earlier the order was the other way round: property crime was at 93.2 and jails at 89.6. We leave out 2021, when too few police agencies reported for a reliable national estimate.
+The jail rate counts people held on one day at midyear, so 2020 reflects June of the first pandemic year.
+
+A year earlier the order was the other way round: property crime was at 93.2 and jails at 87.9. We leave out 2021, when too few police agencies reported for a reliable national estimate.
 
 ## People in jail
 
-Local jails held an average of **667,700** people a day in the year to June 2024, against 741,900 in 2019. There were 7.9 million admissions in 2024.
+Local jails held an average of **667,700** people a day in the year to June 2024, against 741,900 in 2019, or 90% as many. The U.S. population grew over those years, so the fall per resident is larger. There were 7.9 million admissions in 2024.
 
 ## Property crime by type
 
@@ -3092,7 +3094,9 @@ Jails hold people for many reasons, not only property offenses, and reported cri
 
 Bureau of Justice Statistics, [Jail Inmates in 2024, statistical tables](https://bjs.ojp.gov/document/ji24st.pdf). Federal Bureau of Investigation, [Summary of Reported Crimes in the Nation, 2025](https://cde.ucr.cjis.gov/LATEST/resources/reports/UCR_Summary_of_Reported_Crimes_in_the_Nation_2025.pdf).
 
-**Corrected December 23, 2026:** an earlier version used wrong property crime rates, stopped at 2023 and showed a geographic chart with no source. The 2024 figures reverse its headline.`,
+**Corrected December 23, 2026:** an earlier version used wrong property crime rates, stopped at 2023 and showed a geographic chart with no source. The 2024 figures reverse its headline.
+
+**Corrected December 24, 2026:** we had compared a head count of people in jail with a property crime rate per resident, which overstated the gap. Both are now per resident: 87% and 85% of 2019, not 90% and 85%.`,
   },
   {
     id: "issuer-count-in-municipal-distress-versus-go-ratings-2026",
