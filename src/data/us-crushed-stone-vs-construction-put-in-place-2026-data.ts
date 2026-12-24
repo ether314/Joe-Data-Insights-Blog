@@ -61,23 +61,23 @@ export const SPEND = [
 export const INTENSITY = [
   {
     "year": "2021",
-    "Tonnes per $1B": 1.64
+    "Metric tons per $1B": 1.64
   },
   {
     "year": "2022",
-    "Tonnes per $1B": 1.663
+    "Metric tons per $1B": 1.663
   },
   {
     "year": "2023",
-    "Tonnes per $1B": 1.599
+    "Metric tons per $1B": 1.599
   },
   {
     "year": "2024",
-    "Tonnes per $1B": 1.428
+    "Metric tons per $1B": 1.428
   },
   {
     "year": "2025",
-    "Tonnes per $1B": 1.452
+    "Metric tons per $1B": 1.452
   }
 ];
 

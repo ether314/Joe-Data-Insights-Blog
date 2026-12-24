@@ -25,7 +25,7 @@ export const SOURCE_NOTE =
   "incidents, but the reports do not isolate fire-size codes. Type 1 " +
   "helicopter contract splits are from the same reports; CY2020–2021 Type 1 " +
   "use was dominated by CWN/surge task orders after EU Type 1 acquisitions " +
-  "were delayed or cancelled. EU vs CWN daily/hourly rate spreads are " +
+  "were delayed or canceled. EU vs CWN daily/hourly rate spreads are " +
   "published contract benchmarks (Fire Aviation desk composite, 2018; USFS " +
   "Large Airtanker Modernization Strategy, 2018). Implied flight $/hour " +
   "series divide IBS flight-time pay by total LAT/VLAT hours — a blended " +

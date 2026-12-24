@@ -190,7 +190,7 @@ export function RefugeeHostingBurdenDashboard() {
             color: INCOME_COLORS.upper_middle,
           },
           {
-            label: "Neighbouring hosts",
+            label: "Neighboring hosts",
             value: fmtPct(GLOBAL_SUMMARY.neighboringCountriesSharePct, 0),
             sub: "Next to country of origin",
             color: REGION_COLORS["Middle East"],
@@ -426,7 +426,7 @@ export function RefugeeHostingBurdenDashboard() {
                   <dd className="text-right font-medium text-slate-800">{selected.primaryOrigin}</dd>
                 </div>
                 <div className="flex justify-between gap-4">
-                  <dt className="text-slate-500">Neighbouring host</dt>
+                  <dt className="text-slate-500">Neighboring host</dt>
                   <dd className="font-semibold text-slate-900">
                     {selected.neighborsMajority ? "Yes" : "No"}
                   </dd>

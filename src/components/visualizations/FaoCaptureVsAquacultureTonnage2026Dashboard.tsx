@@ -17,7 +17,7 @@ type Panel = {
 const PANELS: Panel[] = [
   { label: "Over time", title: "Farmed share of world production, %", kind: "bar", data: HIST, category: "year", unit: "%", series: [["Farmed share", "#2563eb"]] },
   { label: "Regions", title: "Farmed share by region, 2024, %", kind: "hbar", data: REGION, category: "region", unit: "%", series: [["Farmed share", "#0d9488"]] },
-  { label: "Producers", title: "Production of the largest producers, 2024, million tonnes", kind: "hbar", data: PRODUCERS, category: "country", unit: "", series: [["Million tonnes", "#f59e0b"]] },
+  { label: "Producers", title: "Production of the largest producers, 2024, million metric tons", kind: "hbar", data: PRODUCERS, category: "country", unit: "", series: [["Million metric tons", "#f59e0b"]] },
 ];
 
 const TICK = { fontSize: 11, fill: "#64748b" };

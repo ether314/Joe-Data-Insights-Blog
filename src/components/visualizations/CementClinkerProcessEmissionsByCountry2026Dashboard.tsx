@@ -15,9 +15,9 @@ type Panel = {
 };
 
 const PANELS: Panel[] = [
-  { label: "Largest in 2025", title: "Process CO2 by country, 2025, million tonnes", kind: "hbar", data: TOP, category: "country", unit: "", series: [["Mt", "#2563eb"]] },
-  { label: "Since 1990", title: "Process CO2, million tonnes", kind: "line", data: TREND, category: "year", unit: "", series: [["China", "#dc2626"], ["India", "#f59e0b"], ["Vietnam", "#0d9488"], ["Everyone else", "#94a3b8"]] },
-  { label: "World total", title: "World process CO2, million tonnes", kind: "bar", data: WORLD, category: "year", unit: "", series: [["Mt", "#2563eb"]] },
+  { label: "Largest in 2025", title: "Process CO2 by country, 2025, million metric tons", kind: "hbar", data: TOP, category: "country", unit: "", series: [["Mt", "#2563eb"]] },
+  { label: "Since 1990", title: "Process CO2, million metric tons", kind: "line", data: TREND, category: "year", unit: "", series: [["China", "#dc2626"], ["India", "#f59e0b"], ["Vietnam", "#0d9488"], ["Everyone else", "#94a3b8"]] },
+  { label: "World total", title: "World process CO2, million metric tons", kind: "bar", data: WORLD, category: "year", unit: "", series: [["Mt", "#2563eb"]] },
 ];
 
 const TICK = { fontSize: 11, fill: "#64748b" };
