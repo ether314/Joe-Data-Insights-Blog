@@ -73,7 +73,7 @@ The fair comparison is at the same age. Cycle 25 is ${age} months past its start
 | 24 | ${one(avg24)} |
 | 25 | ${one(avg25)} |
 
-That puts the current cycle **${percent(avg25 / avg24 - 1)}% above Cycle 24** and ${percent(1 - avg25 / avg23)}% below Cycle 23 over the same stretch. Month for month, it counted more than Cycle 24 did at that age in **${lead.ahead} of ${lead.compared} months**. The comparison starts at month ${from} because NOAA's monthly file begins ${monthsBetween(c23.start, MONTHLY[0][0])} months after Cycle 23 did.
+That puts the current cycle **${percent(avg25 / avg24 - 1)}% above Cycle 24** and ${percent(1 - avg25 / avg23)}% below Cycle 23 over the same stretch. Month for month, it counted more than Cycle 24 did at that age in **${lead.ahead} of ${lead.compared} months**. The comparison starts at month ${from} because NOAA's own count in this file begins ${monthsBetween(c23.start, MONTHLY[0][0])} months after Cycle 23 did.
 
 ## Where the Sun stands now
 
