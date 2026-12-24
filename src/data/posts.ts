@@ -11702,7 +11702,7 @@ Several forces reshaped the map:
     slug: "humanoid-robot-platforms-compared-2026",
     title: "Charted: 361 Humanoid Robot Versions, and Only 91 Shipping Today",
     excerpt:
-      "Humanoid robot versions from 2005 research walkers to 100 new ones unveiled in 2026: 361 versions from 125 makers, 91 shipping today, a median orderable price near $26.1k, and only 22 that disclose five core specs. Filter by year, browse demo videos by type, and sort every spec in the dashboard.",
+      "361 humanoid robot versions from 125 makers, 2005 to 2026: 91 shipping today, a median orderable price near $26.1k, and only 22 disclosing five core specs.",
     content: `
 Humanoid robots have gone from a handful of research walkers to more than a hundred new versions a year. To trace that history and see what is actually on offer today, this article pulls together public specs, prices, photos, demo videos, shipment counts and funding for every humanoid maker that could be found: **361 robot versions** from **125 profiled makers** (133 producers found; 8 well-known names turned out to have no humanoid on offer), plus 40 configuration options of those versions. The interactive dashboard below holds every row, with a year filter that narrows every chart and table of robot versions to the years you pick; this page walks through what the numbers say.
 
