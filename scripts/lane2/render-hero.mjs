@@ -51,6 +51,7 @@ const wealthData = await load("wealth");
 const campaignData = await load("campaign-money");
 const ordersData = await load("executive-orders");
 const bondData = await load("savings-bonds");
+const gamblingData = await load("gambling");
 const driverData = await load("drivers");
 const ecommerceData = await load("ecommerce");
 const homeSizeData = await load("home-size");
@@ -592,7 +593,23 @@ const bondHero = () => {
   return frame("I Bonds Jump in November", "Monthly I bond purchases through TreasuryDirect, last 24 months", [["Earlier months", BLUE], ["November 2026", ORANGE]], bars + ends);
 };
 
+const gamblingHero = () => {
+  const rows = gamblingData.ANNUAL.filter((r) => Number(r.period) >= 1990);
+  const slot = WIDTH / rows.length;
+  const share = (r) => (100 * r.total) / r.pce;
+  const max = Math.max(...rows.map(share));
+  const bars = rows.map((r, i) => {
+    const h = (share(r) / max) * (BOTTOM - TOP - 50);
+    const marked = share(r) === max || i === rows.length - 1;
+    const tag = marked ? text(LEFT + i * slot + slot / 2, BOTTOM - h - 16, `${share(r).toFixed(2)}%`, 30, ORANGE) : "";
+    return `<rect x="${LEFT + i * slot + 3}" y="${BOTTOM - h}" width="${slot - 6}" height="${h}" fill="${marked ? ORANGE : BLUE}"/>${tag}`;
+  }).join("");
+  const ends = text(LEFT + 30, BOTTOM + 44, rows[0].period, 24, MUTED) + text(LEFT + WIDTH - 30, BOTTOM + 44, rows.at(-1).period, 24, MUTED);
+  return frame("Gambling's Share of Spending", "Gambling as a percent of U.S. consumer spending, net of winnings", [["Other years", BLUE], ["2006 peak and latest", ORANGE]], bars + ends);
+};
+
 const HEROES = {
+  "economics-gambling-share-of-consumer-spending-below-2006-peak": gamblingHero,
   "finance-i-bond-sales-jumped-sevenfold-in-november-2026": bondHero,
   "politics-executive-orders-slowed-sharply-in-2026": ordersHero,
   "politics-candidates-own-money-hit-a-high-in-2026-house-races": campaignHero,

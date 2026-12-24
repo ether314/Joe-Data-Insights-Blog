@@ -163,4 +163,7 @@ NODE_OPTIONS="--import $PWD/scripts/lane2/use-system-chromium.mjs" node scripts/
 - Store source values unrounded and round once, where shown (double rounding has slipped through twice).
 - Batch 39: I bond sales (Fiscal Data, TreasuryDirect only; series starts 2018 because of an
   unexplained October 2017 figure). api.fda.gov answered 429 on 2026-12-24; not retried.
+- Batch 40: gambling spending (BEA flat files, DGAMRC and its three parts). The latest-year
+  lottery figure is an early estimate and is flagged in the post. www.cpsc.gov answered 403
+  on 2026-12-24 (e-bike injury data); not retried.
 - Before each batch: merge `master` and read `docs/fact-check-log.md` (lane 3).

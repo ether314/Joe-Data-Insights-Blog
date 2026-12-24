@@ -41,6 +41,7 @@ export const LANE2_SMOKE_POSTS = [
   { slug: "candidates-own-money-hit-a-high-in-2026-house-races", marker: "Money in House campaigns" },
   { slug: "executive-orders-slowed-sharply-in-2026", marker: "Counting executive orders" },
   { slug: "i-bond-sales-jumped-sevenfold-in-november-2026", marker: "Who is buying I bonds" },
+  { slug: "gambling-share-of-consumer-spending-below-2006-peak", marker: "Gambling in U.S. consumer spending" },
   { slug: "fewer-16-year-olds-hold-drivers-licenses", marker: "Who holds a driver's license" },
   { slug: "online-share-of-us-retail-sales", marker: "Online share of U.S. retail" },
   { slug: "new-homes-are-smaller-than-in-2015", marker: "Size of new American homes" },
