@@ -62,3 +62,35 @@ Merged posts that read from a site that has refused lane 3. Added from the repos
 | fewer-16-year-olds-drive | www.fhwa.dot.gov, the same host | two connection resets, no refusal code, recorded by Dec 23 19:01; treated as a refusal since | after (Dec 23 20:23) |
 
 Slugs are given by the post's file name.
+
+## E. Refusals recorded later on December 24 (added December 24)
+
+Whether bea.gov may still be used is with the owner. Until then: no requests to bea.gov or federalregister.gov, and cpsc.gov stays refused.
+
+| Site | What happened |
+| --- | --- |
+| bea.gov | About 13:32 UTC, `apps.bea.gov/national/Release/TXT/` (a bare folder address) returned 403 to lane 3's link check. Files in that folder had downloaded minutes earlier. The same run then requested one `www.bea.gov` link (200), which broke the same-site rule. |
+| federalregister.gov | About 13:33 UTC, its developer documentation page redirected to an access-request page (`unblock.federalregister.gov`). |
+| cpsc.gov | `www.cpsc.gov` refused lane 2 (time not known to lane 3; lane 3 heard of it at 13:29 UTC). `www.saferproducts.gov` is run by the same agency. |
+
+"Before" means the post's data was committed before the refusal above, so it was fetched earlier. Nothing here has data fetched after it.
+
+| Site | Post | Use | Data committed | Before or after |
+| --- | --- | --- | --- | --- |
+| bea.gov | state-sales-tax-bases-vs-the-service-economy-2026 | NIPA file | before December 24 refusal | before |
+| bea.gov | us-crushed-stone-vs-construction-put-in-place-2026 | NIPA file | before December 24 refusal | before |
+| bea.gov | us-industrial-subsidies-vs-tariffs-30-years | NIPA file | before December 24 refusal | before |
+| bea.gov | us-tax-expenditure-catalog-2026 | GDP round numbers (CBO/BEA) | before December 24 refusal | before |
+| bea.gov | us-billion-dollar-weather-disasters-ms94skof (address redirects) | GDP | August 26 | before |
+| bea.gov | tax-refunds-rose-in-2026 (lane 2) | NIPA monthly file | December 24 07:37 | before |
+| bea.gov | corporate-tax-receipts-2026 (lane 2) | NIPA quarterly file | December 24 08:39 | before |
+| bea.gov | house-campaign-money-2026 (lane 2) | NIPA monthly file | December 24 10:37 | before |
+| bea.gov | gambling-spending-share (lane 2, pull request 11) | NIPA files, handbook, article | December 24 13:28 | before |
+| federalregister.gov | federal-final-rules-since-1995 (lane 2) | API | December 23 14:22 | before |
+| federalregister.gov | executive-orders-2026 (lane 2) | API | December 24 11:27 | before |
+| federalregister.gov | npl-sites-with-construction-complete-versus-remaining-construction-2026 | passing mention of listing notices | before December 24 refusal | before |
+| cpsc.gov | consumer-product-recalls-2025 (lane 2) | saferproducts.gov data | December 23 14:34 | before |
+
+After the bea.gov refusal, lane 2 changed only the gambling post's source links (commit 4b277c3, 13:38 UTC), with no new data.
+
+Lane 3's own requests: the gambling fact-check used apps.bea.gov and www.bea.gov just before the 403, and the earlier spot check of the recalls post used saferproducts.gov about 12:10 UTC, which may have been before or after lane 2 was refused.
