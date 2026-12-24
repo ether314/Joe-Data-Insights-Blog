@@ -16,7 +16,7 @@ type Panel = {
 
 const PANELS: Panel[] = [
   { label: "National", title: "Offenses per 100,000 residents", kind: "line", data: NATIONAL, category: "year", unit: "", series: [["Vehicle theft", "#dc2626"], ["Violent crime", "#2563eb"]] },
-  { label: "States", title: "Vehicle thefts per 100,000 residents", kind: "hbar", data: STATES, category: "state", unit: "", series: [["2019", "#94a3b8"], ["2024", "#dc2626"]] },
+  { label: "States", title: "Vehicle thefts per 100,000 residents", kind: "hbar", data: STATES, category: "state", unit: "", series: [["2019", "#94a3b8"], ["2025", "#dc2626"]] },
 ];
 
 const TICK = { fontSize: 11, fill: "#64748b" };
