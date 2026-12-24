@@ -1,14 +1,14 @@
 {
-  "slug": "humanoid-robot-platforms-compared-2026",
-  "visualizationKey": "humanoid-robot-platforms-compared-2026",
-  "heroImage": "public/images/technology-humanoid-robot-platforms-compared-2026-hero.png",
-  "heroImageUrl": "/images/technology-humanoid-robot-platforms-compared-2026-hero.png",
+  "slug": "major-earthquakes-since-1900",
+  "visualizationKey": "story-great-earthquakes",
+  "heroImage": "public/images/global-systems-major-earthquakes-since-1900-hero.png",
+  "heroImageUrl": "/images/global-systems-major-earthquakes-since-1900-hero.png",
   "postsEntry": {
-    "file": "src/data/posts.ts",
-    "id": "humanoid-robot-platforms-compared-2026"
+    "file": "src/data/stories/posts/major-earthquakes-since-1900.ts",
+    "id": "major-earthquakes-since-1900"
   },
   "typesEntry": {
     "file": "src/types/post.ts",
-    "visualizationKey": "humanoid-robot-platforms-compared-2026"
+    "visualizationKey": "story-great-earthquakes"
   }
 }

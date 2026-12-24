@@ -9,6 +9,7 @@ import path from "node:path";
 import { chromium } from "playwright";
 import { startStaticServer, stopStaticServer } from "./lib/static-server.mjs";
 import { LANE2_SMOKE_POSTS } from "./lane2/smoke-posts.mjs";
+import { STORY_SMOKE_POSTS } from "./stories/smoke-posts.mjs";
 
 const root = process.cwd();
 const live = process.argv.includes("--live");
@@ -18,6 +19,7 @@ const baseUrl = live
 
 const POSTS = [
   ...LANE2_SMOKE_POSTS,
+  ...STORY_SMOKE_POSTS.map((p) => ({ ...p, forbidden: "Loading interactive charts" })),
   {
     slug: "npl-sites-with-construction-complete-versus-remaining-construction-2026",
     marker: "On-final CC share",
