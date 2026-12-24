@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><style>
+@font-face { font-family: Serif; src: url("../../public/fonts/source-serif-4-latin.woff2"); }
+@font-face { font-family: Sans; src: url("../../public/fonts/source-sans-3-latin.woff2"); }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { width: 1600px; height: 900px; overflow: hidden; color: #f8fafc; font-family: Sans, sans-serif;
+  background: radial-gradient(1100px 700px at 80% 20%, #16294f 0%, #0b1224 65%); padding: 70px 80px; }
+h1 { font-family: Serif, serif; font-size: 100px; line-height: 1.02; }
+h1 span { color: #22d3ee; }
+.sub { font-size: 34px; color: #cbd5e1; margin-top: 18px; }
+.grid { display: grid; grid-template-columns: repeat(14, 1fr); gap: 14px; margin-top: 56px; }
+.tile { height: 96px; border-radius: 14px; display: flex; align-items: center; justify-content: center;
+  font-size: 32px; font-weight: 700; }
+.fell { background: #0e3a52; color: #67e8f9; border: 2px solid #22d3ee; }
+.rose { background: #3b2150; color: #e9d5ff; border: 2px solid #a855f7; }
+.less { background: #fbbf24; color: #0b1224; box-shadow: 0 0 45px 10px rgba(251,191,36,.6); }
+.key { display: flex; gap: 44px; margin-top: 44px; font-size: 30px; color: #e2e8f0; }
+.key i { display: inline-block; width: 24px; height: 24px; border-radius: 6px; margin-right: 12px; }
+</style></head><body>
+<h1>Debt &lsquo;fell.&rsquo;<br><span>The bill did not.</span></h1>
+<p class="sub">Total debt, end-2020 to end-2025, in 42 economies. Source: BIS.</p>
+<div class="grid"><div class="tile less">IE</div><div class="tile fell">PT</div><div class="tile fell">GR</div><div class="tile fell">NL</div><div class="tile fell">ES</div><div class="tile fell">HK</div><div class="tile fell">TR</div><div class="tile fell">BE</div><div class="tile fell">IT</div><div class="tile fell">GB</div><div class="tile fell">SE</div><div class="tile fell">SG</div><div class="tile fell">DK</div><div class="tile fell">JP</div><div class="tile fell">NO</div><div class="tile fell">CA</div><div class="tile fell">AT</div><div class="tile fell">AR</div><div class="tile fell">CH</div><div class="tile fell">US</div><div class="tile fell">FR</div><div class="tile fell">MY</div><div class="tile fell">PL</div><div class="tile fell">CL</div><div class="tile fell">AU</div><div class="tile fell">CO</div><div class="tile fell">DE</div><div class="tile fell">RU</div><div class="tile fell">IN</div><div class="tile fell">HU</div><div class="tile fell">NZ</div><div class="tile fell">ID</div><div class="tile fell">IL</div><div class="tile fell">FI</div><div class="tile fell">TH</div><div class="tile rose">ZA</div><div class="tile rose">BR</div><div class="tile rose">CZ</div><div class="tile rose">MX</div><div class="tile rose">SA</div><div class="tile rose">LU</div><div class="tile rose">CN</div></div>
+<div class="key">
+  <div><i style="background:#22d3ee"></i>Ratio to GDP fell (35)</div>
+  <div><i style="background:#a855f7"></i>Ratio rose (7)</div>
+  <div><i style="background:#fbbf24"></i>Owes less money (1)</div>
+</div>
+</body></html>
