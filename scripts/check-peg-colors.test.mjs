@@ -80,6 +80,11 @@ check("Map 1 euro legend swatch is the faded EUR fill the map paints", () => {
   assert.match(dashSrc, /c: COL_EUR, l: "Euro-area \(floating bloc\)", o: 0\.55/);
   assert.match(dashSrc, /opacity: i\.o \?\? 0\.95/);
 });
+check("Map 1 United States swatch is the faded USD fill the map paints", () => {
+  // paintFor marks the US as a floating union, so the map paints COL_USD at 0.55 in anchor mode too.
+  assert.match(dashSrc, /status: "Floating union", rate: "Issuer of USD/);
+  assert.match(dashSrc, /c: COL_USD, l: "United States \(floating union\)", o: 0\.55/);
+});
 
 // 5. Sortable headers are keyboard reachable and announce the sort state.
 check("sortable header labels are buttons and the th carries aria-sort", () => {

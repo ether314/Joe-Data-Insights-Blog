@@ -289,8 +289,9 @@ function AncLegend() {
     { c: COL_GBP, l: "GBP anchor" },
     { c: COL_BASKET, l: "Basket (USD+EUR+others)" },
     { c: COL_OTHER, l: "Other / multi-anchor" },
-    // The map paints the euro area as a faded EUR fill (floating union, 0.55 opacity).
+    // The map paints the euro area and the United States (floating unions) as faded fills (0.55 opacity).
     { c: COL_EUR, l: "Euro-area (floating bloc)", o: 0.55 },
+    { c: COL_USD, l: "United States (floating union)", o: 0.55 },
   ];
   return (
     <div className="flex flex-wrap gap-x-4 gap-y-2 text-xs" style={{ color: INK_MUTED }}>
