@@ -1005,3 +1005,12 @@ Thirty-seventh round (research roundups, last four):
 - Requested the source links on the 160 live posts once each, skipping hosts that had refused requests: 319 addresses, of which 299 loaded.
 - Two addresses were dead and are replaced: USDA NASS land0826.pdf (the 2026 summary is land0726.pdf; both farmland posts' dollar values appear in it) and the CFPB credit card market report page.
 - Not confirmed either way: links where the site refused the request, reset the connection or timed out, and links on hosts skipped for earlier refusals.
+
+## Round 41: headlines against the post's own numbers (December 24, 2026)
+
+All 160 live posts: a script flagged numbers in titles, excerpts, key points and alt text that the article text lacks; titles and correction notes were read side by side; every thumbnail was viewed. No external requests; the library recount used files already downloaded.
+
+- **Real error: library revenue per person.** The IMLS fiscal 2024 file adds a statewide Library for the Blind and Print Disabled whose population served is all of Maryland. We had counted residents twice: Maryland is $62.23, not $31.48, leaves the lowest-twelve chart (Montana enters), and revenue per person rose in all 50 states and DC. No other state has such an entry.
+- **Headlines or key points fixed:** border encounters (fiscal 2025 is no longer the lowest), card APR title (later data), crushed stone (price-adjusted spending fell in 2025), card delinquency title (a rate of new lateness, not a level), charge-off title (rates, not dollars), HUD count (names the year), Nigeria (5.5 everywhere), bond total ($289B), American spelling in the power grid post.
+- **Left as is:** the illustrated card delinquency thumbnail still says "90-day delinquency rate" for the flow figure.
+

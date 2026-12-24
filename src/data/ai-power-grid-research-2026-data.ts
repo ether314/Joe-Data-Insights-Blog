@@ -1,12 +1,12 @@
 /**
- * IEA Energy and AI — global data-centre electricity demand vs supply mix & grid bottlenecks.
+ * IEA Energy and AI — global data-center electricity demand vs supply mix & grid bottlenecks.
  * Complements the US-centric LBNL/transmission-miles post with a global scenario frame.
  */
 
 export type Confidence = "disclosed" | "estimated";
 
 export const SOURCE_NOTE =
-  "Global data-centre electricity from the IEA Energy and AI report (2025) and IEA Key Questions on Energy and AI update. Supply fuel shares are the physical generation mix serving data centres (grid + onsite), not contractual PPAs. US interconnection queue volumes from LBNL Queued Up 2026 (end-2025). Scenario values are shown only for the years the IEA publishes them; nothing between is estimated.";
+  "Global data-center electricity from the IEA Energy and AI report (2025) and IEA Key Questions on Energy and AI update. Supply fuel shares are the physical generation mix serving data centers (grid + onsite), not contractual PPAs. US interconnection queue volumes from LBNL Queued Up 2026 (end-2025). Scenario values are shown only for the years the IEA publishes them; nothing between is estimated.";
 
 export const IEA_ENERGY_AI_URL =
   "https://www.iea.org/reports/energy-and-ai/executive-summary";
@@ -115,7 +115,7 @@ export const REGION_DEMAND: RegionDemand[] = [
   },
 ];
 
-/** 2024 physical supply mix serving data centres */
+/** 2024 physical supply mix serving data centers */
 export type FuelShare = {
   fuel: string;
   sharePct: number;
@@ -211,7 +211,7 @@ export const BOTTLENECKS: BottleneckMetric[] = [
     label: "US DC capacity in five clusters",
     value: 50,
     unit: "%",
-    note: "Nearly half of US data-centre capacity",
+    note: "Nearly half of US data-center capacity",
     confidence: "disclosed",
   },
   {
