@@ -139,4 +139,23 @@ NODE_OPTIONS="--import $PWD/scripts/lane2/use-system-chromium.mjs" node scripts/
 - Batch 31: one post, U.S. population estimates (Census Vintage 2026).
 - Cloud containers: run the local check with
   `PW_EXECUTABLE_PATH=/opt/pw-browsers/chromium`.
+- PR #7 (carbon dioxide, population) was merged. Batch 32 on: new pull request.
+- Batch 32: one post, Great Salt Lake (USGS gauges, state 2024 plan).
+- Source hosts: census.gov and noaa.gov are usable (owner, Dec 24), except
+  data.census.gov and repository.library.noaa.gov. Do not retry any host that
+  refuses.
+- Batch 33: one post, airport checkpoint screenings (TSA daily counts).
+- Batch 34: one post, federal tax refunds (IRS weekly filing statistics).
+- Refused publishers: do not use bls.gov or oecd.org data through any address or copy
+  (lane 3's records, `docs/lane3-refused-source-posts.md` on its branch). Check those
+  records before choosing a source.
+- Batch 35: corporate income tax receipts (Treasury, BEA, IRS). cbo.gov refused (403) on
+  2026-12-24: do not use it. Screen topics against post titles and bodies, not only slugs.
+  NIH addresses: ncbi.nlm.nih.gov refused lane 3, so leave nih.gov sources to the user's decision.
+- Batch 36: household wealth by wealth group (Federal Reserve Distributional Financial
+  Accounts, first release using the 2025 survey).
+- Batch 37: money in 2026 House campaigns (FEC bulk files, BEA prices). Senate left out
+  on purpose: different seats each cycle.
+- Batch 38: executive orders since 1997 (Federal Register API; completeness checked by the
+  unbroken order numbers).
 - Before each batch: merge `master` and read `docs/fact-check-log.md` (lane 3).
