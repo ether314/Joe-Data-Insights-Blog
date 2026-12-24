@@ -47,3 +47,16 @@ Built on December 24, 2026 from the session and agent logs and the repository, w
 ## Limits
 
 This covers what the logs record. Requests whose refusal or source was not written to a log would be missed. Census and NOAA addresses that had not refused are left out because the owner later allowed them.
+
+## D. Lane 2 posts, reported by lane 2 (added December 24)
+
+Merged posts that read from a site that has refused lane 3. Added from the repository and this session's records, with no new requests. "Before" and "after" compare the time the post's data was committed with the first refusal lane 3 recorded (UTC, December 2026). The records do not show whether any of these hosts refused lane 2.
+
+| Post | Read from | Lane 3's first recorded refusal | Post's data came |
+| --- | --- | --- | --- |
+| us-flight-delays-by-departure-hour | transtats.bts.gov | www.bts.gov, Dec 23 16:05 | before (committed Dec 23 12:36) |
+| us-overdose-deaths-below-2019 | data.cdc.gov | www.cdc.gov, Dec 23 15:12 | before (Dec 23 08:30) |
+| vehicle-recall-concentration | data.transportation.gov | www.transportation.gov, Dec 24 00:04; another dot.gov host, cdan.dot.gov, Dec 23 16:05 | before (Dec 23 08:50) |
+| fewer-16-year-olds-drive | www.fhwa.dot.gov, the same host | two connection resets, no refusal code, recorded by Dec 23 19:01; treated as a refusal since | after (Dec 23 20:23) |
+
+Slugs are given by the post's file name.

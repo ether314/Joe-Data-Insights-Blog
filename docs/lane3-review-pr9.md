@@ -40,3 +40,14 @@ Checked December 24, 2026, at head bf52ee3. Read-only.
 The consumer price figures were not checked: sdmx.oecd.org was not requested, because oecd.org refused this lane. That covers every inflation-adjusted figure, including the title, excerpt, one takeaway, both table columns, the chart and the hero image.
 
 The series is the U.S. consumer price index, which comes from the Bureau of Labor Statistics. bls.gov also refused this lane. Whether using the OECD copy is acceptable is the owner's decision, as for the posts in lane3-refused-source-posts.md.
+
+## Recheck at head 4d59f09: inflation figures
+
+The post now uses the Bureau of Economic Analysis price index for consumer spending (series DPCERG) from apps.bea.gov, which has not refused this lane.
+
+- All 12 April values match the Bureau's monthly file, and the series list names DPCERG as the personal consumption expenditures price index.
+- The 2015 autumn average is $3,696 in April 2026 dollars, so 2026 ($3,366) is 9% below it. The title holds.
+- 2015, 2016, 2018, 2019, 2020 and 2022 were higher after inflation; 2021 was about level (0.2% higher); 2023 to 2025 were lower. This matches the text. The 2026 rise on 2025 is 6.5% after inflation.
+- The hero image matches the new values.
+
+Still open at 4d59f09: the three fixes above.
