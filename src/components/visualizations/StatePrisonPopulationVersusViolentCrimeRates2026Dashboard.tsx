@@ -43,7 +43,7 @@ type Panel =
   | "ratio-bars"
   | "decouple-leaders";
 
-type AxisMode = "deltas" | "levels2022" | "ratios";
+type AxisMode = "deltas" | "levels2023" | "ratios";
 
 const COLORS = {
   prison: "#1e3a5f",
@@ -66,8 +66,8 @@ const PANEL_LABELS: { id: Panel; label: string }[] = [
 ];
 
 const AXIS_LABELS: { id: AxisMode; label: string }[] = [
-  { id: "deltas", label: "2010→2022 %Δ" },
-  { id: "levels2022", label: "2022 levels" },
+  { id: "deltas", label: "2010→2023 %Δ" },
+  { id: "levels2023", label: "2023 levels" },
   { id: "ratios", label: "Prison÷violent" },
 ];
 
@@ -112,14 +112,14 @@ export function StatePrisonPopulationVersusViolentCrimeRates2026Dashboard() {
         x:
           axisMode === "deltas"
             ? r.prisonDeltaPct
-            : axisMode === "levels2022"
-              ? r.prison2022
-              : r.ratio2022,
+            : axisMode === "levels2023"
+              ? r.prison2023
+              : r.ratio2023,
         y:
           axisMode === "deltas"
             ? r.violentDeltaPct
-            : axisMode === "levels2022"
-              ? r.violent2022
+            : axisMode === "levels2023"
+              ? r.violent2023
               : r.ratio2010,
         path: r.path,
         z: Math.max(40, Math.abs(r.prisonDeltaPct) + Math.abs(r.violentDeltaPct)),
@@ -132,12 +132,12 @@ export function StatePrisonPopulationVersusViolentCrimeRates2026Dashboard() {
   const ratioRows = useMemo(
     () =>
       [...states]
-        .sort((a, b) => b.ratio2022 - a.ratio2022)
+        .sort((a, b) => b.ratio2023 - a.ratio2023)
         .slice(0, 15)
         .map((r) => ({
           abbr: r.abbr,
           ratio2010: r.ratio2010,
-          ratio2022: r.ratio2022,
+          ratio2023: r.ratio2023,
           path: r.path,
         })),
     [states],
@@ -181,15 +181,15 @@ export function StatePrisonPopulationVersusViolentCrimeRates2026Dashboard() {
 
   const xLabel =
     axisMode === "deltas"
-      ? "Prison rate %Δ 2010→2022"
-      : axisMode === "levels2022"
-        ? "Prison rate 2022 (per 100k)"
-        : "Prison÷violent 2022";
+      ? "Prison rate %Δ 2010→2023"
+      : axisMode === "levels2023"
+        ? "Prison rate 2023 (per 100k)"
+        : "Prison÷violent 2023";
   const yLabel =
     axisMode === "deltas"
-      ? "Violent rate %Δ 2010→2022"
-      : axisMode === "levels2022"
-        ? "Violent rate 2022 (per 100k)"
+      ? "Violent rate %Δ 2010→2023"
+      : axisMode === "levels2023"
+        ? "Violent rate 2023 (per 100k)"
         : "Prison÷violent 2010";
 
   return (
@@ -202,7 +202,7 @@ export function StatePrisonPopulationVersusViolentCrimeRates2026Dashboard() {
           {ANALYTICS.smokeMarker}
         </p>
         <p className="mt-1 text-sm font-medium text-slate-900 sm:text-base">
-          National prison rate {HEADLINE.nationalPrisonDeltaPct}% (500→355 per 100k) while
+          National prison rate {HEADLINE.nationalPrisonDeltaPct}% (500→360 per 100k) while
           violent crime {HEADLINE.nationalViolentDeltaPct}% —{" "}
           {HEADLINE.statesPrisonDownCrimeUp} states cut custody as violence rose
         </p>
@@ -430,7 +430,7 @@ export function StatePrisonPopulationVersusViolentCrimeRates2026Dashboard() {
                 <Tooltip formatter={(v, name) => [Number(v).toFixed(2), String(name)]} />
                 <Legend />
                 <Bar dataKey="ratio2010" name="Prison÷violent 2010" fill={COLORS.other} radius={[4, 4, 0, 0]} />
-                <Bar dataKey="ratio2022" name="Prison÷violent 2022" fill={COLORS.prison} radius={[4, 4, 0, 0]} />
+                <Bar dataKey="ratio2023" name="Prison÷violent 2023" fill={COLORS.prison} radius={[4, 4, 0, 0]} />
               </BarChart>
             </ResponsiveContainer>
           )}
