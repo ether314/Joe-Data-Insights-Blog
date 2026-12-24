@@ -138,8 +138,9 @@ function audit() {
       const shape = paint(el);
       if (shape && glaring(shape)) light.add(`${describe(el)} fill="${el.getAttribute("fill")}"`);
     }
-    // A legend swatch: a small empty box filled inline.
-    if (el instanceof HTMLElement && el.style.background && !el.textContent.trim() && box.width <= 20 && box.height <= 20) {
+    // A legend swatch: a small empty box filled inline. Heat map cells are labeled, swatches are not.
+    const swatch = el.matches("span, i, div") && !el.hasAttribute("aria-label") && box.width <= 20 && box.height <= 20;
+    if (swatch && el.style.background && !el.textContent.trim()) {
       const around = backdrop(el.parentElement);
       if (around && fill[3] > 0 && contrast(over(fill, around), around) < 1.5) unseen.add(describe(el) + ` ${style.backgroundColor}`);
     }
@@ -150,7 +151,9 @@ function audit() {
     if (!/[\p{L}\p{N}]/u.test(text) || el.closest(":disabled, [aria-hidden=true]")) continue;
     if (style.backgroundClip === "text") continue;
     const svg = el instanceof SVGElement;
-    const behind = svg && el.ownerSVGElement ? svgBackdrop(el) : backdrop(el);
+    // Text with a halo (stroke painted under the letters) reads against the halo.
+    const halo = svg && style.paintOrder.startsWith("stroke") && style.stroke !== "none";
+    const behind = halo ? rgba(style.stroke).slice(0, 3) : svg && el.ownerSVGElement ? svgBackdrop(el) : backdrop(el);
     if (!behind) continue;
     const ink = rgba(svg ? style.fill : style.color);
     const ratio = contrast(over(ink, behind), behind);

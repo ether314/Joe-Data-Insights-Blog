@@ -64,6 +64,8 @@
   /* Charts */
   --chart-grid: #22304d;
   --chart-neutral: #94a3b8;
+  --chart-strong: #cbd5e1;
+  --chart-muted: #51648c;
 }
 
 @theme inline {
@@ -615,43 +617,45 @@ body.adsense-thin-page .google-auto-placed {
 /*
  * Charts. Dashboards pass light-theme hex colors to Recharts and SVG as
  * presentation attributes, which any stylesheet rule overrides. Only the grays
- * and near-navy values that vanish or glare on dark are remapped.
+ * and near-navy values that vanish or glare on dark are remapped. A dashboard that
+ * was drawn dark to begin with sets data-chart-raw on its root: its shape colors are
+ * data and must keep matching its legend.
  */
-:is(.site-viz-frame, .tfig) svg :is(line, path, rect, circle, polygon):is(
+:is(.site-viz-frame, .tfig) svg :is(line, path, rect, circle, polygon):not([data-chart-raw] *):is(
     [stroke="#e2e8f0"], [stroke="#cbd5e1"], [stroke="#f1f5f9"], [stroke="#ccc"], [stroke="#1e293b"]
   ) {
   stroke: var(--chart-grid);
 }
 
-.site-viz-frame .recharts-cartesian-axis :is(line, path)[stroke="#666"] {
+.site-viz-frame .recharts-cartesian-axis :is(line, path):not([data-chart-raw] *)[stroke="#666"] {
   stroke: var(--line-strong);
 }
 
-:is(.site-viz-frame, .tfig) svg :is(line, path, rect, circle, polygon):is([stroke="#fff"], [stroke="#ffffff"], [stroke="white"], [stroke="#f8fafc"]) {
+:is(.site-viz-frame, .tfig) svg :is(line, path, rect, circle, polygon):not([data-chart-raw] *):is([stroke="#fff"], [stroke="#ffffff"], [stroke="white"], [stroke="#f8fafc"]) {
   stroke: var(--surface-1);
 }
 
-:is(.site-viz-frame, .tfig) svg :is(line, path, circle, polygon):is([stroke="#0f172a"], [stroke="#334155"], [stroke="#475569"], [stroke="#0f1629"]) {
+:is(.site-viz-frame, .tfig) svg :is(line, path, circle, polygon):not([data-chart-raw] *):is([stroke="#0f172a"], [stroke="#334155"], [stroke="#475569"], [stroke="#0f1629"]) {
   stroke: #cbd5e1;
 }
 
-:is(.site-viz-frame, .tfig) svg :is(path, rect, circle, polygon):is([fill="#0f172a"], [fill="#334155"], [fill="#475569"], [fill="#0f1629"]) {
+:is(.site-viz-frame, .tfig) svg :is(path, rect, circle, polygon):not([data-chart-raw] *):is([fill="#0f172a"], [fill="#334155"], [fill="#475569"], [fill="#0f1629"]) {
   fill: var(--chart-neutral);
 }
 
-:is(.site-viz-frame, .tfig) svg :is(path, rect):is([fill="#f8fafc"], [fill="#f1f5f9"], [fill="#e2e8f0"]) {
+:is(.site-viz-frame, .tfig) svg :is(path, rect):not([data-chart-raw] *):is([fill="#f8fafc"], [fill="#f1f5f9"], [fill="#e2e8f0"]) {
   fill: var(--surface-3);
 }
 
-:is(.site-viz-frame, .tfig) svg :is(path, rect, circle)[fill="#1e3a5f"] {
+:is(.site-viz-frame, .tfig) svg :is(path, rect, circle):not([data-chart-raw] *)[fill="#1e3a5f"] {
   fill: #5b8def;
 }
 
-:is(.site-viz-frame, .tfig) svg :is(path, rect, circle)[fill="#7f1d1d"] {
+:is(.site-viz-frame, .tfig) svg :is(path, rect, circle):not([data-chart-raw] *)[fill="#7f1d1d"] {
   fill: #dc4c4c;
 }
 
-:is(.site-viz-frame, .tfig) svg :is(path, rect, circle)[fill="#7c2d12"] {
+:is(.site-viz-frame, .tfig) svg :is(path, rect, circle):not([data-chart-raw] *)[fill="#7c2d12"] {
   fill: #c2602b;
 }
 
@@ -662,7 +666,7 @@ body.adsense-thin-page .google-auto-placed {
 }
 
 /* Series colors used as label text: the same hue, light enough to read on dark. */
-:is(.site-viz-frame, .tfig) svg :is(text, tspan):is([fill="#0e7490"]) {
+:is(.site-viz-frame, .tfig) svg :is(text, tspan):is([fill="#0e7490"], [fill="#0891b2"]) {
   fill: #22d3ee;
 }
 
@@ -708,6 +712,38 @@ body.adsense-thin-page .google-auto-placed {
 
 :is(.site-viz-frame, .tfig) svg :is(text, tspan):is([fill="#e11d48"], [fill="#be123c"], [fill="#9f1239"]) {
   fill: #fb7185;
+}
+
+/*
+ * The lane2 dashboards belong to another lane, so their light-theme data colors
+ * are overridden here: near-white empty heat map cells, near-navy series and the
+ * pale "everything else" series. Swatches are listed as React writes the style in
+ * the static HTML and as the browser rewrites it later.
+ */
+.site-viz-frame [data-viz^="l2-"] button:is([style*="background-color:#f8fafc"], [style*="background-color: rgb(248, 250, 252)"]) {
+  background-color: var(--surface-3) !important;
+}
+
+.site-viz-frame [data-viz^="l2-"] svg path:is([stroke="#0f172a"], [stroke="#101828"]) {
+  stroke: var(--chart-strong);
+}
+
+.site-viz-frame [data-viz^="l2-"] li > span[aria-hidden]:is(
+    [style*="background:#0f172a"], [style*="background: rgb(15, 23, 42)"], [style*="background:#101828"], [style*="background: rgb(16, 24, 40)"]
+  ) {
+  background: var(--chart-strong) !important;
+}
+
+.site-viz-frame [data-viz^="l2-"] svg path.recharts-rectangle[fill="#cbd5e1"] {
+  fill: var(--chart-muted);
+}
+
+.site-viz-frame [data-viz^="l2-"] svg path.recharts-curve[stroke="#cbd5e1"] {
+  stroke: var(--chart-muted);
+}
+
+.site-viz-frame [data-viz^="l2-"] li > span[aria-hidden]:is([style*="background:#cbd5e1"], [style*="background: rgb(203, 213, 225)"]) {
+  background: var(--chart-muted) !important;
 }
 
 .site-viz-frame .recharts-line-curve {

@@ -127,6 +127,7 @@ export function StreamingVideoCpiVersusCableAndSatelliteTvCpi2026Dashboard() {
 
   return (
     <div
+      data-chart-raw
       data-viz="streaming-video-cpi-versus-cable-and-satellite-tv-cpi-2026"
       className="overflow-hidden rounded-xl border border-slate-700/40 bg-slate-950 shadow-sm"
     >

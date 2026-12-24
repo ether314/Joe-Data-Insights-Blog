@@ -253,6 +253,9 @@ function PegChoropleth({
                 y={p.y + 3}
                 fill={isHov ? "#fbbf24" : INK_MUTED}
                 fontSize={6}
+                stroke={NAVY_DEEP}
+                strokeWidth={2}
+                paintOrder="stroke"
                 style={{ pointerEvents: "none" }}
               >
                 {p.n}
@@ -553,7 +556,7 @@ function MapCard({ title, subtitle, mode }: { title: string; subtitle: string; m
 
 export function WorldCurrencyPegs2026Dashboard() {
   return (
-    <div className="flex flex-col gap-6" style={{ color: INK }}>
+    <div data-chart-raw className="flex flex-col gap-6" style={{ color: INK }}>
       <div className="grid gap-4 lg:grid-cols-2">
         <div className="rounded-xl border p-4 shadow-sm" style={{ background: NAVY_BG, borderColor: NAVY_BORDER }}>
           <MapCard

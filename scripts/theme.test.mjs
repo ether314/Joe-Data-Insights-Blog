@@ -78,3 +78,32 @@ test("prose, tables and sources carry no light-theme hex colors", () => {
 test("motion stops for people who ask for reduced motion", () => {
   assert.match(css, /@media \(prefers-reduced-motion: reduce\)[\s\S]*transition-duration/);
 });
+
+test("dashboards drawn dark keep their own shape colors, so maps match legends", () => {
+  const rules = [...css.matchAll(/^[.:][^{}]*?svg :is\((?!text)[^{]*\{/gm)].map((m) => m[0]);
+  const remaps = rules.filter((rule) => /\[(fill|stroke)="/.test(rule) && !rule.startsWith("html "));
+  assert.ok(remaps.length >= 8, `found only ${remaps.length} shape remap rules`);
+  for (const rule of remaps) assert.match(rule, /:not\(\[data-chart-raw\] \*\)/);
+  for (const name of [
+    "AirlineFaresCpiVersusJetFuelPrices2026",
+    "IssuerCountInMunicipalDistressVersusGoRatings2026",
+    "StreamingVideoCpiVersusCableAndSatelliteTvCpi2026",
+    "WorldCurrencyPegs2026",
+  ]) {
+    assert.match(read(`src/components/visualizations/${name}Dashboard.tsx`), /data-chart-raw/, name);
+  }
+});
+
+test("the CCP org chart draws its boxes and labels from the tokens", () => {
+  const source = read("src/components/visualizations/CcpNomenklaturaDashboard.tsx");
+  const chart = source.slice(source.indexOf("function HierarchyDiagram"), source.indexOf("function countSubUnits"));
+  assert.doesNotMatch(chart, /"#(ffffff|0f172a|64748b)"/);
+});
+
+test("lane2's light-theme data colors are overridden for marks and swatches alike", () => {
+  assert.match(css, /button:is\(\[style\*="background-color:#f8fafc"\]/);
+  for (const color of ["#0f172a", "#101828", "#cbd5e1"]) {
+    assert.ok(css.includes(`[style*="background:${color}"]`), `swatch ${color}`);
+    assert.match(css, new RegExp(`path[^{]*\\[(fill|stroke)="${color}"\\]`), `mark ${color}`);
+  }
+});

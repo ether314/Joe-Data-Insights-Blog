@@ -246,8 +246,8 @@ function HierarchyDiagram({
           {nodes.map((node) => {
             const pos = NODE_LAYOUT[node.id]!;
             const selected = node.id === selectedId;
-            const fill = node.layer === "psc" ? LAYER_COLORS.psc : "#ffffff";
-            const textColor = node.layer === "psc" ? "#fff" : "#0f172a";
+            const fill = node.layer === "psc" ? LAYER_COLORS.psc : "var(--surface-3)";
+            const textColor = node.layer === "psc" ? "#fff" : "var(--text-strong)";
             return (
               <g
                 key={node.id}
@@ -286,7 +286,7 @@ function HierarchyDiagram({
                   x={pos.x + NODE_WIDTH / 2}
                   y={pos.y + 38}
                   textAnchor="middle"
-                  fill={node.layer === "psc" ? "#fecaca" : "#64748b"}
+                  fill={node.layer === "psc" ? "#fecaca" : "var(--text-muted)"}
                   fontSize={9}
                 >
                   {node.incumbent.length > 22 ? `${node.incumbent.slice(0, 20)}…` : node.incumbent}

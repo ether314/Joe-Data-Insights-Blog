@@ -118,6 +118,7 @@ export function AirlineFaresCpiVersusJetFuelPrices2026Dashboard() {
 
   return (
     <div
+      data-chart-raw
       data-viz="airline-fares-cpi-versus-jet-fuel-prices-2026"
       className="overflow-hidden rounded-xl border border-slate-700/40 bg-slate-950 shadow-sm"
     >
