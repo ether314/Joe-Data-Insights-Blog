@@ -11697,4 +11697,117 @@ Several forces reshaped the map:
     visualization: "refugee-hosting-burden",
     layout: "canvas",
   },
+  {
+    id: "humanoid-robot-platforms-compared-2026",
+    slug: "humanoid-robot-platforms-compared-2026",
+    title: "Charted: 361 Humanoid Robot Versions, and Only 91 Shipping Today",
+    excerpt:
+      "Humanoid robot versions from 2005 research walkers to 100 new ones unveiled in 2026: 361 versions from 125 makers, 91 shipping today, a median orderable price near $26.1k, and only 22 that disclose five core specs. Filter by year, browse demo videos by type, and sort every spec in the dashboard.",
+    content: `
+Humanoid robots have gone from a handful of research walkers to more than a hundred new versions a year. To trace that history and see what is actually on offer today, this article pulls together public specs, prices, photos, demo videos, shipment counts and funding for every humanoid maker that could be found: **361 robot versions** from **125 profiled makers** (133 producers found; 8 well-known names turned out to have no humanoid on offer), plus 40 configuration options of those versions. The interactive dashboard below holds every row, with a year filter that narrows every chart and table of robot versions to the years you pick; this page walks through what the numbers say.
+
+All data is as of **December 7, 2026**.
+
+## A short history, year by year
+
+The dataset gives a first-unveiling year for **269 of the 361 versions**, from **2005 to 2026**; 92 have no date. It does not cover robots from before 2005, so this is the history of the versions on record, not of every humanoid ever built. Honda's ASIMO is not included.
+
+**2005 to 2014: 16 versions, almost all research and service robots.** They include PAL Robotics' REEM series (REEM-A in 2005 through REEM-C in 2013), Rainbow Robotics' HUBO (2005), the NAO (listed under Maxtronics, formerly Aldebaran; V3+ in 2008, V4 in 2011, V5 in 2014), the University of Tehran's Surena I and II, the iCub from the Italian Institute of Technology (2009), the hydraulic Atlas from Boston Dynamics (2013) and Pepper (2014). **14 of the 16 are retired today**; the iCub still ships and one is a prototype. Eight are full-size bipeds, five are small and three are wheeled.
+
+**2015 to 2019: 13 versions.** Sophia (2016), PAL's TALOS (2017), the next-generation and parkour versions of Atlas (2016 and 2017), UBTech's Walker (2018), 1X's EVE (2018), Agility's Digit v1 and PAL's ARI (2019). Seven are retired, three ship, two are pilots and one is a prototype. **2020 has no versions on record.**
+
+**2021 to 2023: 23 versions.** Tesla Bot appears as a concept in 2021 and as Optimus Gen 1 and Gen 2 in 2023. Agility's Digit v2/v3 and v4, Engineered Arts' Ameca and UBTech's Walker X arrive in 2021 to 2023, Xiaomi's CyberOne in 2022, and 2023 brings Figure 01, Apptronik's Apollo, Sanctuary's Phoenix, Fourier's GR-1, Unitree's H1 and AgiBot's RAISE-A1. Nine of the 23 come from the United States and eight from China; 17 are full-size bipeds and 6 are wheeled. Four ship today.
+
+**2024: 38 versions. 2025: 79. 2026 so far: 100.** In 2024, 16 are full-size bipeds, 14 are wheeled and 8 are small; 22 of the 38 come from China and 13 ship today. The 2025 mix is 37 bipeds, 23 wheeled and 19 small, with 46 of 79 from China and 26 shipping. In 2026 through December 7, 40 are bipeds, 39 are wheeled and 21 are small; 56 of the 100 come from China, 22 ship, and the rest are 27 announcements, 24 prototypes, 14 preorders and 13 pilots. Unitree (10 versions) and AgiBot (8) unveiled the most in 2026.
+
+**New makers keep arriving.** Counting each maker in the year of its earliest dated version, 9 makers first appear in 2023, 15 in 2024, 27 in 2025 and 32 in 2026.
+
+In all, **217 of the 269 dated versions (81%)** were unveiled in 2024 to 2026, against 52 in the 19 years before. Many of the earliest are gone and most of the newest are not yet for sale, which is where the next section picks up.
+
+## Most humanoids are not for sale yet
+
+Only **91 of 361 versions (25%)** ship to customers today. The rest are pilots with selected customers (**67**), preorders with little or no delivery (**21**), announcements (**59**), lab or demo prototypes (**72**) and retired models (**51**). Tesla Optimus and Figure AI have none shipping.
+
+The split by class matters. Of **166 full-size bipeds**, 24 ship. Of **124 wheeled-base humanoids** (torso, arms and head on wheels), 41 ship. Of **71 small, consumer and education models**, 26 ship. Wheels and small frames are far easier to deliver than a full-size walker.
+
+China dominates the list: **184 of 361 versions**, against 60 for the United States and 20 for South Korea, and **64 of the 91 shipping versions** against 9 in the United States and 5 in South Korea. Unitree (17 shipping versions) and AgiBot (15) are the two largest by versions on sale.
+
+## What a humanoid costs
+
+Of 361 versions, **216 have no dollar price**; 206 have no public price of any kind. The **62 versions** that are shipping, in pilot or open to preorder with a list or preorder price run from **$1,149.99** (a 24-degree-of-freedom Hiwonder AiNex educational model) to **$290,000** (an iCub research platform from the Italian Institute of Technology), with a **median near $26.1k**.
+
+By class, the median orderable price is **$53.7k for full-size bipeds** (19 versions, $21.8k to $147.8k), **$21.5k for wheeled bases** (17 versions, $4.3k to $160k) and **$14.8k for small, consumer and education models** (26 versions, $1.1k to $290k). Reference points from the price benchmarks table: the Unitree G1 launched at $16,000 in 2024, the 1X NEO is listed at $20,000 or $499 a month, and the Noetix Bumi (98 cm, 21 degrees of freedom) was announced at about $1,400.
+
+Subscription and per-hour lease prices are shown separately in the dashboard because they are not comparable with a purchase price, and an estimate or target is never counted as orderable.
+
+## Range and battery: about three hours
+
+The **median version runs about 3 hours per charge** on a pack near **864 Wh**. By class, the median is 3.0 hours for full-size bipeds (longest stated: 10 hours), **5.0 hours for wheeled bases** (longest: 24 hours) and 2.0 hours for small models (longest: 12 hours).
+
+Only 166 of 361 versions state a runtime, and the backing is weak: **116 are the maker's own rating, 36 are claimed in a demo, 3 are targets, 9 give no basis and just 2 were measured independently**. Stated packs range from 27.6 Wh to 3,000 Wh, and **63 of the 72 versions that say either way have swappable batteries**. Cell suppliers, chemistry and pack certifications are undisclosed for nearly all of them.
+
+## Chips and memory: NVIDIA is the default brain
+
+Of the **155 versions that name a main chip**, **92 use NVIDIA** modules. Intel (15), Rockchip (12) and Tesla's in-house chips (5) come next. The other 206 versions do not say.
+
+RAM is rarer still: **57 versions disclose it**, with a median of **32 GB**, and **37 of those 57 figures are inferred** from the standard memory of a named module. Where AI compute is stated (75 versions), the median is **200 TOPS** and the maximum is 3,000, but TOPS are quoted under different precision and sparsity conventions, so compare within a chip family, not across vendors.
+
+Memory is getting pricier. NVIDIA raised Jetson module prices by **33% to 101% on July 22, 2026** and announced on April 30, 2026 that it will end its LPDDR4 modules, with last shipments in July 2027; Tesla's AI4 computer is reported to cost about twice as much; and Micron is quoted at more than 200 GB of memory per humanoid. No source gave a memory share of the bill of materials.
+
+## Software and skills: open stacks, thin evidence
+
+**106 versions** give developers an open SDK or open source code, **117 are closed** and **138 do not say**. Among versions that say, open stacks are most common in small, consumer and education models (37 of 51) and least common in full-size bipeds (35 of 92).
+
+Evidence for what the robots can do is thinner than the demo reels suggest. By the strongest evidence for each version, **14 have independent verification** and **53 a customer deployment**. Across both groups, **58 name a customer**. **149 rest on the maker's own demos and 145 on claims alone**. Of the **100 versions that say how autonomous they are**, 26 are mostly autonomous, 47 mixed and **27 are teleoperation-heavy**; 261 do not say.
+
+## Only 22 versions disclose five core specs
+
+Count the versions that publish **price, runtime, battery capacity, main chip and RAM** all together and the answer is **22 of 361**. Share of versions with each field: runtime **46%**, chip **43%**, price **40%**, battery capacity **19%** and RAM **16%**. A buyer comparing humanoids is mostly comparing marketing pages.
+
+## Volume, valuations and the money
+
+Shipment counts depend on who is counting. For 2025, Omdia puts global humanoid shipments at **13,318**, IDC at **approaching 18,000** and Bank of America at about 20,000; the International Federation of Robotics counts about 7,000, but only full-size robots above 140 cm. For 2025 the dashboard shows **AgiBot at an estimated 5,168**, **Unitree at 4,200 (estimate) to 5,500 (reported)**, **UBTech at 1,079 (official)** and Leju, Booster and Noetix at roughly 1,000 each (estimates).
+
+In the first half of 2026, AgiBot shipped an estimated **8,400 to 9,700** and Unitree **5,900 to 7,000**, out of **19,000 to 25,000** worldwide. On a cumulative basis, Unitree says it has produced 18,000 bipeds through July 2026 and AgiBot says it has produced 20,000 units of all forms through September 2026 (both company-stated). Eight of the 26 shipment rows name a maker without a usable unit count, such as Tesla and Fourier for 2025, and they are flagged in the table rather than charted.
+
+Valuations run well ahead of revenue. **Unitree is valued near $42B** and **Figure AI near $39B**, followed by **AgiBot (about $9B, reported)** and **NEURA Robotics ($7.0B**, a Bloomberg report the company has not confirmed). Hugging Face, which owns Pollen Robotics, is left out: its $12.9B is the price Nvidia agreed to pay for the whole AI company. By funding raised, Figure leads with about $1.75B, then UBTech ($1.7B), Agile Robots ($1.5B), Galbot ($1.15B) and Unitree ($1.14B). Against that, **Agility Robotics reported $1.8M of 2025 net sales** and **UBTech lost RMB 339M in the first half of 2026**.
+
+Forecasts are bold and far apart: IDC expects more than **750,000** shipments in 2030, Smart Analytics Global about 500,000 a year, Omdia 2.6 million by 2035, and J.P. Morgan 300,000 to 400,000 US-made humanoids by 2030. The dashboard lists all 17 forecasts and 72 market figures with sources.
+
+## What a humanoid costs to build
+
+Teardown and analyst estimates cluster around a **$50,000 to $55,000 bill of materials** for a Tesla Optimus Gen-2-class robot, with **actuators about half or more of the cost**: roughly 56% in a Morgan Stanley breakdown reported through a secondary source, 50% in a humanoid.guide estimate. Compute is estimated at 5% to 20% of a bill of materials depending on the source, and the battery pack at 0.5% to 5%. The dashboard's cost table lists all 24 bill-of-materials items, including reducer, roller-screw and sensor prices. Several primary reports could not be opened, so treat these as estimates.
+
+## Where this research is thin
+
+The research agents shared a limited web-search budget and it ran out before every sweep finished. No own-brand humanoid was found for most large Chinese automakers and tech groups, but that is unverified, not proof that none exists. The Asia-Pacific long tail, the Middle East, Southeast Asia and India are thinly covered; a separate census found 247 makers in total, of which 12 notable ones are not profiled version by version. Battery chemistry, cell suppliers and several chip specs are undisclosed or could not be verified.
+
+## Method and limits
+
+Sources were maker spec sheets and filings first, then press and analyst reports, then social posts labeled as claims. **The research was done by AI agents searching public sources and has not been audited by hand. Nothing was tested hands-on.** Many specs are undisclosed, unit counts are mostly company or analyst claims, and primary filings were mostly not opened. Prices and availability change quickly, so confirm with the maker before ordering. Foreign currencies are converted at about the rate on the source date. The dashboard links 333 demo videos and shows openly licensed photos (Creative Commons or public domain) for 56 versions, each with its credit, license and source link. Maker and press photos that remain under copyright are not shown. Some photos show a related model in the same family and are labeled that way. Videos are from YouTube and load only when you press play.
+
+## How to read the dashboard
+
+A **year filter** at the top (from year, to year, and whether to include the 92 versions with no date) narrows every chart and table of robot versions; the producer, shipment, valuation, forecast and cost tables cover all years. Eleven tabs: **Overview** (eight takeaways, status by class and a bar for every year), **Photos and videos** (photos and demo videos grouped by full-size biped, wheeled base and small robot, newest or oldest first), **Price**, **Range and battery**, **Chips and memory**, **Software**, **Skills**, **Market and money**, **All models** (sortable, searchable, copy as CSV, with a demo video link per row), **Makers** and **Method**.
+
+**Sources:** maker spec sheets and filings, plus analyst and press coverage cited row by row in the dashboard tables, including [TechNode on Omdia's 2025 shipments](https://technode.com/2026/01/09/chinas-agibot-leads-global-humanoid-robot-shipments-in-2025-omdia-says/), [IT Brief on IDC's 2025 shipments](https://itbrief.com.au/story/chinese-vendors-dominate-humanoid-robot-market-in-2025) and [Humanoids Daily on IDC's first-half 2026 shipments](https://humanoidsdaily.com/news/idc-h1-2026-humanoid-shipments-agibot).
+
+*Corrected December 24, 2026. Unitree's and AgiBot's cumulative figures are production totals, not shipments. AgiBot's reported valuation is about $9B. Hugging Face is no longer ranked among humanoid makers. The title no longer says this is the whole history, because Honda's ASIMO is not included. Wording on prices, customer deployments, shipment rows and the Jetson end-of-life date is more exact. Copyrighted maker and press photos were removed.*
+    `,
+    category: "Technology",
+    themeId: "industrial-robotics",
+    imageUrl: "/images/technology-humanoid-robot-platforms-compared-2026-hero.png",
+    imageAlt:
+      "Bar chart of new humanoid robot versions unveiled per year from 2005 to 2026, rising to 38 in 2024, 79 in 2025 and 100 in 2026, beside the totals 361 versions and 91 shipping today",
+    publishedAt: "2026-12-09T12:00:00Z",
+    updatedAt: "2026-12-24",
+    visualization: "humanoid-robot-platforms-compared-2026",
+    format: "data-story",
+    tags: ["history of humanoid robots", "humanoid robots", "robotics", "Unitree", "AgiBot", "Figure AI", "NVIDIA Jetson", "robot prices", "embodied AI", "bill of materials"],
+    keyPoints: [
+      "The dataset's 269 dated versions run from 2005 to 2026, and 217 of them (81%) were unveiled in 2024, 2025 or 2026: 38, 79 and 100 new versions a year, against 16 in all of 2005 to 2014.",
+      "Of 361 humanoid robot versions from 125 profiled makers, 91 ship to customers today; 67 are pilots, 21 are preorders, 59 are announcements, 72 are prototypes and 51 are retired.",
+      "The 62 versions with an orderable list or preorder price run from $1,149.99 to $290,000, with a median near $26.1k: $53.7k for full-size bipeds, $21.5k for wheeled bases and $14.8k for small, consumer and education models.",
+    ],
+  },
 ];
