@@ -999,3 +999,9 @@ Thirty-seventh round (research roundups, last four):
 | fema-major-disaster-declarations-versus-public-assistance-dollars-2026 | NOAA billion-dollar counts and costs match NCEI's event file (within 0.2 billion dollars) | left as is |
 
 - Still unchecked because the source refused the request: airline fares after January 2025 (BLS) and jet fuel for June and July 2026 (EIA); non-European and provider-mix values in the social housing post (OECD).
+
+## Fortieth round (source links on live posts)
+
+- Requested the source links on the 160 live posts once each, skipping hosts that had refused requests: 319 addresses, of which 299 loaded.
+- Two addresses were dead and are replaced: USDA NASS land0826.pdf (the 2026 summary is land0726.pdf; both farmland posts' dollar values appear in it) and the CFPB credit card market report page.
+- Not confirmed either way: links where the site refused the request, reset the connection or timed out, and links on hosts skipped for earlier refusals.
