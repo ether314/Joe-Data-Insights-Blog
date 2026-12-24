@@ -1,26 +1,14 @@
 {
-  "handoffId": "job-ms92qe9z-rrs49",
-  "topic": "ai-compute-demand-research-2026",
-  "slug": "ai-compute-demand-research-2026",
-  "themeId": "ai-compute-demand",
-  "category": "Technology",
-  "visualizationKey": "ai-compute-demand-research-2026",
-  "dataFile": "src/data/ai-compute-demand-research-2026-data.ts",
-  "source": "Epoch AI Chip Owners (Q4 2025); Gartner data-center power capacity forecast 1Q26",
-  "sourceUrl": "https://epoch.ai/data-insights/hyperscalers-control-most-compute",
+  "slug": "humanoid-robot-platforms-compared-2026",
+  "visualizationKey": "humanoid-robot-platforms-compared-2026",
+  "heroImage": "public/images/technology-humanoid-robot-platforms-compared-2026-hero.png",
+  "heroImageUrl": "/images/technology-humanoid-robot-platforms-compared-2026-hero.png",
   "postsEntry": {
     "file": "src/data/posts.ts",
-    "id": "ai-compute-demand-research-2026"
+    "id": "humanoid-robot-platforms-compared-2026"
   },
   "typesEntry": {
     "file": "src/types/post.ts",
-    "visualizationKey": "ai-compute-demand-research-2026"
-  },
-  "heroImage": "technology-ai-compute-demand-research-2026-hero.png",
-  "heroImageUrl": "/images/technology-ai-compute-demand-research-2026-hero.png",
-  "headlineStat": "Big-5 own 71% of AI compute · Google ~25% · US ~45% of AI DC capacity · 132 GW in 2026",
-  "validation": {
-    "qa": "scripts/qa-ai-compute-demand-research-2026.mjs",
-    "smokeMarker": "Who owns AI compute"
+    "visualizationKey": "humanoid-robot-platforms-compared-2026"
   }
 }
