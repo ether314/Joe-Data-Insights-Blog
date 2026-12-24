@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 /**
  * Opens the built site in out/ and fails on what the dark theme must not have:
- * light gray or white blocks, text under WCAG AA contrast, and sideways scrolling
- * at phone width. Run after `npm run build`.
+ * light gray or white blocks (HTML or SVG), text under WCAG AA contrast, legend
+ * swatches that vanish into their card, and sideways scrolling at phone width. Run after `npm run build`.
  *
  *   node scripts/check-dark-theme.mjs            a sample of every page type
  *   node scripts/check-dark-theme.mjs --all      every built page
@@ -91,19 +91,57 @@ function audit() {
     return layers.reverse().reduce((base, layer) => over(layer, base), rgba(getComputedStyle(document.body).backgroundColor));
   };
 
+  const SHAPES = "rect, circle, ellipse, path, polygon";
+  /** A shape's fill as [r, g, b, alpha], or null if it paints none or a gradient or pattern. */
+  const paint = (shape) => {
+    const style = getComputedStyle(shape);
+    if (style.fill === "none" || style.fill.startsWith("url(")) return null;
+    const [r, g, b, a] = rgba(style.fill);
+    let alpha = a * Number(style.fillOpacity);
+    for (let node = shape; node instanceof SVGElement; node = node.parentElement) {
+      alpha *= Number(getComputedStyle(node).opacity);
+    }
+    return [r, g, b, alpha];
+  };
+  const drawn = (shape) =>
+    !shape.closest("defs, clipPath, mask, pattern, marker") &&
+    shape.checkVisibility({ opacityProperty: true, visibilityProperty: true });
+  /** The color behind SVG text: the shapes painted before it that cover its center. */
+  const svgBackdrop = (text) => {
+    const svg = text.ownerSVGElement;
+    let color = backdrop(svg);
+    if (!color) return null;
+    const box = text.getBoundingClientRect();
+    const center = new DOMPoint(box.x + box.width / 2, box.y + box.height / 2);
+    for (const shape of svg.querySelectorAll(SHAPES)) {
+      if (!(shape.compareDocumentPosition(text) & Node.DOCUMENT_POSITION_FOLLOWING) || !drawn(shape)) continue;
+      const matrix = shape.getScreenCTM();
+      const fill = paint(shape);
+      if (matrix && fill && shape.isPointInFill(center.matrixTransform(matrix.inverse()))) color = over(fill, color);
+    }
+    return color;
+  };
+  const glaring = (fill) =>
+    fill[3] > 0.5 && Math.max(...fill.slice(0, 3)) - Math.min(...fill.slice(0, 3)) < 40 && luminance(fill.slice(0, 3)) > 0.5;
+
   const light = new Set();
   const faint = new Set();
+  const unseen = new Set();
   for (const el of document.querySelectorAll("body *")) {
     const box = el.getBoundingClientRect();
     if (box.width < 2 || box.height < 2 || el.closest(".sr-only, option, optgroup, ins.adsbygoogle")) continue;
     if (!el.checkVisibility({ opacityProperty: true, visibilityProperty: true })) continue;
     const style = getComputedStyle(el);
     const fill = rgba(style.backgroundColor);
-    const gray = Math.max(...fill.slice(0, 3)) - Math.min(...fill.slice(0, 3)) < 40;
-    // A labeled cell with an inline background is a data color (heat map), not a surface.
-    const data = el.style.background !== "" && el.hasAttribute("aria-label");
-    if (!data && fill[3] > 0.5 && gray && luminance(fill.slice(0, 3)) > 0.5 && box.width * box.height > 600) {
-      light.add(describe(el));
+    if (glaring(fill) && box.width * box.height > 300) light.add(describe(el));
+    if (el.matches(SHAPES) && el instanceof SVGElement && box.width * box.height > 600 && drawn(el)) {
+      const shape = paint(el);
+      if (shape && glaring(shape)) light.add(`${describe(el)} fill="${el.getAttribute("fill")}"`);
+    }
+    // A legend swatch: a small empty box filled inline.
+    if (el instanceof HTMLElement && el.style.background && !el.textContent.trim() && box.width <= 20 && box.height <= 20) {
+      const around = backdrop(el.parentElement);
+      if (around && fill[3] > 0 && contrast(over(fill, around), around) < 1.5) unseen.add(describe(el) + ` ${style.backgroundColor}`);
     }
     const text = [...el.childNodes]
       .filter((node) => node.nodeType === 3)
@@ -111,9 +149,9 @@ function audit() {
       .join("");
     if (!/[\p{L}\p{N}]/u.test(text) || el.closest(":disabled, [aria-hidden=true]")) continue;
     if (style.backgroundClip === "text") continue;
-    const behind = backdrop(el);
-    if (!behind) continue;
     const svg = el instanceof SVGElement;
+    const behind = svg && el.ownerSVGElement ? svgBackdrop(el) : backdrop(el);
+    if (!behind) continue;
     const ink = rgba(svg ? style.fill : style.color);
     const ratio = contrast(over(ink, behind), behind);
     const size = parseFloat(style.fontSize);
@@ -121,7 +159,7 @@ function audit() {
     if (ratio < (large ? 3 : 4.5)) faint.add(`${ratio.toFixed(2)}:1 ${describe(el)} "${text.slice(0, 30)}"`);
   }
   const wide = document.documentElement.scrollWidth - document.documentElement.clientWidth;
-  return { light: [...light], faint: [...faint], wide };
+  return { light: [...light], faint: [...faint], unseen: [...unseen], wide };
 }
 
 const { server, url: base } = await startStaticServerBound(out);
@@ -137,10 +175,11 @@ async function worker(width, queue) {
   for (let route = queue.shift(); route; route = queue.shift()) {
     await page.goto(`${base}${route}`, { waitUntil: "load" });
     await page.waitForTimeout(250);
-    const { light, faint, wide } = await page.evaluate(audit);
+    const { light, faint, unseen, wide } = await page.evaluate(audit);
     const found = [
       ...light.map((what) => `light block ${what}`),
       ...faint.map((what) => `low contrast ${what}`),
+      ...unseen.map((what) => `invisible swatch ${what}`),
       ...(width < 500 && wide > 1 ? [`scrolls sideways by ${wide}px`] : []),
     ];
     failures += found.length;
