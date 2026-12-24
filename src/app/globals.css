@@ -249,9 +249,9 @@ html {
   font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   font-size: 0.9em;
   font-weight: 400;
-  color: #0f172a;
-  background-color: #f1f5f9;
-  border: 1px solid #e2e8f0;
+  color: var(--text-strong);
+  background-color: var(--surface-3);
+  border: 1px solid var(--line);
   border-radius: 0.3rem;
   padding: 0.05em 0.35em;
   overflow-wrap: anywhere;
