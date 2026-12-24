@@ -29,6 +29,23 @@ const hurricanes = await load("hurricane-season");
 const federal = await load("federal-rules");
 const mailData = await load("mail-volume");
 const lightningData = await load("lightning-deaths");
+const laserData = await load("laser-strikes");
+const iceData = await load("sea-ice");
+const degreeData = await load("degrees");
+const householdData = await load("households");
+const movingData = await load("moving");
+const pilotData = await load("pilots");
+const beerData = await load("beer");
+const bankruptcyData = await load("bankruptcy");
+const heatingData = await load("heating");
+const droughtData = await load("drought");
+const wildfireData = await load("wildfire");
+const interestData = await load("interest");
+const driverData = await load("drivers");
+const ecommerceData = await load("ecommerce");
+const homeSizeData = await load("home-size");
+const banknoteData = await load("banknotes");
+const applicationData = await load("applications");
 const contractData = await load("contract-months");
 const recallData = await load("product-recalls");
 
@@ -289,7 +306,158 @@ function lightningHero() {
   return frame("Lightning Deaths Collapsed", "U.S. deaths from lightning per year, 1940 to 2025", [], columns(lightningData.YEARS.map((y) => ({ v: y.lightning })), [["v", ORANGE]], ["1940", "2025"]));
 }
 
+const laserHero = () => frame("Laser Strikes Ease", "Reports of lasers aimed at aircraft, 2010 to 2025", [], columns(laserData.YEARS.filter((y) => y.year <= 2025).map((y) => ({ v: y.reports })), [["v", BLUE]], ["2010", "2025"]));
+const iceHero = () => frame("Winter Ice at a Low", "Arctic sea ice winter peak above a 13 million sq km baseline, 1979 to 2026", [], columns(iceData.YEARS.map((y) => ({ v: y.max - 13 })), [["v", BLUE]], ["1979", "2026"]));
+const degreeHero = () => {
+  const rows = degreeData.RECENT;
+  const max = Math.max(...rows.map((r) => r.computing));
+  const line = (key, color) => `<polyline fill="none" stroke="${color}" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" points="${rows.map((r, i) => `${(LEFT + (i * WIDTH) / (rows.length - 1)).toFixed(1)},${(BOTTOM - (r[key] / max) * (BOTTOM - TOP - 30)).toFixed(1)}`).join(" ")}"/>`;
+  const body = `${line("computing", BLUE)}${line("english", ORANGE)}${text(LEFT + 30, BOTTOM + 44, "2012", 24, MUTED)}${text(LEFT + WIDTH - 30, BOTTOM + 44, "2024", 24, MUTED)}`;
+  return frame("Code Over Prose", "Bachelor\'s degrees in computing and English, 2012 to 2024", [["Computing", BLUE], ["English", ORANGE]], body);
+};
+
+const householdHero = () => frame("Smaller at Home", "Average people per U.S. household, 1940 to 2026", [], columns(householdData.AVERAGE.map((r) => ({ v: r.people })), [["v", BLUE]], ["1940", "2026"]));
+
+const movingHero = () => frame("Staying Put", "Share of Americans who moved in a year, surveys from 1948 to 2023", [], columns(movingData.YEARS.map((r) => ({ v: r.movers / r.population })), [["v", BLUE]], ["1948", "2023"]));
+
+const applicationHero = () => {
+  const rows = applicationData.YEARS.filter((r) => r.year <= applicationData.LAST_FULL_YEAR);
+  const max = Math.max(...rows.map((r) => r.all));
+  const line = (key, color) => `<polyline fill="none" stroke="${color}" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" points="${rows.map((r, i) => `${(LEFT + (i * WIDTH) / (rows.length - 1)).toFixed(1)},${(BOTTOM - (r[key] / max) * (BOTTOM - TOP - 30)).toFixed(1)}`).join(" ")}"/>`;
+  const body = `${line("all", BLUE)}${line("wages", ORANGE)}${text(LEFT + 30, BOTTOM + 44, "2005", 24, MUTED)}${text(LEFT + WIDTH - 30, BOTTOM + 44, "2025", 24, MUTED)}`;
+  return frame("Filings Up, Payroll Plans Lag", "U.S. business applications, 2005 to 2025", [["All applications", BLUE], ["With planned wages", ORANGE]], body);
+};
+
+const banknoteHero = () => {
+  const rows = banknoteData.YEARS;
+  const max = Math.max(...rows.map((r) => r.count.d100));
+  const line = (key, color) => `<polyline fill="none" stroke="${color}" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" points="${rows.map((r, i) => `${(LEFT + (i * WIDTH) / (rows.length - 1)).toFixed(1)},${(BOTTOM - (r.count[key] / max) * (BOTTOM - TOP - 30)).toFixed(1)}`).join(" ")}"/>`;
+  const body = `${line("d100", BLUE)}${line("d1", ORANGE)}${text(LEFT + 30, BOTTOM + 44, "2005", 24, MUTED)}${text(LEFT + WIDTH - 30, BOTTOM + 44, "2025", 24, MUTED)}`;
+  return frame("Hundreds Pass Ones", "Billions of U.S. notes in circulation, 2005 to 2025", [["$100 bills", BLUE], ["$1 bills", ORANGE]], body);
+};
+
+const homeSizeHero = () => {
+  const rows = homeSizeData.SIZES;
+  const max = Math.max(...rows.map((r) => r.median.us));
+  const line = `<polyline fill="none" stroke="${BLUE}" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" points="${rows.map((r, i) => `${(LEFT + (i * WIDTH) / (rows.length - 1)).toFixed(1)},${(BOTTOM - (r.median.us / max) * (BOTTOM - TOP - 30)).toFixed(1)}`).join(" ")}"/>`;
+  const body = `${line}${text(LEFT + 30, BOTTOM + 44, "1973", 24, MUTED)}${text(LEFT + WIDTH - 30, BOTTOM + 44, "2025", 24, MUTED)}`;
+  return frame("New Homes Are Shrinking", "Median square feet of new U.S. single-family homes, scale from zero", [["Median floor area", BLUE]], body);
+};
+
+const ecommerceHero = () => {
+  const rows = ecommerceData.ADJUSTED;
+  const values = rows.map((r) => r.online / r.total);
+  const max = Math.max(...values);
+  const line = `<polyline fill="none" stroke="${BLUE}" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" points="${values.map((v, i) => `${(LEFT + (i * WIDTH) / (rows.length - 1)).toFixed(1)},${(BOTTOM - (v / max) * (BOTTOM - TOP - 30)).toFixed(1)}`).join(" ")}"/>`;
+  const body = `${line}${text(LEFT + 30, BOTTOM + 44, "1999", 24, MUTED)}${text(LEFT + WIDTH - 30, BOTTOM + 44, "2026", 24, MUTED)}`;
+  return frame("Shopping Moves Online", "E-commerce share of U.S. retail sales, seasonally adjusted", [["Online share", BLUE]], body);
+};
+
+const driverHero = () => {
+  const rows = driverData.RATES.filter((r) => [2000, 2008, 2014, 2019, 2024].includes(r.year)).map((r) => ({ year: r.year, v: r.total["16"] }));
+  const max = Math.max(...rows.map((r) => r.v));
+  const step = WIDTH / rows.length;
+  const body = rows.map((r, i) => {
+    const h = (r.v / max) * (BOTTOM - TOP - 70);
+    const x = LEFT + i * step + step * 0.18;
+    return `<rect x="${x}" y="${BOTTOM - h}" width="${step * 0.64}" height="${h}" rx="8" fill="${BLUE}"/>${text(x + step * 0.32, BOTTOM - h - 18, `${Math.round(r.v)}%`, 34)}${text(x + step * 0.32, BOTTOM + 44, String(r.year), 24, MUTED)}`;
+  }).join("");
+  return frame("Keys Come Later", "Share of U.S. 16-year-olds with a driver's license, selected years", [["Licensed at 16", BLUE]], body);
+};
+
+const pilotHero = () => {
+  const rows = pilotData.HELD.map((r) => ({ year: r.year, others: r.all - r.student, students: r.student }));
+  const max = Math.max(...rows.map((r) => r.others + r.students));
+  const step = WIDTH / rows.length;
+  const body = rows.map((r, i) => {
+    const h = (v) => (v / max) * (BOTTOM - TOP - 20);
+    const x = LEFT + i * step + step * 0.15;
+    return `<rect x="${x}" y="${BOTTOM - h(r.others)}" width="${step * 0.7}" height="${h(r.others)}" fill="${BLUE}"/><rect x="${x}" y="${BOTTOM - h(r.others) - h(r.students) - 3}" width="${step * 0.7}" height="${h(r.students)}" fill="${ORANGE}"/>`;
+  }).join("") + text(LEFT + 36, BOTTOM + 44, String(rows[0].year), 24, MUTED) + text(LEFT + WIDTH - 36, BOTTOM + 44, String(rows.at(-1).year), 24, MUTED);
+  return frame("Students Lift the Count", "U.S. pilot certificate holders, 2016 to 2025", [["All other pilots", BLUE], ["Student pilots", ORANGE]], body);
+};
+
+const beerHero = () => {
+  const rows = beerData.PER_PERSON.filter((r) => r.year >= 1977);
+  const x = (i) => LEFT + (i / (rows.length - 1)) * WIDTH;
+  const y = (v) => BOTTOM - (v / 1.5) * (BOTTOM - TOP - 20);
+  const line = (key, color) => `<polyline points="${rows.map((r, i) => `${x(i)},${y(r[key])}`).join(" ")}" fill="none" stroke="${color}" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>`;
+  const body = line("beer", BLUE) + line("spirits", ORANGE) + text(LEFT + 36, BOTTOM + 44, String(rows[0].year), 24, MUTED) + text(LEFT + WIDTH - 36, BOTTOM + 44, String(rows.at(-1).year), 24, MUTED);
+  return frame("Beer or Spirits?", "Pure alcohol per person, fixed drink strengths", [["Beer", BLUE], ["Spirits", ORANGE]], body);
+};
+
+const bankruptcyHero = () => {
+  const rows = bankruptcyData.YEARLY;
+  const max = Math.max(...rows.map((r) => r.all));
+  const step = WIDTH / rows.length;
+  const body = rows.map((r, i) => {
+    const h = (r.all / max) * (BOTTOM - TOP - 20);
+    return `<rect x="${LEFT + i * step + step * 0.15}" y="${BOTTOM - h}" width="${step * 0.7}" height="${h}" fill="${i === rows.length - 1 ? ORANGE : BLUE}"/>`;
+  }).join("") + text(LEFT + 36, BOTTOM + 44, String(rows[0].year), 24, MUTED) + text(LEFT + WIDTH - 36, BOTTOM + 44, String(rows.at(-1).year), 24, MUTED);
+  return frame("Who Is Filing?", "U.S. bankruptcy cases, years to September 30", [["Earlier years", BLUE], [String(rows.at(-1).year), ORANGE]], body);
+};
+
+const heatingHero = () => {
+  const rows = heatingData.SYSTEM.us.filter((r) => r.year >= 1978);
+  const x = (i) => LEFT + (i / (rows.length - 1)) * WIDTH;
+  const y = (v) => BOTTOM - (v / 80) * (BOTTOM - TOP - 20);
+  const line = (key, color) => `<polyline points="${rows.map((r, i) => `${x(i)},${y(r[key])}`).join(" ")}" fill="none" stroke="${color}" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>`;
+  const body = line("furnace", ORANGE) + line("heatPump", BLUE) + text(LEFT + 36, BOTTOM + 44, String(rows[0].year), 24, MUTED) + text(LEFT + WIDTH - 36, BOTTOM + 44, String(rows.at(-1).year), 24, MUTED);
+  return frame("Heat Pumps Close the Gap", "Share of new U.S. single-family houses, 1978 to 2025", [["Heat pump", BLUE], ["Forced-air furnace", ORANGE]], body);
+};
+
+const droughtHero = () => {
+  const rows = droughtData.WEEKS;
+  const x = (i) => LEFT + (i / (rows.length - 1)) * WIDTH;
+  const y = (v) => BOTTOM - (v / 70) * (BOTTOM - TOP - 20);
+  const area = (key, color) => `<polygon points="${LEFT},${BOTTOM} ${rows.map((r, i) => `${x(i)},${y(r[key])}`).join(" ")} ${LEFT + WIDTH},${BOTTOM}" fill="${color}"/>`;
+  const body = area("d1", ORANGE) + area("d3", BLUE) + text(LEFT + 36, BOTTOM + 44, "2000", 24, MUTED) + text(LEFT + WIDTH - 36, BOTTOM + 44, "2026", 24, MUTED);
+  return frame("2026: Half the Lower 48 in Drought", "Share of area by week, lower 48 states, 2000 to mid-December 2026", [["Moderate or worse", ORANGE], ["Extreme or worse", BLUE]], body);
+};
+
+const wildfireHero = () => {
+  const now = wildfireData.TO_DATE.at(-1);
+  const rows = [...wildfireData.ANNUAL.filter((r) => r.year >= 1985), now];
+  const max = Math.max(...rows.map((r) => r.acres));
+  const slot = WIDTH / rows.length;
+  const bars = rows.map((r, i) => {
+    const h = (r.acres / max) * (BOTTOM - TOP - 20);
+    return `<rect x="${LEFT + i * slot + 2}" y="${BOTTOM - h}" width="${slot - 4}" height="${h}" fill="${r === now ? ORANGE : BLUE}"/>`;
+  }).join("");
+  const body = bars + text(LEFT + 36, BOTTOM + 44, "1985", 24, MUTED) + text(LEFT + WIDTH - 36, BOTTOM + 44, "2026", 24, MUTED);
+  return frame("9.5 Million Acres Burned", "U.S. wildfire acres by year; 2026 through December 11", [["Full years", BLUE], ["2026 to date", ORANGE]], body);
+};
+
+const interestHero = () => {
+  const rows = interestData.YEARS;
+  const max = Math.max(...rows.map((r) => r.publicInterest));
+  const slot = WIDTH / rows.length;
+  const bars = rows.map((r, i) => {
+    const h = (r.publicInterest / max) * (BOTTOM - TOP - 20);
+    return `<rect x="${LEFT + i * slot + 5}" y="${BOTTOM - h}" width="${slot - 10}" height="${h}" fill="${r === rows.at(-1) ? ORANGE : BLUE}"/>`;
+  }).join("");
+  const body = bars + text(LEFT + 36, BOTTOM + 44, "2011", 24, MUTED) + text(LEFT + WIDTH - 36, BOTTOM + 44, "2026", 24, MUTED);
+  return frame("Debt Interest Tops $1 Trillion", "Interest on publicly issued U.S. debt by fiscal year", [["Earlier years", BLUE], ["Fiscal 2026", ORANGE]], body);
+};
+
 const HEROES = {
+  "finance-interest-on-us-debt-topped-one-trillion-in-fiscal-2026": interestHero,
+  "global-systems-wildfires-burned-9-5-million-acres-in-2026": wildfireHero,
+  "food-agriculture-drought-covered-half-the-lower-48-in-2026": droughtHero,
+  "energy-heat-pumps-nearly-catch-furnaces-in-new-us-houses": heatingHero,
+  "finance-business-bankruptcies-above-2019-personal-filings-are-not": bankruptcyHero,
+  "food-agriculture-did-spirits-pass-beer-depends-on-assumed-strength": beerHero,
+  "transport-logistics-student-certificates-drive-us-pilot-growth": pilotHero,
+  "transport-logistics-fewer-16-year-olds-hold-drivers-licenses": driverHero,
+  "economics-online-share-of-us-retail-sales": ecommerceHero,
+  "real-estate-new-homes-are-smaller-than-in-2015": homeSizeHero,
+  "finance-more-100-dollar-bills-than-1-dollar-bills": banknoteHero,
+  "economics-record-business-applications-fewer-planned-wages": applicationHero,
+  "economics-americans-moving-rate-record-low": movingHero,
+  "economics-average-us-household-smallest-since-1940": householdHero,
+  "transport-logistics-laser-strikes-on-aircraft-fall-from-peak": laserHero,
+  "global-systems-arctic-winter-sea-ice-ties-record-low": iceHero,
+  "labor-skills-computing-degrees-more-than-doubled": degreeHero,
   "global-systems-us-lightning-deaths-down-since-1940": lightningHero,
   "transport-logistics-first-class-mail-lowest-since-1960s": mailHero,
   "economics-federal-contract-spending-september-rush": contractsHero,
