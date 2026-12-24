@@ -71,3 +71,17 @@ test("a hand-built article takes the headline, preview image and alt text", () =
   assert.match(result, /content="https:\/\/example\.test\/images\/variants\/thumbs\/a-share\.jpg"/);
   assert.equal(result.match(/content="Illustration: a picture"/g).length, 2);
 });
+
+test("every hand-built article in public/blog/ can take an override", () => {
+  const folder = new URL("../../public/blog/", import.meta.url);
+  const files = fs.readdirSync(folder).filter((name) => name.endsWith(".html"));
+  assert.ok(files.length);
+  for (const file of files) {
+    const html = fs.readFileSync(new URL(file, folder), "utf8");
+    const oldTitle = /<meta property="og:title" content="([^"]*)"/.exec(html)[1];
+    const result = applyToStaticArticle(html, { ...good("a"), title: "A new headline" });
+    assert.ok(!result.includes(oldTitle), `${file} still shows its old headline`);
+    assert.match(result, /<h1[^>]*>A new headline<\/h1>/);
+    assert.match(result, /og:image" content="[^"]*\/images\/variants\/thumbs\/a-share\.jpg"/);
+  }
+});
