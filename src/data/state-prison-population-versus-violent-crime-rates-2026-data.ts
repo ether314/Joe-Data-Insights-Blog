@@ -32,7 +32,7 @@ export type PathBucket =
   | "both_flat";
 
 export const SOURCE_NOTE =
-  "Imprisonment rates: BJS Prisoners in 2010 (Appendix Table 9) and Prisoners in 2022 – Statistical Tables (Table 7), sentenced prisoners under jurisdiction per 100,000 residents. Violent crime rates: FBI Crime in the United States 2011, Table 4 (revised 2010 state rates) and FBI Crime Data Explorer / CIUS estimates for 2018–2022 as compiled for state tables. National imprisonment path uses BJS NPS annual rates; national violent path uses FBI estimated crime rates. FL/IL/MD/PA 2022 violent rates flagged estimated under NIBRS coverage gaps.";
+  "Imprisonment rates: BJS Prisoners in 2010 (Appendix Table 9) and Prisoners in 2022 – Statistical Tables (Table 7), sentenced prisoners under jurisdiction per 100,000 residents. Violent crime rates: FBI Crime in the United States 2011, Table 4 (revised 2010 state rates) and the FBI Crime Data Explorer estimated crime file for 1979–2022. The FBI widened its definition of rape in 2013: 2010 state rates and national rates for 2010–2015 use the old definition, later years the new one. National imprisonment path uses BJS NPS annual rates; national violent path uses FBI estimated crime rates. FL/IL/MD/PA 2022 violent rates flagged estimated under NIBRS coverage gaps.";
 
 export const SOURCES = [
   {
@@ -883,19 +883,19 @@ export const NATIONAL_SERIES: NationalYear[] = [
   {
     "year": 2011,
     "prisonRate": 492,
-    "violentRate": 386.3,
+    "violentRate": 387.1,
     "note": null
   },
   {
     "year": 2012,
     "prisonRate": 480,
-    "violentRate": 386.9,
+    "violentRate": 387.8,
     "note": null
   },
   {
     "year": 2013,
     "prisonRate": 479,
-    "violentRate": 367.9,
+    "violentRate": 369.1,
     "note": null
   },
   {
@@ -913,13 +913,13 @@ export const NATIONAL_SERIES: NationalYear[] = [
   {
     "year": 2016,
     "prisonRate": 450,
-    "violentRate": 386.3,
+    "violentRate": 397.5,
     "note": null
   },
   {
     "year": 2017,
     "prisonRate": 442,
-    "violentRate": 394,
+    "violentRate": 394.9,
     "note": null
   },
   {

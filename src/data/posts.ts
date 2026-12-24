@@ -1047,7 +1047,7 @@ Veterans Benefits Administration, [Monday Morning Workload Reports](https://www.
     id: "credit-card-interest-rates-versus-new-account-openings-2026",
     slug: "credit-card-interest-rates-versus-new-account-openings-2026",
     title:
-      "20.94% Card APR Versus New Accounts Still 17% Below the 2022 Peak",
+      "20.94% Card APR Versus New Accounts Still 18% Below the 2022 Peak",
     excerpt:
       "Commercial-bank all-accounts credit-card APRs print at 20.94% in May 2026 — 6.4 points above the 2021 trough — while large-bank new accounts in 2026 Q1 remain 17.9% below the 2022 quarterly peak.",
     category: "Consumer Finance",
@@ -1119,7 +1119,10 @@ This desk also does not equate slower openings with weaker household demand alon
 - Federal Reserve Bank of New York, Quarterly Report on Household Debt and Credit (Consumer Credit Panel)
 - Consumer Financial Protection Bureau, The Consumer Credit Card Market (2025 report to Congress)
 
-**Corrected December 23, 2026:** the first quarter of 2024 fall from the previous quarter is 15.5%, not 17%.`,
+**Corrected December 23, 2026:** the first quarter of 2024 fall from the previous quarter is 15.5%, not 17%.
+
+**Later data (added December 23, 2026):** the Philadelphia Fed’s second-quarter 2026 file shows **18.53 million** new accounts in that quarter, **12.6%** below its revised 2022 third-quarter figure of **21.21 million**. The figures above use the first-quarter 2026 file.
+`,
   },
   {
     id: "pet-food-and-pet-care-inflation-versus-all-items-cpi-2026",
@@ -3255,7 +3258,7 @@ The agency gives these as "more than 1,000" and, for New York, "more than 1,700,
     title:
       "State Prison Rates Fell 29% After 2010 — Violent Crime Did Not Follow",
     excerpt:
-      "BJS imprisonment rates dropped from 500 to 355 per 100,000 while FBI violent crime eased only about 6%. Nineteen states cut prison custody as reported violence rose; nineteen cut both. The custody-to-violence map fractured after 2010.",
+      "BJS imprisonment rates dropped from 500 to 355 per 100,000 while FBI violent crime eased only about 6% as published. Nineteen states cut prison custody as reported violence rose, though a change in the FBI’s definition of rape accounts for part of that; nineteen cut both. The custody-to-violence map fractured after 2010.",
     category: "Politics",
     themeId: "incarceration-crime-gap",
     imageUrl:
@@ -3266,7 +3269,7 @@ The agency gives these as "more than 1,000" and, for New York, "more than 1,700,
     featured: true,
     visualization: "state-prison-population-versus-violent-crime-rates-2026",
     layout: "default",
-    content: `At year-end **2010**, the Bureau of Justice Statistics counted **500** sentenced prisoners per 100,000 U.S. residents — roughly one in 200 people under a sentence of more than one year. By year-end **2022**, that national imprisonment rate had fallen to **355** per 100,000: a **29%** decline on the BJS National Prisoner Statistics (NPS) series. FBI estimated violent-crime rates — murder, rape, robbery, and aggravated assault — moved far less. The national violent rate was about **404.5** per 100,000 in 2010 and **380.7** in 2022, a decline of roughly **6%** after a mid-decade trough, a 2020 spike, and a partial retreat.
+    content: `At year-end **2010**, the Bureau of Justice Statistics counted **500** sentenced prisoners per 100,000 U.S. residents — roughly one in 200 people under a sentence of more than one year. By year-end **2022**, that national imprisonment rate had fallen to **355** per 100,000: a **29%** decline on the BJS National Prisoner Statistics (NPS) series. FBI estimated violent-crime rates — murder, rape, robbery, and aggravated assault — moved far less. The national violent rate was about **404.5** per 100,000 in 2010 and **380.7** in 2022, a decline of roughly **6%** after a mid-decade trough, a 2020 spike, and a partial retreat. Part of the small size of that decline comes from a change in how the FBI defines rape, explained below.
 
 That gap between custody and reported violence is the core puzzle. If prison stocks and violent offending moved in lockstep, a near-30% custody cut would imply a large violent-crime drop. It did not. The interactive dashboard above joins BJS state imprisonment rates to FBI state violent rates for **2010** and **2022**, classifies each state into a path bucket (±5% as "flat"), and tracks the national dual series year by year.
 
@@ -3274,7 +3277,7 @@ That gap between custody and reported violence is the core puzzle. If prison sto
 
 Imprisonment rates began easing before the pandemic. BJS shows the combined state-and-federal sentenced rate sliding from **500** in 2010 to the low **400s** by 2019, then plunging in **2020** as admissions collapsed and emergency releases accelerated. The 2022 rate (**355**) sits only slightly above the 2021 trough (**350**), still far below the 2010 peak decade.
 
-Violent crime did not mirror that glide path. FBI estimated rates fell into the mid-**360s** around 2014, drifted back toward the high **380s–390s** by 2017–2019, jumped in **2020** (**398.5**), then eased to **380.7** in 2022. In other words: custody trended down for a decade; violence oscillated inside a narrower band and finished the window only modestly below its 2010 level.
+Violent crime did not mirror that glide path. FBI estimated rates fell to about **362** in 2014, rose to the high **390s** by 2016 under the wider definition, eased to about **381** by 2019, jumped in **2020** (**398.5**), then eased to **380.7** in 2022. In other words: custody trended down for a decade; violence oscillated inside a narrower band and finished the window only modestly below its 2010 level.
 
 The dashboard's **national dual path** panel puts both series on one chart with separate axes so the shapes — not the absolute scales — can be compared. The visual punchline is timing, not a claim that one series "caused" the other.
 
@@ -3303,6 +3306,12 @@ The ratio is **not** an elasticity and **not** a clearance or conviction rate. I
 Census-region averages of state percentage changes show **Northeast** and **West** prison rates falling hard (often −30% to −40% means) while violent changes are mixed-to-positive in the West and milder in the Northeast. The **South** still houses the highest absolute imprisonment rates in 2022 — Mississippi at **661**, Louisiana **596**, Arkansas **574**, Oklahoma **563** per 100,000 — yet several Southern states still posted double-digit prison declines from 2010 peaks above 600–800.
 
 Mean regional deltas understate within-region splits. The Midwest, for example, contains both Illinois-style both-down paths and Minnesota-style prison-down / crime-up paths. Region filters on the dashboard exist precisely because a single U.S. storyline is the wrong unit of analysis.
+
+## A change in definition affects the comparison
+
+The FBI widened its definition of rape in 2013. The 2010 rates here use the old definition and the 2022 rates use the new one, so violent crime looks higher in 2022, relative to 2010, than a like-for-like count would show. In 2016 the national rate was **386.6** on the old definition and **397.5** on the new one.
+
+As a rough test, we took the gap between the two definitions in each state in 2016 and subtracted it from that state’s 2022 rate. Seven states then change groups. Alabama, Iowa, Missouri and Virginia move from prison down / crime up to flat crime, Idaho moves from rising to flat crime, and Hawaii and Texas move from flat to falling crime. Prison down / crime up would hold **15** states instead of 19, and both down **21** instead of 19. Nationally, the fall in violent crime would be about **9%** instead of 6%. The charts and tables show the published rates, without this adjustment.
 
 ## What the 2010–2022 window cannot settle
 
@@ -3339,16 +3348,16 @@ Use **path buckets** for the national split (19 / 19 and smaller residual classe
 
 ## Bottom line for policy desks
 
-After 2010, the United States ran a large **imprisonment drawdown** that the violent-crime series did not match one-for-one. Nationally, custody fell about five times as much as violence in percentage terms. Across states, the map split: roughly equal blocs of **aligned declines** and **custody cuts with rising violence**, plus a thin set of flat or rising-prison paths. Any claim that "prison and crime moved together" after 2010 fails the state panel. Any claim that "cutting prison always raises violence" fails it too. The data support a narrower statement: **year-end custody and reported violence decoupled in a large share of states**, and the national averages hide that fracture.
+After 2010, the United States ran a large **imprisonment drawdown** that the violent-crime series did not match one-for-one. Nationally, custody fell about five times as much as violence in percentage terms on the published rates, and about three times as much after the rough adjustment for the change in definition. Across states, the map split: roughly equal blocs of **aligned declines** and **custody cuts with rising violence**, plus a thin set of flat or rising-prison paths. Any claim that "prison and crime moved together" after 2010 fails the state panel. Any claim that "cutting prison always raises violence" fails it too. The data support a narrower statement: **year-end custody and reported violence decoupled in a large share of states**, and the national averages hide that fracture.
 
 Sources: BJS *Prisoners in 2010* and *Prisoners in 2022 – Statistical Tables* (NPS); FBI UCR / Crime Data Explorer estimated violent crime; Census resident population denominators as used by BJS and FBI.
 
-**Corrected December 23, 2026:** we fixed Hawaii’s 2010 violent crime rate and five years of the national imprisonment rate in the charts, and now cite the revised 2010 crime table. We could not check the 2022 violent crime rates against an FBI file.
+**Corrected December 23, 2026:** we fixed Hawaii’s 2010 violent crime rate and five years of the national imprisonment rate in the charts, and now cite the revised 2010 crime table. We have since checked the 2022 violent crime rates against the FBI’s 2022 estimates file: the national figure and all 50 states match. A later FBI file revises the national 2022 rate from 380.7 to 388.7. We also corrected the national violent crime rate for 2011, 2012, 2013, 2016 and 2017 in the charts, and added the note below on the change in definition.
 `,
     keyPoints: [
       "National imprisonment rate fell 29% from 500 to 355 per 100,000 (2010–2022)",
-      "National violent crime rate fell only about 6% over the same window",
-      "19 states cut prison rates while violent rates rose (prison down / crime up)",
+      "National violent crime rate fell about 6% as published, or about 9% on a rough like-for-like basis",
+      "19 states cut prison rates while violent rates rose, or 15 after a rough adjustment for the FBI’s wider definition of rape",
       "19 other states cut both rates — aligned declines, not a single national story",
     ],
   },

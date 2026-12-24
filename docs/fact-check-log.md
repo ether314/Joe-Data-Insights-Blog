@@ -986,3 +986,16 @@ Thirty-seventh round (research roundups, last four):
 - AI capex spend article: removed a link to a withdrawn post.
 - Not replaced: older images that are decorative and state no conflicting figure.
 - Noticed, not changed: scripts/qa-investor-home-purchases-vs-first-time-buyers-2026.mjs (for a withdrawn post) and public/images/food-agriculture-us-farmland-values-usda-nass-2026-hero.png (unused) are unreadable files.
+
+## Thirty-ninth round (values earlier rounds left unchecked)
+
+| slug | verdict | action |
+| --- | --- | --- |
+| state-prison-population-versus-violent-crime-rates-2026 | 2022 violent rates match the FBI's 2022 estimates file (national and 50 states); 2010 and 2022 use different rape definitions; five national violent-rate years did not match the file or the FBI's trend table | definition change disclosed with a rough adjustment (seven states change groups), five years corrected |
+| credit-card-interest-rates-versus-new-account-openings-2026 | account openings, limits and sub-660 shares match the Philadelphia Fed 2026 Q1 file; title rounded 17.9% to 17% | title says 18%, note added on the 2026 Q2 file |
+| first-time-buyer-share-versus-30-year-mortgage-rates-2026 | 2021 to 2024 shares and ages match NAR's 2022 and 2024 highlight reports | left as is |
+| coverage-gaps-in-gig-and-small-firm-work-2026 | part-time offer 18% and 27%, platform 41% non-gig main job, 53.7% and 10.2% match KFF, Federal Reserve and Census | left as is |
+| ai-capex-intensity-research-2026 | Oracle FY2020, 2021, 2024, 2025 match Oracle's releases; Alphabet FY2020 and 2021 still unchecked (release did not load, sec.gov refused) | left as is |
+| fema-major-disaster-declarations-versus-public-assistance-dollars-2026 | NOAA billion-dollar counts and costs match NCEI's event file (within 0.2 billion dollars) | left as is |
+
+- Still unchecked because the source refused the request: airline fares after January 2025 (BLS) and jet fuel for June and July 2026 (EIA); non-European and provider-mix values in the social housing post (OECD).
