@@ -218,7 +218,7 @@ export default function GreatEarthquakesDashboard() {
         >
           {isPlaying ? "Pause" : "Play the century"}
         </button>
-        <output data-testid="year" className="font-serif text-3xl font-bold tabular-nums text-white">{year}</output>
+        <span data-testid="year" className="font-serif text-3xl font-bold tabular-nums text-white">{year}</span>
         <label className="flex items-center gap-2 text-sm text-slate-300 sm:ml-auto">
           <input type="checkbox" checked={onlyYear} onChange={(event) => setOnlyYear(event.target.checked)} className={`h-4 w-4 accent-cyan-400 ${FOCUS}`} />
           This year only
