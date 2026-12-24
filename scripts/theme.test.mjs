@@ -93,6 +93,17 @@ test("dashboards drawn dark keep their own shape colors, so maps match legends",
   }
 });
 
+test("navy series are remapped as areas and as lines", () => {
+  for (const color of ["#1e3a5f", "#0f2744"]) {
+    for (const property of ["fill", "stroke"]) {
+      const rule = css.match(new RegExp(`svg :is\\((?!text)[^{}]*\\[${property}="${color}"\\][^{}]*\\{\\s*${property}: (#[0-9a-f]{6});`));
+      assert.ok(rule, `no ${property} remap for ${color}`);
+      const ratio = contrast(rule[1], tokens["surface-1"]);
+      assert.ok(ratio >= 3, `${rule[1]} on --surface-1 is ${ratio.toFixed(2)}:1`);
+    }
+  }
+});
+
 test("the CCP org chart draws its boxes and labels from the tokens", () => {
   const source = read("src/components/visualizations/CcpNomenklaturaDashboard.tsx");
   const chart = source.slice(source.indexOf("function HierarchyDiagram"), source.indexOf("function countSubUnits"));

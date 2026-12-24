@@ -659,8 +659,13 @@ body.adsense-thin-page .google-auto-placed {
   fill: var(--surface-3);
 }
 
-:is(.site-viz-frame, .tfig) svg :is(path, rect, circle):not([data-chart-raw] *)[fill="#1e3a5f"] {
+/* The navy series, as an area or as a line: #1e3a5f and the darker #0f2744. */
+:is(.site-viz-frame, .tfig) svg :is(path, rect, circle, polygon):not([data-chart-raw] *):is([fill="#1e3a5f"], [fill="#0f2744"]) {
   fill: #5b8def;
+}
+
+:is(.site-viz-frame, .tfig) svg :is(line, path, rect, circle, polygon):not([data-chart-raw] *):is([stroke="#1e3a5f"], [stroke="#0f2744"]) {
+  stroke: #5b8def;
 }
 
 :is(.site-viz-frame, .tfig) svg :is(path, rect, circle):not([data-chart-raw] *)[fill="#7f1d1d"] {
