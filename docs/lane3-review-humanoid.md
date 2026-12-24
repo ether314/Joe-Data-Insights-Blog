@@ -27,7 +27,7 @@ Links for 1, 2 and 4:
 ## Framing
 
 - **"The Whole History of Humanoid Robots ... Since 2005" leaves out Honda's ASIMO**, including its 2005 and 2011 versions. Honda is filtered out as having no humanoid on offer, but 51 retired versions from other makers are counted. Either add ASIMO or narrow the title.
-- **Hugging Face at $12.9B** is Nvidia's agreed price for the whole AI platform company (NVIDIA blog, September 3, 2026). Ranking it among humanoid maker valuations needs saying so.
+- **Hugging Face at $12.9B** is Nvidia's agreed price for the whole AI platform company (NVIDIA blog, September 3, 2026, seen as a search summary). Ranking it among humanoid maker valuations needs saying so.
 - **NEURA at $7.0B** is a Bloomberg report the company did not confirm. The dashboard data says this; the article does not.
 
 ## Confirmed
@@ -35,7 +35,7 @@ Links for 1, 2 and 4:
 - Every count in the takeaways and body that comes from the robot table: status, class, country, year and maker counts, price range and medians, runtime, battery, chip, RAM, software, evidence and autonomy shares, and the 22 versions with five core specs.
 - Photo and video counts (349, 293, 56, 333).
 - IDC 2025 (approaching 18,000), AgiBot 5,168 (Omdia), first-half 2026 shipments (19,100 to nearly 25,000; AgiBot 8,400 to 9,700; Unitree 5,900 to 7,000).
-- IFR about 7,000 full-size units above 140 cm; Bank of America 20,000.
+- IFR about 7,000 full-size units above 140 cm, and Bank of America 20,000 (both from search summaries, not opened).
 - Jetson price rises of 33% to 101%; Figure $39B; forecasts from IDC, Smart Analytics Global, Omdia and J.P. Morgan; Morgan Stanley actuator share of about 56% (through a secondary source).
 - Agility 2025 revenue of $1.8M and UBTech first-half 2026 loss of RMB 338.8M: **search summaries only**, not opened.
 
