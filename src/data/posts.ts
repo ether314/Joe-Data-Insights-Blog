@@ -320,7 +320,7 @@ The first-time share fell to 26% in 2022, before most of the rise in rates, then
 
 ## Where rates are now
 
-Freddie Mac's 30-year average was **7.15%** in its latest reading for December 2026.
+Freddie Mac's 30-year average was **7.15%** in a December 2026 reading, the last we used (updated December 23).
 
 ## Sources
 
@@ -1854,13 +1854,13 @@ The descent was not a single cliff. January 2024 opened at **124,215** USBP enco
 
 That floor is lower than the early-pandemic April 2020 USBP print of **16,182** that often served as the previous “how low can it go” reference. It is also lower than typical monthly prints from the late 2010s outside of brief enforcement shocks. Fiscal **2025** closed at **237,538** USBP southwest encounters — then the lowest fiscal-year total since **1970** on the Pew/CBP historical compilation (fiscal 2026 has since ended lower, at **98,705**) — after fiscal years **2022** (**2.21 million**) and **2023** (**2.05 million**) had each cleared two million.
 
-FY2026 year-to-date through July (ten months) sits near **81,000** USBP encounters. Even if the remaining two months doubled the recent monthly pace, the fiscal year would remain an order of magnitude below the 2022–2023 peaks.
+FY2026 year-to-date through July (ten months) sat near **81,000** USBP encounters. Even if the remaining two months doubled the recent monthly pace, the fiscal year would remain an order of magnitude below the 2022–2023 peaks.
 
 ## USBP versus ports at the crest
 
 Full CBP southwest land-border encounters matter for resource and asylum-processing stories because OFO volume was not a rounding error at the peaks. In December 2023, OFO accounted for roughly **52,000** of the ~302,000 total — about **17%**. In September 2023 the OFO share was larger still relative to USBP. Stacked bars for May 2022, December 2022, September 2023, and December 2023 show Border Patrol still carrying the majority, but ports absorbing a material minority that pure “gotaways between the ports” rhetoric leaves out.
 
-The FY2026 nationwide table published for this brief’s latest months highlights southwest **Border Patrol** apprehensions. Treating July 2026’s **9,295** as a USBP figure keeps the peak-ratio honest. Readers who need port-of-entry inadmissibles for the floor months should pull the southwest land-border encounters dashboard CSV from CBP’s document library when the OFO breakout is required for a separate claim.
+The FY2026 nationwide table used here for the months through July 2026 highlights southwest **Border Patrol** apprehensions. Treating July 2026’s **9,295** as a USBP figure keeps the peak-ratio honest. Readers who need port-of-entry inadmissibles for the floor months should pull the southwest land-border encounters dashboard CSV from CBP’s document library when the OFO breakout is required for a separate claim.
 
 ## Fiscal years compress the monthly drama
 
@@ -1870,9 +1870,9 @@ A useful ratio for briefings: FY2025’s entire year (**237,538**) is roughly eq
 
 ## Caveats that should travel with every peak ratio
 
-Several caveats belong next to the 3.7% headline. First, **encounters ≠ unique people**; recidivism inflates event counts relative to individuals. Second, **Title 42’s end** in May 2023 changed processing pathways even as volumes later rebounded, so mechanism stories differ across the peak era. Third, **OFO-inclusive totals** are shown for peak months where compiled; the latest FY2026 nationwide extract used here is USBP-forward for the southwest border line. Fourth, CBP’s live systems revise; final fiscal-year workbooks can differ slightly from mid-year dashboard extracts. Fifth, enforcement intensity, Mexican interdiction, asylum rule changes, and app-based scheduling all moved during 2024–2026 — this brief measures the **outcome series**, not a single causal weight.
+Several caveats belong next to the 3.7% headline. First, **encounters ≠ unique people**; recidivism inflates event counts relative to individuals. Second, **Title 42’s end** in May 2023 changed processing pathways even as volumes later rebounded, so mechanism stories differ across the peak era. Third, **OFO-inclusive totals** are shown for peak months where compiled; the FY2026 nationwide extract used here, through July 2026, is USBP-forward for the southwest border line. Fourth, CBP’s live systems revise; final fiscal-year workbooks can differ slightly from mid-year dashboard extracts. Fifth, enforcement intensity, Mexican interdiction, asylum rule changes, and app-based scheduling all moved during 2024–2026 — this brief measures the **outcome series**, not a single causal weight.
 
-None of those caveats restore a 200k-per-month reading to July 2026. On the published Border Patrol southwest land-border series, the latest month is a few percent of the December 2023 peak, a few percent of the May 2022 spring crest on a same-month basis against 2022, and part of a fiscal-year path that no longer resembles the 2022–2023 load.
+None of those caveats restore a 200k-per-month reading to July 2026. On the published Border Patrol southwest land-border series, July 2026 was a few percent of the December 2023 peak, a few percent of the May 2022 spring crest on a same-month basis against 2022, and part of a fiscal-year path that no longer resembled the 2022–2023 load.
 
 ## What the peak comparison is for
 
@@ -2119,7 +2119,7 @@ Three phases organize the 2018–2026 tape.
 
 **CCP cards ≠ G.19 revolving.** The Equifax-based CCP card balance is a large share of revolving credit, but G.19 includes a broader revolving perimeter and uses a different consolidation of owned and securitized receivables. Directional co-movement is the claim; dollar identity is not.
 
-**Flow ≠ stock delinquency.** The 90+ transition rate annualizes *new* serious delinquency. The percent of balances already 90+ days late is a separate page in the NY Fed report (near **13%** for cards in the latest print). Do not paste a flow print into a stock model.
+**Flow ≠ stock delinquency.** The 90+ transition rate annualizes *new* serious delinquency. The percent of balances already 90+ days late is a separate page in the NY Fed report (near **13%** for cards in the 2026 Q2 report). Do not paste a flow print into a stock model.
 
 **Annualization and seasonality.** Transition rates are annualized shares. G.19 levels here are seasonally adjusted quarter-ends. Short-horizon month-to-month noise in revolving can differ from the quarterly CCP cadence.
 
@@ -2129,7 +2129,7 @@ Three phases organize the 2018–2026 tape.
 
 ## What to watch next
 
-Three prints will decide whether this is a plateau or a turn. First, whether the card 90+ flow breaks meaningfully below **6.5%** or re-tests the **7.2%** peak. Second, whether G.19 revolving can keep printing above **$1.35 trillion** if charge-offs accelerate. Third, whether CCP card balances and G.19 revolving continue to climb in parallel, or whether the concept bridge widens as lenders tighten lines.
+Three readings in releases after 2026 Q2 bear on whether this is a plateau or a turn. First, whether the card 90+ flow breaks meaningfully below **6.5%** or re-tests the **7.2%** peak. Second, whether G.19 revolving can keep printing above **$1.35 trillion** if charge-offs accelerate. Third, whether CCP card balances and G.19 revolving continue to climb in parallel, or whether the concept bridge widens as lenders tighten lines.
 
 Until those prints move, the headline remains a dual meter: **card serious-delinquency transitions near 7%** against a **revolving credit stock at $1.35 trillion**. Stress stayed elevated. The stock kept growing. That is the 2026Q2 read from the NY Fed panel and the Board’s G.19 release.`,
   },
@@ -2639,7 +2639,7 @@ Geography concentrates the risk. EPA states that CSO communities are **mostly lo
 
 ## The 850-billion-gallon problem that never got a rematch
 
-Volume is the harder ledger. In 2004, EPA estimated that CSOs released **850 billion gallons** of contaminated discharges each year. That figure still appears in GAO’s summary of the national picture. It is not a live telemetry total. It is a **carried national benchmark** — useful as an order of magnitude, dangerous if treated as this year’s measured discharge.
+Volume is the harder ledger. In 2004, EPA estimated that CSOs released **850 billion gallons** of contaminated discharges each year. That figure still appears in GAO’s summary of the national picture. It is not a live telemetry total. It is a **carried national benchmark** — useful as an order of magnitude, dangerous if treated as a current measurement of discharge.
 
 Why no rematch? Overflow volume depends on rainfall intensity, snowmelt, upstream I/I (infiltration and inflow), storage online that year, and how each permittee models or meters events. States publish annual CSO reports with widely different methods. EPA’s Phase 2 NPDES electronic reporting rule is supposed to improve national tracking, with fuller realization still years out on GAO’s monitoring timeline. Until then, the United States has a **community inventory that refreshes weekly** and a **volume census that froze in the mid-2000s**.
 
@@ -3084,7 +3084,7 @@ Local jails held an average of **667,700** people a day in the year to June 2024
 | Larceny-theft | 1,535.0 | 1,274.1 | 1,144.1 |
 | Motor vehicle theft | 216.0 | 256.0 | 197.0 |
 
-The property crime rate fell further in 2025, to 1,534.8. Jail figures for 2025 are not yet published.
+The property crime rate fell further in 2025, to 1,534.8. Jail figures for 2025 had not been published when this was written.
 
 ## What the comparison cannot show
 
@@ -4706,7 +4706,7 @@ The interactive dashboard above stacks the KFF offer ladder, MEPS enrollment pat
 
 ## The firm offer ladder is steep before 200 workers
 
-KFF’s 2025 sample covers firms with **10 or more** employees (the survey dropped the 3–9 cut this year). Among that universe, offer rates climb almost monotonically with size:
+KFF’s 2025 sample covers firms with **10 or more** employees (the survey dropped the 3–9 cut that year). Among that universe, offer rates climb almost monotonically with size:
 
 | Firm size (KFF 2025) | Share of firms offering health benefits |
 | --- | ---: |
@@ -10191,7 +10191,7 @@ By computing power at the end of 2025: Nvidia 67.4%, Google 18.2%, AMD 5.9%, Ama
 - **Ownership is not use or location.** A company can rent its chips to others, so a cloud owner's share is not the share of computing it consumes. The data records who owns chips, not where they sit. "China" groups Chinese owners, and Epoch lists smuggled chips separately.
 - **Coverage is incomplete.** Chips Epoch does not track are not in the total.
 - **The data gets revised.** Earlier Epoch summaries put the five companies' share nearer 71%; the current file gives 68.6%.
-- **2026 is left out** because the file does not yet cover every chip maker for this year.
+- **2026 is left out** because the file did not yet cover every chip maker for that year when we used it.
 
 ## Source
 
@@ -10286,7 +10286,7 @@ There were about **5.08 million** industrial robots in operation in 2025. The IF
     title:
       "Charted: Chipmaking Equipment Sales Are Forecast to Hit $182 Billion in 2026",
     excerpt:
-      "The industry group SEMI expects equipment sales to rise 35% this year and reach $279 billion in 2028, with memory and chip testing growing fastest.",
+      "The industry group SEMI expects equipment sales to rise 35% in 2026 and reach $279 billion in 2028, with memory and chip testing growing fastest.",
     themeId: "ai-supply-chain",
     content: `Sales of chipmaking equipment are forecast to reach **$182 billion** in 2026, up 35.1% from 2025, according to the industry group SEMI. Its December forecast has sales rising to $240 billion in 2027 and $279 billion in 2028.
 
@@ -10321,7 +10321,7 @@ China, Taiwan and Korea took 79% of the 2025 total, up from 74% in 2024. Taiwan'
 
 ## Packaging is still tight
 
-Advanced packaging joins AI processors to their memory. In June, [TrendForce reported](https://www.trendforce.com/news/2026/06/15/news-tsmc-cowos-supply-demand-gap-reportedly-seen-narrowing-from-20-to-10-by-end-2026-as-capacity-expands/) an estimate from institutional investors that demand for TSMC's version, known as CoWoS, exceeded supply by about 20%, with the gap expected to narrow to about 10% by the end of 2026. TSMC has not published those figures.
+Advanced packaging joins AI processors to their memory. In June, [TrendForce reported](https://www.trendforce.com/news/2026/06/15/news-tsmc-cowos-supply-demand-gap-reportedly-seen-narrowing-from-20-to-10-by-end-2026-as-capacity-expands/) an estimate from institutional investors that demand for TSMC's version, known as CoWoS, exceeded supply by about 20%, with the gap then expected to narrow to about 10% by the end of 2026. TSMC has not published those figures.
 
 ## Sources
 
@@ -11050,7 +11050,7 @@ Running out of reserves does not mean payments stop. It means they could not be 
 
 The disability fund alone can pay in full through at least 2100. Combining the two Social Security funds would need a change in law, so the combined date is a summary, not a plan.
 
-## What changed this year
+## What changed in the 2026 report
 
 The retirement fund's date moved one quarter earlier, and the combined date did not change. The long-range outlook worsened for three reasons: a lower assumed fertility rate (1.75 children per woman, down from 1.90), lower immigration, and a 2025 law that reduces income tax collected on benefits.
 
