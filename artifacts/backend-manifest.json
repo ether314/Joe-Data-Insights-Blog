@@ -1,14 +1,14 @@
 {
-  "slug": "major-earthquakes-since-1900",
-  "visualizationKey": "story-great-earthquakes",
-  "heroImage": "public/images/global-systems-major-earthquakes-since-1900-hero.png",
-  "heroImageUrl": "/images/global-systems-major-earthquakes-since-1900-hero.png",
+  "slug": "fireball-map-us-government-sensors",
+  "visualizationKey": "story-fireballs",
+  "heroImage": "public/images/thumbs/fireball-map-us-government-sensors.jpg",
+  "heroImageUrl": "/images/thumbs/fireball-map-us-government-sensors.jpg",
   "postsEntry": {
-    "file": "src/data/stories/posts/major-earthquakes-since-1900.ts",
-    "id": "major-earthquakes-since-1900"
+    "file": "src/data/stories/posts/fireball-map-us-government-sensors.ts",
+    "id": "fireball-map-us-government-sensors"
   },
   "typesEntry": {
     "file": "src/types/post.ts",
-    "visualizationKey": "story-great-earthquakes"
+    "visualizationKey": "story-fireballs"
   }
 }
