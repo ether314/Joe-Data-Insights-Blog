@@ -15,8 +15,8 @@ type Panel = {
 };
 
 const PANELS: Panel[] = [
-  { label: "Budgets", title: "Revenue by budget, 2024, trillion yuan", kind: "hbar", data: BUDGETS, category: "budget", unit: "", series: [["Trillion yuan", "#2563eb"]] },
-  { label: "Taxes", title: "Tax revenue lines, 2024, trillion yuan", kind: "hbar", data: TAXES, category: "item", unit: "", series: [["Trillion yuan", "#0d9488"]] },
+  { label: "Budgets", title: "Revenue by budget, 2025, trillion yuan", kind: "hbar", data: BUDGETS, category: "budget", unit: "", series: [["Trillion yuan", "#2563eb"]] },
+  { label: "Taxes", title: "Tax revenue lines, 2025, trillion yuan", kind: "hbar", data: TAXES, category: "item", unit: "", series: [["Trillion yuan", "#0d9488"]] },
 ];
 
 const TICK = { fontSize: 11, fill: "#64748b" };
@@ -31,7 +31,7 @@ export function ChinaFiscalRevenueDashboard() {
     <div className="w-full space-y-4" data-viz="china-fiscal-revenue-all-budgets-2024">
       <div className="rounded-xl bg-gradient-to-br from-slate-900 via-blue-950 to-slate-900 px-5 py-4 text-white">
         <p className="text-xs font-semibold uppercase tracking-wider text-sky-300">Politics</p>
-        <p className="mt-1 text-2xl font-bold tracking-tight sm:text-3xl">China's government revenue, 2024</p>
+        <p className="mt-1 text-2xl font-bold tracking-tight sm:text-3xl">China's government revenue, 2025</p>
       </div>
 
       <div className="flex flex-wrap gap-2">
