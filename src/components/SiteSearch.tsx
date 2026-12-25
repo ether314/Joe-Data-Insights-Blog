@@ -11,8 +11,10 @@ import {
   useState,
   type KeyboardEvent as ReactKeyboardEvent,
 } from "react";
+import { PostImage } from "@/components/PostImage";
 import type { PostSearchRecord } from "@/types/post";
 import { MAX_RESULTS, filterPosts } from "@/lib/search-rank";
+import { CATEGORY_THEMES } from "@/lib/category-themes";
 
 const DEBOUNCE_MS = 150;
 
@@ -279,17 +281,34 @@ export function SiteSearch() {
                   onMouseDown={(event) => event.preventDefault()}
                   onMouseEnter={() => setActiveIndex(index)}
                   onClick={() => close({ clear: true })}
-                  className={`block px-3 py-2 transition ${
+                  className={`flex items-start gap-3 px-3 py-2 transition ${
                     index === activeIndex
                       ? "bg-cyan-500/15"
                       : "hover:bg-white/5"
                   }`}
                 >
-                  <span className="block text-sm font-medium text-white">
-                    {post.title}
+                  <span className="relative aspect-video w-24 shrink-0 overflow-hidden rounded-md bg-[#0b1224] ring-1 ring-white/10">
+                    <PostImage
+                      src={post.imageUrl}
+                      alt=""
+                      fill
+                      className="object-cover"
+                      sizes="96px"
+                    />
                   </span>
-                  <span className="mt-0.5 block text-xs font-medium text-cyan-300/80">
-                    {post.category}
+                  <span className="min-w-0 flex-1">
+                    <span
+                      className="block truncate text-[11px] font-semibold uppercase tracking-wide"
+                      style={{ color: CATEGORY_THEMES[post.category]?.accent }}
+                    >
+                      {post.category}
+                    </span>
+                    <span className="mt-0.5 line-clamp-2 block break-words text-sm font-medium leading-snug text-white">
+                      {post.title}
+                    </span>
+                    <span className="mt-1 line-clamp-2 block break-words text-xs leading-relaxed text-slate-400">
+                      {post.excerpt}
+                    </span>
                   </span>
                 </Link>
               </li>
