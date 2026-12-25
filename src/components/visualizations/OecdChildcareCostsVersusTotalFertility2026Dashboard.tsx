@@ -207,30 +207,43 @@ export function OecdChildcareCostsVersusTotalFertility2026Dashboard() {
             { id: "decomp", label: "Fee vs benefit" },
           ]}
         />
-        <ToggleGroup
-          label="Earner"
-          value={earner}
-          onChange={setEarner}
-          options={[
-            { id: "dual", label: "Dual 100+67" },
-            { id: "single", label: "Lone 67%" },
-          ]}
-        />
-        <ToggleGroup
-          label="Sample"
-          value={outliers}
-          onChange={setOutliers}
-          options={[
-            { id: "all", label: "All 33" },
-            { id: "excl", label: "Excl. IL/KR" },
-          ]}
-        />
-        <ToggleGroup
-          label="Region"
-          value={region}
-          onChange={setRegion}
-          options={regionOptions}
-        />
+        {view === "scatter" ? (
+          <>
+            <ToggleGroup
+              label="Earner"
+              value={earner}
+              onChange={setEarner}
+              options={[
+                { id: "dual", label: "Dual 100+67" },
+                { id: "single", label: "Lone 67%" },
+              ]}
+            />
+            <ToggleGroup
+              label="Sample"
+              value={outliers}
+              onChange={setOutliers}
+              options={[
+                { id: "all", label: "All 33" },
+                { id: "excl", label: "Excl. IL/KR" },
+              ]}
+            />
+            <ToggleGroup
+              label="Region"
+              value={region}
+              onChange={setRegion}
+              options={regionOptions}
+            />
+          </>
+        ) : (
+          <p className="text-xs leading-relaxed text-slate-500">
+            {view === "bands"
+              ? "This panel is not filtered: it shows all 33 countries on the dual-earner basis."
+              : view === "regions"
+                ? "This panel is not filtered: it shows all 33 countries, grouped by region, on the dual-earner basis."
+                : "This panel is not filtered: it shows a fixed set of focus countries on the dual-earner basis."}{" "}
+            The earner, sample and region filters apply to the scatter only.
+          </p>
+        )}
       </div>
 
       {view === "scatter" ? (
@@ -424,7 +437,7 @@ export function OecdChildcareCostsVersusTotalFertility2026Dashboard() {
       {view === "decomp" ? (
         <ChartCard
           title="Fee vs benefit decomposition"
-          subtitle="Selected countries: gross fee, benefit offset (absolute), and net cost (% AW)"
+          subtitle="Focus countries: gross fee, benefit offset (absolute), and net cost (% AW)"
         >
           <div className="h-[400px] w-full min-w-0">
             <ResponsiveContainer width="100%" height="100%">

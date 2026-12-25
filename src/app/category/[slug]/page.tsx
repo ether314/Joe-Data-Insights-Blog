@@ -34,7 +34,7 @@ export default async function CategoryPage({ params }: PageProps) {
 
   return (
     <div className="w-full">
-      <div className="bg-[#0f1629] text-white">
+      <div className="bg-band text-white">
         <div className="blog-header site-container">
           <p className="mb-1 text-sm font-medium uppercase tracking-wider text-cyan-400">
             Research desk

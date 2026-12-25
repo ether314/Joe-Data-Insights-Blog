@@ -3,6 +3,7 @@
 import dynamic from "next/dynamic";
 import { laneDashboards } from "@/content/visualizations";
 import { LANE2_VISUALIZATIONS } from "@/components/visualizations/lane2/registry";
+import { STORY_VISUALIZATIONS } from "@/components/visualizations/stories/registry";
 
 const GdpInteractiveDashboard = dynamic(
   () =>
@@ -2420,8 +2421,8 @@ const UsForeignAidObligationsFy1946Fy2025Dashboard = dynamic(
 
 const HumanoidRobotPlatformsCompared2026Dashboard = dynamic(
   () =>
-    import("@/components/visualizations/humanoid/Dashboard").then(
-      (m) => m.HumanoidRobotPlatformsCompared2026Dashboard,
+    import("@/components/visualizations/HumanoidRobotPlatformsEmbed").then(
+      (m) => m.HumanoidRobotPlatformsEmbed,
     ),
   {
     ssr: false,
@@ -2449,6 +2450,8 @@ export function PostVisualization({
   if (LaneDashboard) return <LaneDashboard />;
   const Lane2Visualization = LANE2_VISUALIZATIONS[type];
   if (Lane2Visualization) return <Lane2Visualization />;
+  const StoryVisualization = STORY_VISUALIZATIONS[type];
+  if (StoryVisualization) return <StoryVisualization />;
 
   if (type === "gdp-analysis") {
     return <GdpInteractiveDashboard />;

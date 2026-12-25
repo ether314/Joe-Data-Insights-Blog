@@ -49,6 +49,7 @@ export function ChokepointCommoditiesResearchDashboard() {
       <div className="flex flex-wrap gap-2">
         {(Object.keys(FILTERS) as Filter[]).map((id) => (
           <button
+            aria-pressed={filter === id}
             key={id}
             type="button"
             onClick={() => setFilter(id)}

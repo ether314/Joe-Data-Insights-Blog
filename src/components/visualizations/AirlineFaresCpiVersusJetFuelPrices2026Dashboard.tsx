@@ -118,6 +118,7 @@ export function AirlineFaresCpiVersusJetFuelPrices2026Dashboard() {
 
   return (
     <div
+      data-chart-raw
       data-viz="airline-fares-cpi-versus-jet-fuel-prices-2026"
       className="overflow-hidden rounded-xl border border-slate-700/40 bg-slate-950 shadow-sm"
     >
@@ -150,6 +151,7 @@ export function AirlineFaresCpiVersusJetFuelPrices2026Dashboard() {
           ] as const
         ).map(([id, label]) => (
           <button
+            aria-pressed={panel === id}
             key={id}
             type="button"
             onClick={() => setPanel(id)}
@@ -174,12 +176,13 @@ export function AirlineFaresCpiVersusJetFuelPrices2026Dashboard() {
           ] as const
         ).map(([id, label]) => (
           <button
+            aria-pressed={overlay === id}
             key={id}
             type="button"
             onClick={() => setOverlay(id)}
             className={`rounded-md px-2.5 py-1 text-xs font-medium ${
               overlay === id
-                ? "bg-amber-600 text-white"
+                ? "bg-amber-700 text-white"
                 : "bg-slate-900 text-slate-400 ring-1 ring-slate-700"
             }`}
           >
@@ -195,6 +198,7 @@ export function AirlineFaresCpiVersusJetFuelPrices2026Dashboard() {
           ] as const
         ).map(([id, label]) => (
           <button
+            aria-pressed={window === id}
             key={id}
             type="button"
             onClick={() => setWindow(id)}

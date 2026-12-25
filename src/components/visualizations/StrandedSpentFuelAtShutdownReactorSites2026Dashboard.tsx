@@ -221,6 +221,7 @@ export function StrandedSpentFuelAtShutdownReactorSites2026Dashboard() {
       <div className="flex flex-wrap gap-2 border-b border-slate-100 px-4 py-3 sm:px-5">
         {PANEL_LABELS.map((p) => (
           <button
+            aria-pressed={panel === p.id}
             key={p.id}
             type="button"
             onClick={() => setPanel(p.id)}
@@ -238,6 +239,7 @@ export function StrandedSpentFuelAtShutdownReactorSites2026Dashboard() {
       <div className="flex flex-wrap gap-2 border-b border-slate-100 px-4 py-3 sm:px-5">
         {REGION_OPTS.map((o) => (
           <button
+            aria-pressed={region === o.id}
             key={o.id}
             type="button"
             onClick={() => setRegion(o.id)}
@@ -252,6 +254,7 @@ export function StrandedSpentFuelAtShutdownReactorSites2026Dashboard() {
         ))}
         {LICENSE_OPTS.map((o) => (
           <button
+            aria-pressed={license === o.id}
             key={o.id}
             type="button"
             onClick={() => setLicense(o.id)}
@@ -266,6 +269,7 @@ export function StrandedSpentFuelAtShutdownReactorSites2026Dashboard() {
         ))}
         {ERA_OPTS.map((o) => (
           <button
+            aria-pressed={era === o.id}
             key={o.id}
             type="button"
             onClick={() => setEra(o.id)}
@@ -281,6 +285,7 @@ export function StrandedSpentFuelAtShutdownReactorSites2026Dashboard() {
         {(panel === "site-ladder" || panel === "strand-scatter") && (
           <>
             <button
+              aria-pressed={topN === "all"}
               type="button"
               onClick={() => setTopN("all")}
               className={`rounded-md px-2.5 py-1 text-xs font-medium ${
@@ -292,6 +297,7 @@ export function StrandedSpentFuelAtShutdownReactorSites2026Dashboard() {
               All sites
             </button>
             <button
+              aria-pressed={topN === "10"}
               type="button"
               onClick={() => setTopN("10")}
               className={`rounded-md px-2.5 py-1 text-xs font-medium ${
@@ -465,7 +471,8 @@ export function StrandedSpentFuelAtShutdownReactorSites2026Dashboard() {
                 type="monotone"
                 dataKey="cumulativeMtu"
                 name="Cumulative MTU"
-                fill="#fecaca"
+                fill={COLORS.cum}
+                fillOpacity={0.22}
                 stroke={COLORS.cum}
                 strokeWidth={2}
               />

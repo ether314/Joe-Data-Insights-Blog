@@ -138,6 +138,7 @@ export function NcscCivilPendingCaseloadPerJudge2026Dashboard() {
       <div className="flex flex-wrap gap-2 border-b border-slate-100 px-4 py-3 sm:px-5">
         {PANEL_LABELS.map((p) => (
           <button
+            aria-pressed={panel === p.id}
             key={p.id}
             type="button"
             onClick={() => setPanel(p.id)}
@@ -155,6 +156,7 @@ export function NcscCivilPendingCaseloadPerJudge2026Dashboard() {
       <div className="flex flex-wrap gap-2 border-b border-slate-100 px-4 py-3 sm:px-5">
         {REGION_OPTIONS.map((r) => (
           <button
+            aria-pressed={region === r.id}
             key={r.id}
             type="button"
             onClick={() => setRegion(r.id)}
@@ -170,6 +172,7 @@ export function NcscCivilPendingCaseloadPerJudge2026Dashboard() {
         <span className="mx-1 hidden h-6 w-px bg-slate-200 sm:inline-block" />
         {SORT_LABELS.map((s) => (
           <button
+            aria-pressed={sortKey === s.id}
             key={s.id}
             type="button"
             onClick={() => setSortKey(s.id)}
@@ -183,6 +186,7 @@ export function NcscCivilPendingCaseloadPerJudge2026Dashboard() {
           </button>
         ))}
         <button
+          aria-pressed={disclosedOnly}
           type="button"
           onClick={() => setDisclosedOnly((v) => !v)}
           className={`rounded-md px-2.5 py-1 text-xs font-medium transition ${
@@ -194,6 +198,7 @@ export function NcscCivilPendingCaseloadPerJudge2026Dashboard() {
           {disclosedOnly ? "Disclosed only" : "Include estimates"}
         </button>
         <button
+          aria-pressed={above2019Only}
           type="button"
           onClick={() => setAbove2019Only((v) => !v)}
           className={`rounded-md px-2.5 py-1 text-xs font-medium transition ${

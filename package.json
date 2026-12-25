@@ -13,6 +13,8 @@
     "deploy:firebase": "npm run deploy && node --dns-result-order=ipv4first scripts/firebase-deploy-hosting.mjs && node scripts/smoke-test-viz-posts.mjs --live && node scripts/qa-homepage-and-fullscreen.mjs --live",
     "smoke": "node scripts/smoke-test-viz-posts.mjs",
     "smoke:live": "node scripts/smoke-test-viz-posts.mjs --live",
+    "check:viz-toggles": "node scripts/check-viz-toggle-aria.mjs",
+    "check:peg-colors": "node scripts/check-peg-colors.test.mjs",
     "theme-balance": "npx tsx scripts/theme-balance.ts",
     "jobs:claim": "npx tsx scripts/claim-next-topics.mjs",
     "jobs:update": "npx tsx scripts/update-agent-job.mjs",

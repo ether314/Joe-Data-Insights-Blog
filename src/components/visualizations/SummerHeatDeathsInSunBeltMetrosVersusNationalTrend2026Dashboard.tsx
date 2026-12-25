@@ -155,6 +155,7 @@ export function SummerHeatDeathsInSunBeltMetrosVersusNationalTrend2026Dashboard(
       <div className="flex flex-wrap gap-2 border-b border-slate-100 px-4 py-3 sm:px-6">
         {PANEL_LABELS.map((p) => (
           <button
+            aria-pressed={panel === p.id}
             key={p.id}
             type="button"
             onClick={() => setPanel(p.id)}
@@ -176,6 +177,7 @@ export function SummerHeatDeathsInSunBeltMetrosVersusNationalTrend2026Dashboard(
           </span>
           {FILTER_LABELS.map((f) => (
             <button
+              aria-pressed={metroFilter === f.id}
               key={f.id}
               type="button"
               onClick={() => setMetroFilter(f.id)}
@@ -193,6 +195,7 @@ export function SummerHeatDeathsInSunBeltMetrosVersusNationalTrend2026Dashboard(
           </span>
           {SORT_LABELS.map((s) => (
             <button
+              aria-pressed={sortMode === s.id}
               key={s.id}
               type="button"
               onClick={() => setSortMode(s.id)}

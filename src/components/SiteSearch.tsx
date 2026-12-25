@@ -198,7 +198,12 @@ export function SiteSearch() {
     }
     if (event.key === "Enter") {
       event.preventDefault();
-      const target = results[activeIndex] ?? results[0];
+      // While the debounce is still catching up, the visible list is stale:
+      // open the first match for what is typed now instead.
+      const stale = query !== debounced;
+      const target = stale
+        ? filterPosts(posts, query)[0]
+        : (results[activeIndex] ?? results[0]);
       if (target) goTo(target.slug);
     }
   }
