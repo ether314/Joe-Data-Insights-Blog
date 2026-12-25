@@ -34,7 +34,8 @@ async function open(options = {}) {
 }
 
 const dotCenter = async (dot) => {
-  await dot.scrollIntoViewIfNeeded();
+  // The dots drift, so Playwright would wait forever for them to hold still.
+  await dot.evaluate((el) => el.scrollIntoView({ block: "center", behavior: "instant" }));
   const box = await dot.locator("circle").last().boundingBox();
   return [box.x + box.width / 2, box.y + box.height / 2];
 };
