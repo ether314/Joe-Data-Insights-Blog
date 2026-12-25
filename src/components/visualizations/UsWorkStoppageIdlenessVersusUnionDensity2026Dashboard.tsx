@@ -187,26 +187,30 @@ export function UsWorkStoppageIdlenessVersusUnionDensity2026Dashboard() {
             { id: "ownership", label: "Ownership" },
           ]}
         />
-        <ToggleGroup
-          label="Metric"
-          value={metric}
-          onChange={setMetric}
-          options={[
-            { id: "days", label: "Days idle" },
-            { id: "workers", label: "Workers idled" },
-          ]}
-        />
-        <ToggleGroup
-          label="Band"
-          value={band}
-          onChange={setBand}
-          options={[
-            { id: "all", label: "All" },
-            { id: "goods", label: "Goods" },
-            { id: "services", label: "Services" },
-            { id: "infra", label: "Infra" },
-          ]}
-        />
+        {(view === "scatter" || view === "rank") && (
+          <ToggleGroup
+            label="Metric"
+            value={metric}
+            onChange={setMetric}
+            options={[
+              { id: "days", label: "Days idle" },
+              { id: "workers", label: "Workers idled" },
+            ]}
+          />
+        )}
+        {(view === "scatter" || view === "rank") && (
+          <ToggleGroup
+            label="Band"
+            value={band}
+            onChange={setBand}
+            options={[
+              { id: "all", label: "All" },
+              { id: "goods", label: "Goods" },
+              { id: "services", label: "Services" },
+              { id: "infra", label: "Infra" },
+            ]}
+          />
+        )}
       </div>
 
       {view === "scatter" && (

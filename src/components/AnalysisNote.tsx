@@ -11,7 +11,7 @@ interface AnalysisNoteProps {
  */
 export function AnalysisNote({ hasVisualization, sourceCount }: AnalysisNoteProps) {
   return (
-    <aside className="analysis-note mb-8 rounded-xl border border-cyan-700/20 bg-cyan-50/60 p-5">
+    <aside className="analysis-note rounded-xl border border-cyan-700/20 bg-cyan-50/60 p-5">
       <p className="text-[0.8125rem] font-bold uppercase tracking-widest text-cyan-800">
         How this analysis was made
       </p>

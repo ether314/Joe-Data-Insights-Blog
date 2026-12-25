@@ -471,7 +471,8 @@ export function StrandedSpentFuelAtShutdownReactorSites2026Dashboard() {
                 type="monotone"
                 dataKey="cumulativeMtu"
                 name="Cumulative MTU"
-                fill="#fecaca"
+                fill={COLORS.cum}
+                fillOpacity={0.22}
                 stroke={COLORS.cum}
                 strokeWidth={2}
               />
