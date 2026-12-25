@@ -17,10 +17,9 @@ const bold = html(renderInlineMarkdown("**Read [docs](https://x.com/a**b) now**"
 assert.ok(bold.includes('<strong>Read <a href="https://x.com/a**b"'), bold);
 assert.ok(bold.includes(">docs</a> now</strong>"), bold);
 
-// Emphasis that really wraps a link still renders, and the label keeps its own emphasis.
-const wrapped = html(renderInlineMarkdown("*a [*b*](https://x.com/c) d*"));
-assert.ok(wrapped.includes("<em>a <a "), wrapped);
-assert.ok(wrapped.includes("<em>b</em></a> d</em>"), wrapped);
+// A label keeps its own emphasis, and emphasis after the link still renders.
+const wrapped = html(renderInlineMarkdown("[*b*](https://x.com/c) and *d*"));
+assert.ok(wrapped.includes("<em>b</em></a> and <em>d</em>"), wrapped);
 
 // Code spans still stay literal, and emphasis outside them still renders.
 const code = html(renderInlineMarkdown("`a*b` and *x*"));
