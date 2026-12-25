@@ -159,6 +159,15 @@ function maskLinkTargets(text: string): string {
   );
 }
 
+/**
+ * Same-length copy with each whole `[label](target)` link blanked, label included, so a `*`, `_` or `**` inside a
+ * link cannot pair with a delimiter outside it. The label is rendered on its own recursively, so its emphasis still
+ * renders. A `](` with no matching label, as in prose, is left alone.
+ */
+function maskLinks(text: string): string {
+  return text.replace(/\[[^\]]+\]\([^)]+\)/g, (link) => "\u0000".repeat(link.length));
+}
+
 /** The text with code spans and link targets blanked: the copy that emphasis and bold delimiters are searched in. */
 function maskProtectedSpans(text: string): string {
   return maskLinkTargets(maskCodeSpans(text));
@@ -175,10 +184,10 @@ export function renderInlineMarkdown(text: string): ReactNode {
 
   // Delimiters are searched in a masked copy; every slice still comes from `remaining`.
   // Masking keeps offsets and lengths identical. Links are found in the copy that keeps
-  // their targets, since the masked copy blanks the very targets the link pattern needs.
+  // their labels and targets, since the masked copy blanks the very text the link pattern needs.
   while (remaining.length > 0) {
     const codeMasked = maskCodeSpans(remaining);
-    const masked = maskLinkTargets(codeMasked);
+    const masked = maskLinks(codeMasked);
     const codeMatch = remaining.match(CODE_SPAN_RE);
     const boldStart = masked.indexOf("**");
     const linkMatch = codeMasked.match(LINK_PATTERN);
