@@ -59,3 +59,25 @@ test("a URL-only entry leaves an empty description", () => {
   assert.equal(parts.description, "");
   assert.equal(parts.label, "example.org · PDF");
 });
+
+const wiki = "https://en.wikipedia.org/wiki/Mercury_(planet)";
+
+for (const [form, text, description] of [
+  ["bare", `Wiki — article ${wiki}`, "Wiki — article"],
+  ["bare with a period", `Wiki — article ${wiki}.`, "Wiki — article"],
+  ["bare in parentheses", `Wiki — article (see ${wiki}).`, "Wiki — article"],
+  ["markdown", `Wiki — [Mercury](${wiki})`, "Wiki — Mercury"],
+]) {
+  test(`a URL keeps its own closing parenthesis: ${form}`, () => {
+    const parts = splitSourceEntry(text);
+    assert.equal(parts.url, wiki);
+    assert.equal(parts.description, description);
+  });
+}
+
+test("a PDF URL with parentheses in its file name is still marked PDF", () => {
+  const parts = splitSourceEntry("[Report](https://a.org/x_(1).pdf)");
+  assert.equal(parts.url, "https://a.org/x_(1).pdf");
+  assert.equal(parts.label, "a.org · PDF");
+  assert.equal(parts.description, "Report");
+});

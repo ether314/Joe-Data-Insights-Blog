@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { cellAlign, headingId, isPullNumber, plainText } from "./article";
-import { splitSourceEntry } from "./source-link.mjs";
+import { splitSourceEntry, trimUrl } from "./source-link.mjs";
 
 const LINK_PATTERN = /\[([^\]]+)\]\(([^)]+)\)/;
 const CITATION_LINE_RE = /^\[([^\]]+)\]:\s*(.+)$/;
@@ -55,8 +55,7 @@ function renderSourceEntryText(text: string): ReactNode {
       break;
     }
 
-    let url = match[0];
-    while (/[.,;:]$/.test(url)) url = url.slice(0, -1);
+    const url = trimUrl(match[0]);
 
     if (match.index > 0) {
       nodes.push(renderInlineMarkdown(remaining.slice(0, match.index)));

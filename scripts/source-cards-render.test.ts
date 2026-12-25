@@ -16,4 +16,15 @@ assert.ok(html.includes(`href="${url}" title="${url}"`), html);
 assert.ok(html.includes(">oecd.org · PDF</a>"), html);
 assert.ok(!html.includes(`>${url}<`), html);
 
+// A second URL stays in the description and is auto-linked there by the same trimming rule.
+const second = renderToStaticMarkup(
+  createElement(
+    Fragment,
+    null,
+    renderPostContent(`Sources\n[Wiki]: ${url} and (also https://a.org/b) or https://a.org/c_(d).`),
+  ),
+);
+assert.ok(second.includes('href="https://a.org/b"'), second);
+assert.ok(second.includes('href="https://a.org/c_(d)"'), second);
+
 console.log("source cards: ok");

@@ -2,11 +2,26 @@
 // source card: the description without its URL, the full URL, and a short link
 // label built from the host name ("oecd.org · PDF"). Pure, so node --test can load it.
 const BARE_URL_RE = /https?:\/\/[^\s]+/;
-const MD_LINK_RE = /\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/;
+// The URL may hold one level of balanced parentheses, as in ".../Mercury_(planet)".
+const MD_LINK_RE = /\[([^\]]+)\]\((https?:\/\/(?:[^\s()]|\([^\s()]*\))+)\)/;
 // A lead-in word that only introduced the URL ("see", "via", ...), left before it.
 const LEAD_IN_RE = /\b(?:see|via|at|from|source:?)\s*$/i;
 // An opening parenthesis around the URL, with an optional lead-in word inside it.
 const OPEN_PAREN_RE = /\(\s*(?:(?:see|via|at|from|source:?)\s+)?$/i;
+
+/**
+ * Drops the sentence punctuation that follows a bare URL. A closing parenthesis goes only
+ * when the URL holds no opening one for it.
+ * @param {string} raw a run of non-space characters starting with "http"
+ * @returns {string} the URL
+ */
+export function trimUrl(raw) {
+  let url = raw;
+  while (/[.,;:]$/.test(url) || (url.endsWith(")") && url.split(")").length > url.split("(").length)) {
+    url = url.slice(0, -1);
+  }
+  return url;
+}
 
 /**
  * Removes a bare URL from the text around it and tidies the joined result.
@@ -51,8 +66,7 @@ export function splitSourceEntry(text) {
   } else {
     const match = BARE_URL_RE.exec(source);
     if (match) {
-      url = match[0];
-      while (/[.,;:)]$/.test(url)) url = url.slice(0, -1);
+      url = trimUrl(match[0]);
       description = joinAroundUrl(
         source.slice(0, match.index),
         source.slice(match.index + url.length),
