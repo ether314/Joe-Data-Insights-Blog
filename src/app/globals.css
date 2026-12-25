@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "./charts.css";
 /* Backups outside the site: their class names must not reach the stylesheet. */
 @source not "../../recovered";
 
