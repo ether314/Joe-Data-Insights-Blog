@@ -207,16 +207,18 @@ export function ForestServiceSuppressionSpendVersusFuelsAcresTreated2026Dashboar
           ]}
         />
         <div className="flex flex-wrap items-center gap-3">
-          <ToggleGroup<EraFilter>
-            value={eraFilter}
-            onChange={setEraFilter}
-            options={[
-              { id: "all", label: "All eras" },
-              { id: "pre-spike", label: "2010–14" },
-              { id: "mega-fire", label: "2015–20" },
-              { id: "crisis-ramp", label: "2021–23" },
-            ]}
-          />
+          {view !== "eras" && view !== "mix" && (
+            <ToggleGroup<EraFilter>
+              value={eraFilter}
+              onChange={setEraFilter}
+              options={[
+                { id: "all", label: "All eras" },
+                { id: "pre-spike", label: "2010–14" },
+                { id: "mega-fire", label: "2015–20" },
+                { id: "crisis-ramp", label: "2021–23" },
+              ]}
+            />
+          )}
           {(view === "dual" || view === "perAcre") && (
             <ToggleGroup<DollarLens>
               value={dollarLens}
