@@ -234,7 +234,8 @@
     pts.forEach(function (p) { if (p.fr) svg.appendChild(s('circle', { 'data-i': p.k, class: 'ring', cx: p.px, cy: p.py, r: 8.5, fill: 'none', stroke: C.amber, 'stroke-width': 1.8 })); });
     // labels: leader, frontier, tied; greedy placement avoiding other labels and dots
     var cand = pts.slice().sort(function (a, b) { return (b.lead ? 1 : 0) - (a.lead ? 1 : 0) || (b.fr ? 1 : 0) - (a.fr ? 1 : 0) || (b.tied ? 1 : 0) - (a.tied ? 1 : 0) || b.y - a.y; }).filter(function (p) { return p.lead || p.fr || p.tied; }).slice(0, 10);
-    var offs = [[10, -9, 'start'], [-10, -9, 'end'], [10, 17, 'start'], [-10, 17, 'end'], [0, -16, 'middle'], [0, 25, 'middle']];
+    // the first six keep their old order; the rest are reached only when every one of those crosses an error bar or the frontier line
+    var offs = [[10, -9, 'start'], [-10, -9, 'end'], [10, 17, 'start'], [-10, 17, 'end'], [0, -16, 'middle'], [0, 25, 'middle'], [14, 3, 'start'], [-14, 3, 'end'], [14, -22, 'start'], [-14, -22, 'end'], [14, 31, 'start'], [-14, 31, 'end'], [0, -30, 'middle'], [0, 38, 'middle']];
     function crosses(x0, y0, x1, y1, b) { return !(x1 + 2 < b[0] || x0 - 2 > b[2] || y1 + 1 < b[1] || y0 - 1 > b[3]); }
     // error bars and the frontier line are soft obstacles: a label takes the first offset clear of them, else the first clear of labels and points
     var soft = [];
