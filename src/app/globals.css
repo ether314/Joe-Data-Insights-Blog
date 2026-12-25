@@ -685,6 +685,16 @@ html:has(dialog.chart-frame:modal) {
   overflow: hidden;
 }
 
+/*
+ * In the expanded figure each chart box grows with the dialog, instead of keeping the 280-760 px
+ * height its dashboard gave it. The box is the direct parent of Recharts' responsive container, so
+ * this one rule covers every dashboard. The 14rem is the room for the Expand bar, the heading, the
+ * controls and the source note around the chart. The 16rem floor keeps a short screen readable.
+ */
+dialog.chart-frame:modal div:has(> .recharts-responsive-container) {
+  height: max(16rem, calc(100dvh - 14rem));
+}
+
 .chart-frame-bar {
   display: flex;
   justify-content: flex-end;
