@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { cellAlign, headingId, isPullNumber, plainText } from "./article";
+import { splitSourceEntry, trimUrl } from "./source-link.mjs";
 
 const LINK_PATTERN = /\[([^\]]+)\]\(([^)]+)\)/;
 const CITATION_LINE_RE = /^\[([^\]]+)\]:\s*(.+)$/;
@@ -54,8 +55,7 @@ function renderSourceEntryText(text: string): ReactNode {
       break;
     }
 
-    let url = match[0];
-    while (/[.,;:]$/.test(url)) url = url.slice(0, -1);
+    const url = trimUrl(match[0]);
 
     if (match.index > 0) {
       nodes.push(renderInlineMarkdown(remaining.slice(0, match.index)));
@@ -80,12 +80,30 @@ function renderSourcesBlock(
     <section key={key} className="sources-block">
       {headingAnchor ? <h2 id={headingAnchor}>Sources</h2> : null}
       <ol>
-        {entries.map((entry, j) => (
-          <li key={j}>
-            <span className="source-tag">[{entry.tag}]</span>
-            {renderSourceEntryText(entry.text)}
-          </li>
-        ))}
+        {entries.map((entry, j) => {
+          const parts = splitSourceEntry(entry.text);
+          return (
+            <li key={j}>
+              <span className="source-tag">{entry.tag}</span>
+              {parts.description ? (
+                <span className="source-desc">
+                  {renderSourceEntryText(parts.description)}
+                </span>
+              ) : null}
+              {parts.url ? (
+                <a
+                  href={parts.url}
+                  title={parts.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="source-link"
+                >
+                  {parts.label}
+                </a>
+              ) : null}
+            </li>
+          );
+        })}
       </ol>
     </section>
   );
@@ -149,6 +167,31 @@ function maskCodeSpans(text: string): string {
 }
 
 /**
+ * Same-length copy with the target of each real `[label](target)` link blanked out (the label stays), so `*`, `_`
+ * or `**` in a URL cannot pair up. A `](` with no matching label, as in prose, is left alone.
+ */
+function maskLinkTargets(text: string): string {
+  return text.replace(
+    /(\[[^\]]+\]\()([^)]+)(\))/g,
+    (_match, open: string, target: string, close: string) => `${open}${"\u0000".repeat(target.length)}${close}`,
+  );
+}
+
+/**
+ * Same-length copy with each whole `[label](target)` link blanked, label included, so a `*`, `_` or `**` inside a
+ * link cannot pair with a delimiter outside it. The label is rendered on its own recursively, so its emphasis still
+ * renders. A `](` with no matching label, as in prose, is left alone.
+ */
+function maskLinks(text: string): string {
+  return text.replace(/\[[^\]]+\]\([^)]+\)/g, (link) => "\u0000".repeat(link.length));
+}
+
+/** The text with code spans and link targets blanked: the copy that emphasis and bold delimiters are searched in. */
+function maskProtectedSpans(text: string): string {
+  return maskLinkTargets(maskCodeSpans(text));
+}
+
+/**
  * Renders `**bold**`, `*italic*` / `_italic_`, `[label](url)` and `` `code` `` inline markdown.
  * Code spans render as <code> with their text left literal: no markdown runs inside them.
  */
@@ -158,12 +201,14 @@ export function renderInlineMarkdown(text: string): ReactNode {
   let key = 0;
 
   // Delimiters are searched in a masked copy; every slice still comes from `remaining`.
-  // Masking keeps offsets and lengths identical.
+  // Masking keeps offsets and lengths identical. Links are found in the copy that keeps
+  // their labels and targets, since the masked copy blanks the very text the link pattern needs.
   while (remaining.length > 0) {
-    const masked = maskCodeSpans(remaining);
+    const codeMasked = maskCodeSpans(remaining);
+    const masked = maskLinks(codeMasked);
     const codeMatch = remaining.match(CODE_SPAN_RE);
     const boldStart = masked.indexOf("**");
-    const linkMatch = masked.match(LINK_PATTERN);
+    const linkMatch = codeMasked.match(LINK_PATTERN);
     const linkStart = linkMatch?.index ?? -1;
     const italicStar = findSingleDelim(masked, "*");
     const italicUnder = findSingleDelim(masked, "_");
@@ -194,8 +239,10 @@ export function renderInlineMarkdown(text: string): ReactNode {
     if (next === nextBold) {
       const end = masked.indexOf("**", boldStart + 2);
       if (end === -1) {
-        nodes.push(remaining.slice(boldStart));
-        break;
+        // No closing ** : the opener is literal text, and the rest still renders (code spans, emphasis).
+        nodes.push("**");
+        remaining = remaining.slice(boldStart + 2);
+        continue;
       }
 
       const inner = remaining.slice(boldStart + 2, end);
@@ -253,9 +300,9 @@ export function renderInlineMarkdown(text: string): ReactNode {
 
 /** Splits "title — detail" list items into a stacked title + muted detail. */
 export function renderListItemContent(text: string): ReactNode {
-  // Search a masked copy so a dash, bracket or star inside a code span cannot drive the split.
+  // Search a masked copy so a dash, bracket or star inside a code span or link target cannot drive the split.
   // Masking keeps offsets identical, so the slices below still come from `text`.
-  const masked = maskCodeSpans(text);
+  const masked = maskProtectedSpans(text);
   let dashIndex = masked.indexOf(" — ");
   // A dash inside a link's text belongs to the link; splitting there breaks it.
   while (dashIndex !== -1) {

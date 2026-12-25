@@ -6,7 +6,9 @@ import type { Post } from "@/types/post";
  */
 // lane-imports
 import { post as p_global_balance_sheets } from "./global-balance-sheets";
+import { post as p_volcanic_eruptions } from "./volcanic-eruptions";
 export const lanePosts: Post[] = [
   // lane-entries
   p_global_balance_sheets,
+  p_volcanic_eruptions,
 ];

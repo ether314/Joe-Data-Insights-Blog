@@ -1,6 +1,7 @@
 "use client";
 
 import dynamic from "next/dynamic";
+import { ChartSkeleton } from "@/components/ChartSkeleton";
 import { laneDashboards } from "@/content/visualizations";
 import { LANE2_VISUALIZATIONS } from "@/components/visualizations/lane2/registry";
 import { STORY_VISUALIZATIONS } from "@/components/visualizations/stories/registry";
@@ -12,11 +13,7 @@ const GdpInteractiveDashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -27,11 +24,7 @@ const SubsidiesTariffsDashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -42,11 +35,7 @@ const ChinaFiscalRevenueDashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -57,11 +46,7 @@ const ElectricityGenerationMixDashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -72,11 +57,7 @@ const RefugeeHostingBurdenDashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -87,11 +68,7 @@ const AiPackagingBottleneckDashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -102,11 +79,7 @@ const AiTokenConsumptionDashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -117,11 +90,7 @@ const DeflationaryGrowth2025Dashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -132,11 +101,7 @@ const LastMileDeliveryRoboticsDashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -147,11 +112,7 @@ const GoldmanSachsAiCapexDashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -162,11 +123,7 @@ const SocialSecurityTrustFundDashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -178,11 +135,7 @@ const AiCapexIntensityResearchDashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -193,11 +146,7 @@ const AiCapexSpendResearchDashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -208,11 +157,7 @@ const GlobalRemittanceCorridorsDashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -223,11 +168,7 @@ const PhosphateFertilizerExportDashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -238,11 +179,7 @@ const BillionDollarDisastersDashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 const NaturalGraphiteMineConcentrationDashboard = dynamic(
@@ -252,11 +189,7 @@ const NaturalGraphiteMineConcentrationDashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -267,11 +200,7 @@ const BankLoanChargeoffsDashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -282,11 +211,7 @@ const IrenaRenewableCapacityDashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -297,11 +222,7 @@ const OecdDacOdaDashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -312,11 +233,7 @@ const MoneyMarketFundsDepositsDashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -327,11 +244,7 @@ const CommercialAircraftAssemblyDashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -342,11 +255,7 @@ const MacroGrowthTradeResearchDashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -357,11 +266,7 @@ const AiComputeDemandResearchDashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -372,11 +277,7 @@ const IndustrialRoboticsResearchDashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -387,11 +288,7 @@ const AiSupplyChainResearchDashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -402,11 +299,7 @@ const NplSitesWithConstructionCompleteVersusRemainingConstruction2026Dashboard =
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -417,11 +310,7 @@ const AiFinancingResearchDashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -432,11 +321,7 @@ const AiPowerGridResearchDashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -447,11 +332,7 @@ const FiscalIndustrialPolicyResearchDashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -462,11 +343,7 @@ const MigrationHumanitarianResearchDashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -477,11 +354,7 @@ const UsTaxExpenditureCatalogDashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -492,11 +365,7 @@ const MeasurementScienceResearchDashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -507,11 +376,7 @@ const DemographicCashFlowsResearchDashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -522,11 +387,7 @@ const CopperMineVsRefineryGeographyDashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -537,11 +398,7 @@ const GlobalShipbuildingGtDeliveryDashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -552,11 +409,7 @@ const GeopoliticsInstitutionsResearchDashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -567,11 +420,7 @@ const ChokepointCommoditiesResearchDashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -582,11 +431,7 @@ const AdaptationEconomicsResearchDashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -597,11 +442,7 @@ const EnergySystemsResearchDashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -612,11 +453,7 @@ const ConsumerFinanceMarketsResearchDashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -627,11 +464,7 @@ const BankCommercialCreditResearchDashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -642,11 +475,7 @@ const FiscalPlumbingResearchDashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -657,11 +486,7 @@ const HeavyIndustrialCapacityResearch2026Dashboard = dynamic(
     ).then((m) => m.HeavyIndustrialCapacityResearch2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -672,11 +497,7 @@ const UsShareOfGlobalSourcePlasma2026Dashboard = dynamic(
     ).then((m) => m.UsShareOfGlobalSourcePlasma2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -687,11 +508,7 @@ const PivotalTrialSitesByCountry2026Dashboard = dynamic(
     ).then((m) => m.PivotalTrialSitesByCountry2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -702,11 +519,7 @@ const FaoCaptureVsAquacultureTonnage2026Dashboard = dynamic(
     ).then((m) => m.FaoCaptureVsAquacultureTonnage2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -717,11 +530,7 @@ const WhoGlassBloodstreamResistance2026Dashboard = dynamic(
     ).then((m) => m.WhoGlassBloodstreamResistance2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -732,11 +541,7 @@ const ConstructionSandExtractionAndTrade2026Dashboard = dynamic(
     ).then((m) => m.ConstructionSandExtractionAndTrade2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -747,11 +552,7 @@ const UsAtcDelayMinutesByCause2026Dashboard = dynamic(
     ).then((m) => m.UsAtcDelayMinutesByCause2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -762,11 +563,7 @@ const CorrespondentBankingCorridorRetreat2026Dashboard = dynamic(
     ).then((m) => m.CorrespondentBankingCorridorRetreat2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -777,11 +574,7 @@ const PublicDcFastChargersVsEvStock2026Dashboard = dynamic(
     ).then((m) => m.PublicDcFastChargersVsEvStock2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -792,11 +585,7 @@ const ColoradoRiverCompactVsActualFlows2026Dashboard = dynamic(
     ).then((m) => m.ColoradoRiverCompactVsActualFlows2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -807,11 +596,7 @@ const CementClinkerProcessEmissionsByCountry2026Dashboard = dynamic(
     ).then((m) => m.CementClinkerProcessEmissionsByCountry2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -822,11 +607,7 @@ const OecdChildcareCostsVersusTotalFertility2026Dashboard = dynamic(
     ).then((m) => m.OecdChildcareCostsVersusTotalFertility2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -837,11 +618,7 @@ const UsTrafficDeathsPerVmtVsPeerCountries2026Dashboard = dynamic(
     ).then((m) => m.UsTrafficDeathsPerVmtVsPeerCountries2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -852,11 +629,7 @@ const AdmittedHomeownersInsurersExitingCoastalStates2026Dashboard = dynamic(
     ).then((m) => m.AdmittedHomeownersInsurersExitingCoastalStates2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -867,11 +640,7 @@ const UsStatePensionFundedRatios2026Dashboard = dynamic(
     ).then((m) => m.UsStatePensionFundedRatios2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -882,11 +651,7 @@ const UsWorkStoppageIdlenessVersusUnionDensity2026Dashboard = dynamic(
     ).then((m) => m.UsWorkStoppageIdlenessVersusUnionDensity2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -897,11 +662,7 @@ const CornAndSoybeanExportChokepoints2026Dashboard = dynamic(
     ).then((m) => m.CornAndSoybeanExportChokepoints2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -912,11 +673,7 @@ const VeterinaryAntibioticSalesVsHumanUse2026Dashboard = dynamic(
     ).then((m) => m.VeterinaryAntibioticSalesVsHumanUse2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -927,11 +684,7 @@ const OgallalaAquiferSaturatedThicknessDecline2026Dashboard = dynamic(
     ).then((m) => m.OgallalaAquiferSaturatedThicknessDecline2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -942,11 +695,7 @@ const FreightRailVelocityVersusShipperRates2026Dashboard = dynamic(
     ).then((m) => m.FreightRailVelocityVersusShipperRates2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -957,11 +706,7 @@ const UsGenericSterileInjectableShortages2026Dashboard = dynamic(
     ).then((m) => m.UsGenericSterileInjectableShortages2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -972,11 +717,7 @@ const UsCattleHerdAtSeventyYearLows2026Dashboard = dynamic(
     ).then((m) => m.UsCattleHerdAtSeventyYearLows2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -987,11 +728,7 @@ const FarmShareOfTheFoodDollar2026Dashboard = dynamic(
     ).then((m) => m.FarmShareOfTheFoodDollar2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1002,11 +739,7 @@ const EmployerCoverageOfGlp1WeightLossDrugs2026Dashboard = dynamic(
     ).then((m) => m.EmployerCoverageOfGlp1WeightLossDrugs2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1017,11 +750,7 @@ const TruckingSpotRatesVersusCarrierExits2026Dashboard = dynamic(
     ).then((m) => m.TruckingSpotRatesVersusCarrierExits2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1032,11 +761,7 @@ const InstitutionalShareOfSingleFamilyRentals2026Dashboard = dynamic(
     ).then((m) => m.InstitutionalShareOfSingleFamilyRentals2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1047,11 +772,7 @@ const OfficeVacancyVersusConversionPipelines2026Dashboard = dynamic(
     ).then((m) => m.OfficeVacancyVersusConversionPipelines2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1062,11 +783,7 @@ const WomenAndMenInApprenticeTrades2026Dashboard = dynamic(
     ).then((m) => m.WomenAndMenInApprenticeTrades2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1077,11 +794,7 @@ const FourFirmBeefpackingShare2026Dashboard = dynamic(
     ).then((m) => m.FourFirmBeefpackingShare2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1092,11 +805,7 @@ const AllianceCapacityShareOnTranspacific2026Dashboard = dynamic(
     ).then((m) => m.AllianceCapacityShareOnTranspacific2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1107,11 +816,7 @@ const UsCountiesWithNoLocalNewsOutlet2026Dashboard = dynamic(
     ).then((m) => m.UsCountiesWithNoLocalNewsOutlet2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1122,11 +827,7 @@ const UsCyberInsurancePremiumsVsIncurredLosses2026Dashboard = dynamic(
     ).then((m) => m.UsCyberInsurancePremiumsVsIncurredLosses2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1137,11 +838,7 @@ const UsHousingPermitsVsHouseholdFormation2026Dashboard = dynamic(
     ).then((m) => m.UsHousingPermitsVsHouseholdFormation2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1152,11 +849,7 @@ const OrbitalLaunchCadenceByOperator2026Dashboard = dynamic(
     ).then((m) => m.OrbitalLaunchCadenceByOperator2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1167,11 +860,7 @@ const UsCrushedStoneVsConstructionPutInPlace2026Dashboard = dynamic(
     ).then((m) => m.UsCrushedStoneVsConstructionPutInPlace2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1182,11 +871,7 @@ const BiologicallyUnsustainableStocksShare2026Dashboard = dynamic(
     ).then((m) => m.BiologicallyUnsustainableStocksShare2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1197,11 +882,7 @@ const ElectricianAndPlumberAgeCohorts2026Dashboard = dynamic(
     ).then((m) => m.ElectricianAndPlumberAgeCohorts2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1212,11 +893,7 @@ const UsChildcarePriceVsWomenSPrimeAgeLfp2026Dashboard = dynamic(
     ).then((m) => m.UsChildcarePriceVsWomenSPrimeAgeLfp2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1227,11 +904,7 @@ const EggPriceShocksAndPassThrough2026Dashboard = dynamic(
     ).then((m) => m.EggPriceShocksAndPassThrough2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1242,11 +915,7 @@ const BlastFurnaceVsEafSteelByCountry2026Dashboard = dynamic(
     ).then((m) => m.BlastFurnaceVsEafSteelByCountry2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1257,11 +926,7 @@ const RailHeadcountAfterPrecisionScheduling2026Dashboard = dynamic(
     ).then((m) => m.RailHeadcountAfterPrecisionScheduling2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1272,11 +937,7 @@ const MedicarePartDGlp1DiabetesSpending2026Dashboard = dynamic(
     ).then((m) => m.MedicarePartDGlp1DiabetesSpending2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1287,11 +948,7 @@ const SocialHousingStockShareInOecd2026Dashboard = dynamic(
     ).then((m) => m.SocialHousingStockShareInOecd2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1302,11 +959,7 @@ const LocalPoliceFirePlanUnderfunding2026Dashboard = dynamic(
     ).then((m) => m.LocalPoliceFirePlanUnderfunding2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1317,11 +970,7 @@ const TradeWagesVersusCollegeMajors2026Dashboard = dynamic(
     ).then((m) => m.TradeWagesVersusCollegeMajors2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1332,11 +981,7 @@ const OecdStrikeDaysPer1000Employees2026Dashboard = dynamic(
     ).then((m) => m.OecdStrikeDaysPer1000Employees2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1347,11 +992,7 @@ const CataloguedOrbitalDebrisGrowth2026Dashboard = dynamic(
     ).then((m) => m.CataloguedOrbitalDebrisGrowth2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1362,11 +1003,7 @@ const SubsidyCostPerConvertedApartment2026Dashboard = dynamic(
     ).then((m) => m.SubsidyCostPerConvertedApartment2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1377,11 +1014,7 @@ const RentBurdenShareOfRenterIncome2026Dashboard = dynamic(
     ).then((m) => m.RentBurdenShareOfRenterIncome2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1392,11 +1025,7 @@ const RealWageGrowthByWageQuintile2026Dashboard = dynamic(
     ).then((m) => m.RealWageGrowthByWageQuintile2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1407,11 +1036,7 @@ const PlatformEarningsSwingsAndHouseholdReliance2026Dashboard = dynamic(
     ).then((m) => m.PlatformEarningsSwingsAndHouseholdReliance2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1422,11 +1047,7 @@ const StateSalesTaxBasesVsTheServiceEconomy2026Dashboard = dynamic(
     ).then((m) => m.StateSalesTaxBasesVsTheServiceEconomy2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1437,11 +1058,7 @@ const CroplandValuesVersusFarmIncomes2026Dashboard = dynamic(
     ).then((m) => m.CroplandValuesVersusFarmIncomes2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1452,11 +1069,7 @@ const HighPropensityApplicationsVsEmployerFirms2026Dashboard = dynamic(
     ).then((m) => m.HighPropensityApplicationsVsEmployerFirms2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1467,11 +1080,7 @@ const HealthInsuranceCoverageGapsCensus2026Dashboard = dynamic(
     ).then((m) => m.HealthInsuranceCoverageGapsCensus2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1482,11 +1091,7 @@ const SurvivalCurvesOfPandemicEraStartups2026Dashboard = dynamic(
     ).then((m) => m.SurvivalCurvesOfPandemicEraStartups2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1497,11 +1102,7 @@ const CoverageGapsInGigAndSmallFirmWork2026Dashboard = dynamic(
     ).then((m) => m.CoverageGapsInGigAndSmallFirmWork2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1512,11 +1113,7 @@ const UsFarmlandValuesUsdaNass2026Dashboard = dynamic(
     ).then((m) => m.UsFarmlandValuesUsdaNass2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1527,11 +1124,7 @@ const CheapMetroRentConvergence2026Dashboard = dynamic(
     ).then((m) => m.CheapMetroRentConvergence2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1544,11 +1137,7 @@ const ImlsLibraryVisitsVersusElectronicCirculation2026Dashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1559,11 +1148,7 @@ const EpaLeadServiceLineUnknownShareByState2026Dashboard = dynamic(
     ).then((m) => m.EpaLeadServiceLineUnknownShareByState2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1576,11 +1161,7 @@ const UspsFirstClassDeclineVersusShippingPackages2026Dashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1591,11 +1172,7 @@ const NcesPublicEnrollmentChangeByState2026Dashboard = dynamic(
     ).then((m) => m.NcesPublicEnrollmentChangeByState2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1606,11 +1183,7 @@ const LeadPipeReplacementPaceVersusInventory2026Dashboard = dynamic(
     ).then((m) => m.LeadPipeReplacementPaceVersusInventory2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1621,11 +1194,7 @@ const LibraryOperatingRevenuePerCapitaByState2026Dashboard = dynamic(
     ).then((m) => m.LibraryOperatingRevenuePerCapitaByState2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1636,11 +1205,7 @@ const SchoolAgeSmokeDaysInWesternMetros2026Dashboard = dynamic(
     ).then((m) => m.SchoolAgeSmokeDaysInWesternMetros2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1651,11 +1216,7 @@ const UspsCostCoverageByProductClass2026Dashboard = dynamic(
     ).then((m) => m.UspsCostCoverageByProductClass2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1666,11 +1227,7 @@ const TimeToDispositionForCivilJuryCases2026Dashboard = dynamic(
     ).then((m) => m.TimeToDispositionForCivilJuryCases2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1681,11 +1238,7 @@ const NtdUnlinkedTripsVersus2019ByAgencySize2026Dashboard = dynamic(
     ).then((m) => m.NtdUnlinkedTripsVersus2019ByAgencySize2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1696,11 +1249,7 @@ const UsSpentFuelInWetPoolsVersusDryCaskInventory2026Dashboard = dynamic(
     ).then((m) => m.UsSpentFuelInWetPoolsVersusDryCaskInventory2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1711,11 +1260,7 @@ const KidneyWaitTimeVersusDsaTransplantRates2026Dashboard = dynamic(
     ).then((m) => m.KidneyWaitTimeVersusDsaTransplantRates2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1726,11 +1271,7 @@ const StrandedSpentFuelAtShutdownReactorSites2026Dashboard = dynamic(
     ).then((m) => m.StrandedSpentFuelAtShutdownReactorSites2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1741,11 +1282,7 @@ const AfcarsExitReasonsVersusMedianTimeInCare2026Dashboard = dynamic(
     ).then((m) => m.AfcarsExitReasonsVersusMedianTimeInCare2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1756,11 +1293,7 @@ const StatePrisonPopulationVersusViolentCrimeRates2026Dashboard = dynamic(
     ).then((m) => m.StatePrisonPopulationVersusViolentCrimeRates2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1773,11 +1306,7 @@ const AverageSchoolBusAgeVersusEpaCleanSchoolBusAwards2026Dashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1790,11 +1319,7 @@ const AgingOutCountsVersusYoungAdultHousingInstability2026Dashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1805,11 +1330,7 @@ const JailAdpVersusPropertyCrimeAfter20192026Dashboard = dynamic(
     ).then((m) => m.JailAdpVersusPropertyCrimeAfter20192026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1822,11 +1343,7 @@ const VehicleRevenueHoursVersusPassengerTrips2026Dashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1837,11 +1354,7 @@ const DieselShareOfNewSchoolBusDeliveries2026Dashboard = dynamic(
     ).then((m) => m.DieselShareOfNewSchoolBusDeliveries2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1852,11 +1365,7 @@ const Ucmr5SystemsOverEpaPfasMcls2026Dashboard = dynamic(
     ).then((m) => m.Ucmr5SystemsOverEpaPfasMcls2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1869,11 +1378,7 @@ const ForestServiceSuppressionSpendVersusFuelsAcresTreated2026Dashboard = dynami
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1884,11 +1389,7 @@ const SmallSystemPfasDetectionsVersusLargeUtilities2026Dashboard = dynamic(
     ).then((m) => m.SmallSystemPfasDetectionsVersusLargeUtilities2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1899,11 +1400,7 @@ const CsoCommunitiesVersusRemainingOverflowVolume2026Dashboard = dynamic(
     ).then((m) => m.CsoCommunitiesVersusRemainingOverflowVolume2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1916,11 +1413,7 @@ const NfipRepetitiveLossPropertiesVersusPoliciesInForce2026Dashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1931,11 +1424,7 @@ const CoffeeAndCarbonatedDrinkCpiVersusTypicalWages2026Dashboard = dynamic(
     ).then((m) => m.CoffeeAndCarbonatedDrinkCpiVersusTypicalWages2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1946,11 +1435,7 @@ const UsCaffeineDrinkDisappearanceVersusBeverageCpi2026Dashboard = dynamic(
     ).then((m) => m.UsCaffeineDrinkDisappearanceVersusBeverageCpi2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1961,11 +1446,7 @@ const SportsAdmissionsCpiVersusMedianWeeklyEarnings2026Dashboard = dynamic(
     ).then((m) => m.SportsAdmissionsCpiVersusMedianWeeklyEarnings2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1976,11 +1457,7 @@ const AirlineFaresCpiVersusJetFuelPrices2026Dashboard = dynamic(
     ).then((m) => m.AirlineFaresCpiVersusJetFuelPrices2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -1991,11 +1468,7 @@ const UsPetOwningHouseholdsVersusVeterinaryCpi2026Dashboard = dynamic(
     ).then((m) => m.UsPetOwningHouseholdsVersusVeterinaryCpi2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -2008,11 +1481,7 @@ const EvElectricityCostPerMileVersusGasolineCostPerMile2026Dashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -2025,11 +1494,7 @@ const CreditCard90DayDelinquencyVersusRevolvingBalances2026Dashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -2042,11 +1507,7 @@ const MedianAgeAtFirstMarriageVersusNeverMarriedShare2026Dashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -2057,11 +1518,7 @@ const FoodAtHomeCpiVersusTypicalWorkerWages2026Dashboard = dynamic(
     ).then((m) => m.FoodAtHomeCpiVersusTypicalWorkerWages2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-64 items-center justify-center rounded-xl border border-slate-700/40 bg-slate-950 text-sm text-slate-400">
-        Loading interactive charts…
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -2074,11 +1531,7 @@ const CbpSouthwestLandBorderEncountersVersusPriorPeaks2026Dashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -2091,11 +1544,7 @@ const HomeownershipRateUnderThirtyFiveVersusOlderCohorts2026Dashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -2108,11 +1557,7 @@ const FederalStudentLoanBalancesVersusBorrowersInRepayment2026Dashboard = dynami
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -2123,11 +1568,7 @@ const CdcHeatRelatedDeathsVersusNoaaExtremeHeatDays2026Dashboard = dynamic(
     ).then((m) => m.CdcHeatRelatedDeathsVersusNoaaExtremeHeatDays2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -2141,11 +1582,7 @@ const FemaMajorDisasterDeclarationsVersusPublicAssistanceDollars2026Dashboard = 
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -2158,11 +1595,7 @@ const HudPointInTimeShelteredVersusUnshelteredCounts2026Dashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -2175,11 +1608,7 @@ const UndergraduateEnrollmentVersusHighSchoolGraduateCohorts2026Dashboard = dyna
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -2193,11 +1622,7 @@ const HighHazardPotentialDamsWithoutEmergencyActionPlans2026Dashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -2210,11 +1635,7 @@ const StreamingVideoCpiVersusCableAndSatelliteTvCpi2026Dashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-64 items-center justify-center rounded-xl border border-slate-700/40 bg-slate-950 text-sm text-slate-400">
-        Loading interactive charts…
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -2225,11 +1646,7 @@ const PetFoodAndPetCareInflationVersusAllItemsCpi2026Dashboard = dynamic(
     ).then((m) => m.PetFoodAndPetCareInflationVersusAllItemsCpi2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -2242,11 +1659,7 @@ const CreditCardInterestRatesVersusNewAccountOpenings2026Dashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -2260,11 +1673,7 @@ const VaDisabilityClaimsPendingVersusAverageDaysToComplete2026Dashboard = dynami
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -2277,11 +1686,7 @@ const StructurallyDeficientBridgesVersusDailyTraffic2026Dashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -2292,11 +1697,7 @@ const UscisN400PendingFormsVersusCompletions2026Dashboard = dynamic(
     ).then((m) => m.UscisN400PendingFormsVersusCompletions2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -2307,11 +1708,7 @@ const DomesticPassengerYieldVersusLoadFactor2026Dashboard = dynamic(
     ).then((m) => m.DomesticPassengerYieldVersusLoadFactor2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -2324,11 +1721,7 @@ const UsdaHoneyBeeColonyLossVersusAlmondPollinationAcres2026Dashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -2339,11 +1732,7 @@ const AutoInsuranceCpiVersusUsedCarAndRepairPrices2026Dashboard = dynamic(
     ).then((m) => m.AutoInsuranceCpiVersusUsedCarAndRepairPrices2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -2354,11 +1743,7 @@ const FederalFirefightingContractAviationHours2026Dashboard = dynamic(
     ).then((m) => m.FederalFirefightingContractAviationHours2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -2369,11 +1754,7 @@ const MotorVehicleTheftRatesVersusViolentCrimeRates2026Dashboard = dynamic(
     ).then((m) => m.MotorVehicleTheftRatesVersusViolentCrimeRates2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -2384,11 +1765,7 @@ const FirstTimeBuyerShareVersus30YearMortgageRates2026Dashboard = dynamic(
     ).then((m) => m.FirstTimeBuyerShareVersus30YearMortgageRates2026Dashboard),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -2401,11 +1778,7 @@ const PitHomelessnessVersusRentalVacancyInLargeCocs2026Dashboard = dynamic(
     ),
   {
     ssr: false,
-    loading: () => (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-slate-200 bg-slate-50">
-        <p className="text-sm text-slate-500">Loading interactive charts…</p>
-      </div>
-    ),
+    loading: ChartSkeleton,
   },
 );
 
@@ -2416,6 +1789,7 @@ const UsForeignAidObligationsFy1946Fy2025Dashboard = dynamic(
     ).then((m) => m.UsForeignAidObligationsFy1946Fy2025Dashboard),
   {
     ssr: false,
+    loading: ChartSkeleton,
   },
 );
 
@@ -2426,6 +1800,7 @@ const HumanoidRobotPlatformsCompared2026Dashboard = dynamic(
     ),
   {
     ssr: false,
+    loading: ChartSkeleton,
   },
 );
 
@@ -2436,6 +1811,7 @@ const WorldCurrencyPegs2026Dashboard = dynamic(
     ).then((m) => m.WorldCurrencyPegs2026Dashboard),
   {
     ssr: false,
+    loading: ChartSkeleton,
   },
 );
 

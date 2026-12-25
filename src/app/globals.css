@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "./charts.css";
 /* Backups outside the site: their class names must not reach the stylesheet. */
 @source not "../../recovered";
 
@@ -407,13 +408,17 @@ html {
   list-style: decimal;
   counter-reset: none;
   margin-bottom: 0;
-  padding-left: 1.25rem;
+  padding-left: 1.5rem;
   color: var(--text-body);
 }
 
+/* One card per source. The list number stays outside, to the left of its card. */
 .prose-content .sources-block li {
   margin-bottom: 0.5rem;
-  padding-left: 0;
+  padding: 0.625rem 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  background-color: var(--surface-2);
   line-height: 1.6;
 }
 
@@ -440,6 +445,18 @@ html {
   font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   font-size: 0.78em;
   white-space: nowrap;
+}
+
+.prose-content .source-desc {
+  display: block;
+  margin-top: 0.25rem;
+  overflow-wrap: anywhere;
+}
+
+.prose-content .source-link {
+  display: inline-block;
+  max-width: 100%;
+  margin-top: 0.25rem;
 }
 
 .prose-content .sources-block a {
@@ -1009,10 +1026,6 @@ body.adsense-thin-page .google-auto-placed {
 
 .site-viz-frame [data-viz^="l2-"] li > span[aria-hidden]:is([style*="background:#cbd5e1"], [style*="background: rgb(203, 213, 225)"]) {
   background: var(--chart-muted) !important;
-}
-
-.site-viz-frame .recharts-line-curve {
-  filter: drop-shadow(0 0 5px rgb(148 197 255 / 0.3));
 }
 
 /* Recharts draws these with inline styles, hence !important. */
