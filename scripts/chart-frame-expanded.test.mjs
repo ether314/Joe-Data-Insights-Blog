@@ -62,8 +62,17 @@ async function main() {
     });
     ok("figure expanded on a 390 px phone");
 
+    await page.waitForTimeout(400);
     const phoneHeight = await chartBoxHeight(page);
     if (phoneHeight === null) fail("expanded figure has no chart box");
+
+    await page.waitForTimeout(400);
+    const bottom = await page.evaluate(() => {
+      const box = document.querySelector("dialog.chart-frame .recharts-responsive-container").parentElement;
+      return Math.round(box.getBoundingClientRect().bottom);
+    });
+    if (bottom > 844) fail(`chart ends ${bottom - 844}px below a 844 px screen, hiding its axis and legend`);
+    ok(`chart and its axis fit on the screen (ends at ${bottom}px of 844)`);
 
     await page.setViewportSize({ width: 390, height: 1100 });
     await page.waitForTimeout(400);
