@@ -11,6 +11,13 @@ import { ChartSkeleton as Loading } from "@/components/ChartSkeleton";
  */
 export const laneDashboards: Record<string, ComponentType> = {
   // lane-map
+  "lane-volcanic-eruptions": dynamic(
+    () =>
+      import("@/components/visualizations/stories/VolcanicEruptionsDashboard").then(
+        (m) => m.VolcanicEruptionsDashboard,
+      ),
+    { ssr: false, loading: Loading },
+  ),
   "lane-global-balance-sheets": dynamic(
     () => import("@/components/visualizations/GlobalBalanceSheets").then((m) => m.GlobalBalanceSheets),
     { ssr: false, loading: Loading },
