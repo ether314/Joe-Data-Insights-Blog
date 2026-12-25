@@ -30,7 +30,8 @@ function dotAt(root: Element, x: number, y: number, reach: number) {
 export function StoryMapControls({ children }: { children: ReactNode }) {
   const mapRef = useRef<HTMLDivElement>(null);
   const activeRef = useRef<SVGAElement | null>(null);
-  const pointerRef = useRef("");
+  // Where the pointer came down: a tap's click position may be nudged onto a neighbor's link.
+  const pointerRef = useRef({ type: "", x: 0, y: 0 });
   const armedRef = useRef<{ dot: SVGAElement; x: number; y: number } | null>(null);
   const [selected, setSelected] = useState<Selected | null>(null);
 
@@ -63,8 +64,8 @@ export function StoryMapControls({ children }: { children: ReactNode }) {
   };
 
   const onClick = (event: MouseEvent<HTMLDivElement>) => {
-    const pointerType = pointerRef.current;
-    pointerRef.current = "";
+    const { type: pointerType, x, y } = pointerRef.current;
+    pointerRef.current = { type: "", x: 0, y: 0 };
     if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     const link = (event.target as Element).closest<Element>("a");
     if (link && !link.classList.contains("story-dot")) return;
@@ -72,7 +73,7 @@ export function StoryMapControls({ children }: { children: ReactNode }) {
     // A keyboard click has no position: take the link itself.
     const armed = armedRef.current;
     // Dots sit closer than a finger can repeat: a second tap near the first means the same story.
-    const dot = isRepeatTap(pointerType, event.pageX, event.pageY, armed)
+    const dot = isRepeatTap(pointerType, x, y, armed)
       ? armed!.dot
       : (storyDot(event.target) ??
         (pointerType ? dotAt(event.currentTarget, event.clientX, event.clientY, reach) : undefined));
@@ -80,7 +81,7 @@ export function StoryMapControls({ children }: { children: ReactNode }) {
     const href = dot.getAttribute("href")!;
     if (clickAction(pointerType, href, armed?.dot.getAttribute("href") ?? "") === "select") {
       event.preventDefault();
-      armedRef.current = { dot, x: event.pageX, y: event.pageY };
+      armedRef.current = { dot, x, y };
       select(dot);
     } else if (dot !== link) {
       // The tap may have landed on a neighbor's link: do not follow that one.
@@ -136,7 +137,7 @@ export function StoryMapControls({ children }: { children: ReactNode }) {
         aria-label="Story map. With a keyboard, use the arrow keys to move between stories."
         onPointerMove={onPointerMove}
         onPointerDown={(event) => {
-          pointerRef.current = event.pointerType;
+          pointerRef.current = { type: event.pointerType, x: event.pageX, y: event.pageY };
         }}
         onClick={onClick}
         onFocus={onFocus}
