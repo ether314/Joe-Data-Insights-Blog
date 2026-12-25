@@ -1,3 +1,4 @@
+import type { CSSProperties } from "react";
 import { HeroStoryMap } from "@/components/HeroStoryMap";
 import Link from "@/components/Link";
 import { PostImage } from "@/components/PostImage";
@@ -71,15 +72,15 @@ export function Hero({ stories }: { stories: PostCardData[] }) {
             <Link
               href={`/blog/${newest.slug}`}
               data-spotlight
+              style={{ "--card-accent": CATEGORY_THEMES[newest.category].accent } as CSSProperties}
               className="group block overflow-hidden rounded-2xl border border-white/10 bg-surface-1 shadow-[var(--glow-line)] transition hover:border-cyan-400/50"
             >
-              <div className="relative aspect-video overflow-hidden">
+              <div className="post-art">
                 <PostImage
                   src={newest.imageUrl}
                   alt={newest.imageAlt}
                   fill
                   sizes="(max-width: 1023px) calc(100vw - 42px), 520px"
-                  className="transition duration-500 motion-safe:group-hover:scale-105"
                   priority
                 />
               </div>

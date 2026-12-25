@@ -5,6 +5,7 @@ interface PostImageProps {
   height?: number;
   className?: string;
   priority?: boolean;
+  /** Fills a `.post-art` frame and stays whole: heroes carry their own lettering. */
   fill?: boolean;
   sizes?: string;
 }
@@ -41,7 +42,7 @@ export function PostImage({
       alt={alt}
       width={fill ? undefined : width}
       height={fill ? undefined : height}
-      className={fill ? `absolute inset-0 h-full w-full object-cover ${className}` : className}
+      className={fill ? `absolute inset-0 h-full w-full object-contain ${className}` : className}
       loading={priority ? "eager" : "lazy"}
       fetchPriority={priority ? "high" : undefined}
       decoding="async"
