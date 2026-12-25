@@ -66,12 +66,13 @@ function audit([id, unlabeled]) {
       }
     }
     // A label must not sit on an error bar (its line and caps) or on the dashed frontier line.
-    const segments = [...svg.querySelectorAll("g.whisk line")].map((l) => ["x1", "y1", "x2", "y2"].map((a) => Number(l.getAttribute(a))));
+    const whiskers = [...svg.querySelectorAll("g.whisk line")].map((l) => ["x1", "y1", "x2", "y2"].map((a) => Number(l.getAttribute(a))));
     const frontier = svg.querySelector("polyline")?.getAttribute("points").trim().split(/\s+/).map((p) => p.split(",").map(Number)) || [];
-    for (let i = 1; i < frontier.length; i++) segments.push([...frontier[i - 1], ...frontier[i]]);
+    const fsegs = [];
+    for (let i = 1; i < frontier.length; i++) fsegs.push([...frontier[i - 1], ...frontier[i]]);
     for (const label of svg.querySelectorAll("text.lbl")) {
       const b = label.getBBox();
-      const hit = segments.some(([x1, y1, x2, y2]) => {
+      const crossed = (segments) => segments.some(([x1, y1, x2, y2]) => {
         const n = Math.max(1, Math.ceil(Math.hypot(x2 - x1, y2 - y1)));
         for (let k = 0; k <= n; k++) {
           const x = x1 + ((x2 - x1) * k) / n, y = y1 + ((y2 - y1) * k) / n;
@@ -79,7 +80,8 @@ function audit([id, unlabeled]) {
         }
         return false;
       });
-      if (hit) lines.push(`${name}: label "${label.textContent}" sits on an error bar or the frontier line`);
+      if (crossed(whiskers)) lines.push(`${name}: label "${label.textContent}" sits on an error bar`);
+      if (crossed(fsegs)) lines.push(`${name}: label "${label.textContent}" sits on the frontier line`);
     }
     for (const dot of svg.querySelectorAll("circle.dot, circle.ring")) {
       const [cx, cy, r] = ["cx", "cy", "r"].map((a) => Number(dot.getAttribute(a)));
