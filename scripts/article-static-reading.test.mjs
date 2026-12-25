@@ -53,6 +53,7 @@ test("every figure has an Expand button and a full-screen dialog script", () => 
   assert.ok(html.includes("showModal()"), "the script opens a modal dialog");
   assert.ok(html.includes("hx-slot"), "the script puts the figure back in place on close");
   assert.ok(html.includes(".hx-dialog::backdrop"), "the dialog has a backdrop style");
+  assert.equal(count("dropTips()"), 2, "the script clears pinned tooltips before moving a figure in and out");
 });
 
 test("no id is used twice in the article", () => {

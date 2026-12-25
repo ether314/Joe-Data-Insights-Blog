@@ -547,6 +547,9 @@
     window.addEventListener('resize', fill);
     fill();
   }
+  // A pinned tooltip keeps coordinates from its old card. A resize makes each card's tooltip hide and unpin,
+  // so a figure moved into or out of the dialog starts with no stale tooltip.
+  var dropTips = function () { window.dispatchEvent(new Event('resize')); };
   var canModal = typeof HTMLDialogElement === 'function' && typeof HTMLDialogElement.prototype.showModal === 'function';
   Array.prototype.forEach.call(document.querySelectorAll('figure.xfig'), function (fig) {
     var btn = fig.querySelector('.hx-expand');
@@ -560,6 +563,7 @@
     document.body.appendChild(dlg);
     btn.addEventListener('click', function () {
       if (dlg.open) { dlg.close(); return; }
+      dropTips();
       dlg.appendChild(fig);
       btn.textContent = 'Close';
       btn.setAttribute('aria-label', 'Close full-screen figure');
@@ -567,6 +571,7 @@
       btn.focus();
     });
     dlg.addEventListener('close', function () {
+      dropTips();
       slot.parentNode.insertBefore(fig, slot.nextSibling);
       btn.textContent = 'Expand';
       btn.setAttribute('aria-label', 'Expand figure to full screen');
