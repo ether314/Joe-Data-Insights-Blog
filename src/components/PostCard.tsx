@@ -74,7 +74,7 @@ export function PostCard({ post, variant = "default", lead = false }: PostCardPr
           <span className="text-xs font-medium uppercase tracking-wide" style={{ color: accent }}>
             {post.category}
           </span>
-          <h3 className="mt-0.5 line-clamp-3 font-serif text-sm font-semibold text-slate-900 group-hover:underline">
+          <h3 className="mt-0.5 font-serif text-sm font-semibold text-slate-900 group-hover:underline">
             {post.title}
           </h3>
           <p className="mt-1 text-xs text-slate-500">
