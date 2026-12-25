@@ -2,7 +2,11 @@
 /**
  * Opens the built site in out/ and fails on what the dark theme must not have:
  * light gray or white blocks (HTML or SVG), text under WCAG AA contrast, legend
- * swatches that vanish into their card, and sideways scrolling at phone width. Run after `npm run build`.
+ * swatches that vanish into their card, series marks (lines, bars, areas) under
+ * 3:1 against their card, and sideways scrolling at phone width. Every collapsed
+ * panel (a closed <details>) is opened first, so its charts are judged too.
+ * Charts inside [data-chart-raw] keep their own colors by design and skip the mark check.
+ * Run after `npm run build`.
  *
  *   node scripts/check-dark-theme.mjs            a sample of every page type
  *   node scripts/check-dark-theme.mjs --all      every built page
@@ -161,13 +165,62 @@ function audit() {
     const large = size >= 24 || (size >= 18.66 && Number(style.fontWeight) >= 700);
     if (ratio < (large ? 3 : 4.5)) faint.add(`${ratio.toFixed(2)}:1 ${describe(el)} "${text.slice(0, 30)}"`);
   }
+  // Series marks (lines, bars, areas, dots) against the card they sit on. Charts inside
+  // [data-chart-raw] keep their own colors by design; axes, grids and legends are not series.
+  const strokePaint = (shape) => {
+    const style = getComputedStyle(shape);
+    if (style.stroke === "none" || style.stroke.startsWith("url(") || Number(style.strokeWidth) < 1) return null;
+    const [r, g, b, a] = rgba(style.stroke);
+    let alpha = a * Number(style.strokeOpacity);
+    for (let node = shape; node instanceof SVGElement; node = node.parentElement) {
+      alpha *= Number(getComputedStyle(node).opacity);
+    }
+    return [r, g, b, alpha];
+  };
+  const marks = new Set();
+  for (const el of document.querySelectorAll("svg :is(line, polyline, path, rect, circle, ellipse, polygon)")) {
+    if (el.closest("[data-chart-raw], .sr-only, [aria-hidden=true], .recharts-cartesian-grid, .recharts-cartesian-axis, .recharts-legend-wrapper, .recharts-tooltip-wrapper")) continue;
+    if (!drawn(el)) continue;
+    const box = el.getBoundingClientRect();
+    if (box.width < 2 && box.height < 2) continue;
+    const card = backdrop(el.ownerSVGElement);
+    if (!card) continue;
+    const fill = paint(el);
+    const stroke = strokePaint(el);
+    for (const [kind, color] of [
+      ["fill", fill && fill[3] >= 0.5 ? fill : null],
+      ["stroke", stroke && stroke[3] >= 0.5 ? stroke : null],
+    ]) {
+      if (!color) continue;
+      const ratio = contrast(over(color, card), card);
+      if (ratio < 3) marks.add(`${ratio.toFixed(2)}:1 ${kind} ${describe(el)}`);
+    }
+  }
   const wide = document.documentElement.scrollWidth - document.documentElement.clientWidth;
-  return { light: [...light], faint: [...faint], unseen: [...unseen], wide };
+  return { light: [...light], faint: [...faint], unseen: [...unseen], marks: [...marks], wide };
 }
 
 const { server, url: base } = await startStaticServerBound(out);
 const browser = await chromium.launch();
 let failures = 0;
+let panels = 0;
+const MAX_PANELS = 40;
+/**
+ * Clicks each collapsed <details> panel once (nested ones once their parent is open),
+ * so the charts inside draw before the audit judges them. Returns how many it opened.
+ */
+async function openPanels(page) {
+  let opened = 0;
+  for (let i = 0; i < MAX_PANELS; i++) {
+    const next = page.locator("details:not([open]) > summary:visible:not([data-hive-tried])").first();
+    if (!(await next.count())) break;
+    await next.evaluate((el) => (el.dataset.hiveTried = "1"));
+    await next.click({ timeout: 2000 }).catch(() => {});
+    opened++;
+  }
+  if (opened) await page.waitForTimeout(400);
+  return opened;
+}
 /** Loads each route the queue hands out and records what the audit finds. */
 async function worker(width, queue) {
   const page = await browser.newPage({ viewport: { width, height: 900 }, reducedMotion: "reduce" });
@@ -178,11 +231,13 @@ async function worker(width, queue) {
   for (let route = queue.shift(); route; route = queue.shift()) {
     await page.goto(`${base}${route}`, { waitUntil: "load" });
     await page.waitForTimeout(250);
-    const { light, faint, unseen, wide } = await page.evaluate(audit);
+    panels += await openPanels(page);
+    const { light, faint, unseen, marks, wide } = await page.evaluate(audit);
     const found = [
       ...light.map((what) => `light block ${what}`),
       ...faint.map((what) => `low contrast ${what}`),
       ...unseen.map((what) => `invisible swatch ${what}`),
+      ...marks.map((what) => `low mark contrast ${what}`),
       ...(width < 500 && wide > 1 ? [`scrolls sideways by ${wide}px`] : []),
     ];
     failures += found.length;
@@ -201,5 +256,7 @@ try {
   await browser.close();
   await stopStaticServer(server);
 }
-console.log(`check-dark-theme: ${routes.length} pages at ${WIDTHS.join(" and ")} px, ${failures} problems`);
+console.log(
+  `check-dark-theme: ${routes.length} pages at ${WIDTHS.join(" and ")} px, ${panels} collapsed panels opened, ${failures} problems`,
+);
 process.exit(failures ? 1 : 0);

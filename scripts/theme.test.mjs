@@ -130,3 +130,12 @@ test("the assembly-site map draws ocean and land in different tokens", () => {
   assert.match(map, /<rect width="100" height="56" fill="var\(--surface-1\)"/);
   assert.match(map, /fill="var\(--surface-4\)" stroke="var\(--line-strong\)"/);
 });
+
+test("the dark-theme audit opens every collapsed panel and judges series marks against their card", () => {
+  const audit = read("scripts/check-dark-theme.mjs");
+  assert.match(audit, /details:not\(\[open\]\) > summary/, "collapsed panels are not opened");
+  assert.match(audit, /\.click\(/, "panels are not clicked");
+  assert.match(audit, /\[data-chart-raw\]/, "data-chart-raw is not honored");
+  assert.match(audit, /low mark contrast/, "series marks are not judged");
+  assert.match(audit, /ratio < 3\)/, "series marks are not held to 3:1");
+});
