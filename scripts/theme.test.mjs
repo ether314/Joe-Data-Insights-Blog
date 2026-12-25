@@ -147,12 +147,12 @@ test("the dark-theme audit source opens collapsed panels and judges series marks
 
 // Runs the real audit (Playwright) on a one-page static site made in a temp directory.
 const AUDIT = fileURLToPath(new URL("./check-dark-theme.mjs", import.meta.url));
-function auditSite(html) {
+function auditSite(html, ...flags) {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), "dark-theme-audit-"));
   try {
     fs.mkdirSync(path.join(dir, "out"));
     fs.writeFileSync(path.join(dir, "out", "index.html"), html);
-    const run = spawnSync(process.execPath, [AUDIT, "/"], { cwd: dir, encoding: "utf8", timeout: 240000 });
+    const run = spawnSync(process.execPath, [AUDIT, "/", ...flags], { cwd: dir, encoding: "utf8", timeout: 240000 });
     return { status: run.status, stdout: run.stdout, stderr: run.stderr };
   } finally {
     fs.rmSync(dir, { recursive: true, force: true });
@@ -187,4 +187,38 @@ test("the audit reports collapsed panels past its cap instead of skipping them s
   const run = auditSite(html);
   assert.match(run.stderr, /collapsed panel left closed, not judged: past the 40-panel cap/, run.stderr);
   assert.match(run.stdout, /, 80 collapsed panels opened, 2 problems/, run.stdout);
+});
+
+test("the audit skips a card-colored ring around a visible dot, not a faint dot or a lone card-colored line", () => {
+  const html = `<!doctype html><html><head><meta charset="utf-8"><title>fixture</title>
+<style>body{background:#0b1020;color:#e5e7eb;font-family:sans-serif;margin:0}.card{background:#111827;padding:16px;margin:16px}</style>
+</head><body><main><section class="card"><h1>Fixture</h1>
+<svg width="280" height="120" viewBox="0 0 280 120">
+<circle class="ringed" cx="40" cy="60" r="8" fill="#22d3ee" stroke="#111827" stroke-width="2"/>
+<circle class="faint" cx="100" cy="60" r="8" fill="#1e3a5f" stroke="#111827" stroke-width="2"/>
+<line class="gap" x1="150" y1="60" x2="270" y2="60" stroke="#111827" stroke-width="3"/>
+</svg></section></main></body></html>`;
+  const run = auditSite(html, "--verbose");
+  assert.doesNotMatch(run.stderr, /circle\.ringed/, "the ring around a visible dot was judged");
+  assert.match(run.stderr, /fill circle\.faint/, run.stderr);
+  assert.match(run.stderr, /stroke circle\.faint/, run.stderr);
+  assert.match(run.stderr, /stroke line\.gap/, run.stderr);
+});
+
+// The hand-built article ships its charts as inline script and data, so it can be
+// judged without a build: only the site stylesheet is swapped in for the linked one.
+test("the price-vs-quality article's series marks stand 3:1 off their card", () => {
+  const page = read("public/blog/ai-voice-video-music-price-vs-quality-2026.html");
+  const sheet = css.replace(/^@import [^;]*;/gm, "");
+  // A chart that fails to draw would pass unjudged, so a missing one adds a faint mark.
+  const sentinel = `<script>if ([...document.querySelectorAll(".xfig:not([data-x=picks])")].some((f) => !f.querySelector(".xplot svg")))
+document.body.insertAdjacentHTML("beforeend", '<svg width="40" height="9"><line class="undrawn" x1="0" y1="4" x2="40" y2="4" stroke="#111111" stroke-width="3"/></svg>');</script>`;
+  const html = page
+    .replace(/<link[^>]*rel="stylesheet"[^>]*>/g, "")
+    .replace("</head>", () => `<style>${sheet}</style></head>`)
+    .replace("</body>", () => `${sentinel}</body>`);
+  const run = auditSite(html, "--verbose");
+  assert.match(run.stdout, /check-dark-theme: 1 pages/, run.stderr);
+  const marks = run.stderr.split("\n").filter((line) => line.includes("low mark contrast"));
+  assert.deepEqual(marks, []);
 });
