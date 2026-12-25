@@ -19,11 +19,11 @@ python3 -I scripts/thumbs/stock.py use OUT/<slug>/2.jpg <slug>   # records the s
 python3 -I scripts/thumbs/compose.py thumbs.json OUT --sheet sheet.png   # "art": the photo
 ```
 
-Both need Python with Pillow. `stock.py` searches Pexels first (free API key in
-`PEXELS_API_KEY`, or added by the machine's proxy), then Wikimedia Commons for CC0 and public
-domain photos. Without a Pexels key, shared cloud machines are often rate limited. Sources of
-the photos in use are in `credits.json`. The fonts in `fonts/` are under the SIL Open Font
-License (`fonts/LICENSES.txt`).
+Both need Python with Pillow. `stock.py` searches the
+[WordPress Photo Directory](https://wordpress.org/photos/) (all CC0) first, then Wikimedia
+Commons for CC0 and public domain photos. Neither needs a key. Sources of the photos in use
+are in `credits.json`. The fonts in `fonts/` are under the SIL Open Font License
+(`fonts/LICENSES.txt`).
 
 Look at every sheet and every finished thumbnail. Alt text starts "Photo:". Every hook,
 headline and number must already be true in the post.

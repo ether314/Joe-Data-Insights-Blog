@@ -16,7 +16,7 @@ This version has breaking changes — APIs, conventions, and file structure may 
 
 Every new or updated post gets a hero/thumbnail image built from the post's subject and one of its real figures. **Prefer a stock photo**; generate art only when no photo fits.
 
-1. Find photos with `scripts/thumbs/stock.py` (Pexels, then Wikimedia Commons), look at the sheet, and record the one you use. Then put the hook and figure on it with `scripts/thumbs/compose.py`. See `scripts/thumbs/README.md`.
+1. Find photos with `scripts/thumbs/stock.py` (WordPress Photo Directory, then Wikimedia Commons), look at the sheet, and record the one you use. Then put the hook and figure on it with `scripts/thumbs/compose.py`. See `scripts/thumbs/README.md`.
 2. Pick a subject, not an event: no identifiable person, brand logo, or photo that could be read as showing the story's own event. Never hand-code an SVG placeholder or skip the image.
 3. Save the finished 16:9 image to `public/images/thumbs/{slug}.jpg`.
 4. Wire it in (`imageUrl`, or an override in `src/data/clickbait/`) and write an `imageAlt` that starts "Photo:" and describes the picture and its figure ("Illustration:" for generated art).
