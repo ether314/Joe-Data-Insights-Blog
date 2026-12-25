@@ -1,7 +1,8 @@
 import fs from "fs";
+import { canvasPath } from "./lib/canvas-path.mjs";
 
 const src = fs.readFileSync(
-  "C:/Users/ether/.cursor/projects/empty-window/canvases/us-investing-referral-programs.canvas.tsx",
+  canvasPath("us-investing-referral-programs.canvas.tsx"),
   "utf8",
 );
 const m = src.match(/const PROGRAMS: ReferralProgram\[\] = \[([\s\S]*?)\];\n\nconst CATEGORIES/);

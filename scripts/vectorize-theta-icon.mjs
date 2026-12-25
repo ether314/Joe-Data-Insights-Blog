@@ -1,9 +1,13 @@
 import fs from "node:fs";
+import os from "node:os";
 import path from "node:path";
 import ImageTracer from "imagetracerjs";
 import sharp from "sharp";
 
-const input = "C:/Users/ether/OneDrive/Desktop/theta-scribe-icon.png";
+const input =
+  process.argv[2] ||
+  process.env.THETA_ICON_SOURCE ||
+  path.join(os.homedir(), "OneDrive", "Desktop", "theta-scribe-icon.png");
 const outputSvg = path.resolve("public/images/theta-scribe-icon.svg");
 const outputPng = path.resolve("public/images/theta-scribe-icon.png");
 
