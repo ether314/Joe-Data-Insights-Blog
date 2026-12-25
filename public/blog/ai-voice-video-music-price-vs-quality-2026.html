@@ -269,8 +269,8 @@
       var boxes = taken.slice(), out = [];
       cand.forEach(function (p) {
         var texts = [fit(p.name, 26) + ' ' + money(p.x)];
-        // a narrow plot has less room: a short name alone beats no label
-        if (nar) texts.push(fit(p.name, 16), fit(p.name, 10));
+        // a narrow plot has less room: a short name alone beats no label, if the cut name still means one model
+        if (nar) [16, 10].forEach(function (n) { if (p.name.length <= n || pts.filter(function (q) { return q.name.indexOf(p.name.slice(0, n - 1)) === 0; }).length === 1) texts.push(fit(p.name, n)); });
         for (var i = 0; i < offs.length * texts.length; i++) {
           var txt = texts[Math.floor(i / offs.length)], w = txt.length * 6.15, o = offs[i % offs.length], x0 = o[2] === 'start' ? p.px + o[0] : o[2] === 'end' ? p.px + o[0] - w : p.px + o[0] - w / 2, x1 = x0 + w, y0 = p.py + o[1] - 10, y1 = p.py + o[1] + 3;
           if (x0 < L + 2 || x1 > W - R - 2 || y0 < T || y1 > T + ph - 2) continue;

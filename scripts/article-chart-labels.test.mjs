@@ -126,6 +126,12 @@ function readability(only) {
             problems.add(`${name}: "${words}" is cut off`);
           }
         }
+        // a cut name must still belong to only one of the models on the chart
+        const names = [...svg.querySelectorAll("circle.hit")].map((c) => c.getAttribute("aria-label").split(", score ")[0]);
+        for (const label of svg.querySelectorAll("text.lbl")) {
+          const [cut, rest] = label.textContent.split("…");
+          if (rest === "" && names.filter((n) => n.startsWith(cut)).length > 1) problems.add(`${name}: "${label.textContent}" could be more than one model`);
+        }
         texts.forEach((one, n) => {
           for (const other of texts.slice(n + 1)) {
             const across = Math.min(one.b.right, other.b.right) - Math.max(one.b.left, other.b.left);
