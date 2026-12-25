@@ -210,7 +210,6 @@
     var ld = cfg.leader;
     if (ld && ld.lo != null) {
       svg.appendChild(s('rect', { x: L, y: Y(ld.hi), width: pw, height: Math.max(1, Y(ld.lo) - Y(ld.hi)), fill: C.cyanL, 'fill-opacity': '.13' }));
-      svg.appendChild(s('text', { x: L + 6, y: Y(ld.hi) + 14, 'font-size': 11, fill: C.cyan, 'font-weight': 600 }, "Leader's 95% interval (" + Math.round(ld.lo) + ' to ' + Math.round(ld.hi) + ')'));
     }
     for (var t = Math.ceil(ylo / tickStep) * tickStep; t <= yhi + 1e-9; t += tickStep) {
       svg.appendChild(s('line', { x1: L, x2: L + pw, y1: Y(t), y2: Y(t), stroke: '#e2e8f0', 'aria-hidden': 'true' }));
@@ -236,6 +235,22 @@
     // labels: leader, frontier, tied; greedy placement avoiding other labels and dots
     var cand = pts.slice().sort(function (a, b) { return (b.lead ? 1 : 0) - (a.lead ? 1 : 0) || (b.fr ? 1 : 0) - (a.fr ? 1 : 0) || (b.tied ? 1 : 0) - (a.tied ? 1 : 0) || b.y - a.y; }).filter(function (p) { return p.lead || p.fr || p.tied; }).slice(0, 10);
     var boxes = [], offs = [[10, -9, 'start'], [-10, -9, 'end'], [10, 17, 'start'], [-10, 17, 'end'], [0, -16, 'middle'], [0, 25, 'middle']];
+    // the interval caption takes the first spot in or beside its band that no point or error bar crosses (else the least crossed); point labels then keep off it
+    if (ld && ld.lo != null) {
+      var ct = "Leader's 95% interval (" + Math.round(ld.lo) + ' to ' + Math.round(ld.hi) + ')', cw = ct.length * 6.15, best = null;
+      [Y(ld.hi) + 14, Y(ld.hi) - 5, Y(ld.lo) + 14].forEach(function (y) {
+        [[L + 6, 'start', 0], [L + pw - 6, 'end', cw], [L + pw / 2, 'middle', cw / 2]].forEach(function (a) {
+          var x0 = a[0] - a[2], x1 = x0 + cw, y0 = y - 10, y1 = y + 3;
+          if (y0 < 2 || y1 > T + ph - 2) return;
+          var n = pts.filter(function (q) {
+            var dx = q.px - Math.max(x0, Math.min(q.px, x1)), dy = q.py - Math.max(y0, Math.min(q.py, y1)), r = q.fr ? 9.5 : q.tied ? 6.5 : 5;
+            return dx * dx + dy * dy < r * r || (q.tied && q.lo != null && q.px + 3 > x0 && q.px - 3 < x1 && Y(q.hi) < y1 && Y(q.lo) > y0);
+          }).length;
+          if (!best || n < best.n) best = { n: n, x: a[0], y: y, anchor: a[1], box: [x0, y0, x1, y1] };
+        });
+      });
+      boxes.push(best.box); svg.appendChild(s('text', { x: best.x, y: best.y, 'font-size': 11, fill: C.cyan, 'text-anchor': best.anchor, 'font-weight': 600 }, ct));
+    }
     cand.forEach(function (p) {
       var txt = (p.name.length > 26 ? p.name.slice(0, 25) + '…' : p.name) + ' ' + money(p.x), w = txt.length * 6.15;
       for (var i = 0; i < offs.length; i++) {
