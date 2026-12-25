@@ -6,8 +6,10 @@
  * headline or thumbnail overrides (src/data/clickbait/) that are wrong or not shown.
  * Warns on: Markdown that reached an article page as plain text (a guess, so it never fails).
  */
+import { execFileSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 import { checkBuiltOverrides } from "./thumbs/overrides.mjs";
 
 const out = path.join(process.cwd(), "out");
@@ -79,5 +81,8 @@ for (const [image, page] of missingImages) console.error(`  missing preview imag
 const badOverrides = checkBuiltOverrides(process.cwd());
 for (const problem of badOverrides) console.error(`  headline override: ${problem}`);
 for (const page of opsPages) console.error(`  internal ops page published: ${page}`);
+
+// The dark chart skin (src/app/charts.css) is checked here too, so a later edit cannot drop it unnoticed.
+execFileSync(process.execPath, [fileURLToPath(new URL("./chart-skin.test.mjs", import.meta.url))], { stdio: "inherit" });
 
 if (badLinks.size || badRedirects.length || missingImages.size || opsPages.length || badOverrides.length) process.exit(1);
