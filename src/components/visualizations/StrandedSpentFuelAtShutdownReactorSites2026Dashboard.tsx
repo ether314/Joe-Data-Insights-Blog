@@ -460,17 +460,19 @@ export function StrandedSpentFuelAtShutdownReactorSites2026Dashboard() {
               <XAxis dataKey="year" tick={{ fontSize: 11 }} />
               <YAxis yAxisId="cum" tick={{ fontSize: 11 }} />
               <YAxis
-                yAxisId="add"
+                yAxisId="sites"
                 orientation="right"
                 tick={{ fontSize: 11 }}
+                allowDecimals={false}
               />
+              <YAxis yAxisId="add" hide width={0} domain={[0, "dataMax"]} />
               <Tooltip />
               <Legend />
               <Area
                 yAxisId="cum"
                 type="monotone"
                 dataKey="cumulativeMtu"
-                name="Cumulative MTU"
+                name="Cumulative MTU (left axis)"
                 fill={COLORS.cum}
                 fillOpacity={0.22}
                 stroke={COLORS.cum}
@@ -479,15 +481,15 @@ export function StrandedSpentFuelAtShutdownReactorSites2026Dashboard() {
               <Bar
                 yAxisId="add"
                 dataKey="mtuAdded"
-                name="MTU added that year"
+                name="MTU added that year (bars, own scale)"
                 fill={COLORS.teal}
                 opacity={0.85}
               />
               <Line
-                yAxisId="cum"
+                yAxisId="sites"
                 type="monotone"
                 dataKey="cumulativeSites"
-                name="Cumulative sites"
+                name="Cumulative sites (right axis)"
                 stroke={COLORS.navy}
                 strokeWidth={2}
                 dot={false}
