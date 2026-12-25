@@ -285,8 +285,10 @@
     // the interval caption takes the first spot in or beside its band that is clear of points, error bars and point labels (else the least crowded); labels then keep off it
     var taken = [];
     if (ld && ld.lo != null) {
-      var ct = "Leader's 95% interval (" + Math.round(ld.lo) + ' to ' + Math.round(ld.hi) + ')', cw = ct.length * 6.15, best = null, free = place([]);
-      [Y(ld.hi) + 14, Y(ld.lo) - 5, Y(ld.hi) - 5, Y(ld.lo) + 14].forEach(function (y) {
+      var ct = "Leader's 95% interval (" + Math.round(ld.lo) + ' to ' + Math.round(ld.hi) + ')', cw = ct.length * (nar ? 5.3 : 6.15), best = null, free = place([]);
+      var rowsY = [Y(ld.hi) + 14, Y(ld.lo) - 5, Y(ld.hi) - 5, Y(ld.lo) + 14];
+      if (nar) rowsY = rowsY.concat([Y(ld.hi) - 22, Y(ld.lo) + 30, Y(ld.hi) + 30, Y(ld.lo) - 22]);
+      rowsY.forEach(function (y) {
         [[0, 'start'], [1, 'end'], [0.5, 'middle'], [0.25, 'middle'], [0.75, 'middle']].forEach(function (a) {
           var half = a[1] === 'middle' ? cw / 2 : a[1] === 'end' ? cw : 0, x = L + 6 + a[0] * (pw - 12), x0 = x - half, x1 = x0 + cw, y0 = y - 12, y1 = y + 5;
           if (y0 < (nar ? T - 4 : 0) || y1 > T + ph || (nar && (x0 < L + 2 || x1 > W - 2))) return;
@@ -294,7 +296,7 @@
           var n = 10 * pts.filter(function (q) {
             var dx = q.px - Math.max(x0, Math.min(q.px, x1)), dy = q.py - Math.max(y0, Math.min(q.py, y1)), r = q.fr ? 9.5 : q.tied ? 6.5 : 5;
             return dx * dx + dy * dy < r * r || (q.tied && q.lo != null && q.px + 3 > x0 && q.px - 3 < x1 && Y(q.hi) < y1 && Y(q.lo) > y0);
-          }).length + free.filter(function (l) { return crosses(x0, y0, x1, y1, l.box); }).length;
+          }).length + free.filter(function (l) { return crosses(x0, y0, x1, y1, l.box); }).reduce(function (t, l) { return t + (nar && l.p.lead ? 10 : 1); }, 0);
           if (!best || n < best.n) best = { n: n, x: x, y: y, anchor: a[1], box: [x0, y0, x1, y1] };
         });
       });
@@ -429,7 +431,7 @@
         if (sc) wrap.appendChild(sc); else wrap.appendChild(none('No priced models on this board.'));
         // ranking: every model on the board
         var W = ctx.w, nar = ctx.narrow, head = 'Quality ranking of every model on this board', heads = nar ? wrapText(head, W - 16, 6.6) : [head];
-        var rh = nar ? 40 : 24, T0 = nar ? 23 + heads.length * 15 : 38, Lm = nar ? 16 : 170, bw = nar ? W - 32 : 300, Hh = T0 + rh * rows.length + 14;
+        var rh = nar ? 40 : 24, T0 = nar ? 23 + heads.length * 15 : 42, Lm = nar ? 16 : 170, bw = nar ? W - 32 : 300, Hh = T0 + rh * rows.length + 14;
         var lo = Math.min.apply(null, rows.map(function (r) { return r[2]; })), hi = Math.max.apply(null, rows.map(function (r) { return r[2]; })), x0 = Math.floor((lo - 15) / 50) * 50, x1 = Math.ceil((hi + 15) / 50) * 50;
         var XX = function (v) { return Lm + (v - x0) / (x1 - x0) * bw; };
         var svg = s('svg', { viewBox: '0 0 ' + W + ' ' + Hh, role: 'group', 'aria-label': 'Quality ranking of every model on this board', style: 'width:100%;height:auto;display:block;margin-top:.25rem' });
@@ -599,7 +601,7 @@
       var W = ctx.w, nar = ctx.narrow, head = 'Rank correlation on shared models (1 = same order)', heads = nar ? wrapText(head, W - 16, 6.6) : [head];
       var labels = rows.map(function (a) { return nar ? wrapText(a[0], W - 16, 6.2) : [a[0].length > 52 ? a[0].slice(0, 51) + '…' : a[0]]; });
       var heights = labels.map(function (l) { return nar ? 24 + l.length * 14 : 28; });
-      var T0 = nar ? 23 + heads.length * 15 : 30, Lm = nar ? 16 : 330, pw = W - Lm - (nar ? 86 : 70), XX = function (v) { return Lm + Math.max(0, v) * pw; };
+      var T0 = nar ? 23 + heads.length * 15 : 42, Lm = nar ? 16 : 330, pw = W - Lm - (nar ? 86 : 70), XX = function (v) { return Lm + Math.max(0, v) * pw; };
       var bottom = heights.reduce(function (t, x) { return t + x; }, T0), Hh = bottom + 12;
       var svg = s('svg', { viewBox: '0 0 ' + W + ' ' + Hh, role: 'group', 'aria-label': 'Do the quality benchmarks agree?', style: 'width:100%;height:auto;display:block' });
       svg.appendChild(s('rect', { width: W, height: Hh, fill: '#fff' }));
