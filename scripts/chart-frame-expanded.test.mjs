@@ -81,9 +81,11 @@ async function main() {
       return {
         box: Math.round(container.parentElement.getBoundingClientRect().height),
         svg: Math.round(surface?.getBoundingClientRect().height ?? 0),
+        attrs: surface ? `${surface.getAttribute("width")}x${surface.getAttribute("height")}` : "none",
+        container: Math.round(container.getBoundingClientRect().height),
       };
     });
-    if (fill.svg < fill.box - 8) fail(`chart svg ${fill.svg}px does not fill its ${fill.box}px box`);
+    if (fill.svg < fill.box - 8) fail(`chart svg ${fill.svg}px (attrs ${fill.attrs}, container ${fill.container}px) does not fill its ${fill.box}px box`);
     ok(`chart svg fills its box (${fill.svg}px of ${fill.box}px)`);
 
     await page.setViewportSize({ width: 390, height: 844 });
