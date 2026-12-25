@@ -57,10 +57,16 @@ try {
     assert.equal(await when(), "December 2025");
     await page.getByText("every month of 2023", { exact: false }).waitFor();
     assert.equal(await page.getByTestId("ring").count(), 1);
+    // The site's dark theme redraws white chart strokes; this chart opts out, so its marks stay white.
+    const stroke = (id) => page.getByTestId(id).evaluate((el) => getComputedStyle(el).stroke);
+    assert.equal(await stroke("ring"), "rgb(255, 255, 255)");
 
     await page.getByRole("button", { name: "Seasonal cycle" }).click();
     const points = await page.getByTestId("season-year").getAttribute("points");
     assert.equal(points.trim().split(" ").length, 12);
+    assert.equal(await stroke("season-year"), "rgb(255, 255, 255)");
+    const pressed = page.getByRole("button", { name: "Seasonal cycle", pressed: true });
+    assert.equal(await pressed.evaluate((el) => getComputedStyle(el).backgroundColor), "rgb(255, 255, 255)");
     await slider.fill("815");
     assert.equal((await page.getByTestId("season-year").getAttribute("points")).trim().split(" ").length, 2);
 
