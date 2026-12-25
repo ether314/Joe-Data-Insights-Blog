@@ -1,10 +1,8 @@
+import { DeskStandardsBand } from "@/components/DeskStandardsBand";
 import { Hero } from "@/components/Hero";
-import { EditorialStandardsStrip } from "@/components/EditorialStandardsStrip";
 import { ExploreCategoriesSection } from "@/components/ExploreCategoriesSection";
 import { LatestPostsSection } from "@/components/LatestPostsSection";
 import { PostCard } from "@/components/PostCard";
-import { PublishScopeSection } from "@/components/PublishScopeSection";
-import { StartHereSection } from "@/components/StartHereSection";
 import {
   getAllPosts,
   getFeaturedPosts,
@@ -20,9 +18,11 @@ export default async function HomePage() {
     getPostsGroupedByCategory(),
   ]);
 
-  const categoryCounts = Object.fromEntries(
-    CATEGORIES.map((cat) => [cat, grouped[cat]?.length ?? 0]),
-  );
+  const desks = CATEGORIES.map((category) => {
+    const posts = grouped[category] ?? [];
+    const latest = posts[0] && { slug: posts[0].slug, title: posts[0].title };
+    return { category, count: posts.length, latest };
+  });
 
   return (
     <>
@@ -60,11 +60,9 @@ export default async function HomePage() {
         archiveLabel="Open the full archive"
       />
 
-      <ExploreCategoriesSection counts={categoryCounts} />
+      <ExploreCategoriesSection desks={desks} />
 
-      <StartHereSection />
-      <EditorialStandardsStrip />
-      <PublishScopeSection />
+      <DeskStandardsBand />
     </>
   );
 }

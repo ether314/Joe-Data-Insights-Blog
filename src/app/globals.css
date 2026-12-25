@@ -841,6 +841,140 @@ html .tfig svg .hit.row:is(:hover, :focus, .act) .rowbg {
   fill: var(--surface-3);
 }
 
+/*
+ * Home topic map. One column, then two and three, with a bar for each desk's
+ * share. From 1280px the rows become a map: a row's height follows its total
+ * weight and a tile's width its own, so area follows story count.
+ */
+.topic-map {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.topic-map-row {
+  display: contents;
+}
+
+.desk-tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 0.875rem;
+  border: 1px solid color-mix(in srgb, var(--desk) 35%, transparent);
+  border-top: 3px solid var(--desk);
+  border-radius: 1rem;
+  background: linear-gradient(160deg, color-mix(in srgb, var(--desk) 14%, var(--surface-1)), var(--surface-1) 75%);
+  transition:
+    border-color var(--motion-base) var(--motion-ease),
+    box-shadow var(--motion-base) var(--motion-ease);
+}
+
+.desk-tile:hover {
+  border-color: var(--desk);
+  box-shadow: 0 0 28px color-mix(in srgb, var(--desk) 25%, transparent);
+}
+
+.desk-count {
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  color: var(--desk);
+}
+
+/* The desk link covers its tile; the headline link sits above it. */
+.desk-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 1rem;
+}
+
+.desk-link:focus-visible {
+  outline: none;
+}
+
+.desk-link:focus-visible::after {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.desk-headline {
+  position: relative;
+  z-index: 1;
+  margin-top: auto;
+  font-size: 0.875rem;
+  line-height: 1.4;
+  color: var(--text);
+  overflow-wrap: break-word;
+}
+
+.desk-headline:hover {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.desk-share {
+  display: block;
+  height: 4px;
+  margin: 0.5rem 0 0.625rem;
+  border-radius: 9999px;
+  background: var(--surface-3);
+}
+
+.desk-share > span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--desk);
+}
+
+@media (min-width: 640px) {
+  .topic-map {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .topic-map {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1280px) {
+  .topic-map {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .topic-map-row {
+    display: flex;
+    gap: 0.75rem;
+    min-height: calc(var(--row-weight) * 2.8px);
+  }
+
+  .desk-tile {
+    flex: var(--weight) 1 0%;
+  }
+
+  .desk-share {
+    display: none;
+  }
+
+  .topic-map-row:first-child .desk-count {
+    font-size: 3.5rem;
+  }
+
+  .topic-map-row:first-child .desk-headline {
+    font-family: var(--font-serif);
+    font-size: 1.375rem;
+    font-weight: 700;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
