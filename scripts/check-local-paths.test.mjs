@@ -189,3 +189,30 @@ test("agent logs, job state and the Firebase home are not tracked", () => {
   });
   assert.equal(tracked.split("\n").filter(Boolean).length, 0);
 });
+
+test("scratch files at the repo root are ignored", (t) => {
+  const dir = tempDir(t);
+  execFileSync("git", ["init", "-q"], { cwd: dir });
+  fs.copyFileSync(path.join(repo, ".gitignore"), path.join(dir, ".gitignore"));
+  for (const file of ["tmp-export.csv", "tmp-login.sh", "tmp-home/config.json"]) {
+    const ignored = spawnSync("git", ["check-ignore", "-q", file], { cwd: dir });
+    assert.equal(ignored.status, 0, `${file} is not ignored`);
+  }
+});
+
+test("no tmp- scratch file is tracked under artifacts/ or at the repo root", () => {
+  // An exported tree (no .git) holds tracked files only.
+  const tracked = fs.existsSync(path.join(repo, ".git"))
+    ? execFileSync("git", ["ls-files", "-z"], { cwd: repo, encoding: "utf8", maxBuffer: 64 * 1024 * 1024 }).split("\0")
+    : [
+        ...fs.readdirSync(repo),
+        ...fs
+          .readdirSync(path.join(repo, "artifacts"), { recursive: true, withFileTypes: true })
+          .filter((entry) => !entry.isDirectory())
+          .map((entry) => path.relative(repo, path.join(entry.parentPath, entry.name)).split(path.sep).join("/")),
+      ];
+  const scratch = tracked.filter(
+    (file) => file.startsWith("tmp-") || (file.startsWith("artifacts/") && path.basename(file).startsWith("tmp-")),
+  );
+  assert.deepEqual(scratch, []);
+});
