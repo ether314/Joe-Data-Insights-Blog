@@ -249,7 +249,7 @@
           if (!best || n < best.n) best = { n: n, x: a[0], y: y, anchor: a[1], box: [x0, y0, x1, y1] };
         });
       });
-      boxes.push(best.box); svg.appendChild(s('text', { x: best.x, y: best.y, 'font-size': 11, fill: C.cyan, 'text-anchor': best.anchor, 'font-weight': 600 }, ct));
+      boxes.push([best.box[0], best.box[1] - 2, best.box[2], best.box[3] + 2]); svg.appendChild(s('text', { x: best.x, y: best.y, 'font-size': 11, fill: C.cyan, 'text-anchor': best.anchor, 'font-weight': 600 }, ct));
     }
     cand.forEach(function (p) {
       var txt = (p.name.length > 26 ? p.name.slice(0, 25) + '…' : p.name) + ' ' + money(p.x), w = txt.length * 6.15;
