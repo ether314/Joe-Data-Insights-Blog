@@ -33,7 +33,7 @@ function place(eruption: Eruption, width: number) {
   return {
     x: ((((eruption.lon - MAP.west) % 360) + 360) % 360) * scale,
     y: (MAP.north - eruption.lat) * scale,
-    r: radius(eruption.vei ?? 1) * Math.min(1.3, Math.max(0.55, width / 900)),
+    r: radius(eruption.vei ?? 1) * Math.min(1.3, Math.max(0.42, width / 900)),
   };
 }
 
@@ -77,11 +77,11 @@ function draw(canvas: HTMLCanvasElement, width: number, eruptions: Eruption[], s
   // Small first, so the giants are never buried.
   const ordered = [...eruptions].sort((a, b) => (a.vei ?? -1) - (b.vei ?? -1));
   context.globalCompositeOperation = "lighter";
-  context.globalAlpha = 0.55;
+  context.globalAlpha = 0.35;
   for (const eruption of ordered) {
     if (eruption.vei === null) continue;
     const { x, y, r } = place(eruption, width);
-    const glow = r * 3;
+    const glow = r * 2.4;
     context.drawImage(isGiant(eruption) ? sprites.giant : sprites.other, x - glow, y - glow, 2 * glow, 2 * glow);
   }
   context.globalCompositeOperation = "source-over";
