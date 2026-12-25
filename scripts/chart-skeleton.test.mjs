@@ -19,10 +19,10 @@ function render() {
   const { outputText } = ts.transpileModule(read("src/components/ChartSkeleton.tsx"), {
     compilerOptions: { module: ts.ModuleKind.CommonJS, jsx: ts.JsxEmit.ReactJSX, target: ts.ScriptTarget.ES2022 },
   });
-  const module = { exports: {} };
-  new Function("require", "module", "exports", outputText)(require, module, module.exports);
+  const loaded = { exports: {} };
+  new Function("require", "module", "exports", outputText)(require, loaded, loaded.exports);
   const { createElement } = require("react");
-  return require("react-dom/server").renderToStaticMarkup(createElement(module.exports.ChartSkeleton));
+  return require("react-dom/server").renderToStaticMarkup(createElement(loaded.exports.ChartSkeleton));
 }
 
 test("the skeleton reserves a chart's height on a themed surface", () => {
