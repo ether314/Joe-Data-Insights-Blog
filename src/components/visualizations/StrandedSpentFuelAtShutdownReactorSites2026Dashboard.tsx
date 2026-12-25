@@ -465,7 +465,7 @@ export function StrandedSpentFuelAtShutdownReactorSites2026Dashboard() {
                 tick={{ fontSize: 11 }}
                 allowDecimals={false}
               />
-              <YAxis yAxisId="add" hide domain={[0, "dataMax"]} />
+              <YAxis yAxisId="add" hide width={0} domain={[0, "dataMax"]} />
               <Tooltip />
               <Legend />
               <Area
