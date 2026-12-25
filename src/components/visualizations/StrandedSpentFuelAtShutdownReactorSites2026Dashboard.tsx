@@ -452,27 +452,12 @@ export function StrandedSpentFuelAtShutdownReactorSites2026Dashboard() {
             >
               <CartesianGrid stroke={COLORS.grid} strokeDasharray="3 3" />
               <XAxis dataKey="year" tick={{ fontSize: 11 }} />
-              <YAxis
-                yAxisId="cum"
-                tick={{ fontSize: 11 }}
-                label={{
-                  value: "MTU",
-                  angle: -90,
-                  position: "insideLeft",
-                  fontSize: 11,
-                }}
-              />
+              <YAxis yAxisId="cum" tick={{ fontSize: 11 }} />
               <YAxis
                 yAxisId="sites"
                 orientation="right"
                 tick={{ fontSize: 11 }}
                 allowDecimals={false}
-                label={{
-                  value: "Cumulative sites",
-                  angle: 90,
-                  position: "insideRight",
-                  fontSize: 11,
-                }}
               />
               <YAxis yAxisId="add" hide domain={[0, "dataMax"]} />
               <Tooltip />
@@ -481,7 +466,7 @@ export function StrandedSpentFuelAtShutdownReactorSites2026Dashboard() {
                 yAxisId="cum"
                 type="monotone"
                 dataKey="cumulativeMtu"
-                name="Cumulative MTU"
+                name="Cumulative MTU (left axis)"
                 fill={COLORS.cum}
                 fillOpacity={0.22}
                 stroke={COLORS.cum}
@@ -498,7 +483,7 @@ export function StrandedSpentFuelAtShutdownReactorSites2026Dashboard() {
                 yAxisId="sites"
                 type="monotone"
                 dataKey="cumulativeSites"
-                name="Cumulative sites"
+                name="Cumulative sites (right axis)"
                 stroke={COLORS.navy}
                 strokeWidth={2}
                 dot={false}
