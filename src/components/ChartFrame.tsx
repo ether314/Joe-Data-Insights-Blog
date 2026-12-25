@@ -1,6 +1,9 @@
 "use client";
 
-import { useRef, useState, type ReactNode, type SyntheticEvent } from "react";
+import { useEffect, useRef, useState, type ReactNode, type SyntheticEvent } from "react";
+
+/** The shortest chart worth fitting to the first screen (320px) plus the gap under it. */
+const MIN_CHART_PX = 332;
 
 /**
  * The frame around an article's figure. "Expand" turns the same <dialog> modal, so the chart
@@ -12,6 +15,37 @@ export function ChartFrame({ label, children }: { label: string; children: React
   const dialogRef = useRef<HTMLDialogElement>(null);
   const buttonRef = useRef<HTMLButtonElement>(null);
   const [expanded, setExpanded] = useState(false);
+
+  // In the expanded view, tell each chart box how far down the screen it starts, so that it can end
+  // above the bottom edge. A box that starts too low for that keeps the CSS default and is scrolled to.
+  useEffect(() => {
+    const dialog = dialogRef.current;
+    if (!expanded || !dialog) return;
+    const boxes = () => dialog.querySelectorAll<HTMLElement>("div:has(> .recharts-responsive-container)");
+    let frame = 0;
+    function fit() {
+      frame = 0;
+      for (const box of boxes()) {
+        const top = Math.round(box.getBoundingClientRect().top - dialog!.getBoundingClientRect().top + dialog!.scrollTop);
+        if (dialog!.clientHeight - top >= MIN_CHART_PX) box.style.setProperty("--chart-top", `${top}px`);
+        else box.style.removeProperty("--chart-top");
+      }
+    }
+    const schedule = () => {
+      frame ||= requestAnimationFrame(fit);
+    };
+    // A dashboard's tabs and filters swap charts in and out.
+    const observer = new MutationObserver(schedule);
+    observer.observe(dialog, { childList: true, subtree: true });
+    window.addEventListener("resize", schedule);
+    schedule();
+    return () => {
+      cancelAnimationFrame(frame);
+      observer.disconnect();
+      window.removeEventListener("resize", schedule);
+      for (const box of boxes()) box.style.removeProperty("--chart-top");
+    };
+  }, [expanded]);
 
   function toggle() {
     const dialog = dialogRef.current;
