@@ -148,9 +148,15 @@ function maskCodeSpans(text: string): string {
   return text.replace(/`[^`\n]+`/g, (span) => "\u0000".repeat(span.length));
 }
 
-/** Same-length copy with each link target blanked out (the label stays), so `*`, `_` or `**` in a URL cannot pair up. */
+/**
+ * Same-length copy with the target of each real `[label](target)` link blanked out (the label stays), so `*`, `_`
+ * or `**` in a URL cannot pair up. A `](` with no matching label, as in prose, is left alone.
+ */
 function maskLinkTargets(text: string): string {
-  return text.replace(/\]\(([^)]+)\)/g, (_match, target: string) => `](${"\u0000".repeat(target.length)})`);
+  return text.replace(
+    /(\[[^\]]+\]\()([^)]+)(\))/g,
+    (_match, open: string, target: string, close: string) => `${open}${"\u0000".repeat(target.length)}${close}`,
+  );
 }
 
 /** The text with code spans and link targets blanked: the copy that emphasis and bold delimiters are searched in. */

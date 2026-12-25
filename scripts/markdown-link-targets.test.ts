@@ -21,6 +21,11 @@ assert.ok(bold.includes(">docs</a> now</strong>"), bold);
 const wrapped = html(renderInlineMarkdown("[*b*](https://x.com/c) and *d*"));
 assert.ok(wrapped.includes("<em>b</em></a> and <em>d</em>"), wrapped);
 
+// A stray "](" with no opening label is prose: its emphasis still renders, as it does on base.
+const stray = html(renderInlineMarkdown("Smith](2020 *Nature* study)"));
+assert.ok(stray.includes("<em>Nature</em>"), stray);
+assert.ok(!stray.includes("*"), stray);
+
 // Code spans still stay literal, and emphasis outside them still renders.
 const code = html(renderInlineMarkdown("`a*b` and *x*"));
 assert.ok(code.includes("<code>a*b</code>"), code);
