@@ -1022,10 +1022,6 @@ body.adsense-thin-page .google-auto-placed {
   background: var(--chart-muted) !important;
 }
 
-.site-viz-frame .recharts-line-curve {
-  filter: drop-shadow(0 0 5px rgb(148 197 255 / 0.3));
-}
-
 /* Recharts draws these with inline styles, hence !important. */
 .recharts-default-tooltip {
   background-color: var(--surface-3) !important;
