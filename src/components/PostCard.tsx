@@ -1,40 +1,60 @@
+import type { CSSProperties } from "react";
 import Link from "@/components/Link";
 import type { PostCardData } from "@/types/post";
+import { CATEGORY_THEMES } from "@/lib/category-themes";
 import { formatPostDate } from "@/lib/utils";
 import { PostImage } from "./PostImage";
 
 interface PostCardProps {
   post: PostCardData;
   variant?: "default" | "compact" | "featured";
+  /** The large card of the featured row: bigger headline, and the excerpt. */
+  lead?: boolean;
 }
 
-export function PostCard({ post, variant = "default" }: PostCardProps) {
+export function PostCard({ post, variant = "default", lead = false }: PostCardProps) {
+  const accent = CATEGORY_THEMES[post.category].accent;
+  const style = { "--card-accent": accent } as CSSProperties;
+
   if (variant === "featured") {
     return (
       <Link
         href={`/blog/${post.slug}`}
-        className="group relative flex h-full min-h-[320px] flex-col overflow-hidden rounded-2xl bg-slate-900 shadow-xl transition hover:shadow-2xl hover:-translate-y-1"
+        className="story-card group flex h-full min-w-0 flex-col overflow-hidden rounded-2xl bg-white shadow-xl"
+        style={style}
       >
-        <div className="relative aspect-[16/10] flex-1 overflow-hidden">
+        <div className="post-art">
           <PostImage
             src={post.imageUrl}
             alt={post.imageAlt}
             fill
-            className="object-cover transition duration-500 group-hover:scale-105"
-            sizes="(max-width: 767px) calc(100vw - 42px), (max-width: 1279px) 33vw, 426px"
+            sizes={
+              lead
+                ? "(max-width: 1023px) calc(100vw - 42px), 66vw"
+                : "(max-width: 767px) calc(100vw - 42px), (max-width: 1023px) 50vw, 33vw"
+            }
             priority
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent" />
         </div>
-        <div className="absolute bottom-0 left-0 right-0 p-6">
-          <span className="mb-2 inline-block rounded-full bg-cyan-500/90 px-3 py-0.5 text-xs font-semibold uppercase tracking-wide text-[#0f1629]">
+        <div className={`flex flex-1 flex-col ${lead ? "p-5 sm:p-7" : "p-5"}`}>
+          <span className="mb-2 w-fit text-xs font-semibold uppercase tracking-widest" style={{ color: accent }}>
             {post.category}
           </span>
-          <h3 className="text-xl font-bold leading-snug text-white sm:text-2xl">
+          <h3
+            className={`font-serif font-bold leading-snug text-slate-900 group-hover:underline ${
+              lead ? "text-2xl lg:text-3xl" : "text-lg"
+            }`}
+          >
             {post.title}
           </h3>
-          <p className="mt-2 text-sm text-slate-300">{formatPostDate(post.publishedAt)}</p>
-          <p className="mt-1 text-xs font-medium text-slate-400">Theta Scribe</p>
+          {lead && (
+            <p className="mt-3 line-clamp-3 max-w-2xl text-sm leading-relaxed text-slate-600 sm:text-base">
+              {post.excerpt}
+            </p>
+          )}
+          <p className="mt-auto pt-3 text-xs font-medium text-slate-500">
+            Theta Scribe · {formatPostDate(post.publishedAt)}
+          </p>
         </div>
       </Link>
     );
@@ -44,16 +64,17 @@ export function PostCard({ post, variant = "default" }: PostCardProps) {
     return (
       <Link
         href={`/blog/${post.slug}`}
-        className="group flex gap-4 border-b border-slate-100 py-4 transition hover:bg-slate-50"
+        className="group flex items-start gap-4 border-b border-slate-100 py-4 transition hover:bg-slate-50"
+        style={style}
       >
-        <div className="relative h-16 w-24 shrink-0 overflow-hidden rounded-lg">
-          <PostImage src={post.imageUrl} alt={post.imageAlt} fill className="object-cover" sizes="96px" />
+        <div className="post-art w-28 shrink-0 rounded-lg">
+          <PostImage src={post.imageUrl} alt={post.imageAlt} fill sizes="112px" />
         </div>
         <div className="min-w-0 flex-1">
-          <span className="text-xs font-medium uppercase tracking-wide text-cyan-700">
+          <span className="text-xs font-medium uppercase tracking-wide" style={{ color: accent }}>
             {post.category}
           </span>
-          <h3 className="mt-0.5 line-clamp-2 text-sm font-semibold text-slate-900 group-hover:text-cyan-700">
+          <h3 className="mt-0.5 font-serif text-sm font-semibold text-slate-900 group-hover:underline">
             {post.title}
           </h3>
           <p className="mt-1 text-xs text-slate-500">
@@ -67,22 +88,22 @@ export function PostCard({ post, variant = "default" }: PostCardProps) {
   return (
     <Link
       href={`/blog/${post.slug}`}
-      className="group flex flex-col overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm transition hover:border-cyan-200 hover:shadow-md"
+      className="story-card group flex min-w-0 flex-col overflow-hidden rounded-xl bg-white shadow-sm"
+      style={style}
     >
-      <div className="relative aspect-[16/10] overflow-hidden">
+      <div className="post-art">
         <PostImage
           src={post.imageUrl}
           alt={post.imageAlt}
           fill
-          className="object-cover transition duration-300 group-hover:scale-105"
           sizes="(max-width: 639px) calc(100vw - 42px), (max-width: 1023px) 50vw, (max-width: 1279px) 33vw, 424px"
         />
       </div>
       <div className="flex flex-1 flex-col p-5">
-        <span className="mb-2 w-fit text-xs font-semibold uppercase tracking-wide text-cyan-700">
+        <span className="mb-2 w-fit text-xs font-semibold uppercase tracking-wide" style={{ color: accent }}>
           {post.category}
         </span>
-        <h3 className="line-clamp-2 text-lg font-bold leading-snug text-slate-900 group-hover:text-cyan-800">
+        <h3 className="line-clamp-3 font-serif text-lg font-bold leading-snug text-slate-900 group-hover:underline">
           {post.title}
         </h3>
         <p className="mt-2 line-clamp-2 flex-1 text-sm leading-relaxed text-slate-600">
