@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { cellAlign, headingId, isPullNumber, plainText } from "./article";
+import { splitSourceEntry } from "./source-link.mjs";
 
 const LINK_PATTERN = /\[([^\]]+)\]\(([^)]+)\)/;
 const CITATION_LINE_RE = /^\[([^\]]+)\]:\s*(.+)$/;
@@ -80,12 +81,35 @@ function renderSourcesBlock(
     <section key={key} className="sources-block">
       {headingAnchor ? <h2 id={headingAnchor}>Sources</h2> : null}
       <ol>
-        {entries.map((entry, j) => (
-          <li key={j}>
-            <span className="source-tag">[{entry.tag}]</span>
-            {renderSourceEntryText(entry.text)}
-          </li>
-        ))}
+        {entries.map((entry, j) => {
+          const parts = splitSourceEntry(entry.text);
+          return (
+            <li
+              key={j}
+              className="mb-2 rounded-lg border border-current/15 px-3 py-2.5 leading-relaxed"
+            >
+              <span className="source-tag mr-2 inline-block rounded-full border border-current/30 px-2 py-0.5 text-xs font-semibold tracking-wide">
+                {entry.tag}
+              </span>
+              {parts.description ? (
+                <span className="block break-words">
+                  {renderSourceEntryText(parts.description)}
+                </span>
+              ) : null}
+              {parts.url ? (
+                <a
+                  href={parts.url}
+                  title={parts.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-1 inline-block max-w-full break-all text-xs font-semibold text-cyan-700 underline decoration-cyan-700/40 underline-offset-2 hover:text-cyan-900"
+                >
+                  {parts.label}
+                </a>
+              ) : null}
+            </li>
+          );
+        })}
       </ol>
     </section>
   );
