@@ -146,6 +146,33 @@ async function main() {
       .catch(() => fail(`search did not find ${oldest.slug}`));
     ok("search loads on focus and finds the oldest post");
 
+    // Enter right after typing opens the match for the text in the box, not the debounced one.
+    const newestRecord = searchIndex[0];
+    if (newestRecord.slug !== oldest.slug) {
+      await searchBox.fill(newestRecord.title);
+      await page
+        .locator(`[role="option"][href="/blog/${newestRecord.slug}"]`)
+        .waitFor({ timeout: 15_000 })
+        .catch(() => fail(`search did not find ${newestRecord.slug}`));
+      // Set the new text and send Enter inside one page task, with only microtasks
+      // between them, so the 150 ms debounce timer cannot fire in between. The
+      // box is then deterministically stale (query !== debounced) when Enter lands.
+      await searchBox.evaluate(async (input, title) => {
+        const setValue = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, "value").set;
+        setValue.call(input, title);
+        input.dispatchEvent(new Event("input", { bubbles: true }));
+        for (let i = 0; i < 10; i++) await Promise.resolve();
+        input.dispatchEvent(
+          new KeyboardEvent("keydown", { key: "Enter", bubbles: true, cancelable: true }),
+        );
+      }, oldest.title);
+      await page
+        .waitForURL(`**/blog/${oldest.slug}`, { timeout: 15_000 })
+        .catch(() => fail(`Enter after typing opened ${page.url()}, not ${oldest.slug}`));
+      ok("Enter opens the match for the current query, not the debounced one");
+      await page.goto(baseUrl, { waitUntil: "domcontentloaded", timeout: 90_000 });
+    }
+
     // --- Fullscreen/canvas post: viz present; prose when layout allows ---
     const fullscreenSlug = "commercial-aircraft-final-assembly-2025";
     await page.goto(`${baseUrl}/blog/${fullscreenSlug}`, {

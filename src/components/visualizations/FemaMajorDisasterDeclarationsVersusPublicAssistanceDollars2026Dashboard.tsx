@@ -220,29 +220,33 @@ export function FemaMajorDisasterDeclarationsVersusPublicAssistanceDollars2026Da
           onChange={setView}
         />
         <div className="flex flex-wrap items-center gap-3">
-          <label className="flex items-center gap-2 text-sm text-slate-700">
-            <input
-              type="checkbox"
-              checked={includeBio}
-              onChange={(e) => setIncludeBio(e.target.checked)}
-              className="rounded border-slate-300"
-            />
-            Include biological (COVID) DRs / PA
-          </label>
-          <label className="flex items-center gap-2 text-sm text-slate-700">
-            From FY
-            <select
-              value={fyMin}
-              onChange={(e) => setFyMin(Number(e.target.value))}
-              className="rounded-lg border border-slate-300 bg-white px-2 py-1 text-sm"
-            >
-              {[2015, 2016, 2017, 2018, 2019, 2020].map((y) => (
-                <option key={y} value={y}>
-                  {y}
-                </option>
-              ))}
-            </select>
-          </label>
+          {view !== "states" && view !== "spike" && (
+            <label className="flex items-center gap-2 text-sm text-slate-700">
+              <input
+                type="checkbox"
+                checked={includeBio}
+                onChange={(e) => setIncludeBio(e.target.checked)}
+                className="rounded border-slate-300"
+              />
+              Include biological (COVID) DRs / PA
+            </label>
+          )}
+          {view !== "states" && view !== "spike" && (
+            <label className="flex items-center gap-2 text-sm text-slate-700">
+              From FY
+              <select
+                value={fyMin}
+                onChange={(e) => setFyMin(Number(e.target.value))}
+                className="rounded-lg border border-slate-300 bg-white px-2 py-1 text-sm"
+              >
+                {[2015, 2016, 2017, 2018, 2019, 2020].map((y) => (
+                  <option key={y} value={y}>
+                    {y}
+                  </option>
+                ))}
+              </select>
+            </label>
+          )}
         </div>
       </div>
 

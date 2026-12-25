@@ -121,7 +121,7 @@ export function ContactForm() {
       </p>
       <button
         type="submit"
-        className="inline-flex items-center rounded-lg bg-[#0f1629] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-cyan-800"
+        className="inline-flex items-center rounded-lg bg-cyan-300 px-5 py-2.5 text-sm font-semibold text-slate-950 transition hover:bg-cyan-200"
       >
         Copy note and open contact profile
       </button>

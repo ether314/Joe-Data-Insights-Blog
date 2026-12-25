@@ -148,9 +148,9 @@ function SiteBubbleMap({
 
   return (
     <svg viewBox="0 0 100 56" className="h-auto w-full" role="img">
-      <rect width="100" height="56" fill="#f8fafc" rx="1" />
+      <rect width="100" height="56" fill="var(--surface-1)" rx="1" />
       {LAND_PATHS.map((d, i) => (
-        <path key={i} d={d} fill="#e2e8f0" stroke="#cbd5e1" strokeWidth="0.2" />
+        <path key={i} d={d} fill="var(--surface-4)" stroke="var(--line-strong)" strokeWidth="0.2" />
       ))}
       {sites.map((s) => {
         const { x, y } = project(s.lon, s.lat);

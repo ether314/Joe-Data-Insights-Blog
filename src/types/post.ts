@@ -199,7 +199,9 @@ export interface Post {
     | "us-foreign-aid-obligations-fy1946-fy2025"
     | "humanoid-robot-platforms-compared-2026"
     // Lane 2 charts are registered in components/visualizations/lane2/registry.tsx
-    | `l2-${string}`;
+    | `l2-${string}`
+    // Data story charts are registered in components/visualizations/stories/registry.tsx
+    | `story-${string}`;
   /** Canvas-style posts: viz is the page body, minimal prose */
   layout?: "default" | "canvas" | "fullscreen";
   tags?: string[];

@@ -1,14 +1,14 @@
 {
-  "slug": "humanoid-robot-platforms-compared-2026",
-  "visualizationKey": "humanoid-robot-platforms-compared-2026",
-  "heroImage": "public/images/technology-humanoid-robot-platforms-compared-2026-hero.png",
-  "heroImageUrl": "/images/technology-humanoid-robot-platforms-compared-2026-hero.png",
+  "slug": "fireball-map-us-government-sensors",
+  "visualizationKey": "story-fireballs",
+  "heroImage": "public/images/thumbs/fireball-map-us-government-sensors.jpg",
+  "heroImageUrl": "/images/thumbs/fireball-map-us-government-sensors.jpg",
   "postsEntry": {
-    "file": "src/data/posts.ts",
-    "id": "humanoid-robot-platforms-compared-2026"
+    "file": "src/data/stories/posts/fireball-map-us-government-sensors.ts",
+    "id": "fireball-map-us-government-sensors"
   },
   "typesEntry": {
     "file": "src/types/post.ts",
-    "visualizationKey": "humanoid-robot-platforms-compared-2026"
+    "visualizationKey": "story-fireballs"
   }
 }

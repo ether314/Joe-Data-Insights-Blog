@@ -1,6 +1,6 @@
-import Link from "@/components/Link";
+import { PostCard } from "@/components/PostCard";
+import { CATEGORY_THEMES } from "@/lib/category-themes";
 import type { Post } from "@/types/post";
-import { formatPostDate } from "@/lib/utils";
 
 /**
  * Archive navigation that avoids sequel chains (same themeId).
@@ -53,30 +53,22 @@ export function RelatedPosts({
   if (related.length === 0) return null;
 
   return (
-    <section className="related-posts mt-12 border-t border-slate-200 pt-8">
-      <h2 className="text-lg font-bold text-[color:var(--brand-navy)]">
+    <section className="related-posts border-t border-slate-200 pt-8">
+      <h2 className="font-serif text-2xl font-bold text-slate-900">
         Elsewhere in the archive
       </h2>
       <p className="mt-1 text-sm text-slate-500">
         Other original analyses — different questions, not a sequel to this chart.
       </p>
-      <div className="mt-4 grid gap-4 sm:grid-cols-3">
+      <div className="mt-5 grid gap-5 sm:grid-cols-3">
         {related.map((post) => (
-          <Link
+          <div
             key={post.slug}
-            href={`/blog/${post.slug}`}
-            className="group block rounded-xl border border-slate-200 bg-white p-4 transition hover:border-cyan-200 hover:shadow-md"
+            className="related-card grid min-w-0"
+            style={{ borderTopColor: CATEGORY_THEMES[post.category].accent }}
           >
-            <span className="block text-[11px] font-semibold uppercase tracking-wide text-cyan-700">
-              {post.category}
-            </span>
-            <h3 className="mt-1.5 text-[0.9375rem] font-semibold leading-snug text-slate-900 group-hover:text-cyan-800">
-              {post.title}
-            </h3>
-            <p className="mt-2 text-xs text-slate-500">
-              {formatPostDate(post.publishedAt)}
-            </p>
-          </Link>
+            <PostCard post={post} />
+          </div>
         ))}
       </div>
     </section>
