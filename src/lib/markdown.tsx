@@ -148,6 +148,16 @@ function maskCodeSpans(text: string): string {
   return text.replace(/`[^`\n]+`/g, (span) => "\u0000".repeat(span.length));
 }
 
+/** Same-length copy with each link target blanked out (the label stays), so `*`, `_` or `**` in a URL cannot pair up. */
+function maskLinkTargets(text: string): string {
+  return text.replace(/\]\(([^)]+)\)/g, (_match, target: string) => `](${"\u0000".repeat(target.length)})`);
+}
+
+/** The text with code spans and link targets blanked: the copy that emphasis and bold delimiters are searched in. */
+function maskProtectedSpans(text: string): string {
+  return maskLinkTargets(maskCodeSpans(text));
+}
+
 /**
  * Renders `**bold**`, `*italic*` / `_italic_`, `[label](url)` and `` `code` `` inline markdown.
  * Code spans render as <code> with their text left literal: no markdown runs inside them.
@@ -158,12 +168,14 @@ export function renderInlineMarkdown(text: string): ReactNode {
   let key = 0;
 
   // Delimiters are searched in a masked copy; every slice still comes from `remaining`.
-  // Masking keeps offsets and lengths identical.
+  // Masking keeps offsets and lengths identical. Links are found in the copy that keeps
+  // their targets, since the masked copy blanks the very targets the link pattern needs.
   while (remaining.length > 0) {
-    const masked = maskCodeSpans(remaining);
+    const codeMasked = maskCodeSpans(remaining);
+    const masked = maskLinkTargets(codeMasked);
     const codeMatch = remaining.match(CODE_SPAN_RE);
     const boldStart = masked.indexOf("**");
-    const linkMatch = masked.match(LINK_PATTERN);
+    const linkMatch = codeMasked.match(LINK_PATTERN);
     const linkStart = linkMatch?.index ?? -1;
     const italicStar = findSingleDelim(masked, "*");
     const italicUnder = findSingleDelim(masked, "_");
@@ -253,9 +265,9 @@ export function renderInlineMarkdown(text: string): ReactNode {
 
 /** Splits "title — detail" list items into a stacked title + muted detail. */
 export function renderListItemContent(text: string): ReactNode {
-  // Search a masked copy so a dash, bracket or star inside a code span cannot drive the split.
+  // Search a masked copy so a dash, bracket or star inside a code span or link target cannot drive the split.
   // Masking keeps offsets identical, so the slices below still come from `text`.
-  const masked = maskCodeSpans(text);
+  const masked = maskProtectedSpans(text);
   let dashIndex = masked.indexOf(" — ");
   // A dash inside a link's text belongs to the link; splitting there breaks it.
   while (dashIndex !== -1) {
