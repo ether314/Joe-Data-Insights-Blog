@@ -163,6 +163,7 @@ export function RemoteSalesTaxCollectionAfterWayfair2026Dashboard() {
       <div className="flex flex-wrap gap-2 border-b border-slate-100 bg-slate-50 px-4 py-3 sm:px-6">
         {PANEL_BTNS.map(({ id, label }) => (
           <button
+            aria-pressed={panel === id}
             key={id}
             type="button"
             onClick={() => setPanel(id)}
@@ -215,6 +216,7 @@ export function RemoteSalesTaxCollectionAfterWayfair2026Dashboard() {
               ] as const
             ).map(([id, label]) => (
               <button
+                aria-pressed={pathMode === id}
                 key={id}
                 type="button"
                 onClick={() => setPathMode(id)}

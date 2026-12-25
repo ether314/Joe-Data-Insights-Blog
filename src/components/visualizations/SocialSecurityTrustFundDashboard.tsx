@@ -36,6 +36,7 @@ export function SocialSecurityTrustFundDashboard() {
       <div className="flex flex-wrap gap-2">
         {PANELS.map((panel, i) => (
           <button
+            aria-pressed={index === i}
             key={panel.label}
             type="button"
             onClick={() => setIndex(i)}

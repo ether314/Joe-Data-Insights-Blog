@@ -82,6 +82,7 @@ function ToggleGroup<T extends string>({
     <div className="flex flex-wrap gap-2">
       {options.map((o) => (
         <button
+          aria-pressed={value === o.id}
           key={o.id}
           type="button"
           onClick={() => onChange(o.id)}
