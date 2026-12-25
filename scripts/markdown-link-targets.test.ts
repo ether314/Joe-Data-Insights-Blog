@@ -21,6 +21,21 @@ assert.ok(bold.includes(">docs</a> now</strong>"), bold);
 const wrapped = html(renderInlineMarkdown("[*b*](https://x.com/c) and *d*"));
 assert.ok(wrapped.includes("<em>b</em></a> and <em>d</em>"), wrapped);
 
+// A label's own emphasis inside outer emphasis: the outer star must not close on the label's star.
+const outerAroundLabel = html(renderInlineMarkdown("*a [*b*](https://x.test/c) d*"));
+assert.ok(outerAroundLabel.includes('<em>a <a href="https://x.test/c"'), outerAroundLabel);
+assert.ok(outerAroundLabel.includes("><em>b</em></a> d</em>"), outerAroundLabel);
+
+// An unmatched star inside the label is label text, not a closer for the outer emphasis.
+const strayLabelStar = html(renderInlineMarkdown("*see [a*](https://x.test/c) b*"));
+assert.ok(strayLabelStar.includes('<em>see <a href="https://x.test/c"'), strayLabelStar);
+assert.ok(strayLabelStar.includes(">a*</a> b</em>"), strayLabelStar);
+
+// The same for a double star inside the label of a bold link.
+const boldLabelStars = html(renderInlineMarkdown("**a [b**](https://x.test/c) d**"));
+assert.ok(boldLabelStars.includes('<strong>a <a href="https://x.test/c"'), boldLabelStars);
+assert.ok(boldLabelStars.includes("</a> d</strong>"), boldLabelStars);
+
 // A stray "](" with no opening label is prose: its emphasis still renders, as it does on base.
 const stray = html(renderInlineMarkdown("Smith](2020 *Nature* study)"));
 assert.ok(stray.includes("<em>Nature</em>"), stray);
