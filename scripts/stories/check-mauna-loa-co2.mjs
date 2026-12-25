@@ -66,7 +66,9 @@ try {
     assert.equal(points.trim().split(" ").length, 12);
     assert.equal(await stroke("season-year"), "rgb(255, 255, 255)");
     const pressed = page.getByRole("button", { name: "Seasonal cycle", pressed: true });
-    assert.equal(await pressed.evaluate((el) => getComputedStyle(el).backgroundColor), "rgb(255, 255, 255)");
+    // Pressed wears the site accent, as Play does: the dark theme allows no white blocks.
+    const background = (button) => button.evaluate((el) => getComputedStyle(el).backgroundColor);
+    assert.equal(await background(pressed), await background(page.getByRole("button", { name: "Play the record" })));
     await slider.fill("815");
     assert.equal((await page.getByTestId("season-year").getAttribute("points")).trim().split(" ").length, 2);
 
