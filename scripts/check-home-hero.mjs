@@ -148,9 +148,17 @@ try {
 
   {
     const { context, page } = await open({ reducedMotion: "reduce" });
+    const running = () =>
+      page.locator("section").first().evaluate((el) => el.getAnimations({ subtree: true }).length);
     assert.equal(await animation(page), "none");
+    assert.equal(await running(), 0, "nothing in the hero may move");
+    // The preference is followed when it changes on an open page.
+    await page.emulateMedia({ reducedMotion: "no-preference" });
+    assert.notEqual(await running(), 0);
+    await page.emulateMedia({ reducedMotion: "reduce" });
+    assert.equal(await running(), 0);
     await context.close();
-    console.log("OK: reduced motion stops the animation");
+    console.log("OK: reduced motion stops the animation, also when the preference changes");
   }
 } finally {
   await browser.close();
