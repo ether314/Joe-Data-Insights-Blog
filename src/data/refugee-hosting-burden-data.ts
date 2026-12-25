@@ -7,10 +7,14 @@
  *
  * Supplementary country rows (marked `refugees_mandate_only`) from Our World in Data,
  *   grapher/refugee-population-by-country-or-territory-of-asylum (UNHCR Refugee
- *   Population Statistics, downloaded July 2026; raw extract: tmp-owid-refugees.csv).
+ *   Population Statistics, downloaded July 2026).
  *
  * Population denominators: Our World in Data population series, year 2023
- *   (latest available in OWID extract; tmp-owid-population.csv).
+ *   (latest available in OWID extract).
+ *
+ * The raw OWID extracts are no longer in the tree. To read them from git history:
+ *   git show cf31097:tmp-owid-refugees.csv
+ *   git show cf31097:tmp-owid-population.csv
  *
  * Methodology:
  * - Primary metric (`refugees_opniip`): refugees, people in a refugee-like situation,
