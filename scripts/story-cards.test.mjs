@@ -117,6 +117,19 @@ test("each card has its category's color on the top edge", async () => {
   await page.close();
 });
 
+test("the small cards on the topics page show the whole title", async () => {
+  for (const width of [1440, 390]) {
+    const page = await open("/categories", width);
+    const titles = await page.$$eval('main a[href^="/blog/"] h3', (els) =>
+      els.map((el) => ({ text: el.textContent.slice(0, 40), hidden: el.scrollHeight - el.clientHeight })),
+    );
+    assert.ok(titles.length > 0, `${width}px: no small cards`);
+    // A pixel or two is a font's descenders; a clamped line is far more.
+    assert.deepEqual(titles.filter((t) => t.hidden > 4).map((t) => t.text), [], `${width}px: titles cut off`);
+    await page.close();
+  }
+});
+
 test("hover lifts a card and zooms its hero, unless motion is reduced", async () => {
   for (const reducedMotion of ["no-preference", "reduce"]) {
     const page = await open("/blog", 1440, { reducedMotion });

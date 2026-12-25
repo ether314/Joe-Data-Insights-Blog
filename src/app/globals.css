@@ -569,7 +569,6 @@ html {
   color: var(--article-accent, var(--accent));
 }
 
-
 @media (min-width: 640px) {
   .article-standfirst {
     font-size: 1.3125rem;
