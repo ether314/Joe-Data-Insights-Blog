@@ -16,12 +16,25 @@ const exact: Array<[string, string]> = [
   ["unpaired ` tick and _x_", "unpaired ` tick and <em>x</em>"],
   ["a `b` and `unclosed", "a <code>b</code> and `unclosed"],
   ["plain text with no code", "plain text with no code"],
+  // Delimiters inside a code span never open or close bold or emphasis around it.
+  ["**Bold `a*b` text**", "<strong>Bold <code>a*b</code> text</strong>"],
+  ["*em `a*b` end*", "<em>em <code>a*b</code> end</em>"],
+  ["_it `a_b` now_", "<em>it <code>a_b</code> now</em>"],
+  ["*a `b*` c*", "<em>a <code>b*</code> c</em>"],
+  ["*a `b* c`", "*a <code>b* c</code>"],
+  ["**x `**` y**", "<strong>x <code>**</code> y</strong>"],
+  ["`a` and `b*c` and *d*", "<code>a</code> and <code>b*c</code> and <em>d</em>"],
+  ["`[a](b*c)` then *d*", "<code>[a](b*c)</code> then <em>d</em>"],
+  ["`](x)` and *y*", "<code>](x)</code> and <em>y</em>"],
 ];
 
 const contains: Array<[string, string]> = [
   // A code span inside a link label stays code, and a backtick inside a span does not close the link.
   ["[see `x_y`](https://example.com/a)", "<code>x_y</code>"],
   ["[see `x_y`](https://example.com/a)", 'href="https://example.com/a"'],
+  // A code span inside a link label keeps its delimiters, and the emphasis after the link still renders.
+  ["[`a*b`](https://x.com/q) and *c*", "<code>a*b</code></a> and <em>c</em>"],
+  ["[`a*b`](https://x.com/q) and *c*", 'href="https://x.com/q"'],
 ];
 
 // List items split "title — detail" on a dash; a dash or star inside a code span must not split.
@@ -29,6 +42,7 @@ const listItems: Array<[string, string]> = [
   ["`a — b` is a demo — detail", '<span class="block text-slate-900"><code>a — b</code> is a demo</span>'],
   ["`a — b` only", "<code>a — b</code> only"],
   ["Use `*x` and title — detail", '<span class="block text-slate-900">Use <code>*x</code> and title</span>'],
+  ["Use `a — b` and *x* — detail", '<span class="block text-slate-900">Use <code>a — b</code> and <em>x</em></span>'],
 ];
 
 let failures = 0;
