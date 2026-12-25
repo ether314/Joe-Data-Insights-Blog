@@ -94,7 +94,8 @@ test("the interval caption is clear of point labels and points in Figures 1 to 3
 });
 
 // Runs in the page: walks every control state of the given figures (all of them by default) and reports
-// chart text that renders under 10px, is cut off or sits on other text, and charts that scroll sideways.
+// chart text that renders under 10px, is cut off or sits on other text, charts that scroll sideways,
+// frontier rings the legend does not name, and plan dots (Figure 7) drawn on top of each other.
 function readability(only) {
   const figures = [...document.querySelectorAll("figure.xfig")].filter((f) => !only || f.id === only);
   const problems = new Set();
@@ -116,6 +117,13 @@ function readability(only) {
       if (card.scrollWidth > card.clientWidth + 1) problems.add(`${name}: scrolls sideways, ${card.scrollWidth} in ${card.clientWidth}`);
       for (const svg of figure.querySelectorAll(".xplot svg")) {
         charts += 1;
+        const legend = [...svg.querySelectorAll("text")].some((t) => t.textContent === "Best-value frontier");
+        if (svg.querySelector("circle.ring") && !legend) problems.add(`${name}: frontier ring with no legend entry`);
+        if (figure.dataset.x === "plans") {
+          const dots = [...svg.querySelectorAll("circle.hit")].map((c) => [Number(c.getAttribute("cx")), Number(c.getAttribute("cy"))]);
+          const close = dots.filter(([x, y], n) => dots.slice(n + 1).some(([u, v]) => Math.hypot(x - u, y - v) < 8)).length;
+          if (close || !dots.length) problems.add(`${name}: ${close} of ${dots.length} plan dots are under another dot`);
+        }
         const frame = svg.getBoundingClientRect();
         const scale = frame.width / svg.viewBox.baseVal.width;
         const texts = [...svg.querySelectorAll("text")].map((t) => ({ t, words: t.textContent, b: t.getBoundingClientRect() }));
@@ -155,10 +163,10 @@ const redrawn = (page, selector, under) =>
     { timeout: 5000 },
   );
 
-test("chart text stays readable at phone and tablet widths, with no sideways scrolling", async (t) => {
+test("chart text and marks stay readable at every width, with no sideways scrolling", async (t) => {
   const browser = await chromium.launch();
   t.after(() => browser.close());
-  for (const width of [390, 320, 700]) {
+  for (const width of [1280, 700, 390, 320]) {
     const page = await open(browser, width);
     const result = await page.evaluate(readability);
     assert.equal(result.figures, 8, "every figure is walked");

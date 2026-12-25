@@ -217,7 +217,7 @@
     var pts = cfg.points; if (!pts.length) return null;
     var W = cfg.w || WIDE, nar = W < STACK;
     var yl = nar ? wrapText(cfg.ylabel, W - 8, 6.4) : [cfg.ylabel], xl = nar ? wrapText(cfg.xlabel, W - 16, 6.4) : [cfg.xlabel];
-    var hasTied = pts.some(function (p) { return p.tied; }), hasFr = pts.filter(function (p) { return p.fr; }).length > 1;
+    var hasTied = pts.some(function (p) { return p.tied; }), hasFr = pts.some(function (p) { return p.fr; });
     var L = nar ? 38 : 66, R = nar ? 16 : 22, T = nar ? 14 + yl.length * 15 : 20, ph = (cfg.H || 470) - 94;
     var B = nar ? 46 + xl.length * 15 + (1 + (hasTied ? 1 : 0) + (hasFr ? 1 : 0)) * 17 : 74, H = T + ph + B, pw = W - L - R;
     var xs = pts.map(function (p) { return p.x; }), xmin = Math.min.apply(null, xs), xmax = Math.max.apply(null, xs);
@@ -565,25 +565,33 @@
         { h: 'Watermark', f: function (r) { return r[8]; } }, { h: 'Commercial use', f: function (r) { return r[9]; } }, { h: 'Confidence', f: function (r) { return r[10] + (r[11] ? ' (promo)' : '') + (r[12] ? ' (needs review)' : ''); } }], rows);
       if (!priced.length) { plot_none(ctx, 'No plans with a per-minute price in this view.'); return { caption: rows.length + ' plans match, none with a per-minute figure.' }; }
       var W = ctx.w, nar = ctx.narrow, foot = 'Effective USD per minute at full use of the monthly allowance (log scale)', feet = nar ? wrapText(foot, W - 16, 6.6) : [foot];
-      var order = tools.slice(1).map(function (t) { return t[0]; }).filter(function (t) { return st.tool === 'all' || t === st.tool; }), bandH = st.tool === 'all' ? (nar ? 132 : 96) : (nar ? 240 : 200), Lm = nar ? 46 : 90, pw = W - Lm - (nar ? 22 : 30), T0 = 34, Hh = T0 + bandH * order.length + (nar ? 32 + feet.length * 15 : 46);
+      var order = tools.slice(1).map(function (t) { return t[0]; }).filter(function (t) { return st.tool === 'all' || t === st.tool; }), bandH = st.tool === 'all' ? (nar ? 132 : 96) : (nar ? 240 : 200), Lm = nar ? 46 : 90, pw = W - Lm - (nar ? 22 : 30), T0 = 34;
       var pos = priced.filter(function (r) { return r[6] > 0; }).map(function (r) { return r[6]; }), lo = pos.length ? Math.min.apply(null, pos) : 0.01, hi = pos.length ? Math.max.apply(null, pos) : 10, xlo = niceFloor(lo * 0.8), xhi = niceCeil(hi * 1.25), freeX = nar ? 20 : Lm - 38;
       var XX = function (v) { return v <= 0 ? freeX : Lm + 10 + (Math.log(v) - Math.log(xlo)) / (Math.log(xhi) - Math.log(xlo)) * (pw - 10); };
+      // stack each tool's dots first, so its band can grow to fit the tallest stack
+      var bands = order.map(function (tool) {
+        var items = priced.filter(function (r) { return r[0] === tool; }).sort(function (a, b) { return a[6] - b[6]; }), placed = [], top = 0;
+        items.forEach(function (r) {
+          var cx = XX(r[6]), slot = 0; while (placed.some(function (q) { return q.slot === slot && Math.abs(q.cx - cx) < 9; })) slot++;
+          placed.push({ r: r, cx: cx, slot: slot }); top = Math.max(top, slot);
+        });
+        return { tool: tool, dots: placed, h: Math.max(bandH, (nar ? 34 : 14) + top * 9) };
+      });
+      var end = bands.reduce(function (y, b) { b.y = y; return y + b.h; }, T0), Hh = end + (nar ? 32 + feet.length * 15 : 46);
       var svg = s('svg', { viewBox: '0 0 ' + W + ' ' + Hh, role: 'group', 'aria-label': 'Effective cost per minute by plan', style: 'width:100%;height:auto;display:block' });
       svg.appendChild(s('rect', { width: W, height: Hh, fill: '#fff' }));
       var ticks = logTicks(xlo, xhi), named = nar ? spaced(ticks, XX, tickLabel) : ticks;
-      ticks.forEach(function (v) { svg.appendChild(s('line', { x1: XX(v), x2: XX(v), y1: T0 - 6, y2: T0 + bandH * order.length, stroke: '#e2e8f0', 'aria-hidden': 'true' })); if (named.indexOf(v) >= 0) svg.appendChild(s('text', { x: XX(v), y: T0 - 12, 'font-size': 11, fill: C.slate, 'text-anchor': 'middle' }, tickLabel(v))); });
+      ticks.forEach(function (v) { svg.appendChild(s('line', { x1: XX(v), x2: XX(v), y1: T0 - 6, y2: end, stroke: '#e2e8f0', 'aria-hidden': 'true' })); if (named.indexOf(v) >= 0) svg.appendChild(s('text', { x: XX(v), y: T0 - 12, 'font-size': 11, fill: C.slate, 'text-anchor': 'middle' }, tickLabel(v))); });
       svg.appendChild(s('text', { x: freeX, y: T0 - 12, 'font-size': 11, fill: C.slate, 'text-anchor': 'middle' }, 'Free'));
-      block(svg, feet, { x: nar ? W / 2 : Lm + pw / 2, y: nar ? T0 + bandH * order.length + 18 : Hh - 22, 'font-size': 12, fill: C.ink, 'text-anchor': 'middle', 'font-weight': 600 }, 15);
+      block(svg, feet, { x: nar ? W / 2 : Lm + pw / 2, y: nar ? end + 18 : Hh - 22, 'font-size': 12, fill: C.ink, 'text-anchor': 'middle', 'font-weight': 600 }, 15);
       var kx = nar ? 10 : Lm + 10, kw = nar ? (W - 16) / 3 : 130;
       [['Subscription', C.cyan], ['Free tier', C.green], ['Credit pack', C.amber]].forEach(function (c, i) { svg.appendChild(s('circle', { cx: kx + i * kw, cy: Hh - 8, r: 5, fill: c[1] })); svg.appendChild(s('text', { x: kx + 10 + i * kw, y: Hh - 4, 'font-size': 11, fill: C.ink }, c[0])); });
-      order.forEach(function (tool, bi) {
-        var by = T0 + bi * bandH, items = priced.filter(function (r) { return r[0] === tool; }).sort(function (a, b) { return a[6] - b[6]; });
-        svg.appendChild(s('rect', { x: 0, y: by, width: W, height: bandH, fill: bi % 2 ? 'transparent' : '#f8fafc', 'aria-hidden': 'true' }));
-        svg.appendChild(s('text', { x: 8, y: nar ? by + 15 : by + bandH / 2 + 4, 'font-size': 12, fill: C.ink, 'font-weight': 700 }, tool.charAt(0).toUpperCase() + tool.slice(1) + ' (' + items.length + ')'));
-        var placed = [], maxSlots = Math.floor((bandH - (nar ? 34 : 14)) / 9);
-        items.forEach(function (r) {
-          var cx = XX(r[6]), slot = 0; while (slot < maxSlots && placed.some(function (q) { return q[2] === slot && Math.abs(q[0] - cx) < 9; })) slot++;
-          placed.push([cx, 0, slot]); var cy = by + bandH - 10 - slot * 9;
+      bands.forEach(function (band, bi) {
+        var tool = band.tool, by = band.y;
+        svg.appendChild(s('rect', { x: 0, y: by, width: W, height: band.h, fill: bi % 2 ? 'transparent' : '#f8fafc', 'aria-hidden': 'true' }));
+        svg.appendChild(s('text', { x: 8, y: nar ? by + 15 : by + band.h / 2 + 4, 'font-size': 12, fill: C.ink, 'font-weight': 700 }, tool.charAt(0).toUpperCase() + tool.slice(1) + ' (' + band.dots.length + ')'));
+        band.dots.forEach(function (d) {
+          var r = d.r, cx = d.cx, cy = by + band.h - 10 - d.slot * 9;
           var c = s('circle', { class: 'hit', tabindex: 0, role: 'button', 'aria-label': r[1] + ' ' + r[2] + ', ' + money(r[6]) + ' per minute', cx: cx, cy: cy, r: 4, fill: CH[r[3]] || C.slate, 'fill-opacity': '.8', stroke: '#fff', 'stroke-width': 1 });
           svg.appendChild(c);
           ctx.tip.bind(c, function () { return frag(r[1] + ' ' + r[2], r[0] + ', ' + r[3], [['Effective per minute', money(r[6])], r[7] != null ? ['Per 10 seconds', money(r[7])] : null, r[5] != null ? ['Per month', money(r[5])] : null, ['Included', r[4]], ['Watermark', r[8]]], [[r[10]], r[11] ? ['Promotional price', 'tt-fr'] : null, r[12] ? ['Needs review', 'tt-fr'] : null], r[9]); });
