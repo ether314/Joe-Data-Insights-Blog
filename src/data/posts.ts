@@ -1,8 +1,10 @@
 import type { Post } from "@/types/post";
 import { lane2Posts } from "./lane2/posts";
+import { STORY_POSTS } from "./stories";
 
 export const samplePosts: Post[] = [
   ...lane2Posts,
+  ...STORY_POSTS,
   {
     id: "ai-voice-video-music-price-vs-quality-2026",
     slug: "ai-voice-video-music-price-vs-quality-2026",
@@ -10736,7 +10738,8 @@ Fund totals are month-end figures and deposits are monthly averages, so the two 
     publishedAt: "2026-07-31T16:00:00Z",
     updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
-    visualization: "money-market-funds-deposits",
+    visualization: "money-market-funds-deposits",
+
   },
   {
     id: "commercial-aircraft-assembly",
@@ -11170,7 +11173,8 @@ George Lee and Lucas Greenbaum, [Tracking Trillions: The Assumptions Shaping the
     publishedAt: "2026-07-28T22:30:00Z",
     updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
-    visualization: "goldman-sachs-ai-capex",
+    visualization: "goldman-sachs-ai-capex",
+
   },
   {
     id: "last-mile-delivery-robotics",
@@ -11208,7 +11212,8 @@ China Daily, [report citing the China Communications and Transportation Associat
     publishedAt: "2026-07-28T20:00:00Z",
     updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
-    visualization: "last-mile-delivery-robotics",
+    visualization: "last-mile-delivery-robotics",
+
   },
   {
     id: "china-fiscal-revenue",
@@ -11256,7 +11261,8 @@ Net tax revenue was 17.64 trillion yuan, up 0.8%, and non-tax revenue 3.97 trill
     publishedAt: "2026-07-06T01:00:00Z",
     updatedAt: "2026-12-24T00:00:00Z",
     featured: true,
-    visualization: "china-fiscal-revenue",
+    visualization: "china-fiscal-revenue",
+
   },
   {
     id: "ccp-nomenklatura",
@@ -11328,7 +11334,8 @@ TrendForce, [HBM shares and SK hynix's largest customer](https://www.trendforce.
     publishedAt: "2026-07-11T00:00:00Z",
     updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
-    visualization: "ai-packaging-bottleneck",
+    visualization: "ai-packaging-bottleneck",
+
   },
   {
     id: "ai-token-consumption",
@@ -11371,7 +11378,8 @@ Chief executive's remarks on Alphabet results: [Q3 2025](https://blog.google/com
     publishedAt: "2026-07-10T18:00:00Z",
     updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
-    visualization: "ai-token-consumption",
+    visualization: "ai-token-consumption",
+
   },
   {
     id: "deflationary-growth-2025",
@@ -11415,7 +11423,8 @@ World Bank: [consumer price inflation](https://api.worldbank.org/v2/country/all/
     publishedAt: "2026-07-11T03:00:00Z",
     updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
-    visualization: "deflationary-growth-2025",
+    visualization: "deflationary-growth-2025",
+
   },
   {
     id: "brokerage-bonuses",
@@ -11601,7 +11610,8 @@ Of these, Norway had the highest low-carbon share and South Africa relied most o
     publishedAt: "2026-07-10T22:00:00Z",
     updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
-    visualization: "electricity-generation-mix",
+    visualization: "electricity-generation-mix",
+
   },
   {
     id: "refugee-hosting-burden",
@@ -11702,11 +11712,11 @@ Several forces reshaped the map:
     slug: "humanoid-robot-platforms-compared-2026",
     title: "Charted: 361 Humanoid Robot Versions, and Only 91 Shipping Today",
     excerpt:
-      "Humanoid robot versions from 2005 research walkers to 100 new ones unveiled in 2026: 361 versions from 125 makers, 91 shipping today, a median orderable price near $26.1k, and only 22 that disclose five core specs. Filter by year, browse demo videos by type, and sort every spec in the dashboard.",
+      "361 humanoid robot versions from 125 makers, with 91 shipping today. Compare four side by side, follow $17.2B in disclosed funding, map the makers and test whether a $200,000 robot pays for itself.",
     content: `
-Humanoid robots have gone from a handful of research walkers to more than a hundred new versions a year. To trace that history and see what is actually on offer today, this article pulls together public specs, prices, photos, demo videos, shipment counts and funding for every humanoid maker that could be found: **361 robot versions** from **125 profiled makers** (133 producers found; 8 well-known names turned out to have no humanoid on offer), plus 40 configuration options of those versions. The interactive dashboard below holds every row, with a year filter that narrows every chart and table of robot versions to the years you pick; this page walks through what the numbers say.
+Humanoid robots have gone from a handful of research walkers to more than a hundred new versions a year. To trace that history and see what is actually on offer today, this article pulls together public specs, prices, demo videos, shipment counts and funding for every humanoid maker that could be found: **361 robot versions** from **125 profiled makers** (133 producers found; 8 well-known names turned out to have no humanoid on offer), plus 40 configuration options of those versions. The interactive above holds every row, lets you put up to four robots side by side and has a year filter for the model charts; this page walks through what the numbers say.
 
-All data is as of **December 7, 2026**.
+Robot specifications are as of **December 7, 2026**. Funding rounds, listed-company figures, wages and electricity prices were added on **December 23, 2026**.
 
 ## A short history, year by year
 
@@ -11738,7 +11748,7 @@ Of 361 versions, **216 have no dollar price**; 206 have no public price of any k
 
 By class, the median orderable price is **$53.7k for full-size bipeds** (19 versions, $21.8k to $147.8k), **$21.5k for wheeled bases** (17 versions, $4.3k to $160k) and **$14.8k for small, consumer and education models** (26 versions, $1.1k to $290k). Reference points from the price benchmarks table: the Unitree G1 launched at $16,000 in 2024, the 1X NEO is listed at $20,000 or $499 a month, and the Noetix Bumi (98 cm, 21 degrees of freedom) was announced at about $1,400.
 
-Subscription and per-hour lease prices are shown separately in the dashboard because they are not comparable with a purchase price, and an estimate or target is never counted as orderable.
+Subscription and per-hour lease prices are shown separately in the interactive because they are not comparable with a purchase price, and an estimate or target is never counted as orderable.
 
 ## Range and battery: about three hours
 
@@ -11766,17 +11776,40 @@ Count the versions that publish **price, runtime, battery capacity, main chip an
 
 ## Volume, valuations and the money
 
-Shipment counts depend on who is counting. For 2025, Omdia puts global humanoid shipments at **about 13,000**, IDC at **approaching 18,000** and Bank of America at about 20,000; the International Federation of Robotics counts about 7,000, but only full-size robots above 140 cm. For 2025 the dashboard shows **AgiBot at an estimated 5,168**, **Unitree at 4,200 (estimate) to 5,500 (reported)**, **UBTech at 1,079 (official)** and Leju, Booster and Noetix at roughly 1,000 each (estimates).
+Shipment counts depend on who is counting. For 2025, Omdia puts global humanoid shipments at **about 13,000**, IDC at **approaching 18,000** and Bank of America at about 20,000; the International Federation of Robotics counts about 7,000, but only full-size robots above 140 cm. For 2025 the interactive shows **AgiBot at an estimated 5,168**, **Unitree at 4,200 (estimate) to 5,500 (reported)**, **UBTech at 1,079 (official)** and Leju, Booster and Noetix at roughly 1,000 each (estimates).
 
 In the first half of 2026, AgiBot shipped an estimated **8,400 to 9,700** and Unitree **5,900 to 7,000**, out of **19,000 to 25,000** worldwide. On a cumulative basis, Unitree says it has produced 18,000 bipeds through July 2026 and AgiBot says it has produced 20,000 units of all forms through September 2026 (both company-stated). Eight of the 26 shipment rows name a maker without a usable unit count, such as Tesla and Fourier for 2025, and they are flagged in the table rather than charted.
 
-Valuations run well ahead of revenue. **Unitree is valued near $42B** and **Figure AI near $39B**, followed by **AgiBot (about $9B, reported)** and **NEURA Robotics ($7.0B**, a Bloomberg report the company has not confirmed). Hugging Face, which owns Pollen Robotics, is left out: its $12.9B is the price Nvidia agreed to pay for the whole AI company. By funding raised, Figure leads with about $1.75B, then UBTech ($1.7B), Agile Robots ($1.5B), Galbot ($1.15B) and Unitree ($1.14B). Against that, **Agility Robotics reported $1.8M of 2025 net sales** and **UBTech lost RMB 339M in the first half of 2026**.
+## Who has the money
 
-Forecasts are bold and far apart: IDC expects more than **750,000** shipments in 2030, Smart Analytics Global about 500,000 a year, Omdia 2.6 million by 2035, and J.P. Morgan 300,000 to 400,000 US-made humanoids by 2030. The dashboard lists all 17 forecasts and 72 market figures with sources.
+**45 makers** publish a funding total, together **$17.2B**. China accounts for about 56% of it, the United States 27% and Europe 14%. Agile Robots leads with **$2B** in company-stated invested capital, then Figure AI and UBTech at about $1.7B each, Galbot at $1.15B and Unitree at $1.14B. Some totals include IPO proceeds.
+
+The research also itemized **113 funding rounds and deals at 36 makers**. Of these, **84 priced rounds at 33 makers add up to $16.1B**. The largest is NEURA Robotics' $1.4B Series C, followed by Figure's $1B Series C.
+
+Valuations run well ahead of revenue. **Unitree is valued near $42B** and **Figure AI near $39B**, followed by **AgiBot (about $9B, reported)**, **Agile Robots ($8.5B, company-stated)** and **NEURA Robotics ($7.0B**, a Bloomberg report the company has not confirmed). Hugging Face, which owns Pollen Robotics, is left out: its $12.9B is the price Nvidia agreed to pay for the whole AI company.
+
+Among **11 listed robot makers**, worth $65.4B together, only **6 report humanoid sales separately**. Unitree reports **$120.7M** of humanoid revenue for 2025 and UBTech **$114.2M**. Against that, **Agility Robotics reported $1.8M of 2025 net sales** and **UBTech lost RMB 339M in the first half of 2026**.
+
+Forecasts are bold and far apart: IDC expects more than **750,000** shipments in 2030, Smart Analytics Global about 500,000 a year, Omdia 2.6 million by 2035, and J.P. Morgan 300,000 to 400,000 US-made humanoids by 2030. The interactive lists all 17 forecasts and 72 market figures with sources.
 
 ## What a humanoid costs to build
 
-Teardown and analyst estimates cluster around a **$50,000 to $55,000 bill of materials** for a Tesla Optimus Gen-2-class robot, with **actuators about half or more of the cost**: roughly 56% in a Morgan Stanley breakdown reported through a secondary source, 50% in a humanoid.guide estimate. Compute is estimated at 5% to 20% of a bill of materials depending on the source, and the battery pack at 0.5% to 5%. The dashboard's cost table lists all 24 bill-of-materials items, including reducer, roller-screw and sensor prices. Several primary reports could not be opened, so treat these as estimates.
+Teardown and analyst estimates cluster around a **$50,000 to $55,000 bill of materials** for a Tesla Optimus Gen-2-class robot, with **actuators about half or more of the cost**: roughly 56% in a Morgan Stanley breakdown reported through a secondary source, 50% in a humanoid.guide estimate. Compute is estimated at 5% to 20% of a bill of materials depending on the source, and the battery pack at 0.5% to 5%. The interactive's cost table lists all 24 bill-of-materials items, including reducer, roller-screw and sensor prices. Several primary reports could not be opened, so treat these as estimates.
+
+## Where the makers are
+
+**China hosts 47 of the 125 makers** with versions on record and the **United States 28**, followed by South Korea with 9 and Japan with 8. The makers span 23 countries, and China and the United States together account for 84% of disclosed funding.
+
+## Would one pay for itself?
+
+Not on today's pilot assumptions. The calculator starts from a **$200,000** robot, about what Agility's SEC filing gives for an owned Digit, against a US warehouse worker at **$28.16 an hour** including employer costs, rising 3% a year.
+
+| Scenario | Weekly hours | Output against a person | Result |
+| --- | ---: | ---: | --- |
+| Pilot today | 40 | 50% | Robot costs 3.9 times as much as the person |
+| Vendor case | 80 | 80% | Robot costs about 0.9 times as much |
+
+In the pilot case the robot comes to **$115.57** per hour of human-equivalent work against **$29.77** for the person, averaged over five years, and it does not pay back within its service life. The vendor case uses makers' goals rather than measured results, and also assumes higher uptime and lower upkeep and supervision. Output per hour is the least certain input. You can change every assumption in the interactive.
 
 ## Where this research is thin
 
@@ -11784,15 +11817,15 @@ The research agents shared a limited web-search budget and it ran out before eve
 
 ## Method and limits
 
-Sources were maker spec sheets and filings first, then press and analyst reports, then social posts labeled as claims. **The research was done by AI agents searching public sources and has not been audited by hand. Nothing was tested hands-on.** Many specs are undisclosed, unit counts are mostly company or analyst claims, and primary filings were mostly not opened. Prices and availability change quickly, so confirm with the maker before ordering. Foreign currencies are converted at about the rate on the source date. The dashboard links 333 demo videos and shows openly licensed photos (Creative Commons or public domain) for 56 versions, each with its credit, license and source link. Maker and press photos that remain under copyright are not shown. Some photos show a related model in the same family and are labeled that way. Videos are from YouTube and load only when you press play.
+Sources were maker spec sheets and filings first, then press and analyst reports, then social posts labeled as claims. **The research was done by AI agents searching public sources and has not been audited by hand. Nothing was tested hands-on.** Many specs are undisclosed, unit counts are mostly company or analyst claims, and primary filings were mostly not opened. Prices and availability change quickly, so confirm with the maker before ordering. Foreign currencies are converted at about the rate on the source date. The interactive links demo videos for most versions and shows openly licensed photos (Creative Commons or public domain) for 56 versions, each with its credit, license and source link. Maker and press photos that remain under copyright are not shown. Some photos show a related model in the same family and are labeled that way. Demo links open YouTube.
 
-## How to read the dashboard
+## How to use the interactive
 
-A **year filter** at the top (from year, to year, and whether to include the 92 versions with no date) narrows every chart and table of robot versions; the producer, shipment, valuation, forecast and cost tables cover all years. Eleven tabs: **Overview** (eight takeaways, status by class and a bar for every year), **Photos and videos** (photos and demo videos grouped by full-size biped, wheeled base and small robot, newest or oldest first), **Price**, **Range and battery**, **Chips and memory**, **Software**, **Skills**, **Market and money**, **All models** (sortable, searchable, copy as CSV, with a demo video link per row), **Makers** and **Method**.
+**Head to head** compares up to four robots and lists the record holders. **Machines** has photos and demo videos, a timeline, price, battery, chip, software and skills charts, and a sortable table of every model that you can copy as CSV. **Money** covers funding, valuations, listed companies, shipments and forecasts. **Map** shows where the makers are, **Payback** is the calculator, and **Fine print** sets out coverage and method. Use **Open full screen** for the most room.
 
-**Sources:** maker spec sheets and filings, plus analyst and press coverage cited row by row in the dashboard tables, including [TechNode on Omdia's 2025 shipments](https://technode.com/2026/01/09/chinas-agibot-leads-global-humanoid-robot-shipments-in-2025-omdia-says/), [IT Brief on IDC's 2025 shipments](https://itbrief.com.au/story/chinese-vendors-dominate-humanoid-robot-market-in-2025) and [Humanoids Daily on IDC's first-half 2026 shipments](https://humanoidsdaily.com/news/idc-h1-2026-humanoid-shipments-agibot).
+**Sources:** maker spec sheets and filings, plus analyst and press coverage cited row by row in the interactive's tables, including [TechNode on Omdia's 2025 shipments](https://technode.com/2026/01/09/chinas-agibot-leads-global-humanoid-robot-shipments-in-2025-omdia-says/), [IT Brief on IDC's 2025 shipments](https://itbrief.com.au/story/chinese-vendors-dominate-humanoid-robot-market-in-2025) and [Humanoids Daily on IDC's first-half 2026 shipments](https://humanoidsdaily.com/news/idc-h1-2026-humanoid-shipments-agibot).
 
-*Corrected December 24, 2026. Unitree's and AgiBot's cumulative figures are production totals, not shipments. AgiBot's reported valuation is about $9B. Hugging Face is no longer ranked among humanoid makers. The title no longer says this is the whole history, because Honda's ASIMO is not included. Wording on prices, customer deployments, shipment rows and the Jetson end-of-life date is more exact. Copyrighted maker and press photos were removed.*
+*Corrected December 24, 2026. Unitree's and AgiBot's cumulative figures are production totals, not shipments. AgiBot's reported valuation is about $9B. Hugging Face is no longer ranked among humanoid makers. The title no longer says this is the whole history, because Honda's ASIMO is not included. Wording on prices, customer deployments, shipment rows and the Jetson end-of-life date is more exact. Copyrighted maker and press photos were removed. The article was also expanded that day with the funding, map and payback sections and a new interactive.*
     `,
     category: "Technology",
     themeId: "industrial-robotics",
@@ -11803,11 +11836,11 @@ A **year filter** at the top (from year, to year, and whether to include the 92 
     updatedAt: "2026-12-24",
     visualization: "humanoid-robot-platforms-compared-2026",
     format: "data-story",
-    tags: ["history of humanoid robots", "humanoid robots", "robotics", "Unitree", "AgiBot", "Figure AI", "NVIDIA Jetson", "robot prices", "embodied AI", "bill of materials"],
+    tags: ["history of humanoid robots", "payback calculator", "robot funding", "humanoid robots", "robotics", "Unitree", "AgiBot", "Figure AI", "NVIDIA Jetson", "robot prices", "embodied AI", "bill of materials"],
     keyPoints: [
-      "The dataset's 269 dated versions run from 2005 to 2026, and 217 of them (81%) were unveiled in 2024, 2025 or 2026: 38, 79 and 100 new versions a year, against 16 in all of 2005 to 2014.",
-      "Of 361 humanoid robot versions from 125 profiled makers, 91 ship to customers today; 67 are pilots, 21 are preorders, 59 are announcements, 72 are prototypes and 51 are retired.",
-      "The 62 versions with an orderable list or preorder price run from $1,149.99 to $290,000, with a median near $26.1k: $53.7k for full-size bipeds, $21.5k for wheeled bases and $14.8k for small, consumer and education models.",
+      "Of 361 humanoid robot versions from 125 makers, 91 ship to customers today, and the 62 with an orderable price have a median near $26.1k.",
+      "45 makers disclose $17.2B in funding, and Unitree (about $42B) and Figure AI (about $39B) carry the highest valuations.",
+      "A $200,000 robot costs about 3.9 times as much as the US warehouse worker it replaces on pilot assumptions, and about 0.9 times on vendors' own targets.",
     ],
   },
 ];

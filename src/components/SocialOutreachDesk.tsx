@@ -14,10 +14,10 @@ interface Props {
 }
 
 function scoreBadgeClass(score: number): string {
-  if (score >= 5) return "bg-emerald-600 text-white";
+  if (score >= 5) return "bg-emerald-700 text-white";
   if (score >= 4) return "bg-cyan-700 text-white";
   if (score >= 3) return "bg-slate-700 text-white";
-  if (score >= 2) return "bg-slate-400 text-white";
+  if (score >= 2) return "bg-slate-600 text-white";
   return "bg-slate-200 text-slate-700";
 }
 
@@ -55,7 +55,7 @@ export function SocialOutreachDesk({ rows, topFive, categories, siteUrl }: Props
             >
               <div className="min-w-0">
                 <div className="flex flex-wrap items-center gap-2">
-                  <span className="inline-flex h-7 w-7 items-center justify-center rounded-full bg-[#0f1629] text-sm font-bold text-white">
+                  <span className="inline-flex h-7 w-7 items-center justify-center rounded-full bg-cyan-300 text-sm font-bold text-slate-950">
                     {i + 1}
                   </span>
                   <span

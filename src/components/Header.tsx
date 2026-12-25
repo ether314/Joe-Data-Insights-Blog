@@ -1,14 +1,14 @@
 import Link from "@/components/Link";
 import { CATEGORIES, categorySlug } from "@/types/post";
+import { HeaderShell } from "./HeaderShell";
 import { SiteSearch } from "./SiteSearch";
 import { ThetaScribeLogo } from "./ThetaScribeLogo";
 
 const PRIMARY_NAV_CATEGORIES = CATEGORIES.slice(0, 2);
 
 export function Header() {
-
   return (
-    <header className="sticky top-0 z-50 border-b border-white/10 bg-[#0f1629] text-white shadow-lg">
+    <HeaderShell>
       <div className="relative mx-auto flex w-full max-w-none items-center justify-between gap-3 site-container py-2.5">
         <Link href="/" className="group flex min-w-0 items-center gap-2.5">
           <ThetaScribeLogo size={32} className="shrink-0 shadow-md transition group-hover:scale-105" />
@@ -71,6 +71,6 @@ export function Header() {
           <SiteSearch />
         </div>
       </div>
-    </header>
+    </HeaderShell>
   );
 }

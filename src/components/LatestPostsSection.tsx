@@ -81,11 +81,11 @@ export function LatestPostsSection({
           <div className="mt-10 flex flex-col items-center gap-2">
             <Link
               href={archiveHref}
-              className="inline-flex items-center gap-2 rounded-lg bg-[#0f1629] px-6 py-3 text-sm font-semibold text-white transition hover:bg-cyan-900"
+              className="inline-flex items-center gap-2 rounded-lg bg-cyan-300 px-6 py-3 text-sm font-semibold text-slate-950 transition hover:bg-cyan-200"
             >
               {archiveLabel}
               {archiveRemainder > 0 ? (
-                <span className="font-medium text-slate-300">({archiveRemainder} more)</span>
+                <span className="font-medium text-slate-950/80">({archiveRemainder} more)</span>
               ) : null}
             </Link>
           </div>

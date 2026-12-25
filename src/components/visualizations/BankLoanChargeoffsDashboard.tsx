@@ -102,7 +102,7 @@ function ToggleGroup<T extends string>({
 }
 
 function heatColor(v: number): string {
-  if (v <= 0) return "#e2e8f0";
+  if (v <= 0) return "var(--surface-3)";
   if (v < 0.25) return "#fef3c7";
   if (v < 0.75) return "#fde68a";
   if (v < 1.5) return "#fbbf24";
@@ -112,12 +112,6 @@ function heatColor(v: number): string {
 }
 
 function HeatmapPanel() {
-  const maxAbs = Math.max(
-    ...YEAR_END_HEAT.flatMap((r) =>
-      HEAT_YEARS.map((y) => Math.abs(heatValue(r, y))),
-    ),
-  );
-
   return (
     <div className="overflow-x-auto" tabIndex={0} role="group" aria-label="Data table">
       <table className="w-full min-w-[520px] border-collapse text-sm">
@@ -144,14 +138,13 @@ function HeatmapPanel() {
               </td>
               {HEAT_YEARS.map((y) => {
                 const v = heatValue(row, y as HeatYear);
-                const intensity = Math.min(1, Math.abs(v) / maxAbs);
                 return (
                   <td key={y} className="px-1 py-1">
                     <div
                       className="flex h-12 items-center justify-center rounded-md text-xs font-bold tabular-nums"
                       style={{
                         backgroundColor: heatColor(v),
-                        color: intensity > 0.55 ? "#fff" : "#1e293b",
+                        color: v <= 0 ? "var(--text)" : v >= 4 ? "#fff" : "#0f172a",
                       }}
                       title={`${row.category} ${y}: ${fmtPct(v)}`}
                     >

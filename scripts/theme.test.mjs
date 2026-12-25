@@ -1,0 +1,132 @@
+// Checks on the dark theme's source. Run: node --test scripts/theme.test.mjs
+// The rendered pages are checked by scripts/check-dark-theme.mjs after a build.
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import test from "node:test";
+
+const read = (file) => fs.readFileSync(new URL(`../${file}`, import.meta.url), "utf8");
+const css = read("src/app/globals.css");
+const root = css.match(/^:root \{([\s\S]*?)^\}/m)[1];
+const tokens = Object.fromEntries(
+  [...root.matchAll(/--([\w-]+):\s*(#[0-9a-f]{6});/g)].map(([, name, hex]) => [name, hex]),
+);
+
+function luminance(hex) {
+  const [r, g, b] = [1, 3, 5].map((i) => {
+    const c = parseInt(hex.slice(i, i + 2), 16) / 255;
+    return c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;
+  });
+  return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+}
+
+function contrast(a, b) {
+  const [hi, lo] = [luminance(a), luminance(b)].sort((x, y) => y - x);
+  return (hi + 0.05) / (lo + 0.05);
+}
+
+function assertReadable(text, surface) {
+  assert.ok(tokens[surface], `missing token --${surface}`);
+  const ratio = contrast(text, tokens[surface]);
+  assert.ok(ratio >= 4.5, `${text} on --${surface} is ${ratio.toFixed(2)}:1`);
+}
+
+const SURFACES = ["background", "band", "surface-1", "surface-2", "surface-3"];
+const TEXT = ["foreground", "text-strong", "text", "text-soft", "text-body", "text-muted", "accent", "accent-strong"];
+
+test("every surface is dark and every text token reads on it at 4.5:1 or better", () => {
+  for (const surface of [...SURFACES, "surface-4"]) {
+    assert.ok(luminance(tokens[surface] ?? "#ffffff") < 0.05, `--${surface} is not a dark color`);
+  }
+  for (const name of TEXT) {
+    assert.ok(tokens[name], `missing token --${name}`);
+    for (const surface of SURFACES) assertReadable(tokens[name], surface);
+  }
+  assertReadable("#ffffff", "surface-active");
+});
+
+test("each category accent is its own readable token", () => {
+  const source = read("src/lib/category-themes.ts");
+  const names = [...source.matchAll(/accent: "var\(--(cat-[a-z-]+)\)"/g)].map((m) => m[1]);
+  const categories = [...source.matchAll(/^ {4}tagline: /gm)].length;
+  assert.equal(names.length, categories, "a category accent is not a token");
+  assert.equal(new Set(names.map((name) => tokens[name])).size, categories, "two categories share a color");
+  for (const name of names) assertReadable(tokens[name], "surface-1");
+});
+
+test("the shell draws from the tokens, not from light-theme or hard-coded colors", () => {
+  const shell = [
+    "src/app/layout.tsx",
+    "src/app/not-found.tsx",
+    "src/app/categories/page.tsx",
+    "src/app/category/[slug]/page.tsx",
+    "src/app/blog/[slug]/page.tsx",
+    "src/components/Header.tsx",
+    "src/components/HeaderShell.tsx",
+    "src/components/Footer.tsx",
+    "src/components/SitePageHeader.tsx",
+  ];
+  for (const file of shell) {
+    assert.doesNotMatch(read(file), /bg-\[#0f1629\]|bg-slate-50 font-sans/, file);
+  }
+});
+
+test("prose, tables and sources carry no light-theme hex colors", () => {
+  const prose = css.slice(css.indexOf(".prose-content {"), css.indexOf('html[data-layout="fullscreen"]'));
+  assert.doesNotMatch(prose, /#(f8fafc|ffffff|e2e8f0|ecfeff|0f172a|1e293b|475569)\b/i);
+});
+
+test("motion stops for people who ask for reduced motion", () => {
+  assert.match(css, /@media \(prefers-reduced-motion: reduce\)[\s\S]*transition-duration/);
+});
+
+test("dashboards drawn dark keep their own shape colors, so maps match legends", () => {
+  const rules = [...css.matchAll(/^[.:][^{}]*?svg :is\((?!text)[^{]*\{/gm)].map((m) => m[0]);
+  const remaps = rules.filter((rule) => /\[(fill|stroke)="/.test(rule) && !rule.startsWith("html "));
+  assert.ok(remaps.length >= 8, `found only ${remaps.length} shape remap rules`);
+  for (const rule of remaps) assert.match(rule, /:not\(\[data-chart-raw\] \*\)/);
+  for (const name of [
+    "AirlineFaresCpiVersusJetFuelPrices2026",
+    "StreamingVideoCpiVersusCableAndSatelliteTvCpi2026",
+    "WorldCurrencyPegs2026",
+  ]) {
+    assert.match(read(`src/components/visualizations/${name}Dashboard.tsx`), /data-chart-raw/, name);
+  }
+});
+
+test("navy series are remapped as areas and as lines", () => {
+  for (const color of ["#1e3a5f", "#0f2744"]) {
+    for (const property of ["fill", "stroke"]) {
+      const rule = css.match(new RegExp(`svg :is\\((?!text)[^{}]*\\[${property}="${color}"\\][^{}]*\\{\\s*${property}: (#[0-9a-f]{6});`));
+      assert.ok(rule, `no ${property} remap for ${color}`);
+      const ratio = contrast(rule[1], tokens["surface-1"]);
+      assert.ok(ratio >= 3, `${rule[1]} on --surface-1 is ${ratio.toFixed(2)}:1`);
+    }
+  }
+});
+
+test("the CCP org chart draws its boxes and labels from the tokens", () => {
+  const source = read("src/components/visualizations/CcpNomenklaturaDashboard.tsx");
+  const chart = source.slice(source.indexOf("function HierarchyDiagram"), source.indexOf("function countSubUnits"));
+  assert.doesNotMatch(chart, /"#(ffffff|0f172a|64748b)"/);
+});
+
+test("lane2's light-theme data colors are overridden for marks and swatches alike", () => {
+  for (const property of ["background", "background-color"]) {
+    assert.ok(css.includes(`[style*="${property}:#f8fafc"]`), `empty cell set with ${property}`);
+  }
+  for (const color of ["#0f172a", "#101828", "#cbd5e1"]) {
+    assert.ok(css.includes(`[style*="background:${color}"]`), `swatch ${color}`);
+    assert.match(css, new RegExp(`path[^{]*\\[(fill|stroke)="${color}"\\]`), `mark ${color}`);
+  }
+});
+
+test("the pressed-toggle color applies to buttons only, not to dark panels or links", () => {
+  const selectors = [...css.matchAll(/^(\S*\.bg-slate-[89]00\.text-white)\b/gm)].map(([, s]) => s);
+  assert.deepEqual(selectors, ["button.bg-slate-900.text-white", "button.bg-slate-800.text-white"]);
+});
+
+test("the assembly-site map draws ocean and land in different tokens", () => {
+  const map = read("src/components/visualizations/CommercialAircraftFinalAssemblyGeography2026Dashboard.tsx");
+  assert.match(map, /<rect width="100" height="56" fill="var\(--surface-1\)"/);
+  assert.match(map, /fill="var\(--surface-4\)" stroke="var\(--line-strong\)"/);
+});
