@@ -234,7 +234,6 @@ export type PostSearchRecord = Pick<
   | "themeId"
   | "tags"
   | "imageUrl"
-  | "imageAlt"
 >;
 export const CATEGORIES: Category[] = [
   "Economics",

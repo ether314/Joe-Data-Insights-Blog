@@ -90,7 +90,6 @@ export async function getPostSearchIndex(): Promise<PostSearchRecord[]> {
     themeId: post.themeId,
     tags: post.tags,
     imageUrl: post.imageUrl,
-    imageAlt: post.imageAlt,
   }));
 }
 export { categorySlug };
