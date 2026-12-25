@@ -5,12 +5,15 @@
  * swatches that vanish into their card, series marks (lines, bars, areas) under
  * 3:1 against their card, and sideways scrolling at phone width. Every collapsed
  * panel (a closed <details>) is opened first, so its charts are judged too.
+ * A ring in the card's own color around a visible fill only separates neighbors, so
+ * it is not judged; decoration (gridlines, row stripes) is marked aria-hidden.
  * Charts inside [data-chart-raw] keep their own colors by design and skip the mark check.
  * Run after `npm run build`.
  *
  *   node scripts/check-dark-theme.mjs            a sample of every page type
  *   node scripts/check-dark-theme.mjs --all      every built page
  *   node scripts/check-dark-theme.mjs /about     the pages named
+ *   --verbose prints every finding, not only the first four of each page.
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -48,7 +51,9 @@ function everyPage() {
 }
 
 const args = process.argv.slice(2);
-const routes = args.includes("--all") ? everyPage() : args.length ? args : SAMPLE;
+const shown = args.includes("--verbose") ? Infinity : 4;
+const named = args.filter((arg) => !arg.startsWith("--"));
+const routes = args.includes("--all") ? everyPage() : named.length ? named : SAMPLE;
 
 /** Runs in the page: what on it is light, unreadable or too wide. */
 function audit() {
@@ -193,13 +198,15 @@ function audit() {
     // An open line has no area, so its default (black) fill never paints.
     const fill = el instanceof SVGLineElement || el instanceof SVGPolylineElement ? null : paint(el);
     const stroke = strokePaint(el);
-    for (const [kind, color] of [
-      ["fill", fill && fill[3] >= 0.5 ? fill : null],
-      ["stroke", stroke && stroke[3] >= 0.5 ? stroke : null],
+    const onCard = (color) => (color && color[3] >= 0.5 ? contrast(over(color, card), card) : null);
+    const filled = onCard(fill);
+    const stroked = onCard(stroke);
+    const ring = filled >= 3 && stroked !== null && stroked < 1.05;
+    for (const [kind, ratio] of [
+      ["fill", filled],
+      ["stroke", ring ? null : stroked],
     ]) {
-      if (!color) continue;
-      const ratio = contrast(over(color, card), card);
-      if (ratio < 3) marks.add(`${ratio.toFixed(2)}:1 ${kind} ${describe(el)}`);
+      if (ratio !== null && ratio < 3) marks.add(`${ratio.toFixed(2)}:1 ${kind} ${describe(el)}`);
     }
   }
   const wide = document.documentElement.scrollWidth - document.documentElement.clientWidth;
@@ -266,8 +273,8 @@ async function worker(width, queue) {
       ...(width < 500 && wide > 1 ? [`scrolls sideways by ${wide}px`] : []),
     ];
     failures += found.length;
-    for (const line of found.slice(0, 4)) console.error(`  ${width} ${route}: ${line}`);
-    if (found.length > 4) console.error(`  ${width} ${route}: and ${found.length - 4} more`);
+    for (const line of found.slice(0, shown)) console.error(`  ${width} ${route}: ${line}`);
+    if (found.length > shown) console.error(`  ${width} ${route}: and ${found.length - shown} more`);
   }
   await page.close();
 }
