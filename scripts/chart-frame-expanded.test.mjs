@@ -57,7 +57,7 @@ async function main() {
     if ((await expand.count()) === 0) fail(`post ${SLUG} has no expandable figure`);
     await expand.click();
     await page.waitForFunction(() => document.querySelector("dialog.chart-frame")?.matches(":modal"));
-    await page.waitForSelector("dialog.chart-frame .recharts-responsive-container .recharts-surface", {
+    await page.waitForSelector("dialog.chart-frame .recharts-responsive-container .recharts-wrapper > svg.recharts-surface", {
       timeout: 30_000,
     });
     ok("figure expanded on a 390 px phone");
@@ -77,7 +77,8 @@ async function main() {
 
     const fill = await page.evaluate(() => {
       const container = document.querySelector("dialog.chart-frame .recharts-responsive-container");
-      const surface = container?.querySelector(".recharts-surface");
+      // The chart's own svg; legend icons also carry recharts-surface, so match the wrapper's child.
+      const surface = container?.querySelector(".recharts-wrapper > svg.recharts-surface");
       return {
         box: Math.round(container.parentElement.getBoundingClientRect().height),
         svg: Math.round(surface?.getBoundingClientRect().height ?? 0),
