@@ -222,8 +222,10 @@ async function openPanels(page) {
   const unopened = [];
   let i = 0;
   for (; i < MAX_PANELS; i++) {
-    const next = page.locator(COLLAPSED).first();
-    if (!(await next.count())) break;
+    // Hold the element, not the locator: once clicked, the summary no longer matches COLLAPSED.
+    if (!(await page.locator(COLLAPSED).count())) break;
+    const next = await page.locator(COLLAPSED).first().elementHandle({ timeout: 2000 }).catch(() => null);
+    if (!next) break;
     await next.evaluate((el) => (el.dataset.hiveTried = "1"));
     const label = ((await next.innerText().catch(() => "")) || "").trim().slice(0, 30);
     await next.click({ timeout: 2000 }).catch(() => {});
