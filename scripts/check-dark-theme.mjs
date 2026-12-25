@@ -169,8 +169,9 @@ function audit() {
   // [data-chart-raw] keep their own colors by design; axes, grids and legends are not series.
   const strokePaint = (shape) => {
     const style = getComputedStyle(shape);
-    // Computed stroke widths are px strings ("1px"), so parse them; a zero-width stroke paints nothing.
-    if (style.stroke === "none" || style.stroke.startsWith("url(") || parseFloat(style.strokeWidth) < 1) return null;
+    // Computed stroke widths are px strings, but in a scaled SVG they are in user units, so a
+    // sub-pixel series line can still be visible: only a zero-width stroke paints nothing.
+    if (style.stroke === "none" || style.stroke.startsWith("url(") || parseFloat(style.strokeWidth) <= 0) return null;
     const [r, g, b, a] = rgba(style.stroke);
     let alpha = a * Number(style.strokeOpacity);
     for (let node = shape; node instanceof SVGElement; node = node.parentElement) {
@@ -180,7 +181,7 @@ function audit() {
   };
   const marks = new Set();
   for (const el of document.querySelectorAll("svg :is(line, polyline, path, rect, circle, ellipse, polygon)")) {
-    if (el.closest("[data-chart-raw], .sr-only, [aria-hidden=true], .recharts-cartesian-grid, .recharts-cartesian-axis, .recharts-legend-wrapper, .recharts-tooltip-wrapper")) continue;
+    if (el.closest("[data-chart-raw], .sr-only, [aria-hidden=true], .recharts-cartesian-grid, .recharts-cartesian-axis, .recharts-polar-grid, .recharts-polar-angle-axis, .recharts-polar-radius-axis, .recharts-legend-wrapper, .recharts-tooltip-wrapper")) continue;
     if (!drawn(el)) continue;
     const box = el.getBoundingClientRect();
     if (box.width < 2 && box.height < 2) continue;
@@ -225,7 +226,12 @@ async function openPanels(page) {
     // Hold the element, not the locator: once clicked, the summary no longer matches COLLAPSED.
     if (!(await page.locator(COLLAPSED).count())) break;
     const next = await page.locator(COLLAPSED).first().elementHandle({ timeout: 2000 }).catch(() => null);
-    if (!next) break;
+    if (!next) {
+      // The summary vanished between the count and the handle: report what is still closed.
+      const remaining = await page.locator(COLLAPSED).count().catch(() => 0);
+      if (remaining) unopened.push(`${remaining} panel(s) not reached after a detached summary`);
+      break;
+    }
     await next.evaluate((el) => (el.dataset.hiveTried = "1"));
     const label = ((await next.innerText().catch(() => "")) || "").trim().slice(0, 30);
     await next.click({ timeout: 2000 }).catch(() => {});
