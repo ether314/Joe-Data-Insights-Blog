@@ -25,6 +25,26 @@ test("trailing sentence punctuation is not part of the URL", () => {
   const parts = splitSourceEntry("Eurostat, see https://ec.europa.eu/eurostat/data.");
   assert.equal(parts.url, "https://ec.europa.eu/eurostat/data");
   assert.equal(parts.label, "ec.europa.eu");
+  assert.equal(parts.description, "Eurostat");
+});
+
+test("a URL ending a sentence leaves no stray punctuation in the description", () => {
+  const parts = splitSourceEntry("OECD — Social housing review https://www.oecd.org/report.html.");
+  assert.equal(parts.description, "OECD — Social housing review");
+  assert.equal(parts.url, "https://www.oecd.org/report.html");
+});
+
+test("a URL in parentheses leaves no empty or dangling parentheses", () => {
+  const parts = splitSourceEntry("Census (see https://www.census.gov/a) for tables");
+  assert.equal(parts.description, "Census for tables");
+  assert.equal(parts.url, "https://www.census.gov/a");
+});
+
+test("a markdown link keeps its label as the description and its URL as the link", () => {
+  const parts = splitSourceEntry("Census Bureau — [household tables](https://www.census.gov/data/tables.html)");
+  assert.equal(parts.description, "Census Bureau — household tables");
+  assert.equal(parts.url, "https://www.census.gov/data/tables.html");
+  assert.equal(parts.label, "census.gov");
 });
 
 test("an entry without a URL has no link and keeps its text", () => {
