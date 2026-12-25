@@ -22,10 +22,14 @@ export function HeroDataBackground({ subtle = false }: { subtle?: boolean }) {
     let dpr = 1;
 
     const opacity = subtle ? 0.45 : 1;
+    const calm = window.matchMedia("(prefers-reduced-motion: reduce)");
 
+    // False when nothing changed: a still picture must not reshuffle when a phone's toolbar slides away.
     const resize = () => {
-      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const nextDpr = Math.min(window.devicePixelRatio || 1, 2);
       const rect = canvas.getBoundingClientRect();
+      if (rect.width === width && rect.height === height && nextDpr === dpr) return false;
+      dpr = nextDpr;
       width = rect.width;
       height = rect.height;
       canvas.width = Math.floor(width * dpr);
@@ -48,6 +52,7 @@ export function HeroDataBackground({ subtle = false }: { subtle?: boolean }) {
       const barStep = subtle ? 22 : 14;
       const barCount = Math.floor(width / barStep);
       bars = Array.from({ length: barCount }, () => 0.2 + Math.random() * 0.8);
+      return true;
     };
 
     const drawGrid = (t: number) => {
@@ -144,8 +149,7 @@ export function HeroDataBackground({ subtle = false }: { subtle?: boolean }) {
       ctx.restore();
     };
 
-    const render = () => {
-      frame++;
+    const paint = () => {
       ctx.fillStyle = "#0a0f1c";
       ctx.fillRect(0, 0, width, height);
 
@@ -153,16 +157,34 @@ export function HeroDataBackground({ subtle = false }: { subtle?: boolean }) {
       drawBars(frame);
       drawWave(frame);
       drawNetwork();
+    };
 
+    const render = () => {
+      frame++;
+      paint();
       raf = requestAnimationFrame(render);
     };
 
+    // With reduced motion, one still frame and no loop.
+    const start = () => {
+      cancelAnimationFrame(raf);
+      if (calm.matches) paint();
+      else raf = requestAnimationFrame(render);
+    };
+
+    // Resizing clears the canvas; the loop repaints it, a still frame has to be redrawn here.
+    const onResize = () => {
+      if (resize() && calm.matches) paint();
+    };
+
     resize();
-    window.addEventListener("resize", resize);
-    raf = requestAnimationFrame(render);
+    window.addEventListener("resize", onResize);
+    calm.addEventListener("change", start);
+    start();
 
     return () => {
-      window.removeEventListener("resize", resize);
+      window.removeEventListener("resize", onResize);
+      calm.removeEventListener("change", start);
       cancelAnimationFrame(raf);
     };
   }, [subtle]);
