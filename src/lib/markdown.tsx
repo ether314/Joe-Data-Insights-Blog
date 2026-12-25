@@ -194,8 +194,10 @@ export function renderInlineMarkdown(text: string): ReactNode {
     if (next === nextBold) {
       const end = masked.indexOf("**", boldStart + 2);
       if (end === -1) {
-        nodes.push(remaining.slice(boldStart));
-        break;
+        // No closing ** : the opener is literal text, and the rest still renders (code spans, emphasis).
+        nodes.push("**");
+        remaining = remaining.slice(boldStart + 2);
+        continue;
       }
 
       const inner = remaining.slice(boldStart + 2, end);

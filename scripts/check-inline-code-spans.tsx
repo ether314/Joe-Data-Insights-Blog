@@ -26,6 +26,10 @@ const exact: Array<[string, string]> = [
   ["`a` and `b*c` and *d*", "<code>a</code> and <code>b*c</code> and <em>d</em>"],
   ["`[a](b*c)` then *d*", "<code>[a](b*c)</code> then <em>d</em>"],
   ["`](x)` and *y*", "<code>](x)</code> and <em>y</em>"],
+  // An unclosed ** is literal text; the code span and emphasis after it still render.
+  ["**note `x` and *em*", "**note <code>x</code> and <em>em</em>"],
+  ["**a `b`", "**a <code>b</code>"],
+  ["**open *em* text", "**open <em>em</em> text"],
 ];
 
 const contains: Array<[string, string]> = [
