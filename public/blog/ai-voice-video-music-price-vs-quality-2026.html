@@ -234,14 +234,15 @@
     pts.forEach(function (p) { if (p.fr) svg.appendChild(s('circle', { 'data-i': p.k, class: 'ring', cx: p.px, cy: p.py, r: 8.5, fill: 'none', stroke: C.amber, 'stroke-width': 1.8 })); });
     // labels: leader, frontier, tied; greedy placement avoiding other labels and dots
     var cand = pts.slice().sort(function (a, b) { return (b.lead ? 1 : 0) - (a.lead ? 1 : 0) || (b.fr ? 1 : 0) - (a.fr ? 1 : 0) || (b.tied ? 1 : 0) - (a.tied ? 1 : 0) || b.y - a.y; }).filter(function (p) { return p.lead || p.fr || p.tied; }).slice(0, 10);
-    var offs = [[10, -9, 'start'], [-10, -9, 'end'], [10, 17, 'start'], [-10, 17, 'end'], [0, -16, 'middle'], [0, 25, 'middle']];
+    var offs = [[10, -9, 'start'], [-10, -9, 'end'], [10, 17, 'start'], [-10, 17, 'end'], [0, -16, 'middle'], [0, 25, 'middle']]; var leaderOffs = [[16, -22, 'start'], [-16, -22, 'end'], [16, 30, 'start'], [-16, 30, 'end'], [0, -30, 'middle'], [0, 38, 'middle'], [22, 4, 'start'], [-22, 4, 'end']];
     function crosses(x0, y0, x1, y1, b) { return !(x1 + 2 < b[0] || x0 - 2 > b[2] || y1 + 1 < b[1] || y0 - 1 > b[3]); }
     function place(taken) {
       var boxes = taken.slice(), out = [];
       cand.forEach(function (p) {
         var txt = (p.name.length > 26 ? p.name.slice(0, 25) + '…' : p.name) + ' ' + money(p.x), w = txt.length * 6.15;
-        for (var i = 0; i < offs.length; i++) {
-          var o = offs[i], x0 = o[2] === 'start' ? p.px + o[0] : o[2] === 'end' ? p.px + o[0] - w : p.px + o[0] - w / 2, x1 = x0 + w, y0 = p.py + o[1] - 10, y1 = p.py + o[1] + 3;
+        var list = p.lead ? offs.concat(leaderOffs) : offs;
+        for (var i = 0; i < list.length; i++) {
+          var o = list[i], x0 = o[2] === 'start' ? p.px + o[0] : o[2] === 'end' ? p.px + o[0] - w : p.px + o[0] - w / 2, x1 = x0 + w, y0 = p.py + o[1] - 10, y1 = p.py + o[1] + 3;
           if (x0 < L + 2 || x1 > W - R - 2 || y0 < T || y1 > T + ph - 2) continue;
           var bad = boxes.some(function (b) { return crosses(x0, y0, x1, y1, b); });
           if (!bad) bad = pts.some(function (q) { if (q === p) return false; var cx = Math.max(x0, Math.min(q.px, x1)), cy = Math.max(y0, Math.min(q.py, y1)); return (cx - q.px) * (cx - q.px) + (cy - q.py) * (cy - q.py) < 70; });
