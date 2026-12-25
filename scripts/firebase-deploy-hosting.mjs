@@ -23,8 +23,15 @@
  *   FIREBASE_HOSTING_UPLOAD_RETRIES      default 8 per file
  *   HTTP_TIMEOUT                         hard cap ms per file (optional)
  *   FIREBASE_TOKEN                        CLI refresh token override
+ *   FIREBASE_ACCOUNT                      email of the saved CLI login to use
+ *
+ * Login: the CLI can hold several accounts, and its default may belong to other
+ * work. Unless one is named, this tries each saved login and publishes with the
+ * first that can open this site. It never changes the CLI's default account.
  *
  * Usage: node --dns-result-order=ipv4first scripts/firebase-deploy-hosting.mjs
+ *        node ... --account you@example.com   (same as FIREBASE_ACCOUNT)
+ *        node ... --check-login               (find the login, publish nothing)
  *        node ... --cli     (fallback: firebase-tools with concurrency=1)
  */
 import { spawnSync } from "node:child_process";
@@ -46,6 +53,7 @@ if (typeof net.setDefaultAutoSelectFamily === "function") {
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const args = process.argv.slice(2);
 const useCli = args.includes("--cli");
+const checkLoginOnly = args.includes("--check-login");
 const SITE =
   argOf("--site") ||
   JSON.parse(fs.readFileSync(path.join(root, ".firebaserc"), "utf8")).projects?.default ||
@@ -100,6 +108,8 @@ const uploadAgent = new https.Agent({
 
 let cachedToken = "";
 let tokenExpiresAt = 0;
+/** The login picked by chooseLogin(): { email, refreshToken }. */
+let login = null;
 
 function argOf(name) {
   const i = args.indexOf(name);
@@ -247,26 +257,111 @@ async function mapPool(items, concurrency, fn) {
   await Promise.all(Array.from({ length: n }, () => worker()));
 }
 
-function readRefreshToken() {
-  if (process.env.FIREBASE_TOKEN) return process.env.FIREBASE_TOKEN;
+/** Every login saved by the Firebase CLI, its default account first. */
+function savedLogins() {
   const candidates = [
     path.join(os.homedir(), ".config", "configstore", "firebase-tools.json"),
     path.join(process.env.APPDATA || "", "configstore", "firebase-tools.json"),
     path.join(process.env.LOCALAPPDATA || "", "configstore", "firebase-tools.json"),
     path.join(os.homedir(), ".firebase", "firebase-tools.json"),
-  ].filter(Boolean);
+  ];
+  const logins = [];
   for (const p of candidates) {
     if (!fs.existsSync(p)) continue;
     try {
       const j = JSON.parse(fs.readFileSync(p, "utf8"));
-      const t = j?.tokens ?? j?.user?.tokens ?? j;
-      if (typeof t?.refresh_token === "string") return t.refresh_token;
-      if (typeof t?.refreshToken === "string") return t.refreshToken;
+      const accounts = [
+        { user: j?.user, tokens: j?.tokens ?? j?.user?.tokens ?? j },
+        ...(Array.isArray(j?.additionalAccounts) ? j.additionalAccounts : []),
+      ];
+      for (const { user, tokens } of accounts) {
+        const refreshToken = tokens?.refresh_token ?? tokens?.refreshToken;
+        if (typeof refreshToken !== "string") continue;
+        if (logins.some((l) => l.refreshToken === refreshToken)) continue;
+        logins.push({ email: user?.email || "", refreshToken });
+      }
     } catch {
       /* skip unreadable store */
     }
   }
-  return null;
+  return logins;
+}
+
+async function exchangeToken(refreshToken) {
+  const res = await fetch("https://oauth2.googleapis.com/token", {
+    method: "POST",
+    headers: { "Content-Type": "application/x-www-form-urlencoded" },
+    body: new URLSearchParams({
+      ...FIREBASE_CLI_OAUTH,
+      refresh_token: refreshToken,
+      grant_type: "refresh_token",
+    }),
+    signal: AbortSignal.timeout(30_000),
+  });
+  const j = await res.json();
+  if (!j.access_token) {
+    const err = new Error(`token exchange failed: ${JSON.stringify(j).slice(0, 240)}`);
+    err.loginExpired = j.error === "invalid_grant";
+    throw err;
+  }
+  return j;
+}
+
+function keepToken(j) {
+  cachedToken = j.access_token;
+  tokenExpiresAt = Date.now() + Number(j.expires_in || 3600) * 1000;
+}
+
+/**
+ * Pick the login to publish with. A token from the environment is used as is; a
+ * named account is the only one tried; otherwise the first that can open SITE wins.
+ */
+async function chooseLogin() {
+  if (process.env.GOOGLE_ACCESS_TOKEN || process.env.FIREBASE_TOKEN) return;
+  const wanted = argOf("--account") || process.env.FIREBASE_ACCOUNT || "";
+  const saved = savedLogins();
+  const logins = wanted
+    ? saved.filter((l) => l.email.toLowerCase() === wanted.toLowerCase())
+    : saved;
+  if (!logins.length) {
+    throw new Error(
+      wanted
+        ? `${wanted} is not a saved Firebase login. Run \`firebase login:add ${wanted}\`.`
+        : "No Firebase credentials. Run `firebase login` or set FIREBASE_TOKEN.",
+    );
+  }
+  const rejected = [];
+  for (const candidate of logins) {
+    const name = candidate.email || "unnamed login";
+    let token;
+    try {
+      token = await exchangeToken(candidate.refreshToken);
+    } catch (err) {
+      // Only a dead login moves on to the next one; a network fault is not the login's.
+      if (!err.loginExpired) throw err;
+      rejected.push(`${name}: login has expired`);
+      continue;
+    }
+    const res = await fetch(`${API_ORIGIN}/projects/-/sites/${SITE}`, {
+      headers: { Authorization: `Bearer ${token.access_token}`, Accept: "application/json" },
+      signal: AbortSignal.timeout(30_000),
+    });
+    if (res.status === 401 || res.status === 403 || res.status === 404) {
+      rejected.push(`${name}: no access to ${SITE}`);
+      continue;
+    }
+    if (!res.ok) throw new Error(`could not check ${name} on ${SITE}: HTTP ${res.status}`);
+    login = candidate;
+    keepToken(token);
+    for (const r of rejected) console.log(`[deploy] skipped ${r}`);
+    console.log(`[deploy] publishing as ${name}`);
+    return;
+  }
+  throw new Error(
+    `No saved Firebase login can publish to ${SITE}.\n  ${rejected.join("\n  ")}\n` +
+      "Run `firebase login:add` with the account that owns the project, " +
+      "or `firebase login --reauth` if its login has expired.",
+  );
 }
 
 async function accessToken(force = false) {
@@ -276,28 +371,9 @@ async function accessToken(force = false) {
     tokenExpiresAt = Date.now() + 50 * 60_000;
     return cachedToken;
   }
-  const rt = readRefreshToken();
-  if (!rt) {
-    throw new Error(
-      "No Firebase credentials. Run `npx firebase-tools@latest login` or set FIREBASE_TOKEN.",
-    );
-  }
-  const res = await fetch("https://oauth2.googleapis.com/token", {
-    method: "POST",
-    headers: { "Content-Type": "application/x-www-form-urlencoded" },
-    body: new URLSearchParams({
-      ...FIREBASE_CLI_OAUTH,
-      refresh_token: rt,
-      grant_type: "refresh_token",
-    }),
-    signal: AbortSignal.timeout(30_000),
-  });
-  const j = await res.json();
-  if (!j.access_token) {
-    throw new Error(`token exchange failed: ${JSON.stringify(j).slice(0, 240)}`);
-  }
-  cachedToken = j.access_token;
-  tokenExpiresAt = Date.now() + Number(j.expires_in || 3600) * 1000;
+  const refreshToken = process.env.FIREBASE_TOKEN || login?.refreshToken;
+  if (!refreshToken) throw new Error("No Firebase login chosen.");
+  keepToken(await exchangeToken(refreshToken));
   return cachedToken;
 }
 
@@ -585,7 +661,14 @@ function deployViaCli() {
     );
 const result = spawnSync(
   "npx",
-  ["firebase-tools@latest", "deploy", "--only", "hosting", "--non-interactive"],
+  [
+    "firebase-tools@latest",
+    "deploy",
+    "--only",
+    "hosting",
+    "--non-interactive",
+    ...(login?.email ? ["--account", login.email] : []),
+  ],
       { cwd: root, stdio: "inherit", shell: true, env },
     );
     const status = result.status ?? 1;
@@ -601,17 +684,17 @@ const result = spawnSync(
   return 1;
 }
 
-if (!fs.existsSync(path.join(OUT_DIR, "index.html"))) {
+if (!checkLoginOnly && !fs.existsSync(path.join(OUT_DIR, "index.html"))) {
   console.error("Missing out/index.html — run npm run build first.");
   process.exit(1);
 }
 
-if (useCli) {
-  process.exit(deployViaCli());
-}
-
 try {
-  await main();
+  await chooseLogin();
+  if (!checkLoginOnly) {
+    if (useCli) process.exit(deployViaCli());
+    await main();
+  }
 } catch (err) {
   console.error("[deploy] failed:", err?.stack || err);
   process.exit(1);
