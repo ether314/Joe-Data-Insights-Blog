@@ -64,7 +64,7 @@ export function checkOverrides(root, slugs) {
       continue;
     }
     if (value.title.length > MAX_TITLE) report(`title is over ${MAX_TITLE} characters`);
-    if (!value.imageAlt.startsWith("Illustration:")) report('imageAlt must start with "Illustration:"');
+    if (!/^(Photo|Illustration):/.test(value.imageAlt)) report('imageAlt must start with "Photo:" or "Illustration:"');
     if (value.imageUrl !== `/images/thumbs/${slug}.jpg`) {
       report(`imageUrl must be /images/thumbs/${slug}.jpg`);
     } else if (!fs.existsSync(path.join(root, "public", value.imageUrl))) {

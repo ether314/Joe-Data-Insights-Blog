@@ -32,6 +32,20 @@ test("a complete override for a published post passes", (t) => {
   assert.deepEqual(checkOverrides(root, ["a"]), []);
 });
 
+test("a stock photo's alt text may start with Photo:, and other wording is reported", (t) => {
+  const root = fixture(
+    t,
+    {
+      "batch-01.json": { a: { ...good("a"), imageAlt: "Photo: stacked coins" } },
+      "batch-02.json": { b: { ...good("b"), imageAlt: "Stacked coins" } },
+    },
+    ["a", "b"],
+  );
+  const problems = checkOverrides(root, ["a", "b"]);
+  assert.equal(problems.length, 1);
+  assert.match(problems[0], /b: imageAlt must start with/);
+});
+
 test("unknown slug and missing image are reported", (t) => {
   const root = fixture(t, { "batch-01.json": { gone: good("gone") } });
   const problems = checkOverrides(root, ["a"]).join("\n");

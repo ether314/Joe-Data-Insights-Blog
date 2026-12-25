@@ -14,13 +14,13 @@ This version has breaking changes — APIs, conventions, and file structure may 
 
 ## Blog post hero / thumbnail images
 
-When creating or updating a blog post, **always generate a beautiful hero/thumbnail image** using the post content as context (title, excerpt, category, key data themes, and visualization subject).
+Every new or updated post gets a hero/thumbnail image built from the post's subject and one of its real figures. **Prefer a stock photo**; generate art only when no photo fits.
 
-1. Use the **GenerateImage** tool with a detailed prompt derived from the post — do not hand-code SVG placeholders or skip the image.
-2. Save as **PNG** at `public/images/{category-slug}-{topic-slug}-hero.png` (16:9 aspect ratio).
-3. Wire in `src/data/posts.ts`: set `imageUrl` to `/images/...` and write a descriptive `imageAlt`.
-4. Record in `artifacts/backend-manifest.json`: `heroImage` and `heroImageUrl`.
-5. Style: Visual Capitalist–inspired — dark navy palette, cinematic data-viz aesthetic, bold and readable at card thumbnail size, no clutter or illegible micro-text.
+1. Find photos with `scripts/thumbs/stock.py` (Pexels, then Wikimedia Commons), look at the sheet, and record the one you use. Then put the hook and figure on it with `scripts/thumbs/compose.py`. See `scripts/thumbs/README.md`.
+2. Pick a subject, not an event: no identifiable person, brand logo, or photo that could be read as showing the story's own event. Never hand-code an SVG placeholder or skip the image.
+3. Save the finished 16:9 image to `public/images/thumbs/{slug}.jpg`.
+4. Wire it in (`imageUrl`, or an override in `src/data/clickbait/`) and write an `imageAlt` that starts "Photo:" and describes the picture and its figure ("Illustration:" for generated art).
+5. Record in `artifacts/backend-manifest.json`: `heroImage` and `heroImageUrl`.
 
 Every post needs a PNG or JPG hero. Listing cards and articles serve small WebP copies of it, made by `scripts/make-image-variants.mjs` before each build (git-ignored, do not commit them).
 
