@@ -22,7 +22,7 @@ python3 -I scripts/thumbs/compose.py thumbs.json OUT --sheet sheet.png   # "art"
 Both need Python with Pillow. `stock.py` searches the
 [WordPress Photo Directory](https://wordpress.org/photos/) (all CC0) first, then Wikimedia
 Commons for CC0 and public domain photos. Neither needs a key. Sources of the photos in use
-are in `credits.json`. The fonts in `fonts/` are under the SIL Open Font License
+are in `credits/`, one file per post. The fonts in `fonts/` are under the SIL Open Font License
 (`fonts/LICENSES.txt`).
 
 Look at every sheet and every finished thumbnail. Alt text starts "Photo:". Every hook,
