@@ -272,7 +272,7 @@ export default function FireballsDashboard() {
                 className={`flex h-32 min-w-0 flex-1 flex-col justify-end ${year === y.year ? "bg-white/15" : "hover:bg-white/10"} ${FOCUS}`}
               >
                 <span
-                  className={`block w-full rounded-t-sm ${year === y.year ? "bg-white" : "bg-amber-400"}`}
+                  className={`block w-full rounded-t-sm ${year === y.year ? "bg-[#fff]" : "bg-amber-400"}`}
                   style={{ height: `${(100 * y.count) / TALLEST}%` }}
                 />
               </button>
