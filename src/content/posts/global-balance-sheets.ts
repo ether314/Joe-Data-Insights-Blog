@@ -42,7 +42,7 @@ export const post: Post = {
   id: "global-balance-sheets",
   slug: "global-balance-sheets",
   title: `Debt 'Fell' in ${summary.ratioDown} of ${summary.economies} Economies. Only ${summary.owesLess.join(" and ")} Owes Less Than in 2020`,
-  excerpt: `Debt-to-GDP ratios dropped almost everywhere. Counted in money, ${summary.ratioDownButOwesMore} of those ${summary.ratioDown} economies owe more than at the end of 2020. Here is who owes, who owns and who the world owes.`,
+  excerpt: `Debt-to-GDP ratios, financial firms aside, dropped almost everywhere. Counted in money, ${summary.ratioDownButOwesMore} of those ${summary.ratioDown} economies owe more than at the end of 2020. Here is who owes, who owns and who the world owes.`,
   category: "Economics",
   themeId: "global-balance-sheets",
   imageUrl: "/images/thumbs/global-balance-sheets.jpg",
@@ -53,11 +53,11 @@ export const post: Post = {
   format: "data-story",
   tags: ["global debt", "debt to GDP", "household wealth", "net international investment position", "BIS", "OECD"],
   keyPoints: [
-    `Total debt fell as a share of GDP in ${summary.ratioDown} of ${summary.economies} economies from end-2020 to end-2025, but only ${summary.owesLess.join(" and ")} owes less money`,
+    `Total non-financial debt fell as a share of GDP in ${summary.ratioDown} of ${summary.economies} economies from end-2020 to end-2025, but only ${summary.owesLess.join(" and ")} owes less money`,
     `Against end-2019, before the pandemic spike, only ${summary.ratioDownSince2019} of ${summary.economies} ratios are lower`,
-    `US households hold the most financial wealth for the size of their economy, while the United States is a net debtor to the world by ${trillion(data.netPosition.usTrillionUsd!)}`,
+    `Among the ${wealth.length} OECD members with data, US households hold the most financial wealth for the size of their economy, while the United States is a net debtor to the world by ${trillion(data.netPosition.usTrillionUsd!)}`,
   ],
-  content: `Since the end of 2020, total debt has **fallen as a share of GDP in ${summary.ratioDown} of ${summary.economies} economies**. That sounds like the world paid down its pandemic borrowing. It mostly did not. In ${summary.ratioDownButOwesMore} of those ${summary.ratioDown}, households, companies and government together owe more money than they did before. Only **${summary.owesLess.join(" and ")}** owes less.
+  content: `Since the end of 2020, total non-financial debt (what households, non-financial companies and government owe) has **fallen as a share of GDP in ${summary.ratioDown} of ${summary.economies} economies**. That sounds like the world paid down its pandemic borrowing. It mostly did not. In ${summary.ratioDownButOwesMore} of those ${summary.ratioDown}, those borrowers together owe more money than they did before. Only **${summary.owesLess.join(" and ")}** owes less.
 
 ## A smaller ratio, a bigger bill
 
@@ -65,19 +65,19 @@ A debt ratio divides what is owed by the size of the economy, both counted in mo
 
 In the United States, debt went from ${pct(us.from)} to ${pct(us.to)} of GDP while the amount owed rose ${pct(us.moneyChangePct)}. In Japan the ratio went from ${pct(japan.from)} to ${pct(japan.to)} and the amount rose ${pct(japan.moneyChangePct)}. Ireland is the exception: its ratio dropped from ${pct(ireland.from)} to ${pct(ireland.to)}, and the amount owed fell ${pct(Math.abs(ireland.moneyChangePct))}. Irish figures are heavily shaped by multinational companies, so they say little about a typical Irish borrower.
 
-The starting point matters. The end of 2020 was the worst of the pandemic, when output had collapsed and borrowing had jumped. Measured from the end of 2019, only ${summary.ratioDownSince2019} of the ${summary.economies} ratios are lower today.
+The starting point matters. The pandemic had pushed ratios up: ${summary.ratioUpIn2020} of the ${summary.economies} were higher at the end of 2020 than a year earlier, after a year of heavy borrowing and weak output. Measured from the end of 2019, only ${summary.ratioDownSince2019} of the ${summary.economies} ratios are lower today.
 
 China moved the other way. Its debt went from ${pct(china.from)} to ${pct(china.to)} of GDP, the largest rise in the group, and the amount owed grew ${pct(china.moneyChangePct)}.
 
 ## Who carries the most debt
 
-For all borrowers together, ${total[0].name} stands at ${pct(total[0].value)} of GDP, ${total[1].name} at ${pct(total[1].value)} and ${total[2].name} at ${pct(total[2].value)}. The leaders differ by who is borrowing.
+For households, non-financial companies and government together, ${total[0].name} stands at ${pct(total[0].value)} of GDP, ${total[1].name} at ${pct(total[1].value)} and ${total[2].name} at ${pct(total[2].value)}. The leaders differ by who is borrowing.
 
 ${table("Government debt, % of GDP", government.slice(0, 6))}
 
 ${table("Household debt, % of GDP", households.slice(0, 6))}
 
-${table("Company debt, % of GDP", companies.slice(0, 6))}
+${table("Non-financial company debt, % of GDP", companies.slice(0, 6))}
 
 Government debt here is gross: what a government owns is not subtracted. Company debt is far higher in places such as ${companies[0].name}, where many multinationals and holding companies are registered.
 
@@ -89,17 +89,17 @@ At the other end, ${position[position.length - 1].name} is a net debtor by ${pct
 
 ## Who holds the most wealth
 
-Yet American households hold the most financial wealth for the size of their economy. Their financial assets minus their debts came to ${trillion(data.householdWealth.usTrillionUsd!)} at the end of 2025, or ${pct(wealth[0].value)} of GDP, ahead of ${wealth[1].name}, ${wealth[2].name} and ${wealth[3].name}.
+Yet among the ${wealth.length} OECD members with data, American households hold the most financial wealth for the size of their economy. Their financial assets minus their debts came to ${trillion(data.householdWealth.usTrillionUsd!)} at the end of 2025, or ${pct(wealth[0].value)} of GDP, ahead of ${wealth[1].name}, ${wealth[2].name} and ${wealth[3].name}.
 
 ${table("Household net financial wealth, % of GDP", [...wealth.slice(0, 6), ...wealth.slice(-3)])}
 
-The table shows the top six and the bottom three. Norway is near the bottom for households even though the country is the largest net creditor: much of its foreign wealth is not on household balance sheets.
+The table shows the top six and the bottom three. Norway is near the bottom for households even though the country is the largest net creditor for its size among the ${position.length} OECD members with data: much of its foreign wealth is not on household balance sheets.
 
 ## How to read these figures
 
-Debt comes from the BIS total credit statistics. The total here adds household and company debt, at market value, to government debt at nominal (face) value, so that falling bond prices do not count as debt repaid. ${data.debt.length - summary.economies === 1 ? "One economy" : `${data.debt.length - summary.economies} economies`} without a nominal government figure is left out of the totals. Money amounts are in national currency and are not adjusted for inflation, which is why high-inflation economies show very large increases.
+Debt comes from the BIS total credit statistics, which cover non-financial borrowers: the debt of banks and other financial firms is not counted. The total here adds household and non-financial company debt, at market value, to government debt at nominal (face) value, so that falling bond prices do not count as debt repaid. ${data.debt.length - summary.economies === 1 ? "One economy" : `${data.debt.length - summary.economies} economies`} without a nominal government figure is left out of the totals. Money amounts are in national currency and are not adjusted for inflation, which is why high-inflation economies show very large increases.
 
-Net positions and household balance sheets come from the OECD and cover only OECD members that publish the figures in national currency. Household wealth counts deposits, shares, funds, insurance and pension claims and other financial assets, minus debts. It leaves out homes and land, and countries with large funded pension systems look richer on this measure than countries that pay pensions from taxes. A missing figure is left blank rather than counted as zero.
+Net positions and household balance sheets come from the OECD and cover only OECD members that publish the figures in national currency. Household figures, for debt and for wealth, include the non-profit institutions that serve households. Household wealth counts deposits, shares, funds, insurance and pension claims and other financial assets, minus debts. It leaves out homes and land, and countries with large funded pension systems look richer on this measure than countries that pay pensions from taxes. A missing figure is left blank rather than counted as zero.
 
 Sources:
 [BIS]: Bank for International Settlements, total credit statistics, 2019 to 2025, retrieved ${data.retrieved}. https://data.bis.org/topics/TOTAL_CREDIT

@@ -13,7 +13,7 @@ export interface Ratios {
 export interface DebtRow {
   code: string;
   name: string;
-  /** Households and companies plus government at nominal value, % of GDP. */
+  /** Households and non-financial companies plus government at nominal value, % of GDP. */
   total: Ratios;
   /** Change in the same debt in national currency, end-2020 to end-2025. */
   moneyChangePct: number | null;
@@ -68,6 +68,9 @@ export function debtSummary(data: BalanceSheetData) {
     ratioDown: ratioDown.length,
     ratioDownButOwesMore: ratioDown.filter((row) => row.moneyChangePct > 0).length,
     owesLess: rows.filter((row) => row.moneyChangePct < 0).map((row) => row.name),
+    ratioUpIn2020: data.debt.filter(
+      (row) => row.total.y2019 !== null && row.total.y2020 !== null && row.total.y2020 > row.total.y2019,
+    ).length,
     ratioDownSince2019: data.debt.filter(
       (row) => row.total.y2019 !== null && row.total.y2025 !== null && row.total.y2025 < row.total.y2019,
     ).length,

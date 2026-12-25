@@ -78,6 +78,8 @@ test("the headline and the text's claims hold in the fetched data", () => {
   assert.ok(summary.ratioDown > summary.economies / 2);
   assert.equal(summary.ratioDownButOwesMore, summary.ratioDown - 1);
   assert.ok(summary.ratioDownSince2019 < summary.ratioDown);
+  // The text says the pandemic pushed ratios up.
+  assert.ok(summary.ratioUpIn2020 > summary.economies / 2 && summary.ratioUpIn2020 <= summary.economies);
   assert.equal(summary.biggestRise.name, "China");
   // "Since 2019" is counted over the same economies as "since 2020".
   assert.deepEqual(

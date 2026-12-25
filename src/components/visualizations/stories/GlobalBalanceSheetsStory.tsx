@@ -18,7 +18,7 @@ const compared = comparedDebt(data);
 
 const SHORT = 12;
 const SECTORS: { key: DebtSector; label: string }[] = [
-  { key: "total", label: "All debt" },
+  { key: "total", label: "All non-financial" },
   { key: "government", label: "Government" },
   { key: "households", label: "Households" },
   { key: "companies", label: "Companies" },
@@ -149,14 +149,14 @@ export function GlobalBalanceSheetsStory() {
 
       <Panel
         title="The ratio fell. The bill did not."
-        note="Change in total debt as a share of GDP, end-2020 to end-2025, in percentage points. Under each: the change in the same debt counted in national currency, not adjusted for inflation. Amber marks an economy that owes less money."
+        note="Change in the debt of households, non-financial companies and government as a share of GDP, end-2020 to end-2025, in percentage points. Banks and other financial firms are not counted. Under each: the change in the same debt counted in national currency, not adjusted for inflation. Amber marks an economy that owes less money."
       >
         <Bars rows={changes} />
       </Panel>
 
       <Panel
         title="Who carries the most debt"
-        note="Debt as a share of GDP at end-2025. The white tick is end-2020. An economy with no published figure is left out."
+        note="Debt of households, non-financial companies and government as a share of GDP at end-2025; banks and other financial firms are not counted. The white tick is end-2020. An economy with no published figure is left out."
       >
         <div role="group" aria-label="Borrowing sector" className="mb-4 flex flex-wrap gap-2">
           {SECTORS.map(({ key, label }) => (
@@ -185,7 +185,7 @@ export function GlobalBalanceSheetsStory() {
 
       <Panel
         title="Where households hold the most financial wealth"
-        note="Household financial assets minus household debts at end-2025, as a share of GDP, OECD data. Homes and land are not counted. The white tick is end-2020."
+        note="Financial assets minus debts of households (including non-profits that serve them) at end-2025, as a share of GDP, for OECD members with data. Homes and land are not counted. The white tick is end-2020."
       >
         <Bars rows={levelRows(rankedPositions(data.householdWealth.countries), percent)} />
       </Panel>
