@@ -107,5 +107,8 @@ test("the post, its chart and its hero are registered", () => {
   assert.match(read("src/content/posts/index.ts"), /from "\.\/global-balance-sheets";/);
   assert.match(read("src/content/visualizations.tsx"), /"lane-global-balance-sheets": dynamic/);
   assert.ok(JSON.parse(read("src/content/smoke-markers.json")).some((m) => m.slug === slug));
-  assert.ok(fs.statSync("public/images/economics-global-balance-sheets-hero.png").size > 0);
+  const hero = `/images/thumbs/${slug}.jpg`;
+  assert.ok(read(`src/content/posts/${slug}.ts`).includes(`imageUrl: "${hero}"`));
+  assert.equal(JSON.parse(read(`lanes/manifests/${slug}.json`)).hero, hero);
+  assert.deepEqual([...fs.readFileSync(`public${hero}`).subarray(0, 2)], [0xff, 0xd8]);
 });

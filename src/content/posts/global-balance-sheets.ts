@@ -41,12 +41,12 @@ const ireland = debtOf("IE");
 export const post: Post = {
   id: "global-balance-sheets",
   slug: "global-balance-sheets",
-  title: `Debt 'Fell' in ${summary.ratioDown} of ${summary.economies} Economies Since 2020. Only ${summary.owesLess.join(" and ")} Actually Owes Less`,
+  title: `Debt 'Fell' in ${summary.ratioDown} of ${summary.economies} Economies. Only ${summary.owesLess.join(" and ")} Owes Less Than in 2020`,
   excerpt: `Debt-to-GDP ratios dropped almost everywhere. Counted in money, ${summary.ratioDownButOwesMore} of those ${summary.ratioDown} economies owe more than at the end of 2020. Here is who owes, who owns and who the world owes.`,
   category: "Economics",
   themeId: "global-balance-sheets",
-  imageUrl: "/images/economics-global-balance-sheets-hero.png",
-  imageAlt: `Grid of ${summary.economies} economies showing that debt ratios fell in ${summary.ratioDown} since 2020 while only ${summary.owesLess.join(" and ")} owes less money`,
+  imageUrl: "/images/thumbs/global-balance-sheets.jpg",
+  imageAlt: `Illustration: tall stacks of gold coins next to the figure ${summary.ratioDownButOwesMore} of ${summary.ratioDown}, the economies with a lower debt ratio that still owe more money than in 2020`,
   publishedAt: "2026-12-24T12:00:00Z",
   featured: false,
   visualization: "lane-global-balance-sheets",
@@ -89,7 +89,7 @@ At the other end, ${position[position.length - 1].name} is a net debtor by ${pct
 
 ## Who holds the most wealth
 
-Yet American households are the richest in this comparison. Their financial assets minus their debts came to ${trillion(data.householdWealth.usTrillionUsd!)} at the end of 2025, or ${pct(wealth[0].value)} of GDP, ahead of ${wealth[1].name}, ${wealth[2].name} and ${wealth[3].name}.
+Yet American households hold the most financial wealth for the size of their economy. Their financial assets minus their debts came to ${trillion(data.householdWealth.usTrillionUsd!)} at the end of 2025, or ${pct(wealth[0].value)} of GDP, ahead of ${wealth[1].name}, ${wealth[2].name} and ${wealth[3].name}.
 
 ${table("Household net financial wealth, % of GDP", [...wealth.slice(0, 6), ...wealth.slice(-3)])}
 
