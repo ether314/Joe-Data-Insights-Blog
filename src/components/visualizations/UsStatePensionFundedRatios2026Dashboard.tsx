@@ -238,13 +238,15 @@ export function UsStatePensionFundedRatios2026Dashboard() {
             { id: "path", label: "National path" },
           ]}
         />
-        <ToggleGroup
-          label="Region"
-          value={region}
-          onChange={setRegion}
-          options={REGION_OPTIONS.map((r) => ({ id: r.id, label: r.label }))}
-        />
-        {(view === "distribution" || view === "concentration") && (
+        {(view === "distribution" || view === "scatter") && (
+          <ToggleGroup
+            label="Region"
+            value={region}
+            onChange={setRegion}
+            options={REGION_OPTIONS.map((r) => ({ id: r.id, label: r.label }))}
+          />
+        )}
+        {view === "distribution" && (
           <ToggleGroup
             label="Rank by"
             value={sortMetric}

@@ -150,21 +150,23 @@ export function CreditCard90DayDelinquencyVersusRevolvingBalances2026Dashboard()
             {v.label}
           </button>
         ))}
-        <label className="ml-auto flex items-center gap-2 text-sm text-slate-600">
-          <span className="hidden sm:inline">Range</span>
-          <select
-            className="rounded-lg border border-slate-200 bg-white px-2 py-1.5 text-sm"
-            value={range}
-            onChange={(e) => setRange(e.target.value as RangeId)}
-            aria-label="Time range"
-          >
-            {RANGE_OPTIONS.map((r) => (
-              <option key={r.id} value={r.id}>
-                {r.label}
-              </option>
-            ))}
-          </select>
-        </label>
+        {view !== "products" && (
+          <label className="ml-auto flex items-center gap-2 text-sm text-slate-600">
+            <span className="hidden sm:inline">Range</span>
+            <select
+              className="rounded-lg border border-slate-200 bg-white px-2 py-1.5 text-sm"
+              value={range}
+              onChange={(e) => setRange(e.target.value as RangeId)}
+              aria-label="Time range"
+            >
+              {RANGE_OPTIONS.map((r) => (
+                <option key={r.id} value={r.id}>
+                  {r.label}
+                </option>
+              ))}
+            </select>
+          </label>
+        )}
       </div>
 
       {(view === "dual" || view === "index") && (
