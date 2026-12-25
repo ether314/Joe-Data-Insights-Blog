@@ -408,13 +408,17 @@ html {
   list-style: decimal;
   counter-reset: none;
   margin-bottom: 0;
-  padding-left: 1.25rem;
+  padding-left: 1.5rem;
   color: var(--text-body);
 }
 
+/* One card per source. The list number stays outside, to the left of its card. */
 .prose-content .sources-block li {
   margin-bottom: 0.5rem;
-  padding-left: 0;
+  padding: 0.625rem 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  background-color: var(--surface-2);
   line-height: 1.6;
 }
 
@@ -441,6 +445,18 @@ html {
   font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   font-size: 0.78em;
   white-space: nowrap;
+}
+
+.prose-content .source-desc {
+  display: block;
+  margin-top: 0.25rem;
+  overflow-wrap: anywhere;
+}
+
+.prose-content .source-link {
+  display: inline-block;
+  max-width: 100%;
+  margin-top: 0.25rem;
 }
 
 .prose-content .sources-block a {

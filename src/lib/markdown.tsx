@@ -84,15 +84,10 @@ function renderSourcesBlock(
         {entries.map((entry, j) => {
           const parts = splitSourceEntry(entry.text);
           return (
-            <li
-              key={j}
-              className="mb-2 rounded-lg border border-current/15 px-3 py-2.5 leading-relaxed"
-            >
-              <span className="source-tag mr-2 inline-block rounded-full border border-current/30 px-2 py-0.5 text-xs font-semibold tracking-wide">
-                {entry.tag}
-              </span>
+            <li key={j}>
+              <span className="source-tag">{entry.tag}</span>
               {parts.description ? (
-                <span className="block break-words">
+                <span className="source-desc">
                   {renderSourceEntryText(parts.description)}
                 </span>
               ) : null}
@@ -102,7 +97,7 @@ function renderSourcesBlock(
                   title={parts.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-1 inline-block max-w-full break-all text-xs font-semibold text-cyan-700 underline decoration-cyan-700/40 underline-offset-2 hover:text-cyan-900"
+                  className="source-link"
                 >
                   {parts.label}
                 </a>

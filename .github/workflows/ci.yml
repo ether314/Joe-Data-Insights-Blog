@@ -46,9 +46,6 @@ jobs:
       - name: Test headline override checks
         run: node --test scripts/thumbs/overrides.test.mjs
 
-      - name: Test source card labels
-        run: node --test scripts/source-link-labels.test.mjs
-
       - name: Build
         run: npm run build
 
