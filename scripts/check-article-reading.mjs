@@ -54,7 +54,11 @@ const state = (page) =>
       label: button.getAttribute("aria-label"),
       minHeight: dialog.parentElement.style.minHeight,
       sameChart: window.__chart?.isConnected && dialog.contains(window.__chart),
-      animations: document.getAnimations().length,
+      // The site's reduced-motion rule leaves 0.01ms stubs, which nobody sees.
+      motion: document
+        .getAnimations()
+        .filter((a) => Number(a.effect.getComputedTiming().duration) > 1)
+        .map((a) => `${a.constructor.name} on ${a.effect.target?.getAttribute("class")}`),
       scrollY: window.scrollY,
     };
   });
@@ -79,7 +83,7 @@ async function checkFullScreen(page, width, height) {
     check(open.focused && open.label === "Close full screen figure", `${width}px: focus is on Close`);
     check(open.sameChart, `${width}px: the same chart is shown, not a new copy`);
     check(open.minHeight !== "", `${width}px: the page keeps the figure's place`);
-    check(open.animations === 0, `${width}px: motion under prefers-reduced-motion`);
+    check(open.motion.length === 0, `${width}px: motion under prefers-reduced-motion: ${open.motion.join("; ")}`);
 
     if (way === "Escape") await page.keyboard.press("Escape");
     else await page.getByRole("button", { name: "Close full screen figure" }).click();
