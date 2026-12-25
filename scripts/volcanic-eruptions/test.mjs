@@ -7,7 +7,7 @@
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import test from "node:test";
-import { ERAS, GIANT, centuryCounts, deadliest, inEra, summary } from "../../src/data/stories/volcanic-eruptions.ts";
+import { ERAS, GIANT, centuryCounts, deadliest, inEra, pointRadius, summary } from "../../src/data/stories/volcanic-eruptions.ts";
 import { buildData, serialize } from "./fetch.mjs";
 
 const read = (file) => fs.readFileSync(file, "utf8");
@@ -72,7 +72,8 @@ test("the post's claims hold in the committed data", () => {
   const facts = summary(data);
   assert.equal(facts.topTen.length, 10);
   // "Only N of the 10" and "the rest rate lower, or carry no rating".
-  assert.ok(facts.topTenGiants < 5);
+  // The hero picture has this number drawn into it: if it changes, recompose the picture too.
+  assert.equal(facts.topTenGiants, 4);
   assert.equal(facts.topTen.filter((e) => e.vei === null || e.vei < GIANT).length, 10 - facts.topTenGiants);
   // The last of the ten is not tied with the first one left out.
   assert.ok(facts.topTen[9].deaths > deadliest(data.eruptions, 11)[10].deaths);
@@ -80,6 +81,26 @@ test("the post's claims hold in the committed data", () => {
   assert.ok(facts.firstMillennium < facts.nineteenth && facts.nineteenth < facts.twentieth);
   const ruiz = data.eruptions.find((e) => e.year === 1985 && e.name.startsWith("Ruiz"));
   assert.ok(ruiz.vei < GIANT && facts.topTen.some((e) => e.id === ruiz.id));
+});
+
+test("the legend draws its points at the map's size", () => {
+  // Phone, the reference width and a wide desktop: scaled, with a floor and a ceiling.
+  const close = (a, b) => assert.ok(Math.abs(a - b) < 1e-9, `${a} != ${b}`);
+  close(pointRadius(6, 390), pointRadius(6, 900) * (390 / 900));
+  close(pointRadius(6, 300), pointRadius(6, 900) * 0.42);
+  close(pointRadius(6, 2000), pointRadius(6, 900) * 1.3);
+  close(pointRadius(null, 390), pointRadius(1, 390));
+  const dashboard = read("src/components/visualizations/stories/VolcanicEruptionsDashboard.tsx");
+  assert.match(dashboard, /r: pointRadius\(eruption\.vei, width\)/);
+  assert.match(dashboard, /width: 2 \* pointRadius\(vei, width\)/);
+  assert.match(dashboard, /width: 2 \* pointRadius\(null, width\)/);
+});
+
+test("the headline and the picture's text say what the toll counts", () => {
+  const post = read("src/content/posts/volcanic-eruptions.ts");
+  for (const field of ["title", "imageAlt"]) {
+    assert.match(post.match(new RegExp(`^  ${field}: .*$`, "m"))[0], /quakes and tsunamis/i, field);
+  }
 });
 
 test("the story is registered and has its picture", () => {

@@ -28,6 +28,13 @@ export interface EruptionData {
 /** The rating from which this story calls an eruption a giant. */
 export const GIANT = 6;
 
+/**
+ * Radius of a point's core on a map `width` pixels wide, for the map and its legend alike. It grows
+ * faster than the rating so the giants stand out. An unrated eruption is drawn as small as a VEI 1.
+ */
+export const pointRadius = (vei: number | null, width: number) =>
+  (1.6 + (vei ?? 1) ** 1.7 * 0.45) * Math.min(1.3, Math.max(0.42, width / 900));
+
 export const isGiant = (eruption: Eruption) => eruption.vei !== null && eruption.vei >= GIANT;
 
 /** Eras end on century boundaries, so each one is a whole number of bars in the century chart. */

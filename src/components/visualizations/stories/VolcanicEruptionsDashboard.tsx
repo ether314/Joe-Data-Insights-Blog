@@ -9,6 +9,7 @@ import {
   deadliest,
   inEra,
   isGiant,
+  pointRadius,
   yearLabel,
   type Era,
   type Eruption,
@@ -24,16 +25,13 @@ const COLOR = "#fb923c";
 const GIANT_COLOR = "#fde047";
 const FOCUS = "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-300";
 
-/** Core radius on a map 900 pixels wide; it grows faster than the rating so the giants stand out. */
-const radius = (vei: number) => 1.6 + vei ** 1.7 * 0.45;
-
 /** A point's place on a map `width` pixels wide, and the radius of its core. */
 function place(eruption: Eruption, width: number) {
   const scale = width / MAP.width;
   return {
     x: ((((eruption.lon - MAP.west) % 360) + 360) % 360) * scale,
     y: (MAP.north - eruption.lat) * scale,
-    r: radius(eruption.vei ?? 1) * Math.min(1.3, Math.max(0.42, width / 900)),
+    r: pointRadius(eruption.vei, width),
   };
 }
 
@@ -218,13 +216,19 @@ export function VolcanicEruptionsDashboard() {
             <span
               aria-hidden="true"
               className="inline-block rounded-full"
-              style={{ width: 2 * radius(vei), height: 2 * radius(vei), background: vei >= GIANT ? GIANT_COLOR : COLOR }}
+              data-testid="swatch"
+              style={{ width: 2 * pointRadius(vei, width), height: 2 * pointRadius(vei, width), background: vei >= GIANT ? GIANT_COLOR : COLOR }}
             />
             VEI {vei}
           </span>
         ))}
         <span className="flex items-center gap-1.5">
-          <span aria-hidden="true" className="inline-block h-2 w-2 rounded-full border border-slate-400" />
+          <span
+            aria-hidden="true"
+            data-testid="swatch"
+            className="inline-block rounded-full border border-slate-400"
+            style={{ width: 2 * pointRadius(null, width), height: 2 * pointRadius(null, width) }}
+          />
           Not rated
         </span>
       </p>
@@ -263,6 +267,7 @@ export function VolcanicEruptionsDashboard() {
 
         <div className="min-w-0 lg:col-span-2">
           <h3 className="text-sm font-semibold text-white">Most recorded deaths in this era</h3>
+          <p className="text-xs text-slate-400">Linked tsunamis and earthquakes included.</p>
           {top.length === 0 ? <p className="mt-2 text-sm text-slate-400">No death tolls recorded.</p> : null}
           <ol className="mt-2 space-y-1">
             {top.map((eruption) => (

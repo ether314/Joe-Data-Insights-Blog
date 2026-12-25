@@ -22,12 +22,12 @@ const countries = facts.topCountries.map(([name, total]) => `${name} (${total})`
 export const post: Post = {
   id: "volcanic-eruptions",
   slug: "volcanic-eruptions",
-  title: `Only ${facts.topTenGiants} of the 10 Deadliest Recorded Eruptions Rate ${GIANT}+ for Size`,
+  title: `With Quakes and Tsunamis, ${facts.topTenGiants} of 10 Deadliest Recorded Eruptions Rate ${GIANT}+`,
   excerpt: `${count(facts.total)} significant eruptions from NOAA's database on one map. Ten of them account for ${facts.topTenSharePct}% of the recorded deaths, linked tsunamis and earthquakes included.`,
   category: "Global Systems",
   themeId: "volcanic-eruptions",
   imageUrl: "/images/volcanic-eruptions-hero.jpg",
-  imageAlt: `Photo: a volcanic crater above a bank of clouds, with the figure ${facts.topTenGiants} of 10, the deadliest eruptions on NOAA's list rated ${GIANT} or higher for size`,
+  imageAlt: `Photo: a volcanic crater above a bank of clouds, with the figure ${facts.topTenGiants} of 10, the deadliest eruptions on NOAA's list rated ${GIANT} or higher for size, linked quakes and tsunamis counted`,
   publishedAt: "2026-12-25T12:00:00Z",
   featured: false,
   visualization: "lane-volcanic-eruptions",
@@ -35,10 +35,10 @@ export const post: Post = {
   tags: ["volcanoes", "volcanic eruptions", "VEI", "natural hazards", "NOAA"],
   keyPoints: [
     `The database holds ${count(facts.total)} significant eruptions, and ${facts.giant} of them rate ${GIANT} or higher on the Volcanic Explosivity Index`,
-    `The ten deadliest account for ${facts.topTenSharePct}% of ${count(facts.deaths)} recorded deaths`,
+    `The ten deadliest account for ${facts.topTenSharePct}% of ${count(facts.deaths)} recorded deaths, linked tsunamis and earthquakes included`,
     `${count(facts.since1801)} of the listed eruptions date from 1801 or later, a tilt that better record keeping helps explain`,
   ],
-  content: `Rank the eruptions in NOAA's database by recorded deaths and only **${facts.topTenGiants} of the top ten** rate ${GIANT} or higher for explosive size. The rest rate lower, or carry no rating at all.
+  content: `Rank the eruptions in NOAA's database by recorded deaths, linked tsunamis and earthquakes included, and only **${facts.topTenGiants} of the top ten** rate ${GIANT} or higher for explosive size. The rest rate lower, or carry no rating at all.
 
 ## The ten deadliest on record
 
