@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Turn art plus a hook and a real number into a loud 1600x900 thumbnail. Many layouts, so a listing never repeats.
+"""Turn a photo (or generated art) plus a hook and a real number into a loud 1600x900 thumbnail. Many layouts, so a listing never repeats.
 
-    $BLOG_ART/venv/bin/python -I $BLOG_ART/bin/compose.py jobs.json OUT_DIR [--sheet sheet.png]
+    python3 -I scripts/thumbs/compose.py jobs.json OUT_DIR [--sheet sheet.png]      (needs Pillow)
 
 jobs.json is a list, newest post first. Each job:
   {"name": "slug",                      output is OUT_DIR/<name>.jpg
@@ -26,7 +26,8 @@ from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
 
 ROOT = Path(__file__).resolve().parent.parent
 W, H, PAD = 1600, 900, 112
-FONTS = {k: ROOT / "fonts" / f"{k}.woff" for k in ("anton", "archivo", "bebas")}
+FONT_DIR = next((d for d in (Path(__file__).resolve().parent / "fonts", ROOT / "fonts") if d.is_dir()), ROOT / "fonts")
+FONTS = {k: FONT_DIR / f"{k}.woff" for k in ("anton", "archivo", "bebas")}
 # accent, text on accent, dark
 THEMES = {
     "sun": ((255, 214, 10), (12, 12, 16), (14, 14, 20)),

@@ -10,17 +10,30 @@ Posts get a new headline and thumbnail without changing their slug or their entr
 `src/lib/posts.ts` lays them over the posts. `overrides.mjs` checks them (run by
 `node scripts/check-built-site.mjs`) and rewrites hand-built articles in `public/blog/`.
 
-## The two tools
+## Making an image: stock photo first
 
-`art.py` (text-free art from a small local model) and `compose.py` (hook, number and subline
-on the art) are copies, kept for the record. They run from the machine that holds the model
-and fonts, offline; this repo does not install or contain either. Set `BLOG_ART` to that
-tool folder.
+```sh
+# jobs.json: [{"name": "<slug>", "queries": ["gold coins", "coin stack"]}]
+python3 -I scripts/thumbs/stock.py find jobs.json OUT       # look at OUT/<slug>.sheet.jpg
+python3 -I scripts/thumbs/stock.py use OUT/<slug>/2.jpg <slug>   # records the source
+python3 -I scripts/thumbs/compose.py thumbs.json OUT --sheet sheet.png   # "art": the photo
+```
+
+Both need Python with Pillow. `stock.py` searches the
+[WordPress Photo Directory](https://wordpress.org/photos/) (all CC0) first, then Wikimedia
+Commons for CC0 and public domain photos. Neither needs a key. Sources of the photos in use
+are in `credits.json`. The fonts in `fonts/` are under the SIL Open Font License
+(`fonts/LICENSES.txt`).
+
+Look at every sheet and every finished thumbnail. Alt text starts "Photo:". Every hook,
+headline and number must already be true in the post.
+
+## Fallback: generated art
+
+Only when no photo fits after trying other words. `art.py` makes text-free art from a small
+local model. The copy here is for the record: the model is not in this repo, so it runs only
+on a machine that has it.
 
 ```sh
 "$BLOG_ART"/venv/bin/python -I "$BLOG_ART"/bin/art.py art-jobs.json OUT
-"$BLOG_ART"/venv/bin/python -I "$BLOG_ART"/bin/compose.py thumbs.json OUT --sheet sheet.png
 ```
-
-Their docstrings describe the input files. Look at every art sheet and every finished
-thumbnail. Every hook, headline and number must already be true in the post.
