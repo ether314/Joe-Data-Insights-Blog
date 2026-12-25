@@ -1,14 +1,10 @@
 {
-  "slug": "solar-cycles-since-1996",
-  "visualizationKey": "story-sunspot-cycles",
-  "heroImage": "public/images/global-systems-solar-cycles-since-1996-hero.png",
-  "heroImageUrl": "/images/global-systems-solar-cycles-since-1996-hero.png",
+  "slug": "global-balance-sheets",
+  "visualizationKey": "lane-global-balance-sheets",
+  "heroImage": "public/images/thumbs/global-balance-sheets.jpg",
+  "heroImageUrl": "/images/thumbs/global-balance-sheets.jpg",
   "postsEntry": {
-    "file": "src/data/stories/posts/solar-cycles-since-1996.ts",
-    "id": "solar-cycles-since-1996"
-  },
-  "typesEntry": {
-    "file": "src/types/post.ts",
-    "visualizationKey": "story-sunspot-cycles"
+    "file": "src/content/posts/global-balance-sheets.ts",
+    "id": "global-balance-sheets"
   }
 }

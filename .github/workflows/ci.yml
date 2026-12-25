@@ -29,6 +29,12 @@ jobs:
       - name: Install dependencies
         run: npm ci --no-audit --no-fund
 
+      # The repo is public: no tracked file may carry a path into someone's home folder.
+      - name: Check for personal paths
+        run: |
+          node --test scripts/check-local-paths.test.mjs
+          npm run check:paths
+
       - name: Install Chromium
         run: npx playwright install --with-deps chromium
 
@@ -36,6 +42,9 @@ jobs:
       - name: Lint (non-blocking)
         continue-on-error: true
         run: npm run lint
+
+      - name: Test headline override checks
+        run: node --test scripts/thumbs/overrides.test.mjs
 
       - name: Build
         run: npm run build

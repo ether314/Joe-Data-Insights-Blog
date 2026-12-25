@@ -89,6 +89,7 @@ function TogglePill<T extends string>({
     <div className="flex flex-wrap gap-2">
       {options.map((o) => (
         <button
+          aria-pressed={value === o.key}
           key={o.key}
           type="button"
           onClick={() => onChange(o.key)}

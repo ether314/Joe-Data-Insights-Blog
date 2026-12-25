@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "./charts.css";
 /* Backups outside the site: their class names must not reach the stylesheet. */
 @source not "../../recovered";
 
@@ -337,6 +338,7 @@ html {
   -webkit-overflow-scrolling: touch;
   border-radius: 0.5rem;
   border: 1px solid var(--line);
+  background-color: var(--surface-1);
 }
 
 .prose-content table {
@@ -348,7 +350,7 @@ html {
 
 .prose-content th,
 .prose-content td {
-  border: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
   padding: 0.625rem 0.75rem;
   text-align: left;
   line-height: 1.5;
@@ -356,25 +358,28 @@ html {
   vertical-align: top;
 }
 
-.prose-content .table-scroll th,
-.prose-content .table-scroll td {
-  border-top: none;
-  border-left: none;
-}
-
-.prose-content .table-scroll th:last-child,
-.prose-content .table-scroll td:last-child {
-  border-right: none;
-}
-
 .prose-content .table-scroll tr:last-child td {
   border-bottom: none;
+}
+
+.prose-content .align-right {
+  text-align: right;
+}
+
+.prose-content .align-center {
+  text-align: center;
+}
+
+.prose-content table {
+  font-variant-numeric: tabular-nums;
 }
 
 .prose-content th {
   font-weight: 600;
   color: var(--text-strong);
   background-color: var(--surface-3);
+  border-bottom: 2px solid var(--article-accent, var(--line-strong));
+  vertical-align: bottom;
 }
 
 .prose-content tbody tr:nth-child(even) {
@@ -403,13 +408,17 @@ html {
   list-style: decimal;
   counter-reset: none;
   margin-bottom: 0;
-  padding-left: 1.25rem;
+  padding-left: 1.5rem;
   color: var(--text-body);
 }
 
+/* One card per source. The list number stays outside, to the left of its card. */
 .prose-content .sources-block li {
   margin-bottom: 0.5rem;
-  padding-left: 0;
+  padding: 0.625rem 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  background-color: var(--surface-2);
   line-height: 1.6;
 }
 
@@ -438,6 +447,18 @@ html {
   white-space: nowrap;
 }
 
+.prose-content .source-desc {
+  display: block;
+  margin-top: 0.25rem;
+  overflow-wrap: anywhere;
+}
+
+.prose-content .source-link {
+  display: inline-block;
+  max-width: 100%;
+  margin-top: 0.25rem;
+}
+
 .prose-content .sources-block a {
   font-weight: 500;
   font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
@@ -461,6 +482,257 @@ html {
 
 .key-takeaways li::marker {
   color: var(--accent);
+}
+
+/*
+ * Article page: the figure first, then the story in a magazine column. --article-accent is
+ * the post's category color.
+ */
+.article-wrap {
+  width: 100%;
+  min-width: 0;
+  max-width: 80rem;
+  margin-inline: auto;
+}
+
+.reading-progress {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 60;
+  height: 3px;
+  background: var(--article-accent, var(--accent));
+  box-shadow: 0 0 12px var(--article-accent, var(--accent));
+  transform: scaleX(0);
+  transform-origin: left;
+  pointer-events: none;
+}
+
+.article-kicker {
+  color: var(--article-accent, var(--accent));
+}
+
+.article-kicker:hover {
+  text-decoration: underline;
+}
+
+.article-title {
+  max-width: 52rem;
+  overflow-wrap: break-word;
+  text-wrap: balance;
+}
+
+.article-standfirst {
+  max-width: 44rem;
+  margin-top: 0.75rem;
+  font-family: var(--font-serif);
+  font-size: 1.0625rem;
+  line-height: 1.5;
+  color: var(--text-soft);
+  text-wrap: pretty;
+}
+
+.article-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.article-story {
+  width: 100%;
+  min-width: 0;
+  max-width: 44rem;
+  margin-inline: auto;
+}
+
+.article-toc {
+  display: none;
+}
+
+.article-page .key-takeaways {
+  border-left-color: var(--article-accent, var(--accent));
+}
+
+.article-story .prose-content h2 {
+  scroll-margin-top: 5rem;
+  font-size: 1.75rem;
+  line-height: 1.25;
+  margin-top: 2.75rem;
+  text-wrap: balance;
+}
+
+.article-story .prose-content h2:first-child {
+  margin-top: 0;
+}
+
+.article-story .prose-content .sources-block h2 {
+  font-size: 0.8125rem;
+  margin-top: 0;
+}
+
+.article-story .prose-content p.drop-cap::first-letter {
+  float: left;
+  margin: 0.08em 0.12em 0 0;
+  font-family: var(--font-serif);
+  font-size: 3.5em;
+  font-weight: 700;
+  line-height: 0.85;
+  color: var(--article-accent, var(--accent));
+}
+
+.article-story .prose-content :is(p, li) .pull-number {
+  font-family: var(--font-serif);
+  font-size: 1.2em;
+  font-weight: 700;
+  font-variant-numeric: lining-nums;
+  color: var(--article-accent, var(--accent));
+}
+
+.related-card {
+  border-top: 3px solid;
+  border-radius: 0.75rem;
+}
+
+/* Heroes are 16:9 and many carry lettering, which a taller crop cuts off. */
+.related-card a > div:first-child {
+  aspect-ratio: 16 / 9;
+}
+
+@media (min-width: 640px) {
+  .article-standfirst {
+    font-size: 1.3125rem;
+  }
+
+  .article-story .prose-content {
+    font-size: 1.125rem;
+  }
+}
+
+@media (max-width: 639px) {
+  /* Smaller than .site-page-title, so the figure starts sooner on a phone. */
+  .article-page .article-title {
+    font-size: 1.875rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  .article-columns {
+    grid-template-columns: minmax(11rem, 1fr) minmax(0, 44rem) minmax(0, 1fr);
+    column-gap: 2.5rem;
+  }
+
+  .article-story {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .article-toc {
+    display: block;
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .article-toc nav {
+    position: sticky;
+    top: 5rem;
+    max-height: calc(100dvh - 7rem);
+    overflow-y: auto;
+    padding: 0.25rem;
+  }
+}
+
+.article-toc-title {
+  margin-bottom: 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-strong);
+}
+
+.article-toc a {
+  display: block;
+  border-left: 2px solid var(--line);
+  padding: 0.375rem 0 0.375rem 0.75rem;
+  font-size: 0.875rem;
+  line-height: 1.4;
+  color: var(--text-muted);
+}
+
+.article-toc a:hover {
+  color: var(--text);
+}
+
+.article-toc a[aria-current] {
+  border-left-color: var(--article-accent, var(--accent));
+  color: var(--text-strong);
+}
+
+/*
+ * The figure's frame is a <dialog> that sits in the page until "Expand" makes it modal.
+ * The first rule undoes the browser's dialog box.
+ */
+dialog.chart-frame {
+  display: block;
+  position: static;
+  width: 100%;
+  height: auto;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  overflow: visible;
+}
+
+dialog.chart-frame:modal {
+  position: fixed;
+  inset: 0;
+  height: 100dvh;
+  max-width: 100%;
+  max-height: 100dvh;
+  padding: 0 clamp(0.5rem, 3vw, 2rem) 2rem;
+  background: var(--background);
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+
+html:has(dialog.chart-frame:modal) {
+  overflow: hidden;
+}
+
+.chart-frame-bar {
+  display: flex;
+  justify-content: flex-end;
+  padding-bottom: 0.5rem;
+}
+
+dialog.chart-frame:modal > .chart-frame-bar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  padding-top: 0.5rem;
+  background: var(--background);
+}
+
+.chart-frame-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  min-height: 2.25rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 9999px;
+  padding: 0.25rem 0.875rem;
+  background: var(--surface-2);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--text);
+  cursor: pointer;
+}
+
+.chart-frame-button:hover {
+  border-color: var(--accent);
+  color: var(--text-strong);
 }
 
 html[data-layout="fullscreen"] body {
@@ -766,10 +1038,6 @@ body.adsense-thin-page .google-auto-placed {
   background: var(--chart-muted) !important;
 }
 
-.site-viz-frame .recharts-line-curve {
-  filter: drop-shadow(0 0 5px rgb(148 197 255 / 0.3));
-}
-
 /* Recharts draws these with inline styles, hence !important. */
 .recharts-default-tooltip {
   background-color: var(--surface-3) !important;
@@ -841,6 +1109,141 @@ html .tfig svg .hit.row:is(:hover, :focus, .act) .rowbg {
   fill: var(--surface-3);
 }
 
+/*
+ * Home topic map. One column, then two and three, with a bar for each desk's
+ * share. From 1280px the rows become a map: a row's height follows its total
+ * weight and a tile's width its own, so area follows story count.
+ */
+.topic-map {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.topic-map-row {
+  display: contents;
+}
+
+.desk-tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 0.875rem;
+  border: 1px solid color-mix(in srgb, var(--desk) 35%, transparent);
+  border-top: 3px solid var(--desk);
+  border-radius: 1rem;
+  background: linear-gradient(160deg, color-mix(in srgb, var(--desk) 14%, var(--surface-1)), var(--surface-1) 75%);
+  transition:
+    border-color var(--motion-base) var(--motion-ease),
+    box-shadow var(--motion-base) var(--motion-ease);
+}
+
+.desk-tile:hover {
+  border-color: var(--desk);
+  box-shadow: 0 0 28px color-mix(in srgb, var(--desk) 25%, transparent);
+}
+
+.desk-count {
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  color: var(--desk);
+}
+
+/* The desk link covers its tile; the headline link sits above it. */
+.desk-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 1rem;
+}
+
+.desk-link:focus-visible {
+  outline: none;
+}
+
+.desk-link:focus-visible::after {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.desk-headline {
+  position: relative;
+  z-index: 1;
+  margin-top: auto;
+  font-size: 0.875rem;
+  line-height: 1.4;
+  color: var(--text);
+  overflow-wrap: break-word;
+}
+
+.desk-headline:hover {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.desk-share {
+  display: block;
+  height: 4px;
+  margin: 0.5rem 0 0.625rem;
+  border-radius: 9999px;
+  background: var(--surface-3);
+}
+
+.desk-share > span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--desk);
+}
+
+@media (min-width: 640px) {
+  .topic-map {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .topic-map {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1280px) {
+  .topic-map {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .topic-map-row {
+    display: flex;
+    gap: 0.75rem;
+    /* A share of a fixed height, so the map does not grow as stories are added. */
+    min-height: calc(var(--row-weight) / var(--map-weight) * 1300px);
+  }
+
+  .desk-tile {
+    flex: var(--weight) 1 0%;
+  }
+
+  .desk-share {
+    display: none;
+  }
+
+  .topic-map-row:first-child .desk-count {
+    font-size: 3.5rem;
+  }
+
+  .topic-map-row:first-child .desk-headline {
+    font-family: var(--font-serif);
+    font-size: 1.375rem;
+    font-weight: 700;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
@@ -849,5 +1252,51 @@ html .tfig svg .hit.row:is(:hover, :focus, .act) .rowbg {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
+  }
+}
+
+/* Home hero story map (HeroStoryMap.tsx): one dot per story. */
+.story-map {
+  /* A second tap on a dot opens it; it must not zoom the page. */
+  touch-action: manipulation;
+}
+
+.story-dot:is(:hover, :focus-visible, [data-active]) > circle:last-of-type {
+  fill-opacity: 1;
+  stroke: #fff;
+  stroke-width: 2px;
+  vector-effect: non-scaling-stroke;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .story-drift {
+    animation: story-drift 9s ease-in-out infinite alternate;
+  }
+
+  .story-pulse {
+    animation: story-pulse 2.6s ease-in-out infinite alternate;
+  }
+
+  /* Hold still while someone is aiming at a dot. */
+  .story-map:is(:hover, :focus-within) :is(.story-drift, .story-pulse) {
+    animation-play-state: paused;
+  }
+}
+
+@keyframes story-drift {
+  from {
+    transform: translate(-1px, -1.5px);
+  }
+  to {
+    transform: translate(1px, 1.5px);
+  }
+}
+
+@keyframes story-pulse {
+  from {
+    stroke-opacity: 0.15;
+  }
+  to {
+    stroke-opacity: 0.9;
   }
 }

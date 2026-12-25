@@ -19,7 +19,16 @@ const source = path.join(process.cwd(), "public", "images");
 const target = path.join(source, "variants");
 fs.mkdirSync(target, { recursive: true });
 
-const originals = fs.readdirSync(source).filter((name) => /\.(png|jpe?g)$/i.test(name));
+// Heroes sit in public/images/, the newer thumbnails in public/images/thumbs/.
+const originals = ["", "thumbs/"].flatMap((folder) => {
+  const dir = path.join(source, folder);
+  if (!fs.existsSync(dir)) return [];
+  return fs
+    .readdirSync(dir)
+    .filter((name) => /\.(png|jpe?g)$/i.test(name))
+    .map((name) => folder + name);
+});
+fs.mkdirSync(path.join(target, "thumbs"), { recursive: true });
 
 // Heroes have been corrupted on disk before (same size, wrong bytes), so check every one.
 const damaged = originals.filter((name) => {
@@ -52,8 +61,11 @@ for (const name of originals) {
   }
 }
 // Copies of heroes that no longer exist must not ship.
-for (const file of fs.readdirSync(target)) {
-  if (!wanted.has(file)) fs.rmSync(path.join(target, file));
+for (const entry of fs.readdirSync(target, { recursive: true })) {
+  const file = entry.split(path.sep).join("/");
+  if (!wanted.has(file) && fs.statSync(path.join(target, file)).isFile()) {
+    fs.rmSync(path.join(target, file));
+  }
 }
 
 let next = 0;

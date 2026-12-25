@@ -1,4 +1,6 @@
 import type { ReactNode } from "react";
+import { cellAlign, headingId, isPullNumber, plainText } from "./article";
+import { splitSourceEntry, trimUrl } from "./source-link.mjs";
 
 const LINK_PATTERN = /\[([^\]]+)\]\(([^)]+)\)/;
 const CITATION_LINE_RE = /^\[([^\]]+)\]:\s*(.+)$/;
@@ -53,8 +55,7 @@ function renderSourceEntryText(text: string): ReactNode {
       break;
     }
 
-    let url = match[0];
-    while (/[.,;:]$/.test(url)) url = url.slice(0, -1);
+    const url = trimUrl(match[0]);
 
     if (match.index > 0) {
       nodes.push(renderInlineMarkdown(remaining.slice(0, match.index)));
@@ -73,18 +74,36 @@ function renderSourceEntryText(text: string): ReactNode {
 function renderSourcesBlock(
   entries: SourceEntry[],
   key: number,
-  showHeading: boolean,
+  headingAnchor: string | undefined,
 ): ReactNode {
   return (
     <section key={key} className="sources-block">
-      {showHeading ? <h2>Sources</h2> : null}
+      {headingAnchor ? <h2 id={headingAnchor}>Sources</h2> : null}
       <ol>
-        {entries.map((entry, j) => (
-          <li key={j}>
-            <span className="source-tag">[{entry.tag}]</span>
-            {renderSourceEntryText(entry.text)}
-          </li>
-        ))}
+        {entries.map((entry, j) => {
+          const parts = splitSourceEntry(entry.text);
+          return (
+            <li key={j}>
+              <span className="source-tag">{entry.tag}</span>
+              {parts.description ? (
+                <span className="source-desc">
+                  {renderSourceEntryText(parts.description)}
+                </span>
+              ) : null}
+              {parts.url ? (
+                <a
+                  href={parts.url}
+                  title={parts.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="source-link"
+                >
+                  {parts.label}
+                </a>
+              ) : null}
+            </li>
+          );
+        })}
       </ol>
     </section>
   );
@@ -148,6 +167,31 @@ function maskCodeSpans(text: string): string {
 }
 
 /**
+ * Same-length copy with the target of each real `[label](target)` link blanked out (the label stays), so `*`, `_`
+ * or `**` in a URL cannot pair up. A `](` with no matching label, as in prose, is left alone.
+ */
+function maskLinkTargets(text: string): string {
+  return text.replace(
+    /(\[[^\]]+\]\()([^)]+)(\))/g,
+    (_match, open: string, target: string, close: string) => `${open}${"\u0000".repeat(target.length)}${close}`,
+  );
+}
+
+/**
+ * Same-length copy with each whole `[label](target)` link blanked, label included, so a `*`, `_` or `**` inside a
+ * link cannot pair with a delimiter outside it. The label is rendered on its own recursively, so its emphasis still
+ * renders. A `](` with no matching label, as in prose, is left alone.
+ */
+function maskLinks(text: string): string {
+  return text.replace(/\[[^\]]+\]\([^)]+\)/g, (link) => "\u0000".repeat(link.length));
+}
+
+/** The text with code spans and link targets blanked: the copy that emphasis and bold delimiters are searched in. */
+function maskProtectedSpans(text: string): string {
+  return maskLinkTargets(maskCodeSpans(text));
+}
+
+/**
  * Renders `**bold**`, `*italic*` / `_italic_`, `[label](url)` and `` `code` `` inline markdown.
  * Code spans render as <code> with their text left literal: no markdown runs inside them.
  */
@@ -157,12 +201,14 @@ export function renderInlineMarkdown(text: string): ReactNode {
   let key = 0;
 
   // Delimiters are searched in a masked copy; every slice still comes from `remaining`.
-  // Masking keeps offsets and lengths identical.
+  // Masking keeps offsets and lengths identical. Links are found in the copy that keeps
+  // their labels and targets, since the masked copy blanks the very text the link pattern needs.
   while (remaining.length > 0) {
-    const masked = maskCodeSpans(remaining);
+    const codeMasked = maskCodeSpans(remaining);
+    const masked = maskLinks(codeMasked);
     const codeMatch = remaining.match(CODE_SPAN_RE);
     const boldStart = masked.indexOf("**");
-    const linkMatch = masked.match(LINK_PATTERN);
+    const linkMatch = codeMasked.match(LINK_PATTERN);
     const linkStart = linkMatch?.index ?? -1;
     const italicStar = findSingleDelim(masked, "*");
     const italicUnder = findSingleDelim(masked, "_");
@@ -193,13 +239,16 @@ export function renderInlineMarkdown(text: string): ReactNode {
     if (next === nextBold) {
       const end = masked.indexOf("**", boldStart + 2);
       if (end === -1) {
-        nodes.push(remaining.slice(boldStart));
-        break;
+        // No closing ** : the opener is literal text, and the rest still renders (code spans, emphasis).
+        nodes.push("**");
+        remaining = remaining.slice(boldStart + 2);
+        continue;
       }
 
+      const inner = remaining.slice(boldStart + 2, end);
       nodes.push(
-        <strong key={key++}>
-          {renderInlineMarkdown(remaining.slice(boldStart + 2, end))}
+        <strong key={key++} className={isPullNumber(inner) ? "pull-number" : undefined}>
+          {renderInlineMarkdown(inner)}
         </strong>,
       );
       remaining = remaining.slice(end + 2);
@@ -251,9 +300,9 @@ export function renderInlineMarkdown(text: string): ReactNode {
 
 /** Splits "title — detail" list items into a stacked title + muted detail. */
 export function renderListItemContent(text: string): ReactNode {
-  // Search a masked copy so a dash, bracket or star inside a code span cannot drive the split.
+  // Search a masked copy so a dash, bracket or star inside a code span or link target cannot drive the split.
   // Masking keeps offsets identical, so the slices below still come from `text`.
-  const masked = maskCodeSpans(text);
+  const masked = maskProtectedSpans(text);
   let dashIndex = masked.indexOf(" — ");
   // A dash inside a link's text belongs to the link; splitting there breaks it.
   while (dashIndex !== -1) {
@@ -331,6 +380,8 @@ function isTableBlock(block: string): boolean {
 function renderTable(block: string, key: number): ReactNode {
   const lines = block.split("\n").filter((line) => line.trim().length > 0);
   const headerCells = parseTableRow(lines[0]);
+  const aligns = parseTableRow(lines[1]).map(cellAlign);
+  const alignClass = (column: number) => (aligns[column] ? `align-${aligns[column]}` : undefined);
   const bodyRows = lines.slice(2);
 
   // Focusable so that keyboard users can scroll a table wider than the screen.
@@ -340,7 +391,9 @@ function renderTable(block: string, key: number): ReactNode {
       <thead>
         <tr>
           {headerCells.map((cell, j) => (
-            <th key={j}>{renderInlineMarkdown(cell)}</th>
+            <th key={j} className={alignClass(j)}>
+              {renderInlineMarkdown(cell)}
+            </th>
           ))}
         </tr>
       </thead>
@@ -350,7 +403,9 @@ function renderTable(block: string, key: number): ReactNode {
           return (
             <tr key={j}>
               {cells.map((cell, k) => (
-                <td key={k}>{renderInlineMarkdown(cell)}</td>
+                <td key={k} className={alignClass(k)}>
+                  {renderInlineMarkdown(cell)}
+                </td>
               ))}
             </tr>
           );
@@ -388,16 +443,70 @@ function mergeAdjacentTableRows(blocks: string[]): string[] {
   return merged;
 }
 
-export function renderPostContent(content: string): ReactNode[] {
-  const blocks = mergeAdjacentTableRows(
+function splitBlocks(content: string): string[] {
+  return mergeAdjacentTableRows(
     normalizePostBody(content)
       .split("\n\n")
       .filter((block) => block.trim().length > 0),
   );
+}
+
+/** A Sources run draws its own heading unless the post already wrote one. */
+function sourcesNeedHeading(blocks: string[], i: number): boolean {
+  const sources = splitSourcesRun(blocks[i]);
+  if (!sources || sources.hasInlineHeader) return false;
+  const prevBlock = blocks[i - 1];
+  return !(
+    typeof prevBlock === "string" && SOURCES_HEADER_RE.test(prevBlock.trim().replace(/^#+\s*/, ""))
+  );
+}
+
+export type PostHeading = { id: string; text: string };
+
+/** The h2 headings of a body by block index, so the page and its contents list agree on ids. */
+function planHeadings(blocks: string[]): Map<number, PostHeading> {
+  const taken = new Set<string>();
+  const headings = new Map<number, PostHeading>();
+  blocks.forEach((block, i) => {
+    let title: string | undefined;
+    if (block.startsWith("## ")) title = block.slice(3).split("\n")[0];
+    else if (!/^(### |- |\d+\.\s)/.test(block) && !isTableBlock(block) && sourcesNeedHeading(blocks, i)) {
+      title = "Sources";
+    }
+    if (title !== undefined) {
+      headings.set(i, { id: headingId(title, taken), text: plainText(title) });
+    }
+  });
+  return headings;
+}
+
+export function getPostHeadings(content: string): PostHeading[] {
+  return [...planHeadings(splitBlocks(content)).values()];
+}
+
+/**
+ * The block that opens the story with a drop cap: the first paragraph before any heading,
+ * skipping bold-led correction notes, and only if it starts with a letter.
+ */
+function findDropCapBlock(blocks: string[]): number {
+  for (let i = 0; i < blocks.length; i++) {
+    const block = blocks[i];
+    if (block.startsWith("**")) continue;
+    return /^\p{L}/u.test(block) && !splitSourcesRun(block) ? i : -1;
+  }
+  return -1;
+}
+
+export function renderPostContent(content: string): ReactNode[] {
+  const blocks = splitBlocks(content);
+  const headings = planHeadings(blocks);
+  const dropCap = findDropCapBlock(blocks);
   return blocks.map((block, i) => {
     if (block.startsWith("## ")) {
       return (
-        <h2 key={i}>{renderInlineMarkdown(block.replace("## ", ""))}</h2>
+        <h2 key={i} id={headings.get(i)?.id}>
+          {renderInlineMarkdown(block.replace("## ", ""))}
+        </h2>
       );
     }
     if (block.startsWith("### ")) {
@@ -431,18 +540,14 @@ export function renderPostContent(content: string): ReactNode[] {
 
     const sources = splitSourcesRun(block);
     if (sources) {
-      const prevBlock = blocks[i - 1];
-      const prevIsSourcesHeading =
-        typeof prevBlock === "string" &&
-        SOURCES_HEADER_RE.test(prevBlock.trim().replace(/^#+\s*/, ""));
-      return renderSourcesBlock(
-        sources.entries,
-        i,
-        !sources.hasInlineHeader && !prevIsSourcesHeading,
-      );
+      return renderSourcesBlock(sources.entries, i, headings.get(i)?.id);
     }
 
-    return <p key={i}>{renderInlineMarkdown(block)}</p>;
+    return (
+      <p key={i} className={i === dropCap ? "drop-cap" : undefined}>
+        {renderInlineMarkdown(block)}
+      </p>
+    );
   });
 }
 

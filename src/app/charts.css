@@ -1,0 +1,67 @@
+/*
+ * Chart skin: one dark look for every Recharts dashboard inside .site-viz-frame.
+ * Imported by globals.css, after the theme tokens and the light-to-dark chart
+ * recolor that globals.css already holds. No per-dashboard edits: everything here
+ * is scoped to the frame, so the lane2 and other dashboards inherit it unchanged.
+ *
+ * Covers: faint grid lines, 12px high-contrast axis and legend text, a soft glow
+ * on lines, areas and bars, and dark glass tooltips (Recharts writes their colors
+ * as inline styles, hence !important). Colors come from the tokens in globals.css.
+ * Nothing here animates, so prefers-reduced-motion needs no change.
+ */
+
+/* Grid: faint and behind the data. The stroke color itself is remapped in globals.css. */
+.site-viz-frame .recharts-cartesian-grid line {
+  stroke-opacity: 0.6;
+}
+
+/* Axis ticks: 12px (the dashboards draw 11px) in the strongest muted text token. */
+.site-viz-frame .recharts-cartesian-axis-tick-value {
+  font-size: 12px;
+}
+
+.site-viz-frame .recharts-cartesian-axis-tick-value,
+.site-viz-frame .recharts-cartesian-axis-tick-value tspan {
+  fill: var(--text-soft) !important;
+}
+
+/* Legend: 12px, medium weight, high contrast. */
+.site-viz-frame .recharts-legend-item-text {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-strong) !important;
+}
+
+/* Data labels drawn by the charts themselves. */
+.site-viz-frame .recharts-label {
+  font-size: 12px;
+}
+
+/* Soft glow on the series. Bars and areas glow less than the lines, so dense bars stay crisp. */
+.site-viz-frame .recharts-line-curve {
+  filter: drop-shadow(0 0 6px rgb(91 141 239 / 0.45)) drop-shadow(0 0 14px rgb(34 211 238 / 0.2));
+}
+
+.site-viz-frame .recharts-area-curve {
+  filter: drop-shadow(0 0 8px rgb(34 211 238 / 0.22));
+}
+
+.site-viz-frame .recharts-bar-rectangle path {
+  filter: drop-shadow(0 0 4px rgb(34 211 238 / 0.22));
+}
+
+/* Dark glass tooltip: a translucent navy panel with a cyan rim. Overrides the inline contentStyle. */
+.site-viz-frame .recharts-default-tooltip {
+  background-color: rgb(13 21 38 / 0.9) !important;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgb(34 211 238 / 0.35) !important;
+  border-radius: 10px !important;
+  box-shadow: 0 12px 32px -12px rgb(0 0 0 / 0.7), var(--glow-accent) !important;
+}
+
+.site-viz-frame .recharts-tooltip-label,
+.site-viz-frame .recharts-tooltip-item {
+  font-size: 12px;
+  line-height: 1.5;
+}

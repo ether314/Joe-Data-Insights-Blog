@@ -1,7 +1,8 @@
 import fs from "fs";
+import { canvasPath } from "./lib/canvas-path.mjs";
 
 const src = fs.readFileSync(
-  "C:/Users/ether/.cursor/projects/empty-window/canvases/global-ai-data-center-builds.canvas.tsx",
+  canvasPath("global-ai-data-center-builds.canvas.tsx"),
   "utf8",
 );
 const m = src.match(/const SITES: Site\[\] = \[([\s\S]*?)\];\n\nconst REGION_ORDER/);

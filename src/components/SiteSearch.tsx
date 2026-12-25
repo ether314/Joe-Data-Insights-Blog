@@ -12,49 +12,9 @@ import {
   type KeyboardEvent as ReactKeyboardEvent,
 } from "react";
 import type { PostSearchRecord } from "@/types/post";
+import { MAX_RESULTS, filterPosts } from "@/lib/search-rank";
 
 const DEBOUNCE_MS = 150;
-const MAX_RESULTS = 8;
-
-function normalize(value: string): string {
-  return value.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "");
-}
-
-function haystack(post: PostSearchRecord): { title: string; rest: string } {
-  return {
-    title: normalize(post.title),
-    rest: normalize(
-      [post.excerpt, post.category, post.themeId, ...(post.tags ?? [])]
-        .filter(Boolean)
-        .join(" "),
-    ),
-  };
-}
-
-function filterPosts(
-  posts: PostSearchRecord[],
-  query: string,
-): PostSearchRecord[] {
-  const tokens = normalize(query).split(/\s+/).filter(Boolean);
-  if (tokens.length === 0) return [];
-
-  const scored: { post: PostSearchRecord; score: number }[] = [];
-  for (const post of posts) {
-    const { title, rest } = haystack(post);
-    const all = `${title} ${rest}`;
-    if (!tokens.every((token) => all.includes(token))) continue;
-    const titleHit = tokens.every((token) => title.includes(token));
-    const categoryHit = tokens.every((token) =>
-      normalize(post.category).includes(token),
-    );
-    scored.push({ post, score: titleHit ? 0 : categoryHit ? 1 : 2 });
-  }
-
-  scored.sort(
-    (a, b) => a.score - b.score || a.post.title.localeCompare(b.post.title),
-  );
-  return scored.slice(0, MAX_RESULTS).map((row) => row.post);
-}
 
 function SearchIcon({ className }: { className?: string }) {
   return (
@@ -115,10 +75,11 @@ export function SiteSearch() {
     return () => window.clearTimeout(timer);
   }, [query]);
 
-  const results = useMemo(
+  const search = useMemo(
     () => filterPosts(posts, debounced),
     [posts, debounced],
   );
+  const results = search.results;
   const trimmed = debounced.trim();
   const showList = open && trimmed.length > 0;
 
@@ -198,7 +159,12 @@ export function SiteSearch() {
     }
     if (event.key === "Enter") {
       event.preventDefault();
-      const target = results[activeIndex] ?? results[0];
+      // While the debounce is still catching up, the visible list is stale:
+      // open the first match for what is typed now instead.
+      const stale = query !== debounced;
+      const target = stale
+        ? filterPosts(posts, query).results[0]
+        : (results[activeIndex] ?? results[0]);
       if (target) goTo(target.slug);
     }
   }
@@ -302,7 +268,8 @@ export function SiteSearch() {
                   : "Search is unavailable right now"}
             </li>
           ) : (
-            results.map((post, index) => (
+            <>
+            {results.map((post, index) => (
               <li key={post.slug} role="presentation">
                 <Link
                   id={`${listId}-opt-${index}`}
@@ -326,7 +293,13 @@ export function SiteSearch() {
                   </span>
                 </Link>
               </li>
-            ))
+            ))}
+            {search.total > MAX_RESULTS && (
+              <li role="presentation" className="px-3 py-2 text-xs text-slate-400">
+                Showing {MAX_RESULTS} of {search.total} matches
+              </li>
+            )}
+            </>
           )}
         </ul>
       )}

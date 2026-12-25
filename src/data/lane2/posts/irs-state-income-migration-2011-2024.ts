@@ -91,6 +91,8 @@ ${flowTable}
 
 Several of the largest routes connect neighbors, which is a reminder that crossing a state line is not always a long-distance move. Others, such as California to Texas and New York to Florida, span much longer distances.
 
+**Correction, December 24, 2026:** an earlier version showed the California to Texas income as $4.3 billion. The IRS figure rounds to $4.2 billion; the number had been rounded twice.
+
 ## Two years to treat with care
 
 Not every swing in these files is a change in behavior. The number of interstate movers was ${num(national("2013–14").returns)} in 2013–14, fell to ${num(national("2014–15").returns)} in 2014–15, returned to ${num(national("2015–16").returns)} and then jumped to ${num(national("2016–17").returns)} in 2016–17. The files themselves do not explain these swings. Beginning with 2014–15, the IRS documentation warns that changes in how it processes returns to combat identity theft "may have an impact on the migration data and should be taken into account when comparing the data across years."
@@ -124,6 +126,7 @@ export const post: Post = {
   imageUrl: "/images/economics-irs-state-income-migration-2011-2024-hero.png",
   imageAlt: `Chart of Florida's net household gain from interstate moves, ${YEARS[0]} to ${latestYear}`,
   publishedAt: "2026-12-23",
+  updatedAt: "2026-12-24",
   visualization: "l2-irs-migration",
   format: "data-story",
   tags: ["migration", "IRS", "states", "income", "Florida"],

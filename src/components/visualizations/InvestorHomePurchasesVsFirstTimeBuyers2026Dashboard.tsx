@@ -156,6 +156,7 @@ export function InvestorHomePurchasesVsFirstTimeBuyers2026Dashboard() {
           ] as const
         ).map(([id, label]) => (
           <button
+            aria-pressed={panel === id}
             key={id}
             type="button"
             onClick={() => setPanel(id)}
@@ -198,6 +199,7 @@ export function InvestorHomePurchasesVsFirstTimeBuyers2026Dashboard() {
                   ] as const
                 ).map(([id, label]) => (
                   <button
+                    aria-pressed={seriesMode === id}
                     key={id}
                     type="button"
                     onClick={() => setSeriesMode(id)}
@@ -223,6 +225,7 @@ export function InvestorHomePurchasesVsFirstTimeBuyers2026Dashboard() {
                 ] as const
               ).map(([id, label]) => (
                 <button
+                  aria-pressed={gapView === id}
                   key={id}
                   type="button"
                   onClick={() => setGapView(id)}
