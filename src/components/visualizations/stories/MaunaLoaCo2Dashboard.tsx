@@ -176,7 +176,8 @@ export default function MaunaLoaCo2Dashboard() {
                 type="button"
                 onClick={() => setView(key)}
                 aria-pressed={view === key}
-                className={`rounded-full border px-4 py-1.5 text-sm font-semibold ${view === key ? "border-white bg-white text-slate-950" : "border-white/30 text-slate-200 hover:bg-white/10"} ${FOCUS}`}
+                // A literal white: the site's dark theme redraws the named white background as a dark surface.
+                className={`rounded-full border px-4 py-1.5 text-sm font-semibold ${view === key ? "border-white bg-[#fff] text-slate-950" : "border-white/30 text-slate-200 hover:bg-white/10"} ${FOCUS}`}
               >
                 {key === "spiral" ? "Spiral" : "Seasonal cycle"}
               </button>

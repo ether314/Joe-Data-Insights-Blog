@@ -71,3 +71,9 @@ test("the story is registered with its image and its headline figures", () => {
   assert.ok(post.title.includes(`${last.year}'s Low`) && post.title.includes(`${old.year} Peak`));
   assert.ok(post.content.includes(last.low[2].toFixed(2)) && post.imageAlt.includes(last.low[2].toFixed(2)));
 });
+
+test("the pressed view button keeps a white face under the site's dark theme", () => {
+  const source = fs.readFileSync("src/components/visualizations/stories/MaunaLoaCo2Dashboard.tsx", "utf8");
+  // The dark theme remaps the solid named white background; its dark label would then sit on a dark face.
+  assert.doesNotMatch(source, /(?<![\w/-])bg-white(?![\w/-])/);
+});
