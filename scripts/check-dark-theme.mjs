@@ -169,7 +169,8 @@ function audit() {
   // [data-chart-raw] keep their own colors by design; axes, grids and legends are not series.
   const strokePaint = (shape) => {
     const style = getComputedStyle(shape);
-    if (style.stroke === "none" || style.stroke.startsWith("url(") || Number(style.strokeWidth) < 1) return null;
+    // Computed stroke widths are px strings ("1px"), so parse them; a zero-width stroke paints nothing.
+    if (style.stroke === "none" || style.stroke.startsWith("url(") || parseFloat(style.strokeWidth) < 1) return null;
     const [r, g, b, a] = rgba(style.stroke);
     let alpha = a * Number(style.strokeOpacity);
     for (let node = shape; node instanceof SVGElement; node = node.parentElement) {
@@ -209,21 +210,31 @@ const browser = await chromium.launch();
 let failures = 0;
 let panels = 0;
 const MAX_PANELS = 40;
+const COLLAPSED = "details:not([open]) > summary:visible:not([data-hive-tried])";
 /**
  * Clicks each collapsed <details> panel once (nested ones once their parent is open),
- * so the charts inside draw before the audit judges them. Returns how many it opened.
+ * so the charts inside draw before the audit judges them. Counts a panel as opened only
+ * when its <details> really has the open attribute afterwards. Returns what it opened and
+ * what it left closed (a failed click, or panels past MAX_PANELS), so none goes unjudged silently.
  */
 async function openPanels(page) {
   let opened = 0;
-  for (let i = 0; i < MAX_PANELS; i++) {
-    const next = page.locator("details:not([open]) > summary:visible:not([data-hive-tried])").first();
+  const unopened = [];
+  let i = 0;
+  for (; i < MAX_PANELS; i++) {
+    const next = page.locator(COLLAPSED).first();
     if (!(await next.count())) break;
     await next.evaluate((el) => (el.dataset.hiveTried = "1"));
+    const label = ((await next.innerText().catch(() => "")) || "").trim().slice(0, 30);
     await next.click({ timeout: 2000 }).catch(() => {});
-    opened++;
+    if (await next.evaluate((el) => el.parentElement.open)) opened++;
+    else unopened.push(`"${label}"`);
+  }
+  if (i === MAX_PANELS && (await page.locator(COLLAPSED).count())) {
+    unopened.push(`past the ${MAX_PANELS}-panel cap`);
   }
   if (opened) await page.waitForTimeout(400);
-  return opened;
+  return { opened, unopened };
 }
 /** Loads each route the queue hands out and records what the audit finds. */
 async function worker(width, queue) {
@@ -235,9 +246,11 @@ async function worker(width, queue) {
   for (let route = queue.shift(); route; route = queue.shift()) {
     await page.goto(`${base}${route}`, { waitUntil: "load" });
     await page.waitForTimeout(250);
-    panels += await openPanels(page);
+    const opening = await openPanels(page);
+    panels += opening.opened;
     const { light, faint, unseen, marks, wide } = await page.evaluate(audit);
     const found = [
+      ...opening.unopened.map((what) => `collapsed panel left closed, not judged: ${what}`),
       ...light.map((what) => `light block ${what}`),
       ...faint.map((what) => `low contrast ${what}`),
       ...unseen.map((what) => `invisible swatch ${what}`),
