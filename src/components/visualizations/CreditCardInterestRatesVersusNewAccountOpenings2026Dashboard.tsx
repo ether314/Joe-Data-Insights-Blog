@@ -204,33 +204,37 @@ export function CreditCardInterestRatesVersusNewAccountOpenings2026Dashboard() {
           ]}
         />
         <div className="flex flex-wrap gap-4">
-          <div>
-            <p className="mb-1 text-xs font-medium uppercase tracking-wide text-slate-500">
-              APR series
-            </p>
-            <ToggleGroup
-              value={aprMode}
-              onChange={setAprMode}
-              options={[
-                { id: "all", label: "All accounts" },
-                { id: "assessed", label: "Assessed interest" },
-              ]}
-            />
-          </div>
-          <div>
-            <p className="mb-1 text-xs font-medium uppercase tracking-wide text-slate-500">
-              From year
-            </p>
-            <ToggleGroup
-              value={fromYear}
-              onChange={setFromYear}
-              options={[
-                { id: "2019", label: "2019+" },
-                { id: "2021", label: "2021+" },
-                { id: "2022", label: "2022+" },
-              ]}
-            />
-          </div>
+          {view === "path" && (
+            <div>
+              <p className="mb-1 text-xs font-medium uppercase tracking-wide text-slate-500">
+                APR series
+              </p>
+              <ToggleGroup
+                value={aprMode}
+                onChange={setAprMode}
+                options={[
+                  { id: "all", label: "All accounts" },
+                  { id: "assessed", label: "Assessed interest" },
+                ]}
+              />
+            </div>
+          )}
+          {view !== "regimes" && (
+            <div>
+              <p className="mb-1 text-xs font-medium uppercase tracking-wide text-slate-500">
+                From year
+              </p>
+              <ToggleGroup
+                value={fromYear}
+                onChange={setFromYear}
+                options={[
+                  { id: "2019", label: "2019+" },
+                  { id: "2021", label: "2021+" },
+                  { id: "2022", label: "2022+" },
+                ]}
+              />
+            </div>
+          )}
         </div>
       </div>
 
