@@ -227,7 +227,14 @@ export type PostCardData = Pick<
 /** Lightweight fields for client-side site search (no full content body). */
 export type PostSearchRecord = Pick<
   Post,
-  "slug" | "title" | "excerpt" | "category" | "themeId" | "tags"
+  | "slug"
+  | "title"
+  | "excerpt"
+  | "category"
+  | "themeId"
+  | "tags"
+  | "imageUrl"
+  | "imageAlt"
 >;
 export const CATEGORIES: Category[] = [
   "Economics",
