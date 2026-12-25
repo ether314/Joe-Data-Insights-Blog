@@ -19,6 +19,10 @@ const ROW_SIZES = [2, 3, 4, 5];
  */
 const WEIGHT_FLOOR = 8;
 
+const tileWeight = (desk: Desk) => desk.count + WEIGHT_FLOOR;
+
+const totalWeight = (desks: Desk[]) => desks.reduce((sum, desk) => sum + tileWeight(desk), 0);
+
 /** A row's height follows its total weight and a tile's width its share of the row. */
 function toRows(desks: Desk[]): Desk[][] {
   const sorted = [...desks].sort((a, b) => b.count - a.count);
@@ -39,7 +43,7 @@ function DeskTile({ desk, largest }: { desk: Desk; largest: number }) {
       style={
         {
           "--desk": CATEGORY_THEMES[category].accent,
-          "--weight": count + WEIGHT_FLOOR,
+          "--weight": tileWeight(desk),
         } as CSSProperties
       }
     >
@@ -81,8 +85,8 @@ export function ExploreCategoriesSection({ desks }: { desks: Desk[] }) {
               Explore by Category
             </h2>
             <p className="mt-3 max-w-xl text-slate-300">
-              Bigger desks hold more stories. Open a desk for its collection, or its headline for
-              the newest piece.
+              Each desk shows how many stories it holds. Open a desk for its collection, or its
+              headline for the newest piece.
             </p>
           </div>
           <Link
@@ -94,14 +98,14 @@ export function ExploreCategoriesSection({ desks }: { desks: Desk[] }) {
           </Link>
         </div>
 
-        <div className="topic-map">
+        <div className="topic-map" style={{ "--map-weight": totalWeight(desks) } as CSSProperties}>
           {toRows(desks).map((row) => (
             <div
               key={row[0].category}
               className="topic-map-row"
               style={
                 {
-                  "--row-weight": row.reduce((sum, desk) => sum + desk.count + WEIGHT_FLOOR, 0),
+                  "--row-weight": totalWeight(row),
                 } as CSSProperties
               }
             >

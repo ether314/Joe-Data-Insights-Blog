@@ -84,6 +84,22 @@ test("on a wide screen, tile area follows story count", async () => {
   }
 });
 
+test("the wide map does not grow with the story count", async () => {
+  const page = await open("/", 1440);
+  const map = page.locator("#categories .topic-map");
+  const before = (await map.boundingBox()).height;
+  await map.evaluate((element) => {
+    for (const node of [element, ...element.querySelectorAll(".topic-map-row")]) {
+      for (const name of ["--map-weight", "--row-weight"]) {
+        const value = node.style.getPropertyValue(name);
+        if (value) node.style.setProperty(name, String(Number(value) * 4));
+      }
+    }
+  });
+  assert.ok((await map.boundingBox()).height <= before + 1, "four times the stories made the map taller");
+  await page.close();
+});
+
 test("nothing is clipped or scrolls sideways, from phone to desktop", async () => {
   for (const width of [390, 640, 1024, 1280, 1440]) {
     const page = await open("/", width);
