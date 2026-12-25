@@ -2,7 +2,7 @@
 // The built page is checked by scripts/check-home-hero.mjs.
 import assert from "node:assert/strict";
 import test from "node:test";
-import { buildStoryMap, clickAction, keyTarget, nearestPoint } from "../src/lib/story-map.mjs";
+import { buildStoryMap, clickAction, isRepeatTap, keyTarget, nearestPoint } from "../src/lib/story-map.mjs";
 
 /** Newest first: 35 stories on one desk, 3 and 1 on two others. */
 const stories = [
@@ -55,6 +55,15 @@ test("a finger selects first and opens on the second tap; mouse and keyboard ope
   assert.equal(clickAction("touch", "/blog/a", "/blog/a"), "open");
   assert.equal(clickAction("mouse", "/blog/a", ""), "open");
   assert.equal(clickAction("", "/blog/a", ""), "open");
+});
+
+test("a second tap a few pixels off still counts as the same spot", () => {
+  const armed = { x: 100, y: 100 };
+  assert.equal(isRepeatTap("touch", 105, 103, armed), true);
+  assert.equal(isRepeatTap("pen", 100, 112, armed), true);
+  assert.equal(isRepeatTap("touch", 113, 100, armed), false);
+  assert.equal(isRepeatTap("mouse", 100, 100, armed), false);
+  assert.equal(isRepeatTap("touch", 100, 100, null), false);
 });
 
 test("arrow, Home and End keys walk the dots and wrap", () => {

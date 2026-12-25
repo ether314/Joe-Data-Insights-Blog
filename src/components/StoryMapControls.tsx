@@ -10,7 +10,7 @@ import {
   type PointerEvent,
   type ReactNode,
 } from "react";
-import { clickAction, keyTarget, nearestPoint } from "@/lib/story-map.mjs";
+import { clickAction, isRepeatTap, keyTarget, nearestPoint } from "@/lib/story-map.mjs";
 
 type Selected = { href: string; title: string; desk: string; color: string };
 
@@ -31,7 +31,7 @@ export function StoryMapControls({ children }: { children: ReactNode }) {
   const mapRef = useRef<HTMLDivElement>(null);
   const activeRef = useRef<SVGAElement | null>(null);
   const pointerRef = useRef("");
-  const armedRef = useRef("");
+  const armedRef = useRef<{ dot: SVGAElement; x: number; y: number } | null>(null);
   const [selected, setSelected] = useState<Selected | null>(null);
 
   // One tab stop for the whole map; arrow keys move between stories.
@@ -70,16 +70,21 @@ export function StoryMapControls({ children }: { children: ReactNode }) {
     if (link && !link.classList.contains("story-dot")) return;
     const reach = pointerType === "mouse" ? 14 : 22;
     // A keyboard click has no position: take the link itself.
-    const dot =
-      storyDot(event.target) ??
-      (pointerType ? dotAt(event.currentTarget, event.clientX, event.clientY, reach) : undefined);
+    const armed = armedRef.current;
+    // Dots sit closer than a finger can repeat: a second tap near the first means the same story.
+    const dot = isRepeatTap(pointerType, event.pageX, event.pageY, armed)
+      ? armed!.dot
+      : (storyDot(event.target) ??
+        (pointerType ? dotAt(event.currentTarget, event.clientX, event.clientY, reach) : undefined));
     if (!dot) return;
     const href = dot.getAttribute("href")!;
-    if (clickAction(pointerType, href, armedRef.current) === "select") {
+    if (clickAction(pointerType, href, armed?.dot.getAttribute("href") ?? "") === "select") {
       event.preventDefault();
-      armedRef.current = href;
+      armedRef.current = { dot, x: event.pageX, y: event.pageY };
       select(dot);
     } else if (dot !== link) {
+      // The tap may have landed on a neighbor's link: do not follow that one.
+      event.preventDefault();
       window.location.assign(href);
     }
   };
@@ -104,7 +109,7 @@ export function StoryMapControls({ children }: { children: ReactNode }) {
   return (
     <div>
       {/* A fixed height, sized for the longest title: if the box grew, the map would move under the pointer. */}
-      <div className="flex h-28 flex-col justify-center overflow-hidden rounded-xl border border-white/10 bg-surface-1/80 px-4 py-3 sm:h-24">
+      <div className="flex h-36 flex-col justify-center overflow-hidden rounded-xl border border-white/10 bg-surface-1/80 px-4 py-3 sm:h-32">
         {selected ? (
           <a href={selected.href} data-story-readout className="group block">
             <span
@@ -113,20 +118,22 @@ export function StoryMapControls({ children }: { children: ReactNode }) {
             >
               {selected.desk}
             </span>
-            <span className="mt-1 line-clamp-3 font-serif text-base font-bold leading-snug text-white group-hover:underline sm:line-clamp-2 sm:text-lg">
+            <span className="mt-1 line-clamp-4 font-serif text-base font-bold leading-snug text-white group-hover:underline sm:line-clamp-3 sm:text-lg">
               {selected.title} <span aria-hidden>→</span>
             </span>
           </a>
         ) : (
           <p className="text-sm text-slate-300">
             Each dot is one story, grouped by desk, newest at the center. Point at or tap a dot to
-            find its title, then open it.
+            find its title, then open it. With a keyboard, use the arrow keys.
           </p>
         )}
       </div>
       <div
         ref={mapRef}
         className="story-map mt-6"
+        role="group"
+        aria-label="Story map. With a keyboard, use the arrow keys to move between stories."
         onPointerMove={onPointerMove}
         onPointerDown={(event) => {
           pointerRef.current = event.pointerType;

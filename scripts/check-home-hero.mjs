@@ -49,6 +49,20 @@ const longestDot = (page) => page.locator(`a.story-dot[href="/blog/${longest.slu
 const noSidewaysScroll = async (page) =>
   assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), "sideways scroll");
 
+// Puts every title in the readout in turn: none may be cut off.
+const clippedTitles = (page) =>
+  page.locator("[data-story-readout] > span").last().evaluate((el, titles) => {
+    const box = el.closest("[data-story-readout]").parentElement;
+    const text = el.firstChild;
+    const shown = text.textContent;
+    const clipped = titles.filter((title) => {
+      text.textContent = title;
+      return el.scrollHeight > el.clientHeight || box.scrollHeight > box.clientHeight;
+    });
+    text.textContent = shown;
+    return clipped;
+  }, published.map((post) => post.title));
+
 try {
   // Without JavaScript: every story is a link with a title, and the counts are there.
   {
@@ -119,7 +133,13 @@ try {
     await page.locator(`[data-story-readout][href="${href}"]`).waitFor();
     assert.equal(page.url(), `${url}/`, "the first tap must not leave the page");
     assert.equal(await mapTop(page), before, "the first tap must not move the map");
-    await page.touchscreen.tap(x, y);
+    assert.deepEqual(await clippedTitles(page), [], "titles cut off at 390px");
+    await page.setViewportSize({ width: 640, height: 844 });
+    assert.deepEqual(await clippedTitles(page), [], "titles cut off at 640px");
+    await page.setViewportSize({ width: 390, height: 844 });
+    // A finger does not land on the same pixel twice.
+    const [againX, againY] = await dotCenter(dot);
+    await page.touchscreen.tap(againX + 6, againY + 4);
     await page.waitForURL(`${url}${href}`);
     assert.deepEqual(errors, []);
     await context.close();

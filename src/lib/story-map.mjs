@@ -77,6 +77,16 @@ export function clickAction(pointerType, href, armedHref) {
   return touch && href !== armedHref ? "select" : "open";
 }
 
+/**
+ * Whether a finger or pen came down again where it selected a dot.
+ *
+ * @param {{ x: number, y: number } | null} armed page position of that first tap
+ */
+export function isRepeatTap(pointerType, x, y, armed) {
+  const touch = pointerType === "touch" || pointerType === "pen";
+  return touch && armed !== null && Math.hypot(x - armed.x, y - armed.y) <= 12;
+}
+
 /** The dot an arrow, Home or End key moves to, or null for any other key. */
 export function keyTarget(key, index, length) {
   if (key === "ArrowRight" || key === "ArrowDown") return (index + 1) % length;
