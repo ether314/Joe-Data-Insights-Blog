@@ -133,6 +133,7 @@ export function MotorVehicleInsuranceCpiVersusMedianWeeklyEarnings2026Dashboard(
           ] as const
         ).map(([id, label]) => (
           <button
+            aria-pressed={panel === id}
             key={id}
             type="button"
             onClick={() => setPanel(id)}

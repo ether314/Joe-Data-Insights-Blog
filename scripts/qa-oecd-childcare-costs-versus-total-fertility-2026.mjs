@@ -64,9 +64,16 @@ async function main() {
       console.log(`✓ ${m}`);
     }
     await clickBtn(page, "Cost bands");
+    for (const name of ["Dual 100+67", "Lone 67%", "All 33", "Excl. IL/KR", "All"]) {
+      const count = await page.getByRole("button", { name, exact: true }).count();
+      assert.equal(count, 0, `filter "${name}" must be hidden off the scatter panel`);
+    }
+    console.log("✓ earner, sample and region filters hidden off the scatter panel");
     await clickBtn(page, "Regions");
     await clickBtn(page, "Fee vs benefit");
     await clickBtn(page, "Scatter");
+    const back = await page.getByRole("button", { name: "Lone 67%", exact: true }).count();
+    assert.equal(back, 1, "earner filter must return on the scatter panel");
     await clickBtn(page, "Lone 67%");
     await clickBtn(page, "Dual 100+67");
     await clickBtn(page, "Excl. IL/KR");

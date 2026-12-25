@@ -99,6 +99,7 @@ function ToggleGroup<T extends string>({
     <div className="flex flex-wrap gap-2">
       {options.map((o) => (
         <button
+          aria-pressed={value === o.id}
           key={o.id}
           type="button"
           onClick={() => onChange(o.id)}
@@ -190,16 +191,18 @@ export function FederalFirefightingContractAviationHours2026Dashboard() {
             { id: "scatter", label: "Hours × $/hr" },
           ]}
         />
-        <ToggleGroup
-          value={eraFilter}
-          onChange={setEraFilter}
-          options={[
-            { id: "all", label: "All eras" },
-            { id: "quiet", label: "2017–19" },
-            { id: "surge", label: "2020 surge" },
-            { id: "rebalance", label: "2021" },
-          ]}
-        />
+        {(view === "stack" || view === "share" || view === "scatter") && (
+          <ToggleGroup
+            value={eraFilter}
+            onChange={setEraFilter}
+            options={[
+              { id: "all", label: "All eras" },
+              { id: "quiet", label: "2017–19" },
+              { id: "surge", label: "2020 surge" },
+              { id: "rebalance", label: "2021" },
+            ]}
+          />
+        )}
       </div>
 
       {view === "stack" && (

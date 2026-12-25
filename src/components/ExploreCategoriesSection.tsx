@@ -44,7 +44,7 @@ function CategoryExploreCard({
         <span
           className="rounded-full px-2.5 py-1 text-xs font-semibold"
           style={{
-            backgroundColor: `${theme.accent}18`,
+            backgroundColor: `color-mix(in srgb, ${theme.accent} 10%, transparent)`,
             color: theme.accent,
           }}
         >

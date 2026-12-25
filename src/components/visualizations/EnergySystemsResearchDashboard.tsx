@@ -25,7 +25,7 @@ const PANELS: Record<Panel, { label: string; title: string }> = {
 const SOURCES = [
   ["Oil", "#92400e"],
   ["Gas", "#f59e0b"],
-  ["Coal", "#374151"],
+  ["Coal", "#94a3b8"],
   ["Nuclear", "#7c3aed"],
   ["Hydro", "#0284c7"],
   ["Other renewables", "#22c55e"],
@@ -52,6 +52,7 @@ export function EnergySystemsResearchDashboard() {
       <div className="flex flex-wrap gap-2">
         {(Object.keys(PANELS) as Panel[]).map((id) => (
           <button
+            aria-pressed={panel === id}
             key={id}
             type="button"
             onClick={() => setPanel(id)}

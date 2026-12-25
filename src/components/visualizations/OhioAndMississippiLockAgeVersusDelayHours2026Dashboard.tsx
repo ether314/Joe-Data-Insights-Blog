@@ -130,6 +130,7 @@ function ToggleBtn({
 }) {
   return (
     <button
+      aria-pressed={active}
       type="button"
       onClick={onClick}
       className={`rounded-md px-2.5 py-1 text-xs font-medium transition ${

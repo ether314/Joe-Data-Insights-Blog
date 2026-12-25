@@ -215,6 +215,7 @@ export function StatePrisonPopulationVersusViolentCrimeRates2026Dashboard() {
       <div className="flex flex-wrap gap-2 border-b border-slate-100 px-4 py-3 sm:px-5">
         {PANEL_LABELS.map((p) => (
           <button
+            aria-pressed={panel === p.id}
             key={p.id}
             type="button"
             onClick={() => setPanel(p.id)}
@@ -232,6 +233,7 @@ export function StatePrisonPopulationVersusViolentCrimeRates2026Dashboard() {
       <div className="flex flex-wrap gap-2 border-b border-slate-100 px-4 py-2.5 sm:px-5">
         {REGION_OPTIONS.map((r) => (
           <button
+            aria-pressed={region === r.id}
             key={r.id}
             type="button"
             onClick={() => setRegion(r.id)}
@@ -262,6 +264,7 @@ export function StatePrisonPopulationVersusViolentCrimeRates2026Dashboard() {
           </button>
         ))}
         <button
+          aria-pressed={showDecoupleOnly}
           type="button"
           onClick={() => setShowDecoupleOnly((v) => !v)}
           className={`rounded-md px-2.5 py-1 text-xs font-medium transition ${
@@ -274,6 +277,7 @@ export function StatePrisonPopulationVersusViolentCrimeRates2026Dashboard() {
         </button>
         {AXIS_LABELS.map((a) => (
           <button
+            aria-pressed={axisMode === a.id}
             key={a.id}
             type="button"
             onClick={() => setAxisMode(a.id)}

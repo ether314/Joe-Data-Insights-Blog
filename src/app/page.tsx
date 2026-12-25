@@ -26,7 +26,7 @@ export default async function HomePage() {
 
   return (
     <>
-      <Hero />
+      <Hero stories={allPosts.map(toCardData)} />
 
       {featured.length > 0 && (
         <section className="bg-white py-12">

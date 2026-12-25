@@ -246,8 +246,8 @@ function HierarchyDiagram({
           {nodes.map((node) => {
             const pos = NODE_LAYOUT[node.id]!;
             const selected = node.id === selectedId;
-            const fill = node.layer === "psc" ? LAYER_COLORS.psc : "#ffffff";
-            const textColor = node.layer === "psc" ? "#fff" : "#0f172a";
+            const fill = node.layer === "psc" ? LAYER_COLORS.psc : "var(--surface-3)";
+            const textColor = node.layer === "psc" ? "#fff" : "var(--text-strong)";
             return (
               <g
                 key={node.id}
@@ -286,7 +286,7 @@ function HierarchyDiagram({
                   x={pos.x + NODE_WIDTH / 2}
                   y={pos.y + 38}
                   textAnchor="middle"
-                  fill={node.layer === "psc" ? "#fecaca" : "#64748b"}
+                  fill={node.layer === "psc" ? "#fecaca" : "var(--text-muted)"}
                   fontSize={9}
                 >
                   {node.incumbent.length > 22 ? `${node.incumbent.slice(0, 20)}…` : node.incumbent}
@@ -351,7 +351,7 @@ function ExpandableDeptTree({
             <span
               className={`mt-0.5 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded border text-[10px] font-bold ${
                 isOpen
-                  ? "border-cyan-600 bg-cyan-600 text-white"
+                  ? "border-cyan-600 bg-cyan-700 text-white"
                   : "border-amber-400 bg-amber-100 text-amber-800"
               }`}
               aria-hidden

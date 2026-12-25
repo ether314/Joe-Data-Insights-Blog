@@ -52,6 +52,7 @@ function SortHeader({
   const active = activeKey === sortKey;
   return (
     <button
+      aria-pressed={active}
       type="button"
       onClick={() => onSort(sortKey)}
       className={`w-full whitespace-normal break-words text-left text-[10px] font-semibold leading-tight transition-colors ${
