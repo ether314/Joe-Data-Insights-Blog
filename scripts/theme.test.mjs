@@ -222,3 +222,28 @@ document.body.insertAdjacentHTML("beforeend", '<svg width="40" height="9"><line 
   const marks = run.stderr.split("\n").filter((line) => line.includes("low mark contrast"));
   assert.deepEqual(marks, []);
 });
+
+test("lane2 ordinal ramps stay in order and read at 3:1 or better on the card surface", () => {
+  // Each lane2 ramp is listed in the dashboard source, lightest to darkest; the override remaps every stop.
+  const ramps = [
+    ["src/components/visualizations/lane2/HouseholdsDashboard.tsx", /SIZE_KEYS = \[([\s\S]*?)\] as const/],
+    ["src/components/visualizations/lane2/TornadoRatingsDashboard.tsx", /RATINGS = \[([\s\S]*?)\];/],
+  ];
+  for (const [file, block] of ramps) {
+    const stops = [...read(file).match(block)[1].matchAll(/color: "(#[0-9a-f]{6})"/g)].map((m) => m[1]);
+    assert.equal(stops.length, 5, `${file} ramp has ${stops.length} stops`);
+    let previous = Infinity;
+    for (const old of stops) {
+      const rule = new RegExp(
+        `path\\.recharts-rectangle\\[fill="${old}"\\] \\{\\s*fill: (#[0-9a-f]{6});`,
+      ).exec(css);
+      assert.ok(rule, `${file}: ${old} has no ramp override`);
+      const remapped = rule[1];
+      const ratio = contrast(remapped, tokens["surface-1"]);
+      assert.ok(ratio >= 3, `${file}: ${old} -> ${remapped} is ${ratio.toFixed(2)}:1 on --surface-1`);
+      const lightness = luminance(remapped);
+      assert.ok(lightness < previous, `${file}: ${old} -> ${remapped} breaks the light-to-dark order`);
+      previous = lightness;
+    }
+  }
+});
