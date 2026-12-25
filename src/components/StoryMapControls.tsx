@@ -66,7 +66,7 @@ export function StoryMapControls({ children }: { children: ReactNode }) {
     const pointerType = pointerRef.current;
     pointerRef.current = "";
     if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-    const link = (event.target as Element).closest("a");
+    const link = (event.target as Element).closest<Element>("a");
     if (link && !link.classList.contains("story-dot")) return;
     const reach = pointerType === "mouse" ? 14 : 22;
     // A keyboard click has no position: take the link itself.
