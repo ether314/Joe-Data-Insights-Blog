@@ -48,6 +48,7 @@ function audit([id, unlabeled]) {
   for (const c of controls()) states = states.flatMap((s) => choices(c).map((_, i) => [...s, i]));
 
   const problems = [];
+  const lines = [];
   let captions = 0;
   for (const state of states) {
     state.forEach((i, n) => pick(controls()[n], i));
@@ -64,6 +65,22 @@ function audit([id, unlabeled]) {
         problems.push(`${name}: caption under label "${label.textContent}"`);
       }
     }
+    // A label must not sit on an error bar (its line and caps) or on the dashed frontier line.
+    const segments = [...svg.querySelectorAll("g.whisk line")].map((l) => ["x1", "y1", "x2", "y2"].map((a) => Number(l.getAttribute(a))));
+    const frontier = svg.querySelector("polyline")?.getAttribute("points").trim().split(/\s+/).map((p) => p.split(",").map(Number)) || [];
+    for (let i = 1; i < frontier.length; i++) segments.push([...frontier[i - 1], ...frontier[i]]);
+    for (const label of svg.querySelectorAll("text.lbl")) {
+      const b = label.getBBox();
+      const hit = segments.some(([x1, y1, x2, y2]) => {
+        const n = Math.max(1, Math.ceil(Math.hypot(x2 - x1, y2 - y1)));
+        for (let k = 0; k <= n; k++) {
+          const x = x1 + ((x2 - x1) * k) / n, y = y1 + ((y2 - y1) * k) / n;
+          if (x >= b.x - 1 && x <= b.x + b.width + 1 && y >= b.y - 1 && y <= b.y + b.height + 1) return true;
+        }
+        return false;
+      });
+      if (hit) lines.push(`${name}: label "${label.textContent}" sits on an error bar or the frontier line`);
+    }
     for (const dot of svg.querySelectorAll("circle.dot, circle.ring")) {
       const [cx, cy, r] = ["cx", "cy", "r"].map((a) => Number(dot.getAttribute(a)));
       const dx = cx - Math.max(box.x, Math.min(cx, box.x + box.width));
@@ -75,7 +92,7 @@ function audit([id, unlabeled]) {
       problems.push(`${name}: the leader has no label`);
     }
   }
-  return { states: states.length, captions, problems };
+  return { states: states.length, captions, problems, lines };
 }
 
 test("the interval caption is clear of point labels and points in Figures 1 to 3", async (t) => {
@@ -88,6 +105,20 @@ test("the interval caption is clear of point labels and points in Figures 1 to 3
       assert.ok(result.states >= 4, `${id} has controls to walk, found ${result.states} states`);
       assert.ok(result.captions > 0, `${id} draws the interval caption`);
       assert.deepEqual(result.problems, [], `at ${width}px`);
+    }
+    await page.close();
+  }
+});
+
+test("labels keep off error bars and the frontier line in Figures 1 to 3", async (t) => {
+  const browser = await chromium.launch();
+  t.after(() => browser.close());
+  for (const width of [1280, 390]) {
+    const page = await open(browser, width);
+    for (const id of ["fig-1", "fig-2", "fig-3"]) {
+      const result = await page.evaluate(audit, [id, LEADER_UNLABELED]);
+      assert.ok(result.captions > 0, `${id} draws the interval caption`);
+      assert.deepEqual(result.lines, [], `at ${width}px`);
     }
     await page.close();
   }
