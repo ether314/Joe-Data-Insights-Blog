@@ -183,9 +183,13 @@ function audit() {
     if (!drawn(el)) continue;
     const box = el.getBoundingClientRect();
     if (box.width < 2 && box.height < 2) continue;
+    const svgBox = el.ownerSVGElement.getBoundingClientRect();
+    // A frame or background rect that covers the chart is not a series.
+    if (box.width * box.height >= 0.9 * svgBox.width * svgBox.height) continue;
     const card = backdrop(el.ownerSVGElement);
     if (!card) continue;
-    const fill = paint(el);
+    // An open line has no area, so its default (black) fill never paints.
+    const fill = el instanceof SVGLineElement || el instanceof SVGPolylineElement ? null : paint(el);
     const stroke = strokePaint(el);
     for (const [kind, color] of [
       ["fill", fill && fill[3] >= 0.5 ? fill : null],
