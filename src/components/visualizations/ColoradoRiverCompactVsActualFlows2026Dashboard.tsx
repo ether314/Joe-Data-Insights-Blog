@@ -197,7 +197,7 @@ export function ColoradoRiverCompactVsActualFlows2026Dashboard() {
         />
         {view !== "flows" && (
           <p className="text-xs text-slate-500">
-            Window sets the header tiles only; this panel always uses the full record.
+            Window changes the header tiles and the Flows panel; the figures on this panel are fixed.
           </p>
         )}
       </div>

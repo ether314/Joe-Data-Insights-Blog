@@ -31,7 +31,7 @@ test("Colorado River: Window stays reachable on every panel and says what it dri
   const windowAt = src.indexOf('label="Window"');
   assert.ok(windowAt >= 0);
   assert.ok(!src.slice(windowAt - 120, windowAt).includes("&& ("), "Window must not be gated");
-  assertGated(src, 'view !== "flows" && (', "Window sets the header tiles only", "Colorado caption");
+  assertGated(src, 'view !== "flows" && (', "Window changes the header tiles and the Flows panel", "Colorado caption");
 });
 
 test("Card delinquency: Range is hidden on the products panel", () => {
@@ -62,6 +62,16 @@ test("Firefighting: era filter shows only where the views read it", () => {
 test("FEMA: From FY is hidden on the jurisdictions and spike panels", () => {
   const src = read("FemaMajorDisasterDeclarationsVersusPublicAssistanceDollars2026Dashboard.tsx");
   assertGated(src, 'view !== "states" && view !== "spike" && (', "From FY", "FEMA From FY");
+});
+
+test("FEMA: the biological checkbox is hidden on the jurisdictions and spike panels", () => {
+  const src = read("FemaMajorDisasterDeclarationsVersusPublicAssistanceDollars2026Dashboard.tsx");
+  assertGated(
+    src,
+    'view !== "states" && view !== "spike" && (',
+    "checked={includeBio}",
+    "FEMA biological checkbox",
+  );
 });
 
 test("Forest Service: era filter is hidden on the era and mix panels", () => {

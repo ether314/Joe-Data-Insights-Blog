@@ -220,15 +220,17 @@ export function FemaMajorDisasterDeclarationsVersusPublicAssistanceDollars2026Da
           onChange={setView}
         />
         <div className="flex flex-wrap items-center gap-3">
-          <label className="flex items-center gap-2 text-sm text-slate-700">
-            <input
-              type="checkbox"
-              checked={includeBio}
-              onChange={(e) => setIncludeBio(e.target.checked)}
-              className="rounded border-slate-300"
-            />
-            Include biological (COVID) DRs / PA
-          </label>
+          {view !== "states" && view !== "spike" && (
+            <label className="flex items-center gap-2 text-sm text-slate-700">
+              <input
+                type="checkbox"
+                checked={includeBio}
+                onChange={(e) => setIncludeBio(e.target.checked)}
+                className="rounded border-slate-300"
+              />
+              Include biological (COVID) DRs / PA
+            </label>
+          )}
           {view !== "states" && view !== "spike" && (
             <label className="flex items-center gap-2 text-sm text-slate-700">
               From FY
