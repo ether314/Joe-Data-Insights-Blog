@@ -103,7 +103,8 @@ export function StoryMapControls({ children }: { children: ReactNode }) {
 
   return (
     <div>
-      <div className="flex min-h-[6.5rem] flex-col justify-center rounded-xl border border-white/10 bg-surface-1/80 px-4 py-3 sm:min-h-[5.5rem]">
+      {/* A fixed height, sized for the longest title: if the box grew, the map would move under the pointer. */}
+      <div className="flex h-28 flex-col justify-center overflow-hidden rounded-xl border border-white/10 bg-surface-1/80 px-4 py-3 sm:h-24">
         {selected ? (
           <a href={selected.href} data-story-readout className="group block">
             <span

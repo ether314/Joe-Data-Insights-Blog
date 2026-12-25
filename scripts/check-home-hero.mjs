@@ -41,6 +41,11 @@ const dotCenter = async (dot) => {
 };
 const animation = (page) =>
   page.locator(".story-drift").first().evaluate((el) => getComputedStyle(el).animationName);
+const mapTop = (page) =>
+  page.locator(".story-map").evaluate((el) => el.getBoundingClientRect().top + scrollY);
+// A long title must not grow the readout: the map would move under the pointer.
+const longest = published.reduce((a, b) => (b.title.length > a.title.length ? b : a));
+const longestDot = (page) => page.locator(`a.story-dot[href="/blog/${longest.slug}"]`);
 const noSidewaysScroll = async (page) =>
   assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), "sideways scroll");
 
@@ -76,6 +81,11 @@ try {
     assert.equal(await readout.getAttribute("href"), await dot.getAttribute("href"));
     assert.ok((await readout.innerText()).includes(await dot.getAttribute("data-story")));
 
+    const before = await mapTop(page);
+    await longestDot(page).focus();
+    await page.locator(`[data-story-readout][href="/blog/${longest.slug}"]`).waitFor();
+    assert.equal(await mapTop(page), before, "the longest title must not move the map");
+
     assert.equal(await page.locator('a.story-dot[tabindex="0"]').count(), 1, "the map is one tab stop");
     await page.locator('a.story-dot[tabindex="0"]').focus();
     await page.keyboard.press("ArrowRight");
@@ -101,12 +111,14 @@ try {
       hasTouch: true,
     });
     await noSidewaysScroll(page);
-    const dot = page.locator("a.story-dot").nth(5);
+    const dot = longestDot(page);
     const href = await dot.getAttribute("href");
     const [x, y] = await dotCenter(dot);
+    const before = await mapTop(page);
     await page.touchscreen.tap(x, y);
     await page.locator(`[data-story-readout][href="${href}"]`).waitFor();
     assert.equal(page.url(), `${url}/`, "the first tap must not leave the page");
+    assert.equal(await mapTop(page), before, "the first tap must not move the map");
     await page.touchscreen.tap(x, y);
     await page.waitForURL(`${url}${href}`);
     assert.deepEqual(errors, []);
