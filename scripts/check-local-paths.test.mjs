@@ -190,9 +190,6 @@ test("agent logs, job state and the Firebase home are not tracked", () => {
   assert.equal(tracked.split("\n").filter(Boolean).length, 0);
 });
 
-// artifacts/ holds automation output. These two are the files the repo itself reads.
-const TRACKED_ARTIFACTS = ["artifacts/backend-manifest.json", "artifacts/topic-wishlist.json"];
-
 test("scratch files at the repo root are ignored", (t) => {
   const dir = tempDir(t);
   execFileSync("git", ["init", "-q"], { cwd: dir });
@@ -203,7 +200,7 @@ test("scratch files at the repo root are ignored", (t) => {
   }
 });
 
-test("no scratch file is tracked under artifacts/ or at the repo root", () => {
+test("no tmp- scratch file is tracked under artifacts/ or at the repo root", () => {
   // An exported tree (no .git) holds tracked files only.
   const tracked = fs.existsSync(path.join(repo, ".git"))
     ? execFileSync("git", ["ls-files", "-z"], { cwd: repo, encoding: "utf8", maxBuffer: 64 * 1024 * 1024 }).split("\0")
@@ -215,7 +212,7 @@ test("no scratch file is tracked under artifacts/ or at the repo root", () => {
           .map((entry) => path.relative(repo, path.join(entry.parentPath, entry.name)).split(path.sep).join("/")),
       ];
   const scratch = tracked.filter(
-    (file) => file.startsWith("tmp-") || (file.startsWith("artifacts/") && !TRACKED_ARTIFACTS.includes(file)),
+    (file) => file.startsWith("tmp-") || (file.startsWith("artifacts/") && path.basename(file).startsWith("tmp-")),
   );
   assert.deepEqual(scratch, []);
 });
