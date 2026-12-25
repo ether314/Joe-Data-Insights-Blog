@@ -574,6 +574,11 @@ html {
   border-radius: 0.75rem;
 }
 
+/* Heroes are 16:9 and many carry lettering, which a taller crop cuts off. */
+.related-card a > div:first-child {
+  aspect-ratio: 16 / 9;
+}
+
 @media (min-width: 640px) {
   .article-standfirst {
     font-size: 1.3125rem;
@@ -585,7 +590,8 @@ html {
 }
 
 @media (max-width: 639px) {
-  .article-title {
+  /* Smaller than .site-page-title, so the figure starts sooner on a phone. */
+  .article-page .article-title {
     font-size: 1.875rem;
   }
 }

@@ -121,6 +121,11 @@ try {
         rightColumns: document.querySelectorAll(".prose-content td.align-right").length,
         measure: prose.getBoundingClientRect().width,
         relatedImages: document.querySelectorAll(".related-posts img").length,
+        relatedShape: (() => {
+          const frame = document.querySelector(".related-posts img")?.parentElement.getBoundingClientRect();
+          return frame ? frame.width / frame.height : 0;
+        })(),
+        titleSize: parseFloat(getComputedStyle(document.querySelector("h1")).fontSize),
         sideways: document.documentElement.scrollWidth - window.innerWidth,
         progress: document.querySelector(".reading-progress")?.style.transform ?? "",
       };
@@ -136,6 +141,8 @@ try {
     check(layout.rightColumns > 0, `${width}px: number columns are right aligned`);
     check(layout.measure <= 705, `${width}px: the story is ${layout.measure}px wide`);
     check(layout.relatedImages === 3, `${width}px: three related stories with images`);
+    check(Math.abs(layout.relatedShape - 16 / 9) < 0.02, `${width}px: related images are cropped (${layout.relatedShape})`);
+    check(width >= 640 || layout.titleSize === 30, `${width}px: the phone title is ${layout.titleSize}px`);
     check(layout.sideways <= 0, `${width}px: the page scrolls sideways by ${layout.sideways}px`);
     check(layout.progress === "scaleX(0)", `${width}px: reading progress starts empty (${layout.progress})`);
 
