@@ -1,8 +1,8 @@
 {
   "slug": "mauna-loa-co2-spiral",
   "visualizationKey": "story-mauna-loa-co2",
-  "heroImage": "public/images/thumbs/mauna-loa-co2-spiral.jpg",
-  "heroImageUrl": "/images/thumbs/mauna-loa-co2-spiral.jpg",
+  "heroImage": "public/images/global-systems-mauna-loa-co2-spiral-hero.jpg",
+  "heroImageUrl": "/images/global-systems-mauna-loa-co2-spiral-hero.jpg",
   "postsEntry": {
     "file": "src/data/stories/posts/mauna-loa-co2-spiral.ts",
     "id": "mauna-loa-co2-spiral"

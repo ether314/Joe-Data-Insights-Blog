@@ -3,8 +3,12 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const input =
-  "C:/Users/ether/.cursor/projects/e-AI-Projects-data-insights-blog/assets/c__Users_ether_AppData_Roaming_Cursor_User_workspaceStorage_empty-window_images_theta-scribe-logo-2428e7fe-d424-4ad1-9ab8-bcde27ad16d3.png";
+// The source image is a one-off file outside the repo: name it on the command line.
+const input = process.argv[2] || process.env.THETA_LOGO_SOURCE;
+if (!input) {
+  console.error("Usage: node scripts/crop-theta-logo.mjs <source.png> (or set THETA_LOGO_SOURCE)");
+  process.exit(1);
+}
 const output = path.resolve(__dirname, "../public/images/theta-scribe-logo.png");
 
 const meta = await sharp(input).metadata();

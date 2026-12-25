@@ -2,18 +2,189 @@
 /* Backups outside the site: their class names must not reach the stylesheet. */
 @source not "../../recovered";
 
+/*
+ * Theme: "cinematic dark data magazine". Every surface, text and line color comes
+ * from these tokens. scripts/theme.test.mjs checks their contrast.
+ */
 :root {
-  --background: #f8fafc;
-  --foreground: #0f172a;
-  --brand-navy: #0f1629;
-  --brand-cyan: #06b6d4;
+  color-scheme: dark;
+
+  /* Surfaces, darkest first */
+  --background: #070c18;
+  --band: #0a1122;
+  --surface-1: #0d1526;
+  --surface-2: #111b30;
+  --surface-3: #18233b;
+  --surface-4: #222f4b;
+  --surface-active: #155e75;
+
+  /* Text */
+  --foreground: #e6edf7;
+  --text-strong: #f4f7fc;
+  --text: #d9e2f0;
+  --text-soft: #c9d4e6;
+  --text-body: #bac6da;
+  --text-muted: #94a3bd;
+
+  /* Lines */
+  --line-subtle: #18223a;
+  --line: #243150;
+  --line-strong: #3a4a6d;
+
+  /* Accents */
+  --accent: #22d3ee;
+  --accent-strong: #67e8f9;
+  --focus: #67e8f9;
+
+  /* One accent per category (see src/lib/category-themes.ts) */
+  --cat-economics: #34d399;
+  --cat-politics: #fb7185;
+  --cat-finance: #fbbf24;
+  --cat-technology: #22d3ee;
+  --cat-global-systems: #a78bfa;
+  --cat-energy: #facc15;
+  --cat-industry: #fb923c;
+  --cat-consumer-finance: #e879f9;
+  --cat-capital-markets: #60a5fa;
+  --cat-health-economics: #2dd4bf;
+  --cat-labor-skills: #a3e635;
+  --cat-real-estate: #f59e0b;
+  --cat-food-agriculture: #4ade80;
+  --cat-transport-logistics: #38bdf8;
+
+  /* Glow */
+  --glow-accent: 0 0 32px rgb(34 211 238 / 0.18);
+  --glow-line: 0 1px 0 rgb(34 211 238 / 0.28), 0 12px 32px -12px rgb(34 211 238 / 0.22);
+
+  /* Motion */
+  --motion-fast: 150ms;
+  --motion-base: 300ms;
+  --motion-ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+
+  /* Charts */
+  --chart-grid: #22304d;
+  --chart-neutral: #94a3b8;
+  --chart-strong: #cbd5e1;
+  --chart-muted: #51648c;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-band: var(--band);
   --font-sans: var(--font-sans);
   --font-serif: var(--font-serif);
+}
+
+/*
+ * The components and dashboards were written with light-surface utilities
+ * (bg-white, text-slate-900, border-slate-200, bg-cyan-50 ...). Tailwind reads
+ * these per-property namespaces before --color-*, so the same classes now draw
+ * dark surfaces, while text-white and the deep slate/blue panels stay as they are.
+ */
+@theme {
+  --background-color-white: var(--surface-1);
+  --background-color-slate-50: var(--surface-2);
+  --background-color-slate-100: var(--surface-3);
+  --background-color-slate-200: var(--surface-4);
+
+  --text-color-slate-900: var(--text-strong);
+  --text-color-slate-800: var(--text);
+  --text-color-slate-700: var(--text-soft);
+  --text-color-slate-600: var(--text-body);
+  --text-color-slate-500: var(--text-muted);
+
+  --border-color-slate-50: var(--line-subtle);
+  --border-color-slate-100: var(--line-subtle);
+  --border-color-slate-200: var(--line);
+  --border-color-slate-300: var(--line-strong);
+  --ring-color-slate-200: var(--line);
+
+  /* Pale tints, dark text colors and pale borders used with them */
+  --background-color-amber-50: color-mix(in oklab, var(--color-amber-500) 10%, var(--surface-1));
+  --background-color-amber-100: color-mix(in oklab, var(--color-amber-500) 16%, var(--surface-1));
+  --background-color-cyan-50: color-mix(in oklab, var(--color-cyan-500) 10%, var(--surface-1));
+  --background-color-cyan-100: color-mix(in oklab, var(--color-cyan-500) 16%, var(--surface-1));
+  --background-color-emerald-50: color-mix(in oklab, var(--color-emerald-500) 10%, var(--surface-1));
+  --background-color-emerald-100: color-mix(in oklab, var(--color-emerald-500) 16%, var(--surface-1));
+  --background-color-indigo-50: color-mix(in oklab, var(--color-indigo-500) 10%, var(--surface-1));
+  --background-color-indigo-100: color-mix(in oklab, var(--color-indigo-500) 16%, var(--surface-1));
+  --background-color-orange-50: color-mix(in oklab, var(--color-orange-500) 10%, var(--surface-1));
+  --background-color-orange-100: color-mix(in oklab, var(--color-orange-500) 16%, var(--surface-1));
+  --background-color-purple-100: color-mix(in oklab, var(--color-purple-500) 16%, var(--surface-1));
+  --background-color-red-100: color-mix(in oklab, var(--color-red-500) 16%, var(--surface-1));
+  --background-color-rose-50: color-mix(in oklab, var(--color-rose-500) 10%, var(--surface-1));
+  --background-color-rose-100: color-mix(in oklab, var(--color-rose-500) 16%, var(--surface-1));
+  --background-color-sky-50: color-mix(in oklab, var(--color-sky-500) 10%, var(--surface-1));
+  --background-color-sky-100: color-mix(in oklab, var(--color-sky-500) 16%, var(--surface-1));
+  --background-color-teal-50: color-mix(in oklab, var(--color-teal-500) 10%, var(--surface-1));
+  --background-color-teal-100: color-mix(in oklab, var(--color-teal-500) 16%, var(--surface-1));
+  --background-color-violet-100: color-mix(in oklab, var(--color-violet-500) 16%, var(--surface-1));
+  --text-color-amber-600: var(--color-amber-400);
+  --text-color-amber-700: var(--color-amber-300);
+  --text-color-amber-800: var(--color-amber-300);
+  --text-color-amber-900: var(--color-amber-200);
+  --text-color-amber-950: var(--color-amber-100);
+  --text-color-cyan-600: var(--color-cyan-400);
+  --text-color-cyan-700: var(--color-cyan-300);
+  --text-color-cyan-800: var(--color-cyan-300);
+  --text-color-cyan-900: var(--color-cyan-200);
+  --text-color-cyan-950: var(--color-cyan-100);
+  --text-color-emerald-700: var(--color-emerald-300);
+  --text-color-emerald-800: var(--color-emerald-300);
+  --text-color-emerald-900: var(--color-emerald-200);
+  --text-color-indigo-800: var(--color-indigo-300);
+  --text-color-indigo-900: var(--color-indigo-200);
+  --text-color-orange-800: var(--color-orange-300);
+  --text-color-orange-900: var(--color-orange-200);
+  --text-color-orange-950: var(--color-orange-100);
+  --text-color-purple-800: var(--color-purple-300);
+  --text-color-red-800: var(--color-red-300);
+  --text-color-rose-600: var(--color-rose-400);
+  --text-color-rose-700: var(--color-rose-300);
+  --text-color-rose-900: var(--color-rose-200);
+  --text-color-sky-700: var(--color-sky-300);
+  --text-color-sky-800: var(--color-sky-300);
+  --text-color-sky-900: var(--color-sky-200);
+  --text-color-teal-600: var(--color-teal-400);
+  --text-color-teal-700: var(--color-teal-300);
+  --text-color-teal-800: var(--color-teal-300);
+  --text-color-teal-900: var(--color-teal-200);
+  --text-color-teal-950: var(--color-teal-100);
+  --text-color-violet-800: var(--color-violet-300);
+  --border-color-amber-200: color-mix(in oklab, var(--color-amber-500) 36%, transparent);
+  --border-color-amber-300: color-mix(in oklab, var(--color-amber-500) 50%, transparent);
+  --border-color-cyan-200: color-mix(in oklab, var(--color-cyan-500) 36%, transparent);
+  --border-color-cyan-300: color-mix(in oklab, var(--color-cyan-500) 50%, transparent);
+  --border-color-emerald-200: color-mix(in oklab, var(--color-emerald-500) 36%, transparent);
+  --border-color-orange-200: color-mix(in oklab, var(--color-orange-500) 36%, transparent);
+  --border-color-sky-200: color-mix(in oklab, var(--color-sky-500) 36%, transparent);
+  --border-color-teal-200: color-mix(in oklab, var(--color-teal-500) 36%, transparent);
+  --ring-color-amber-200: color-mix(in oklab, var(--color-amber-500) 36%, transparent);
+  --ring-color-cyan-200: color-mix(in oklab, var(--color-cyan-500) 36%, transparent);
+  --ring-color-emerald-200: color-mix(in oklab, var(--color-emerald-500) 36%, transparent);
+  --ring-color-indigo-200: color-mix(in oklab, var(--color-indigo-500) 36%, transparent);
+  --ring-color-orange-200: color-mix(in oklab, var(--color-orange-500) 36%, transparent);
+  --ring-color-orange-300: color-mix(in oklab, var(--color-orange-500) 50%, transparent);
+  --ring-color-purple-200: color-mix(in oklab, var(--color-purple-500) 36%, transparent);
+  --ring-color-red-200: color-mix(in oklab, var(--color-red-500) 36%, transparent);
+  --ring-color-teal-200: color-mix(in oklab, var(--color-teal-500) 36%, transparent);
+  --ring-color-violet-200: color-mix(in oklab, var(--color-violet-500) 36%, transparent);
+}
+
+/* Low-alpha white (bg-white/10 ...) is a highlight on a dark band: keep it white. */
+[class*="bg-white/"] > * {
+  --background-color-white: var(--surface-1);
+}
+
+[class*="bg-white/"] {
+  --background-color-white: #fff;
+}
+
+/* A pressed toggle (bg-slate-900 text-white) must stand out from a dark card. */
+button.bg-slate-900.text-white,
+button.bg-slate-800.text-white {
+  background-color: var(--surface-active);
 }
 
 body {
@@ -22,11 +193,20 @@ body {
   width: 100%;
 }
 
+@layer base {
+  :focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 2px;
+  }
+}
+
 html {
   width: 100%;
 }
 
 .prose-content {
+  /* Long identifiers (XBRL tags) must not widen a phone page. */
+  overflow-wrap: break-word;
   width: 100%;
   max-width: none;
   font-size: 1.0625rem;
@@ -38,7 +218,7 @@ html {
   font-weight: 700;
   margin-top: 2rem;
   margin-bottom: 0.75rem;
-  color: #0f172a;
+  color: var(--text-strong);
 }
 
 .prose-content h3 {
@@ -47,13 +227,13 @@ html {
   font-weight: 600;
   margin-top: 1.5rem;
   margin-bottom: 0.5rem;
-  color: #1e293b;
+  color: var(--text);
 }
 
 .prose-content p {
   margin-bottom: 1.25rem;
   line-height: 1.8;
-  color: #475569;
+  color: var(--text-body);
 }
 
 .prose-content p:last-child {
@@ -62,16 +242,16 @@ html {
 
 .prose-content strong {
   font-weight: 600;
-  color: #0f172a;
+  color: var(--text-strong);
 }
 
 .prose-content code {
   font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   font-size: 0.9em;
   font-weight: 400;
-  color: #0f172a;
-  background-color: #f1f5f9;
-  border: 1px solid #e2e8f0;
+  color: var(--text-strong);
+  background-color: var(--surface-3);
+  border: 1px solid var(--line);
   border-radius: 0.3rem;
   padding: 0.05em 0.35em;
   overflow-wrap: anywhere;
@@ -79,21 +259,21 @@ html {
 
 .prose-content a {
   font-weight: 600;
-  color: #0e7490;
+  color: var(--accent-strong);
   text-decoration: underline;
-  text-decoration-color: rgb(14 116 144 / 0.4);
+  text-decoration-color: rgb(103 232 249 / 0.45);
   text-underline-offset: 2px;
 }
 
 .prose-content a:hover {
-  color: #155e75;
+  color: #a5f3fc;
 }
 
 .prose-content ul {
   list-style: disc;
   padding-left: 1.5rem;
   margin-bottom: 1.25rem;
-  color: #475569;
+  color: var(--text-body);
 }
 
 .prose-content ol {
@@ -101,7 +281,7 @@ html {
   counter-reset: prose-ol;
   padding-left: 0;
   margin-bottom: 1.5rem;
-  color: #475569;
+  color: var(--text-body);
 }
 
 .prose-content li {
@@ -114,9 +294,9 @@ html {
   position: relative;
   padding: 0.875rem 1rem 0.875rem 3.25rem;
   margin-bottom: 0.75rem;
-  border: 1px solid #e2e8f0;
+  border: 1px solid var(--line);
   border-radius: 0.75rem;
-  background: linear-gradient(135deg, #f8fafc 0%, #ffffff 100%);
+  background: linear-gradient(135deg, var(--surface-2) 0%, var(--surface-1) 100%);
   line-height: 1.65;
 }
 
@@ -133,9 +313,9 @@ html {
   width: 1.75rem;
   height: 1.75rem;
   border-radius: 9999px;
-  background: #ecfeff;
-  border: 1px solid #a5f3fc;
-  color: #0e7490;
+  background: rgb(34 211 238 / 0.12);
+  border: 1px solid rgb(34 211 238 / 0.45);
+  color: var(--accent-strong);
   font-size: 0.8125rem;
   font-weight: 700;
   line-height: 1.75rem;
@@ -143,7 +323,7 @@ html {
 }
 
 .prose-content li::marker {
-  color: #06b6d4;
+  color: var(--accent);
 }
 
 .prose-content h2:first-child,
@@ -156,7 +336,8 @@ html {
   margin-bottom: 1.25rem;
   -webkit-overflow-scrolling: touch;
   border-radius: 0.5rem;
-  border: 1px solid #e2e8f0;
+  border: 1px solid var(--line);
+  background-color: var(--surface-1);
 }
 
 .prose-content table {
@@ -168,44 +349,47 @@ html {
 
 .prose-content th,
 .prose-content td {
-  border: 1px solid #e2e8f0;
+  border-bottom: 1px solid var(--line);
   padding: 0.625rem 0.75rem;
   text-align: left;
   line-height: 1.5;
-  color: #475569;
+  color: var(--text-body);
   vertical-align: top;
-}
-
-.prose-content .table-scroll th,
-.prose-content .table-scroll td {
-  border-top: none;
-  border-left: none;
-}
-
-.prose-content .table-scroll th:last-child,
-.prose-content .table-scroll td:last-child {
-  border-right: none;
 }
 
 .prose-content .table-scroll tr:last-child td {
   border-bottom: none;
 }
 
+.prose-content .align-right {
+  text-align: right;
+}
+
+.prose-content .align-center {
+  text-align: center;
+}
+
+.prose-content table {
+  font-variant-numeric: tabular-nums;
+}
+
 .prose-content th {
   font-weight: 600;
-  color: #0f172a;
-  background-color: #f8fafc;
+  color: var(--text-strong);
+  background-color: var(--surface-3);
+  border-bottom: 2px solid var(--article-accent, var(--line-strong));
+  vertical-align: bottom;
 }
 
 .prose-content tbody tr:nth-child(even) {
-  background-color: #f8fafc;
+  background-color: var(--surface-2);
 }
 
 .prose-content .sources-block {
   margin: 2rem 0 1.5rem;
   padding: 1rem 1.25rem;
-  background-color: color-mix(in srgb, var(--brand-navy) 4%, transparent);
-  border-left: 3px solid var(--brand-cyan);
+  background-color: var(--surface-1);
+  border-left: 3px solid var(--accent);
   border-radius: 0.5rem;
   font-size: 0.85rem;
 }
@@ -215,7 +399,7 @@ html {
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--brand-navy);
+  color: var(--text-strong);
   margin-bottom: 0.75rem;
 }
 
@@ -224,7 +408,7 @@ html {
   counter-reset: none;
   margin-bottom: 0;
   padding-left: 1.25rem;
-  color: #475569;
+  color: var(--text-body);
 }
 
 .prose-content .sources-block li {
@@ -242,8 +426,7 @@ html {
 }
 
 .prose-content .sources-block li::marker {
-  color: var(--brand-navy);
-  opacity: 0.55;
+  color: var(--text-muted);
   font-variant-numeric: tabular-nums;
 }
 
@@ -252,8 +435,8 @@ html {
   margin-right: 0.5rem;
   padding: 0.05em 0.45em;
   border-radius: 0.25rem;
-  background-color: color-mix(in srgb, var(--brand-navy) 8%, transparent);
-  color: var(--brand-navy);
+  background-color: var(--surface-3);
+  color: var(--text);
   font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   font-size: 0.78em;
   white-space: nowrap;
@@ -272,7 +455,7 @@ html {
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--brand-navy);
+  color: var(--text-strong);
 }
 
 .key-takeaways ul {
@@ -281,7 +464,258 @@ html {
 }
 
 .key-takeaways li::marker {
-  color: var(--brand-cyan);
+  color: var(--accent);
+}
+
+/*
+ * Article page: the figure first, then the story in a magazine column. --article-accent is
+ * the post's category color.
+ */
+.article-wrap {
+  width: 100%;
+  min-width: 0;
+  max-width: 80rem;
+  margin-inline: auto;
+}
+
+.reading-progress {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 60;
+  height: 3px;
+  background: var(--article-accent, var(--accent));
+  box-shadow: 0 0 12px var(--article-accent, var(--accent));
+  transform: scaleX(0);
+  transform-origin: left;
+  pointer-events: none;
+}
+
+.article-kicker {
+  color: var(--article-accent, var(--accent));
+}
+
+.article-kicker:hover {
+  text-decoration: underline;
+}
+
+.article-title {
+  max-width: 52rem;
+  overflow-wrap: break-word;
+  text-wrap: balance;
+}
+
+.article-standfirst {
+  max-width: 44rem;
+  margin-top: 0.75rem;
+  font-family: var(--font-serif);
+  font-size: 1.0625rem;
+  line-height: 1.5;
+  color: var(--text-soft);
+  text-wrap: pretty;
+}
+
+.article-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.article-story {
+  width: 100%;
+  min-width: 0;
+  max-width: 44rem;
+  margin-inline: auto;
+}
+
+.article-toc {
+  display: none;
+}
+
+.article-page .key-takeaways {
+  border-left-color: var(--article-accent, var(--accent));
+}
+
+.article-story .prose-content h2 {
+  scroll-margin-top: 5rem;
+  font-size: 1.75rem;
+  line-height: 1.25;
+  margin-top: 2.75rem;
+  text-wrap: balance;
+}
+
+.article-story .prose-content h2:first-child {
+  margin-top: 0;
+}
+
+.article-story .prose-content .sources-block h2 {
+  font-size: 0.8125rem;
+  margin-top: 0;
+}
+
+.article-story .prose-content p.drop-cap::first-letter {
+  float: left;
+  margin: 0.08em 0.12em 0 0;
+  font-family: var(--font-serif);
+  font-size: 3.5em;
+  font-weight: 700;
+  line-height: 0.85;
+  color: var(--article-accent, var(--accent));
+}
+
+.article-story .prose-content :is(p, li) .pull-number {
+  font-family: var(--font-serif);
+  font-size: 1.2em;
+  font-weight: 700;
+  font-variant-numeric: lining-nums;
+  color: var(--article-accent, var(--accent));
+}
+
+.related-card {
+  border-top: 3px solid;
+  border-radius: 0.75rem;
+}
+
+/* Heroes are 16:9 and many carry lettering, which a taller crop cuts off. */
+.related-card a > div:first-child {
+  aspect-ratio: 16 / 9;
+}
+
+@media (min-width: 640px) {
+  .article-standfirst {
+    font-size: 1.3125rem;
+  }
+
+  .article-story .prose-content {
+    font-size: 1.125rem;
+  }
+}
+
+@media (max-width: 639px) {
+  /* Smaller than .site-page-title, so the figure starts sooner on a phone. */
+  .article-page .article-title {
+    font-size: 1.875rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  .article-columns {
+    grid-template-columns: minmax(11rem, 1fr) minmax(0, 44rem) minmax(0, 1fr);
+    column-gap: 2.5rem;
+  }
+
+  .article-story {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .article-toc {
+    display: block;
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .article-toc nav {
+    position: sticky;
+    top: 5rem;
+    max-height: calc(100dvh - 7rem);
+    overflow-y: auto;
+    padding: 0.25rem;
+  }
+}
+
+.article-toc-title {
+  margin-bottom: 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-strong);
+}
+
+.article-toc a {
+  display: block;
+  border-left: 2px solid var(--line);
+  padding: 0.375rem 0 0.375rem 0.75rem;
+  font-size: 0.875rem;
+  line-height: 1.4;
+  color: var(--text-muted);
+}
+
+.article-toc a:hover {
+  color: var(--text);
+}
+
+.article-toc a[aria-current] {
+  border-left-color: var(--article-accent, var(--accent));
+  color: var(--text-strong);
+}
+
+/*
+ * The figure's frame is a <dialog> that sits in the page until "Expand" makes it modal.
+ * The first rule undoes the browser's dialog box.
+ */
+dialog.chart-frame {
+  display: block;
+  position: static;
+  width: 100%;
+  height: auto;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  overflow: visible;
+}
+
+dialog.chart-frame:modal {
+  position: fixed;
+  inset: 0;
+  height: 100dvh;
+  max-width: 100%;
+  max-height: 100dvh;
+  padding: 0 clamp(0.5rem, 3vw, 2rem) 2rem;
+  background: var(--background);
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+
+html:has(dialog.chart-frame:modal) {
+  overflow: hidden;
+}
+
+.chart-frame-bar {
+  display: flex;
+  justify-content: flex-end;
+  padding-bottom: 0.5rem;
+}
+
+dialog.chart-frame:modal > .chart-frame-bar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  padding-top: 0.5rem;
+  background: var(--background);
+}
+
+.chart-frame-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  min-height: 2.25rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 9999px;
+  padding: 0.25rem 0.875rem;
+  background: var(--surface-2);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--text);
+  cursor: pointer;
+}
+
+.chart-frame-button:hover {
+  border-color: var(--accent);
+  color: var(--text-strong);
 }
 
 html[data-layout="fullscreen"] body {
@@ -389,7 +823,7 @@ body.adsense-thin-page .google-auto-placed {
   line-height: 1.1;
   letter-spacing: -0.02em;
   font-size: clamp(1.5rem, 4vw, 2rem);
-  text-shadow: 0 0 40px rgba(6, 182, 212, 0.2);
+  text-shadow: 0 0 40px rgb(34 211 238 / 0.2);
 }
 
 /* Legacy hero title scale (unused on homepage) */
@@ -416,4 +850,440 @@ body.adsense-thin-page .google-auto-placed {
 .site-category-title {
   font-weight: 700;
   font-size: 1.125rem;
+}
+
+/* Header: glass over the page, firmer once the page is scrolled. The blur sits on a
+   pseudo-element so the header does not become the containing block of the search panel. */
+.site-header {
+  border-bottom: 1px solid rgb(255 255 255 / 0.08);
+  transition:
+    border-color var(--motion-base) var(--motion-ease),
+    box-shadow var(--motion-base) var(--motion-ease);
+}
+
+.site-header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: rgb(10 17 34 / 0.72);
+  -webkit-backdrop-filter: blur(14px) saturate(1.4);
+  backdrop-filter: blur(14px) saturate(1.4);
+  transition: background-color var(--motion-base) var(--motion-ease);
+}
+
+.site-header[data-scrolled="true"] {
+  border-bottom-color: rgb(34 211 238 / 0.3);
+  box-shadow: var(--glow-line);
+}
+
+.site-header[data-scrolled="true"]::before {
+  background: rgb(7 12 24 / 0.93);
+}
+
+/*
+ * Charts. Dashboards pass light-theme hex colors to Recharts and SVG as
+ * presentation attributes, which any stylesheet rule overrides. Only the grays
+ * and near-navy values that vanish or glare on dark are remapped. A dashboard that
+ * was drawn dark to begin with sets data-chart-raw on its root: its shape colors are
+ * data and must keep matching its legend.
+ */
+:is(.site-viz-frame, .tfig) svg :is(line, path, rect, circle, polygon):not([data-chart-raw] *):is(
+    [stroke="#e2e8f0"], [stroke="#cbd5e1"], [stroke="#f1f5f9"], [stroke="#ccc"], [stroke="#1e293b"]
+  ) {
+  stroke: var(--chart-grid);
+}
+
+.site-viz-frame .recharts-cartesian-axis :is(line, path):not([data-chart-raw] *)[stroke="#666"] {
+  stroke: var(--line-strong);
+}
+
+:is(.site-viz-frame, .tfig) svg :is(line, path, rect, circle, polygon):not([data-chart-raw] *):is([stroke="#fff"], [stroke="#ffffff"], [stroke="white"], [stroke="#f8fafc"]) {
+  stroke: var(--surface-1);
+}
+
+:is(.site-viz-frame, .tfig) svg :is(line, path, circle, polygon):not([data-chart-raw] *):is([stroke="#0f172a"], [stroke="#334155"], [stroke="#475569"], [stroke="#0f1629"]) {
+  stroke: #cbd5e1;
+}
+
+:is(.site-viz-frame, .tfig) svg :is(path, rect, circle, polygon):not([data-chart-raw] *):is([fill="#0f172a"], [fill="#334155"], [fill="#475569"], [fill="#0f1629"]) {
+  fill: var(--chart-neutral);
+}
+
+:is(.site-viz-frame, .tfig) svg :is(path, rect):not([data-chart-raw] *):is([fill="#f8fafc"], [fill="#f1f5f9"], [fill="#e2e8f0"]) {
+  fill: var(--surface-3);
+}
+
+/* The navy series, as an area or as a line: #1e3a5f and the darker #0f2744. */
+:is(.site-viz-frame, .tfig) svg :is(path, rect, circle, polygon):not([data-chart-raw] *):is([fill="#1e3a5f"], [fill="#0f2744"]) {
+  fill: #5b8def;
+}
+
+:is(.site-viz-frame, .tfig) svg :is(line, path, rect, circle, polygon):not([data-chart-raw] *):is([stroke="#1e3a5f"], [stroke="#0f2744"]) {
+  stroke: #5b8def;
+}
+
+:is(.site-viz-frame, .tfig) svg :is(path, rect, circle):not([data-chart-raw] *)[fill="#7f1d1d"] {
+  fill: #dc4c4c;
+}
+
+:is(.site-viz-frame, .tfig) svg :is(path, rect, circle):not([data-chart-raw] *)[fill="#7c2d12"] {
+  fill: #c2602b;
+}
+
+:is(.site-viz-frame, .tfig) svg :is(text, tspan):is(
+    [fill="#0f172a"], [fill="#0f1629"], [fill="#1e293b"], [fill="#334155"], [fill="#475569"], [fill="#64748b"], [fill="#666"]
+  ) {
+  fill: var(--text-muted);
+}
+
+/* Series colors used as label text: the same hue, light enough to read on dark. */
+:is(.site-viz-frame, .tfig) svg :is(text, tspan):is([fill="#0e7490"], [fill="#0891b2"]) {
+  fill: #22d3ee;
+}
+
+:is(.site-viz-frame, .tfig) svg :is(text, tspan):is([fill="#0369a1"], [fill="#0284c7"]) {
+  fill: #38bdf8;
+}
+
+:is(.site-viz-frame, .tfig) svg :is(text, tspan):is([fill="#1d4ed8"], [fill="#2563eb"]) {
+  fill: #60a5fa;
+}
+
+:is(.site-viz-frame, .tfig) svg :is(text, tspan):is([fill="#4f46e5"]) {
+  fill: #818cf8;
+}
+
+:is(.site-viz-frame, .tfig) svg :is(text, tspan):is([fill="#7c3aed"]) {
+  fill: #a78bfa;
+}
+
+:is(.site-viz-frame, .tfig) svg :is(text, tspan):is([fill="#0f766e"]) {
+  fill: #2dd4bf;
+}
+
+:is(.site-viz-frame, .tfig) svg :is(text, tspan):is([fill="#059669"]) {
+  fill: #34d399;
+}
+
+:is(.site-viz-frame, .tfig) svg :is(text, tspan):is([fill="#a16207"]) {
+  fill: #eab308;
+}
+
+:is(.site-viz-frame, .tfig) svg :is(text, tspan):is([fill="#b45309"]) {
+  fill: #f59e0b;
+}
+
+:is(.site-viz-frame, .tfig) svg :is(text, tspan):is([fill="#c2410c"]) {
+  fill: #fb923c;
+}
+
+:is(.site-viz-frame, .tfig) svg :is(text, tspan):is([fill="#dc2626"], [fill="#b91c1c"]) {
+  fill: #f87171;
+}
+
+:is(.site-viz-frame, .tfig) svg :is(text, tspan):is([fill="#e11d48"], [fill="#be123c"], [fill="#9f1239"]) {
+  fill: #fb7185;
+}
+
+/*
+ * The lane2 dashboards belong to another lane, so their light-theme data colors
+ * are overridden here: near-white empty heat map cells, near-navy series and the
+ * pale "everything else" series. Swatches are listed as React writes the style in
+ * the static HTML and as the browser rewrites it later.
+ */
+.site-viz-frame [data-viz^="l2-"] button:is(
+    [style*="background:#f8fafc"], [style*="background: rgb(248, 250, 252)"],
+    [style*="background-color:#f8fafc"], [style*="background-color: rgb(248, 250, 252)"]
+  ) {
+  background-color: var(--surface-3) !important;
+}
+
+.site-viz-frame [data-viz^="l2-"] svg path:is([stroke="#0f172a"], [stroke="#101828"]) {
+  stroke: var(--chart-strong);
+}
+
+.site-viz-frame [data-viz^="l2-"] li > span[aria-hidden]:is(
+    [style*="background:#0f172a"], [style*="background: rgb(15, 23, 42)"], [style*="background:#101828"], [style*="background: rgb(16, 24, 40)"]
+  ) {
+  background: var(--chart-strong) !important;
+}
+
+.site-viz-frame [data-viz^="l2-"] svg path.recharts-rectangle[fill="#cbd5e1"] {
+  fill: var(--chart-muted);
+}
+
+.site-viz-frame [data-viz^="l2-"] svg path.recharts-curve[stroke="#cbd5e1"] {
+  stroke: var(--chart-muted);
+}
+
+.site-viz-frame [data-viz^="l2-"] li > span[aria-hidden]:is([style*="background:#cbd5e1"], [style*="background: rgb(203, 213, 225)"]) {
+  background: var(--chart-muted) !important;
+}
+
+.site-viz-frame .recharts-line-curve {
+  filter: drop-shadow(0 0 5px rgb(148 197 255 / 0.3));
+}
+
+/* Recharts draws these with inline styles, hence !important. */
+.recharts-default-tooltip {
+  background-color: var(--surface-3) !important;
+  border-color: var(--line-strong) !important;
+  color: var(--text) !important;
+  box-shadow: var(--glow-accent);
+}
+
+.recharts-tooltip-label,
+.recharts-tooltip-item,
+.recharts-legend-item-text {
+  color: var(--text) !important;
+}
+
+.recharts-rectangle.recharts-tooltip-cursor {
+  fill: rgb(148 163 184 / 0.14);
+}
+
+/*
+ * The figures on the pre-rendered article in public/blog carry their own light
+ * <style> block; these selectors outrank it.
+ */
+html .tfig :is(.tfig-card, .xcard) {
+  background: var(--surface-1);
+  border-color: var(--line);
+}
+
+html .tfig :is(.tfig-chips button, .xseg button, .xsel select) {
+  background: var(--surface-2);
+  border-color: var(--line-strong);
+  color: var(--text);
+}
+
+html .tfig :is(.tfig-chips, .xseg) button[aria-pressed="true"] {
+  background: var(--surface-active);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+html .tfig :is(figcaption, details, .xcard-line, .xmix-leg) {
+  color: var(--text-body);
+}
+
+html .tfig :is(summary, .xcard-price) {
+  color: var(--accent-strong);
+}
+
+html .tfig :is(.xcard-name, .xmix-title) {
+  color: var(--text-strong);
+}
+
+html .tfig :is(.tfig-hint, .xcard-sub, .xcard-chk, .xgrp > span, .xnone) {
+  color: var(--text-muted);
+}
+
+html .tfig :is(.xcard-note, .xcard-tag) {
+  color: #fcd34d;
+}
+
+html .tfig .xmix-bar {
+  background: var(--surface-3);
+}
+
+html .tfig svg rect[fill="#fff"] {
+  fill: var(--surface-1);
+}
+
+html .tfig svg .hit.row:is(:hover, :focus, .act) .rowbg {
+  fill: var(--surface-3);
+}
+
+/*
+ * Home topic map. One column, then two and three, with a bar for each desk's
+ * share. From 1280px the rows become a map: a row's height follows its total
+ * weight and a tile's width its own, so area follows story count.
+ */
+.topic-map {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.topic-map-row {
+  display: contents;
+}
+
+.desk-tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 0.875rem;
+  border: 1px solid color-mix(in srgb, var(--desk) 35%, transparent);
+  border-top: 3px solid var(--desk);
+  border-radius: 1rem;
+  background: linear-gradient(160deg, color-mix(in srgb, var(--desk) 14%, var(--surface-1)), var(--surface-1) 75%);
+  transition:
+    border-color var(--motion-base) var(--motion-ease),
+    box-shadow var(--motion-base) var(--motion-ease);
+}
+
+.desk-tile:hover {
+  border-color: var(--desk);
+  box-shadow: 0 0 28px color-mix(in srgb, var(--desk) 25%, transparent);
+}
+
+.desk-count {
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  color: var(--desk);
+}
+
+/* The desk link covers its tile; the headline link sits above it. */
+.desk-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 1rem;
+}
+
+.desk-link:focus-visible {
+  outline: none;
+}
+
+.desk-link:focus-visible::after {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.desk-headline {
+  position: relative;
+  z-index: 1;
+  margin-top: auto;
+  font-size: 0.875rem;
+  line-height: 1.4;
+  color: var(--text);
+  overflow-wrap: break-word;
+}
+
+.desk-headline:hover {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.desk-share {
+  display: block;
+  height: 4px;
+  margin: 0.5rem 0 0.625rem;
+  border-radius: 9999px;
+  background: var(--surface-3);
+}
+
+.desk-share > span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--desk);
+}
+
+@media (min-width: 640px) {
+  .topic-map {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .topic-map {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1280px) {
+  .topic-map {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .topic-map-row {
+    display: flex;
+    gap: 0.75rem;
+    /* A share of a fixed height, so the map does not grow as stories are added. */
+    min-height: calc(var(--row-weight) / var(--map-weight) * 1300px);
+  }
+
+  .desk-tile {
+    flex: var(--weight) 1 0%;
+  }
+
+  .desk-share {
+    display: none;
+  }
+
+  .topic-map-row:first-child .desk-count {
+    font-size: 3.5rem;
+  }
+
+  .topic-map-row:first-child .desk-headline {
+    font-family: var(--font-serif);
+    font-size: 1.375rem;
+    font-weight: 700;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Home hero story map (HeroStoryMap.tsx): one dot per story. */
+.story-map {
+  /* A second tap on a dot opens it; it must not zoom the page. */
+  touch-action: manipulation;
+}
+
+.story-dot:is(:hover, :focus-visible, [data-active]) > circle:last-of-type {
+  fill-opacity: 1;
+  stroke: #fff;
+  stroke-width: 2px;
+  vector-effect: non-scaling-stroke;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .story-drift {
+    animation: story-drift 9s ease-in-out infinite alternate;
+  }
+
+  .story-pulse {
+    animation: story-pulse 2.6s ease-in-out infinite alternate;
+  }
+
+  /* Hold still while someone is aiming at a dot. */
+  .story-map:is(:hover, :focus-within) :is(.story-drift, .story-pulse) {
+    animation-play-state: paused;
+  }
+}
+
+@keyframes story-drift {
+  from {
+    transform: translate(-1px, -1.5px);
+  }
+  to {
+    transform: translate(1px, 1.5px);
+  }
+}
+
+@keyframes story-pulse {
+  from {
+    stroke-opacity: 0.15;
+  }
+  to {
+    stroke-opacity: 0.9;
+  }
 }

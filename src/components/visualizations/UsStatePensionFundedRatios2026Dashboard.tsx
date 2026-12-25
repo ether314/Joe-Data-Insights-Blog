@@ -105,6 +105,7 @@ function ToggleGroup<T extends string>({
       <div className="inline-flex flex-wrap rounded-lg border border-slate-200 bg-white p-0.5">
         {options.map((o) => (
           <button
+            aria-pressed={value === o.id}
             key={o.id}
             type="button"
             onClick={() => onChange(o.id)}
@@ -238,13 +239,15 @@ export function UsStatePensionFundedRatios2026Dashboard() {
             { id: "path", label: "National path" },
           ]}
         />
-        <ToggleGroup
-          label="Region"
-          value={region}
-          onChange={setRegion}
-          options={REGION_OPTIONS.map((r) => ({ id: r.id, label: r.label }))}
-        />
-        {(view === "distribution" || view === "concentration") && (
+        {(view === "distribution" || view === "scatter") && (
+          <ToggleGroup
+            label="Region"
+            value={region}
+            onChange={setRegion}
+            options={REGION_OPTIONS.map((r) => ({ id: r.id, label: r.label }))}
+          />
+        )}
+        {view === "distribution" && (
           <ToggleGroup
             label="Rank by"
             value={sortMetric}

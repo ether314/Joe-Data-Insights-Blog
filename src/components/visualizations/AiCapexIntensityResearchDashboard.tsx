@@ -37,6 +37,7 @@ export function AiCapexIntensityResearchDashboard() {
       <div className="flex flex-wrap gap-2">
         {(Object.keys(PANELS) as Panel[]).map((id) => (
           <button
+            aria-pressed={panel === id}
             key={id}
             type="button"
             onClick={() => setPanel(id)}

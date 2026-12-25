@@ -169,7 +169,7 @@ export function RefugeeHostingBurdenDashboard() {
   const toggleClass = (active: boolean) =>
     `rounded-lg px-4 py-2 text-sm font-semibold transition ${
       active
-        ? "bg-cyan-600 text-white shadow-sm"
+        ? "bg-cyan-700 text-white shadow-sm"
         : "bg-white text-slate-600 ring-1 ring-slate-200 hover:bg-slate-50"
     }`;
 
@@ -294,6 +294,7 @@ export function RefugeeHostingBurdenDashboard() {
           ] as const
         ).map(([label, key]) => (
           <button
+            aria-pressed={sortKey === key}
             key={key}
             type="button"
             onClick={() => handleSort(key)}

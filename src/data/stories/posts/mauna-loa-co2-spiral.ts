@@ -108,7 +108,7 @@ export const post: Post = {
   content,
   category: "Global Systems",
   themeId: "measurement-science",
-  imageUrl: "/images/thumbs/mauna-loa-co2-spiral.jpg",
+  imageUrl: "/images/global-systems-mauna-loa-co2-spiral-hero.jpg",
   imageAlt: "Illustration: a glowing red and teal loop on black, with 424.37, the parts per million of carbon dioxide in the lowest month of 2025",
   publishedAt: "2026-12-24T13:00:00Z",
   visualization: "story-mauna-loa-co2",

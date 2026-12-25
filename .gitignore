@@ -43,5 +43,8 @@ next-env.d.ts
 # automation output (logs, job state, locks) written by the blog workers
 /artifacts/
 
+# home folder of a containerized Firebase CLI login: tool cache and CLI config
+/tmp-firebase-home/
+
 # small WebP copies of the heroes, made by scripts/make-image-variants.mjs
 /public/images/variants/

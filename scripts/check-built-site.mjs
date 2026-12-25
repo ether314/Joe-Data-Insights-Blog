@@ -2,11 +2,13 @@
 /**
  * Checks on the built site in out/, run by `npm run deploy` before anything is published.
  * Fails on: internal links that are broken or go through a redirect, redirects that point
- * nowhere, and link-preview images that were not built.
+ * nowhere, link-preview images that were not built, any /ops/ page in the static export, and
+ * headline or thumbnail overrides (src/data/clickbait/) that are wrong or not shown.
  * Warns on: Markdown that reached an article page as plain text (a guess, so it never fails).
  */
 import fs from "node:fs";
 import path from "node:path";
+import { checkBuiltOverrides } from "./thumbs/overrides.mjs";
 
 const out = path.join(process.cwd(), "out");
 const { redirects } = JSON.parse(fs.readFileSync("firebase.json", "utf8")).hosting;
@@ -28,6 +30,9 @@ if (!pages.length) {
   console.error("check-built-site: no pages in out/. Run `npm run build` first.");
   process.exit(1);
 }
+
+// The internal ops desk must never be published: only `next dev` serves it.
+const opsPages = pages.filter((page) => page.startsWith("ops/"));
 
 const badLinks = new Map();
 const missingImages = new Map();
@@ -71,4 +76,8 @@ for (const [href, page] of badLinks) console.error(`  broken or redirected link 
 for (const to of badRedirects) console.error(`  redirect goes nowhere: ${to}`);
 for (const [image, page] of missingImages) console.error(`  missing preview image ${image} for ${page}`);
 
-if (badLinks.size || badRedirects.length || missingImages.size) process.exit(1);
+const badOverrides = checkBuiltOverrides(process.cwd());
+for (const problem of badOverrides) console.error(`  headline override: ${problem}`);
+for (const page of opsPages) console.error(`  internal ops page published: ${page}`);
+
+if (badLinks.size || badRedirects.length || missingImages.size || opsPages.length || badOverrides.length) process.exit(1);

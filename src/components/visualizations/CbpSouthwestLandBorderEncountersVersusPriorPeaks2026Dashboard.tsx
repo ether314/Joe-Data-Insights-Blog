@@ -100,6 +100,7 @@ function ToggleGroup<T extends string>({
           const active = opt.id === value;
           return (
             <button
+              aria-pressed={active}
               key={opt.id}
               type="button"
               onClick={() => onChange(opt.id)}

@@ -11,7 +11,7 @@ export default function NotFound() {
   return (
     <div className="w-full">
       <DisableAutoAds />
-      <div className="bg-[#0f1629] text-white">
+      <div className="bg-band text-white">
         <div className="site-container py-14 sm:py-20">
           <p className="text-sm font-semibold uppercase tracking-widest text-cyan-400">404</p>
           <h1 className="mt-2 font-serif text-4xl font-bold tracking-tight sm:text-5xl">

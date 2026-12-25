@@ -5,18 +5,21 @@ import { fileURLToPath } from "node:url";
 
 export const REPO_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 
-export async function fetchJson(url, attempts = 4) {
+async function download(url, read, attempts) {
   for (let attempt = 1; ; attempt++) {
     try {
       const response = await fetch(url, { signal: AbortSignal.timeout(120_000) });
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
-      return await response.json();
+      return await read(response);
     } catch (error) {
       if (attempt === attempts) throw new Error(`${url}: ${error.message}`);
       await new Promise((resolve) => setTimeout(resolve, 2000 * attempt));
     }
   }
 }
+
+export const fetchJson = (url, attempts = 4) => download(url, (response) => response.json(), attempts);
+export const fetchText = (url, attempts = 4) => download(url, (response) => response.text(), attempts);
 
 /** Writes src/data/stories/<name>.data.ts. */
 export function writeData(name, script, body) {

@@ -131,7 +131,7 @@ const headline = {
 const topFlows = [...latestPairs]
   .sort((a, b) => b.returns - a.returns)
   .slice(0, 15)
-  .map((p) => ({ from: STATE_NAMES[p.from], to: STATE_NAMES[p.to], returns: p.returns, agiBn: Math.round(p.agi / 1e4) / 100 }));
+  .map((p) => ({ from: STATE_NAMES[p.from], to: STATE_NAMES[p.to], returns: p.returns, agiBn: p.agi / 1e6 })); // unrounded: the article rounds once
 
 writeDataModule("src/data/lane2/irs-migration.data.ts", {
   script: "scripts/lane2/fetch-irs-migration.mjs",
