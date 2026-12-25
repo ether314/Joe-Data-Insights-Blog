@@ -72,6 +72,12 @@ test("the story is registered with its image and its headline figures", () => {
   assert.ok(post.content.includes(last.low[2].toFixed(2)) && post.imageAlt.includes(last.low[2].toFixed(2)));
 });
 
+test("the dashboard opts out of the dark theme's chart color remap", () => {
+  const source = fs.readFileSync("src/components/visualizations/stories/MaunaLoaCo2Dashboard.tsx", "utf8");
+  // Without it, the theme redraws the white dashed ring and current-year line in a near-black surface color.
+  assert.match(source, /<section data-chart-raw /);
+});
+
 test("the pressed view button keeps a white face under the site's dark theme", () => {
   const source = fs.readFileSync("src/components/visualizations/stories/MaunaLoaCo2Dashboard.tsx", "utf8");
   // The dark theme remaps the solid named white background; its dark label would then sit on a dark face.

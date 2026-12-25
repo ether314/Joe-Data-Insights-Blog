@@ -104,7 +104,7 @@ export const post: Post = {
   id: "mauna-loa-co2-spiral",
   slug: "mauna-loa-co2-spiral",
   title: "CO2 Dips Every Summer. 2025's Low Still Topped the 2023 Peak",
-  excerpt: `Every month of Mauna Loa carbon dioxide since ${first[0]} on one climbing spiral. The yearly dip is real, and it no longer wins back much ground.`,
+  excerpt: `Every month of Mauna Loa carbon dioxide since ${first[0]} on one climbing spiral. The yearly dip is real, but in ${lastFull.year} it did not even get back down to the ${before.year} peak.`,
   content,
   category: "Global Systems",
   themeId: "measurement-science",

@@ -164,7 +164,8 @@ export default function MaunaLoaCo2Dashboard() {
   };
 
   return (
-    <section className="overflow-hidden rounded-2xl bg-[#070d1f] text-slate-200 shadow-2xl ring-1 ring-cyan-400/20">
+    // data-chart-raw: drawn dark to begin with, so the site theme must not redraw its white ring and lines.
+    <section data-chart-raw className="overflow-hidden rounded-2xl bg-[#070d1f] text-slate-200 shadow-2xl ring-1 ring-cyan-400/20">
       <div className="flex flex-wrap items-end justify-between gap-4 px-4 pt-5 sm:px-6">
         <div>
           <h3 className="font-serif text-2xl font-bold text-white">The CO2 spiral</h3>
