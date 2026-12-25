@@ -474,6 +474,7 @@ export function StrandedSpentFuelAtShutdownReactorSites2026Dashboard() {
                   fontSize: 11,
                 }}
               />
+              <YAxis yAxisId="add" hide domain={[0, "dataMax"]} />
               <Tooltip />
               <Legend />
               <Area
@@ -487,9 +488,9 @@ export function StrandedSpentFuelAtShutdownReactorSites2026Dashboard() {
                 strokeWidth={2}
               />
               <Bar
-                yAxisId="cum"
+                yAxisId="add"
                 dataKey="mtuAdded"
-                name="MTU added that year"
+                name="MTU added that year (bars, own scale)"
                 fill={COLORS.teal}
                 opacity={0.85}
               />
