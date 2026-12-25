@@ -2,7 +2,11 @@
 /**
  * Opens the built site in out/ and fails on what the dark theme must not have:
  * light gray or white blocks (HTML or SVG), text under WCAG AA contrast, legend
- * swatches that vanish into their card, and sideways scrolling at phone width. Run after `npm run build`.
+ * swatches that vanish into their card, series marks (lines, bars, areas) under
+ * 3:1 against their card, and sideways scrolling at phone width. Every collapsed
+ * panel (a closed <details>) is opened first, so its charts are judged too.
+ * Charts inside [data-chart-raw] keep their own colors by design and skip the mark check.
+ * Run after `npm run build`.
  *
  *   node scripts/check-dark-theme.mjs            a sample of every page type
  *   node scripts/check-dark-theme.mjs --all      every built page
@@ -161,13 +165,85 @@ function audit() {
     const large = size >= 24 || (size >= 18.66 && Number(style.fontWeight) >= 700);
     if (ratio < (large ? 3 : 4.5)) faint.add(`${ratio.toFixed(2)}:1 ${describe(el)} "${text.slice(0, 30)}"`);
   }
+  // Series marks (lines, bars, areas, dots) against the card they sit on. Charts inside
+  // [data-chart-raw] keep their own colors by design; axes, grids and legends are not series.
+  const strokePaint = (shape) => {
+    const style = getComputedStyle(shape);
+    // Computed stroke widths are px strings, but in a scaled SVG they are in user units, so a
+    // sub-pixel series line can still be visible: only a zero-width stroke paints nothing.
+    if (style.stroke === "none" || style.stroke.startsWith("url(") || parseFloat(style.strokeWidth) <= 0) return null;
+    const [r, g, b, a] = rgba(style.stroke);
+    let alpha = a * Number(style.strokeOpacity);
+    for (let node = shape; node instanceof SVGElement; node = node.parentElement) {
+      alpha *= Number(getComputedStyle(node).opacity);
+    }
+    return [r, g, b, alpha];
+  };
+  const marks = new Set();
+  for (const el of document.querySelectorAll("svg :is(line, polyline, path, rect, circle, ellipse, polygon)")) {
+    if (el.closest("[data-chart-raw], .sr-only, [aria-hidden=true], .recharts-cartesian-grid, .recharts-cartesian-axis, .recharts-polar-grid, .recharts-polar-angle-axis, .recharts-polar-radius-axis, .recharts-legend-wrapper, .recharts-tooltip-wrapper")) continue;
+    if (!drawn(el)) continue;
+    const box = el.getBoundingClientRect();
+    if (box.width < 2 && box.height < 2) continue;
+    const svgBox = el.ownerSVGElement.getBoundingClientRect();
+    // A frame or background rect that covers the chart is not a series.
+    if (box.width * box.height >= 0.9 * svgBox.width * svgBox.height) continue;
+    const card = backdrop(el.ownerSVGElement);
+    if (!card) continue;
+    // An open line has no area, so its default (black) fill never paints.
+    const fill = el instanceof SVGLineElement || el instanceof SVGPolylineElement ? null : paint(el);
+    const stroke = strokePaint(el);
+    for (const [kind, color] of [
+      ["fill", fill && fill[3] >= 0.5 ? fill : null],
+      ["stroke", stroke && stroke[3] >= 0.5 ? stroke : null],
+    ]) {
+      if (!color) continue;
+      const ratio = contrast(over(color, card), card);
+      if (ratio < 3) marks.add(`${ratio.toFixed(2)}:1 ${kind} ${describe(el)}`);
+    }
+  }
   const wide = document.documentElement.scrollWidth - document.documentElement.clientWidth;
-  return { light: [...light], faint: [...faint], unseen: [...unseen], wide };
+  return { light: [...light], faint: [...faint], unseen: [...unseen], marks: [...marks], wide };
 }
 
 const { server, url: base } = await startStaticServerBound(out);
 const browser = await chromium.launch();
 let failures = 0;
+let panels = 0;
+const MAX_PANELS = 40;
+const COLLAPSED = "details:not([open]) > summary:visible:not([data-hive-tried])";
+/**
+ * Clicks each collapsed <details> panel once (nested ones once their parent is open),
+ * so the charts inside draw before the audit judges them. Counts a panel as opened only
+ * when its <details> really has the open attribute afterwards. Returns what it opened and
+ * what it left closed (a failed click, or panels past MAX_PANELS), so none goes unjudged silently.
+ */
+async function openPanels(page) {
+  let opened = 0;
+  const unopened = [];
+  let i = 0;
+  for (; i < MAX_PANELS; i++) {
+    // Hold the element, not the locator: once clicked, the summary no longer matches COLLAPSED.
+    if (!(await page.locator(COLLAPSED).count())) break;
+    const next = await page.locator(COLLAPSED).first().elementHandle({ timeout: 2000 }).catch(() => null);
+    if (!next) {
+      // The summary vanished between the count and the handle: report what is still closed.
+      const remaining = await page.locator(COLLAPSED).count().catch(() => 0);
+      if (remaining) unopened.push(`${remaining} panel(s) not reached after a detached summary`);
+      break;
+    }
+    await next.evaluate((el) => (el.dataset.hiveTried = "1"));
+    const label = ((await next.innerText().catch(() => "")) || "").trim().slice(0, 30);
+    await next.click({ timeout: 2000 }).catch(() => {});
+    if (await next.evaluate((el) => el.parentElement.open)) opened++;
+    else unopened.push(`"${label}"`);
+  }
+  if (i === MAX_PANELS && (await page.locator(COLLAPSED).count())) {
+    unopened.push(`past the ${MAX_PANELS}-panel cap`);
+  }
+  if (opened) await page.waitForTimeout(400);
+  return { opened, unopened };
+}
 /** Loads each route the queue hands out and records what the audit finds. */
 async function worker(width, queue) {
   const page = await browser.newPage({ viewport: { width, height: 900 }, reducedMotion: "reduce" });
@@ -178,11 +254,15 @@ async function worker(width, queue) {
   for (let route = queue.shift(); route; route = queue.shift()) {
     await page.goto(`${base}${route}`, { waitUntil: "load" });
     await page.waitForTimeout(250);
-    const { light, faint, unseen, wide } = await page.evaluate(audit);
+    const opening = await openPanels(page);
+    panels += opening.opened;
+    const { light, faint, unseen, marks, wide } = await page.evaluate(audit);
     const found = [
+      ...opening.unopened.map((what) => `collapsed panel left closed, not judged: ${what}`),
       ...light.map((what) => `light block ${what}`),
       ...faint.map((what) => `low contrast ${what}`),
       ...unseen.map((what) => `invisible swatch ${what}`),
+      ...marks.map((what) => `low mark contrast ${what}`),
       ...(width < 500 && wide > 1 ? [`scrolls sideways by ${wide}px`] : []),
     ];
     failures += found.length;
@@ -201,5 +281,7 @@ try {
   await browser.close();
   await stopStaticServer(server);
 }
-console.log(`check-dark-theme: ${routes.length} pages at ${WIDTHS.join(" and ")} px, ${failures} problems`);
+console.log(
+  `check-dark-theme: ${routes.length} pages at ${WIDTHS.join(" and ")} px, ${panels} collapsed panels opened, ${failures} problems`,
+);
 process.exit(failures ? 1 : 0);

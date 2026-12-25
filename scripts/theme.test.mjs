@@ -1,8 +1,12 @@
 // Checks on the dark theme's source. Run: node --test scripts/theme.test.mjs
 // The rendered pages are checked by scripts/check-dark-theme.mjs after a build.
+import { spawnSync } from "node:child_process";
 import assert from "node:assert/strict";
 import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
 import test from "node:test";
+import { fileURLToPath } from "node:url";
 
 const read = (file) => fs.readFileSync(new URL(`../${file}`, import.meta.url), "utf8");
 const css = read("src/app/globals.css");
@@ -129,4 +133,58 @@ test("the assembly-site map draws ocean and land in different tokens", () => {
   const map = read("src/components/visualizations/CommercialAircraftFinalAssemblyGeography2026Dashboard.tsx");
   assert.match(map, /<rect width="100" height="56" fill="var\(--surface-1\)"/);
   assert.match(map, /fill="var\(--surface-4\)" stroke="var\(--line-strong\)"/);
+});
+
+// Supplement only: the behavior is checked by the rendered-audit tests below.
+test("the dark-theme audit source opens collapsed panels and judges series marks", () => {
+  const audit = read("scripts/check-dark-theme.mjs");
+  assert.match(audit, /details:not\(\[open\]\) > summary/, "collapsed panels are not opened");
+  assert.match(audit, /\.click\(/, "panels are not clicked");
+  assert.match(audit, /\[data-chart-raw\]/, "data-chart-raw is not honored");
+  assert.match(audit, /low mark contrast/, "series marks are not judged");
+  assert.match(audit, /ratio < 3\)/, "series marks are not held to 3:1");
+});
+
+// Runs the real audit (Playwright) on a one-page static site made in a temp directory.
+const AUDIT = fileURLToPath(new URL("./check-dark-theme.mjs", import.meta.url));
+function auditSite(html) {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "dark-theme-audit-"));
+  try {
+    fs.mkdirSync(path.join(dir, "out"));
+    fs.writeFileSync(path.join(dir, "out", "index.html"), html);
+    const run = spawnSync(process.execPath, [AUDIT, "/"], { cwd: dir, encoding: "utf8", timeout: 240000 });
+    return { status: run.status, stdout: run.stdout, stderr: run.stderr };
+  } finally {
+    fs.rmSync(dir, { recursive: true, force: true });
+  }
+}
+
+test("the audit opens a closed panel, flags a light-on-card series line and skips a zero-width stroke", () => {
+  // The series line is navy on the card (about 1.5:1). The zero-width line paints nothing, so it must not be judged.
+  const html = `<!doctype html><html><head><meta charset="utf-8"><title>fixture</title>
+<style>body{background:#0b1020;color:#e5e7eb;font-family:sans-serif;margin:0}.card{background:#111827;padding:16px;margin:16px}</style>
+</head><body><main><section class="card"><h1>Fixture</h1><details><summary>Show chart</summary>
+<svg width="280" height="120" viewBox="0 0 280 120">
+<line class="series" x1="10" y1="60" x2="270" y2="60" stroke="#1e3a5f" stroke-width="3"/>
+<line class="hairline" x1="10" y1="100" x2="270" y2="100" stroke="#1e3a5f" stroke-width="0"/>
+</svg></details></section></main></body></html>`;
+  const run = auditSite(html);
+  const marks = run.stderr.split("\n").filter((line) => line.includes("low mark contrast"));
+  assert.equal(marks.length, 2, `expected one mark per width, got:\n${run.stderr}`);
+  for (const mark of marks) {
+    assert.match(mark, /stroke line\.series/);
+    assert.doesNotMatch(mark, /hairline/, "a zero-width stroke was judged");
+  }
+  assert.equal(run.status, 1);
+  assert.match(run.stdout, /, 2 collapsed panels opened, 2 problems/, run.stdout);
+});
+
+test("the audit reports collapsed panels past its cap instead of skipping them silently", () => {
+  const panels = Array.from({ length: 41 }, (_, i) => `<details><summary>Panel ${i + 1}</summary><p>Body ${i + 1}</p></details>`);
+  const html = `<!doctype html><html><head><meta charset="utf-8"><title>fixture</title>
+<style>body{background:#0b1020;color:#e5e7eb;font-family:sans-serif;margin:0}</style>
+</head><body><main>${panels.join("")}</main></body></html>`;
+  const run = auditSite(html);
+  assert.match(run.stderr, /collapsed panel left closed, not judged: past the 40-panel cap/, run.stderr);
+  assert.match(run.stdout, /, 80 collapsed panels opened, 2 problems/, run.stdout);
 });
