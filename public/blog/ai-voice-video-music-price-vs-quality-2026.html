@@ -210,7 +210,6 @@
     var ld = cfg.leader;
     if (ld && ld.lo != null) {
       svg.appendChild(s('rect', { x: L, y: Y(ld.hi), width: pw, height: Math.max(1, Y(ld.lo) - Y(ld.hi)), fill: C.cyanL, 'fill-opacity': '.13' }));
-      svg.appendChild(s('text', { x: L + 6, y: Y(ld.hi) + 14, 'font-size': 11, fill: C.cyan, 'font-weight': 600 }, "Leader's 95% interval (" + Math.round(ld.lo) + ' to ' + Math.round(ld.hi) + ')'));
     }
     for (var t = Math.ceil(ylo / tickStep) * tickStep; t <= yhi + 1e-9; t += tickStep) {
       svg.appendChild(s('line', { x1: L, x2: L + pw, y1: Y(t), y2: Y(t), stroke: '#e2e8f0', 'aria-hidden': 'true' }));
@@ -235,18 +234,42 @@
     pts.forEach(function (p) { if (p.fr) svg.appendChild(s('circle', { 'data-i': p.k, class: 'ring', cx: p.px, cy: p.py, r: 8.5, fill: 'none', stroke: C.amber, 'stroke-width': 1.8 })); });
     // labels: leader, frontier, tied; greedy placement avoiding other labels and dots
     var cand = pts.slice().sort(function (a, b) { return (b.lead ? 1 : 0) - (a.lead ? 1 : 0) || (b.fr ? 1 : 0) - (a.fr ? 1 : 0) || (b.tied ? 1 : 0) - (a.tied ? 1 : 0) || b.y - a.y; }).filter(function (p) { return p.lead || p.fr || p.tied; }).slice(0, 10);
-    var boxes = [], offs = [[10, -9, 'start'], [-10, -9, 'end'], [10, 17, 'start'], [-10, 17, 'end'], [0, -16, 'middle'], [0, 25, 'middle']];
-    cand.forEach(function (p) {
-      var txt = (p.name.length > 26 ? p.name.slice(0, 25) + '…' : p.name) + ' ' + money(p.x), w = txt.length * 6.15;
-      for (var i = 0; i < offs.length; i++) {
-        var o = offs[i], x0 = o[2] === 'start' ? p.px + o[0] : o[2] === 'end' ? p.px + o[0] - w : p.px + o[0] - w / 2, x1 = x0 + w, y0 = p.py + o[1] - 10, y1 = p.py + o[1] + 3;
-        if (x0 < L + 2 || x1 > W - R - 2 || y0 < T || y1 > T + ph - 2) continue;
-        var bad = boxes.some(function (b) { return !(x1 + 2 < b[0] || x0 - 2 > b[2] || y1 + 1 < b[1] || y0 - 1 > b[3]); });
-        if (!bad) bad = pts.some(function (q) { if (q === p) return false; var cx = Math.max(x0, Math.min(q.px, x1)), cy = Math.max(y0, Math.min(q.py, y1)); return (cx - q.px) * (cx - q.px) + (cy - q.py) * (cy - q.py) < 70; });
-        if (bad) continue;
-        boxes.push([x0, y0, x1, y1]); svg.appendChild(s('text', { x: p.px + o[0], y: p.py + o[1], 'font-size': 11, fill: C.ink, 'text-anchor': o[2], 'font-weight': 600, class: 'lbl', 'data-i': p.k }, txt)); break;
-      }
-    });
+    var offs = [[10, -9, 'start'], [-10, -9, 'end'], [10, 17, 'start'], [-10, 17, 'end'], [0, -16, 'middle'], [0, 25, 'middle']];
+    function crosses(x0, y0, x1, y1, b) { return !(x1 + 2 < b[0] || x0 - 2 > b[2] || y1 + 1 < b[1] || y0 - 1 > b[3]); }
+    function place(taken) {
+      var boxes = taken.slice(), out = [];
+      cand.forEach(function (p) {
+        var txt = (p.name.length > 26 ? p.name.slice(0, 25) + '…' : p.name) + ' ' + money(p.x), w = txt.length * 6.15;
+        for (var i = 0; i < offs.length; i++) {
+          var o = offs[i], x0 = o[2] === 'start' ? p.px + o[0] : o[2] === 'end' ? p.px + o[0] - w : p.px + o[0] - w / 2, x1 = x0 + w, y0 = p.py + o[1] - 10, y1 = p.py + o[1] + 3;
+          if (x0 < L + 2 || x1 > W - R - 2 || y0 < T || y1 > T + ph - 2) continue;
+          var bad = boxes.some(function (b) { return crosses(x0, y0, x1, y1, b); });
+          if (!bad) bad = pts.some(function (q) { if (q === p) return false; var cx = Math.max(x0, Math.min(q.px, x1)), cy = Math.max(y0, Math.min(q.py, y1)); return (cx - q.px) * (cx - q.px) + (cy - q.py) * (cy - q.py) < 70; });
+          if (bad) continue;
+          var box = [x0, y0, x1, y1]; boxes.push(box); out.push({ p: p, o: o, txt: txt, box: box }); break;
+        }
+      });
+      return out;
+    }
+    // the interval caption takes the first spot in or beside its band that is clear of points, error bars and point labels (else the least crowded); labels then keep off it
+    var taken = [];
+    if (ld && ld.lo != null) {
+      var ct = "Leader's 95% interval (" + Math.round(ld.lo) + ' to ' + Math.round(ld.hi) + ')', cw = ct.length * 6.15, best = null, free = place([]);
+      [Y(ld.hi) + 14, Y(ld.lo) - 5, Y(ld.hi) - 5, Y(ld.lo) + 14].forEach(function (y) {
+        [[0, 'start'], [1, 'end'], [0.5, 'middle'], [0.25, 'middle'], [0.75, 'middle']].forEach(function (a) {
+          var half = a[1] === 'middle' ? cw / 2 : a[1] === 'end' ? cw : 0, x = L + 6 + a[0] * (pw - 12), x0 = x - half, x1 = x0 + cw, y0 = y - 12, y1 = y + 5;
+          if (y0 < 0 || y1 > T + ph) return;
+          // a point or bar under the caption counts for more than a label, which can still move
+          var n = 10 * pts.filter(function (q) {
+            var dx = q.px - Math.max(x0, Math.min(q.px, x1)), dy = q.py - Math.max(y0, Math.min(q.py, y1)), r = q.fr ? 9.5 : q.tied ? 6.5 : 5;
+            return dx * dx + dy * dy < r * r || (q.tied && q.lo != null && q.px + 3 > x0 && q.px - 3 < x1 && Y(q.hi) < y1 && Y(q.lo) > y0);
+          }).length + free.filter(function (l) { return crosses(x0, y0, x1, y1, l.box); }).length;
+          if (!best || n < best.n) best = { n: n, x: x, y: y, anchor: a[1], box: [x0, y0, x1, y1] };
+        });
+      });
+      taken.push(best.box); svg.appendChild(s('text', { x: best.x, y: best.y, 'font-size': 11, fill: C.cyan, 'text-anchor': best.anchor, 'font-weight': 600 }, ct));
+    }
+    place(taken).forEach(function (l) { svg.appendChild(s('text', { x: l.p.px + l.o[0], y: l.p.py + l.o[1], 'font-size': 11, fill: C.ink, 'text-anchor': l.o[2], 'font-weight': 600, class: 'lbl', 'data-i': l.p.k }, l.txt)); });
     // legend (only what applies)
     var ly = H - 16, lx = L, hasTied = pts.some(function (p) { return p.tied; }), hasFr = fr.length > 0;
     if (hasTied) { svg.appendChild(s('circle', { cx: lx + 6, cy: ly - 4, r: 5.5, fill: C.cyan })); svg.appendChild(s('text', { x: lx + 16, y: ly, 'font-size': 11, fill: C.ink }, 'Statistically tied with #1 (bars: 95% interval)')); lx += 292; }

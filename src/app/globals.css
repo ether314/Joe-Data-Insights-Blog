@@ -408,13 +408,17 @@ html {
   list-style: decimal;
   counter-reset: none;
   margin-bottom: 0;
-  padding-left: 1.25rem;
+  padding-left: 1.5rem;
   color: var(--text-body);
 }
 
+/* One card per source. The list number stays outside, to the left of its card. */
 .prose-content .sources-block li {
   margin-bottom: 0.5rem;
-  padding-left: 0;
+  padding: 0.625rem 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  background-color: var(--surface-2);
   line-height: 1.6;
 }
 
@@ -441,6 +445,18 @@ html {
   font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   font-size: 0.78em;
   white-space: nowrap;
+}
+
+.prose-content .source-desc {
+  display: block;
+  margin-top: 0.25rem;
+  overflow-wrap: anywhere;
+}
+
+.prose-content .source-link {
+  display: inline-block;
+  max-width: 100%;
+  margin-top: 0.25rem;
 }
 
 .prose-content .sources-block a {
@@ -1020,6 +1036,92 @@ body.adsense-thin-page .google-auto-placed {
 
 .site-viz-frame [data-viz^="l2-"] li > span[aria-hidden]:is([style*="background:#cbd5e1"], [style*="background: rgb(203, 213, 225)"]) {
   background: var(--chart-muted) !important;
+}
+
+/*
+ * The ordinal ramps in the lane2 dashboards end in dark blues that fall under 2:1 on the card
+ * surface, below the 3:1 WCAG asks of chart marks. Each whole ramp is remapped to lighter stops in the
+ * same order, every stop at 3:1 or better on --surface-1. Bars match the fill attribute; legend swatches
+ * match the inline background, written as React writes it and as the browser rewrites it.
+ */
+.site-viz-frame [data-viz^="l2-"] svg path.recharts-rectangle[fill="#bcd7f7"] {
+  fill: #dcecfd;
+}
+
+.site-viz-frame [data-viz^="l2-"] svg path.recharts-rectangle[fill="#86b7ee"] {
+  fill: #a9d0f7;
+}
+
+.site-viz-frame [data-viz^="l2-"] svg path.recharts-rectangle[fill="#4b93e6"] {
+  fill: #76b3f0;
+}
+
+.site-viz-frame [data-viz^="l2-"] svg path.recharts-rectangle[fill="#2470c8"] {
+  fill: #4b93e6;
+}
+
+.site-viz-frame [data-viz^="l2-"] svg path.recharts-rectangle[fill="#124381"] {
+  fill: #2f78d3;
+}
+
+.site-viz-frame [data-viz^="l2-"] svg path.recharts-rectangle[fill="#86b6ef"] {
+  fill: #cfe5fc;
+}
+
+.site-viz-frame [data-viz^="l2-"] svg path.recharts-rectangle[fill="#5598e7"] {
+  fill: #9ccbf5;
+}
+
+.site-viz-frame [data-viz^="l2-"] svg path.recharts-rectangle[fill="#2a78d6"] {
+  fill: #62a9ef;
+}
+
+.site-viz-frame [data-viz^="l2-"] svg path.recharts-rectangle[fill="#1c5cab"] {
+  fill: #3a86dc;
+}
+
+.site-viz-frame [data-viz^="l2-"] svg path.recharts-rectangle[fill="#0d366b"] {
+  fill: #2a6fc4;
+}
+
+.site-viz-frame [data-viz^="l2-"] li > span[aria-hidden]:is([style*="background:#bcd7f7"], [style*="background: rgb(188, 215, 247)"]) {
+  background: #dcecfd !important;
+}
+
+.site-viz-frame [data-viz^="l2-"] li > span[aria-hidden]:is([style*="background:#86b7ee"], [style*="background: rgb(134, 183, 238)"]) {
+  background: #a9d0f7 !important;
+}
+
+.site-viz-frame [data-viz^="l2-"] li > span[aria-hidden]:is([style*="background:#4b93e6"], [style*="background: rgb(75, 147, 230)"]) {
+  background: #76b3f0 !important;
+}
+
+.site-viz-frame [data-viz^="l2-"] li > span[aria-hidden]:is([style*="background:#2470c8"], [style*="background: rgb(36, 112, 200)"]) {
+  background: #4b93e6 !important;
+}
+
+.site-viz-frame [data-viz^="l2-"] li > span[aria-hidden]:is([style*="background:#124381"], [style*="background: rgb(18, 67, 129)"]) {
+  background: #2f78d3 !important;
+}
+
+.site-viz-frame [data-viz^="l2-"] li > span[aria-hidden]:is([style*="background:#86b6ef"], [style*="background: rgb(134, 182, 239)"]) {
+  background: #cfe5fc !important;
+}
+
+.site-viz-frame [data-viz^="l2-"] li > span[aria-hidden]:is([style*="background:#5598e7"], [style*="background: rgb(85, 152, 231)"]) {
+  background: #9ccbf5 !important;
+}
+
+.site-viz-frame [data-viz^="l2-"] li > span[aria-hidden]:is([style*="background:#2a78d6"], [style*="background: rgb(42, 120, 214)"]) {
+  background: #62a9ef !important;
+}
+
+.site-viz-frame [data-viz^="l2-"] li > span[aria-hidden]:is([style*="background:#1c5cab"], [style*="background: rgb(28, 92, 171)"]) {
+  background: #3a86dc !important;
+}
+
+.site-viz-frame [data-viz^="l2-"] li > span[aria-hidden]:is([style*="background:#0d366b"], [style*="background: rgb(13, 54, 107)"]) {
+  background: #2a6fc4 !important;
 }
 
 /* Recharts draws these with inline styles, hence !important. */

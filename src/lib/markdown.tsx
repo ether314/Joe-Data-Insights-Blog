@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { cellAlign, headingId, isPullNumber, plainText } from "./article";
+import { splitSourceEntry, trimUrl } from "./source-link.mjs";
 
 const LINK_PATTERN = /\[([^\]]+)\]\(([^)]+)\)/;
 const CITATION_LINE_RE = /^\[([^\]]+)\]:\s*(.+)$/;
@@ -54,8 +55,7 @@ function renderSourceEntryText(text: string): ReactNode {
       break;
     }
 
-    let url = match[0];
-    while (/[.,;:]$/.test(url)) url = url.slice(0, -1);
+    const url = trimUrl(match[0]);
 
     if (match.index > 0) {
       nodes.push(renderInlineMarkdown(remaining.slice(0, match.index)));
@@ -80,12 +80,30 @@ function renderSourcesBlock(
     <section key={key} className="sources-block">
       {headingAnchor ? <h2 id={headingAnchor}>Sources</h2> : null}
       <ol>
-        {entries.map((entry, j) => (
-          <li key={j}>
-            <span className="source-tag">[{entry.tag}]</span>
-            {renderSourceEntryText(entry.text)}
-          </li>
-        ))}
+        {entries.map((entry, j) => {
+          const parts = splitSourceEntry(entry.text);
+          return (
+            <li key={j}>
+              <span className="source-tag">{entry.tag}</span>
+              {parts.description ? (
+                <span className="source-desc">
+                  {renderSourceEntryText(parts.description)}
+                </span>
+              ) : null}
+              {parts.url ? (
+                <a
+                  href={parts.url}
+                  title={parts.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="source-link"
+                >
+                  {parts.label}
+                </a>
+              ) : null}
+            </li>
+          );
+        })}
       </ol>
     </section>
   );
