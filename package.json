@@ -41,7 +41,8 @@
     "merge:self-test": "node scripts/merge-ready-job.mjs --self-test",
     "branches:prune": "node scripts/prune-post-branches.mjs --dry-run",
     "branches:prune:apply": "node scripts/prune-post-branches.mjs --apply",
-    "postinstall": "npx playwright install chromium || true"
+    "postinstall": "npx playwright install chromium || true",
+    "test:article-contents-menu": "node --test scripts/article-contents-menu.test.mjs"
   },
   "dependencies": {
     "date-fns": "^4.4.0",
