@@ -118,9 +118,11 @@ ${stationsUp} of the ${longStations} gauges had more flood days in the latest de
 
 ## Why the water reaches the line more often
 
-A threshold that does not move is crossed more often when the sea beneath the tides is higher, relative to the land. NOAA's annual outlook lists causes: "Changing relative sea levels are partly due to regional land subsidence, global sea level change, and regional oceanographic effects." Of the Northeast it says that "the persistent regional increase in high tide flooding is largely driven by sea level rise."
+A threshold that does not move is crossed more often when the sea beneath the tides is higher, relative to the land. NOAA's annual outlook says that, along with El Niño conditions, "increases in high tide flooding are driven by ongoing regional factors like land subsidence, and global factors like global long-term sea level rise." Of the Northeast it says that "the persistent regional increase in high tide flooding is largely driven by sea level rise."
 
 This file cannot divide a gauge's increase among those causes. Sinking land matters a great deal in some places, and NOAA names it for the western Gulf coast. Storms and weather patterns add to the count in particular years.
+
+**Correction, December 24, 2026:** an earlier version quoted a sentence NOAA wrote about the Pacific Islands, whose gauges are not in this article's average. The quote above is NOAA's national one.
 
 ## Single years swing widely
 
@@ -165,6 +167,7 @@ export const post: Post = {
   imageUrl: "/images/global-systems-high-tide-flood-days-us-tide-gauges-hero.png",
   imageAlt: "Average yearly high tide flood days at long-record U.S. tide gauges rising since the 1950s",
   publishedAt: "2026-12-23",
+  updatedAt: "2026-12-24",
   visualization: "l2-flood-days",
   format: "data-story",
   tags: ["flooding", "sea level", "NOAA", "coasts", "tide gauges"],

@@ -50,6 +50,10 @@ const corpData = await load("corporate-tax");
 const wealthData = await load("wealth");
 const campaignData = await load("campaign-money");
 const ordersData = await load("executive-orders");
+const bondData = await load("savings-bonds");
+const gamblingData = await load("gambling");
+const auditData = await load("irs-audits");
+const droneData = await load("drone-sightings");
 const driverData = await load("drivers");
 const ecommerceData = await load("ecommerce");
 const homeSizeData = await load("home-size");
@@ -577,7 +581,69 @@ const ordersHero = () => {
   return frame("A Fast Start, Then a Slowdown", "Executive orders signed, running total by day of each presidential term since 1997", [["Term that began in 2025", ORANGE], ["Earlier terms", BLUE]], lines + end + years);
 };
 
+const bondHero = () => {
+  const rows = bondData.MONTHS.slice(-24);
+  const slot = WIDTH / rows.length;
+  const max = Math.max(...rows.map((r) => r.i));
+  const bars = rows.map((r, i) => {
+    const h = (r.i / max) * (BOTTOM - TOP - 50);
+    const latest = i === rows.length - 1;
+    const tag = latest ? text(LEFT + i * slot + slot / 2 - 20, BOTTOM - h - 16, `$${Math.round(r.i / 1e6)}M`, 34, ORANGE) : "";
+    return `<rect x="${LEFT + i * slot + 5}" y="${BOTTOM - h}" width="${slot - 10}" height="${h}" fill="${latest ? ORANGE : BLUE}"/>${tag}`;
+  }).join("");
+  const ends = text(LEFT + 40, BOTTOM + 44, rows[0].month.slice(0, 4), 24, MUTED) + text(LEFT + WIDTH - 40, BOTTOM + 44, "Nov 2026", 24, MUTED);
+  return frame("I Bonds Jump in November", "Monthly I bond purchases through TreasuryDirect, last 24 months", [["Earlier months", BLUE], ["November 2026", ORANGE]], bars + ends);
+};
+
+const gamblingHero = () => {
+  const rows = gamblingData.ANNUAL.filter((r) => Number(r.period) >= 1990);
+  const slot = WIDTH / rows.length;
+  const share = (r) => (100 * r.total) / r.pce;
+  const max = Math.max(...rows.map(share));
+  const bars = rows.map((r, i) => {
+    const h = (share(r) / max) * (BOTTOM - TOP - 50);
+    const marked = share(r) === max || i === rows.length - 1;
+    const tag = marked ? text(LEFT + i * slot + slot / 2, BOTTOM - h - 16, `${share(r).toFixed(2)}%`, 30, ORANGE) : "";
+    return `<rect x="${LEFT + i * slot + 3}" y="${BOTTOM - h}" width="${slot - 6}" height="${h}" fill="${marked ? ORANGE : BLUE}"/>${tag}`;
+  }).join("");
+  const ends = text(LEFT + 30, BOTTOM + 44, rows[0].period, 24, MUTED) + text(LEFT + WIDTH - 30, BOTTOM + 44, rows.at(-1).period, 24, MUTED);
+  return frame("Gambling's Share of Spending", "Gambling as a percent of U.S. consumer spending, net of winnings", [["Other years", BLUE], ["2006 peak and latest", ORANGE]], bars + ends);
+};
+
+const auditHero = () => {
+  const rows = auditData.YEARS.filter((r) => r.year <= 2021);
+  const slot = WIDTH / rows.length;
+  const rate = (r) => (100 * r.classes.all.examined) / r.classes.all.filed;
+  const max = Math.max(...rows.map(rate));
+  const bars = rows.map((r, i) => {
+    const h = (rate(r) / max) * (BOTTOM - TOP - 50);
+    const marked = r.year === 2010 || r.year === 2019;
+    const tag = marked ? text(LEFT + i * slot + slot / 2, BOTTOM - h - 16, `${rate(r).toFixed(2)}%`, 32, ORANGE) : "";
+    return `<rect x="${LEFT + i * slot + 7}" y="${BOTTOM - h}" width="${slot - 14}" height="${h}" fill="${marked ? ORANGE : BLUE}"/>${tag}`;
+  }).join("");
+  const ends = text(LEFT + 36, BOTTOM + 44, rows[0].year, 24, MUTED) + text(LEFT + WIDTH - 36, BOTTOM + 44, rows.at(-1).year, 24, MUTED);
+  return frame("IRS Audit Rates Fell", "Share of individual returns examined, by tax year", [["Other years", BLUE], ["2010 and 2019", ORANGE]], bars + ends);
+};
+
+const droneHero = () => {
+  const rows = droneData.MONTHS.slice(-24);
+  const slot = WIDTH / rows.length;
+  const max = Math.max(...rows.map((r) => r.count));
+  const bars = rows.map((r, i) => {
+    const h = (r.count / max) * (BOTTOM - TOP - 50);
+    const latest = i >= rows.length - 12;
+    const tag = r.count === max ? text(LEFT + i * slot + slot / 2, BOTTOM - h - 16, `${r.count}`, 32, ORANGE) : "";
+    return `<rect x="${LEFT + i * slot + 5}" y="${BOTTOM - h}" width="${slot - 10}" height="${h}" fill="${latest ? ORANGE : BLUE}"/>${tag}`;
+  }).join("");
+  const ends = text(LEFT + 50, BOTTOM + 44, "Oct 2024", 24, MUTED) + text(LEFT + WIDTH - 50, BOTTOM + 44, "Sep 2026", 24, MUTED);
+  return frame("Drone Sighting Reports", "Reports published by the FAA each month", [["Fiscal 2025", BLUE], ["Fiscal 2026", ORANGE]], bars + ends);
+};
+
 const HEROES = {
+  "global-systems-drone-sighting-reports-fell-in-fiscal-2026": droneHero,
+  "economics-irs-audit-rate-fell-from-1-in-100-to-1-in-300": auditHero,
+  "economics-gambling-share-of-consumer-spending-below-2006-peak": gamblingHero,
+  "finance-i-bond-sales-jumped-sevenfold-in-november-2026": bondHero,
   "politics-executive-orders-slowed-sharply-in-2026": ordersHero,
   "politics-candidates-own-money-hit-a-high-in-2026-house-races": campaignHero,
   "economics-richest-10-percent-hold-two-thirds-of-us-household-wealth": wealthHero,

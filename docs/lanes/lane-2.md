@@ -160,4 +160,16 @@ NODE_OPTIONS="--import $PWD/scripts/lane2/use-system-chromium.mjs" node scripts/
   unbroken order numbers).
 - Fixed (lane 3 report): laser post showed missing altitude as missing color, because two tallies
   shared the key `unknown`. When spreading two tallies into one row, assert each still adds up.
+- Store source values unrounded and round once, where shown (double rounding has slipped through twice).
+- Batch 39: I bond sales (Fiscal Data, TreasuryDirect only; series starts 2018 because of an
+  unexplained October 2017 figure). api.fda.gov answered 429 on 2026-12-24; not retried.
+- Batch 40: gambling spending (BEA flat files, DGAMRC and its three parts). The latest-year
+  lottery figure is an early estimate and is flagged in the post. www.cpsc.gov answered 403
+  on 2026-12-24 (e-bike injury data); not retried.
+- Batch 41: IRS audit rates (Data Book examination coverage tables, www.irs.gov).
+- Per the lane manager on 2026-12-24: no new requests to bea.gov or federalregister.gov
+  until the user decides whether lane 3's refusals cover them.
+- Batch 42: drone sighting reports (FAA quarterly spreadsheets, www.faa.gov). The fiscal 2023
+  Q1–Q3 files are at extensionless /uas/sightings-reports/fy23-qN addresses: a saved response
+  that looks like a page may be a spreadsheet, so check the file type.
 - Before each batch: merge `master` and read `docs/fact-check-log.md` (lane 3).
