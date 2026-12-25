@@ -293,10 +293,10 @@
           var half = a[1] === 'middle' ? cw / 2 : a[1] === 'end' ? cw : 0, x = L + 6 + a[0] * (pw - 12), x0 = x - half, x1 = x0 + cw, y0 = y - 12, y1 = y + 5;
           if (y0 < (nar ? T - 4 : 0) || y1 > T + ph || (nar && (x0 < L + 2 || x1 > W - 2))) return;
           // a point or bar under the caption counts for more than a label, which can still move
-          var n = 10 * pts.filter(function (q) {
+          var n = (nar ? 100 : 10) * pts.filter(function (q) {
             var dx = q.px - Math.max(x0, Math.min(q.px, x1)), dy = q.py - Math.max(y0, Math.min(q.py, y1)), r = q.fr ? 9.5 : q.tied ? 6.5 : 5;
             return dx * dx + dy * dy < r * r || (q.tied && q.lo != null && q.px + 3 > x0 && q.px - 3 < x1 && Y(q.hi) < y1 && Y(q.lo) > y0);
-          }).length + free.filter(function (l) { return crosses(x0, y0, x1, y1, l.box); }).reduce(function (t, l) { return t + (nar && l.p.lead ? 10 : 1); }, 0);
+          }).length + free.filter(function (l) { return crosses(x0, y0, x1, y1, l.box); }).reduce(function (t, l) { return t + (nar && l.p.lead ? 20 : 1); }, 0);
           if (!best || n < best.n) best = { n: n, x: x, y: y, anchor: a[1], box: [x0, y0, x1, y1] };
         });
       });
