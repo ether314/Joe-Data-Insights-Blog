@@ -137,6 +137,7 @@ export function CashRentsVersusLandPricesByState2026Dashboard() {
       <div className="flex flex-wrap gap-2 border-b border-slate-100 px-4 py-3 sm:px-5">
         {PANEL_LABELS.map((p) => (
           <button
+            aria-pressed={panel === p.id}
             key={p.id}
             type="button"
             onClick={() => setPanel(p.id)}
@@ -158,6 +159,7 @@ export function CashRentsVersusLandPricesByState2026Dashboard() {
           </span>
           {REGION_OPTIONS.map((r) => (
             <button
+              aria-pressed={region === r.id}
               key={r.id}
               type="button"
               onClick={() => setRegion(r.id)}
@@ -175,6 +177,7 @@ export function CashRentsVersusLandPricesByState2026Dashboard() {
           </span>
           {SORT_LABELS.map((s) => (
             <button
+              aria-pressed={sortKey === s.id}
               key={s.id}
               type="button"
               onClick={() => setSortKey(s.id)}
@@ -188,6 +191,7 @@ export function CashRentsVersusLandPricesByState2026Dashboard() {
             </button>
           ))}
           <button
+            aria-pressed={disclosedOnly}
             type="button"
             onClick={() => setDisclosedOnly((v) => !v)}
             className={`rounded-md px-2.5 py-1 text-xs font-medium ${

@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
-import { SITE_LINKTREE, SITE_NAME } from "@/lib/site";
+import { SITE_LINKTREE, SITE_LINKTREE_LABEL, SITE_NAME } from "@/lib/site";
 
 const TOPICS = [
   "Question about a chart or number",
@@ -24,6 +24,12 @@ function buildMessage(name: string, email: string, topic: string, body: string) 
     .join("\n");
 }
 
+// An async function runs synchronously up to its first await, so writeText is
+// invoked right away; a missing clipboard API becomes a rejection, not a throw.
+async function copyText(text: string) {
+  await navigator.clipboard.writeText(text);
+}
+
 export function ContactForm() {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
@@ -34,13 +40,16 @@ export function ContactForm() {
   async function onSubmit(event: FormEvent) {
     event.preventDefault();
     const message = buildMessage(name.trim(), email.trim(), topic, body.trim());
+    // Start the copy, then open the profile before any await: browsers block a
+    // window.open that runs after one. The copy is awaited only afterwards.
+    const copying = copyText(message);
+    window.open(SITE_LINKTREE, "_blank", "noopener,noreferrer");
     try {
-      await navigator.clipboard.writeText(message);
+      await copying;
       setStatus("copied");
     } catch {
       setStatus("error");
     }
-    window.open(SITE_LINKTREE, "_blank", "noopener,noreferrer");
   }
 
   return (
@@ -118,13 +127,30 @@ export function ContactForm() {
       </button>
       {status === "copied" ? (
         <p className="text-sm font-medium text-cyan-800" role="status">
-          Message copied. Paste it on the profile that just opened.
+          Message copied. If the contact profile did not open, follow{" "}
+          <a
+            href={SITE_LINKTREE}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline"
+          >
+            {SITE_LINKTREE_LABEL}
+          </a>{" "}
+          and paste your message there.
         </p>
       ) : null}
       {status === "error" ? (
         <p className="text-sm font-medium text-amber-800" role="status">
-          Clipboard permission was blocked. Copy your note manually, then use the public profile
-          linked on this page.
+          Clipboard permission was blocked, so the note was not copied. Copy it by hand, then open{" "}
+          <a
+            href={SITE_LINKTREE}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline"
+          >
+            {SITE_LINKTREE_LABEL}
+          </a>
+          .
         </p>
       ) : null}
     </form>

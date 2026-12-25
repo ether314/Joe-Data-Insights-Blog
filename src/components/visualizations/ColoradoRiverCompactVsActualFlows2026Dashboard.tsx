@@ -84,6 +84,7 @@ function ToggleGroup<T extends string>({
       <div className="inline-flex flex-wrap rounded-lg border border-slate-200 bg-white p-0.5">
         {options.map((o) => (
           <button
+            aria-pressed={value === o.id}
             key={o.id}
             type="button"
             onClick={() => onChange(o.id)}
@@ -195,6 +196,11 @@ export function ColoradoRiverCompactVsActualFlows2026Dashboard() {
             { id: "from2015", label: "2015+" },
           ]}
         />
+        {view !== "flows" && (
+          <p className="text-xs text-slate-500">
+            Window changes the header tiles and the Flows panel; the figures on this panel are fixed.
+          </p>
+        )}
       </div>
 
       {view === "flows" && (

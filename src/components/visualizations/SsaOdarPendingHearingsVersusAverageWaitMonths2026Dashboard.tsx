@@ -180,6 +180,7 @@ export function SsaOdarPendingHearingsVersusAverageWaitMonths2026Dashboard() {
       <div className="flex flex-wrap gap-2 border-b border-slate-100 px-4 py-3 sm:px-5">
         {PANEL_LABELS.map((p) => (
           <button
+            aria-pressed={panel === p.id}
             key={p.id}
             type="button"
             onClick={() => setPanel(p.id)}
@@ -197,6 +198,7 @@ export function SsaOdarPendingHearingsVersusAverageWaitMonths2026Dashboard() {
       <div className="flex flex-wrap gap-2 border-b border-slate-100 px-4 py-3 sm:px-5">
         {REGION_OPTIONS.slice(0, 6).map((r) => (
           <button
+            aria-pressed={region === r.id}
             key={r.id}
             type="button"
             onClick={() => setRegion(r.id)}
@@ -211,6 +213,7 @@ export function SsaOdarPendingHearingsVersusAverageWaitMonths2026Dashboard() {
         ))}
         {REGION_OPTIONS.slice(6).map((r) => (
           <button
+            aria-pressed={region === r.id}
             key={r.id}
             type="button"
             onClick={() => setRegion(r.id)}
@@ -226,6 +229,7 @@ export function SsaOdarPendingHearingsVersusAverageWaitMonths2026Dashboard() {
         <span className="mx-1 hidden h-6 w-px bg-slate-200 sm:inline-block" />
         {METRIC_LABELS.map((m) => (
           <button
+            aria-pressed={metric === m.id}
             key={m.id}
             type="button"
             onClick={() => setMetric(m.id)}
@@ -239,6 +243,7 @@ export function SsaOdarPendingHearingsVersusAverageWaitMonths2026Dashboard() {
           </button>
         ))}
         <button
+          aria-pressed={disclosedOnly}
           type="button"
           onClick={() => setDisclosedOnly((v) => !v)}
           className={`rounded-md px-2.5 py-1 text-xs font-medium transition ${
