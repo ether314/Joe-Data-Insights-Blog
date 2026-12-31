@@ -1,1 +1,82 @@
-{}
+{
+  "health-insurance-coverage-gaps-census-2026": {
+    "title": "More Than 1 in 5 Working-Age Texans Had No Health Insurance in 2025",
+    "imageUrl": "/images/thumbs/health-insurance-coverage-gaps-census-2026.jpg",
+    "imageAlt": "Photo: an empty hospital bed beside wall-mounted exam tools, with 21.8%, the share of Texans aged 19 to 64 with no health insurance in 2025."
+  },
+  "cheap-metro-rent-convergence-2026": {
+    "title": "12 Inland Metros Nearly Caught 8 Coastal Ones on Rent Burden",
+    "imageUrl": "/images/thumbs/cheap-metro-rent-convergence-2026.jpg",
+    "imageAlt": "Photo: a yellow apartment building with shutters and balconies, with 0.5 points, the 2024 gap in the share of cost-burdened renters between the typical coastal and inland metro compared, down from 3.3 in 2019."
+  },
+  "us-farmland-values-usda-nass-2026": {
+    "title": "The Average U.S. Cropland Acre Reached $6,020 in 2026",
+    "imageUrl": "/images/thumbs/us-farmland-values-usda-nass-2026.jpg",
+    "imageAlt": "Photo: rows of young crops curving across a dark field, behind bars showing average U.S. cropland value of $4,940 an acre in 2022 and $6,020 in 2026."
+  },
+  "cropland-values-versus-farm-incomes-2026": {
+    "title": "U.S. Cropland Is Up 21.9% Since 2022; Farm Income Forecast 21% Lower",
+    "imageUrl": "/images/thumbs/cropland-values-versus-farm-incomes-2026.jpg",
+    "imageAlt": "Photo: a green grain field at sunset beside a weathered red tractor, with U.S. cropland value up 21.9% from 2022 to 2026 and net farm income forecast 21% lower."
+  },
+  "coverage-gaps-in-gig-and-small-firm-work-2026": {
+    "title": "KFF 2025: Only 59% of Small U.S. Firms Offered Health Benefits",
+    "imageUrl": "/images/thumbs/coverage-gaps-in-gig-and-small-firm-work-2026.jpg",
+    "imageAlt": "Photo: the underside of an orange paper umbrella, with 59%, the share of small firms offering health benefits in 2025, against 97% of large firms."
+  },
+  "platform-earnings-swings-and-household-reliance-2026": {
+    "title": "1 in 4 U.S. App Workers Got Over 75% of Income From Apps, Sept. 2015",
+    "imageUrl": "/images/thumbs/platform-earnings-swings-and-household-reliance-2026.jpg",
+    "imageAlt": "Photo: a red bicycle with a front basket against a brick wall, with 25%, the share of labor platform earners who got more than 75% of their income from the platforms in September 2015."
+  },
+  "high-propensity-applications-vs-employer-firms-2026": {
+    "title": "4.5 Likely-Employer Applications per New U.S. Employer, 2020–22",
+    "imageUrl": "/images/thumbs/high-propensity-applications-vs-employer-firms-2026.jpg",
+    "imageAlt": "Photo: the keys of a weathered old typewriter, with 4.49, the number of likely-employer business applications for each new employer business from 2020 to 2022."
+  },
+  "real-wage-growth-by-wage-quintile-2026": {
+    "title": "Lowest-Paid U.S. Workers Came Last on Raises in the Year to June 2026",
+    "imageUrl": "/images/thumbs/real-wage-growth-by-wage-quintile-2026.jpg",
+    "imageAlt": "Photo: a closed black leather wallet on a white surface, with 0.5%, the lowest-paid quarter's typical raise after inflation in the year to June 2026."
+  },
+  "rail-headcount-after-precision-scheduling-2026": {
+    "title": "Five Big Railroads Shed a Third of U.S. Jobs From 2015 to 2021",
+    "imageUrl": "/images/thumbs/rail-headcount-after-precision-scheduling-2026.jpg",
+    "imageAlt": "Photo: empty tracks in a rail yard below a mountain, with 33%, the fall in U.S. jobs at five large freight railroads from 2015 to 2021."
+  },
+  "catalogued-orbital-debris-growth-2026": {
+    "title": "Only About Half of Cataloged Objects in Orbit Are Working Satellites",
+    "imageUrl": "/images/thumbs/catalogued-orbital-debris-growth-2026.jpg",
+    "imageAlt": "Illustration: the curved blue edge of Earth against black space, with 35,444, the objects in the public orbit catalog on December 23, 2026, about half of them working satellites."
+  },
+  "subsidy-cost-per-converted-apartment-2026": {
+    "title": "New York's Office-to-Home Tax Break: About $386,000 an Apartment",
+    "imageUrl": "/images/thumbs/subsidy-cost-per-converted-apartment-2026.jpg",
+    "imageAlt": "Photo: a glass office building under a cloudy blue sky, with $386K, the estimated value of New York City's tax exemptions per apartment converted from offices."
+  },
+  "trade-wages-versus-college-majors-2026": {
+    "title": "Median Pay at 35 to 45: Biology Degree Beat Electrician by $10,860",
+    "imageUrl": "/images/thumbs/trade-wages-versus-college-majors-2026.jpg",
+    "imageAlt": "Photo: bundles of cables running along an old brick wall, behind bars showing median pay at ages 35 to 45 of $73,098 for electricians without a bachelor's degree and $83,958 for biology graduates."
+  },
+  "local-police-fire-plan-underfunding-2026": {
+    "title": "9% of U.S. Police and Fire Pension Plans Studied Were Under 40% Funded",
+    "imageUrl": "/images/thumbs/local-police-fire-plan-underfunding-2026.jpg",
+    "imageAlt": "Photo: a red fire hydrant by a beach beside an empty classroom, with 9% of police and fire pension plans and 0% of teacher plans under 40% funded in 2024."
+  },
+  "medicare-part-d-glp-1-diabetes-spending-2026": {
+    "title": "Medicare's GLP-1 Diabetes Drugs: $37.2B in 2025, Before Rebates",
+    "imageUrl": "/images/thumbs/medicare-part-d-glp-1-diabetes-spending-2026.jpg",
+    "imageAlt": "Illustration: three small glass medicine vials on a black surface, with $37.2 billion, Medicare Part D's 2025 spending on GLP-1 diabetes drugs before rebates."
+  },
+  "orbital-launch-cadence-by-operator-2026": {
+    "title": "One Company, Half the World's Orbital Launch Attempts: SpaceX in 2025",
+    "imageUrl": "/images/thumbs/orbital-launch-cadence-by-operator-2026.jpg",
+    "imageAlt": "Photo: a retired rocket displayed on its side, engines toward the camera, with 165, the SpaceX orbital launch attempts among 324 worldwide in 2025, not counting Starship tests."
+  },
+  "us-housing-permits-vs-household-formation-2026": {
+    "title": "America Permitted 0.88 Homes per Added Household, 2019 to 2024",
+    "imageUrl": "/images/thumbs/us-housing-permits-vs-household-formation-2026.jpg",
+    "imageAlt": "Photo: a brick and block building under construction with bamboo poles, with 1.23M, the approximate shortfall of U.S. homes permitted against households added from 2019 to 2024."
+  }
+}
