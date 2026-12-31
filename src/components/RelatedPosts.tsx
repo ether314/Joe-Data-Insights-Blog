@@ -1,5 +1,4 @@
 import { PostCard } from "@/components/PostCard";
-import { CATEGORY_THEMES } from "@/lib/category-themes";
 import type { Post } from "@/types/post";
 
 /**
@@ -62,13 +61,7 @@ export function RelatedPosts({
       </p>
       <div className="mt-5 grid gap-5 sm:grid-cols-3">
         {related.map((post) => (
-          <div
-            key={post.slug}
-            className="related-card grid min-w-0"
-            style={{ borderTopColor: CATEGORY_THEMES[post.category].accent }}
-          >
-            <PostCard post={post} />
-          </div>
+          <PostCard key={post.slug} post={post} />
         ))}
       </div>
     </section>
