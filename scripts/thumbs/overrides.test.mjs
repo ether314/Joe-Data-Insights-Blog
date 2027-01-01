@@ -4,7 +4,7 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { test } from "node:test";
-import { applyToStaticArticle, applyToStaticCards, checkOverrides } from "./overrides.mjs";
+import { applyToStaticArticle, applyToStaticCards, checkOverrides, readBatches } from "./overrides.mjs";
 
 const good = (slug) => ({
   title: "A headline",
@@ -118,4 +118,14 @@ test("related-post cards take the other posts' headlines", () => {
   const card = (slug) => `<a class="c" href="/blog/${slug}"><span>Topic</span><h3 class="t">Old ${slug}</h3></a>`;
   const result = applyToStaticCards(card("a") + card("b"), [{ slug: "b", value: { ...good("b"), title: "B's new" } }]);
   assert.equal(result, card("a") + card("b").replace("Old b", "B&#x27;s new"));
+});
+
+// The post's table has 25% over 75% of income and another 8% at 50% to 75%, so "most" would be about 1 in 3.
+test("the gig-income headline and alt text give the threshold their 25% belongs to", () => {
+  const slug = "platform-earnings-swings-and-household-reliance-2026";
+  const { value } = readBatches(new URL("../../", import.meta.url).pathname).find((entry) => entry.slug === slug);
+  for (const text of [value.title, value.imageAlt]) {
+    assert.match(text, /(over|more than) 75%/i);
+    assert.doesNotMatch(text, /\bmost\b/i);
+  }
 });
