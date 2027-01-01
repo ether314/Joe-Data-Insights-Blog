@@ -13,14 +13,16 @@ const read = (file) => fs.readFileSync(path.join(root, file), "utf8");
 const ORIGIN = "http://article.test";
 const FIGURES = ["fig-1", "fig-2", "fig-3", "fig-4", "fig-5", "fig-6", "fig-7", "fig-8"];
 
-// The article links the stylesheets of a build; swap them for the site fonts so text has its real
-// width, and for the site rules that keep the page narrow on a phone: the article's 20px gutters, the
-// header links hidden there, and the wrapping of long source links.
+// The article links the stylesheets of a build; swap them for the site's own stylesheet, so marks
+// are painted in the dark theme's colors, the site fonts so text has its real width, and the site
+// rules that keep the page narrow on a phone: the article's 20px gutters, the header links hidden
+// there, and the wrapping of long source links.
+const sheet = read("src/app/globals.css").replace(/^@import [^;]*;/gm, "");
 const html = read("public/blog/ai-voice-video-music-price-vs-quality-2026.html")
   .replace(/<link[^>]*rel="stylesheet"[^>]*>/g, "")
   .replace(
     "</head>",
-    () => `<style>${read("src/app/fonts.css")}body{font-family:var(--font-sans);margin:0;padding:0 20px}.sources-block a{word-break:break-all}.hidden{display:none}</style></head>`,
+    () => `<style>${sheet}${read("src/app/fonts.css")}body{font-family:var(--font-sans);margin:0;padding:0 20px}.sources-block a{word-break:break-all}.hidden{display:none}</style></head>`,
   );
 
 async function open(browser, width, options = {}) {
@@ -51,6 +53,16 @@ function audit(id) {
   };
   let states = [[]];
   for (const c of controls()) states = states.flatMap((s) => choices(c).map((_, i) => [...s, i]));
+
+  // WCAG contrast between two computed rgb() colors.
+  const luminance = (color) => {
+    const [r, g, b] = color.match(/[\d.]+/g).map((v) => (v / 255 <= 0.04045 ? v / 255 / 12.92 : ((v / 255 + 0.055) / 1.055) ** 2.4));
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  };
+  const contrast = (a, b) => {
+    const [hi, lo] = [luminance(a), luminance(b)].sort((x, y) => y - x);
+    return (hi + 0.05) / (lo + 0.05);
+  };
 
   const problems = new Set();
   let texts = 0;
@@ -101,6 +113,13 @@ function audit(id) {
             if (nearer) problems.add(`${name}: point number ${n.textContent} is as near another dot as its own`);
             continue;
           }
+          // The line has to be seen: 3:1 off the card, and not in the color of the gridlines.
+          const stroke = getComputedStyle(line).stroke;
+          const card = getComputedStyle(svg.querySelector("rect")).fill;
+          const grid = getComputedStyle(svg.querySelector('line[stroke="#e2e8f0"]')).stroke;
+          if (contrast(stroke, card) < 3 || stroke === grid) {
+            problems.add(`${name}: the line to ${n.textContent} is too faint (${stroke} on ${card}, gridlines ${grid})`);
+          }
           const [x1, y1, x2, y2] = ["x1", "y1", "x2", "y2"].map((a) => line[a].baseVal.value);
           if (Math.hypot(x1 - own.x, y1 - own.y) > 9) problems.add(`${name}: the line to ${n.textContent} misses its dot`);
           if (Math.hypot(Math.max(b.x - x2, 0, x2 - b.x - b.width), Math.max(b.y - y2, 0, y2 - b.y - b.height)) > 3) {
@@ -140,6 +159,9 @@ test("chart text is readable at phone widths in every figure and control state",
     await page.evaluate(() =>
       Promise.all([400, 600, 700].map((w) => document.fonts.load(`${w} 11px "Source Sans 3"`))),
     );
+    // Without the dark theme the line colors below would be judged against the wrong card.
+    const card = await page.evaluate(() => getComputedStyle(document.querySelector("#fig-1 .xplot svg rect")).fill);
+    assert.notEqual(card, "rgb(255, 255, 255)", "the site stylesheet paints the chart card");
     for (const id of FIGURES) {
       const result = await page.evaluate(audit, id);
       assert.ok(result.states >= 4, `${id} has controls to walk, found ${result.states} states`);
