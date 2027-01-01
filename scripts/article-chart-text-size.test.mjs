@@ -84,6 +84,35 @@ function audit(id) {
       // A scatter plot names its points in a list: the leader is numbered and every number is listed.
       if (svg.querySelector("circle.dot")) {
         const numbers = [...svg.querySelectorAll("text.lbl")];
+        // Each number says which dot it names: it is nearest that dot, or a line runs from the dot to it.
+        const dots = [...svg.querySelectorAll("circle.dot")].map((d) => ({
+          id: d.dataset.i,
+          x: d.cx.baseVal.value,
+          y: d.cy.baseVal.value,
+        }));
+        for (const n of numbers.filter((el) => /^\d+$/.test(el.textContent))) {
+          const own = dots.find((d) => d.id === n.dataset.i);
+          const others = dots.filter((d) => d !== own);
+          const b = n.getBBox();
+          const away = (d) => Math.hypot(b.x + b.width / 2 - d.x, b.y + b.height / 2 - d.y);
+          const line = svg.querySelector(`line.lead[data-i="${n.dataset.i}"]`);
+          if (!line) {
+            const nearer = others.some((d) => away(d) < away(own) + 1);
+            if (nearer) problems.add(`${name}: point number ${n.textContent} is as near another dot as its own`);
+            continue;
+          }
+          const [x1, y1, x2, y2] = ["x1", "y1", "x2", "y2"].map((a) => line[a].baseVal.value);
+          if (Math.hypot(x1 - own.x, y1 - own.y) > 9) problems.add(`${name}: the line to ${n.textContent} misses its dot`);
+          if (Math.hypot(Math.max(b.x - x2, 0, x2 - b.x - b.width), Math.max(b.y - y2, 0, y2 - b.y - b.height)) > 3) {
+            problems.add(`${name}: the line from its dot stops short of number ${n.textContent}`);
+          }
+          const crossed = others.some((d) => {
+            if (Math.abs(d.x - own.x) + Math.abs(d.y - own.y) <= 6) return false;
+            const along = Math.max(0, Math.min(1, ((d.x - x1) * (x2 - x1) + (d.y - y1) * (y2 - y1)) / ((x2 - x1) ** 2 + (y2 - y1) ** 2)));
+            return Math.hypot(x1 + along * (x2 - x1) - d.x, y1 + along * (y2 - y1) - d.y) < 4;
+          });
+          if (crossed) problems.add(`${name}: the line to ${n.textContent} runs through another dot`);
+        }
         if (svg.querySelector('circle.dot[data-i="0"]') && !svg.querySelector('text.lbl[data-i="0"]')) {
           problems.add(`${name}: the leader is not labeled`);
         }

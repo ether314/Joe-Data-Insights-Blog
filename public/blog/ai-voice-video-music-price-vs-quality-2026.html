@@ -307,20 +307,40 @@
     } else {
       // names do not fit beside the points here: each labeled point gets a number, named in a list under the chart
       var keys = [], boxes = [], spots = [[8, -6, 'start'], [-8, -6, 'end'], [8, 13, 'start'], [-8, 13, 'end'], [0, -10, 'middle'], [0, 19, 'middle'], [15, 4, 'start'], [-15, 4, 'end'], [14, -15, 'start'], [-14, -15, 'end'], [14, 22, 'start'], [-14, 22, 'end'], [0, -23, 'middle'], [0, 32, 'middle']];
+      // a number belongs to the dot it is nearest; where no such spot is free, a short line ties it to its own dot
+      var far = [], links = [];
+      [18, 25, 32, 40].forEach(function (d) { for (var k = 0; k < 16; k++) { var a = (k - 2) * Math.PI / 8; far.push([d * Math.cos(a), d * Math.sin(a) + 3.5, 'middle']); } });
+      function gap(q, x0, y0, x1, y1) { var dx = q.px - Math.max(x0, Math.min(q.px, x1)), dy = q.py - Math.max(y0, Math.min(q.py, y1)); return Math.sqrt(dx * dx + dy * dy); }
+      function along(l, test) { for (var i = 0; i <= 40; i++) if (test(l[0] + (l[2] - l[0]) * i / 40, l[1] + (l[3] - l[1]) * i / 40)) return true; return false; }
+      function inside(b) { return function (x, y) { return x > b[0] - 1 && x < b[2] + 1 && y > b[1] - 1 && y < b[3] + 1; }; }
       cand.forEach(function (p) {
         var num = String(keys.length + 1), w = num.length * 6.5;
-        function put(overDots) {
-          return spots.some(function (o) {
+        function put(linked, overDots) {
+          return (linked ? far : spots).some(function (o) {
             var x = p.px + o[0], y = p.py + o[1], x0 = o[2] === 'start' ? x : o[2] === 'end' ? x - w : x - w / 2, x1 = x0 + w, y0 = y - 10, y1 = y + 3;
             if (x0 < L + 1 || x1 > W - 1 || y0 < T - 6 || y1 > T + ph - 1) return false;
             if (boxes.some(function (b) { return crosses(x0, y0, x1, y1, b); })) return false;
-            if (!overDots && pts.some(function (q) { if (q === p) return false; var dx = q.px - Math.max(x0, Math.min(q.px, x1)), dy = q.py - Math.max(y0, Math.min(q.py, y1)); return dx * dx + dy * dy < 36; })) return false;
+            if (links.some(function (l) { return along(l, inside([x0, y0, x1, y1])); })) return false;
+            if (!overDots && pts.some(function (q) { return q !== p && gap(q, x0, y0, x1, y1) < 6; })) return false;
+            var link = null;
+            if (linked) {
+              var ex = Math.max(x0, Math.min(p.px, x1)), ey = Math.max(y0, Math.min(p.py, y1)), len = Math.sqrt((ex - p.px) * (ex - p.px) + (ey - p.py) * (ey - p.py)), r = p.fr ? 8.5 : p.tied ? 5.5 : 4;
+              if (len < r + 3) return false;
+              link = [p.px + (ex - p.px) * r / len, p.py + (ey - p.py) * r / len, ex, ey];
+              if (boxes.some(function (b) { return along(link, inside(b)); })) return false;
+              // the line must not run through another dot (one drawn on top of this dot cannot be avoided)
+              if (!overDots && pts.some(function (q) { return q !== p && Math.abs(q.px - p.px) + Math.abs(q.py - p.py) > 6 && along([p.px, p.py, ex, ey], function (lx, ly) { return (lx - q.px) * (lx - q.px) + (ly - q.py) * (ly - q.py) < 36; }); })) return false;
+            } else {
+              var cx = (x0 + x1) / 2, cy = (y0 + y1) / 2, own = Math.sqrt((cx - p.px) * (cx - p.px) + (cy - p.py) * (cy - p.py));
+              if (pts.some(function (q) { return q !== p && Math.sqrt((cx - q.px) * (cx - q.px) + (cy - q.py) * (cy - q.py)) < own + 3; })) return false;
+            }
             boxes.push([x0, y0, x1, y1]); keys.push(p);
+            if (link) { links.push(link); svg.appendChild(s('line', { class: 'lead', 'data-i': p.k, x1: link[0], y1: link[1], x2: link[2], y2: link[3], stroke: C.ink, 'stroke-width': 1, 'aria-hidden': 'true' })); }
             svg.appendChild(s('text', { x: x, y: y, 'font-size': 11, fill: C.ink, 'text-anchor': o[2], 'font-weight': 700, class: 'lbl', 'data-i': p.k }, num));
             return true;
           });
         }
-        if (!put(false) && p.lead) put(true);
+        if (!put(false) && !put(true) && p.lead) put(true, true);
       });
       var row = T + ph + 40 + xTitle + 4;
       var entry = function (label, mark) { mark(row - 4); row += block(svg, label, 20, row, W - 24, { 'font-size': 11, fill: C.ink }) + 3; };
