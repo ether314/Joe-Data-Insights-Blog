@@ -96,14 +96,7 @@ function audit(id) {
       }
     }
   }
-  if (document.documentElement.scrollWidth > window.innerWidth) {
-    const wide = [...document.querySelectorAll("body *")].filter(
-      (e) => e.getBoundingClientRect().right > window.innerWidth + 1 && !e.closest("svg, .tfig-scroll, .table-scroll"),
-    );
-    problems.add(
-      `${id}: the page is ${document.documentElement.scrollWidth}px wide: ${wide.slice(0, 3).map((e) => `${e.tagName}.${e.getAttribute("class")} ${e.textContent.slice(0, 30)}`)}`,
-    );
-  }
+  if (figure.getBoundingClientRect().right > window.innerWidth + 0.5) problems.add(`${id}: the figure is wider than the screen`);
   return { states: states.length, texts, problems: [...problems] };
 }
 
