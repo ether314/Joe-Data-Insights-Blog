@@ -10,8 +10,11 @@ type BaseYAxisProps = ComponentProps<typeof YAxis>;
 /** A Recharts YAxis with type "category" (the row labels of a bar chart). Same props as YAxis. */
 export type CategoryYAxisProps = Omit<BaseYAxisProps, "type"> & { type?: "category" };
 
-/** Fallback for the label size when the tick gives none, Recharts' own default. */
-const DEFAULT_FONT_SIZE = 12;
+/**
+ * The size a tick label is drawn at on the site: charts.css sets 12px on axis tick values, which
+ * overrides the dashboards' 11px. Labels are measured at this size so a wrapped line fits.
+ */
+const TICK_FONT_PX = 12;
 /** Recharts' own default fill for an axis tick. */
 const DEFAULT_FILL = "#666";
 
@@ -34,11 +37,8 @@ export function CategoryYAxis({ width, tick, ...rest }: CategoryYAxisProps) {
   if (!canWrap) return <YAxis {...props} />;
 
   const axisWidth = narrowCategoryAxisWidth(width);
-  const fontSize = typeof style.fontSize === "number" ? style.fontSize : Number(style.fontSize) || DEFAULT_FONT_SIZE;
   props.width = axisWidth;
-  props.tick = (
-    <WrappedTick style={style} maxChars={labelCharsPerLine(axisWidth, fontSize)} fontSize={fontSize} />
-  );
+  props.tick = <WrappedTick style={style} maxChars={labelCharsPerLine(axisWidth, TICK_FONT_PX)} />;
   return <YAxis {...props} />;
 }
 
@@ -53,17 +53,24 @@ type WrappedTickProps = {
   payload?: { value?: unknown };
   style: SVGProps<SVGTextElement>;
   maxChars: number;
-  fontSize: number;
 };
 
 /** A category tick that wraps its label onto several lines, each centered on the tick. */
-function WrappedTick({ x = 0, y = 0, payload, style, maxChars, fontSize }: WrappedTickProps) {
+function WrappedTick({ x = 0, y = 0, payload, style, maxChars }: WrappedTickProps) {
   const lines = wrapCategoryLabel(String(payload?.value ?? ""), maxChars);
-  const lineHeight = fontSize * 1.2;
+  const lineHeight = TICK_FONT_PX * 1.2;
   // Center the block on the tick: the first line's baseline sits half the block above it.
-  const firstDy = -((lines.length - 1) * lineHeight) / 2 + fontSize * 0.355;
+  const firstDy = -((lines.length - 1) * lineHeight) / 2 + TICK_FONT_PX * 0.355;
+  // The class names are the ones Recharts gives a tick, so charts.css styles the label the same way.
   return (
-    <text x={x} y={y} textAnchor="end" {...style} fill={style.fill ?? DEFAULT_FILL}>
+    <text
+      x={x}
+      y={y}
+      textAnchor="end"
+      {...style}
+      className="recharts-text recharts-cartesian-axis-tick-value"
+      fill={style.fill ?? DEFAULT_FILL}
+    >
       {lines.map((line, i) => (
         <tspan key={i} x={x} dy={i === 0 ? firstDy : lineHeight}>
           {line}
