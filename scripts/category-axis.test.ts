@@ -5,6 +5,8 @@
 import assert from "node:assert/strict";
 import {
   labelCharsPerLine,
+  labelColumnPx,
+  labelsFitRows,
   narrowCategoryAxisWidth,
   NARROW_CATEGORY_AXIS_PX,
   PHONE_MEDIA_QUERY,
@@ -37,8 +39,31 @@ const cases: Array<[string, () => void]> = [
   ["a label that fits stays on one line", () => {
     assert.deepEqual(wrapCategoryLabel("Wyoming", 14), ["Wyoming"]);
   }],
-  ["a word longer than a line is broken, not dropped", () => {
-    assert.deepEqual(wrapCategoryLabel("Supercalifragilistic", 8), ["Supercal", "ifragili", "stic"]);
+  ["a word longer than a line is broken with a hyphen, not dropped", () => {
+    assert.deepEqual(wrapCategoryLabel("Supercalifragilistic", 8), ["Superca-", "lifragi-", "listic"]);
+  }],
+  ["a break never leaves a single letter on the next line", () => {
+    assert.deepEqual(wrapCategoryLabel("Transportation", 13), ["Transportat-", "ion"]);
+  }],
+  ["a long word that measures within the column keeps its own line", () => {
+    const fits = (word: string) => word.length <= 14;
+    assert.deepEqual(wrapCategoryLabel("Transportation", 13, fits), ["Transportation"]);
+    assert.deepEqual(wrapCategoryLabel("US Administration office", 13, fits), ["US", "Administration", "office"]);
+  }],
+  ["a long word breaks at its own hyphen or slash, adding none", () => {
+    assert.deepEqual(wrapCategoryLabel("Self-employment", 13), ["Self-", "employment"]);
+    assert.deepEqual(wrapCategoryLabel("Electrician/plumber", 13), ["Electrician/", "plumber"]);
+  }],
+  ["the text column is the axis less the tick gap", () => {
+    assert.equal(labelColumnPx(96), 88);
+  }],
+  ["wrapped labels fit only rows tall enough for the tallest one", () => {
+    assert.equal(labelsFitRows([1, 2, 1], 90, 14.4), true);
+    assert.equal(labelsFitRows([1, 2, 1], 80, 14.4), false);
+    assert.equal(labelsFitRows([1, 3], 80, 14.4), false);
+  }],
+  ["one-line labels pass however tight the rows are", () => {
+    assert.equal(labelsFitRows(new Array(51).fill(1), 480, 14.4), true);
   }],
   ["no word is lost or reordered", () => {
     const text = "a b c d e";
