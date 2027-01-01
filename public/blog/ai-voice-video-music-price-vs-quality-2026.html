@@ -335,7 +335,7 @@
               if (pts.some(function (q) { return q !== p && Math.sqrt((cx - q.px) * (cx - q.px) + (cy - q.py) * (cy - q.py)) < own + 3; })) return false;
             }
             boxes.push([x0, y0, x1, y1]); keys.push(p);
-            if (link) { links.push(link); svg.appendChild(s('line', { class: 'lead', 'data-i': p.k, x1: link[0], y1: link[1], x2: link[2], y2: link[3], stroke: C.ink, 'stroke-width': 1, 'aria-hidden': 'true' })); }
+            if (link) { links.push(link); svg.appendChild(s('line', { class: 'lead', 'data-i': p.k, x1: link[0], y1: link[1], x2: link[2], y2: link[3], stroke: C.navy, 'stroke-width': 1 })); }
             svg.appendChild(s('text', { x: x, y: y, 'font-size': 11, fill: C.ink, 'text-anchor': o[2], 'font-weight': 700, class: 'lbl', 'data-i': p.k }, num));
             return true;
           });
