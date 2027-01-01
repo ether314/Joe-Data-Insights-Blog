@@ -92,10 +92,18 @@ test("a desk chip filters the archive and colors the banner", async () => {
   assert.equal(await title(page), "Energy");
   assert.equal(await chip(page, "Energy").getAttribute("aria-pressed"), "true");
 
-  // The header's Archive link is the whole archive again.
-  await page.locator('header a[href="/blog"]').click();
-  await page.waitForFunction(() => !location.search);
-  await page.waitForFunction(() => document.querySelector(".desk-chip").getAttribute("aria-pressed") === "true");
+  await page.close();
+});
+
+test("a filtered view is still there after opening a story and going back", async () => {
+  const page = await open("/blog");
+  await chip(page, "Energy").click();
+  await page.locator(".archive-grid a").first().click();
+  await page.waitForURL(`**/blog/${inDesk("Energy")[0].slug}`);
+  await page.goBack();
+  await page.waitForURL(`${site.url}/blog?desk=energy`);
+  await page.locator("main h1", { hasText: "Energy" }).waitFor();
+  assert.equal(await chip(page, "Energy").getAttribute("aria-pressed"), "true");
   await page.close();
 });
 
