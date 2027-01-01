@@ -33,7 +33,7 @@ const root = process.cwd();
 const slug = "coverage-gaps-in-gig-and-small-firm-work-2026";
 const markers = [
   "Offer-rate gap by firm type",
-  "Coverage Gaps in Gig and Small-Firm Work",
+  "KFF firm offer ladder",
 ];
 
 async function clickBtn(page, name) {

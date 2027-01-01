@@ -10,12 +10,12 @@
     "check:paths": "node scripts/check-local-paths.mjs",
     "check:inline-markdown": "npx tsx scripts/check-inline-code-spans.tsx",
     "export": "node scripts/make-image-variants.mjs && next build",
-    "deploy": "npm run build && node scripts/check-built-site.mjs && node --test scripts/theme.test.mjs scripts/article-chart-labels.test.mjs && npm run test:article-chart-text && node scripts/check-dark-theme.mjs && npx tsx scripts/test-all-costs.ts && npx tsx scripts/markdown-link-targets.test.ts && npx tsx scripts/check-search-ranking.test.mjs && npx tsx scripts/check-search-thumbs.test.mjs && npm run test:source-cards && node scripts/smoke-test-viz-posts.mjs && node scripts/qa-homepage-and-fullscreen.mjs && node scripts/chart-frame-expanded.test.mjs && npm run test:fullscreen-content && npm run test:archive && npm run test:category-axis && node scripts/category-axis-phone.test.mjs",
+    "deploy": "npm run build && node scripts/check-built-site.mjs && node --test scripts/theme.test.mjs scripts/article-chart-labels.test.mjs && npm run test:article-chart-text && node scripts/check-dark-theme.mjs && npx tsx scripts/test-all-costs.ts && npx tsx scripts/markdown-link-targets.test.ts && npx tsx scripts/check-search-ranking.test.mjs && npx tsx scripts/check-search-thumbs.test.ts && npm run test:source-cards && node scripts/smoke-test-viz-posts.mjs && node scripts/qa-homepage-and-fullscreen.mjs && node scripts/chart-frame-expanded.test.mjs && npm run test:fullscreen-content && npm run test:archive && npm run test:category-axis && node scripts/category-axis-phone.test.mjs",
     "test:category-axis": "npx tsx scripts/category-axis.test.ts",
     "test:markdown-links": "npx tsx scripts/markdown-link-targets.test.ts",
     "test:archive": "node --test scripts/archive-browse.test.mjs",
     "test:search-ranking": "npx tsx scripts/check-search-ranking.test.mjs",
-    "test:search-thumbs": "npx tsx scripts/check-search-thumbs.test.mjs",
+    "test:search-thumbs": "npx tsx scripts/check-search-thumbs.test.ts",
     "test:source-cards": "node --test scripts/source-link-labels.test.mjs && npx tsx scripts/source-cards-render.test.ts",
     "deploy:hosting": "node --dns-result-order=ipv4first scripts/firebase-deploy-hosting.mjs",
     "deploy:firebase": "npm run deploy && node --dns-result-order=ipv4first scripts/firebase-deploy-hosting.mjs && node scripts/smoke-test-viz-posts.mjs --live && node scripts/qa-homepage-and-fullscreen.mjs --live",
@@ -48,7 +48,7 @@
     "test:article-contents-menu": "node --test scripts/article-contents-menu.test.mjs",
     "test:chart-frame": "node scripts/chart-frame-expanded.test.mjs",
     "test:article-chart-text": "node --test scripts/article-chart-text-size.test.mjs",
-    "test:fullscreen-content": "npx tsx scripts/fullscreen-content.test.mjs"
+    "test:fullscreen-content": "npx tsx scripts/fullscreen-content.test.ts"
   },
   "dependencies": {
     "date-fns": "^4.4.0",

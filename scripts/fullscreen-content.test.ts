@@ -1,6 +1,6 @@
 // A fullscreen post renders only its header, chart and trust footer: its written text is never printed.
-// So a published post with a body must not use layout "fullscreen". The data is TypeScript, so run it
-// with tsx: npx tsx scripts/fullscreen-content.test.mjs
+// So a published post with a body must not use layout "fullscreen". The data is TypeScript that only loads
+// under tsx, so this is a .ts file (outside the plain `node --test` glob): npx tsx scripts/fullscreen-content.test.ts
 import assert from "node:assert/strict";
 import test from "node:test";
 import { samplePosts } from "../src/data/posts.ts";
