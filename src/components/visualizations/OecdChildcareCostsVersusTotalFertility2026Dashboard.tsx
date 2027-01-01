@@ -1,21 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  Bar,
-  BarChart,
-  CartesianGrid,
-  Cell,
-  ComposedChart,
-  Legend,
-  Line,
-  ResponsiveContainer,
-  Scatter,
-  ScatterChart,
-  XAxis,
-  YAxis,
-  ZAxis,
-} from "recharts";
+import { Bar, BarChart, CartesianGrid, Cell, ComposedChart, Legend, Line, ResponsiveContainer, Scatter, ScatterChart, XAxis, YAxis, ZAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import { Tooltip } from "@/components/charts/SortedTooltip";
 import {
   COST_BANDS,
@@ -369,7 +356,7 @@ export function OecdChildcareCostsVersusTotalFertility2026Dashboard() {
                 <BarChart data={bandBars} layout="vertical" margin={{ top: 8, right: 16, bottom: 8, left: 72 }}>
                   <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />
                   <XAxis type="number" tick={{ fontSize: 11, fill: "#64748b" }} />
-                  <YAxis type="category" dataKey="band" width={70} tick={{ fontSize: 11, fill: "#64748b" }} />
+                  <CategoryYAxis type="category" dataKey="band" width={70} tick={{ fontSize: 11, fill: "#64748b" }} />
                   <Tooltip />
                   <Bar dataKey="n" name="Countries" fill={AMBER} radius={[0, 6, 6, 0]} />
                 </BarChart>

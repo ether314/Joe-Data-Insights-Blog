@@ -1,24 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  Area,
-  Bar,
-  BarChart,
-  CartesianGrid,
-  Cell,
-  ComposedChart,
-  Legend,
-  Line,
-  Pie,
-  PieChart,
-  ResponsiveContainer,
-  Scatter,
-  ScatterChart,
-  XAxis,
-  YAxis,
-  ZAxis,
-} from "recharts";
+import { Area, Bar, BarChart, CartesianGrid, Cell, ComposedChart, Legend, Line, Pie, PieChart, ResponsiveContainer, Scatter, ScatterChart, XAxis, YAxis, ZAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import { Tooltip } from "@/components/charts/SortedTooltip";
 import {
   ANNUAL_SNAPSHOTS,
@@ -424,7 +408,7 @@ export function NplSitesWithConstructionCompleteVersusRemainingConstruction2026D
               >
                 <CartesianGrid stroke={GRID} strokeDasharray="3 3" horizontal={false} />
                 <XAxis type="number" tick={{ fill: NAVY, fontSize: 12 }} />
-                <YAxis
+                <CategoryYAxis
                   type="category"
                   dataKey="label"
                   width={168}
@@ -577,7 +561,7 @@ export function NplSitesWithConstructionCompleteVersusRemainingConstruction2026D
               >
                 <CartesianGrid stroke={GRID} strokeDasharray="3 3" horizontal={false} />
                 <XAxis type="number" tick={{ fill: NAVY, fontSize: 12 }} />
-                <YAxis
+                <CategoryYAxis
                   type="category"
                   dataKey="stage"
                   width={200}

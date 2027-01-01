@@ -1,21 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  CartesianGrid,
-  Cell,
-  Pie,
-  PieChart,
-  ResponsiveContainer,
-  Scatter,
-  ScatterChart,
-  XAxis,
-  YAxis,
-  ZAxis,
-  Bar,
-  BarChart,
-  ReferenceLine,
-} from "recharts";
+import { CartesianGrid, Cell, Pie, PieChart, ResponsiveContainer, Scatter, ScatterChart, XAxis, YAxis, ZAxis, Bar, BarChart, ReferenceLine } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import { Tooltip, sortTooltipPayload } from "@/components/charts/SortedTooltip";
 import {
   COUNTRIES,
@@ -234,7 +221,7 @@ function GapPanel({
             tickFormatter={(v) => `${v > 0 ? "+" : ""}${v}pp`}
             domain={["dataMin - 2", "dataMax + 2"]}
           />
-          <YAxis
+          <CategoryYAxis
             type="category"
             dataKey="label"
             width={72}

@@ -1,23 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  Bar,
-  BarChart,
-  CartesianGrid,
-  Cell,
-  ComposedChart,
-  Legend,
-  Line,
-  ReferenceLine,
-  ResponsiveContainer,
-  Scatter,
-  ScatterChart,
-  Tooltip,
-  XAxis,
-  YAxis,
-  ZAxis,
-} from "recharts";
+import { Bar, BarChart, CartesianGrid, Cell, ComposedChart, Legend, Line, ReferenceLine, ResponsiveContainer, Scatter, ScatterChart, Tooltip, XAxis, YAxis, ZAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import {
   ANALYTICS,
   GAP_PEAK_ROWS,
@@ -328,7 +313,7 @@ export function InvestorHomePurchasesVsFirstTimeBuyers2026Dashboard() {
                 tick={{ fontSize: 12 }}
                 tickFormatter={(v) => fmtPp(v)}
               />
-              <YAxis type="category" dataKey="label" tick={{ fontSize: 11 }} width={80} />
+              <CategoryYAxis type="category" dataKey="label" tick={{ fontSize: 11 }} width={80} />
               <Tooltip formatter={(v) => [fmtPp(Number(v)), "Gap"]} />
               <ReferenceLine x={0} stroke="#64748b" />
               <Bar dataKey="value" name="Gap" radius={[0, 4, 4, 0]}>

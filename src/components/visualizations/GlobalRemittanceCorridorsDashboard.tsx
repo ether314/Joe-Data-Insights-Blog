@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { Bar, BarChart, CartesianGrid, Legend, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import { REGIONS, SOURCE_NOTE, TOP, TOTAL } from "@/data/global-remittance-corridors-2026-data";
 
 type Panel = {
@@ -68,7 +69,7 @@ export function GlobalRemittanceCorridorsDashboard() {
                   <XAxis dataKey={current.category} tick={TICK} minTickGap={8} />
                 )}
                 {current.kind === "hbar" ? (
-                  <YAxis type="category" dataKey={current.category} width={120} interval={0} tick={TICK} />
+                  <CategoryYAxis type="category" dataKey={current.category} width={120} interval={0} tick={TICK} />
                 ) : (
                   <YAxis tick={TICK} unit={current.unit} />
                 )}

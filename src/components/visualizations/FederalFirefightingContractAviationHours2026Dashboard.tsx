@@ -1,26 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  Area,
-  Bar,
-  BarChart,
-  CartesianGrid,
-  Cell,
-  ComposedChart,
-  Legend,
-  Line,
-  LineChart,
-  Pie,
-  PieChart,
-  ResponsiveContainer,
-  Scatter,
-  ScatterChart,
-  Tooltip as RechartsTooltip,
-  XAxis,
-  YAxis,
-  ZAxis,
-} from "recharts";
+import { Area, Bar, BarChart, CartesianGrid, Cell, ComposedChart, Legend, Line, LineChart, Pie, PieChart, ResponsiveContainer, Scatter, ScatterChart, Tooltip as RechartsTooltip, XAxis, YAxis, ZAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import { Tooltip } from "@/components/charts/SortedTooltip";
 import {
   HEADLINE,
@@ -247,7 +229,7 @@ export function FederalFirefightingContractAviationHours2026Dashboard() {
               <BarChart data={decompose} layout="vertical" margin={{ left: 20 }}>
                 <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" horizontal={false} />
                 <XAxis type="number" tickFormatter={(v) => fmtHours(v)} />
-                <YAxis type="category" dataKey="segment" width={90} tick={{ fontSize: 11 }} />
+                <CategoryYAxis type="category" dataKey="segment" width={90} tick={{ fontSize: 11 }} />
                 <Tooltip />
                 <Bar dataKey="hours" radius={[0, 4, 4, 0]}>
                   {decompose.map((entry) => (

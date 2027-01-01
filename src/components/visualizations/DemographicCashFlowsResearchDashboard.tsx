@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { Bar, BarChart, CartesianGrid, Legend, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import { AGE, FUTURE, GDP_SHARE, PENSIONS, SOURCE_NOTE, TOTAL } from "@/data/demographic-cash-flows-research-2026-data";
 
 type Panel = {
@@ -70,7 +71,7 @@ export function DemographicCashFlowsResearchDashboard() {
                   <XAxis dataKey={current.category} tick={TICK} minTickGap={8} />
                 )}
                 {current.kind === "hbar" ? (
-                  <YAxis type="category" dataKey={current.category} width={120} interval={0} tick={TICK} />
+                  <CategoryYAxis type="category" dataKey={current.category} width={120} interval={0} tick={TICK} />
                 ) : (
                   <YAxis tick={TICK} unit={current.unit} />
                 )}

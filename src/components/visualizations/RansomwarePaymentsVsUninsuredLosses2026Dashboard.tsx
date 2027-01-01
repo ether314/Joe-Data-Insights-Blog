@@ -1,25 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  Area,
-  Bar,
-  BarChart,
-  CartesianGrid,
-  Cell,
-  ComposedChart,
-  Legend,
-  Line,
-  Pie,
-  PieChart,
-  ResponsiveContainer,
-  Scatter,
-  ScatterChart,
-  Tooltip,
-  XAxis,
-  YAxis,
-  ZAxis,
-} from "recharts";
+import { Area, Bar, BarChart, CartesianGrid, Cell, ComposedChart, Legend, Line, Pie, PieChart, ResponsiveContainer, Scatter, ScatterChart, Tooltip, XAxis, YAxis, ZAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import {
   ANALYTICS,
   ANNUAL_METERS,
@@ -371,7 +354,7 @@ export function RansomwarePaymentsVsUninsuredLosses2026Dashboard({
                 tick={{ fill: "#64748b", fontSize: 12 }}
                 unit="%"
               />
-              <YAxis
+              <CategoryYAxis
                 type="category"
                 dataKey="short"
                 width={72}

@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { Bar, BarChart, CartesianGrid, Legend, Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import { ANNUAL, GROUPS, SOURCE_NOTE } from "@/data/food-at-home-cpi-versus-typical-worker-wages-2026-data";
 
 type Panel = {
@@ -78,7 +79,7 @@ export function FoodAtHomeCpiVersusTypicalWorkerWages2026Dashboard() {
                   <XAxis dataKey={current.category} tick={TICK} minTickGap={8} />
                 )}
                 {current.kind === "hbar" ? (
-                  <YAxis type="category" dataKey={current.category} width={120} interval={0} tick={TICK} />
+                  <CategoryYAxis type="category" dataKey={current.category} width={120} interval={0} tick={TICK} />
                 ) : (
                   <YAxis tick={TICK} unit={current.unit} />
                 )}

@@ -1,26 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  Area,
-  AreaChart,
-  Bar,
-  BarChart,
-  CartesianGrid,
-  Cell,
-  ComposedChart,
-  Legend,
-  Line,
-  Pie,
-  PieChart,
-  ResponsiveContainer,
-  Scatter,
-  ScatterChart,
-  Tooltip,
-  XAxis,
-  YAxis,
-  ZAxis,
-} from "recharts";
+import { Area, AreaChart, Bar, BarChart, CartesianGrid, Cell, ComposedChart, Legend, Line, Pie, PieChart, ResponsiveContainer, Scatter, ScatterChart, Tooltip, XAxis, YAxis, ZAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import {
   ANALYTICS,
   BLANK_MIX,
@@ -377,7 +359,7 @@ export function SpotContainerFreightVsBlankSailings2026Dashboard() {
               >
                 <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />
                 <XAxis type="number" tick={{ fontSize: 11 }} />
-                <YAxis type="category" dataKey="lane" width={110} tick={{ fontSize: 11 }} />
+                <CategoryYAxis type="category" dataKey="lane" width={110} tick={{ fontSize: 11 }} />
                 <Tooltip />
                 <Bar dataKey="blankedTeu" name="TEU blanked" fill={COLORS.usec} radius={[0, 3, 3, 0]} />
               </BarChart>

@@ -1,27 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  Area,
-  AreaChart,
-  Bar,
-  BarChart,
-  CartesianGrid,
-  Cell,
-  ComposedChart,
-  Legend,
-  Line,
-  LineChart,
-  Pie,
-  PieChart,
-  ResponsiveContainer,
-  Scatter,
-  ScatterChart,
-  Tooltip,
-  XAxis,
-  YAxis,
-  ZAxis,
-} from "recharts";
+import { Area, AreaChart, Bar, BarChart, CartesianGrid, Cell, ComposedChart, Legend, Line, LineChart, Pie, PieChart, ResponsiveContainer, Scatter, ScatterChart, Tooltip, XAxis, YAxis, ZAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import {
   ADOPTION_SERIES,
   ANALYTICS,
@@ -366,7 +347,7 @@ export function RemoteSalesTaxCollectionAfterWayfair2026Dashboard() {
                   tick={{ fontSize: 11 }}
                   tickFormatter={(v) => `${v}%`}
                 />
-                <YAxis
+                <CategoryYAxis
                   type="category"
                   dataKey="abbr"
                   width={36}

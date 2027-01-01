@@ -1,23 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  Area,
-  AreaChart,
-  Bar,
-  BarChart,
-  CartesianGrid,
-  Cell,
-  Line,
-  Pie,
-  PieChart,
-  ResponsiveContainer,
-  Scatter,
-  ScatterChart,
-  XAxis,
-  YAxis,
-  ZAxis,
-} from "recharts";
+import { Area, AreaChart, Bar, BarChart, CartesianGrid, Cell, Line, Pie, PieChart, ResponsiveContainer, Scatter, ScatterChart, XAxis, YAxis, ZAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import { Tooltip } from "@/components/charts/SortedTooltip";
 import {
   A320_RATE_PATH,
@@ -331,7 +316,7 @@ export function CommercialAircraftFinalAssemblyGeography2026Dashboard() {
                         unit === "share" ? `${v}%` : fmtN(Number(v))
                       }
                     />
-                    <YAxis
+                    <CategoryYAxis
                       type="category"
                       dataKey="name"
                       width={78}
@@ -381,7 +366,7 @@ export function CommercialAircraftFinalAssemblyGeography2026Dashboard() {
                       tick={{ fontSize: 11, fill: "#64748b" }}
                       tickFormatter={(v) => `${v}%`}
                     />
-                    <YAxis
+                    <CategoryYAxis
                       type="category"
                       dataKey="frame"
                       width={100}

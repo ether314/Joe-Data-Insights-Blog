@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { Bar, BarChart, CartesianGrid, Legend, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import {
   APPEALS,
   HEADLINE,
@@ -81,7 +82,7 @@ export function MigrationHumanitarianResearchDashboard() {
               >
                 <CartesianGrid stroke="#e2e8f0" strokeDasharray="3 3" />
                 <XAxis type="number" tick={TICK} />
-                <YAxis
+                <CategoryYAxis
                   type="category"
                   dataKey={panel === "appeals" ? "appeal" : "country"}
                   width={130}

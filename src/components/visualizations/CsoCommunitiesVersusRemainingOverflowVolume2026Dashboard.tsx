@@ -1,16 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import {
-  Bar,
-  BarChart,
-  CartesianGrid,
-  Cell,
-  ResponsiveContainer,
-  Tooltip,
-  XAxis,
-  YAxis,
-} from "recharts";
+import { Bar, BarChart, CartesianGrid, Cell, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import {
   CSO_NEEDS_BY_SURVEY,
   CWNS_CATEGORIES,
@@ -106,7 +98,7 @@ export function CsoCommunitiesVersusRemainingOverflowVolume2026Dashboard() {
                 <BarChart layout="vertical" data={categories} margin={{ top: 8, right: 24, left: 8, bottom: 8 }}>
                   <CartesianGrid stroke="#e2e8f0" strokeDasharray="3 3" />
                   <XAxis type="number" tick={TICK} unit="B" />
-                  <YAxis type="category" dataKey="label" width={160} tick={TICK} />
+                  <CategoryYAxis type="category" dataKey="label" width={160} tick={TICK} />
                   <Tooltip contentStyle={TOOLTIP} formatter={(v) => [`$${v}B`, "Needs"]} />
                   <Bar dataKey="needsBb" radius={[0, 4, 4, 0]}>
                     {categories.map((row) => (

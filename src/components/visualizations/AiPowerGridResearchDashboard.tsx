@@ -1,17 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  Bar,
-  BarChart,
-  CartesianGrid,
-  Cell,
-  Pie,
-  PieChart,
-  ResponsiveContainer,
-  XAxis,
-  YAxis,
-} from "recharts";
+import { Bar, BarChart, CartesianGrid, Cell, Pie, PieChart, ResponsiveContainer, XAxis, YAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import { Tooltip } from "@/components/charts/SortedTooltip";
 import {
   BOTTLENECKS,
@@ -145,7 +136,7 @@ function GrowthWaterfall({ totalIncrease }: { totalIncrease: number }) {
             tick={{ fontSize: 11 }}
             tickFormatter={(v) => `${Math.round(v)}`}
           />
-          <YAxis
+          <CategoryYAxis
             type="category"
             dataKey="name"
             width={150}
@@ -297,7 +288,7 @@ export function AiPowerGridResearchDashboard() {
                 <BarChart data={SCENARIO_POINTS} layout="vertical" margin={{ top: 8, right: 24, left: 8, bottom: 0 }}>
                   <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />
                   <XAxis type="number" tick={{ fontSize: 11 }} unit=" TWh" />
-                  <YAxis type="category" dataKey="label" width={110} interval={0} tick={{ fontSize: 11 }} />
+                  <CategoryYAxis type="category" dataKey="label" width={110} interval={0} tick={{ fontSize: 11 }} />
                   <Tooltip formatter={(v) => [fmtTwh(Number(v)), "Demand"]} />
                   <Bar dataKey="twh" radius={[0, 4, 4, 0]}>
                     {SCENARIO_POINTS.map((p) => (
@@ -347,7 +338,7 @@ export function AiPowerGridResearchDashboard() {
                     tick={{ fontSize: 11 }}
                     tickFormatter={(v) => `${v}`}
                   />
-                  <YAxis
+                  <CategoryYAxis
                     type="category"
                     dataKey="name"
                     width={110}
@@ -568,7 +559,7 @@ export function AiPowerGridResearchDashboard() {
                     tick={{ fontSize: 11 }}
                     tickFormatter={(v) => `${v}`}
                   />
-                  <YAxis
+                  <CategoryYAxis
                     type="category"
                     dataKey="label"
                     width={140}

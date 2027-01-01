@@ -1,30 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  Area,
-  Bar,
-  BarChart,
-  CartesianGrid,
-  Cell,
-  ComposedChart,
-  Legend,
-  Line,
-  Pie,
-  PieChart,
-  PolarAngleAxis,
-  PolarGrid,
-  PolarRadiusAxis,
-  Radar,
-  RadarChart,
-  ResponsiveContainer,
-  Scatter,
-  ScatterChart,
-  Tooltip,
-  XAxis,
-  YAxis,
-  ZAxis,
-} from "recharts";
+import { Area, Bar, BarChart, CartesianGrid, Cell, ComposedChart, Legend, Line, Pie, PieChart, PolarAngleAxis, PolarGrid, PolarRadiusAxis, Radar, RadarChart, ResponsiveContainer, Scatter, ScatterChart, Tooltip, XAxis, YAxis, ZAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import {
   ANALYTICS,
   BUILDOUT_PATH,
@@ -336,7 +314,7 @@ export function UsNeviCorridorGaps2026Dashboard() {
                 >
                   <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />
                   <XAxis type="number" unit="%" />
-                  <YAxis type="category" dataKey="region" width={80} />
+                  <CategoryYAxis type="category" dataKey="region" width={80} />
                   <Tooltip
                     formatter={(v, name) =>
                       name === "gapSharePct"
@@ -370,7 +348,7 @@ export function UsNeviCorridorGaps2026Dashboard() {
               >
                 <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />
                 <XAxis type="number" />
-                <YAxis type="category" dataKey="abbr" width={36} />
+                <CategoryYAxis type="category" dataKey="abbr" width={36} />
                 <Tooltip
                   formatter={(v, name) => [
                     name === "gapSharePct"
@@ -485,7 +463,7 @@ export function UsNeviCorridorGaps2026Dashboard() {
                 >
                   <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />
                   <XAxis type="number" unit="%" />
-                  <YAxis type="category" dataKey="mode" width={120} tick={{ fontSize: 11 }} />
+                  <CategoryYAxis type="category" dataKey="mode" width={120} tick={{ fontSize: 11 }} />
                   <Tooltip formatter={(v) => [`${v}%`, "Share of gap miles"]} />
                   <Bar dataKey="sharePct" fill={C.gap} radius={[0, 4, 4, 0]} />
                 </BarChart>

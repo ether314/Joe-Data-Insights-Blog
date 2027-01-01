@@ -1,16 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import {
-  Bar,
-  BarChart,
-  CartesianGrid,
-  Cell,
-  ResponsiveContainer,
-  Tooltip,
-  XAxis,
-  YAxis,
-} from "recharts";
+import { Bar, BarChart, CartesianGrid, Cell, ResponsiveContainer, Tooltip, XAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import {
   COMMODITIES,
   HEADLINE,
@@ -68,7 +60,7 @@ export function ChokepointCommoditiesResearchDashboard() {
             <BarChart layout="vertical" data={rows} margin={{ top: 8, right: 24, left: 0, bottom: 8 }}>
               <CartesianGrid stroke="#e2e8f0" strokeDasharray="3 3" />
               <XAxis type="number" domain={[0, 100]} unit="%" tick={{ fontSize: 11, fill: "#64748b" }} />
-              <YAxis type="category" dataKey="label" width={128} interval={0} tick={{ fontSize: 11, fill: "#334155" }} />
+              <CategoryYAxis type="category" dataKey="label" width={128} interval={0} tick={{ fontSize: 11, fill: "#334155" }} />
               <Tooltip
                 cursor={{ fill: "#f1f5f9" }}
                 content={({ active, payload }) => {

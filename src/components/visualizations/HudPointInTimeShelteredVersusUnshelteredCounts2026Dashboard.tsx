@@ -1,22 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  Area,
-  Bar,
-  BarChart,
-  CartesianGrid,
-  Cell,
-  ComposedChart,
-  Legend,
-  Line,
-  Pie,
-  PieChart,
-  ReferenceLine,
-  ResponsiveContainer,
-  XAxis,
-  YAxis,
-} from "recharts";
+import { Area, Bar, BarChart, CartesianGrid, Cell, ComposedChart, Legend, Line, Pie, PieChart, ReferenceLine, ResponsiveContainer, XAxis, YAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import { Tooltip } from "@/components/charts/SortedTooltip";
 import {
   CHANGE_FOCUS_OPTIONS,
@@ -511,7 +497,7 @@ export function HudPointInTimeShelteredVersusUnshelteredCounts2026Dashboard() {
               >
                 <CartesianGrid stroke={GRID} strokeDasharray="3 3" />
                 <XAxis type="number" tick={{ fontSize: 11 }} tickFormatter={(v) => `${v / 1000}k`} />
-                <YAxis
+                <CategoryYAxis
                   type="category"
                   dataKey="abbr"
                   width={36}

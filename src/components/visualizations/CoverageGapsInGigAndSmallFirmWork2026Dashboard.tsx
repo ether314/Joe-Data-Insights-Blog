@@ -1,26 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  Area,
-  Bar,
-  BarChart,
-  CartesianGrid,
-  Cell,
-  ComposedChart,
-  Legend,
-  Line,
-  PolarAngleAxis,
-  PolarGrid,
-  Radar,
-  RadarChart,
-  ResponsiveContainer,
-  Scatter,
-  ScatterChart,
-  XAxis,
-  YAxis,
-  ZAxis,
-} from "recharts";
+import { Area, Bar, BarChart, CartesianGrid, Cell, ComposedChart, Legend, Line, PolarAngleAxis, PolarGrid, Radar, RadarChart, ResponsiveContainer, Scatter, ScatterChart, XAxis, YAxis, ZAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import { Tooltip } from "@/components/charts/SortedTooltip";
 import {
   CONTRIBUTION_CONTRASTS,
@@ -435,7 +417,7 @@ export function CoverageGapsInGigAndSmallFirmWork2026Dashboard() {
                     tick={{ fill: SLATE, fontSize: 11 }}
                     tickFormatter={(v) => `${v}%`}
                   />
-                  <YAxis
+                  <CategoryYAxis
                     type="category"
                     dataKey="name"
                     width={110}
@@ -663,7 +645,7 @@ export function CoverageGapsInGigAndSmallFirmWork2026Dashboard() {
                     tick={{ fill: SLATE, fontSize: 11 }}
                     tickFormatter={(v) => `${v}%`}
                   />
-                  <YAxis
+                  <CategoryYAxis
                     type="category"
                     dataKey="name"
                     width={120}

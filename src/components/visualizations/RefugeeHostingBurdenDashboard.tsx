@@ -1,19 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  Bar,
-  BarChart,
-  CartesianGrid,
-  Cell,
-  Legend,
-  Pie,
-  PieChart,
-  ResponsiveContainer,
-  Tooltip,
-  XAxis,
-  YAxis,
-} from "recharts";
+import { Bar, BarChart, CartesianGrid, Cell, Legend, Pie, PieChart, ResponsiveContainer, Tooltip, XAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import {
   DATA_YEAR,
   GLOBAL_SUMMARY,
@@ -335,7 +324,7 @@ export function RefugeeHostingBurdenDashboard() {
                       sortKey === "hostedCount" ? fmtCount(v) : fmtPct(v, 1)
                     }
                   />
-                  <YAxis
+                  <CategoryYAxis
                     type="category"
                     dataKey="label"
                     width={88}

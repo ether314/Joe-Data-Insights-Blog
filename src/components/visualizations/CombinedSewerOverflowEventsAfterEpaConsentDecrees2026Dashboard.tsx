@@ -1,24 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  Area,
-  Bar,
-  BarChart,
-  CartesianGrid,
-  Cell,
-  ComposedChart,
-  Legend,
-  Line,
-  Pie,
-  PieChart,
-  ResponsiveContainer,
-  Scatter,
-  ScatterChart,
-  XAxis,
-  YAxis,
-  ZAxis,
-} from "recharts";
+import { Area, Bar, BarChart, CartesianGrid, Cell, ComposedChart, Legend, Line, Pie, PieChart, ResponsiveContainer, Scatter, ScatterChart, XAxis, YAxis, ZAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import { Tooltip } from "@/components/charts/SortedTooltip";
 import {
   ANNUAL_COHORT_SERIES,
@@ -352,7 +336,7 @@ export function CombinedSewerOverflowEventsAfterEpaConsentDecrees2026Dashboard()
               >
                 <CartesianGrid stroke={GRID} strokeDasharray="3 3" />
                 <XAxis type="number" tick={{ fill: SLATE, fontSize: 11 }} />
-                <YAxis
+                <CategoryYAxis
                   type="category"
                   dataKey="city"
                   width={100}

@@ -1,19 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  Bar,
-  BarChart,
-  CartesianGrid,
-  Cell,
-  Legend,
-  Pie,
-  PieChart,
-  ResponsiveContainer,
-  Tooltip,
-  XAxis,
-  YAxis,
-} from "recharts";
+import { Bar, BarChart, CartesianGrid, Cell, Legend, Pie, PieChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import {
   CHART_COLORS,
   REGION_COLORS,
@@ -355,7 +344,7 @@ export function AiDataCentersDashboard() {
             >
               <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" horizontal={false} />
               <XAxis type="number" tick={{ fontSize: 11 }} tickFormatter={(v) => `${v} MW`} />
-              <YAxis type="category" dataKey="name" width={120} tick={{ fontSize: 10 }} />
+              <CategoryYAxis type="category" dataKey="name" width={120} tick={{ fontSize: 10 }} />
               <Tooltip formatter={(v) => [fmtPower(Number(v ?? 0)), "IT load"]} />
               <Bar dataKey="mw" fill={CHART_COLORS.primary} radius={[0, 4, 4, 0]} />
             </BarChart>

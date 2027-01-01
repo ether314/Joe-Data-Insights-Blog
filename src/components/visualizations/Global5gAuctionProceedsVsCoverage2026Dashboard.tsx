@@ -1,23 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  Area,
-  AreaChart,
-  Bar,
-  BarChart,
-  CartesianGrid,
-  Cell,
-  ComposedChart,
-  Legend,
-  Line,
-  ResponsiveContainer,
-  Scatter,
-  ScatterChart,
-  XAxis,
-  YAxis,
-  ZAxis,
-} from "recharts";
+import { Area, AreaChart, Bar, BarChart, CartesianGrid, Cell, ComposedChart, Legend, Line, ResponsiveContainer, Scatter, ScatterChart, XAxis, YAxis, ZAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import { Tooltip } from "@/components/charts/SortedTooltip";
 import {
   BAND_PRICE_AVERAGES,
@@ -377,7 +362,7 @@ export function Global5gAuctionProceedsVsCoverage2026Dashboard() {
                   tick={{ fontSize: 11, fill: "#64748b" }}
                   tickFormatter={(v) => fmtMhzPop(Number(v))}
                 />
-                <YAxis
+                <CategoryYAxis
                   type="category"
                   dataKey="country"
                   width={110}

@@ -1,23 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  Area,
-  Bar,
-  BarChart,
-  CartesianGrid,
-  Cell,
-  ComposedChart,
-  Legend,
-  Line,
-  LineChart,
-  Pie,
-  PieChart,
-  ReferenceLine,
-  ResponsiveContainer,
-  XAxis,
-  YAxis,
-} from "recharts";
+import { Area, Bar, BarChart, CartesianGrid, Cell, ComposedChart, Legend, Line, LineChart, Pie, PieChart, ReferenceLine, ResponsiveContainer, XAxis, YAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import { Tooltip } from "@/components/charts/SortedTooltip";
 import {
   ANNUAL_RECENT,
@@ -424,7 +409,7 @@ export function UsBillionDollarWeatherDisastersMs94skofDashboard() {
               >
                 <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" horizontal={false} />
                 <XAxis type="number" tickFormatter={(v) => `$${v}B`} tick={{ fontSize: 11 }} />
-                <YAxis type="category" dataKey="state" width={80} tick={{ fontSize: 12 }} />
+                <CategoryYAxis type="category" dataKey="state" width={80} tick={{ fontSize: 12 }} />
                 <Tooltip formatter={(v) => `~${fmtBn(Number(v ?? 0), 0)}`} />
                 <Bar dataKey="costBn" name="Cumulative cost" fill="#6366f1" radius={[0, 4, 4, 0]} />
               </BarChart>

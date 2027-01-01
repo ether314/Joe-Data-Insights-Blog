@@ -1,21 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  Bar,
-  BarChart,
-  CartesianGrid,
-  Cell,
-  ComposedChart,
-  Legend,
-  Line,
-  ResponsiveContainer,
-  Scatter,
-  ScatterChart,
-  XAxis,
-  YAxis,
-  ZAxis,
-} from "recharts";
+import { Bar, BarChart, CartesianGrid, Cell, ComposedChart, Legend, Line, ResponsiveContainer, Scatter, ScatterChart, XAxis, YAxis, ZAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import { Tooltip } from "@/components/charts/SortedTooltip";
 import {
   ANNUAL_SERIES,
@@ -310,7 +297,7 @@ export function UsWorkStoppageIdlenessVersusUnionDensity2026Dashboard() {
                     tickFormatter={(v: number) => fmtK(v)}
                     tick={{ fill: SLATE, fontSize: 11 }}
                   />
-                  <YAxis
+                  <CategoryYAxis
                     type="category"
                     dataKey="label"
                     width={118}
@@ -545,7 +532,7 @@ export function UsWorkStoppageIdlenessVersusUnionDensity2026Dashboard() {
                     tickFormatter={(v: number) => fmtK(v)}
                     tick={{ fill: SLATE, fontSize: 11 }}
                   />
-                  <YAxis
+                  <CategoryYAxis
                     type="category"
                     dataKey="label"
                     width={130}

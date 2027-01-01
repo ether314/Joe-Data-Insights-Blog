@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { Bar, BarChart, CartesianGrid, Legend, Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import {
   HEADLINE,
   REGIONS,
@@ -66,7 +67,7 @@ export function CorrespondentBankingCorridorRetreat2026Dashboard() {
               <BarChart layout="vertical" data={REGIONS} margin={{ top: 8, right: 16, left: 0, bottom: 8 }}>
                 <CartesianGrid stroke="#e2e8f0" strokeDasharray="3 3" />
                 <XAxis type="number" tick={TICK} unit="%" />
-                <YAxis type="category" dataKey="region" width={140} interval={0} tick={TICK} />
+                <CategoryYAxis type="category" dataKey="region" width={140} interval={0} tick={TICK} />
                 <Tooltip contentStyle={TOOLTIP} formatter={(v) => `${v}%`} />
                 <Legend />
                 <Bar dataKey="all" name="All currencies" fill="#2563eb" />

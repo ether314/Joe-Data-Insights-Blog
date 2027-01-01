@@ -1,7 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import { Bar, BarChart, CartesianGrid, Legend, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
+import { Bar, BarChart, CartesianGrid, Legend, ResponsiveContainer, Tooltip, XAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import {
   ACTIVE,
   RELIANCE,
@@ -75,7 +76,7 @@ export function PlatformEarningsSwingsAndHouseholdReliance2026Dashboard() {
             <BarChart layout="vertical" data={DATA[panel]} margin={{ top: 8, right: 16, left: 0, bottom: 8 }}>
               <CartesianGrid stroke="#e2e8f0" strokeDasharray="3 3" />
               <XAxis type="number" tick={TICK} unit="%" />
-              <YAxis type="category" dataKey={current.category} width={130} interval={0} tick={TICK} />
+              <CategoryYAxis type="category" dataKey={current.category} width={130} interval={0} tick={TICK} />
               <Tooltip contentStyle={TOOLTIP} formatter={(v) => `${v}%`} />
               <Legend />
               {current.series.map(([key, color]) => (

@@ -1,25 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  Bar,
-  BarChart,
-  CartesianGrid,
-  Cell,
-  ComposedChart,
-  Legend,
-  Line,
-  Pie,
-  PieChart,
-  ReferenceLine,
-  ResponsiveContainer,
-  Scatter,
-  ScatterChart,
-  Tooltip,
-  XAxis,
-  YAxis,
-  ZAxis,
-} from "recharts";
+import { Bar, BarChart, CartesianGrid, Cell, ComposedChart, Legend, Line, Pie, PieChart, ReferenceLine, ResponsiveContainer, Scatter, ScatterChart, Tooltip, XAxis, YAxis, ZAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import {
   AGGREGATE_SHARES,
   COUNTRY_STOCK,
@@ -329,7 +312,7 @@ export function SocialHousingStockShareInOecd2026Dashboard() {
               >
                 <CartesianGrid strokeDasharray="3 3" horizontal={false} />
                 <XAxis type="number" unit="%" domain={[0, 40]} tick={{ fontSize: 11 }} />
-                <YAxis
+                <CategoryYAxis
                   type="category"
                   dataKey="name"
                   width={88}
@@ -367,7 +350,7 @@ export function SocialHousingStockShareInOecd2026Dashboard() {
               >
                 <CartesianGrid strokeDasharray="3 3" horizontal={false} />
                 <XAxis type="number" unit=" pp" tick={{ fontSize: 11 }} />
-                <YAxis
+                <CategoryYAxis
                   type="category"
                   dataKey="name"
                   width={88}
@@ -419,7 +402,7 @@ export function SocialHousingStockShareInOecd2026Dashboard() {
               >
                 <CartesianGrid strokeDasharray="3 3" horizontal={false} />
                 <XAxis type="number" tickFormatter={(v) => `${Math.round(Number(v) * 100)}%`} />
-                <YAxis type="category" dataKey="name" width={88} tick={{ fontSize: 11 }} />
+                <CategoryYAxis type="category" dataKey="name" width={88} tick={{ fontSize: 11 }} />
                 <Tooltip
                   formatter={(v, name) => [`${Number(v).toFixed(1)}%`, String(name)]}
                   labelFormatter={(_, payload) =>

@@ -1,9 +1,25 @@
 "use client";
 
-import { useEffect, useRef, useState, type ReactNode, type SyntheticEvent } from "react";
+import { useEffect, useMemo, useRef, useState, useSyncExternalStore, type ReactNode, type SyntheticEvent } from "react";
+import { FigureContext } from "@/components/figure-context";
+import { PHONE_MEDIA_QUERY } from "@/lib/category-axis";
 
 /** The shortest chart worth fitting to the first screen (320px) plus the gap under it. */
 const MIN_CHART_PX = 332;
+
+function subscribePhone(onChange: () => void) {
+  const media = window.matchMedia(PHONE_MEDIA_QUERY);
+  media.addEventListener("change", onChange);
+  return () => media.removeEventListener("change", onChange);
+}
+
+function isPhone() {
+  return window.matchMedia(PHONE_MEDIA_QUERY).matches;
+}
+
+function notPhone() {
+  return false;
+}
 
 /**
  * The frame around an article's figure. "Expand" turns the same <dialog> modal, so the chart
@@ -15,6 +31,10 @@ export function ChartFrame({ label, children }: { label: string; children: React
   const dialogRef = useRef<HTMLDialogElement>(null);
   const buttonRef = useRef<HTMLButtonElement>(null);
   const [expanded, setExpanded] = useState(false);
+  const phone = useSyncExternalStore(subscribePhone, isPhone, notPhone);
+  // The charts narrow their label columns only while this figure fills a phone screen.
+  const narrow = expanded && phone;
+  const figure = useMemo(() => ({ narrow }), [narrow]);
 
   // In the expanded view, tell each chart box how far down the screen it starts, so that it can end
   // above the bottom edge. A box that starts too low for that keeps the CSS default and is scrolled to.
@@ -92,7 +112,7 @@ export function ChartFrame({ label, children }: { label: string; children: React
             {expanded ? "Close" : "Expand"}
           </button>
         </div>
-        {children}
+        <FigureContext.Provider value={figure}>{children}</FigureContext.Provider>
       </dialog>
     </div>
   );

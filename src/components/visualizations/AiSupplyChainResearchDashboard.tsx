@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { Bar, BarChart, CartesianGrid, Legend, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import { FORECAST, GROWTH, REGIONS, SOURCE_NOTE } from "@/data/ai-supply-chain-research-2026-data";
 
 type Panel = "forecast" | "regions" | "growth";
@@ -60,7 +61,7 @@ export function AiSupplyChainResearchDashboard() {
               <BarChart layout="vertical" data={REGIONS} margin={{ top: 8, right: 16, left: 0, bottom: 8 }}>
                 <CartesianGrid stroke="#e2e8f0" strokeDasharray="3 3" />
                 <XAxis type="number" tick={TICK} />
-                <YAxis type="category" dataKey="region" width={100} interval={0} tick={TICK} />
+                <CategoryYAxis type="category" dataKey="region" width={100} interval={0} tick={TICK} />
                 <Tooltip contentStyle={TOOLTIP} formatter={(v) => `$${v}B`} />
                 <Legend />
                 <Bar dataKey="2024" fill="#94a3b8" />
@@ -70,7 +71,7 @@ export function AiSupplyChainResearchDashboard() {
               <BarChart layout="vertical" data={GROWTH} margin={{ top: 8, right: 16, left: 0, bottom: 8 }}>
                 <CartesianGrid stroke="#e2e8f0" strokeDasharray="3 3" />
                 <XAxis type="number" tick={TICK} unit="%" />
-                <YAxis type="category" dataKey="segment" width={140} interval={0} tick={TICK} />
+                <CategoryYAxis type="category" dataKey="segment" width={140} interval={0} tick={TICK} />
                 <Tooltip contentStyle={TOOLTIP} formatter={(v) => [`${v}%`, "Forecast change"]} />
                 <Bar dataKey="pct" fill="#2563eb" radius={[0, 4, 4, 0]} />
               </BarChart>

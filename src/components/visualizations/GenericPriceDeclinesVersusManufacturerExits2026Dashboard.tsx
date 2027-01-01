@@ -1,25 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  Area,
-  Bar,
-  BarChart,
-  CartesianGrid,
-  Cell,
-  ComposedChart,
-  Legend,
-  Line,
-  Pie,
-  PieChart,
-  ResponsiveContainer,
-  Scatter,
-  ScatterChart,
-  Tooltip,
-  XAxis,
-  YAxis,
-  ZAxis,
-} from "recharts";
+import { Area, Bar, BarChart, CartesianGrid, Cell, ComposedChart, Legend, Line, Pie, PieChart, ResponsiveContainer, Scatter, ScatterChart, Tooltip, XAxis, YAxis, ZAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import {
   ANNUAL_TAPE,
   CLASS_ROWS,
@@ -362,7 +345,7 @@ export function GenericPriceDeclinesVersusManufacturerExits2026Dashboard() {
                 >
                   <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />
                   <XAxis type="number" tick={{ fontSize: 11 }} />
-                  <YAxis type="category" dataKey="shortLabel" width={110} tick={{ fontSize: 11 }} />
+                  <CategoryYAxis type="category" dataKey="shortLabel" width={110} tick={{ fontSize: 11 }} />
                   <Tooltip />
                   <Legend />
                   <Bar dataKey="priceDropPct" name="Price drop %" fill={COLORS.oral} />

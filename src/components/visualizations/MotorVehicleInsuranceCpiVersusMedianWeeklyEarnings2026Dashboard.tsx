@@ -1,25 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  Area,
-  Bar,
-  BarChart,
-  CartesianGrid,
-  Cell,
-  ComposedChart,
-  Legend,
-  Line,
-  LineChart,
-  ReferenceLine,
-  ResponsiveContainer,
-  Scatter,
-  ScatterChart,
-  Tooltip,
-  XAxis,
-  YAxis,
-  ZAxis,
-} from "recharts";
+import { Area, Bar, BarChart, CartesianGrid, Cell, ComposedChart, Legend, Line, LineChart, ReferenceLine, ResponsiveContainer, Scatter, ScatterChart, Tooltip, XAxis, YAxis, ZAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import {
   ANALYTICS,
   ANNUAL,
@@ -305,7 +288,7 @@ export function MotorVehicleInsuranceCpiVersusMedianWeeklyEarnings2026Dashboard(
             >
               <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />
               <XAxis type="number" tick={{ fontSize: 10 }} unit=" pp" />
-              <YAxis type="category" dataKey="year" tick={{ fontSize: 11 }} width={44} />
+              <CategoryYAxis type="category" dataKey="year" tick={{ fontSize: 11 }} width={44} />
               <Tooltip
                 formatter={(v) => [`${fmt(Number(v))} pp`, "Ins − wages"]}
                 contentStyle={{ fontSize: 12 }}
