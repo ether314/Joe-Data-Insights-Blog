@@ -13,16 +13,18 @@ const read = (file) => fs.readFileSync(path.join(root, file), "utf8");
 const ORIGIN = "http://article.test";
 const FIGURES = ["fig-1", "fig-2", "fig-3", "fig-4", "fig-5", "fig-6", "fig-7", "fig-8"];
 
-// The article links the stylesheets of a build; swap them for the site's own stylesheet, so marks
-// are painted in the dark theme's colors, the site fonts so text has its real width, and the site
+// The article links the stylesheets of a build; swap them for the site's chart color rules, so marks
+// are painted as the dark theme paints them, the site fonts so text has its real width, and the site
 // rules that keep the page narrow on a phone: the article's 20px gutters, the header links hidden
 // there, and the wrapping of long source links.
-const sheet = read("src/app/globals.css").replace(/^@import [^;]*;/gm, "");
+const colors = read("src/app/globals.css")
+  .match(/^(?::root|html \.tfig|:is\(\.site-viz-frame, \.tfig\))[^{}]*\{[^{}]*\}/gm)
+  .join("\n");
 const html = read("public/blog/ai-voice-video-music-price-vs-quality-2026.html")
   .replace(/<link[^>]*rel="stylesheet"[^>]*>/g, "")
   .replace(
     "</head>",
-    () => `<style>${sheet}${read("src/app/fonts.css")}body{font-family:var(--font-sans);margin:0;padding:0 20px}.sources-block a{word-break:break-all}.hidden{display:none}</style></head>`,
+    () => `<style>${colors}${read("src/app/fonts.css")}body{font-family:var(--font-sans);margin:0;padding:0 20px}.sources-block a{word-break:break-all}.hidden{display:none}</style></head>`,
   );
 
 async function open(browser, width, options = {}) {
@@ -121,6 +123,7 @@ function audit(id) {
             problems.add(`${name}: the line to ${n.textContent} is too faint (${stroke} on ${card}, gridlines ${grid})`);
           }
           const [x1, y1, x2, y2] = ["x1", "y1", "x2", "y2"].map((a) => line[a].baseVal.value);
+          if (Math.hypot(x2 - x1, y2 - y1) < 5.9) problems.add(`${name}: the line to ${n.textContent} is too short to see`);
           if (Math.hypot(x1 - own.x, y1 - own.y) > 9) problems.add(`${name}: the line to ${n.textContent} misses its dot`);
           if (Math.hypot(Math.max(b.x - x2, 0, x2 - b.x - b.width), Math.max(b.y - y2, 0, y2 - b.y - b.height)) > 3) {
             problems.add(`${name}: the line from its dot stops short of number ${n.textContent}`);
@@ -161,7 +164,7 @@ test("chart text is readable at phone widths in every figure and control state",
     );
     // Without the dark theme the line colors below would be judged against the wrong card.
     const card = await page.evaluate(() => getComputedStyle(document.querySelector("#fig-1 .xplot svg rect")).fill);
-    assert.notEqual(card, "rgb(255, 255, 255)", "the site stylesheet paints the chart card");
+    assert.notEqual(card, "rgb(255, 255, 255)", "the site color rules paint the chart card");
     for (const id of FIGURES) {
       const result = await page.evaluate(audit, id);
       assert.ok(result.states >= 4, `${id} has controls to walk, found ${result.states} states`);

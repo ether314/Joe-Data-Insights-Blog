@@ -325,7 +325,7 @@
             var link = null;
             if (linked) {
               var ex = Math.max(x0, Math.min(p.px, x1)), ey = Math.max(y0, Math.min(p.py, y1)), len = Math.sqrt((ex - p.px) * (ex - p.px) + (ey - p.py) * (ey - p.py)), r = p.fr ? 8.5 : p.tied ? 5.5 : 4;
-              if (len < r + 3) return false;
+              if (len < r + 6) return false; // a shorter stub does not read as a line
               link = [p.px + (ex - p.px) * r / len, p.py + (ey - p.py) * r / len, ex, ey];
               if (boxes.some(function (b) { return along(link, inside(b)); })) return false;
               // the line must not run through another dot (one drawn on top of this dot cannot be avoided)
