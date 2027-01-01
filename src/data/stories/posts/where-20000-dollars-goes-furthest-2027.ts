@@ -31,7 +31,7 @@ ${CITIES.map((c) => `| ${place(c)} | ${dollars(c.rent)} | ${dollars(c.beforeRent
 
 ${place(island)} has the most money before rent of the twelve, ${dollars(island.beforeRent)}, but its rent of ${dollars(island.rent)} a month pushes it to ${dollars(island.left)} after rent. ${place(cumberland)} is hurt mostly by having less to start with: ${dollars(cumberland.beforeRent)} before rent.
 
-Big metros are much harder. In the wider 51-state screen, Hawaii's cheapest metro and Washington, DC came out thousands of dollars short.
+Big metros are much harder. In the wider 51-state screen, Washington, DC came out thousands of dollars short, and Hawaii's cheapest metro came out short too.
 
 ## What went into it
 

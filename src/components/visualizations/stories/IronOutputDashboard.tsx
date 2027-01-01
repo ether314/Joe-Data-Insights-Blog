@@ -14,7 +14,7 @@ const REGIONS = [
 ];
 
 const tons = (v: number) =>
-  v >= 1e9 ? `${(v / 1e9).toFixed(2)} billion t` : v >= 1e6 ? `${(v / 1e6).toFixed(1)} million t` : `${Math.round(v / 1000).toLocaleString("en-US")},000 t`;
+  v >= 1e9 ? `${(v / 1e9).toFixed(2)} billion t` : v >= 1e6 ? `${(v / 1e6).toFixed(1)} million t` : `${(Math.round(v / 100) * 100).toLocaleString("en-US")} t`;
 
 // A log scale from 10,000 tons, so the ancient centuries stay visible next to today's.
 const scale = (v: number) => Math.log10(v / 10_000);
