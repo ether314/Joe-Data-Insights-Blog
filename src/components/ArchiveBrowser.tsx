@@ -1,6 +1,6 @@
 "use client";
 
-import { Suspense, useState, type CSSProperties } from "react";
+import { Suspense, useLayoutEffect, useState, type CSSProperties } from "react";
 import { useSearchParams } from "next/navigation";
 import Link from "@/components/Link";
 import { DeskBanner } from "@/components/DeskBanner";
@@ -31,27 +31,11 @@ interface ArchiveBrowserProps {
 
 /*
  * The filter lives in the address, so a filtered view can be shared and is still
- * there after Back. The static page is built unfiltered: the fallback below.
+ * there after Back. The static page is built unfiltered and hydrates as built:
+ * only AddressReader suspends on the address, so no card is drawn a second time.
  */
-export function ArchiveBrowser(props: ArchiveBrowserProps) {
-  return (
-    <Suspense fallback={<ArchiveView {...props} search="" />}>
-      <AddressedView {...props} />
-    </Suspense>
-  );
-}
-
-function AddressedView(props: ArchiveBrowserProps) {
-  return <ArchiveView {...props} search={useSearchParams().toString()} />;
-}
-
-function ArchiveView({
-  posts,
-  summary,
-  desk,
-  pageSize = posts.length,
-  search,
-}: ArchiveBrowserProps & { search: string }) {
+export function ArchiveBrowser({ posts, summary, desk, pageSize = posts.length }: ArchiveBrowserProps) {
+  const [search, setSearch] = useState("");
   const query = parseArchiveQuery(search, summary.months);
   const filter: ArchiveFilter = { desk: desk ?? query.desk, month: query.month };
   const key = archiveQuery(filter);
@@ -79,6 +63,10 @@ function ArchiveView({
 
   return (
     <div className="w-full" style={{ "--desk": color } as CSSProperties}>
+      <Suspense fallback={null}>
+        <AddressReader onRead={setSearch} />
+      </Suspense>
+
       <DeskBanner
         color={color}
         eyebrow={desk ? "Research desk" : "Publication archive"}
@@ -167,4 +155,12 @@ function ArchiveView({
       </div>
     </div>
   );
+}
+
+/** Reports the address's query. Draws nothing. */
+function AddressReader({ onRead }: { onRead: (search: string) => void }) {
+  const search = useSearchParams().toString();
+  // Before paint, so a filtered view does not show the whole archive first.
+  useLayoutEffect(() => onRead(search), [search, onRead]);
+  return null;
 }

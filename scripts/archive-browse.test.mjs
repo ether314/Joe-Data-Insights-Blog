@@ -197,6 +197,22 @@ test("a desk page has its color, every story, desk links and its own timeline", 
   await page.close();
 });
 
+test("the cards in the built page stay when its scripts start", async () => {
+  for (const route of ["/blog", "/category/energy"]) {
+    const page = await browser.newPage();
+    await page.route("**/*", (r) => (r.request().url().startsWith(site.url) ? r.continue() : r.abort()));
+    // Holds on to the first card the HTML parser puts in the page.
+    await page.addInitScript(() => {
+      new MutationObserver(() => {
+        window.firstCard ??= document.querySelector(".archive-grid a");
+      }).observe(document, { childList: true, subtree: true });
+    });
+    await page.goto(`${site.url}${route}`, { waitUntil: "networkidle" });
+    assert.equal(await page.evaluate(() => window.firstCard?.isConnected), true, `${route} redrew its cards`);
+    await page.close();
+  }
+});
+
 test("the grid is dense, and nothing scrolls sideways", async () => {
   for (const [width, columns] of [[1440, 6], [1024, 4], [768, 3], [390, 2]]) {
     for (const route of ["/blog", "/category/transport-and-logistics", "/categories"]) {
