@@ -43,14 +43,15 @@ jobs:
         continue-on-error: true
         run: npm run lint
 
-      - name: Test headline override checks
-        run: node --test scripts/thumbs/overrides.test.mjs
-
       - name: Build
         run: npm run build
 
       - name: Check built site
         run: node scripts/check-built-site.mjs
+
+      # Some of these read out/ or start Chromium, so they run after the build. Node expands the quoted glob.
+      - name: Run the node tests in scripts/
+        run: node --test "scripts/**/*.test.mjs"
 
       - name: Check cost strings
         run: npx --yes tsx@4 scripts/test-all-costs.ts

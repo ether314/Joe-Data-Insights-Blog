@@ -7,7 +7,7 @@
  */
 import assert from "node:assert/strict";
 import test from "node:test";
-import { MAX_RESULTS, filterPosts } from "../src/lib/search-rank";
+import { MAX_RESULTS, filterPosts } from "../src/lib/search-rank.ts";
 
 // Records in the order getPostSearchIndex returns them: newest first.
 function post(slug, title, extra = {}) {
