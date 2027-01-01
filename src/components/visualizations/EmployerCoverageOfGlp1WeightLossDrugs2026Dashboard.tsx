@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { Bar, BarChart, CartesianGrid, Legend, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import { BY_SIZE, IMPACT, SOURCE_NOTE, TREND } from "@/data/employer-coverage-of-glp-1-weight-loss-drugs-2026-data";
 
 type Panel = {
@@ -68,7 +69,7 @@ export function EmployerCoverageOfGlp1WeightLossDrugs2026Dashboard() {
                   <XAxis dataKey={current.category} tick={TICK} minTickGap={8} />
                 )}
                 {current.kind === "hbar" ? (
-                  <YAxis type="category" dataKey={current.category} width={120} interval={0} tick={TICK} />
+                  <CategoryYAxis type="category" dataKey={current.category} width={120} interval={0} tick={TICK} />
                 ) : (
                   <YAxis tick={TICK} unit={current.unit} />
                 )}

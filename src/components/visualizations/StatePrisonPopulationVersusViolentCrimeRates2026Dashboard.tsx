@@ -1,23 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  Bar,
-  BarChart,
-  CartesianGrid,
-  Cell,
-  ComposedChart,
-  Legend,
-  Line,
-  ReferenceLine,
-  ResponsiveContainer,
-  Scatter,
-  ScatterChart,
-  Tooltip,
-  XAxis,
-  YAxis,
-  ZAxis,
-} from "recharts";
+import { Bar, BarChart, CartesianGrid, Cell, ComposedChart, Legend, Line, ReferenceLine, ResponsiveContainer, Scatter, ScatterChart, Tooltip, XAxis, YAxis, ZAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import {
   ANALYTICS,
   HEADLINE,
@@ -344,7 +329,7 @@ export function StatePrisonPopulationVersusViolentCrimeRates2026Dashboard() {
               <BarChart data={pathBars} layout="vertical" margin={{ top: 8, right: 24, left: 8, bottom: 8 }}>
                 <CartesianGrid stroke={COLORS.grid} strokeDasharray="3 3" />
                 <XAxis type="number" tick={{ fontSize: 11 }} allowDecimals={false} />
-                <YAxis type="category" dataKey="short" width={140} tick={{ fontSize: 10 }} />
+                <CategoryYAxis type="category" dataKey="short" width={140} tick={{ fontSize: 10 }} />
                 <Tooltip formatter={(v) => [`${Number(v)} states`, "Count"]} />
                 <Bar dataKey="count" name="States" radius={[0, 4, 4, 0]}>
                   {pathBars.map((p) => (

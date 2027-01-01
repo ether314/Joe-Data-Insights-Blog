@@ -1,22 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  Area,
-  Bar,
-  BarChart,
-  CartesianGrid,
-  Cell,
-  ComposedChart,
-  Legend,
-  Line,
-  ResponsiveContainer,
-  Scatter,
-  ScatterChart,
-  XAxis,
-  YAxis,
-  ZAxis,
-} from "recharts";
+import { Area, Bar, BarChart, CartesianGrid, Cell, ComposedChart, Legend, Line, ResponsiveContainer, Scatter, ScatterChart, XAxis, YAxis, ZAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import { Tooltip } from "@/components/charts/SortedTooltip";
 import {
   ANNUAL,
@@ -519,7 +505,7 @@ export function CreditCardInterestRatesVersusNewAccountOpenings2026Dashboard() {
                     tick={{ fontSize: 11, fill: SLATE }}
                     tickFormatter={(v) => `${v}%`}
                   />
-                  <YAxis
+                  <CategoryYAxis
                     type="category"
                     dataKey="label"
                     width={120}
@@ -560,7 +546,7 @@ export function CreditCardInterestRatesVersusNewAccountOpenings2026Dashboard() {
                     tick={{ fontSize: 11, fill: SLATE }}
                     tickFormatter={(v) => `${v}M`}
                   />
-                  <YAxis
+                  <CategoryYAxis
                     type="category"
                     dataKey="label"
                     width={120}

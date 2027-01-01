@@ -1,24 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  Area,
-  Bar,
-  BarChart,
-  CartesianGrid,
-  Cell,
-  ComposedChart,
-  Legend,
-  Line,
-  ReferenceLine,
-  ResponsiveContainer,
-  Scatter,
-  ScatterChart,
-  Tooltip,
-  XAxis,
-  YAxis,
-  ZAxis,
-} from "recharts";
+import { Area, Bar, BarChart, CartesianGrid, Cell, ComposedChart, Legend, Line, ReferenceLine, ResponsiveContainer, Scatter, ScatterChart, Tooltip, XAxis, YAxis, ZAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import {
   ANALYTICS,
   BACKLOG_SHARE,
@@ -378,7 +362,7 @@ export function SsaOdarPendingHearingsVersusAverageWaitMonths2026Dashboard() {
                   tick={{ fontSize: 11 }}
                   tickFormatter={(v) => `${v}`}
                 />
-                <YAxis type="category" dataKey="label" width={100} tick={{ fontSize: 11 }} />
+                <CategoryYAxis type="category" dataKey="label" width={100} tick={{ fontSize: 11 }} />
                 <Tooltip
                   formatter={(value, name) => {
                     const n = typeof value === "number" ? value : Number(value);

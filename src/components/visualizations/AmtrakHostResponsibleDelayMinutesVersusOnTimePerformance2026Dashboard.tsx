@@ -1,24 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  Bar,
-  BarChart,
-  CartesianGrid,
-  Cell,
-  ComposedChart,
-  Legend,
-  Line,
-  Pie,
-  PieChart,
-  ResponsiveContainer,
-  Scatter,
-  ScatterChart,
-  XAxis,
-  YAxis,
-  ZAxis,
-  ReferenceLine,
-} from "recharts";
+import { Bar, BarChart, CartesianGrid, Cell, ComposedChart, Legend, Line, Pie, PieChart, ResponsiveContainer, Scatter, ScatterChart, XAxis, YAxis, ZAxis, ReferenceLine } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import { Tooltip } from "@/components/charts/SortedTooltip";
 import {
   DETAIL_TABLE,
@@ -364,7 +348,7 @@ export function AmtrakHostResponsibleDelayMinutesVersusOnTimePerformance2026Dash
             >
               <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />
               <XAxis type="number" tick={{ fontSize: 11 }} />
-              <YAxis
+              <CategoryYAxis
                 type="category"
                 dataKey="name"
                 width={110}

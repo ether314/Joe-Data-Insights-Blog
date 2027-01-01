@@ -1,23 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  Bar,
-  BarChart,
-  CartesianGrid,
-  Cell,
-  ComposedChart,
-  Legend,
-  Line,
-  ReferenceLine,
-  ResponsiveContainer,
-  Scatter,
-  ScatterChart,
-  Tooltip,
-  XAxis,
-  YAxis,
-  ZAxis,
-} from "recharts";
+import { Bar, BarChart, CartesianGrid, Cell, ComposedChart, Legend, Line, ReferenceLine, ResponsiveContainer, Scatter, ScatterChart, Tooltip, XAxis, YAxis, ZAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import {
   ANALYTICS,
   FED_PULSE,
@@ -289,7 +274,7 @@ export function CashRentsVersusLandPricesByState2026Dashboard() {
                   tick={{ fontSize: 11 }}
                   tickFormatter={(v) => `${v} pp`}
                 />
-                <YAxis
+                <CategoryYAxis
                   type="category"
                   dataKey="abbr"
                   width={36}
@@ -408,7 +393,7 @@ export function CashRentsVersusLandPricesByState2026Dashboard() {
                   tickFormatter={(v) => `${v}%`}
                   domain={[0, 4.2]}
                 />
-                <YAxis
+                <CategoryYAxis
                   type="category"
                   dataKey="region"
                   width={110}

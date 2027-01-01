@@ -1,7 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import { Bar, BarChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
+import { Bar, BarChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import {
   CREDIT,
   OUTLAYS,
@@ -63,7 +64,7 @@ export function FiscalPlumbingResearchDashboard() {
             >
               <CartesianGrid stroke="#e2e8f0" strokeDasharray="3 3" />
               <XAxis type="number" tick={TICK} />
-              <YAxis type="category" dataKey="name" width={130} interval={0} tick={TICK} />
+              <CategoryYAxis type="category" dataKey="name" width={130} interval={0} tick={TICK} />
               <Tooltip contentStyle={TOOLTIP} formatter={(v) => [`$${v}${unit}`, "Amount"]} />
               <Bar dataKey={panel === "credit" ? "trillions" : "billions"} fill="#2563eb" radius={[0, 4, 4, 0]} />
             </BarChart>

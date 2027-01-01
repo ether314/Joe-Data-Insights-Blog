@@ -1,22 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  Bar,
-  BarChart,
-  CartesianGrid,
-  Cell,
-  ComposedChart,
-  Legend,
-  Line,
-  ReferenceLine,
-  ResponsiveContainer,
-  Scatter,
-  ScatterChart,
-  XAxis,
-  YAxis,
-  ZAxis,
-} from "recharts";
+import { Bar, BarChart, CartesianGrid, Cell, ComposedChart, Legend, Line, ReferenceLine, ResponsiveContainer, Scatter, ScatterChart, XAxis, YAxis, ZAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import { Tooltip } from "@/components/charts/SortedTooltip";
 import {
   HEADLINE,
@@ -348,7 +334,7 @@ export function RegisteredApprenticeshipsVsTradesRetirements2026Dashboard() {
                     tick={{ fill: SLATE, fontSize: 11 }}
                     domain={[0, "auto"]}
                   />
-                  <YAxis
+                  <CategoryYAxis
                     type="category"
                     dataKey="abbr"
                     width={36}
@@ -399,7 +385,7 @@ export function RegisteredApprenticeshipsVsTradesRetirements2026Dashboard() {
                 >
                   <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" horizontal={false} />
                   <XAxis type="number" tick={{ fill: SLATE, fontSize: 11 }} />
-                  <YAxis
+                  <CategoryYAxis
                     type="category"
                     dataKey="abbr"
                     width={36}

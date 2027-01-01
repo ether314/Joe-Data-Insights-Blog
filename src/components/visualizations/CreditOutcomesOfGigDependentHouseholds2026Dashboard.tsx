@@ -1,22 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  Area,
-  Bar,
-  BarChart,
-  CartesianGrid,
-  Cell,
-  ComposedChart,
-  Legend,
-  Line,
-  ResponsiveContainer,
-  Scatter,
-  ScatterChart,
-  XAxis,
-  YAxis,
-  ZAxis,
-} from "recharts";
+import { Area, Bar, BarChart, CartesianGrid, Cell, ComposedChart, Legend, Line, ResponsiveContainer, Scatter, ScatterChart, XAxis, YAxis, ZAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import { Tooltip } from "@/components/charts/SortedTooltip";
 import {
   BUFFER_VINTAGE,
@@ -437,7 +423,7 @@ export function CreditOutcomesOfGigDependentHouseholds2026Dashboard() {
                   tick={{ fill: SLATE, fontSize: 12 }}
                   unit="%"
                 />
-                <YAxis
+                <CategoryYAxis
                   type="category"
                   dataKey="band"
                   width={100}

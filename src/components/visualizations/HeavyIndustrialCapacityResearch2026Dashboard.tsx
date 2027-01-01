@@ -1,18 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import {
-  Area,
-  AreaChart,
-  Bar,
-  BarChart,
-  CartesianGrid,
-  Legend,
-  ResponsiveContainer,
-  Tooltip,
-  XAxis,
-  YAxis,
-} from "recharts";
+import { Area, AreaChart, Bar, BarChart, CartesianGrid, Legend, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import {
   BUILD_OWN,
   SHIP_HISTORY,
@@ -95,7 +85,7 @@ export function HeavyIndustrialCapacityResearch2026Dashboard() {
               <BarChart layout="vertical" data={STEEL} margin={{ top: 8, right: 24, left: 0, bottom: 8 }}>
                 <CartesianGrid stroke="#e2e8f0" strokeDasharray="3 3" />
                 <XAxis type="number" tick={TICK} />
-                <YAxis type="category" dataKey="country" width={96} interval={0} tick={TICK} />
+                <CategoryYAxis type="category" dataKey="country" width={96} interval={0} tick={TICK} />
                 <Tooltip contentStyle={TOOLTIP} formatter={(v) => [`${v} Mt`, "Output"]} />
                 <Bar dataKey="mt" fill="#475569" radius={[0, 4, 4, 0]} />
               </BarChart>

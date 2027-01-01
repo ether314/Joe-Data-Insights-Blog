@@ -1,23 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  Area,
-  Bar,
-  BarChart,
-  CartesianGrid,
-  Cell,
-  ComposedChart,
-  Legend,
-  Line,
-  LineChart,
-  ResponsiveContainer,
-  Scatter,
-  ScatterChart,
-  XAxis,
-  YAxis,
-  ZAxis,
-} from "recharts";
+import { Area, Bar, BarChart, CartesianGrid, Cell, ComposedChart, Legend, Line, LineChart, ResponsiveContainer, Scatter, ScatterChart, XAxis, YAxis, ZAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import { Tooltip } from "@/components/charts/SortedTooltip";
 import {
   COUNTRY_PANEL,
@@ -355,7 +340,7 @@ export function GlobalRoadDeathsVsVehicleStock2026Dashboard() {
               >
                 <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" horizontal={false} />
                 <XAxis type="number" tick={{ fontSize: 11 }} />
-                <YAxis
+                <CategoryYAxis
                   type="category"
                   dataKey="short"
                   width={88}
@@ -552,7 +537,7 @@ export function GlobalRoadDeathsVsVehicleStock2026Dashboard() {
                 >
                   <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" horizontal={false} />
                   <XAxis type="number" tick={{ fontSize: 11 }} unit="%" />
-                  <YAxis type="category" dataKey="user" width={110} tick={{ fontSize: 10 }} />
+                  <CategoryYAxis type="category" dataKey="user" width={110} tick={{ fontSize: 10 }} />
                   <Tooltip formatter={(v) => [`${fmtRate(Number(v), 0)}%`, "Share"]} />
                   <Bar dataKey="sharePct2021" fill={NAVY} radius={[0, 4, 4, 0]} />
                 </BarChart>

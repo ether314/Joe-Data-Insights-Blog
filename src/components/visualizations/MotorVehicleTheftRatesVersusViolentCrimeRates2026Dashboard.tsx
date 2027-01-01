@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { Bar, BarChart, CartesianGrid, Legend, Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import { NATIONAL, SOURCE_NOTE, STATES } from "@/data/motor-vehicle-theft-rates-versus-violent-crime-rates-2026-data";
 
 type Panel = {
@@ -78,7 +79,7 @@ export function MotorVehicleTheftRatesVersusViolentCrimeRates2026Dashboard() {
                   <XAxis dataKey={current.category} tick={TICK} minTickGap={8} />
                 )}
                 {current.kind === "hbar" ? (
-                  <YAxis type="category" dataKey={current.category} width={120} interval={0} tick={TICK} />
+                  <CategoryYAxis type="category" dataKey={current.category} width={120} interval={0} tick={TICK} />
                 ) : (
                   <YAxis tick={TICK} unit={current.unit} />
                 )}

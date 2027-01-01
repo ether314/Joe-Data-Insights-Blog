@@ -1,25 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  Area,
-  AreaChart,
-  Bar,
-  BarChart,
-  CartesianGrid,
-  Cell,
-  ComposedChart,
-  Legend,
-  Line,
-  ReferenceLine,
-  ResponsiveContainer,
-  Scatter,
-  ScatterChart,
-  Tooltip,
-  XAxis,
-  YAxis,
-  ZAxis,
-} from "recharts";
+import { Area, AreaChart, Bar, BarChart, CartesianGrid, Cell, ComposedChart, Legend, Line, ReferenceLine, ResponsiveContainer, Scatter, ScatterChart, Tooltip, XAxis, YAxis, ZAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import {
   ANNUAL,
   HEADLINE,
@@ -332,7 +315,7 @@ export function StreamingVideoCpiVersusCableAndSatelliteTvCpi2026Dashboard() {
             <BarChart data={bundleBars} layout="vertical" margin={{ top: 8, right: 24, left: 8, bottom: 4 }}>
               <CartesianGrid strokeDasharray="3 3" stroke="#1e293b" />
               <XAxis type="number" tick={{ fill: "#94a3b8", fontSize: 10 }} unit="%" />
-              <YAxis type="category" dataKey="label" width={110} tick={{ fill: "#cbd5e1", fontSize: 11 }} />
+              <CategoryYAxis type="category" dataKey="label" width={110} tick={{ fill: "#cbd5e1", fontSize: 11 }} />
               <Tooltip
                 contentStyle={{ background: "#0f172a", border: "1px solid #334155", fontSize: 12 }}
                 formatter={(v) => `${fmt(Number(v))}% since 2019`}

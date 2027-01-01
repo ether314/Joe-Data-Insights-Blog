@@ -1,25 +1,8 @@
 ﻿"use client";
 
 import { useMemo, useState } from "react";
-import {
-  Area,
-  Bar,
-  BarChart,
-  CartesianGrid,
-  Cell,
-  ComposedChart,
-  Legend,
-  Line,
-  Pie,
-  PieChart,
-  ResponsiveContainer,
-  Scatter,
-  ScatterChart,
-  Tooltip,
-  XAxis,
-  YAxis,
-  ZAxis,
-} from "recharts";
+import { Area, Bar, BarChart, CartesianGrid, Cell, ComposedChart, Legend, Line, Pie, PieChart, ResponsiveContainer, Scatter, ScatterChart, Tooltip, XAxis, YAxis, ZAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import {
   ARRANGEMENT_MIX,
   CORRIDORS,
@@ -352,7 +335,7 @@ export function InstantDomesticRailsVsSwiftForRetail2026Dashboard() {
               >
                 <CartesianGrid stroke={C.grid} strokeDasharray="3 3" />
                 <XAxis type="number" tick={{ fontSize: 11 }} />
-                <YAxis
+                <CategoryYAxis
                   type="category"
                   dataKey="short"
                   width={128}
@@ -540,7 +523,7 @@ export function InstantDomesticRailsVsSwiftForRetail2026Dashboard() {
                 <BarChart data={arrangement} layout="vertical">
                   <CartesianGrid stroke={C.grid} strokeDasharray="3 3" />
                   <XAxis type="number" tick={{ fontSize: 11 }} />
-                  <YAxis
+                  <CategoryYAxis
                     type="category"
                     dataKey="name"
                     width={140}

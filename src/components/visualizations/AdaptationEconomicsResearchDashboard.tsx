@@ -1,17 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import {
-  Bar,
-  BarChart,
-  CartesianGrid,
-  Cell,
-  Legend,
-  ResponsiveContainer,
-  Tooltip,
-  XAxis,
-  YAxis,
-} from "recharts";
+import { Bar, BarChart, CartesianGrid, Cell, Legend, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import {
   BY_SOURCE,
   COVERAGE,
@@ -80,7 +71,7 @@ export function AdaptationEconomicsResearchDashboard() {
               <BarChart layout="vertical" data={NEED_VS_FLOWS} margin={{ top: 8, right: 24, left: 0, bottom: 8 }}>
                 <CartesianGrid stroke="#e2e8f0" strokeDasharray="3 3" />
                 <XAxis type="number" tick={TICK} />
-                <YAxis type="category" dataKey="name" width={130} interval={0} tick={TICK} />
+                <CategoryYAxis type="category" dataKey="name" width={130} interval={0} tick={TICK} />
                 <Tooltip contentStyle={TOOLTIP} formatter={(v) => [`$${v}B`, "A year"]} />
                 <Bar dataKey="billions" radius={[0, 4, 4, 0]}>
                   {NEED_VS_FLOWS.map((d) => (
@@ -92,7 +83,7 @@ export function AdaptationEconomicsResearchDashboard() {
               <BarChart layout="vertical" data={COVERAGE} margin={{ top: 8, right: 24, left: 0, bottom: 8 }}>
                 <CartesianGrid stroke="#e2e8f0" strokeDasharray="3 3" />
                 <XAxis type="number" tick={TICK} unit="%" />
-                <YAxis type="category" dataKey="region" width={130} interval={0} tick={TICK} />
+                <CategoryYAxis type="category" dataKey="region" width={130} interval={0} tick={TICK} />
                 <Tooltip
                   contentStyle={TOOLTIP}
                   formatter={(_v, _n, item) => [(item?.payload as { label: string }).label, "Covered"]}

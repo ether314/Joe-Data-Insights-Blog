@@ -1,25 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  Area,
-  Bar,
-  BarChart,
-  CartesianGrid,
-  Cell,
-  ComposedChart,
-  Legend,
-  Line,
-  Pie,
-  PieChart,
-  ResponsiveContainer,
-  Scatter,
-  ScatterChart,
-  Tooltip,
-  XAxis,
-  YAxis,
-  ZAxis,
-} from "recharts";
+import { Area, Bar, BarChart, CartesianGrid, Cell, ComposedChart, Legend, Line, Pie, PieChart, ResponsiveContainer, Scatter, ScatterChart, Tooltip, XAxis, YAxis, ZAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import {
   ANALYTICS,
   HEADLINE,
@@ -326,7 +309,7 @@ export function StrandedSpentFuelAtShutdownReactorSites2026Dashboard() {
             >
               <CartesianGrid stroke={COLORS.grid} strokeDasharray="3 3" />
               <XAxis type="number" tick={{ fontSize: 11 }} />
-              <YAxis
+              <CategoryYAxis
                 type="category"
                 dataKey="name"
                 width={110}

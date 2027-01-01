@@ -1,17 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import {
-  Bar,
-  BarChart,
-  CartesianGrid,
-  Legend,
-  ReferenceLine,
-  ResponsiveContainer,
-  Tooltip,
-  XAxis,
-  YAxis,
-} from "recharts";
+import { Bar, BarChart, CartesianGrid, Legend, ReferenceLine, ResponsiveContainer, Tooltip, XAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import { SOURCE_NOTE, SYSTEMS } from "@/data/energy-systems-research-2026-data";
 
 type Panel = "mix" | "power" | "imports";
@@ -82,7 +73,7 @@ export function EnergySystemsResearchDashboard() {
                 domain={panel === "imports" ? ["auto", "auto"] : [0, 100]}
                 allowDataOverflow={panel === "mix"}
               />
-              <YAxis type="category" dataKey="name" width={96} interval={0} tick={TICK} />
+              <CategoryYAxis type="category" dataKey="name" width={96} interval={0} tick={TICK} />
               <Tooltip contentStyle={TOOLTIP} formatter={(v) => `${v}%`} />
               {panel !== "imports" && <Legend />}
               {panel === "mix" &&

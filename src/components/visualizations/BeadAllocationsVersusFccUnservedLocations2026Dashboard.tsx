@@ -1,20 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  Bar,
-  BarChart,
-  CartesianGrid,
-  Cell,
-  Legend,
-  ResponsiveContainer,
-  Scatter,
-  ScatterChart,
-  Tooltip,
-  XAxis,
-  YAxis,
-  ZAxis,
-} from "recharts";
+import { Bar, BarChart, CartesianGrid, Cell, Legend, ResponsiveContainer, Scatter, ScatterChart, Tooltip, XAxis, YAxis, ZAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import {
   FORMULA,
   HEADLINE,
@@ -296,7 +284,7 @@ export function BeadAllocationsVersusFccUnservedLocations2026Dashboard() {
                   tick={{ fontSize: 11 }}
                   tickFormatter={(v) => `$${v}K`}
                 />
-                <YAxis
+                <CategoryYAxis
                   type="category"
                   dataKey="label"
                   width={36}

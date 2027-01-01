@@ -1,23 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  Area,
-  Bar,
-  BarChart,
-  CartesianGrid,
-  Cell,
-  ComposedChart,
-  Legend,
-  Line,
-  ReferenceLine,
-  ResponsiveContainer,
-  Scatter,
-  ScatterChart,
-  XAxis,
-  YAxis,
-  ZAxis,
-} from "recharts";
+import { Area, Bar, BarChart, CartesianGrid, Cell, ComposedChart, Legend, Line, ReferenceLine, ResponsiveContainer, Scatter, ScatterChart, XAxis, YAxis, ZAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import { Tooltip } from "@/components/charts/SortedTooltip";
 import {
   BEST_FUNDED,
@@ -350,7 +335,7 @@ export function UsStatePensionFundedRatios2026Dashboard() {
                     tick={{ fontSize: 11, fill: SLATE }}
                     tickFormatter={(v) => `$${v}B`}
                   />
-                  <YAxis
+                  <CategoryYAxis
                     type="category"
                     dataKey="label"
                     width={88}
@@ -444,7 +429,7 @@ export function UsStatePensionFundedRatios2026Dashboard() {
                       sortMetric === "funded" ? `${v}%` : `$${v}B`
                     }
                   />
-                  <YAxis
+                  <CategoryYAxis
                     type="category"
                     dataKey="short"
                     width={80}

@@ -1,23 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  Area,
-  Bar,
-  BarChart,
-  CartesianGrid,
-  Cell,
-  ComposedChart,
-  Legend,
-  Line,
-  ReferenceLine,
-  ResponsiveContainer,
-  Scatter,
-  ScatterChart,
-  XAxis,
-  YAxis,
-  ZAxis,
-} from "recharts";
+import { Area, Bar, BarChart, CartesianGrid, Cell, ComposedChart, Legend, Line, ReferenceLine, ResponsiveContainer, Scatter, ScatterChart, XAxis, YAxis, ZAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import { Tooltip } from "@/components/charts/SortedTooltip";
 import {
   ERA_SNAPSHOTS,
@@ -403,7 +388,7 @@ export function CreditCard90DayDelinquencyVersusRevolvingBalances2026Dashboard()
                     tickFormatter={(v) => `${v}%`}
                     domain={[0, 8]}
                   />
-                  <YAxis
+                  <CategoryYAxis
                     type="category"
                     dataKey="short"
                     tick={{ fill: MUTED, fontSize: 12 }}

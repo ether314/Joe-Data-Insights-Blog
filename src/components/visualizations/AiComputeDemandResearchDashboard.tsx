@@ -1,18 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import {
-  Area,
-  AreaChart,
-  Bar,
-  BarChart,
-  CartesianGrid,
-  Legend,
-  ResponsiveContainer,
-  Tooltip,
-  XAxis,
-  YAxis,
-} from "recharts";
+import { Area, AreaChart, Bar, BarChart, CartesianGrid, Legend, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import {
   HEADLINE,
   HISTORY,
@@ -92,7 +82,7 @@ export function AiComputeDemandResearchDashboard() {
               >
                 <CartesianGrid stroke="#e2e8f0" strokeDasharray="3 3" />
                 <XAxis type="number" tick={TICK} unit="%" />
-                <YAxis type="category" dataKey="name" width={112} interval={0} tick={TICK} />
+                <CategoryYAxis type="category" dataKey="name" width={112} interval={0} tick={TICK} />
                 <Tooltip contentStyle={TOOLTIP} formatter={(v) => [`${v}%`, "Share"]} />
                 <Bar dataKey="share" fill="#2563eb" radius={[0, 4, 4, 0]} />
               </BarChart>

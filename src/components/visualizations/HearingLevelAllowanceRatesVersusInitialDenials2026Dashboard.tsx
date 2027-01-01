@@ -1,24 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  Area,
-  Bar,
-  BarChart,
-  CartesianGrid,
-  Cell,
-  ComposedChart,
-  Legend,
-  Line,
-  ReferenceLine,
-  ResponsiveContainer,
-  Scatter,
-  ScatterChart,
-  Tooltip,
-  XAxis,
-  YAxis,
-  ZAxis,
-} from "recharts";
+import { Area, Bar, BarChart, CartesianGrid, Cell, ComposedChart, Legend, Line, ReferenceLine, ResponsiveContainer, Scatter, ScatterChart, Tooltip, XAxis, YAxis, ZAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import {
   ANALYTICS,
   COHORT_GAP,
@@ -323,7 +307,7 @@ export function HearingLevelAllowanceRatesVersusInitialDenials2026Dashboard() {
             >
               <CartesianGrid stroke={COLORS.grid} strokeDasharray="3 3" />
               <XAxis type="number" domain={[0, 70]} tick={{ fontSize: 11 }} tickFormatter={(v) => `${v}%`} />
-              <YAxis type="category" dataKey="shortLabel" width={72} tick={{ fontSize: 12 }} />
+              <CategoryYAxis type="category" dataKey="shortLabel" width={72} tick={{ fontSize: 12 }} />
               <Tooltip formatter={(v) => [fmtPct(Number(v)), "Allowance rate"]} />
               <Bar dataKey="ratePct" name="FY2024 rate" radius={[0, 4, 4, 0]}>
                 {STAGE_LADDER_FY2024.map((r) => (
@@ -352,7 +336,7 @@ export function HearingLevelAllowanceRatesVersusInitialDenials2026Dashboard() {
             >
               <CartesianGrid stroke={COLORS.grid} strokeDasharray="3 3" />
               <XAxis type="number" domain={[0, 50]} tick={{ fontSize: 11 }} tickFormatter={(v) => `${v}%`} />
-              <YAxis type="category" dataKey="region" width={100} tick={{ fontSize: 11 }} />
+              <CategoryYAxis type="category" dataKey="region" width={100} tick={{ fontSize: 11 }} />
               <Tooltip
                 formatter={(v, name) => [
                   fmtPct(Number(v)),

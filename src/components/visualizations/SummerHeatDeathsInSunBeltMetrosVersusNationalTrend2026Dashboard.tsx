@@ -1,23 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  Area,
-  Bar,
-  BarChart,
-  CartesianGrid,
-  Cell,
-  ComposedChart,
-  Legend,
-  Line,
-  ResponsiveContainer,
-  Scatter,
-  ScatterChart,
-  Tooltip,
-  XAxis,
-  YAxis,
-  ZAxis,
-} from "recharts";
+import { Area, Bar, BarChart, CartesianGrid, Cell, ComposedChart, Legend, Line, ResponsiveContainer, Scatter, ScatterChart, Tooltip, XAxis, YAxis, ZAxis } from "recharts";
+import { CategoryYAxis } from "@/components/CategoryYAxis";
 import {
   ANALYTICS,
   BELT_STACK,
@@ -236,7 +221,7 @@ export function SummerHeatDeathsInSunBeltMetrosVersusNationalTrend2026Dashboard(
                     unit="%"
                     domain={[0, "auto"]}
                   />
-                  <YAxis
+                  <CategoryYAxis
                     type="category"
                     dataKey="short"
                     width={88}
