@@ -215,6 +215,9 @@ function readSseSample(streamId, ms = 3500) {
   return new Promise((resolve, reject) => {
     const ac = new AbortController();
     const t = setTimeout(() => ac.abort(), ms);
+    // The stream stays open, so with fewer than 40 lines the timeout is what ends
+    // the read. Whatever arrived by then is the sample.
+    const texts = [];
     fetch(`${BASE}/api/stream/${streamId}`, {
       signal: ac.signal,
       headers: { Accept: "text/event-stream" },
@@ -224,7 +227,6 @@ function readSseSample(streamId, ms = 3500) {
         const reader = r.body.getReader();
         const dec = new TextDecoder();
         let buf = "";
-        const texts = [];
         while (texts.length < 40) {
           const { done, value } = await reader.read();
           if (done) break;
@@ -254,7 +256,7 @@ function readSseSample(streamId, ms = 3500) {
       })
       .catch((e) => {
         clearTimeout(t);
-        if (e.name === "AbortError") resolve([]);
+        if (e.name === "AbortError") resolve(texts);
         else reject(e);
       });
   });
