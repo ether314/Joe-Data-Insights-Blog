@@ -311,7 +311,7 @@
         var num = String(keys.length + 1), w = num.length * 6.5;
         function put(overDots) {
           return spots.some(function (o) {
-            var x = p.px + o[0], y = p.py + o[1], x0 = o[2] === 'start' ? x : o[2] === 'end' ? x - w : x - w / 2, x1 = x0 + w, y0 = y - 9, y1 = y + 2;
+            var x = p.px + o[0], y = p.py + o[1], x0 = o[2] === 'start' ? x : o[2] === 'end' ? x - w : x - w / 2, x1 = x0 + w, y0 = y - 10, y1 = y + 3;
             if (x0 < L + 1 || x1 > W - 1 || y0 < T - 6 || y1 > T + ph - 1) return false;
             if (boxes.some(function (b) { return crosses(x0, y0, x1, y1, b); })) return false;
             if (!overDots && pts.some(function (q) { if (q === p) return false; var dx = q.px - Math.max(x0, Math.min(q.px, x1)), dy = q.py - Math.max(y0, Math.min(q.py, y1)); return dx * dx + dy * dy < 36; })) return false;
