@@ -27,3 +27,11 @@ Every post needs a PNG or JPG hero. Listing cards and articles serve small WebP 
 ## Content diversity (conveyor + interactive)
 
 New articles must **not** be sequels of the live archive. Orchestrator claim (`scripts/claim-next-topics.mjs`) prefers unused novel topics (freshwater, subsea cables, trial geography, etc.) and will not mint `{theme}-update` / `concentration` / `geography` variants. Workers must treat each brief as standalone: do not read other posts' `content:` for ideas; 0–1 internal links; do not spawn subagents with the existing article base in context. Rule: `.cursor/rules/content-diversity.mdc`.
+
+## Keep hosting costs down (compression)
+
+Firebase Hosting bills for downloads and for stored releases, so every update ships compressed.
+
+- `npm run build` ends with `scripts/compress-built-images.mjs`, which shrinks the images in `out/` and fails if any is over 600 KB. Do not skip or remove it, and do not upload an `out/` that did not come from a full build.
+- Show images through the WebP variants (`PostImage`), never a full-size original. Logos and icons: export them at the size they are shown.
+- If the size check fails, shrink the source image; do not raise the limit.

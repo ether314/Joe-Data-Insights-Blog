@@ -49,8 +49,9 @@ jobs:
         run: node scripts/check-built-site.mjs
 
       # Some of these read out/ or start Chromium, so they run after the build. Node expands the quoted glob.
+      # Some import the site's TypeScript, which plain node cannot resolve, so they run through tsx.
       - name: Run the node tests in scripts/
-        run: node --test "scripts/**/*.test.mjs"
+        run: npx --yes tsx@4 --test "scripts/**/*.test.mjs"
 
       - name: Check cost strings
         run: npx --yes tsx@4 scripts/test-all-costs.ts
