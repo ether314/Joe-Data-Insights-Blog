@@ -81,7 +81,7 @@ export function PostCard({ post, variant = "default", lead = false, hideCategory
           <span className="text-[11px] font-semibold uppercase tracking-wide" style={{ color: accent }}>
             {hideCategory ? formatPostDate(post.publishedAt) : post.category}
           </span>
-          <h3 className="mt-1 line-clamp-3 break-words font-serif text-sm font-bold leading-snug text-slate-900 group-hover:underline">
+          <h3 className="mt-1 break-words font-serif text-sm font-bold leading-snug text-slate-900 group-hover:underline">
             {post.title}
           </h3>
           {!hideCategory && (

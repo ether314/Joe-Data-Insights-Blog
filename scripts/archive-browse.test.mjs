@@ -213,13 +213,20 @@ test("the cards in the built page stay when its scripts start", async () => {
   }
 });
 
-test("the grid is dense, and nothing scrolls sideways", async () => {
+test("the grid is dense, no headline is cut off, and nothing scrolls sideways", async () => {
   for (const [width, columns] of [[1440, 6], [1024, 4], [768, 3], [390, 2]]) {
     for (const route of ["/blog", "/category/transport-and-logistics", "/categories"]) {
       const page = await open(route, width);
       const sideways = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
       assert.ok(sideways <= 0, `${route} at ${width}px: scrolls sideways by ${sideways}px`);
       if (route !== "/categories") {
+        await loadAll(page);
+        const clipped = await page.$$eval(".archive-grid a h3", (headlines) =>
+          headlines
+            .filter((h) => h.scrollHeight > h.clientHeight + 1 || h.scrollWidth > h.clientWidth + 1)
+            .map((h) => h.textContent),
+        );
+        assert.deepEqual(clipped, [], `${route} at ${width}px: headlines cut off`);
         const lefts = await page.$$eval(".archive-grid a", (links) =>
           links.map((link) => Math.round(link.getBoundingClientRect().left)),
         );
