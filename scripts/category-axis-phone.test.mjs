@@ -27,18 +27,23 @@ function ok(msg) {
   console.log(`OK: ${msg}`);
 }
 
-/** Each category label in the expanded figure: its number of lines and whether it runs past the chart's left edge. */
+/**
+ * Each category label in the expanded figure: its number of lines and whether it runs past the
+ * chart's left edge. Category names contain letters; the numeric axis ticks do not.
+ */
 async function labelLines(page) {
   return page.evaluate(() => {
     const dialog = document.querySelector("dialog.chart-frame");
     const svg = dialog?.querySelector(".recharts-wrapper > svg.recharts-surface");
     if (!svg) return null;
     const left = svg.getBoundingClientRect().left;
-    return [...dialog.querySelectorAll(".recharts-yAxis text.recharts-cartesian-axis-tick-value")].map((text) => ({
-      lines: text.querySelectorAll("tspan").length,
-      label: text.textContent,
-      clipped: text.getBoundingClientRect().left < left - 1,
-    }));
+    return [...dialog.querySelectorAll("text.recharts-cartesian-axis-tick-value")]
+      .filter((text) => /[A-Za-z]/.test(text.textContent))
+      .map((text) => ({
+        lines: text.querySelectorAll("tspan").length,
+        label: text.textContent,
+        clipped: text.getBoundingClientRect().left < left - 1,
+      }));
   });
 }
 
@@ -49,16 +54,12 @@ async function expandFirstFigure(page, url) {
   await expand.click();
   await page.waitForFunction(() => document.querySelector("dialog.chart-frame")?.matches(":modal"));
   await page.waitForSelector("dialog.chart-frame .recharts-wrapper > svg.recharts-surface", { timeout: 30_000 });
-  const found = await page
-    .waitForSelector("dialog.chart-frame .recharts-yAxis text.recharts-cartesian-axis-tick-value", { timeout: 15_000 })
-    .then(() => true, () => false);
-  if (!found) {
-    const dump = await page.evaluate(() => {
-      const dialog = document.querySelector("dialog.chart-frame");
-      return [...dialog.querySelectorAll("svg text")].slice(0, 12).map((t) => `${t.getAttribute("class")} | parent=${t.parentElement?.getAttribute("class")} | ${t.textContent}`);
-    });
-    fail(`no category label found in the expanded figure; texts: ${dump.join(" || ")}`);
-  }
+  await page.waitForFunction(() => {
+    const dialog = document.querySelector("dialog.chart-frame");
+    return [...(dialog?.querySelectorAll("text.recharts-cartesian-axis-tick-value") ?? [])].some((t) =>
+      /[A-Za-z]/.test(t.textContent),
+    );
+  }, null, { timeout: 30_000 });
 }
 
 async function main() {
