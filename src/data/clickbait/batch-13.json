@@ -1,1 +1,82 @@
-{}
+{
+  "ai-capex-spend-research-2026": {
+    "title": "Five Tech Giants Spent $560 Billion on Capital in 9 Months of 2026",
+    "imageUrl": "/images/thumbs/ai-capex-spend-research-2026.jpg",
+    "imageAlt": "Photo: tower cranes over a building site, behind bars showing five tech companies' January to September capital spending at $281 billion in 2025 and $560 billion in 2026."
+  },
+  "us-billion-dollar-weather-disasters-2026": {
+    "title": "2020–24 Yearly Cost of U.S. Billion-Dollar Disasters: 6.8x the 1980s",
+    "imageUrl": "/images/thumbs/us-billion-dollar-weather-disasters-2026.jpg",
+    "imageAlt": "Photo: a palm bending under dark storm clouds, with $149B, the average yearly cost of U.S. billion-dollar weather and climate disasters from 2020 to 2024."
+  },
+  "ai-capex-intensity-research-2026": {
+    "title": "Oracle Put $1.21 Into Property and Gear for Every $1 It Took In",
+    "imageUrl": "/images/thumbs/ai-capex-intensity-research-2026.jpg",
+    "imageAlt": "Photo: a hand plugging a green fiber connector into a network panel, with 121%, Oracle's capital spending as a share of revenue in the year to November 2026."
+  },
+  "global-remittance-corridors-2026": {
+    "title": "Migrants Sent Poorer Countries an Estimated $685 Billion in 2024",
+    "imageUrl": "/images/thumbs/global-remittance-corridors-2026.jpg",
+    "imageAlt": "Photo: a heap of coins, with $685B, the World Bank estimate of money sent home to low- and middle-income countries in 2024."
+  },
+  "phosphate-fertilizer-export-dependence-2026": {
+    "title": "Four Countries Supply 82% of Key Phosphate Fertilizer Exports",
+    "imageUrl": "/images/thumbs/phosphate-fertilizer-export-dependence-2026.jpg",
+    "imageAlt": "Photo: a tractor turning red farm soil, with 82%, the share of world exports of the main phosphate fertilizers that came from four countries."
+  },
+  "us-social-security-trust-fund-depletion-path-2026": {
+    "title": "Social Security's 2032 Cliff: Retiree Benefits Projected 78% Covered",
+    "imageUrl": "/images/thumbs/us-social-security-trust-fund-depletion-path-2026.jpg",
+    "imageAlt": "Photo: an hourglass with pink sand, with 78%, the projected share of scheduled retirement and survivor benefits covered after reserves run out in late 2032."
+  },
+  "goldman-sachs-ai-capex-chips-data-centers-2027-2028": {
+    "title": "One Goldman Sachs Scenario Has AI Spending at $1 Trillion in 2027",
+    "imageUrl": "/images/thumbs/goldman-sachs-ai-capex-chips-data-centers-2027-2028.jpg",
+    "imageAlt": "Photo: an aisle between rows of black server racks, with $1.01T, the 2027 spending on compute, data centers and power in a Goldman Sachs Global Institute scenario."
+  },
+  "global-last-mile-delivery-robotics-2026": {
+    "title": "Who Runs China's Driverless Delivery Fleet? Mostly Just Two Firms",
+    "imageUrl": "/images/thumbs/global-last-mile-delivery-robotics-2026.jpg",
+    "imageAlt": "Illustration: a white boxy delivery van under a cyan light, with 47,000, the approximate number of driverless delivery vehicles in China in early 2026."
+  },
+  "deflationary-growth-economies-2025": {
+    "title": "Falling Prices, Growing Economies: World Bank Data Shows 11 in 2025",
+    "imageUrl": "/images/thumbs/deflationary-growth-economies-2025.jpg",
+    "imageAlt": "Photo: green squash piled at a market stall, with 11, the number of economies in World Bank data that grew in 2025 while average consumer prices fell."
+  },
+  "ai-gpu-packaging-memory-bottleneck-2025": {
+    "title": "Only Three Firms Make the Memory That AI Processors Need",
+    "imageUrl": "/images/thumbs/ai-gpu-packaging-memory-bottleneck-2025.jpg",
+    "imageAlt": "Photo: bare silicon chips on a white surface, with 52.3%, SK hynix's forecast share of the 2025 high-bandwidth memory market."
+  },
+  "global-refugee-hosting-burden-2024": {
+    "title": "Who Takes In Most Refugees? Not the Richest Countries",
+    "imageUrl": "/images/thumbs/global-refugee-hosting-burden-2024.jpg",
+    "imageAlt": "Photo: an open doorway in a brick wall, with 73%, the share of refugees and other people needing protection who lived in low- and middle-income countries at the end of 2024."
+  },
+  "global-electricity-generation-mix-2024": {
+    "title": "Coal, Gas and Oil Still Made 57% of the World's Electricity in 2025",
+    "imageUrl": "/images/thumbs/global-electricity-generation-mix-2024.jpg",
+    "imageAlt": "Photo: a power station chimney seen from above beside a wind turbine in a field, with fossil fuels at 57.4% and low-carbon sources at 42.6% of world electricity in 2025."
+  },
+  "major-ai-brands-token-consumption-2022-2026": {
+    "title": "Google's Model APIs Now Move Nearly 32 Billion Tokens a Minute",
+    "imageUrl": "/images/thumbs/major-ai-brands-token-consumption-2022-2026.jpg",
+    "imageAlt": "Photo: a close view of a black keyboard, behind bars showing tokens a minute through Google's model APIs rising from 7 billion to nearly 32 billion in a year."
+  },
+  "china-fiscal-revenue-all-budgets-2024": {
+    "title": "China's Four Budgets Add Up to 41 Trillion Yuan, With a Catch",
+    "imageUrl": "/images/thumbs/china-fiscal-revenue-all-budgets-2024.jpg",
+    "imageAlt": "Photo: strings of old-style Chinese coins and red tassels, with ¥40.8T, the simple sum of 2025 revenue in China's four government budgets."
+  },
+  "us-industrial-subsidies-vs-tariffs-30-years": {
+    "title": "U.S. Customs Duties Topped Federal Subsidies More Than 2 to 1 in 2025",
+    "imageUrl": "/images/thumbs/us-industrial-subsidies-vs-tariffs-30-years.jpg",
+    "imageAlt": "Photo: shipping containers and the U.S. Capitol side by side, with 2025 customs duties of $268.7 billion against federal subsidies of $120.8 billion."
+  },
+  "china-us-india-gdp-30-years": {
+    "title": "In Dollars, China Reached 77% of U.S. GDP, Then Slipped to 63%",
+    "imageUrl": "/images/thumbs/china-us-india-gdp-30-years.jpg",
+    "imageAlt": "Photo: the New York skyline, behind bars showing China's GDP as a share of U.S. GDP at 9.7% in 1995, 76.7% in 2021 and 63.4% in 2025."
+  }
+}
