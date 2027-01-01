@@ -14,13 +14,13 @@ const ORIGIN = "http://article.test";
 const FIGURES = ["fig-1", "fig-2", "fig-3", "fig-4", "fig-5", "fig-6", "fig-7", "fig-8"];
 
 // The article links the stylesheets of a build; swap them for the site fonts so text has its real
-// width, and for the two site rules that keep the page narrow on a phone: the article's 20px gutters
-// and the wrapping of long source links.
+// width, and for the site rules that keep the page narrow on a phone: the article's 20px gutters, the
+// header links hidden there, and the wrapping of long source links.
 const html = read("public/blog/ai-voice-video-music-price-vs-quality-2026.html")
   .replace(/<link[^>]*rel="stylesheet"[^>]*>/g, "")
   .replace(
     "</head>",
-    () => `<style>${read("src/app/fonts.css")}body{font-family:var(--font-sans);margin:0;padding:0 20px}.sources-block a{word-break:break-all}</style></head>`,
+    () => `<style>${read("src/app/fonts.css")}body{font-family:var(--font-sans);margin:0;padding:0 20px}.sources-block a{word-break:break-all}.hidden{display:none}</style></head>`,
   );
 
 async function open(browser, width, options = {}) {
