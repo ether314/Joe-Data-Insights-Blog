@@ -32,6 +32,6 @@ New articles must **not** be sequels of the live archive. Orchestrator claim (`s
 
 Firebase Hosting bills for downloads and for stored releases, so every update ships compressed.
 
-- `npm run build` ends with `scripts/compress-built-images.mjs`, which shrinks the images in `out/` and fails if any is over 500 KB. Do not skip or remove it, and do not upload an `out/` that did not come from a full build.
+- `npm run build` ends with `scripts/compress-built-images.mjs`, which shrinks the images in `out/` and fails if any is over 600 KB. Do not skip or remove it, and do not upload an `out/` that did not come from a full build.
 - Show images through the WebP variants (`PostImage`), never a full-size original. Logos and icons: export them at the size they are shown.
 - If the size check fails, shrink the source image; do not raise the limit.

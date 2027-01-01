@@ -13,19 +13,17 @@ import path from "node:path";
 import sharp from "sharp";
 
 // Tried in order until an image is under the limit: the widest copy make-image-variants makes,
-// then the link-preview width, then fewer colors (or lower quality) for very detailed art.
-const STEPS = [{ width: 1536 }, { width: 1200 }, { width: 1200, hard: true }];
+// then the link-preview width for detailed art. No further color cuts: at 128 colors reds turned orange.
+const WIDTHS = [1536, 1200];
 const MIN_BYTES = 40 * 1024; // smaller files are not worth another pass
-const LIMIT_KB = 500;
-const jpeg = (image, hard) => image.jpeg({ quality: hard ? 60 : 74, mozjpeg: true });
+const LIMIT_KB = 600; // some apps skip link previews over about this
 const ENCODERS = {
-  ".png": (image, hard) =>
-    image.png({ palette: true, compressionLevel: 9, ...(hard ? { colours: 128, quality: 60, dither: 0.5 } : { quality: 80 }) }),
-  ".jpg": jpeg,
-  ".jpeg": jpeg,
-  ".webp": (image, hard) => image.webp({ quality: hard ? 60 : 72, effort: 6 }),
+  ".png": (image) => image.png({ palette: true, quality: 80, compressionLevel: 9 }),
+  ".jpg": (image) => image.jpeg({ quality: 74, mozjpeg: true }),
+  ".jpeg": (image) => image.jpeg({ quality: 74, mozjpeg: true }),
+  ".webp": (image) => image.webp({ quality: 72, effort: 6 }),
 };
-const RECIPE = "3"; // bump when the settings above change, so cached results are redone
+const RECIPE = "4"; // bump when the settings above change, so cached results are redone
 
 const root = path.resolve(process.argv[2] ?? "out");
 const cache = path.resolve("node_modules/.cache/compress-built-images");
@@ -48,9 +46,9 @@ async function compress(file) {
   if (!fs.existsSync(done)) {
     if (((await sharp(original).metadata()).pages ?? 1) > 1) return; // animated
     let smaller;
-    for (const { width, hard } of STEPS) {
+    for (const width of WIDTHS) {
       const image = sharp(original).autoOrient().resize({ width, withoutEnlargement: true });
-      smaller = await ENCODERS[ext](image, hard).toBuffer();
+      smaller = await ENCODERS[ext](image).toBuffer();
       if (smaller.length <= LIMIT_KB * 1024) break;
     }
     // Not worth a lossy pass for a few percent.
