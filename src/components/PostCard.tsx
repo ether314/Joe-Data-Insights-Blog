@@ -7,12 +7,14 @@ import { PostImage } from "./PostImage";
 
 interface PostCardProps {
   post: PostCardData;
-  variant?: "default" | "compact" | "featured";
+  variant?: "default" | "compact" | "featured" | "tile";
   /** The large card of the featured row: bigger headline, and the excerpt. */
   lead?: boolean;
+  /** A desk page's tiles: the date takes the place of the desk's name. */
+  hideCategory?: boolean;
 }
 
-export function PostCard({ post, variant = "default", lead = false }: PostCardProps) {
+export function PostCard({ post, variant = "default", lead = false, hideCategory = false }: PostCardProps) {
   const accent = CATEGORY_THEMES[post.category].accent;
   const style = { "--card-accent": accent } as CSSProperties;
 
@@ -55,6 +57,38 @@ export function PostCard({ post, variant = "default", lead = false }: PostCardPr
           <p className="mt-auto pt-3 text-xs font-medium text-slate-500">
             Theta Scribe · {formatPostDate(post.publishedAt)}
           </p>
+        </div>
+      </Link>
+    );
+  }
+
+  if (variant === "tile") {
+    return (
+      <Link
+        href={`/blog/${post.slug}`}
+        className="story-card group flex min-w-0 flex-col overflow-hidden rounded-lg bg-white"
+        style={style}
+      >
+        <div className="post-art">
+          <PostImage
+            src={post.imageUrl}
+            alt={post.imageAlt}
+            fill
+            sizes="(max-width: 639px) 50vw, (max-width: 1023px) 33vw, (max-width: 1279px) 25vw, 17vw"
+          />
+        </div>
+        <div className="flex flex-1 flex-col p-2.5 sm:p-3">
+          <span className="text-[11px] font-semibold uppercase tracking-wide" style={{ color: accent }}>
+            {hideCategory ? formatPostDate(post.publishedAt) : post.category}
+          </span>
+          <h3 className="mt-1 line-clamp-3 break-words font-serif text-sm font-bold leading-snug text-slate-900 group-hover:underline">
+            {post.title}
+          </h3>
+          {!hideCategory && (
+            <p className="mt-auto pt-2 text-[11px] font-medium text-slate-500">
+              {formatPostDate(post.publishedAt)}
+            </p>
+          )}
         </div>
       </Link>
     );

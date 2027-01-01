@@ -1335,6 +1335,171 @@ html .tfig svg .hit.row:is(:hover, :focus, .act) .rowbg {
 }
 
 /*
+ * Archive, desk and topics pages (DeskBanner, DeskChips, MonthTimeline).
+ * --desk is the chosen desk's color, or the site accent.
+ */
+.desk-banner {
+  position: relative;
+  overflow: hidden;
+  border-top: 4px solid var(--desk);
+  border-bottom: 1px solid color-mix(in srgb, var(--desk) 35%, transparent);
+  background:
+    radial-gradient(55% 150% at 95% 0%, color-mix(in srgb, var(--desk) 30%, transparent), transparent 70%),
+    linear-gradient(100deg, color-mix(in srgb, var(--desk) 14%, var(--band)), var(--band) 75%);
+}
+
+/* Faint graph paper, fading out toward the headline. */
+.desk-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(color-mix(in srgb, var(--desk) 22%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in srgb, var(--desk) 22%, transparent) 1px, transparent 1px);
+  background-size: 40px 40px;
+  -webkit-mask-image: linear-gradient(90deg, transparent 35%, #000);
+  mask-image: linear-gradient(90deg, transparent 35%, #000);
+}
+
+.desk-eyebrow {
+  color: color-mix(in srgb, var(--desk) 60%, #fff);
+}
+
+.desk-banner-count {
+  font-family: var(--font-serif);
+  font-size: 3.5rem;
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  color: var(--desk);
+  text-shadow: 0 0 36px color-mix(in srgb, var(--desk) 45%, transparent);
+}
+
+.desk-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.375rem 0.75rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 9999px;
+  background: var(--surface-1);
+  color: var(--text-soft);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    border-color var(--motion-fast) var(--motion-ease),
+    background-color var(--motion-fast) var(--motion-ease);
+}
+
+.desk-chip::before {
+  content: "";
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 9999px;
+  background: var(--desk);
+}
+
+.desk-chip:hover {
+  border-color: var(--desk);
+}
+
+.desk-chip:is([aria-pressed="true"], [aria-current="page"]) {
+  border-color: var(--desk);
+  background: color-mix(in srgb, var(--desk) 22%, var(--surface-1));
+  color: var(--text-strong);
+}
+
+.desk-chip-count {
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+
+.month-timeline {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(3rem, 1fr));
+  gap: 0.25rem;
+  max-width: 56rem;
+}
+
+.month-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+  padding: 0.375rem 0.125rem;
+  border: 1px solid transparent;
+  border-radius: 0.75rem;
+  color: var(--text-soft);
+  cursor: pointer;
+}
+
+.month-button:hover:enabled {
+  border-color: var(--line-strong);
+}
+
+.month-button[aria-pressed="true"] {
+  border-color: var(--desk);
+  background: color-mix(in srgb, var(--desk) 16%, var(--surface-1));
+  color: var(--text-strong);
+}
+
+.month-button:disabled {
+  color: var(--text-muted);
+  cursor: default;
+}
+
+.month-count {
+  font-size: 0.75rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.month-track {
+  display: flex;
+  align-items: flex-end;
+  width: 100%;
+  max-width: 3.5rem;
+  height: 5rem;
+  margin-block: 0.25rem;
+  border-bottom: 1px solid var(--line-strong);
+}
+
+.month-bar {
+  width: 100%;
+  border-radius: 4px 4px 0 0;
+  background: color-mix(in srgb, var(--desk) 65%, var(--surface-1));
+}
+
+.month-button:is(:hover:enabled, [aria-pressed="true"]) .month-bar {
+  background: var(--desk);
+  box-shadow: 0 0 16px color-mix(in srgb, var(--desk) 55%, transparent);
+}
+
+.archive-clear,
+.archive-more {
+  border: 1px solid var(--line-strong);
+  border-radius: 0.5rem;
+  color: var(--text);
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.archive-clear {
+  padding: 0.25rem 0.75rem;
+}
+
+.archive-more {
+  padding: 0.75rem 1.5rem;
+  background: var(--surface-1);
+}
+
+.archive-clear:hover,
+.archive-more:hover {
+  border-color: var(--desk);
+}
+
+/*
  * Story cards. Many heroes carry their own headline and figures, so each is shown
  * whole on a 16:9 matte (a 3:2 one leaves a tinted bar each side) with no text over it.
  * --card-accent is the post's category color.
