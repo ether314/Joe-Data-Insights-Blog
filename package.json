@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "node scripts/make-image-variants.mjs && next dev",
-    "build": "node scripts/make-image-variants.mjs && next build && node scripts/fix-segment-payloads.mjs && node scripts/sync-static-article-assets.mjs",
+    "build": "node scripts/make-image-variants.mjs && next build && node scripts/fix-segment-payloads.mjs && node scripts/sync-static-article-assets.mjs && node scripts/compress-built-images.mjs",
     "start": "next start",
     "lint": "eslint",
     "check:paths": "node scripts/check-local-paths.mjs",

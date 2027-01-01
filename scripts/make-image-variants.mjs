@@ -77,8 +77,8 @@ async function worker() {
       const image = sharp(from).resize({ width, withoutEnlargement: true });
       // JPEG has no transparency, so see-through areas get the site's dark navy.
       const encoded = to.endsWith(".jpg")
-        ? image.flatten({ background: "#0f172a" }).jpeg({ quality: 82, mozjpeg: true })
-        : image.webp({ quality: 75, effort: 6 });
+        ? image.flatten({ background: "#0f172a" }).jpeg({ quality: 76, mozjpeg: true })
+        : image.webp({ quality: 68, effort: 6 });
       await encoded.toFile(partial);
     } catch (error) {
       throw new Error(`cannot read ${path.relative(process.cwd(), from)}: ${error.message}`);
