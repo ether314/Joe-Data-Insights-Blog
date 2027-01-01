@@ -1,1 +1,82 @@
-{}
+{
+  "copper-mine-vs-refinery-geography-2026": {
+    "title": "China Mined About 8% of World Copper in 2025 but Refined About 48%",
+    "imageUrl": "/images/thumbs/copper-mine-vs-refinery-geography-2026.jpg",
+    "imageAlt": "Photo: a twisted strand of copper wire beside 48%, China's share of the world's refined copper in 2025, against about 8% of mining."
+  },
+  "measurement-science-research-2026": {
+    "title": "China Out-Published the US in Science and Engineering, 1.08M to 440K",
+    "imageUrl": "/images/thumbs/measurement-science-research-2026.jpg",
+    "imageAlt": "Photo: wooden cabinets full of stacked journals and papers, behind bars showing science and engineering articles published in 2024: 440K for the US and 1.08M for China."
+  },
+  "ai-compute-demand-research-2026": {
+    "title": "At 2025's End, Five Firms Held About 69% of Tracked AI Compute",
+    "imageUrl": "/images/thumbs/ai-compute-demand-research-2026.jpg",
+    "imageAlt": "Photo: rows of rooftop cooling units at a data center, with 69%, the share of tracked AI computing power five companies held at the end of 2025."
+  },
+  "industrial-robotics-research-2026": {
+    "title": "China Took 59% of 2025's New Robots but Ranks 19th per Factory Worker",
+    "imageUrl": "/images/thumbs/industrial-robotics-research-2026.jpg",
+    "imageAlt": "Photo: an automated factory production line seen from above, with 19th, China's 2025 rank in industrial robots per manufacturing worker."
+  },
+  "macro-growth-trade-research-2026": {
+    "title": "The WTO About Doubled Its 2026 Goods Trade Forecast, to 3.9%",
+    "imageUrl": "/images/thumbs/macro-growth-trade-research-2026.jpg",
+    "imageAlt": "Photo: a cargo ship and port cranes seen from a rocky shore, behind bars showing the WTO's forecast for 2026 goods trade growth: 1.9% in March and 3.9% in October."
+  },
+  "fiscal-industrial-policy-research-2026": {
+    "title": "IMF–GTA Data: Trade-Distorting Subsidies Spread From 36% to 59%",
+    "imageUrl": "/images/thumbs/fiscal-industrial-policy-research-2026.jpg",
+    "imageAlt": "Photo: a factory chimney giving off dark smoke, with 59%, the share of tracked jurisdictions that used trade-distorting subsidies in 2023, per IMF–Global Trade Alert data."
+  },
+  "migration-humanitarian-research-2026": {
+    "title": "117.8 Million Displaced, and 2025 Aid Appeals Only About 35% Funded",
+    "imageUrl": "/images/thumbs/migration-humanitarian-research-2026.jpg",
+    "imageAlt": "Photo: three empty wooden bowls on a table, with 35%, about the share of the money sought that 2025 UN humanitarian appeals received."
+  },
+  "ai-power-grid-research-2026": {
+    "title": "Data Centers May Use 945 TWh by 2030. Is the Grid Ready?",
+    "imageUrl": "/images/thumbs/ai-power-grid-research-2026.jpg",
+    "imageAlt": "Photo: a utility pole and power lines against a red sunset, with 945 TWh, the IEA base case for data center electricity use in 2030, up from 415 TWh in 2024."
+  },
+  "ai-supply-chain-research-2026": {
+    "title": "Chipmaking Gear Sales Are Forecast to Jump 35% to $182B in 2026",
+    "imageUrl": "/images/thumbs/ai-supply-chain-research-2026.jpg",
+    "imageAlt": "Photo: a silicon wafer of microchips in a round carrier, with $182B, SEMI's forecast for chipmaking equipment sales in 2026."
+  },
+  "natural-graphite-mine-concentration-2024": {
+    "title": "The US Mined No Natural Graphite in 2025. China Mined About 78%",
+    "imageUrl": "/images/thumbs/natural-graphite-mine-concentration-2024.jpg",
+    "imageAlt": "Illustration: a heap of shiny dark grey mineral lumps, with 78%, China's estimated share of the natural graphite mined in 2025."
+  },
+  "bank-loan-chargeoffs-2026": {
+    "title": "Bank Card Loss Rates Ran About 30x Commercial Property's in Q3 2026",
+    "imageUrl": "/images/thumbs/bank-loan-chargeoffs-2026.jpg",
+    "imageAlt": "Photo: a black wallet beside a glass office building, with Q3 2026 net charge-off rates of 3.64% on credit cards and 0.12% on commercial real estate loans."
+  },
+  "irena-renewable-capacity-record-2024": {
+    "title": "Renewables Broke Their Own Record: 693 GW Added in 2025",
+    "imageUrl": "/images/thumbs/irena-renewable-capacity-record-2024.jpg",
+    "imageAlt": "Photo: sunflowers in front of solar panels, behind bars showing renewable power capacity added worldwide: 586 GW in 2024 and 693 GW in 2025."
+  },
+  "oecd-dac-oda-first-drop-2024": {
+    "title": "Early Data: Germany Edged Past the US as Rich-Donor Aid Fell 23%",
+    "imageUrl": "/images/thumbs/oecd-dac-oda-first-drop-2024.jpg",
+    "imageAlt": "Photo: a small fold of euro banknotes on a table, with -23%, the preliminary real-terms fall in aid from rich-country donors in 2025."
+  },
+  "money-market-funds-vs-deposits-2026": {
+    "title": "Money Funds Hit $8.63 Trillion, and Bank Deposits Grew Too",
+    "imageUrl": "/images/thumbs/money-market-funds-vs-deposits-2026.jpg",
+    "imageAlt": "Photo: the back of a US one dollar bill beside a bank vault door, with growth in the year to November 2026 of 7.0% for money market funds and 6.6% for bank deposits."
+  },
+  "commercial-aircraft-final-assembly-2025": {
+    "title": "Airbus 793, Boeing 600: How 2025's Jet Delivery Race Ended",
+    "imageUrl": "/images/thumbs/commercial-aircraft-final-assembly-2025.jpg",
+    "imageAlt": "Photo: an airliner wingtip against a deep blue sky, behind bars showing 2025 commercial aircraft deliveries: 600 by Boeing and 793 by Airbus."
+  },
+  "ai-financing-research-2026": {
+    "title": "In 9 Months, Five Tech Giants Spent More Than Operations Brought In",
+    "imageUrl": "/images/thumbs/ai-financing-research-2026.jpg",
+    "imageAlt": "Photo: tower cranes against a blue sky, with 103%, capital spending as a share of operating cash flow at five tech giants in January to September 2026."
+  }
+}
