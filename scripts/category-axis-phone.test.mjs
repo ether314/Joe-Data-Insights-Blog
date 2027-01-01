@@ -48,7 +48,17 @@ async function expandFirstFigure(page, url) {
   if ((await expand.count()) === 0) fail(`post ${SLUG} has no expandable figure`);
   await expand.click();
   await page.waitForFunction(() => document.querySelector("dialog.chart-frame")?.matches(":modal"));
-  await page.waitForSelector("dialog.chart-frame .recharts-yAxis text.recharts-cartesian-axis-tick-value", { timeout: 30_000 });
+  await page.waitForSelector("dialog.chart-frame .recharts-wrapper > svg.recharts-surface", { timeout: 30_000 });
+  const found = await page
+    .waitForSelector("dialog.chart-frame .recharts-yAxis text.recharts-cartesian-axis-tick-value", { timeout: 15_000 })
+    .then(() => true, () => false);
+  if (!found) {
+    const dump = await page.evaluate(() => {
+      const dialog = document.querySelector("dialog.chart-frame");
+      return [...dialog.querySelectorAll("svg text")].slice(0, 12).map((t) => `${t.getAttribute("class")} | parent=${t.parentElement?.getAttribute("class")} | ${t.textContent}`);
+    });
+    fail(`no category label found in the expanded figure; texts: ${dump.join(" || ")}`);
+  }
 }
 
 async function main() {
