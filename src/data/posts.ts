@@ -11080,7 +11080,7 @@ National Oceanic and Atmospheric Administration, National Centers for Environmen
     updatedAt: "2026-12-23T00:00:00Z",
     featured: true,
     visualization: "billion-dollar-disasters",
-    layout: "fullscreen",
+    layout: "default",
   },
   {
     id: "social-security-trust-fund",
