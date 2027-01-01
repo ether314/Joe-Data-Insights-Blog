@@ -2,7 +2,6 @@
 
 import { useContext, type ComponentProps, type SVGProps } from "react";
 import { YAxis } from "recharts";
-import { CategoryYAxis } from "@/components/CategoryYAxis";
 import { FigureContext } from "@/components/figure-context";
 import { labelCharsPerLine, narrowCategoryAxisWidth, NARROW_CATEGORY_AXIS_PX, wrapCategoryLabel } from "@/lib/category-axis";
 
@@ -20,7 +19,7 @@ const DEFAULT_FILL = "#666";
  * The label row of a figure. In an expanded figure on a phone the column is narrowed to
  * NARROW_CATEGORY_AXIS_PX and each label wraps onto as many lines as it needs, so it is never cut
  * off. Everywhere else it renders exactly as a plain YAxis. Charts import this in place of
- * `<CategoryYAxis type="category">`.
+ * `<YAxis type="category">`.
  */
 export function CategoryYAxis({ width, tick, ...rest }: CategoryYAxisProps) {
   const { narrow } = useContext(FigureContext);
