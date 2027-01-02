@@ -1,14 +1,14 @@
 {
-  "slug": "mauna-loa-co2-spiral",
-  "visualizationKey": "story-mauna-loa-co2",
-  "heroImage": "public/images/global-systems-mauna-loa-co2-spiral-hero.jpg",
-  "heroImageUrl": "/images/global-systems-mauna-loa-co2-spiral-hero.jpg",
+  "slug": "where-20000-dollars-goes-furthest-2027",
+  "visualizationKey": "story-low-income-cities",
+  "heroImage": "public/images/thumbs/where-20000-dollars-goes-furthest-2027.jpg",
+  "heroImageUrl": "/images/thumbs/where-20000-dollars-goes-furthest-2027.jpg",
   "postsEntry": {
-    "file": "src/data/stories/posts/mauna-loa-co2-spiral.ts",
-    "id": "mauna-loa-co2-spiral"
+    "file": "src/data/stories/posts/where-20000-dollars-goes-furthest-2027.ts",
+    "id": "where-20000-dollars-goes-furthest-2027"
   },
   "typesEntry": {
     "file": "src/types/post.ts",
-    "visualizationKey": "story-mauna-loa-co2"
+    "visualizationKey": "story-low-income-cities"
   }
 }
